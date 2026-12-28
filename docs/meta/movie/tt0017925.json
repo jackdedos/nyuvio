@@ -24,6 +24,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — El maquinista de La General",
         "description": "¡QUÉ GRANDE ES EL CINE! #7 - CASABLANCA (M. Curtiz, 1943), EL MAQUINISTA DE LA GENERAL (B. Keaton)"
+      },
+      {
+        "source": "eEVWb9NcSuY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Masters of Cinema 100th Anniversary Trailer"
+      },
+      {
+        "source": "S5edSbqv0UY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "15 sec Trailer"
+      },
+      {
+        "source": "Aakzce05Ujs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Train Chase Scene | Buster Keaton Uncouples the Soldiers’ Carriage"
+      },
+      {
+        "source": "Urte9VlasEA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Buster Keaton Rejected from the Army – Enlistment Scene"
       }
     ],
     "trailerStreams": [
@@ -31,6 +55,22 @@
         "ytId": "6ZS8evJ3wkY",
         "title": "¡Qué grande es el cine! — El maquinista de La General",
         "description": "¡QUÉ GRANDE ES EL CINE! #7 - CASABLANCA (M. Curtiz, 1943), EL MAQUINISTA DE LA GENERAL (B. Keaton)"
+      },
+      {
+        "ytId": "eEVWb9NcSuY",
+        "title": "Masters of Cinema 100th Anniversary Trailer"
+      },
+      {
+        "ytId": "S5edSbqv0UY",
+        "title": "15 sec Trailer"
+      },
+      {
+        "ytId": "Aakzce05Ujs",
+        "title": "Train Chase Scene | Buster Keaton Uncouples the Soldiers’ Carriage"
+      },
+      {
+        "ytId": "Urte9VlasEA",
+        "title": "Buster Keaton Rejected from the Army – Enlistment Scene"
       }
     ]
   }

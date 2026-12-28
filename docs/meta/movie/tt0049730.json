@@ -48,6 +48,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Centauros del desierto (Parte 5)",
         "description": "Qué grande es el cine: Centauros del desierto (parte 5)"
+      },
+      {
+        "source": "pJXgjw_5erE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "pxXdDHP4xAM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Martin Returns to Find His Laurie Getting Married (Clip)"
+      },
+      {
+        "source": "8rT2MRKczv0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Martin Confronts Ethan Before the Comanche Attack"
+      },
+      {
+        "source": "FaANnTQkizY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ethan Aims to Finish The Job"
       }
     ],
     "trailerStreams": [
@@ -75,6 +99,22 @@
         "ytId": "f9LtYajA_Nk",
         "title": "¡Qué grande es el cine! — Centauros del desierto (Parte 5)",
         "description": "Qué grande es el cine: Centauros del desierto (parte 5)"
+      },
+      {
+        "ytId": "pJXgjw_5erE",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "pxXdDHP4xAM",
+        "title": "Martin Returns to Find His Laurie Getting Married (Clip)"
+      },
+      {
+        "ytId": "8rT2MRKczv0",
+        "title": "Martin Confronts Ethan Before the Comanche Attack"
+      },
+      {
+        "ytId": "FaANnTQkizY",
+        "title": "Ethan Aims to Finish The Job"
       }
     ]
   }

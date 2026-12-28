@@ -20,6 +20,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Cuentos de Tokio",
         "description": "Que grande es el cine - Cuentos de Tokio"
+      },
+      {
+        "source": "xqO0d3328Do",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BFI Re-Release Trailer [Subtitled]"
+      },
+      {
+        "source": "5zEKw4VQIeY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tokyo Story - Official Trailer"
+      },
+      {
+        "source": "U9OgIKodFhw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "XHwXe0w35MI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tokyo Story (1953) Trailer #1 | Movieclips Classic Trailers"
       }
     ],
     "trailerStreams": [
@@ -27,6 +51,22 @@
         "ytId": "CQpjVDkIGSs",
         "title": "¡Qué grande es el cine! — Cuentos de Tokio",
         "description": "Que grande es el cine - Cuentos de Tokio"
+      },
+      {
+        "ytId": "xqO0d3328Do",
+        "title": "BFI Re-Release Trailer [Subtitled]"
+      },
+      {
+        "ytId": "5zEKw4VQIeY",
+        "title": "Tokyo Story - Official Trailer"
+      },
+      {
+        "ytId": "U9OgIKodFhw",
+        "title": "Clip"
+      },
+      {
+        "ytId": "XHwXe0w35MI",
+        "title": "Tokyo Story (1953) Trailer #1 | Movieclips Classic Trailers"
       }
     ]
   }

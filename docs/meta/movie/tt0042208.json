@@ -56,6 +56,18 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — La jungla de asfalto (Parte 6)",
         "description": "Qué grande es el cine: La jungla de asfalto (parte 6)"
+      },
+      {
+        "source": "tiH8mOrCNSI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "IXrP6Uo4nUI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Asphalt Jungle (1950) Official Trailer - Marilyn Monroe, Sterling Hayden Movie HD"
       }
     ],
     "trailerStreams": [
@@ -88,6 +100,14 @@
         "ytId": "-HA37g2C6RQ",
         "title": "¡Qué grande es el cine! — La jungla de asfalto (Parte 6)",
         "description": "Qué grande es el cine: La jungla de asfalto (parte 6)"
+      },
+      {
+        "ytId": "tiH8mOrCNSI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "IXrP6Uo4nUI",
+        "title": "The Asphalt Jungle (1950) Official Trailer - Marilyn Monroe, Sterling Hayden Movie HD"
       }
     ]
   }

@@ -62,6 +62,24 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Primera plana (Parte 7)",
         "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 7)"
+      },
+      {
+        "source": "EKjRY3u4nO8",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Primera Plana (VE)"
+      },
+      {
+        "source": "Os4KgsvJ9Ys",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Front Page ≣ 1974 ≣ Trailer"
+      },
+      {
+        "source": "2cFIABhlx4A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Front Page - Trailer"
       }
     ],
     "trailerStreams": [
@@ -99,6 +117,18 @@
         "ytId": "2dgAak49L8A",
         "title": "¡Qué grande es el cine! — Primera plana (Parte 7)",
         "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 7)"
+      },
+      {
+        "ytId": "EKjRY3u4nO8",
+        "title": "Primera Plana (VE)"
+      },
+      {
+        "ytId": "Os4KgsvJ9Ys",
+        "title": "The Front Page ≣ 1974 ≣ Trailer"
+      },
+      {
+        "ytId": "2cFIABhlx4A",
+        "title": "The Front Page - Trailer"
       }
     ]
   }

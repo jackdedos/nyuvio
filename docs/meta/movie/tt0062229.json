@@ -57,6 +57,18 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — El silencio de un hombre (Parte 6)",
         "description": "Qué grande es el cine: El silencio de un hombre (parte 6)"
+      },
+      {
+        "source": "PTFV07ah4fY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer [Subtitled]"
+      },
+      {
+        "source": "eAIj412aeQA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Scene from LE SAMOURAÏ"
       }
     ],
     "trailerStreams": [
@@ -89,6 +101,14 @@
         "ytId": "dP71dvnoJEw",
         "title": "¡Qué grande es el cine! — El silencio de un hombre (Parte 6)",
         "description": "Qué grande es el cine: El silencio de un hombre (parte 6)"
+      },
+      {
+        "ytId": "PTFV07ah4fY",
+        "title": "4K Restoration Trailer [Subtitled]"
+      },
+      {
+        "ytId": "eAIj412aeQA",
+        "title": "A Scene from LE SAMOURAÏ"
       }
     ]
   }

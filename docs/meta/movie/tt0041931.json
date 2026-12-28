@@ -55,6 +55,12 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Stromboli, tierra de Dios (Parte 6)",
         "description": "Qué grande es el cine: Stromboli, tierra de Dios (parte 6)"
+      },
+      {
+        "source": "n1cWuVFEtsU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rossellini: Stromboli"
       }
     ],
     "trailerStreams": [
@@ -87,6 +93,10 @@
         "ytId": "rR3h0qC2omo",
         "title": "¡Qué grande es el cine! — Stromboli, tierra de Dios (Parte 6)",
         "description": "Qué grande es el cine: Stromboli, tierra de Dios (parte 6)"
+      },
+      {
+        "ytId": "n1cWuVFEtsU",
+        "title": "Rossellini: Stromboli"
       }
     ]
   }

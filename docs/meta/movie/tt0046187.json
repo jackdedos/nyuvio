@@ -21,6 +21,12 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Manos peligrosas",
         "description": "Que grande es el cine - Manos peligrosas"
+      },
+      {
+        "source": "vEAURni5bIE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pickup On South Street (1953) trailer"
       }
     ],
     "trailerStreams": [
@@ -28,6 +34,10 @@
         "ytId": "keoyKFajFUU",
         "title": "¡Qué grande es el cine! — Manos peligrosas",
         "description": "Que grande es el cine - Manos peligrosas"
+      },
+      {
+        "ytId": "vEAURni5bIE",
+        "title": "Pickup On South Street (1953) trailer"
       }
     ]
   }

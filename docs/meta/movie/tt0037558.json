@@ -21,6 +21,12 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Breve encuentro",
         "description": "Que grande es el cine - Breve Encuentro"
+      },
+      {
+        "source": "TtIN_HQHBdA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
       }
     ],
     "trailerStreams": [
@@ -28,6 +34,10 @@
         "ytId": "2b2bHd8Vp6s",
         "title": "¡Qué grande es el cine! — Breve encuentro",
         "description": "Que grande es el cine - Breve Encuentro"
+      },
+      {
+        "ytId": "TtIN_HQHBdA",
+        "title": "Trailer"
       }
     ]
   }

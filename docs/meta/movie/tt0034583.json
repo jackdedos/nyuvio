@@ -21,6 +21,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Casablanca",
         "description": "¡QUÉ GRANDE ES EL CINE! #7 - CASABLANCA (M. Curtiz, 1943), EL MAQUINISTA DE LA GENERAL (B. Keaton)"
+      },
+      {
+        "source": "nqlROp1TIgo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Casablanca - Tráiler"
+      },
+      {
+        "source": "MF7JH_54d8c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "7SK6E49er2A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "juykdSJoKjU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blu-ray Trailer"
       }
     ],
     "trailerStreams": [
@@ -28,6 +52,22 @@
         "ytId": "6ZS8evJ3wkY",
         "title": "¡Qué grande es el cine! — Casablanca",
         "description": "¡QUÉ GRANDE ES EL CINE! #7 - CASABLANCA (M. Curtiz, 1943), EL MAQUINISTA DE LA GENERAL (B. Keaton)"
+      },
+      {
+        "ytId": "nqlROp1TIgo",
+        "title": "Casablanca - Tráiler"
+      },
+      {
+        "ytId": "MF7JH_54d8c",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "7SK6E49er2A",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "juykdSJoKjU",
+        "title": "Blu-ray Trailer"
       }
     ]
   }

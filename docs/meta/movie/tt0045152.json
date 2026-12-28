@@ -21,6 +21,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Cantando bajo la lluvia",
         "description": "¡QUÉ GRANDE ES EL CINE! #2 - Cantando bajo la lluvia (G. Kelly y S. Donen, 1952) (con J. L. GARCI)"
+      },
+      {
+        "source": "lSE8sl2-PZg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Trailer"
+      },
+      {
+        "source": "D-NJHUasYVA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Re-Release Trailer"
+      },
+      {
+        "source": "p159J4j4GDU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "7gQTEyVwwwo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM 70th Anniversary Spot"
       }
     ],
     "trailerStreams": [
@@ -28,6 +52,22 @@
         "ytId": "i9RFOV500j0",
         "title": "¡Qué grande es el cine! — Cantando bajo la lluvia",
         "description": "¡QUÉ GRANDE ES EL CINE! #2 - Cantando bajo la lluvia (G. Kelly y S. Donen, 1952) (con J. L. GARCI)"
+      },
+      {
+        "ytId": "lSE8sl2-PZg",
+        "title": "Official 4K Trailer"
+      },
+      {
+        "ytId": "D-NJHUasYVA",
+        "title": "Official UK Re-Release Trailer"
+      },
+      {
+        "ytId": "p159J4j4GDU",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "7gQTEyVwwwo",
+        "title": "TCM 70th Anniversary Spot"
       }
     ]
   }

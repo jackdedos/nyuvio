@@ -22,6 +22,24 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Encadenados",
         "description": "QGEEC #13 - ENCADENADOS (Alfred Hitchcock, 1946) (con José Luis GARCI)"
+      },
+      {
+        "source": "EhMyp8ZvjWs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "UK Re-Release Trailer"
+      },
+      {
+        "source": "H8f4UOtLf5Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Notorious (1946) - Theatrical Trailer"
+      },
+      {
+        "source": "B8xRZeIZAx8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Notorious kiss"
       }
     ],
     "trailerStreams": [
@@ -29,6 +47,18 @@
         "ytId": "PO7hOZO9x9w",
         "title": "¡Qué grande es el cine! — Encadenados",
         "description": "QGEEC #13 - ENCADENADOS (Alfred Hitchcock, 1946) (con José Luis GARCI)"
+      },
+      {
+        "ytId": "EhMyp8ZvjWs",
+        "title": "UK Re-Release Trailer"
+      },
+      {
+        "ytId": "H8f4UOtLf5Q",
+        "title": "Notorious (1946) - Theatrical Trailer"
+      },
+      {
+        "ytId": "B8xRZeIZAx8",
+        "title": "Notorious kiss"
       }
     ]
   }

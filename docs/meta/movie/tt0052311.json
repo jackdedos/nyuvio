@@ -57,6 +57,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Sed de mal (Parte 6)",
         "description": "Qué grande es el cine: Sed de mal (parte 6)"
+      },
+      {
+        "source": "wuSCUVqaDZw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original 1958 Trailer"
+      },
+      {
+        "source": "zD4xL7rA5RA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Masters of Cinema UHD Blu-ray Trailer"
+      },
+      {
+        "source": "gFCaDFAKNlk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BFI Re-release Trailer"
+      },
+      {
+        "source": "FYnSbocn3X0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"The shoe-box was empty\""
       }
     ],
     "trailerStreams": [
@@ -89,6 +113,22 @@
         "ytId": "GV5gVXV3cjY",
         "title": "¡Qué grande es el cine! — Sed de mal (Parte 6)",
         "description": "Qué grande es el cine: Sed de mal (parte 6)"
+      },
+      {
+        "ytId": "wuSCUVqaDZw",
+        "title": "Original 1958 Trailer"
+      },
+      {
+        "ytId": "zD4xL7rA5RA",
+        "title": "Masters of Cinema UHD Blu-ray Trailer"
+      },
+      {
+        "ytId": "gFCaDFAKNlk",
+        "title": "BFI Re-release Trailer"
+      },
+      {
+        "ytId": "FYnSbocn3X0",
+        "title": "\"The shoe-box was empty\""
       }
     ]
   }

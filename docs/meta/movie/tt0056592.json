@@ -20,6 +20,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Matar a un ruiseñor",
         "description": "¡QUÉ GRANDE ES EL CINE! #5 - MATAR A UN RUISEÑOR (Robert Mulligan, 1962) (con José Luis GARCI)"
+      },
+      {
+        "source": "4-CrrtYjrbM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blu-ray Trailer"
+      },
+      {
+        "source": "d1QEZoSARxY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM 60th Anniversary"
+      },
+      {
+        "source": "SxBT3lvUQ2M",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom 2019 Spot"
+      },
+      {
+        "source": "9C9p5eHeLOM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM Event Series Spot"
       }
     ],
     "trailerStreams": [
@@ -27,6 +51,22 @@
         "ytId": "7IrU4jGlid0",
         "title": "¡Qué grande es el cine! — Matar a un ruiseñor",
         "description": "¡QUÉ GRANDE ES EL CINE! #5 - MATAR A UN RUISEÑOR (Robert Mulligan, 1962) (con José Luis GARCI)"
+      },
+      {
+        "ytId": "4-CrrtYjrbM",
+        "title": "Blu-ray Trailer"
+      },
+      {
+        "ytId": "d1QEZoSARxY",
+        "title": "TCM 60th Anniversary"
+      },
+      {
+        "ytId": "SxBT3lvUQ2M",
+        "title": "Fathom 2019 Spot"
+      },
+      {
+        "ytId": "9C9p5eHeLOM",
+        "title": "TCM Event Series Spot"
       }
     ]
   }

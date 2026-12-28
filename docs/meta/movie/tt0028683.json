@@ -57,6 +57,12 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — La dama de las camelias (Parte 6)",
         "description": "Qué grande es el cine: La dama de las camelias (parte 6)"
+      },
+      {
+        "source": "wSshWjTKd6Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Camille - Trailer"
       }
     ],
     "trailerStreams": [
@@ -89,6 +95,10 @@
         "ytId": "9fLAnpJcNeo",
         "title": "¡Qué grande es el cine! — La dama de las camelias (Parte 6)",
         "description": "Qué grande es el cine: La dama de las camelias (parte 6)"
+      },
+      {
+        "ytId": "wSshWjTKd6Y",
+        "title": "Camille - Trailer"
       }
     ]
   }

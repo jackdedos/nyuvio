@@ -489,6 +489,54 @@ class TMDBClient:
                 self._cache_dirty = True
         return details
 
+    def get_movie_videos(self, tmdb_id: int, max_videos: int = 4) -> list[dict[str, Any]]:
+        """Obtiene tráilers/clips oficiales de YouTube desde TMDB (es-ES y fallback en-US)."""
+        cache_key = f"videos::{tmdb_id}"
+        if self.use_cache:
+            with self._cache_lock:
+                if cache_key in self.cache:
+                    return self.cache[cache_key]
+
+        type_rank = {"Trailer": 0, "Teaser": 1, "Clip": 2}
+        collected: dict[str, tuple[tuple[int, int, int], dict[str, Any]]] = {}
+
+        for lang_idx, lang_code in enumerate(("es-ES", "en-US")):
+            try:
+                data = self._get(f"/movie/{tmdb_id}/videos", {"language": lang_code})
+            except Exception:
+                continue
+            for item in data.get("results") or []:
+                if str(item.get("site") or "") != "YouTube":
+                    continue
+                v_type = str(item.get("type") or "")
+                if v_type not in type_rank:
+                    continue
+                yt_key = str(item.get("key") or "").strip()
+                if not yt_key:
+                    continue
+                is_official = 0 if item.get("official") else 1
+                rank = (lang_idx, is_official, type_rank[v_type])
+                prev = collected.get(yt_key)
+                if prev is None or rank < prev[0]:
+                    short_lang = "es" if lang_code.startswith("es") else "en"
+                    title = str(item.get("name") or "").strip() or v_type
+                    collected[yt_key] = (
+                        rank,
+                        {
+                            "ytId": yt_key,
+                            "title": title,
+                            "type": v_type,
+                            "lang": short_lang,
+                        },
+                    )
+
+        ordered = [v for _, v in sorted(collected.values(), key=lambda pair: pair[0])][:max_videos]
+        if self.use_cache:
+            with self._cache_lock:
+                self.cache[cache_key] = ordered
+                self._cache_dirty = True
+        return ordered
+
 
 def build_meta(details: dict[str, Any], note: Optional[str] = None) -> dict[str, Any]:
     """Construye el objeto meta compatible con el protocolo de catálogos de Stremio/Nuvio."""
@@ -675,6 +723,28 @@ def generate_all(
         out_meta_dir = docs_dir / "meta" / "movie"
         out_meta_dir.mkdir(parents=True, exist_ok=True)
         meta_count = 0
+
+        def _fetch_tmdb_videos(imdb_id: str) -> tuple[str, list[dict[str, Any]]]:
+            cached = client.cache.get(imdb_id)
+            tmdb_id = cached.get("tmdb_id") if isinstance(cached, dict) else None
+            if not tmdb_id:
+                try:
+                    found = client.find_by_imdb(imdb_id)
+                    tmdb_id = found.get("tmdb_id") if found else None
+                except Exception:
+                    tmdb_id = None
+            if not tmdb_id:
+                return imdb_id, []
+            try:
+                return imdb_id, client.get_movie_videos(int(tmdb_id), max_videos=4)
+            except Exception:
+                return imdb_id, []
+
+        tmdb_videos_by_imdb: dict[str, list[dict[str, Any]]] = {}
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
+            for imdb_id, vids in executor.map(_fetch_tmdb_videos, extras_trailers.keys()):
+                tmdb_videos_by_imdb[imdb_id] = vids
+
         for imdb_id, items in extras_trailers.items():
             base = dict(base_meta_by_imdb.get(imdb_id) or {})
             if not base:
@@ -689,9 +759,21 @@ def generate_all(
                     base = {"id": imdb_id, "type": "movie", "name": imdb_id}
             base["imdb_id"] = imdb_id
 
+            combined_items = list(items)
+            seen_yt = {
+                str(entry.get("ytId") or "").strip()
+                for entry in combined_items
+                if entry.get("ytId")
+            }
+            for tv in tmdb_videos_by_imdb.get(imdb_id) or []:
+                tv_id = str(tv.get("ytId") or "").strip()
+                if tv_id and tv_id not in seen_yt:
+                    seen_yt.add(tv_id)
+                    combined_items.append(tv)
+
             trailers: list[dict[str, Any]] = []
             trailer_streams: list[dict[str, Any]] = []
-            for entry in items:
+            for entry in combined_items:
                 yt_id = str(entry.get("ytId") or "").strip()
                 url = str(entry.get("url") or "").strip()
                 title = str(entry.get("title") or "").strip() or None

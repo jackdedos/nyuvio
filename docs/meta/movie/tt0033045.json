@@ -50,6 +50,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — El bazar de las sorpresas (Parte 5)",
         "description": "Qué grande es el cine: El bazar de las sorpresas (parte 5)"
+      },
+      {
+        "source": "euyWdsbZQAo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "khWff98Q24k",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Promo"
+      },
+      {
+        "source": "L__VWhbkMjo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Blue Christmas"
+      },
+      {
+        "source": "W6CcBRnEKyY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Open"
       }
     ],
     "trailerStreams": [
@@ -77,6 +101,22 @@
         "ytId": "KFVyjO5ox5Q",
         "title": "¡Qué grande es el cine! — El bazar de las sorpresas (Parte 5)",
         "description": "Qué grande es el cine: El bazar de las sorpresas (parte 5)"
+      },
+      {
+        "ytId": "euyWdsbZQAo",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "khWff98Q24k",
+        "title": "Promo"
+      },
+      {
+        "ytId": "L__VWhbkMjo",
+        "title": "Blue Christmas"
+      },
+      {
+        "ytId": "W6CcBRnEKyY",
+        "title": "Open"
       }
     ]
   }

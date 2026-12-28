@@ -56,6 +56,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — El jinete pálido (Parte 6)",
         "description": "Qué grande es el cine: El jinete pálido (parte 6)"
+      },
+      {
+        "source": "lCVgv2Gsc9E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Ultra HD Movie Trailer"
+      },
+      {
+        "source": "SGzz3hh1jHc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "xahKdzQR3PE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Preacher Meets LaHood - Movie Clip"
+      },
+      {
+        "source": "ASjrziZyKus",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Preacher Throws Dynamite - Movie Clip"
       }
     ],
     "trailerStreams": [
@@ -88,6 +112,22 @@
         "ytId": "Ma89fDc-DQo",
         "title": "¡Qué grande es el cine! — El jinete pálido (Parte 6)",
         "description": "Qué grande es el cine: El jinete pálido (parte 6)"
+      },
+      {
+        "ytId": "lCVgv2Gsc9E",
+        "title": "4K Ultra HD Movie Trailer"
+      },
+      {
+        "ytId": "SGzz3hh1jHc",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "xahKdzQR3PE",
+        "title": "The Preacher Meets LaHood - Movie Clip"
+      },
+      {
+        "ytId": "ASjrziZyKus",
+        "title": "The Preacher Throws Dynamite - Movie Clip"
       }
     ]
   }

@@ -51,6 +51,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — Cita en St. Louis (Parte 5)",
         "description": "Qué grande es el cine: Cita en San Luis (parte 5)"
+      },
+      {
+        "source": "dLNa7mp0wWo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "ydP2qmUY4Ek",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "75th Anniversary TCM Spot"
+      },
+      {
+        "source": "WYYvMlT0Qck",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Judy Garland's \"The Boy Next Door\" & \"Meet Me In St. Louis\""
+      },
+      {
+        "source": "Tt9L2uWFI4Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Judy Garland Performs \"Have Yourself a Merry Little Christmas\" in MEET ME IN ST. LOUIS | TCM"
       }
     ],
     "trailerStreams": [
@@ -78,6 +102,22 @@
         "ytId": "b6AGqHoLk3w",
         "title": "¡Qué grande es el cine! — Cita en St. Louis (Parte 5)",
         "description": "Qué grande es el cine: Cita en San Luis (parte 5)"
+      },
+      {
+        "ytId": "dLNa7mp0wWo",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "ydP2qmUY4Ek",
+        "title": "75th Anniversary TCM Spot"
+      },
+      {
+        "ytId": "WYYvMlT0Qck",
+        "title": "Judy Garland's \"The Boy Next Door\" & \"Meet Me In St. Louis\""
+      },
+      {
+        "ytId": "Tt9L2uWFI4Y",
+        "title": "Judy Garland Performs \"Have Yourself a Merry Little Christmas\" in MEET ME IN ST. LOUIS | TCM"
       }
     ]
   }

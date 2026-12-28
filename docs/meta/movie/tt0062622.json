@@ -57,6 +57,30 @@
         "lang": "es",
         "name": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 6)",
         "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 6)"
+      },
+      {
+        "source": "Z2UWOeBcsJI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "2001:  A Space Odyssey - Trailer [1968] HD"
+      },
+      {
+        "source": "kR2r-A9H3Kg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "oR_e9y-bka0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "F-CmZP-imSI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
       }
     ],
     "trailerStreams": [
@@ -89,6 +113,22 @@
         "ytId": "_tOyges5MKs",
         "title": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 6)",
         "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 6)"
+      },
+      {
+        "ytId": "Z2UWOeBcsJI",
+        "title": "2001:  A Space Odyssey - Trailer [1968] HD"
+      },
+      {
+        "ytId": "kR2r-A9H3Kg",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "oR_e9y-bka0",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "F-CmZP-imSI",
+        "title": "Original Theatrical Trailer"
       }
     ]
   }
