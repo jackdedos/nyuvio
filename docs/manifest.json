@@ -1,6 +1,6 @@
 {
   "id": "com.jackdedos.nyuvio",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "name": "Ñuvio",
   "description": "Catálogos personales de cine en español (Alejandro G. Calvo, José Luis Garci, Letterboxd y más)",
   "resources": [
@@ -27,6 +27,11 @@
       "type": "movie",
       "id": "calvo-top-siglo-xxi",
       "name": "Top mejores películas del siglo XXI (SensaCine)"
+    },
+    {
+      "type": "movie",
+      "id": "calvo-top-50-cine-espanol",
+      "name": "Top 50 cine español (SensaCine)"
     }
   ]
 }
