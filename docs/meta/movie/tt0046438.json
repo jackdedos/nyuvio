@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt0046438",
+    "type": "movie",
+    "name": "Cuentos de Tokio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/36G6HwEN3K9BrPEC8icOIOdCUb4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jLq0ol1f0ZKXni9R9GsPBcyPrNN.jpg",
+    "releaseInfo": "1953",
+    "description": "Una pareja de ancianos viaja a Tokio para visitar a sus hijos, pero ninguno de ellos tiene tiempo para atenderlos, por lo que deciden enviarlos a un balneario. Cuando regresan, la madre pasa una noche en la casa de una nuera, viuda de uno de sus hijos. A diferencia de sus cuñados, Noriko muestra afecto por sus suegros y conforta a la anciana.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0046438",
+    "trailers": [
+      {
+        "source": "CQpjVDkIGSs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuentos de Tokio",
+        "description": "Que grande es el cine - Cuentos de Tokio"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CQpjVDkIGSs",
+        "title": "¡Qué grande es el cine! — Cuentos de Tokio",
+        "description": "Que grande es el cine - Cuentos de Tokio"
+      }
+    ]
+  }
+}

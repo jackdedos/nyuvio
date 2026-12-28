@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0062229",
+    "type": "movie",
+    "name": "El silencio de un hombre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rjA2UW47qTIeuL6aNHTbUu6yTP6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/znLq5iyuMVvHwDdgZf6HyVUNjWB.jpg",
+    "releaseInfo": "1967",
+    "description": "La historia de un hermético y frío asesino a sueldo, interpretado por Alain Delon, es una de las obras más notables del cine negro francés.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0062229",
+    "trailers": [
+      {
+        "source": "LnUJo2tHVCs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El silencio de un hombre (Parte 1)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 1)"
+      },
+      {
+        "source": "ZF5dQpGEFyk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El silencio de un hombre (Parte 2)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 2)"
+      },
+      {
+        "source": "io2vX926cHY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El silencio de un hombre (Parte 3)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 3)"
+      },
+      {
+        "source": "gD39wo8vaSI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El silencio de un hombre (Parte 4)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 4)"
+      },
+      {
+        "source": "_OGKSieX6VE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El silencio de un hombre (Parte 5)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 5)"
+      },
+      {
+        "source": "dP71dvnoJEw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El silencio de un hombre (Parte 6)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LnUJo2tHVCs",
+        "title": "¡Qué grande es el cine! — El silencio de un hombre (Parte 1)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 1)"
+      },
+      {
+        "ytId": "ZF5dQpGEFyk",
+        "title": "¡Qué grande es el cine! — El silencio de un hombre (Parte 2)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 2)"
+      },
+      {
+        "ytId": "io2vX926cHY",
+        "title": "¡Qué grande es el cine! — El silencio de un hombre (Parte 3)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 3)"
+      },
+      {
+        "ytId": "gD39wo8vaSI",
+        "title": "¡Qué grande es el cine! — El silencio de un hombre (Parte 4)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 4)"
+      },
+      {
+        "ytId": "_OGKSieX6VE",
+        "title": "¡Qué grande es el cine! — El silencio de un hombre (Parte 5)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 5)"
+      },
+      {
+        "ytId": "dP71dvnoJEw",
+        "title": "¡Qué grande es el cine! — El silencio de un hombre (Parte 6)",
+        "description": "Qué grande es el cine: El silencio de un hombre (parte 6)"
+      }
+    ]
+  }
+}

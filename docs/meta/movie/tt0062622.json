@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0062622",
+    "type": "movie",
+    "name": "2001. Una odisea del espacio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pGabanxaE2YvN4jhZuSN3oXO0mi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+    "releaseInfo": "1968",
+    "description": "Año 100\n\nMientras investigan la aparición de misteriosos monolitos en el universo, dos astronautas luchan contra la inteligencia artificial de su nave.",
+    "genres": [
+      "Ciencia ficción",
+      "Misterio",
+      "Aventura"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0062622",
+    "trailers": [
+      {
+        "source": "9V9CI8uMxp4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 1)",
+        "description": "Qué grande es el cine: 2001: Una odisea del espacio (parte 1)"
+      },
+      {
+        "source": "qqWJhrg-YEw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 2)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 2)"
+      },
+      {
+        "source": "MYq4h0OxTEI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 3)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 3)"
+      },
+      {
+        "source": "rJuYvKihfg8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 4)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 4)"
+      },
+      {
+        "source": "Rwg7MjawZbc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 5)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 5)"
+      },
+      {
+        "source": "_tOyges5MKs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 6)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9V9CI8uMxp4",
+        "title": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 1)",
+        "description": "Qué grande es el cine: 2001: Una odisea del espacio (parte 1)"
+      },
+      {
+        "ytId": "qqWJhrg-YEw",
+        "title": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 2)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 2)"
+      },
+      {
+        "ytId": "MYq4h0OxTEI",
+        "title": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 3)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 3)"
+      },
+      {
+        "ytId": "rJuYvKihfg8",
+        "title": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 4)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 4)"
+      },
+      {
+        "ytId": "Rwg7MjawZbc",
+        "title": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 5)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 5)"
+      },
+      {
+        "ytId": "_tOyges5MKs",
+        "title": "¡Qué grande es el cine! — 2001. Una odisea del espacio (Parte 6)",
+        "description": "Qué grande es el cine: 2001: Una Odisea del espacio (parte 6)"
+      }
+    ]
+  }
+}

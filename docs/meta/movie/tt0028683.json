@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0028683",
+    "type": "movie",
+    "name": "La dama de las camelias",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/crd3B8ESUHhYYLZMnX8p86snOcs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ecHSq4vcOcSatl6kBzxpcEpaQQf.jpg",
+    "releaseInfo": "1936",
+    "description": "La vida en Paris en 1847 es tan animada como el champagne y tan implacable como la siguiente mañana gris. En la guarida del juego y las veladas lujosas, hombres mezquinos ejercen su voluntad y las mujeres se convierten en cortesanas regocijándose de placer.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Historia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0028683",
+    "trailers": [
+      {
+        "source": "_1tM4eipHs8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La dama de las camelias (Parte 1)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 1)"
+      },
+      {
+        "source": "UNvCKo2-IOA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La dama de las camelias (Parte 2)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 2)"
+      },
+      {
+        "source": "W5J3FnWv4Tg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La dama de las camelias (Parte 3)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 3)"
+      },
+      {
+        "source": "c8MY_n2ijKo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La dama de las camelias (Parte 4)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 4)"
+      },
+      {
+        "source": "AnhVGO4UVEc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La dama de las camelias (Parte 5)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 5)"
+      },
+      {
+        "source": "9fLAnpJcNeo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La dama de las camelias (Parte 6)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_1tM4eipHs8",
+        "title": "¡Qué grande es el cine! — La dama de las camelias (Parte 1)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 1)"
+      },
+      {
+        "ytId": "UNvCKo2-IOA",
+        "title": "¡Qué grande es el cine! — La dama de las camelias (Parte 2)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 2)"
+      },
+      {
+        "ytId": "W5J3FnWv4Tg",
+        "title": "¡Qué grande es el cine! — La dama de las camelias (Parte 3)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 3)"
+      },
+      {
+        "ytId": "c8MY_n2ijKo",
+        "title": "¡Qué grande es el cine! — La dama de las camelias (Parte 4)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 4)"
+      },
+      {
+        "ytId": "AnhVGO4UVEc",
+        "title": "¡Qué grande es el cine! — La dama de las camelias (Parte 5)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 5)"
+      },
+      {
+        "ytId": "9fLAnpJcNeo",
+        "title": "¡Qué grande es el cine! — La dama de las camelias (Parte 6)",
+        "description": "Qué grande es el cine: La dama de las camelias (parte 6)"
+      }
+    ]
+  }
+}

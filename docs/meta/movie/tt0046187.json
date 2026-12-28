@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0046187",
+    "type": "movie",
+    "name": "Manos peligrosas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ivDjP5NavnBQDzDsdaI8eWekzo5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wrX24LRWYGZyvPr3W3SSM35QOd7.jpg",
+    "releaseInfo": "1953",
+    "description": "Skip McCoy (Richard Widmark), un ratero de poca monta, atraca a una mujer llamada Candy (Jean Peters) y se apodera de un valioso microfilm que contiene secretos de estado. Pero Candy estaba bajo la vigilancia de agentes del gobierno, por lo que Skip se convertirá en sospechoso. Thelma Ritter fue nominada al Oscar a la mejor actriz secundaria.",
+    "genres": [
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0046187",
+    "trailers": [
+      {
+        "source": "keoyKFajFUU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Manos peligrosas",
+        "description": "Que grande es el cine - Manos peligrosas"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "keoyKFajFUU",
+        "title": "¡Qué grande es el cine! — Manos peligrosas",
+        "description": "Que grande es el cine - Manos peligrosas"
+      }
+    ]
+  }
+}

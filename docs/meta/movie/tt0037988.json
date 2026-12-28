@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0037988",
+    "type": "movie",
+    "name": "El retrato de Dorian Gray",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/f456gG1RPIuVvuHcaAWsp4M7dbx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6LF0NpAu1Ea8ZlWTjwm4lWaBsyp.jpg",
+    "releaseInfo": "1945",
+    "description": "Dorian Gray es un joven aristócrata muy atractivo que vende su alma al Diablo a cambio de la eterna juventud. Gracias a una invocación consigue que sea el retrato que le ha hecho su amigo Basil Hallward el que sufra el proceso natural del envejecimiento.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0037988",
+    "trailers": [
+      {
+        "source": "V-zVtE6l0eE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 1)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 1)"
+      },
+      {
+        "source": "tgiW0hy8gTU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 2)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 2)"
+      },
+      {
+        "source": "WZbUIn0VjJE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 3)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 3)"
+      },
+      {
+        "source": "mkvtr-2eIOE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 4)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 4)"
+      },
+      {
+        "source": "BrPEpPOFWwI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 5)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 5)"
+      },
+      {
+        "source": "_yMg4M1K3bc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 6)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V-zVtE6l0eE",
+        "title": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 1)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 1)"
+      },
+      {
+        "ytId": "tgiW0hy8gTU",
+        "title": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 2)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 2)"
+      },
+      {
+        "ytId": "WZbUIn0VjJE",
+        "title": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 3)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 3)"
+      },
+      {
+        "ytId": "mkvtr-2eIOE",
+        "title": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 4)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 4)"
+      },
+      {
+        "ytId": "BrPEpPOFWwI",
+        "title": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 5)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 5)"
+      },
+      {
+        "ytId": "_yMg4M1K3bc",
+        "title": "¡Qué grande es el cine! — El retrato de Dorian Gray (Parte 6)",
+        "description": "Qué grande es el cine: El retrato de Dorian Gray (parte 6)"
+      }
+    ]
+  }
+}

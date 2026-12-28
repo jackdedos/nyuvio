@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt0084855",
+    "type": "movie",
+    "name": "Veredicto final",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gBKnCcR154R9Nqu0n2B4oDg5uAN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sgsW7aqUXg4jG2GcoLKotSvp807.jpg",
+    "releaseInfo": "1982",
+    "description": "Un abogado que ha tenido una carrera profesional llena de fracasos contempla la posibilidad de rehabilitarse mediante un fácil caso de éxito. Se trata de un juicio promovido por la familia de una mujer que ha sido sometida a una intervención quirúrgica sin aparente peligro en un famoso hospital. El resultado de la operación ha sido que ella está clínicamente muerta.  De cualquier forma, el caso no es tan fácil como en un principio parece, ya que la clínica ha contratado a los abogados de mayor prestigio dentro del ámbito judicial.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0084855",
+    "trailers": [
+      {
+        "source": "Zt75CFFbuWM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Veredicto final",
+        "description": "QGEEC #14 - VEREDICTO FINAL (Sidney Lumet, 1982) (con José Luis GARCI)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Zt75CFFbuWM",
+        "title": "¡Qué grande es el cine! — Veredicto final",
+        "description": "QGEEC #14 - VEREDICTO FINAL (Sidney Lumet, 1982) (con José Luis GARCI)"
+      }
+    ]
+  }
+}

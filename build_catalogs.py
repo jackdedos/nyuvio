@@ -36,6 +36,7 @@ DEFAULT_CONFIG = BASE_DIR / "listas.json"
 DEFAULT_ENV = BASE_DIR / ".env"
 DEFAULT_CACHE = BASE_DIR / ".tmdb_cache.json"
 DEFAULT_DOCS = BASE_DIR / "docs"
+DEFAULT_EXTRAS = BASE_DIR / "extras_trailers.json"
 
 IMDB_RE = re.compile(r"^tt\d{6,}$", re.IGNORECASE)
 LEADING_NUM_RE = re.compile(r"^\d+[\.\)\-]\s*")
@@ -526,6 +527,7 @@ def generate_all(
     docs_dir: Path = DEFAULT_DOCS,
     env_path: Path = DEFAULT_ENV,
     cache_path: Path = DEFAULT_CACHE,
+    extras_path: Path = DEFAULT_EXTRAS,
     use_cache: bool = True,
 ) -> int:
     load_env(env_path)
@@ -538,6 +540,19 @@ def generate_all(
     catalogs_cfg = [
         cat for cat in (config.get("catalogs") or []) if cat.get("enabled", True)
     ]
+
+    extras_trailers: dict[str, list[dict[str, Any]]] = {}
+    if extras_path.exists():
+        try:
+            loaded_extras = json.loads(extras_path.read_text(encoding="utf-8-sig"))
+            if isinstance(loaded_extras, dict):
+                extras_trailers = {
+                    str(k).strip().lower(): v
+                    for k, v in loaded_extras.items()
+                    if isinstance(v, list) and v
+                }
+        except Exception as exc:
+            print(f"Aviso: no se pudo leer '{extras_path}': {exc}", file=sys.stderr)
 
     docs_dir.mkdir(parents=True, exist_ok=True)
     nojekyll = docs_dir / ".nojekyll"
@@ -553,6 +568,8 @@ def generate_all(
         for cat in catalogs_cfg
     ]
 
+    resources = ["catalog", "meta"] if extras_trailers else ["catalog"]
+
     manifest = {
         "id": addon_cfg.get("id", "com.jesus.minuvio.catalogos"),
         "version": addon_cfg.get("version", "1.0.0"),
@@ -561,7 +578,7 @@ def generate_all(
             "description",
             "Catálogos personales de libros de cine y listas de Letterboxd",
         ),
-        "resources": ["catalog"],
+        "resources": resources,
         "types": ["movie"],
         "idPrefixes": ["tt"],
         "catalogs": manifest_catalogs,
@@ -588,6 +605,7 @@ def generate_all(
     out_movie_dir.mkdir(parents=True, exist_ok=True)
 
     had_issues = False
+    base_meta_by_imdb: dict[str, dict[str, Any]] = {}
     for cat in catalogs_cfg:
         cat_id = cat["id"]
         cat_name = cat["name"]
@@ -634,6 +652,9 @@ def generate_all(
                 failed.append(err)
             elif meta is not None:
                 metas.append(meta)
+                mid = str(meta.get("id") or "").lower()
+                if mid and mid not in base_meta_by_imdb:
+                    base_meta_by_imdb[mid] = meta
 
         if client.use_cache:
             client.save_cache()
@@ -649,6 +670,72 @@ def generate_all(
             print("Incidencias:")
             for line in failed:
                 print(line)
+
+    if extras_trailers:
+        out_meta_dir = docs_dir / "meta" / "movie"
+        out_meta_dir.mkdir(parents=True, exist_ok=True)
+        meta_count = 0
+        for imdb_id, items in extras_trailers.items():
+            base = dict(base_meta_by_imdb.get(imdb_id) or {})
+            if not base:
+                try:
+                    details = client.find_by_imdb(imdb_id)
+                except Exception as exc:
+                    print(f"Aviso meta ({imdb_id}): error TMDB ({exc})")
+                    continue
+                if details:
+                    base = build_meta(details)
+                else:
+                    base = {"id": imdb_id, "type": "movie", "name": imdb_id}
+            base["imdb_id"] = imdb_id
+
+            trailers: list[dict[str, Any]] = []
+            trailer_streams: list[dict[str, Any]] = []
+            for entry in items:
+                yt_id = str(entry.get("ytId") or "").strip()
+                url = str(entry.get("url") or "").strip()
+                title = str(entry.get("title") or "").strip() or None
+                desc = str(entry.get("description") or "").strip() or None
+                t_type = str(entry.get("type") or "Tertulia").strip()
+                lang = str(entry.get("lang") or "es").strip()
+                if yt_id:
+                    t_obj: dict[str, Any] = {
+                        "source": yt_id,
+                        "type": t_type,
+                        "lang": lang,
+                    }
+                    s_obj: dict[str, Any] = {"ytId": yt_id}
+                    if title:
+                        t_obj["name"] = title
+                        s_obj["title"] = title
+                    if desc and desc != title:
+                        t_obj["description"] = desc
+                        s_obj["description"] = desc
+                    trailers.append(t_obj)
+                    trailer_streams.append(s_obj)
+                elif url:
+                    t_obj = {"type": t_type, "url": url, "lang": lang}
+                    s_obj = {"url": url}
+                    if title:
+                        t_obj["name"] = title
+                        s_obj["title"] = title
+                    if desc and desc != title:
+                        t_obj["description"] = desc
+                        s_obj["description"] = desc
+                    trailers.append(t_obj)
+                    trailer_streams.append(s_obj)
+
+            if not trailers:
+                continue
+            base["trailers"] = trailers
+            base["trailerStreams"] = trailer_streams
+            meta_file = out_meta_dir / f"{imdb_id}.json"
+            meta_file.write_text(
+                json.dumps({"meta": base}, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            meta_count += 1
+        print(f"Fichas meta con tráilers/tertulias generadas: {meta_count} -> {out_meta_dir}")
 
     if client.use_cache:
         client.save_cache()
@@ -744,6 +831,7 @@ def main() -> int:
     parser.add_argument("--docs", type=Path, default=DEFAULT_DOCS, help="Carpeta de salida (docs/)")
     parser.add_argument("--env", type=Path, default=DEFAULT_ENV, help="Ruta al archivo .env")
     parser.add_argument("--cache", type=Path, default=DEFAULT_CACHE, help="Ruta al archivo de caché")
+    parser.add_argument("--extras", type=Path, default=DEFAULT_EXTRAS, help="Ruta a extras_trailers.json")
     parser.add_argument("--no-cache", action="store_true", help="Ignora la caché local de TMDB")
     parser.add_argument("--self-test", action="store_true", help="Ejecuta pruebas locales del parser")
     args = parser.parse_args()
@@ -756,6 +844,7 @@ def main() -> int:
         docs_dir=args.docs,
         env_path=args.env,
         cache_path=args.cache,
+        extras_path=args.extras,
         use_cache=not args.no_cache,
     )
 

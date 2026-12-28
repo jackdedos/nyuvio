@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "id": "tt0037059",
+    "type": "movie",
+    "name": "Cita en St. Louis",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4sF93iwhPTJ7KiiQMm6L1KxzOQX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fQ93o3wVSIe0dXMLTVTBHoqWwew.jpg",
+    "releaseInfo": "1944",
+    "description": "Año 1903. El matrimonio Smith, afincado en San Luis, tiene cuatro preciosas hijas. Una de ellas, Esther, de diecisiete años, se enamora de un vecino que acaba de instalarse en la ciudad. Sin embargo; la familia, y especialmente Esther, tienen un enorme disgusto cuando su padre les anuncia que deben trasladarse a vivir a Nueva York por motivos de trabajo.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance",
+      "Familia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0037059",
+    "trailers": [
+      {
+        "source": "32E03e4gP6w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cita en St. Louis (Parte 1)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 1)"
+      },
+      {
+        "source": "PbIug1BibQk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cita en St. Louis (Parte 2)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 2)"
+      },
+      {
+        "source": "cyKNL6cCSHk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cita en St. Louis (Parte 3)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 3)"
+      },
+      {
+        "source": "u7OGedBT2Kw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cita en St. Louis (Parte 4)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 4)"
+      },
+      {
+        "source": "b6AGqHoLk3w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cita en St. Louis (Parte 5)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 5)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "32E03e4gP6w",
+        "title": "¡Qué grande es el cine! — Cita en St. Louis (Parte 1)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 1)"
+      },
+      {
+        "ytId": "PbIug1BibQk",
+        "title": "¡Qué grande es el cine! — Cita en St. Louis (Parte 2)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 2)"
+      },
+      {
+        "ytId": "cyKNL6cCSHk",
+        "title": "¡Qué grande es el cine! — Cita en St. Louis (Parte 3)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 3)"
+      },
+      {
+        "ytId": "u7OGedBT2Kw",
+        "title": "¡Qué grande es el cine! — Cita en St. Louis (Parte 4)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 4)"
+      },
+      {
+        "ytId": "b6AGqHoLk3w",
+        "title": "¡Qué grande es el cine! — Cita en St. Louis (Parte 5)",
+        "description": "Qué grande es el cine: Cita en San Luis (parte 5)"
+      }
+    ]
+  }
+}

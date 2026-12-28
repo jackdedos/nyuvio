@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0058262",
+    "type": "movie",
+    "name": "Código del hampa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kgnh36DChMk6Hp33NviJ9BS4NHS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ijVTqtGWNnhl4LQ3CtViFtQUaF0.jpg",
+    "releaseInfo": "1964",
+    "description": "Dos asesinos reciben el encargo de acabar con la vida de un antiguo piloto de carreras. Ejecutado el trabajo, uno de ellos, intrigado, decide averiguar por qué la víctima ni siquiera intentó defenderse o huir. La investigación lo lleva hasta uno de los jefes del crimen organizado. Ésta es la segunda adaptación del relato corto \"The Killers\" de Ernest Hemingway. La primera (\"Forajidos\", 1946), indiscutible obra maestra del cine negro, fue dirigida por Robert Siodmak y protagonizada por Burt Lancaster (\"el Sueco\").",
+    "genres": [
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0058262",
+    "trailers": [
+      {
+        "source": "tRmOXTD5VHk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Código del hampa",
+        "description": "¡QUÉ GRANDE ES EL CINE! #8 - CÓDIGO DEL HAMPA (Don Siegel, 1964) (con José Luis GARCI)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tRmOXTD5VHk",
+        "title": "¡Qué grande es el cine! — Código del hampa",
+        "description": "¡QUÉ GRANDE ES EL CINE! #8 - CÓDIGO DEL HAMPA (Don Siegel, 1964) (con José Luis GARCI)"
+      }
+    ]
+  }
+}

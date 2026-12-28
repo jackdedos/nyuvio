@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "id": "tt0028772",
+    "type": "movie",
+    "name": "Un día en las carreras",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5BEA21ECWcWnDN5ybch5yq7nL79.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oZDRp2YU6op4nsixT69fz8MfH1J.jpg",
+    "releaseInfo": "1937",
+    "description": "El doctor Hugo Hackenbush (Groucho), Tony (Chico), y Stuffy (Harpo) intentan salvar el hospital de Judy con el dinero de una paciente millonaria. Para hacerlo, el Dr. Hackenbush se hace pasar por médico, aún cuando es sólo veterinario, y no permite que den el alta a la millonaria. Paralelamente deciden también intentar ganar una carrera con el caballo de Judy",
+    "genres": [
+      "Comedia",
+      "Música"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0028772",
+    "trailers": [
+      {
+        "source": "Ay7NlfrPB8M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un día en las carreras (Parte 1)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 1)"
+      },
+      {
+        "source": "sMRXrab77Vw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un día en las carreras (Parte 2)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 2)"
+      },
+      {
+        "source": "PbNOHp8FYuo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un día en las carreras (Parte 3)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 3)"
+      },
+      {
+        "source": "kv04fBj-sWA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un día en las carreras (Parte 4)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 4)"
+      },
+      {
+        "source": "KcaUSdC83X4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un día en las carreras (Parte 5)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 5)"
+      },
+      {
+        "source": "Zgje6A_oNAQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un día en las carreras (Parte 6)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ay7NlfrPB8M",
+        "title": "¡Qué grande es el cine! — Un día en las carreras (Parte 1)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 1)"
+      },
+      {
+        "ytId": "sMRXrab77Vw",
+        "title": "¡Qué grande es el cine! — Un día en las carreras (Parte 2)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 2)"
+      },
+      {
+        "ytId": "PbNOHp8FYuo",
+        "title": "¡Qué grande es el cine! — Un día en las carreras (Parte 3)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 3)"
+      },
+      {
+        "ytId": "kv04fBj-sWA",
+        "title": "¡Qué grande es el cine! — Un día en las carreras (Parte 4)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 4)"
+      },
+      {
+        "ytId": "KcaUSdC83X4",
+        "title": "¡Qué grande es el cine! — Un día en las carreras (Parte 5)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 5)"
+      },
+      {
+        "ytId": "Zgje6A_oNAQ",
+        "title": "¡Qué grande es el cine! — Un día en las carreras (Parte 6)",
+        "description": "Qué grande es el cine: Un día en las carreras (parte 6)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0052050",
+    "type": "movie",
+    "name": "Chicago años 30",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nSqdgA8heEkzWFTQLaFb0ClIUEl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gFDiIk5JSQq4N46bYduZSEmgCbs.jpg",
+    "releaseInfo": "1958",
+    "description": "El abogado Thomas Farrell presta sus servicios a Rico Angelo, el gángster más poderoso de Chicago. Un día, se enamora de Vicki Gaye, una bailarina que acude a todas las fiestas de la mafia. Aunque Farrell intenta dejar de trabajar para Rico Angelo, éste se lo impide amenazando a Vicki.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0052050",
+    "trailers": [
+      {
+        "source": "BA6Vfl0zsDc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Chicago años 30",
+        "description": "¡QUÉ GRANDE ES EL CINE! #4 - CHICAGO, AÑOS 30 (Nicholas Ray, 1958) (con José Luis GARCI)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BA6Vfl0zsDc",
+        "title": "¡Qué grande es el cine! — Chicago años 30",
+        "description": "¡QUÉ GRANDE ES EL CINE! #4 - CHICAGO, AÑOS 30 (Nicholas Ray, 1958) (con José Luis GARCI)"
+      }
+    ]
+  }
+}

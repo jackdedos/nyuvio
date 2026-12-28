@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0040536",
+    "type": "movie",
+    "name": "Carta de una desconocida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pW0Qv5ku8UoCCoNqESirzUuziA0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7amSQSipxgiQnEejWX6iQonFrZI.jpg",
+    "releaseInfo": "1948",
+    "description": "Un célebre pianista en el ocaso de su carrera, recibe un día una carta de una joven desconocida, Lisa Berndle, que le revela el amor que ha sentido por él en secreto desde la infancia. En ella le recuerda los pocos encuentros que han tenido y le comunica que, de ellos, nació un hijo, que murió de tifus siendo muy niño. También le cuenta que se casó con un diplomático, sin esconderle que su corazón estaba en otro lugar y que esta carta la está escribiendo en su lecho de muerte. En ese momento el pianista comprende por qué, el día anterior, le ha retado a duelo un diplomático vienés.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0040536",
+    "trailers": [
+      {
+        "source": "boX1WrJ3y8A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Carta de una desconocida",
+        "description": "¡QUÉ GRANDE ES EL CINE! #3 - Carta a una desconocida (Max Ophüls, 1948) (con Jose Luis GARCI)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "boX1WrJ3y8A",
+        "title": "¡Qué grande es el cine! — Carta de una desconocida",
+        "description": "¡QUÉ GRANDE ES EL CINE! #3 - Carta a una desconocida (Max Ophüls, 1948) (con Jose Luis GARCI)"
+      }
+    ]
+  }
+}

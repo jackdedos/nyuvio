@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0038787",
+    "type": "movie",
+    "name": "Encadenados",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gHI8XPXkMspTIly1TcHAEHQo63A.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6jRd6vT3NhwIeyqaiWCYzi64lSP.jpg",
+    "releaseInfo": "1946",
+    "description": "Tras la Segunda Guerra Mundial (1939-1945), el padre de Alicia Huberman, un espía nazi, es condenado por traición contra los Estados Unidos. Después del juicio, Alicia da una fiesta en la que aparece un apuesto desconocido llamado Devlin. Se trata de un agente de los servicios de Inteligencia que reclama su colaboración para atrapar a Alexander Sebastian, el cerebro de los nazis en Brasil. Al principio se muestra reacia, pero finalmente accede, sobre todo, porque se ha enamorado del atractivo agente americano. Una vez en Brasil, Alicia se gana la simpatía de Sebastian y se va a vivir a su casa. Pero su implicación en el asunto acaba poniendo en peligro su vida.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Suspense"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0038787",
+    "trailers": [
+      {
+        "source": "PO7hOZO9x9w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Encadenados",
+        "description": "QGEEC #13 - ENCADENADOS (Alfred Hitchcock, 1946) (con José Luis GARCI)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PO7hOZO9x9w",
+        "title": "¡Qué grande es el cine! — Encadenados",
+        "description": "QGEEC #13 - ENCADENADOS (Alfred Hitchcock, 1946) (con José Luis GARCI)"
+      }
+    ]
+  }
+}

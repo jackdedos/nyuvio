@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0045152",
+    "type": "movie",
+    "name": "Cantando bajo la lluvia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5r8jD5R6EzpQ5VLodbzTNhvKcGw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6qOyw4yfzbzTp5YsCX26C28Do0S.jpg",
+    "releaseInfo": "1952",
+    "description": "Antes de conocer a la aspirante a actriz Cathy Seldon, el ídolo del cine mudo Don Lockwood pensaba que lo tenía todo; fama, fortuna y éxito. Pero, tras conocerla, se da cuenta de que ella es lo que realmente faltaba en su vida. Con el nacimiento del cine sonoro, Don quiere filmar los musicales con Kathy, pero entre ambos se interpone la reina del cine mudo Lina Lamont.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0045152",
+    "trailers": [
+      {
+        "source": "i9RFOV500j0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cantando bajo la lluvia",
+        "description": "¡QUÉ GRANDE ES EL CINE! #2 - Cantando bajo la lluvia (G. Kelly y S. Donen, 1952) (con J. L. GARCI)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "i9RFOV500j0",
+        "title": "¡Qué grande es el cine! — Cantando bajo la lluvia",
+        "description": "¡QUÉ GRANDE ES EL CINE! #2 - Cantando bajo la lluvia (G. Kelly y S. Donen, 1952) (con J. L. GARCI)"
+      }
+    ]
+  }
+}

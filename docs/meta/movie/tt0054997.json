@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0054997",
+    "type": "movie",
+    "name": "El buscavidas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6jicxcrfFZpXIBgQidj3uouwsiP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tGOfacXHjOSjsFCOcGN7IwdeipF.jpg",
+    "releaseInfo": "1961",
+    "description": "Eddie Felson es un joven arrogante y amoral que frecuenta con éxito las salas de billar. Decidido a ser proclamado el mejor, busca al Gordo de Minnesota, un legendario campeón de billar. Cuando, por fin, consigue enfrentarse con él, su falta de seguridad le hace fracasar. El amor de una solitaria mujer podría ayudarlo a abandonar esa clase de vida, pero Eddie no descansará hasta vencer al campeón sin importarle el precio que tenga que pagar por ello.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0054997",
+    "trailers": [
+      {
+        "source": "MqxHn9f2kps",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El buscavidas",
+        "description": "¡QUÉ GRANDE ES EL CINE! #1 - El buscavidas (Robert Rossen, 1961) (con Jose Luis GARCI)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MqxHn9f2kps",
+        "title": "¡Qué grande es el cine! — El buscavidas",
+        "description": "¡QUÉ GRANDE ES EL CINE! #1 - El buscavidas (Robert Rossen, 1961) (con Jose Luis GARCI)"
+      }
+    ]
+  }
+}

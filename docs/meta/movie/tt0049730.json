@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "tt0049730",
+    "type": "movie",
+    "name": "Centauros del desierto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dmnGvL8GRP0hEG7Uph0FxXS9aiK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gQpNejv8i1MUasARDIHAJ7wdBMu.jpg",
+    "releaseInfo": "1956",
+    "description": "Año 45\n\nTexas. En 1868, tres años después de la guerra de Secesión, Ethan Edwards, un hombre solitario, vuelve derrotado a su hogar. La persecución de los comanches que han raptado a una de sus sobrinas se convertirá en un modo de vida para él y para Martin, un muchacho mestizo adoptado por su familia.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0049730",
+    "trailers": [
+      {
+        "source": "4pgLCHojsRs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Centauros del desierto (Parte 1)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 1)"
+      },
+      {
+        "source": "uHprNsnjxhg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Centauros del desierto (Parte 2)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 2)"
+      },
+      {
+        "source": "DsffURMn5aE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Centauros del desierto (Parte 3)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 3)"
+      },
+      {
+        "source": "BPzOO3AAv58",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Centauros del desierto (Parte 4)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 4)"
+      },
+      {
+        "source": "f9LtYajA_Nk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Centauros del desierto (Parte 5)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 5)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4pgLCHojsRs",
+        "title": "¡Qué grande es el cine! — Centauros del desierto (Parte 1)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 1)"
+      },
+      {
+        "ytId": "uHprNsnjxhg",
+        "title": "¡Qué grande es el cine! — Centauros del desierto (Parte 2)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 2)"
+      },
+      {
+        "ytId": "DsffURMn5aE",
+        "title": "¡Qué grande es el cine! — Centauros del desierto (Parte 3)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 3)"
+      },
+      {
+        "ytId": "BPzOO3AAv58",
+        "title": "¡Qué grande es el cine! — Centauros del desierto (Parte 4)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 4)"
+      },
+      {
+        "ytId": "f9LtYajA_Nk",
+        "title": "¡Qué grande es el cine! — Centauros del desierto (Parte 5)",
+        "description": "Qué grande es el cine: Centauros del desierto (parte 5)"
+      }
+    ]
+  }
+}

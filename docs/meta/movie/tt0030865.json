@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "id": "tt0030865",
+    "type": "movie",
+    "name": "Tres camaradas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2zPFDN8Iv0bBtzh2E8cj9VIk17v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4SDCCaaiIZ0zUoKvjWwatjWuBbQ.jpg",
+    "releaseInfo": "1938",
+    "description": "Terminada la Primera Guerra Mundial (1914-1918), tres soldados alemanes regresan a casa y se encuentran con un país destruido y sumido en el caos. A pesar de su precaria situación economica, deciden unir sus escasos recursos para construir su propio coche. La relación entre ellos se complica cuando conocen a una hermosa mujer.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0030865",
+    "trailers": [
+      {
+        "source": "jzfMfdo4Da4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres camaradas (Parte 1)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 1)"
+      },
+      {
+        "source": "80Th-J_XSQk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres camaradas (Parte 2)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 2)"
+      },
+      {
+        "source": "4JP2Gry7oUM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres camaradas (Parte 3)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 3)"
+      },
+      {
+        "source": "e4DkzmKvZsQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres camaradas (Parte 4)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 4)"
+      },
+      {
+        "source": "61wS5xiCyXI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres camaradas (Parte 5)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 5)"
+      },
+      {
+        "source": "nFlarwtVvtI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres camaradas (Parte 6)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jzfMfdo4Da4",
+        "title": "¡Qué grande es el cine! — Tres camaradas (Parte 1)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 1)"
+      },
+      {
+        "ytId": "80Th-J_XSQk",
+        "title": "¡Qué grande es el cine! — Tres camaradas (Parte 2)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 2)"
+      },
+      {
+        "ytId": "4JP2Gry7oUM",
+        "title": "¡Qué grande es el cine! — Tres camaradas (Parte 3)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 3)"
+      },
+      {
+        "ytId": "e4DkzmKvZsQ",
+        "title": "¡Qué grande es el cine! — Tres camaradas (Parte 4)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 4)"
+      },
+      {
+        "ytId": "61wS5xiCyXI",
+        "title": "¡Qué grande es el cine! — Tres camaradas (Parte 5)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 5)"
+      },
+      {
+        "ytId": "nFlarwtVvtI",
+        "title": "¡Qué grande es el cine! — Tres camaradas (Parte 6)",
+        "description": "Qué grande es el cine: Tres camaradas (parte 6)"
+      }
+    ]
+  }
+}

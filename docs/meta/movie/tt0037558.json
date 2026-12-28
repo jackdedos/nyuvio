@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0037558",
+    "type": "movie",
+    "name": "Breve encuentro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r8zzZF64lmxyIlH2fUgUC50u9Rp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vKvoOlhhaZCsiGQDvaZQqyGq1oA.jpg",
+    "releaseInfo": "1945",
+    "description": "La casualidad hace que un hombre y una mujer ambos de edad madura y casados coincidan en una estación de tren. Su inicial amistad pronto se convertirá en un amor tan intenso como prohibido.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0037558",
+    "trailers": [
+      {
+        "source": "2b2bHd8Vp6s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Breve encuentro",
+        "description": "Que grande es el cine - Breve Encuentro"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2b2bHd8Vp6s",
+        "title": "¡Qué grande es el cine! — Breve encuentro",
+        "description": "Que grande es el cine - Breve Encuentro"
+      }
+    ]
+  }
+}

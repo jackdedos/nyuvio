@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0041866",
+    "type": "movie",
+    "name": "La legión invencible",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/80LPkJbT7BeZ61PRWi4yw6Jw8aD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/45tJCXfr3S08qb5fVP86duFUUzx.jpg",
+    "releaseInfo": "1949",
+    "description": "Las tribus indias planean unirse para una guerra total contra los blancos. Brittles, un veterano capitán de caballería, recibe la orden de evitar las concentraciones de indios, al tiempo que debe escoltar a la esposa y a la sobrina de su comandante. Además, ha de impedir que un traficante venda una partida de armas a los indios. Esta triple misión será la última del capitán antes de su jubilación.",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0041866",
+    "trailers": [
+      {
+        "source": "sLHHbYdE0Yg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La legión invencible",
+        "description": "¡QUÉ GRANDE ES EL CINE! #6 - LA LEGIÓN INVENCIBLE (John Ford, 1949) (con José Luis GARCI)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sLHHbYdE0Yg",
+        "title": "¡Qué grande es el cine! — La legión invencible",
+        "description": "¡QUÉ GRANDE ES EL CINE! #6 - LA LEGIÓN INVENCIBLE (John Ford, 1949) (con José Luis GARCI)"
+      }
+    ]
+  }
+}

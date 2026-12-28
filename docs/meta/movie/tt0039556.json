@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0039556",
+    "type": "movie",
+    "name": "El mundo de George Apley",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rzhptYe5YDf6l6vMlOATH28D9a0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lzN0pA7sfiXLpIkVbXi2kWnMnx5.jpg",
+    "releaseInfo": "1947",
+    "description": "Basada en una obra -de mismo título- ganadora del Premio Pulitzer, narra la historia de un aristócrata de Boston enamorado de su ciudad hasta extremos insospechados. Él tiene perfectamente claro que sus hijos deben permanecer en Boston y relacionarse sólo con bostonianos, pero para su desgracia su hijo -estudiante en Harvard- se enamora de una chica de Worcester, mientras su hija se queda prendada de un estudiante de Yale...",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0039556",
+    "trailers": [
+      {
+        "source": "5JQWHRFghFQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo de George Apley (Parte 1)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 1)"
+      },
+      {
+        "source": "d_9aOehr90A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo de George Apley (Parte 2)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 2)"
+      },
+      {
+        "source": "QaVkbU77ocE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo de George Apley (Parte 3)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 3)"
+      },
+      {
+        "source": "HRYnZVEQtUY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo de George Apley (Parte 4)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 4)"
+      },
+      {
+        "source": "iUc6RmzdnC4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo de George Apley (Parte 5)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 5)"
+      },
+      {
+        "source": "eXprh8IerZo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo de George Apley (Parte 6)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5JQWHRFghFQ",
+        "title": "¡Qué grande es el cine! — El mundo de George Apley (Parte 1)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 1)"
+      },
+      {
+        "ytId": "d_9aOehr90A",
+        "title": "¡Qué grande es el cine! — El mundo de George Apley (Parte 2)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 2)"
+      },
+      {
+        "ytId": "QaVkbU77ocE",
+        "title": "¡Qué grande es el cine! — El mundo de George Apley (Parte 3)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 3)"
+      },
+      {
+        "ytId": "HRYnZVEQtUY",
+        "title": "¡Qué grande es el cine! — El mundo de George Apley (Parte 4)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 4)"
+      },
+      {
+        "ytId": "iUc6RmzdnC4",
+        "title": "¡Qué grande es el cine! — El mundo de George Apley (Parte 5)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 5)"
+      },
+      {
+        "ytId": "eXprh8IerZo",
+        "title": "¡Qué grande es el cine! — El mundo de George Apley (Parte 6)",
+        "description": "Qué grande es el cine: El mundo de George Apley (parte 6)"
+      }
+    ]
+  }
+}

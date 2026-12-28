@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "id": "tt0032599",
+    "type": "movie",
+    "name": "Luna nueva",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d13ByB7PTdWAkWscSO6HA6N6vkE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ybbLMVLp4hFzPpZIPtKp15pkTsB.jpg",
+    "releaseInfo": "1940",
+    "description": "Año 94\n\nHildy Johnson, la mejor reportera del periódico Morning Post, anuncia que va a dejar el periodismo para casarse y dedicarse a su familia y a las labores del hogar. Pero Walter Burns, el editor del periódico y ex-marido de Hildy, no puede aceptarlo, por lo que se sirve de toda clase de tretas para retenerla en el periódico y, de paso, intentar reconquistarla.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0032599",
+    "trailers": [
+      {
+        "source": "mMpiUxDKPik",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Luna nueva (Parte 1)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 1)"
+      },
+      {
+        "source": "_-Y1K8ogwQw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Luna nueva (Parte 2)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 2)"
+      },
+      {
+        "source": "gmErB94j-7g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Luna nueva (Parte 3)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 3)"
+      },
+      {
+        "source": "146_yx1ZBa0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Luna nueva (Parte 4)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 4)"
+      },
+      {
+        "source": "ehYNVhM4dv8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Luna nueva (Parte 5)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 5)"
+      },
+      {
+        "source": "OxUcQapC0wo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Luna nueva (Parte 6)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 6)"
+      },
+      {
+        "source": "2dgAak49L8A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Luna nueva (Parte 7)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 7)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mMpiUxDKPik",
+        "title": "¡Qué grande es el cine! — Luna nueva (Parte 1)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 1)"
+      },
+      {
+        "ytId": "_-Y1K8ogwQw",
+        "title": "¡Qué grande es el cine! — Luna nueva (Parte 2)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 2)"
+      },
+      {
+        "ytId": "gmErB94j-7g",
+        "title": "¡Qué grande es el cine! — Luna nueva (Parte 3)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 3)"
+      },
+      {
+        "ytId": "146_yx1ZBa0",
+        "title": "¡Qué grande es el cine! — Luna nueva (Parte 4)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 4)"
+      },
+      {
+        "ytId": "ehYNVhM4dv8",
+        "title": "¡Qué grande es el cine! — Luna nueva (Parte 5)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 5)"
+      },
+      {
+        "ytId": "OxUcQapC0wo",
+        "title": "¡Qué grande es el cine! — Luna nueva (Parte 6)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 6)"
+      },
+      {
+        "ytId": "2dgAak49L8A",
+        "title": "¡Qué grande es el cine! — Luna nueva (Parte 7)",
+        "description": "Qué grande es el cine: \"Primera plana\" y \"Luna nueva\" (parte 7)"
+      }
+    ]
+  }
+}

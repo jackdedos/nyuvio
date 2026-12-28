@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "id": "tt0040705",
+    "type": "movie",
+    "name": "Jennie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fHLlREK87BlFS2E2vkPR8ehIsYr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/reoP1aJZbtxXNpBDwMFESng80lY.jpg",
+    "releaseInfo": "1948",
+    "description": "Un pintor arruinado y abatido por haber perdido la inspiración conoce, un frío día de invierno, a una chiquilla en Central Park vestida de un modo anticuado. A partir de ese momento se suceden otros encuentros, con la particularidad de que en breves intervalos de tiempo la chica se va convirtiendo en una bellísima joven, de la cual el pintor se enamora. Pero Jennie esconde un secreto.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Fantasía",
+      "Misterio"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0040705",
+    "trailers": [
+      {
+        "source": "LcjUbDSXdKo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Jennie",
+        "description": "Que grande es el cine - Jennie (William Dieterle, 1948)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LcjUbDSXdKo",
+        "title": "¡Qué grande es el cine! — Jennie",
+        "description": "Que grande es el cine - Jennie (William Dieterle, 1948)"
+      }
+    ]
+  }
+}
