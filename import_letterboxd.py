@@ -89,6 +89,7 @@ def main() -> int:
     parser.add_argument("url", help="URL de la lista de Letterboxd (o enlace corto boxd.it/...)")
     parser.add_argument("output", type=Path, help="Archivo .txt de salida")
     parser.add_argument("--header", default="", help="Comentario opcional para la primera línea")
+    parser.add_argument("--sort-year", action="store_true", help="Ordena cronológicamente por año ascendente")
     parser.add_argument("--reverse", action="store_true", help="Invierte el orden de las películas")
     args = parser.parse_args()
 
@@ -97,6 +98,8 @@ def main() -> int:
     if not movies:
         print(f"Error: no se encontraron películas en '{base_url}'.", file=sys.stderr)
         return 1
+    if args.sort_year:
+        movies.sort(key=lambda item: int(item[1]) if item[1].isdigit() else 9999)
     if args.reverse:
         movies.reverse()
 

@@ -1,7 +1,7 @@
 {
   "addon": {
     "id": "com.jackdedos.nyuvio",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "name": "Ñuvio",
     "description": "Catálogos personales de cine en español (Alejandro G. Calvo, José Luis Garci, Letterboxd y más)"
   },
@@ -32,6 +32,13 @@
       "name": "Top 50 cine español (SensaCine)",
       "folder": "alejandro-g-calvo",
       "file": "listas/alejandro-g-calvo/top-50-cine-espanol-sensacine.txt",
+      "enabled": true
+    },
+    {
+      "id": "calvo-cine-a-quemarropa-western",
+      "name": "Cine a quemarropa Western",
+      "folder": "alejandro-g-calvo",
+      "file": "listas/alejandro-g-calvo/cine-a-quemarropa-western.txt",
       "enabled": true
     }
   ]

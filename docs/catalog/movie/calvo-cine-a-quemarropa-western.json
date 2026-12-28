@@ -1,0 +1,984 @@
+{
+  "metas": [
+    {
+      "id": "tt0000439",
+      "type": "movie",
+      "name": "Asalto y robo de un tren",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wRw5Ur4FJYJHqie3EI6PWKORF99.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/99uGRUGS2qxNvPARiM8dkuTrUnW.jpg",
+      "releaseInfo": "1903",
+      "description": "Un grupo de forajidos prepara un asalto a un tren en el Oeste.",
+      "genres": [
+        "Western",
+        "Crimen",
+        "Acción",
+        "Aventura"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0250244",
+      "type": "movie",
+      "name": "The Bank Robbery",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/w2c6t0E3IgWLHIMIgrwDqw8j9WR.jpg",
+      "releaseInfo": "1908",
+      "genres": [
+        "Western",
+        "Crimen"
+      ],
+      "imdbRating": "5.0"
+    },
+    {
+      "id": "tt0008634",
+      "type": "movie",
+      "name": "A prueba de balas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fg28OD86Kk7pFPgutl1SPRmezC7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gxHJqdRX1LX8ZPZDeub4WZ0MglX.jpg",
+      "releaseInfo": "1917",
+      "description": "Un grupo de vaqueros pretende expulsar a todos los granjeros de la zona, para lo cual no dudarán en emplear los métodos más expeditivos...",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt0017463",
+      "type": "movie",
+      "name": "Tres hombres malos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/4x1vv1O0QMgE2sSbtSbrV68Zscr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kmjkRLZ0buMUFQF9ztxJRylij2F.jpg",
+      "releaseInfo": "1926",
+      "description": "Tres forajidos ayudarán a una joven cuya madre acaba de ser asesinada. Una banda de malhechores y un sheriff corrupto completan el bando de los auténticos y verdaderos hombres malos.",
+      "genres": [
+        "Romance",
+        "Western"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0031971",
+      "type": "movie",
+      "name": "La diligencia",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wHXgVEfvkExGzm5qNFcYKTTSY0W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7SYNEG50fKODsTP6h9phYM3BueV.jpg",
+      "releaseInfo": "1939",
+      "description": "Personajes muy variopintos emprenden un largo, duro y peligroso viaje en diligencia. Entre ellos, un fuera de la ley en busca de venganza, una prostituta a la que han echado del pueblo, un jugador, un médico, la mujer embarazada de un militar y un sheriff. Las relaciones entre ellos serán difíciles y tensas. Además, durante el viaje, tendrán que afrontar el ataque de una partida de indios apaches.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0031235",
+      "type": "movie",
+      "name": "Dodge, ciudad sin ley",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/cHHJ83B8ij4oG78IrPB4fKCopSC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mM1bFriGdYrRp84GZFvTgRjJ2CQ.jpg",
+      "releaseInfo": "1939",
+      "description": "Kansas, 1866. Wade Hatton intenta imponer el orden y la justicia en Dodge City, una próspera ciudad a la que llega el ferrocarril, pero que está dominada por un cacique y su banda de pistoleros. En su empeño le ayuda Abby Irving, la sobrina del médico local.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0033253",
+      "type": "movie",
+      "name": "El forastero",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mqSfNEbYfoMMxNYK36bb8p480Y1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cp1QQPnRsPxzUbdAWURD1U0b0mv.jpg",
+      "releaseInfo": "1940",
+      "description": "Texas, 1880, años agitados tras la Guerra Civil estadounidense. El famoso juez Roy Bean (Walter Brennan), caprichoso y de singular moralidad, cabecilla de los ganaderos, y autodenominado \"la única ley al oeste de Pecos\", acusa falsamente a un forastero llamado Cole Harden (Gary Cooper) de robar un caballo. Condenado a la horca tras el juicio, Cole Harden ideará un plan para librarse de la muerte: el juez siente una tremenda admiración por una famosa actriz a la que el sentenciado a muerte dice conocer.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0033717",
+      "type": "movie",
+      "name": "El último refugio",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8oL0cvnHtrz11XBsDgG4igycBp8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6AcvQvapwSI0fw2j9fVUxMOkwNB.jpg",
+      "releaseInfo": "1941",
+      "description": "Roy Earle sale de prisión antes de cumplir condena gracias a su buena conducta y a la fianza depositada por Big Mac, jefe de la banda a la que perteneció. Poco después, un miembro de la banda le comunica que Big Mac, que prepara un nuevo golpe, le espera en California. Roy, pese a su intención de cambiar de vida, decide acudir a la cita. En su viaje a través del país, entabla amistad con una humilde familia de granjeros, cuya nieta, Vilma, conquista su corazón.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Acción",
+        "Suspense"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0034277",
+      "type": "movie",
+      "name": "Murieron con las botas puestas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/UXrWYewjH3KNEU7IAKyynEYTYf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p9P4mxmrTTsjyooxkgISVGOjZSw.jpg",
+      "releaseInfo": "1941",
+      "description": "George Custer (Errol Flynn) llega a la Academia de West Point lleno de arrogancia y vanidad. Su carácter indisciplinado le ocasionará numerosos problemas con sus superiores. A pesar de todo, y debido a la acuciante necesidad de oficiales para la Guerra de Secesión (1861-1865), es enviado al frente. Terminada la guerra, se casa con Beth (Olivia de Havilland), pero pronto le asignan un nuevo destino: la guerra contra los indios. Al frente del Séptimo de Caballería, el Teniente Coronel Custer se enfrentará a los indios de Caballo Loco. La campaña termina con la famosa batalla de Little Big Horn (Montana, 1876).",
+      "genres": [
+        "Western",
+        "Bélica",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0036244",
+      "type": "movie",
+      "name": "Incidente en Ox-Bow",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wEBu9jZCXSSdZjt01EVGisdnD87.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dmmiwTfk4AraKkK8DwmrXYas5rS.jpg",
+      "releaseInfo": "1943",
+      "description": "El asesinato de un ranchero rompe la aparente tranquilidad de un pueblo del oeste americano. Ausente el sheriff, los hombres del pueblo deciden formar una partida para encontrar a los culpables.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0038499",
+      "type": "movie",
+      "name": "Duelo al sol",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/nBVoOG3GMGmDXrqhSE1Ct9Z4VK5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hjrE7mFn4ppTfxZjFsYZQ4oin9h.jpg",
+      "releaseInfo": "1946",
+      "description": "Pearl Chavez es una hermosa mestiza que se convierte en ahijada del primer amor de su fallecido padre, y se ve disputada por sus dos hijos.",
+      "genres": [
+        "Western",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt0040978",
+      "type": "movie",
+      "name": "Cielo amarillo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2Ok9B6KU6Kgzx5ncnyDBbHel3GO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hJwZnEQ22fwuQNAW8GGXYIFbFcc.jpg",
+      "releaseInfo": "1948",
+      "description": "Una banda de ladrones de bancos se refugia en una ciudad fantasma donde se producen enfrentamientos motivados por la codicia.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0040724",
+      "type": "movie",
+      "name": "Río Rojo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/h3MNyRAce1QRdOuGT867xfkX7Zk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1YKPTMTH50PotwCRD8B1lQfpXe3.jpg",
+      "releaseInfo": "1948",
+      "description": "Terminada la Guerra de Secesión (1861-1865) y después de haber sobrevivido a una matanza de los indios, el ganadero Tom Dunson (John Wayne) y su hijo adoptivo Matthew Garth (Montgomery Clift) proyectan trasladar diez mil cabezas de ganado desde Texas hasta Missouri. Nadie hasta entonces había intentado una operación de tal envergadura.",
+      "genres": [
+        "Western",
+        "Drama",
+        "Aventura"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0040369",
+      "type": "movie",
+      "name": "Fort Apache",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/cYzS9G8zrrm5NjONCuuxbTzDYsk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lJyDK0shCLOVa7OZQrcYkM9MKmq.jpg",
+      "releaseInfo": "1948",
+      "description": "Owen Thursday, general durante la Guerra civil (1861-1865) y recientemente degradado, llega a Fort Apache como teniente coronel acompañado de su bella hija Philadelphia para hacerse cargo del mando. Fort Apache, situado en medio del desierto, es un puesto militar fronterizo y sus soldados estan curtidos en las luchas contra los apaches mescaleros.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0041866",
+      "type": "movie",
+      "name": "La legión invencible",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/80LPkJbT7BeZ61PRWi4yw6Jw8aD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/45tJCXfr3S08qb5fVP86duFUUzx.jpg",
+      "releaseInfo": "1949",
+      "description": "Las tribus indias planean unirse para una guerra total contra los blancos. Brittles, un veterano capitán de caballería, recibe la orden de evitar las concentraciones de indios, al tiempo que debe escoltar a la esposa y a la sobrina de su comandante. Además, ha de impedir que un traficante venda una partida de armas a los indios. Esta triple misión será la última del capitán antes de su jubilación.",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0041253",
+      "type": "movie",
+      "name": "Juntos hasta la muerte",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ersYZTNNYZOdpukpFjilJNhwuwi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/geizp94zUS43Q0h7kO0ZlUQI3Mn.jpg",
+      "releaseInfo": "1949",
+      "description": "Al forajido Wes McQueen le ayudan a escapar de prisión para que colabore con su banda en un último asalto al tren. Pero no le agradan sus nuevos compañeros, excepto Colorado Carson, una bella mujer ex-bailarina de music-hall.",
+      "genres": [
+        "Western",
+        "Crimen",
+        "Romance"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0042531",
+      "type": "movie",
+      "name": "El pistolero",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3pihVAKcS4SNoOYZ53ZDmCGFw5r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8alkXDam8EUF6gvVyfowvZJ795T.jpg",
+      "releaseInfo": "1950",
+      "description": "Jimmie Ringo, un legendario pistolero, se siente tan viejo y cansado que está decidido a retirarse y llevar una vida más tranquila como granjero. Sin embargo, sus propósitos tropiezan con la incomprensión y la intolerancia de la sociedad. Aunque ya no será perseguido por la ley, la región está llena de jóvenes pistoleros que desean demostrar que son más rápidos que él para ocupar su lugar y heredar su fama.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0043137",
+      "type": "movie",
+      "name": "Winchester 73",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rOUQOJ0VR4MJwArDP3BJ8BMe757.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f9dWvVRwJEcsK7PxCONRAl1DcZe.jpg",
+      "releaseInfo": "1950",
+      "description": "Dos jinetes llegan a Dodge City persiguiendo a un hombre. Es el Día de la Independencia, y la gente se arremolina en torno al premio del concurso de tiro, un rifle único: el Winchester 73. Lin McAdam, uno de los forasteros, gana el concurso y consigue el rifle, pero su contrincante Dutch Henry Brown se lo roba y huye. El rifle pasa a manos de un traficante de armas, luego a un jefe indio y más tarde a un forajido. Mientras tanto, continúa la persecución.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0044413",
+      "type": "movie",
+      "name": "Horizontes lejanos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vOK85SOoxeOc3efQia3GDjZIggv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qiL8TkEUcKwZExd9UHO5rp3woYD.jpg",
+      "releaseInfo": "1952",
+      "description": "Dos hombres de turbio pasado, Glyn McLyntock y su amigo Cole, dirigen una caravana de colonos desde Missouri a Oregón. Cuando el invierno se acerca, deciden acampar en las afueras de Portland e intentan recuperar las provisiones que les han robado unos corruptos oficiales. En el viaje de vuelta, Cole organiza un motín para vender los suministros en un campamento de mineros y así obtener pingües beneficios.",
+      "genres": [
+        "Western",
+        "Aventura"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0045070",
+      "type": "movie",
+      "name": "Encubridora",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kum7kZ4fkAMof98HDsonEgRqH3m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8SDMnOJuJHXkbEQuejqMXqyblbE.jpg",
+      "releaseInfo": "1952",
+      "description": "Un hombre en busca de venganza se infiltra en un rancho, oculto en una región inhóspita, donde su dueña, Altar Keane, da cobijo a los forajidos que huyen de la ley a cambio de un precio.",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt0044953",
+      "type": "movie",
+      "name": "Colorado Jim",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/6XTY5esFlgfcNVc7IopBaU3SutA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AhBDWDu1NQ1UBqfedUsZvsmeHRA.jpg",
+      "releaseInfo": "1953",
+      "description": "Durante la guerra Civil (1861-1865), Howard Kemp (James Stewart) pierde su granja mientras lucha en el frente. Con el fin de reunir el dinero suficiente para recuperarla, trabaja como cazarrecompensas en el territorio de Colorado. Su primer objetivo será Ben Vandergroat (Robert Ryan), acusado de asesinar a un sherif. Tras acorralarlo en las Montañas Rocosas, se unen a él dos hombres que buscan compartir la jugosa recompensa: un viejo buscador de oro y un desertor del ejército de la Unión.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0046303",
+      "type": "movie",
+      "name": "Raíces profundas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/goDI3aR3Yncm0dWs1OLyhZpmfoX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mPzUzA0iK50gBdMuux4Dojb7VQL.jpg",
+      "releaseInfo": "1953",
+      "description": "Alabama, finales del siglo XIX. Shane, un hastiado pistolero, llega a la granja de los Starretts, un matrimonio con un hijo que, al igual que los demás campesinos del valle, se encuentra en graves dificultades, pues el poderoso ganadero Rufus Ryker pretende apoderarse de sus tierras. Cuando Ryker se entera de que Shane es un hábil pistolero, le propone que trabaje para él. Ante su negativa, contrata a Jack Wilson, un peligroso asesino a sueldo.",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0047136",
+      "type": "movie",
+      "name": "Johnny Guitar",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/aImQC5wowLPOwutdsbN99ItaNCU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yiglnLtYEH6UGY1qFy4zacixCXf.jpg",
+      "releaseInfo": "1954",
+      "description": "La relación sentimental entre Vienna, la propietaria de un salón situado en las afueras de una ciudad del Oeste, y Johnny Guitar, un pistolero con el que se vuelve a encontrar en un difícil momento, constituye todo un clásico que alcanzó un gran éxito de taquilla.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0048055",
+      "type": "movie",
+      "name": "Tierras lejanas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vuxZV8yrnGpk8VYilI1KNXWp0vZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h3DSOIqy1g5FTQ5InD7W2Y5fvBB.jpg",
+      "releaseInfo": "1954",
+      "description": "En 1896, Jeff, un solitario aventurero de oscuro pasado, se dedica al lucrativo negocio de surtir de carne de vacuno los asentamientos de buscadores de oro del Yukon, en Alaska.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0048342",
+      "type": "movie",
+      "name": "El hombre de Laramie",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xQKva7sKrBWcL0BlScos2a4uEK4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vZDQSbcZsLqovAtRkbtqCQU7saj.jpg",
+      "releaseInfo": "1955",
+      "description": "Will Lockhart llega a Coronado, un pueblo aislado situado en New Mexico, en busca de alguien que vende rifles a la tribu apache, y se ve involucrado a su pesar en la enrevesada vida de una familia local de rancheros cuyos miembros parecen tener mucho que ocultar.",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0049730",
+      "type": "movie",
+      "name": "Centauros del desierto",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dmnGvL8GRP0hEG7Uph0FxXS9aiK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gQpNejv8i1MUasARDIHAJ7wdBMu.jpg",
+      "releaseInfo": "1956",
+      "description": "Texas. En 1868, tres años después de la guerra de Secesión, Ethan Edwards, un hombre solitario, vuelve derrotado a su hogar. La persecución de los comanches que han raptado a una de sus sobrinas se convertirá en un modo de vida para él y para Martin, un muchacho mestizo adoptado por su familia.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0049743",
+      "type": "movie",
+      "name": "Tras la pista de los asesinos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/uKhgwWBCJcDJaKMiiZaYdwrerxs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/srKjwlWBDJs4gb06SSHmS85apYz.jpg",
+      "releaseInfo": "1956",
+      "description": "Un antiguo sherif está completamente decidido a vengar la muerte de su mujer y parte a la búsqueda de los siete bandidos responsables del tiroteo en el que mataron a su mujer. Tras de sí, dejará un rastro de sangre y fuego.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt0050407",
+      "type": "movie",
+      "name": "Cuarenta pistolas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bnAyJjwBvV6nJFohODVlCimAo1T.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rs1vM1CzVfSkrBZhM6Cfw6oVcVt.jpg",
+      "releaseInfo": "1957",
+      "description": "Jessica Drummond (Barbara Stanwyck) es una despótica terrateniente que gobierna el condado de Cochise, en Arizona, con un grupo de hombres armados a sus órdenes. Un día aparece por sus tierras Griff Bonnell, un antiguo pistolero al que han nombrado sheriff.",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0051047",
+      "type": "movie",
+      "name": "Los cautivos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7ngvflWLNxyzywY1Fpy10NJ5Og4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eAOKBpJgVI2siHiMdAaTF9hERti.jpg",
+      "releaseInfo": "1957",
+      "description": "Pat Brennan es un veterano vaquero que ha decidido establecerse por su cuenta en una granja. Un día se cruza con la diligencia que conduce su amigo Ed; en ella viaja el peculiar matrimonio formado por Doretta, hija de un rico hacendado y el antipático Willard. Poco después, un grupo de bandidos ataca la diligencia. Considerada el mejor western de Boetticher.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0050296",
+      "type": "movie",
+      "name": "Cita en Sundown",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oR7L1RIgN8zHE83E4Z2MU6jYF8r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2LYrEd13m5dGGmONbefiI2sjN5X.jpg",
+      "releaseInfo": "1957",
+      "description": "Un tejano que luchó en la Guerra de Secesión (1861-1865) llega a Sundown acompañado de un amigo. Su intención es vengarse de un hombre que resulta ser el terrateniente más rico de la comarca y que está a punto de casarse. (FILMAFFINITY)",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt0051899",
+      "type": "movie",
+      "name": "El hombre del oeste",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ur13lJvGGxznFjp8U2W9GYCGYwn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lVwjw1NxGvk47meU6R7vVnQD4CM.jpg",
+      "releaseInfo": "1958",
+      "description": "Arizona, 1874. Link Jones, un antiguo pistolero dedicado al bandidaje, se ha redimido y es un hombre regenerado y respetado por sus vecinos. Tanto es así, que, depositando toda su confianza en él, le han entregado seiscientos dólares destinados a contratar a una maestra para la escuela que piensan inaugurar. Con esta misión Link emprende un viaje en tren, pero inesperadamente el destino lo devuelve a su pasado, poniendo en peligro su reputación.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0051437",
+      "type": "movie",
+      "name": "Buchanan cabalga de nuevo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8yL4PmCthliWZ3hKtY5SolV28he.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yqPmW9v8BQAz6w5xMEtWBnGmQb2.jpg",
+      "releaseInfo": "1958",
+      "description": "Tras servir como mercenario en el ejército mexicano, el aventurero Buchanan cabalga hacia un pueblo llamado \"Infierno\", famoso por sus expeditivos ahorcamientos y dominado por los hermanos Agry. A uno de éllos lo mata Juan, un joven mexicano, para vengar el honor de su hermana. Buchanan se pone de su parte y ambos son arrestados y condenados a morir en la horca.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0053221",
+      "type": "movie",
+      "name": "Río Bravo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8lFSClr6GKKo7GAzLuyZL9bCXfD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/38uM6QuI06znUCELfOSiVQy05CX.jpg",
+      "releaseInfo": "1959",
+      "description": "El sheriff Chance encarcela por asesinato al hermano de un poderoso terrateniente cuyos hombres intentarán liberarlo. Para impedirlo, Chance cuenta con la colaboración de dos ayudantes: un alcohólico y un viejo tullido, a los que se une un joven y hábil pistolero llamado Colorado. Todos quedarán encerrados en la cárcel de la oficina del sheriff, roedados, incrementándose la tensión en el pueblo a la espera de que llegue la autoridad estatal para llevarse al detenido.",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0053220",
+      "type": "movie",
+      "name": "Cabalgar en solitario",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/6w4VMo8O3BGzgDrj17WQpchE4Y0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5UiC1NvHMH4YVCc88hSwrfZRSSl.jpg",
+      "releaseInfo": "1959",
+      "description": "Un cazador de recompensas (Randolph Scott) detiene a un joven (James Best) acusado de asesinato. Durante el viaje a la ciudad donde debe ser juzgado, se les une una pareja de pistoleros (Pernell Roberts y James Coburn) y una bella mujer (Karen Steele). Por el camino serán perseguidos no sólo por los indios, sino también por el hermano del detenido (Van Cleef), que trata de liberarlo",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0053441",
+      "type": "movie",
+      "name": "Nacida en el Oeste",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2f6kI9EqRU7UPd5hxVTjgRnbO04.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xfwMLCpupECXxMPcpg1q3rek3J.jpg",
+      "releaseInfo": "1959",
+      "description": "Los problemas para transportar el oro desde el sur de California a cualquier punto del país son cada día mayores. El gobierno decide establecer una línea regular de diligencias. Al frente de la misión está el oficial de caballería John Heins.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt0053729",
+      "type": "movie",
+      "name": "Estación Comanche",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/AuPcJrd2vh6oNhv1P2RIBZ9xQd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cxsxTW93MYtGPCQ0mXILkLYgNyK.jpg",
+      "releaseInfo": "1960",
+      "description": "Un hombre rescata a una mujer que ha sido secuestrada por los comanches, a continuación tendrá que luchar para que puedan volver a casa con vida.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0056217",
+      "type": "movie",
+      "name": "El hombre que mató a Liberty Valance",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/cVoQULxaEW2jO55c02RCUXEic8l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f6gTJLQ950dPHfFRnxQdaA6OlXJ.jpg",
+      "releaseInfo": "1962",
+      "description": "Un anciano senador del Congreso de los Estados Unidos, Ransom Stoddard, relata a un periodista la verdadera historia de por qué ha viajado junto a su mujer Hallie para acudir al funeral de un viejo amigo, Tom Doniphon. Todo comenzó muchos años atrás, cuando Ransom era un joven abogado del este que llegó en diligencia a Shinbone, un pequeño pueblo del Oeste, para ejercer la abogacía e imponer la ley. Poco antes de llegar a su destino, es atracado y golpeado brutalmente por el temido pistolero Liberty Valance.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0056412",
+      "type": "movie",
+      "name": "Duelo en la alta sierra",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/roUUmwvhx52rI43Zz6olMZKq8ry.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sZU9mr6J1CUIU505LThSKNy21og.jpg",
+      "releaseInfo": "1962",
+      "description": "Dos antiguos pistoleros se asocian para escoltar un cargamento de oro. Uno intenta hacer un buen trabajo y volver a su casa. Pero la única intención del otro es robar la valiosa carga.",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0057940",
+      "type": "movie",
+      "name": "El gran combate",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7MhQvtufKsQ0TwoFOm8jAITEj6N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iNAOupG7L1Z9zeDQh8aBBlfQacN.jpg",
+      "releaseInfo": "1964",
+      "description": "En 1868, trescientos indios cheyennes vivían miserablemente, lejos de sus tierras, en una reserva de Oklahoma. Para sacarlos de la pobreza, sus jefes decidieron emprender un largo viaje hasta sus praderas natales. Pero la huida fue descubierta y la caballería salió en su persecución. En el primer combate murieron el comandante Braden y ocho de sus hombres. Cuando se supo la noticia, millares de soldados fueron enviados a combatir contra los valerosos cheyennes.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0061619",
+      "type": "movie",
+      "name": "El Dorado",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gCA1Zb1Kw1Zo6wSodCIlZPVfwpo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysMN7eVMqFIE3GXU5ctPdLTF7CN.jpg",
+      "releaseInfo": "1966",
+      "description": "Cole Thornton, un pistolero a sueldo, une fuerzas con un viejo amigo, el sheriff JP Hara. Junto con un viejo luchador indio y jugador, ayudan a un ranchero y su familia luchar contra un ranchero rival que está tratando de robar su agua.",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0062262",
+      "type": "movie",
+      "name": "El tiroteo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/qp57VE7XGJDMFvvUrWO0phx9Hmm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bmzxl2sL2TARJCeFagnXDsUFEpc.jpg",
+      "releaseInfo": "1966",
+      "description": "Una misteriosa mujer convence a dos mineros para que la escolten durante una travesía por el desierto de Utah. Aunque ambos desconocen el motivo del viaje, pronto sospechan que se trata de dar caza a un hombre, máxime cuando descubren que alguien les sigue.",
+      "genres": [
+        "Western",
+        "Misterio",
+        "Drama"
+      ],
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt0064116",
+      "type": "movie",
+      "name": "Hasta que llegó su hora",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/upiek8u4rHTrOJW9B0woXe4A4h7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h31SOVlekuHXsMWVGxI8nPPfY82.jpg",
+      "releaseInfo": "1968",
+      "description": "Mientras los constructores del ferrocarril avanzan imparables por el desierto de Arizona en su camino hacia el mar, Jill llega al pequeño pueblo de Flagstone con la intención de empezar una nueva vida.",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt0065214",
+      "type": "movie",
+      "name": "Grupo salvaje",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8RLSKxIbW10kFKJirxVYDwwmDAl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nkgWcfOeQnVnxak5xCKvkRDLt5H.jpg",
+      "releaseInfo": "1969",
+      "description": "Un grupo de veteranos atracadores de bancos, desarraigados ladrones que viven al margen de la ley y que actúan en la frontera entre los Estados Unidos y México, se ven acorralados por unos cazadores de recompensas y el ejército mexicano.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0066301",
+      "type": "movie",
+      "name": "Río Lobo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ab6lBQXcZY15BArxnUVPb0vcV3J.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yxAw8UE3MiYbc6yCN3XhVXdG9yx.jpg",
+      "releaseInfo": "1970",
+      "description": "A finales de la guerra Civil Norteamericana (1861-1865), un grupo de confederados mandados por el capitán Pierre Cardona se dedica a robar los cargamentos de oro que transporta el ejército yanqui.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt0065446",
+      "type": "movie",
+      "name": "La balada de Cable Hogue",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2CwEGY7jKYHUcbP43NRLBscirlV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4WfwZ5QLbyQccaaTDsJLs1Mt3By.jpg",
+      "releaseInfo": "1970",
+      "description": "El explorador Cable Hogue es abandonado en medio del desierto por sus crueles compañeros Taggart y Bowen, que le arrebatan la montura, el rifle y las provisiones. Después de caminar bajo un sol implacable durante cuatro días, cuando ya está al borde del colapso, nota que sus botas están húmedas...",
+      "genres": [
+        "Comedia",
+        "Western",
+        "Acción"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0067866",
+      "type": "movie",
+      "name": "El Topo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/aD88hcVUoTPcx6wGzb5jtm9mgTe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xkfXO0Zswvvlbs0FlxH3TA4qji3.jpg",
+      "releaseInfo": "1970",
+      "description": "En un Oeste imaginario, el pistolero Topo se enfrenta a una banda de fetichistas, dirigida por un coronel lascivo, que tiene atemorizada a una congregación franciscana. Singular y provocativa película de culto, mezcla de géneros y movimientos culturales. John Lennon dijo de ella que era una obra maestra.",
+      "genres": [
+        "Aventura",
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0067411",
+      "type": "movie",
+      "name": "Los vividores",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/pSBoPqIWaUNZB98JEWnCutyy0QR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zaZVjkAwPsaBTsoyJMPWqnsPOM5.jpg",
+      "releaseInfo": "1971",
+      "description": "A principios del siglo XX, John McCabe, un hombre con un misterioso pasado, llega a Presbyterian Church, frío y solitario pueblo del Noroeste de Estados Unidos. Allí monta el primer prostíbulo de la ciudad, que consiste en una serie de viejas tiendas de campaña. Tiempo después, Constance Miller, madame del burdel, una inteligente mujer con mucho mundo, transforma el negocio de McCabe, en uno de los más famosos y prósperos de toda la región...",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0068853",
+      "type": "movie",
+      "name": "El juez de la horca",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/SaFqXvMLtNte0GgHoONYWPdr10.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yAGHYGkFzSE6nfLcgBIpiyG9gfr.jpg",
+      "releaseInfo": "1972",
+      "description": "A finales del siglo XIX, en Texas, el río Pecos marcaba los límites entre la civilización y la barbarie. En una pequeña población, los ciudadanos están a punto de ahorcar a Roy Bean, un ladrón de bancos, pero una joven mexicana le salva la vida.",
+      "genres": [
+        "Western",
+        "Comedia"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt0070518",
+      "type": "movie",
+      "name": "Pat Garrett y Billy el Niño",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/eGfUVB3myNH4T8qa48SYkfw50RO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mEEJC1tHmxJZ49L0Gc7jsFlvQXJ.jpg",
+      "releaseInfo": "1973",
+      "description": "La historia de Pat Garrett y Billy the Kid, los dos compañeros de fatigas y temidos forajidos que en el Viejo Oeste tomaron rumbos separados para uno de ellos, Pat, convertirse en sheriff y el otro, Billy, seguir viviendo sin horizontes, cansado y sin dirección.",
+      "genres": [
+        "Western",
+        "Drama",
+        "Historia"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0068699",
+      "type": "movie",
+      "name": "Infierno de cobardes",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wjDXOhds3c0is5gGkBpxy0EjuI6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gDrgpDJHi0ZwH69KfMIiuBMt0Ja.jpg",
+      "releaseInfo": "1973",
+      "description": "En 1870 un Forastero pasa a caballo ante la tumba de un antiguo Sheriff, Jim Duncan, en la ciudad fronteriza de Lago en el Sudoeste de Estados Unidos. Los propietarios de la compañía minera de Lago, Dave Drake y Morgan Allen obtienen el apoyo de los vecinos de la pequeña ciudad para contratar al Forastero. Debe proteger a la comunidad contra tres pistoleros, cuya llegada se hace inminente al haber sido liberados tras cumplir condena por acusaciones falsas de la compañía minera Drake-Allen. El Forastero acepta el contrato a condición de llevarlo a cabo con los tres forajidos y, entre otras cosas, pide que pinten el pueblo entero de color rojo vivo y que le cambien el nombre y pasa a llamarse \"Infierno\".",
+      "genres": [
+        "Western",
+        "Drama",
+        "Misterio"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0075029",
+      "type": "movie",
+      "name": "El fuera de la ley",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5TzrWk1mSoavRcdkNEhVpKftICv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nEe0ziWyVhGTtuoXe2msdkz6NlO.jpg",
+      "releaseInfo": "1976",
+      "description": "A punto de finalizar la Guerra de Secesión, un grupo de unionistas, liderados por el sádico capitán Terrill, asesina a la familia de un granjero llamado Joseph Wales. Movido por el odio y el deseo de venganza, se une a un grupo de rebeldes. Poco después, finaliza la contienda, el ejército de la Unión ofrece la amnistía a todas las guerrillas y sus compañeros aceptan. La rabia y el dolor siguen vivos dentro de Wales, y no se rendirá tan fácilmente.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0080855",
+      "type": "movie",
+      "name": "La puerta del cielo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/uDBkPS7hCWFdvKRadUn7QvbX1EN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v0DsJiF7LAeJtqFObQfq3eU6rag.jpg",
+      "releaseInfo": "1980",
+      "description": "En el verano de 1870, Averill e Irvine terminan sus estudios en la Universidad de Harvard. Veinte años después, viven en circunstancias muy distintas. Averill, más serio y visiblemente más viejo, se ha convertido en un \"marshall\" federal. Por su parte, Irvine, destruido y arruinado por la bebida, pero todavía en su sano juicio, es miembro de la asociación Stock Growers Agricultores, que está involucrada en un conflicto.",
+      "genres": [
+        "Drama",
+        "Western",
+        "Historia"
+      ],
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt0089767",
+      "type": "movie",
+      "name": "El jinete pálido",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vOezX2ee3fuCCvFjjCRt5hP1Fw1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lSH1j2uChyuxKmslXRf1AGyi43p.jpg",
+      "releaseInfo": "1985",
+      "description": "Un grupo de colonos buscadores de oro se establece en un lugar de California, pero sufren el acoso de los hombres de Lahood, el propietario del resto de las explotaciones mineras. Pero un día al poblado llega un misterioso y frío predicador que se pone de parte de los colonos, y comienza a enfrentarse al temido cacique local.",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0099348",
+      "type": "movie",
+      "name": "Bailando con lobos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/NYzUSchNAs0Q3K2ebPRvkPrlrs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ywWva4trKw7f3wtbz81Fe3FnrtC.jpg",
+      "releaseInfo": "1990",
+      "description": "En torno a 1860, en vísperas de la Guerra de Secesión y a punto de terminar el periodo de colonización del Oeste (1785-1890), el teniente John J. Dunbar se dirige a un lejano puesto fronterizo que ha sido abandonado por los soldados. Su soledad lo impulsa a entrar en contacto con los indios sioux y, gracias a ello, conoce a 'En pie con el puño en alto', una mujer blanca que fue adoptada por la tribu cuando era niña. Poco a poco, entre Dunbar y los sioux se establece una relación de respeto y admiración mutuos.",
+      "genres": [
+        "Aventura",
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0105695",
+      "type": "movie",
+      "name": "Sin perdón",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bhcVwMko4DbSELZapIQv4mmdPKY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
+      "releaseInfo": "1992",
+      "description": "William Munny es un pistolero retirado, viudo y padre de familia, que tiene dificultades económicas para sacar adelante a su hijos. Su única salida es hacer un último trabajo. En compañía de un viejo colega y de un joven inexperto, Munny tendrá que matar a dos hombres que cortaron la cara a una prostituta.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt0111756",
+      "type": "movie",
+      "name": "Wyatt Earp",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7gkewU8uomZPnMItpg2n0g72ZTD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8Nhn88ZaR8txXSLptWMBgWm3QnJ.jpg",
+      "releaseInfo": "1994",
+      "description": "Wyatt Earp es miembro de un familia de granjeros de Iowa que, al no prosperar su negocio, deciden participar en la Conquista del Oeste. En los nuevos estados que ya forman parte de los Estados Unidos reina la anarquía, por lo que Wyatt Earp decide hacerse agente de la ley, con todos los riesgos que comporta. Pronto hará amistad con Doc Holliday, un personaje mítico con un pasado que le precede y que le ayudará en unos momentos muy especiales.",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt0112817",
+      "type": "movie",
+      "name": "Dead Man",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/in1wyJhudwwfLS6Ad2Q6wYJGUAv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a7DtgKB187dUm9n81IlvNzVXsK1.jpg",
+      "releaseInfo": "1995",
+      "description": "William Blake decide abandonar su puesto de contable en Cleveland (Ohio) después de recibir una oferta de trabajo en Machine, una inhóspita ciudad industrial en el Oeste de los EEUU. Sin embargo, cuando llega, resulta que su puesto lo ocupa otra persona. Charlie Dickinson, el hijo del propietario de la empresa, mata a su mujer cuando la encuentra en la cama con Blake, quien a su vez liquida a Charlie. De este modo, un simple contable de Cleveland se convierte en un \"fugitivo\" perseguido por tres cazadores de recompensas.",
+      "genres": [
+        "Drama",
+        "Fantasía",
+        "Western"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0114214",
+      "type": "movie",
+      "name": "Rápida y mortal",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/lxu6zIY0Df8Wgr5HlqdlSvFuvVp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wwdzmWC1Ra9SqPBrtCyRNJ4oYUO.jpg",
+      "releaseInfo": "1995",
+      "description": "Ellen, una bella y misteriosa extranjera, llega a una pequeña ciudad del Oeste y se inscribe en una peligrosa competición en la que pistoleros procedentes de todas partes arriesgan sus vidas a cambio de fama y dinero. Los motivos de Ellen son muy distintos: quiere vengarse de Herod, un hombre sin escrúpulos que domina la ciudad, por el daño que le hizo a su familia en otros tiempos.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0316356",
+      "type": "movie",
+      "name": "Open Range",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tJiK5aoMplb8DiAyp5c8qJ4Adpo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e65E7jH5bKMSgHJnWLw4ex02Dyu.jpg",
+      "releaseInfo": "2003",
+      "description": "Intentando huir de su pasado, Charley Waite, Boss Spearman \"Button\" y Mose Harrison conducen ganado por las grandes praderas. Sus ideales son la justicia y la lealtad y procuran por todos los medios evitar la violencia. Pero su visita a Harmonville, una ciudad fronteriza dominada por un poderoso y despótico ranchero a cuyo servicio trabaja el corrupto sheriff local, cambiará sus vidas y los obligará a utilizar las armas en una desigual batalla.",
+      "genres": [
+        "Western"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0443680",
+      "type": "movie",
+      "name": "El asesinato de Jesse James por el cobarde Robert Ford",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/azrNQgdyBczVjLwqYqefPf3Vg6X.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3HvQ5PaxwQJEiRSZD5AyVuqEiNn.jpg",
+      "releaseInfo": "2007",
+      "description": "Narra la historia del más famoso forajido del oeste americano, el carismático e impredecible pistolero Jesse James, un bandolero sudista hijo de un predicador. Mientras Jesse planea su próximo gran robo, declara la guerra a sus enemigos, quienes intentan hacerse con la recompensa -y la gloria- que implicaría su captura. Pero la amenaza más importante a su vida puede que venga de aquellos en quienes más confia.",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt1518812",
+      "type": "movie",
+      "name": "Meek's Cutoff",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oc28NmVqLx0x8epu3Ih3LvX4zE9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hhD6lRCScoPd0k9VWTq4kYP8ToX.jpg",
+      "releaseInfo": "2011",
+      "description": "En 1845, un grupo de colonos pioneros recorre el territorio virgen de Oregón guiado por el taciturno Stephen Meek (Bruce Greenwood). En su viaje en busca de la tierra prometida se cruzarán con un nativo americano cuya presencia hará que el grupo se divida: unos depositarán su confianza en el poco fiable Meek, y otros, en cambio, en el que a primera vista podría parecer su enemigo natural: el indio",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt1403865",
+      "type": "movie",
+      "name": "Valor de ley",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3O16Iq2v8FbTI6B2H91CsrKi4q1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5dwlH8Krm2bsuc2Pubw2cBb03g5.jpg",
+      "releaseInfo": "2010",
+      "description": "Después del asesinato de su padre por Tom Chaney, Mattie Ross, una chica de catorce años firmemente decidida a hacer justicia, contrata los servicios del veterano sheriff Rooster Cogburn, un borracho de gatillo fácil. Ambos perseguirán al criminal hasta territorio indio e intentarán atraparlo antes de que lo haga LaBoeuf, un ranger de Texas, cuya misión es llevarlo consigo para que sea juzgado por el asesinato de otro hombre... Nueva adaptación de la novela de Charles Portis, que ya había llevado al cine Henry Hathaway (True Grit, 1969) con John Wayne como protagonista",
+      "genres": [
+        "Drama",
+        "Aventura",
+        "Western"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt3460252",
+      "type": "movie",
+      "name": "Los odiosos ocho",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7DYGdFT4gtiD5BI6xyOU6v0XXvi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dqQIgYgP65tAOcgzXzjbqOQ2BV9.jpg",
+      "releaseInfo": "2015",
+      "description": "Seis, ocho o doce años después de la Guerra de Secesión, una diligencia avanza a toda velocidad por el invernal paisaje de Wyoming. Los pasajeros, el cazarrecompensas John Ruth y su fugitiva Daisy Domergue, intentan llegar rápidamente al pueblo de Red Rock, donde Ruth, conocido en estos lares como 'el Verdugo', entregará a Domergue a la justicia. Por el camino, se encuentran con dos desconocidos: el mayor Marquis Warren, un antiguo soldado negro de la Unión convertido en cazarrecompensas de mala reputación, y Chris Mannix, un renegado sureño que afirma ser el nuevo sheriff del pueblo. Como una ventisca está a punto de alcanzarlos, Ruth, Domergue, Warren y Mannix se refugian en la Mercería de Minnie, una parada para diligencias de un puerto de montaña. Cuando llegan al local de Minnie, en lugar de recibirlos su dueña, se topan con cuatro rostros desconocidos.",
+      "genres": [
+        "Drama",
+        "Misterio",
+        "Western"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt2494362",
+      "type": "movie",
+      "name": "Bone Tomahawk",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rFAE4LhOsjevrhUmYoVtRLuy6I6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/orXMq2jZy8wFmePv7zXS2Kor7Ug.jpg",
+      "releaseInfo": "2015",
+      "description": "A la localidad de Bright Hope llega un forastero que rápidamente despierta las sospechas del sheriff, que termina por arrestarlo tras dispararle en la pierna. Samantha O'Dwyer se encarga de extraerle la bala en el calabozo. Pero esa noche un joven en un establo es asesinado y el ayudante del sheriff, la Sra. O'Dwyer y el detenido han desaparecido. Siguiendo la única pista que tiene, una flecha india, el sheriff buscará a la joven con la ayuda de algunos hombres, entre ellos un vaquero y un anciano.",
+      "genres": [
+        "Drama",
+        "Terror",
+        "Western"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt6412452",
+      "type": "movie",
+      "name": "La balada de Buster Scruggs",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yFuOyhrC6ipT1tJwIUM9PFs1o77.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/12RXkIWUXwOHXgAmlxJNIWRGrri.jpg",
+      "releaseInfo": "2018",
+      "description": "Antología de seis capítulos, cada uno enfocado desde una perspectiva distinta con respecto a la frontera norteamericana y a los peculiares personajes que habitan en sus alrededores. Cada parte cuenta una historia distinta basada en las convenciones del Lejano Oeste de los Estados Unidos.",
+      "genres": [
+        "Western",
+        "Comedia"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt4971344",
+      "type": "movie",
+      "name": "Los hermanos Sisters",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/v8wlFbdZZZ1oSyVE8Vbl7MdNNSJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2cI0rmMgoZOqP78iQDZwQASkKT3.jpg",
+      "releaseInfo": "2018",
+      "description": "1850. Los hermanos Charlie y Eli Sisters viven en un mundo salvaje y hostil, en plena fiebre del oro. Tienen las manos manchadas de sangre, tanto de criminales como de personas inocentes. No tienen escrúpulos a la hora de matar. Es su trabajo. Charlie, el hermano pequeño, nació para matar. Eli, sin embargo, sueña con llevar una vida normal. Ambos son contratados por el Comodoro para encontrar y matar a Hermann Kermit Warm, un buscador de oro. De Oregón a California arranca una caza despiadada, un viaje que pondrá a prueba el demencial vínculo entre los dos hermanos.",
+      "genres": [
+        "Western",
+        "Drama",
+        "Comedia"
+      ],
+      "imdbRating": "6.8"
+    }
+  ]
+}
