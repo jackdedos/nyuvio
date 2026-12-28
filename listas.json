@@ -1,7 +1,7 @@
 {
   "addon": {
     "id": "com.jackdedos.nyuvio",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "name": "Ñuvio",
     "description": "Catálogos personales de cine en español (Alejandro G. Calvo, José Luis Garci, Letterboxd y más)"
   },
@@ -39,6 +39,13 @@
       "name": "Cine a quemarropa Western",
       "folder": "alejandro-g-calvo",
       "file": "listas/alejandro-g-calvo/cine-a-quemarropa-western.txt",
+      "enabled": true
+    },
+    {
+      "id": "garci-que-grande-es-el-cine",
+      "name": "¡Qué grande es el cine!",
+      "folder": "jose-luis-garci",
+      "file": "listas/jose-luis-garci/que-grande-es-el-cine.txt",
       "enabled": true
     }
   ]

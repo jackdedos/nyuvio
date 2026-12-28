@@ -4,12 +4,15 @@
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import csv
 import io
 import json
+import math
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -295,6 +298,8 @@ class TMDBClient:
             )
         self.cache_path = cache_path
         self.use_cache = use_cache
+        self._cache_lock = threading.Lock()
+        self._cache_dirty = False
         self.cache: dict[str, Any] = {}
         if self.use_cache and self.cache_path.exists():
             try:
@@ -304,11 +309,15 @@ class TMDBClient:
             except Exception:
                 self.cache = {}
 
-    def save_cache(self) -> None:
-        self.cache_path.write_text(
-            json.dumps(self.cache, ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
+    def save_cache(self, force: bool = False) -> None:
+        with self._cache_lock:
+            if not self._cache_dirty and not force:
+                return
+            self.cache_path.write_text(
+                json.dumps(self.cache, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+            self._cache_dirty = False
 
     def _get(self, path: str, params: Optional[dict[str, Any]] = None) -> dict[str, Any]:
         query = dict(params or {})
@@ -374,8 +383,10 @@ class TMDBClient:
 
     def find_by_imdb(self, imdb_id: str, language: str = "es-ES") -> Optional[dict[str, Any]]:
         imdb_key = imdb_id.strip().lower()
-        if self.use_cache and imdb_key in self.cache:
-            return self.cache[imdb_key]
+        if self.use_cache:
+            with self._cache_lock:
+                if imdb_key in self.cache:
+                    return self.cache[imdb_key]
 
         data = self._get(
             f"/find/{urllib.parse.quote(imdb_key)}",
@@ -388,35 +399,59 @@ class TMDBClient:
         if not details.get("imdb_id"):
             details["imdb_id"] = imdb_key
         if self.use_cache:
-            self.cache[imdb_key] = details
-            self.save_cache()
+            with self._cache_lock:
+                self.cache[imdb_key] = details
+                self._cache_dirty = True
         return details
 
     @staticmethod
-    def _pick_by_year(results: list[dict[str, Any]], target_year: int) -> Optional[dict[str, Any]]:
-        for max_diff in (0, 1, 2):
-            matches = []
+    def _norm_title(text: str) -> str:
+        return re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
+
+    @classmethod
+    def _pick_best_candidate(
+        cls,
+        results: list[dict[str, Any]],
+        title: str,
+        target_year: Optional[int],
+    ) -> Optional[dict[str, Any]]:
+        if not results:
+            return None
+        norm_query = cls._norm_title(title)
+
+        candidates: list[tuple[int, dict[str, Any]]] = []
+        if target_year is not None:
             for item in results:
                 rel_year = _extract_release_year(item.get("release_date"))
-                if rel_year is not None and abs(rel_year - target_year) <= max_diff:
-                    matches.append(item)
-            if matches:
-                matches.sort(
-                    key=lambda x: (
-                        float(x.get("popularity") or 0.0),
-                        int(x.get("vote_count") or 0),
-                    ),
-                    reverse=True,
-                )
-                return matches[0]
-        return None
+                if rel_year is not None and abs(rel_year - target_year) <= 2:
+                    candidates.append((abs(rel_year - target_year), item))
+            if not candidates:
+                return None
+        else:
+            candidates = [(0, item) for item in results]
+
+        def score(pair: tuple[int, dict[str, Any]]) -> tuple[int, int, int, float, float]:
+            year_diff, item = pair
+            item_title = cls._norm_title(item.get("title") or "")
+            item_orig = cls._norm_title(item.get("original_title") or "")
+            exact_title = 1 if norm_query and (item_title == norm_query or item_orig == norm_query) else 0
+            # Penalizar levemente extras/making-of que contienen el título como subcadena sin coincidir exacto
+            year_score = -year_diff
+            votes = math.log1p(max(0, int(item.get("vote_count") or 0)))
+            pop = math.log1p(max(0.0, float(item.get("popularity") or 0.0)))
+            return (exact_title, year_score, 1 if item.get("poster_path") else 0, votes, pop)
+
+        candidates.sort(key=score, reverse=True)
+        return candidates[0][1]
 
     def search_movie(
         self, title: str, year: Optional[int] = None, language: str = "es-ES"
     ) -> Optional[dict[str, Any]]:
         cache_key = f"{title.strip().lower()}::{year or ''}"
-        if self.use_cache and cache_key in self.cache:
-            return self.cache[cache_key]
+        if self.use_cache:
+            with self._cache_lock:
+                if cache_key in self.cache:
+                    return self.cache[cache_key]
 
         chosen: Optional[dict[str, Any]] = None
         if year is not None:
@@ -425,33 +460,32 @@ class TMDBClient:
                 {"query": title, "year": str(year), "language": language},
             )
             results = data.get("results") or []
-            if results:
-                chosen = results[0]
-            else:
+            chosen = self._pick_best_candidate(results, title, year)
+            if not chosen:
                 data_fallback = self._get(
                     "/search/movie",
                     {"query": title, "language": language},
                 )
                 fallback_results = data_fallback.get("results") or []
-                chosen = self._pick_by_year(fallback_results, year)
+                chosen = self._pick_best_candidate(fallback_results, title, year)
         else:
             data = self._get(
                 "/search/movie",
                 {"query": title, "language": language},
             )
             results = data.get("results") or []
-            if results:
-                chosen = results[0]
+            chosen = self._pick_best_candidate(results, title, None)
 
         if not chosen:
             return None
 
         details = self.get_movie_details(int(chosen["id"]), language=language)
         if self.use_cache:
-            self.cache[cache_key] = details
-            if details.get("imdb_id"):
-                self.cache[details["imdb_id"]] = details
-            self.save_cache()
+            with self._cache_lock:
+                self.cache[cache_key] = details
+                if details.get("imdb_id"):
+                    self.cache[details["imdb_id"]] = details
+                self._cache_dirty = True
         return details
 
 
@@ -566,7 +600,7 @@ def generate_all(
         metas: list[dict[str, Any]] = []
         failed: list[str] = []
 
-        for idx, entry in enumerate(entries, start=1):
+        def _resolve_one(idx: int, entry: dict[str, Any]) -> tuple[int, Optional[dict[str, Any]], Optional[str]]:
             label = entry["title"] or entry["imdb_id"] or f"fila {idx}"
             if entry["year"]:
                 label = f"{label} ({entry['year']})"
@@ -576,19 +610,33 @@ def generate_all(
                 else:
                     details = client.search_movie(entry["title"], entry["year"])
             except Exception as exc:
-                failed.append(f"  - [{idx}] {label}: error TMDB ({exc})")
-                continue
-
+                return idx, None, f"  - [{idx}] {label}: error TMDB ({exc})"
             if not details:
-                failed.append(f"  - [{idx}] {label}: no encontrada en TMDB")
-                continue
+                return idx, None, f"  - [{idx}] {label}: no encontrada en TMDB"
             if not details.get("imdb_id"):
-                failed.append(
-                    f"  - [{idx}] {label}: encontrada ({details.get('title')}) pero sin ID de IMDb"
-                )
-                continue
+                return idx, None, f"  - [{idx}] {label}: encontrada ({details.get('title')}) pero sin ID de IMDb"
+            return idx, build_meta(details, note=entry.get("note")), None
 
-            metas.append(build_meta(details, note=entry.get("note")))
+        resolved: list[tuple[int, Optional[dict[str, Any]], Optional[str]]] = [
+            (0, None, None)
+        ] * len(entries)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
+            futures = {
+                executor.submit(_resolve_one, idx, entry): idx - 1
+                for idx, entry in enumerate(entries, start=1)
+            }
+            for fut in concurrent.futures.as_completed(futures):
+                pos = futures[fut]
+                resolved[pos] = fut.result()
+
+        for _, meta, err in resolved:
+            if err:
+                failed.append(err)
+            elif meta is not None:
+                metas.append(meta)
+
+        if client.use_cache:
+            client.save_cache()
 
         out_file = out_movie_dir / f"{cat_id}.json"
         out_file.write_text(
@@ -601,6 +649,9 @@ def generate_all(
             print("Incidencias:")
             for line in failed:
                 print(line)
+
+    if client.use_cache:
+        client.save_cache()
 
     if had_issues:
         print("\nAviso: algunas películas no pudieron resolverse o carecen de ID de IMDb.")
