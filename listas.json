@@ -1,7 +1,7 @@
 {
   "addon": {
     "id": "com.jackdedos.nyuvio",
-    "version": "1.0.8",
+    "version": "1.0.9",
     "name": "Ñuvio",
     "description": "Catálogos personales de cine en español (Alejandro G. Calvo, José Luis Garci, Letterboxd y más)"
   },
@@ -46,6 +46,13 @@
       "name": "¡Qué grande es el cine!",
       "folder": "jose-luis-garci",
       "file": "listas/jose-luis-garci/que-grande-es-el-cine.txt",
+      "enabled": true
+    },
+    {
+      "id": "garci-cine-en-blanco-y-negro",
+      "name": "Cine en blanco y negro",
+      "folder": "jose-luis-garci",
+      "file": "listas/jose-luis-garci/cine-en-blanco-y-negro.txt",
       "enabled": true
     }
   ]

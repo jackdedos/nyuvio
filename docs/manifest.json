@@ -1,6 +1,6 @@
 {
   "id": "com.jackdedos.nyuvio",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "name": "Ñuvio",
   "description": "Catálogos personales de cine en español (Alejandro G. Calvo, José Luis Garci, Letterboxd y más)",
   "resources": [
@@ -42,6 +42,11 @@
       "type": "movie",
       "id": "garci-que-grande-es-el-cine",
       "name": "¡Qué grande es el cine!"
+    },
+    {
+      "type": "movie",
+      "id": "garci-cine-en-blanco-y-negro",
+      "name": "Cine en blanco y negro"
     }
   ]
 }
