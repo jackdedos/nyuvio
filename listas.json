@@ -1,7 +1,7 @@
 {
   "addon": {
     "id": "com.jackdedos.nyuvio",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "name": "Ñuvio",
     "description": "Catálogos personales de cine en español (Alejandro G. Calvo, José Luis Garci, Letterboxd y más)"
   },
@@ -18,6 +18,13 @@
       "name": "¿Por qué tengo que ver esta película?",
       "folder": "alejandro-g-calvo",
       "file": "listas/alejandro-g-calvo/por-que-tengo-que-ver-esta-pelicula.txt",
+      "enabled": true
+    },
+    {
+      "id": "calvo-top-siglo-xxi",
+      "name": "Top mejores películas del siglo XXI (SensaCine)",
+      "folder": "alejandro-g-calvo",
+      "file": "listas/alejandro-g-calvo/top-siglo-xxi-sensacine.txt",
       "enabled": true
     }
   ]

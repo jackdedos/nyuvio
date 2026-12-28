@@ -21,6 +21,7 @@ if hasattr(sys.stderr, "reconfigure"):
     except Exception:
         pass
 
+POSTER_LIST_RE = re.compile(r'<ul[^>]*class="[^"]*\bposter-list\b[^"]*"[^>]*>(.*?)</ul>', re.S)
 ITEM_RE = re.compile(r'data-item-name="([^"]+)"')
 TRAILING_YEAR_RE = re.compile(r"^(.*?)\s*\((\d{4})\)\s*$")
 
@@ -64,7 +65,9 @@ def extract_movies(base_url: str) -> list[tuple[str, str]]:
     while True:
         page_url = base_url if page == 1 else f"{base_url}page/{page}/"
         body = fetch_page(page_url)
-        raw_items = [html.unescape(item).strip() for item in ITEM_RE.findall(body)]
+        list_match = POSTER_LIST_RE.search(body)
+        chunk = list_match.group(1) if list_match else body
+        raw_items = [html.unescape(item).strip() for item in ITEM_RE.findall(chunk)]
         if not raw_items:
             break
         for item in raw_items:

@@ -1,0 +1,2390 @@
+{
+  "metas": [
+    {
+      "id": "tt1392190",
+      "type": "movie",
+      "name": "Mad Max: Furia en la carretera",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fnY0VRsb31A5RLVCBjuR6EFUlo2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+      "releaseInfo": "2015",
+      "description": "Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciudadela tiranizada por Immortan Joe, a quien han arrebatado algo irreemplazable. Enfurecido, el Señor de la Guerra moviliza a todas sus bandas y persigue implacablemente a los rebeldes en una 'guerra de la carretera' de altas revoluciones.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0166924",
+      "type": "movie",
+      "name": "Mulholland Drive",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kLpwkbimTwTbsYixCO3eAdNCQJ8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kxgrGGbifN60x5BopH4wk7T4Twe.jpg",
+      "releaseInfo": "2001",
+      "description": "Betty, una joven aspirante a actriz, llega a Los Ángeles para convertirse en estrella de cine y se aloja en el apartamento de su tía. Allí conoce a Rita, una mujer que padece amnesia a causa de un accidente en Mulholland Drive. Las dos juntas deciden investigar quién es Rita y cómo llegó hasta allí.",
+      "genres": [
+        "Suspense",
+        "Drama",
+        "Misterio"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt8613070",
+      "type": "movie",
+      "name": "Retrato de una mujer en llamas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/iFEBLWA0nnkIuqN1hEKhRpKa7UI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ivJ5UzT6IzucLVfbZwCCwiJJoBz.jpg",
+      "releaseInfo": "2019",
+      "description": "Bretaña francesa, 1770. Marianne es una pintora que debe realizar el retrato matrimonial de Héloïse, una joven que acaba de dejar el convento. Héloïse no acepta su destino como mujer casada y se niega a posar, por lo que Marianne debe trabajar en secreto. Para ello, se hace pasar por dama de compañía, para así observarla de día y pintarla de noche. Su relación se vuelve más intensa a medida que comparten juntas los últimos momentos de libertad de Héloïse antes de su boda.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt1103275",
+      "type": "movie",
+      "name": "Two Lovers",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/u9dZ84dD12cLLedJfRVHStKSHvh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2ZLBfF8khUDSWBWKPPxxocYFS4c.jpg",
+      "releaseInfo": "2008",
+      "description": "Leonard (Joaquin Phoenix) es un joven psicológicamente inestable que intenta recuperarse de su última crisis bajo la atenta mirada de sus padres. Inesperadamente entran en su vida dos mujeres: la encantadora y sencilla Sandra (Vinessa Shaw), hija del nuevo socio de su padre, y Michelle (Gwyneth Paltrow), una misteriosa vecina que parece no encajar en un barrio tan anodino.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0245429",
+      "type": "movie",
+      "name": "El viaje de Chihiro",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2RcxjDykOssx4SfqshewyI9vfSl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+      "releaseInfo": "2001",
+      "description": "Durante el traslado de su familia a los suburbios, una niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía",
+        "Aventura"
+      ],
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt7131622",
+      "type": "movie",
+      "name": "Érase una vez en… Hollywood",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg",
+      "releaseInfo": "2019",
+      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0469494",
+      "type": "movie",
+      "name": "Pozos de ambición",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fho18jHViMUC2Ax8xdkkGwimbTe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9UAKA6ceZi6TgQwTAAMt7DWwYPI.jpg",
+      "releaseInfo": "2007",
+      "description": "Texas, principios del siglo XX. Una historia sobre la familia, la avaricia y la religión. Daniel Plainview (Daniel Day-Lewis) se traslada a una miserable ciudad con el propósito de hacer fortuna, pero, a medida que se va enriqueciendo, sus principios y valores desaparecen y acaba dominado por la ambición. Tras encontrar un rico yacimiento de petróleo en 1902, se convierte en un acaudalado magnate. Cuando, años después, intenta apoderarse de un nuevo yacimiento, tiene que enfrentarse al predicador Eli Sunday (Paul Dano). Adaptación de la novela de Upton Sinclair \"Petróleo\", escrita en 1927.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0311113",
+      "type": "movie",
+      "name": "Master and commander: Al otro lado del mundo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/6wk7lrTxk6Adnzp1mVWexM1lj5b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zMHyNxNt4zhL939XX8QLBW3gWfu.jpg",
+      "releaseInfo": "2003",
+      "description": "Durante las guerras napoleónicas, un impetuoso capitán británico llevará su barco y a su tripulación al límite en una formidable persecución por las costas de Sudamérica tras un gran buque de guerra francés.",
+      "genres": [
+        "Aventura",
+        "Drama",
+        "Bélica"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0993846",
+      "type": "movie",
+      "name": "El lobo de Wall Street",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/uthRoUeTtiep5HCoySlOjQSPCbJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
+      "releaseInfo": "2013",
+      "description": "Película basada en hechos reales del corredor de bolsa neoyorquino Jordan Belfort. A mediados de los años 80, Belfort era un joven honrado que perseguía el sueño americano, pero pronto en la agencia de valores aprendió que lo más importante no era hacer ganar a sus clientes, sino ser ambicioso y ganar una buena comisión. Su enorme éxito y fortuna le valió el mote de \"El lobo de Wall Street\". Dinero. Poder. Mujeres. Drogas. Las tentaciones abundaban y el temor a la ley era irrelevante. Jordan y su manada de lobos consideraban que la discreción era una cualidad anticuada; nunca se conformaban con lo que tenían.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Comedia"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0816692",
+      "type": "movie",
+      "name": "Interstellar",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/d1QKiYtceF3GDtxvTFXFAqwwah9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "releaseInfo": "2014",
+      "description": "Un grupo de exploradores hacen uso de un agujero de gusano recientemente descubierto para superar las limitaciones de los viajes espaciales tripulados y vencer las inmensas distancias que tiene un viaje interestelar.",
+      "genres": [
+        "Aventura",
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt11196036",
+      "type": "movie",
+      "name": "El contador de cartas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jRZJ0vrr6XzEWh4HihNryjoPfSK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mE0sGZ4CyzibmBG7FYan5CIKuag.jpg",
+      "releaseInfo": "2021",
+      "description": "William Tell (Oscar Isaac) es un exmilitar y jugador profesional de póker. Su meticulosa vida se trastoca cuando se le acerca Cirk, un joven que busca ayuda en Tell para ejecutar su plan de venganza contra un coronel militar.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt1091722",
+      "type": "movie",
+      "name": "Adventureland",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/eeSJNAR1aWcgANq26KWIHm3cbyB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4dm60JrE7rCWQvqio1KdzQvfCvS.jpg",
+      "releaseInfo": "2009",
+      "description": "Corre el verano de 1987 y aunque James Brennan (Jesse Eisenberg), un joven recién graduado en el instituto, sueña con hacer un viaje por Europa, la falta de recursos le obliga a aceptar un empleo precario en un parque de atracciones local. Así, James consigue el peor trabajo que nunca imaginó... pero puede que también pase la mejor época de su vida.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt6998518",
+      "type": "movie",
+      "name": "Mandy",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/pVyE79nFdo2lFtKA5J7ziFAeKhP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tNa19CK0CQZl5rxZ35QRdKAT2s0.jpg",
+      "releaseInfo": "2018",
+      "description": "Red (Nicholas Cage) es un leñador que vive alejado del mundo junto al amor de su vida, Mandy (Andrea Riseborough). Un día, mientras da un paseo abstraída en una de las novelas de fantasía que suele leer a diario, Mandy se cruza sin saberlo con el líder de una secta que desarrolla una obsesión por ella. Decidido a poseerla a cualquier precio, él y su grupo de secuaces invocan a una banda de motoristas venidos del infierno que la raptan y, en el proceso, hacen añicos la vida de Red. Decidido a vengarse y equipado con toda clase de artilugios, pone en marcha una matanza que deja cuerpos, sangre y vísceras allá por donde pasa.",
+      "genres": [
+        "Fantasía",
+        "Acción",
+        "Terror"
+      ],
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt14561712",
+      "type": "movie",
+      "name": "La quimera",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dPg43t9EJuy9ny2iAj6IitktYc5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ovtTn2GkzOYsMvAVWl6Bt0jN4Ye.jpg",
+      "releaseInfo": "2023",
+      "description": "Todos tenemos una quimera, algo que deseamos hacer, tener, pero que nunca encontramos. Para la banda de 'tombaroli', los ladrones de antiguas tumbas y de yacimientos arqueológicos, la quimera es soñar con dejar de trabajar y hacerse ricos sin esfuerzo. Para Arthur, la quimera se parece a Benjamina, la mujer a la que perdió. Con tal de encontrarla, Arthur se enfrentará a lo invisible, indagará por todas partes, penetrará en la tierra, decidido a encontrar la puerta que lleva al Más Allá de que hablan los mitos. En su osado recorrido entre vivos y muertos, bosques y ciudades, fiestas y soledades, los destinos de los personajes se cruzan, todos en busca de su quimera.",
+      "genres": [
+        "Drama",
+        "Fantasía",
+        "Comedia"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt5727208",
+      "type": "movie",
+      "name": "Diamantes en bruto",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/c3PF6aC1TflMoxckXikRmeV8MLq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
+      "releaseInfo": "2019",
+      "description": "Howard Ratner es el propietario de una joyería ubicada en el barrio de los diamantes de la ciudad de Nueva York que vende en exclusiva a ricos y famosos. Un día se produce un importante robo que le obliga a tener que afrontar una deuda económica que no está preparado para pagar.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Crimen"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1899353",
+      "type": "movie",
+      "name": "Redada asesina (The Raid)",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9pce20GDwIBm3MI5eD7dDyOeI1M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3wf5wV222vqTmz10y1vbrPgrGDf.jpg",
+      "releaseInfo": "2012",
+      "description": "Todo el mundo en Jakarta sabe que en los barrios bajos de la ciudad hay un edificio que sirve de refugio para los criminales más peligrosos de Indonesia. Algo así como una fortaleza del mal cuya leyenda crece día a día y a la que incluso la policía teme acercarse. Pese a ello, un grupo de fuerzas especiales de élite intentará derribar sus defensas y penetrar en sus entrañas. Pero la operación no sale según lo previsto, y los policías se encontrarán atrapados en el edificio, sin escapatoria posible y rodeados de asesinos y gángsters.",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Crimen"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0283283",
+      "type": "movie",
+      "name": "Millenium mambo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/888UkmrPLxe4cKAj9T0wx2Z8JAU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k603HQRxzlSnYAtyz9wNZndaAzg.jpg",
+      "releaseInfo": "2001",
+      "description": "Vicky es una joven con el corazón dividido entre dos hombres, Hao-hao y Jack. Por las noches, trabaja como relaciones públicas en una discoteca para ayudar a ambos. Hao-hao la vigila constantemente: controla las cuentas, las facturas de teléfono, los mensajes de su móvil e incluso su olor, para descubrir lo que ha hecho en su ausencia. Ella ya no le puede soportar y huye, pero Hao-hao la encuentra y le pide que vuelva. Entre tanto, Jack invierte en diferentes negocios; su manía de recibir con los brazos abiertos a todos los que necesitan ayuda, le causa algún problema que otro. Vicky ya se ha refugiado dos veces en su casa. Se establece entre ellos una relación más íntima, que podría conducir a una relación más estrecha o a una sólida amistad.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0381681",
+      "type": "movie",
+      "name": "Antes del atardecer",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dDEFh2y2ZjViOR2Hrx0fxtQgq5v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tcZi0LQc5iu2u6i5aOWyj9NBBvl.jpg",
+      "releaseInfo": "2004",
+      "description": "Jesse y Celine se conocieron en un tren y pasaron juntos una noche inolvidable paseando por Viena. Aunque prometieron encontrarse de nuevo seis meses más tarde, esa cita nunca llegó a producirse. Diez años después, se vuelven a ver casualmente, pero esta vez en París. Jesse, que está de gira promocionando una novela, la ve entre la gente en una librería. Ella vive desde hace tiempo en París; él, en Nueva York. Jesse inmediatamente decide dejarlo todo para pasar el tiempo con Celine. Así pasan el día en los cafés, en los parques, recordando aquella tarde en la capital austriaca y hablando de sus vidas.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt21027780",
+      "type": "movie",
+      "name": "Las hojas muertas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/nfbgc9nBfesXQRKGLpJSGagM4rX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cru4rjGcdHGhnPyjNXvW82jOrif.jpg",
+      "releaseInfo": "2023",
+      "description": "Ansa es soltera y vive en Helsinki. Trabaja con un contrato de cero horas en un supermercado, abasteciendo los estantes; luego clasifica el plástico reciclable. Una noche se encuentra accidentalmente con el igualmente solitario trabajador Holappa, un alcohólico. Contra todo pronóstico y malentendidos, intentan construir una relación. Como resultado, Holappa logra controlar su adicción al alcohol.",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedia"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0120737",
+      "type": "movie",
+      "name": "El señor de los anillos: La comunidad del anillo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+      "releaseInfo": "2001",
+      "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Acción"
+      ],
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0167261",
+      "type": "movie",
+      "name": "El señor de los anillos: Las dos torres",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/up6gIHZlfEQZkHIfQwcOOaGOzOt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+      "releaseInfo": "2002",
+      "description": "La Compañía del Anillo se ha disuelto. El portador del anillo Frodo y su fiel amigo Sam se dirigen hacia Mordor para destruir el Anillo Único y acabar con el poder de Sauron. Mientras, y tras la dura batalla contra los orcos donde cayó Boromir, el hombre Aragorn, el elfo Legolas y el enano Gimli intentan rescatar a los medianos Merry y Pipin, secuestrados por los ogros de Mordor. Por su parte, Saurón y el traidor Sarumán continúan con sus planes en Mordor, en espera de la guerra contra las razas libres de la Tierra Media.",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Acción"
+      ],
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt0167260",
+      "type": "movie",
+      "name": "El señor de los anillos: El retorno del rey",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mWuFbQrXyLk2kMBKF9TUPtDwuPx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+      "releaseInfo": "2003",
+      "description": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Acción"
+      ],
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0280665",
+      "type": "movie",
+      "name": "Femme Fatale",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xWt4tDUkzhyK4gKIKXbe3RkPsOm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rc0n0PItBZK4ptPNEuSRv83Noee.jpg",
+      "releaseInfo": "2002",
+      "description": "En la inauguración del festival de cine de Cannes, una de las invitadas de lujo, una famosa y extravagante supermodelo, luce un valioso body de diamantes. Laura Ash utiliza toda su astucia para seducir a la modelo y robarle la joya, pero traiciona a su banda, al huir con el botín. Durante su fuga, encuentra a una mujer idéntica a ella que se suicida después la muerte de su marido y su única hija. Laura decide adoptar su identidad para salir de Francia y empezar una nueva vida. (FILMAFFINITY)",
+      "genres": [
+        "Misterio",
+        "Crimen",
+        "Suspense"
+      ],
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt1490017",
+      "type": "movie",
+      "name": "La LEGO película",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/faKcUazMUagPhx9N3kKNaUCrES4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
+      "releaseInfo": "2014",
+      "description": "Película basada en los clásicos juguetes LEGO. Emmet, el protagonista de la película, trabaja como constructor en la ciudad Lego, pero sus conocimientos de construcción no van más allá de colocar las fichas atendiendo pormenorizadamente las instrucciones de edificación. Sin embargo, sin saber cómo ni por qué, Emmet es confundido con un 'MasterBuilder' e introducido como cabecilla de una misión que tiene por objetivo evitar que un malvado acabe con la ciudad de bloques. Por suerte, los habitantes de tan atípico lugar no están solos. Los mismísimos Superman y Batman han tomado la forma de muñecos Lego para tomar parte de esta gran aventura.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Aventura",
+        "Comedia",
+        "Fantasía"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt5776858",
+      "type": "movie",
+      "name": "El hilo invisible",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/qVjtYgbhErZcF6l8fGxlgYH1KPl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sJZd1H4cl2Nxhj0nutVCK5pMczL.jpg",
+      "releaseInfo": "2017",
+      "description": "En el Londres de la posguerra de 1950, el famoso modisto Reynolds Woodcock (Daniel Day-Lewis) y su hermana Cyril (Lesley Manville) están a la cabeza de la moda británica, vistiendo a la realeza, a estrellas de cine y a toda mujer elegante de la época. Un día el soltero Reynolds encuentra a Alma (Vicky Krieps), una joven que pronto se convierte en su musa y amante. Entonces su vida cuidadosamente controlada y planificada se ve alterada por la irrupción del amor.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0780504",
+      "type": "movie",
+      "name": "Drive",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bmtWCavGHazxdt0LxWxjRgVyMh9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iymDDg4upZWgpbSeiE1JCjsSPBs.jpg",
+      "releaseInfo": "2011",
+      "description": "Durante el día, Driver trabaja en un taller y es conductor especialista de cine, pero, algunas noches de forma esporádica, trabaja como chófer para delincuentes. Shannon, su mentor y jefe, que conoce bien su talento al volante, le busca directores de cine y televisión o criminales que necesiten al mejor conductor para sus fugas, llevándose la correspondiente comisión. Pero el mundo de Driver cambia el día en que conoce a Irene, una guapa vecina que tiene un hijo pequeño y a su marido en la cárcel.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Crimen"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt6751668",
+      "type": "movie",
+      "name": "Parásitos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/4N55tgxDW0RRATyrZHbx0q9HUKv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+      "releaseInfo": "2019",
+      "description": "Tanto Gi Taek (Song Kang-ho) como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo (Choi Woo-sik), empieza a dar clases particulares en casa de Park (Lee Seon-gyun), las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados imprevisibles.",
+      "genres": [
+        "Comedia",
+        "Suspense",
+        "Drama"
+      ],
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0307901",
+      "type": "movie",
+      "name": "La última noche",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9rSCPAEJ35BK5YbK5Asr0JkjB5n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mpfRchw4jh2cEBajB9EJltTnDH2.jpg",
+      "releaseInfo": "2002",
+      "description": "Empieza la cuenta atrás: Monty Brogan está a punto de perder la libertad. En tan sólo 24 horas deberá entrar en prisión, donde pasará siete interminables años. Monty, el que fue en su día el rey de Manhattan, tendrá que decir adiós a las luces de los flashes, a sus sueños de grandeza y al único tren de vida que conoce, una vida que le abrió las puertas de los clubes más elegantes de Nueva York pero que también lo alejó de las personas que más lo querían.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0887912",
+      "type": "movie",
+      "name": "En tierra hostil",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/q57Kw9mCuqAa2cP2qHaU9zFxgdM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/off0xgvtfHY82l3MC4mDpCk1APY.jpg",
+      "releaseInfo": "2008",
+      "description": "En Irak, una unidad de élite de artificieros norteamericanos actúa en una caótica ciudad donde cualquier persona puede ser un enemigo y cualquier objeto, una bomba. El jefe del grupo, el sargento Thompson, muere en el transcurso de una misión y es sustituido por el impredecible y temerario sargento William James. Cuando falta poco para que la brigada sea relevada, el imprudente comportamiento de James hará que dos de sus subordinados, se planteen seriamente el riesgo que corren.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Bélica"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt2381249",
+      "type": "movie",
+      "name": "Misión imposible: Nación secreta",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/q5twcJdIx9Swtl7CyzfvgQckWVK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vYIUN5rrCncHFY8WvcuXQlM4hk5.jpg",
+      "releaseInfo": "2015",
+      "description": "Con la FMI disuelta y Ethan Hunt abandonado a su suerte, el equipo tiene que enfrentarse contra el Sindicato, una red de agentes especiales altamente preparados y entrenados. Estos grupos están empeñados en crear un nuevo orden mundial mediante una serie de ataques terroristas cada vez más graves. Ethan reúne a su equipo y une sus fuerzas con la agente británica renegada Ilsa Faust, quien puede que sea o no miembro de esta nación secreta, mientras el grupo se va enfrentando a su misión más imposible hasta la fecha…",
+      "genres": [
+        "Acción",
+        "Aventura"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1225831",
+      "type": "movie",
+      "name": "Historias extraordinarias",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/SwsmyVX0LAHIGP1YCHPxdJzwBu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a2Equ3sr2n3uE3IUe5y7u1wswsf.jpg",
+      "releaseInfo": "2008",
+      "description": "X llega a un pequeño pueblo y es testigo de un acto violento; Z toma el trabajo de un gerente muerto y descubre que tenía un cuaderno escrito en código y un mapa; H es contratado para bajar por un río e investigar una serie de misteriosos monolitos construidos en la orilla.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0327056",
+      "type": "movie",
+      "name": "Mystic River",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/b6j7T4uBjXdG8FBMuDFsHttgIK2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4ycpMe25LYpzGW42U9amyW9gM53.jpg",
+      "releaseInfo": "2003",
+      "description": "Cuando Jimmy Markum, Dave Boyle y Sean Devine eran unos niños que crecían juntos en un peligroso barrio obrero de Boston, pasaban los días jugando al hockey en la calle. Pero, un día, a Dave le ocurrió algo que marcó para siempre su vida y las de sus amigos. Veinticinco años más tarde, otra tragedia los vuelve a unir: el asesinato de Katie, la hija de 19 años de Jimmy. A Sean, que es policía, le asignan el caso; pero también tiene que estar muy pendiente de Jimmy porque, en su desesperación, está intentando tomarse la justicia por su mano.",
+      "genres": [
+        "Suspense",
+        "Drama",
+        "Misterio",
+        "Crimen"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt8999762",
+      "type": "movie",
+      "name": "The Brutalist",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3BwkIAjAdQY5Nn4HqDuXue5IZx6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hmZnqijPaaACjenDkrbWcCmcADI.jpg",
+      "releaseInfo": "2024",
+      "description": "Cuando el visionario arquitecto László Toth y su esposa Erzsébet huyen de la Europa de posguerra en 1947 para reconstruir su legado y ver el nacimiento de la América moderna, sus vidas cambian a causa de un misterioso y adinerado cliente.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt10366206",
+      "type": "movie",
+      "name": "John Wick 4",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mj2Z9HnRSIEk3n7yVPoOY4Uzzfh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7I6VUdPj6tQECNHdviJkUHD2u89.jpg",
+      "releaseInfo": "2023",
+      "description": "John Wick descubre un camino para derrotar a la Alta Mesa. Pero para poder ganar su libertad, Wick deberá enfrentarse a un nuevo rival con poderosas alianzas en todo el mundo, capaz de convertir a viejos amigos en enemigos.",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Crimen"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0242994",
+      "type": "movie",
+      "name": "Va savoir",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/cibH23kxwpKeZmUKinPthlbNvsC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xQv1lUPeqFEaQHmsAlys6YXbsWk.jpg",
+      "releaseInfo": "2001",
+      "genres": [
+        "Drama",
+        "Comedia",
+        "Romance"
+      ],
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt2402927",
+      "type": "movie",
+      "name": "Carol",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fjuwXnCTg54axtd4O3Mhpm5akts.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2giW19Qb8Lmyd5XCyVU2avABvhZ.jpg",
+      "releaseInfo": "2015",
+      "description": "Nueva York, años 50. Therese Belivet es una joven dependienta de una tienda de Manhattan que sueña con una vida mejor cuando un día conoce a Carol Aird, una mujer elegante y sofisticada que se encuentra atrapada en un matrimonio infeliz. Entre ellas surge una conexión inmediata que irá haciéndose más intensa y profunda, cambiando la vida de ambas para siempre.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0435761",
+      "type": "movie",
+      "name": "Toy Story 3",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yBSISwqix2z0JiwIrM3r6fiI6Cm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg",
+      "releaseInfo": "2010",
+      "description": "Sabiendo que su dueño Andy, que ya no es un niño, se prepara para ir a la universidad, el vaquero Woody, el astronauta Buzz y el resto de sus amigos juguetes comienzan a preocuparse ante su incierto futuro. Efectivamente todos acaban en una guardería, donde por ejemplo la muñeca Barbie conocerá al guapo Ken. Esta reunión de nuestros amigos con otros nuevos juguetes no será sino el inicio de un montón de trepidantes y divertidas aventuras.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0320193",
+      "type": "movie",
+      "name": "Oasis",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/pWKdRKC0QGieK5d3ju8tiQYwpKS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zUnF9O3Wy8XVtz9GXgouA4k8Gu2.jpg",
+      "releaseInfo": "2002",
+      "description": "Historia de amor entre un hombre que acaba de salir de la cárcel y una mujer que sufre de una parálisis cerebral. Aclamado film ganador de numerosos premios en festivales. (FILMAFFINITY)",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0212712",
+      "type": "movie",
+      "name": "2046",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/93i0MALIu2r1IxTOp4gLsWmgWrC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8ASGDbVRdK0UX71fV7oknkquS7k.jpg",
+      "releaseInfo": "2004",
+      "description": "Él era escritor. Creía escribir sobre el futuro, pero en realidad era el pasado. En su novela, un misterioso tren salía de cuando en cuando con dirección al año 2046. Todos los que subían a él lo hacían con el mismo propósito: recobrar los recuerdos perdidos. Se decía que en 2046 nada cambiaba. Nadie sabía a ciencia cierta si eso era verdad, porque ninguno de los que viajaron regresó jamás. Con una excepción. Él estuvo allí. Se marchó voluntariamente.",
+      "genres": [
+        "Drama",
+        "Ciencia ficción",
+        "Romance"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt2278871",
+      "type": "movie",
+      "name": "La vida de Adèle",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/en27JWtPoF2nsWPqFoI8lj3y66d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bEmPrq7Y4MubVATOCtOacY3eXQ5.jpg",
+      "releaseInfo": "2013",
+      "description": "Adèle tiene quince años y sabe que lo normal es salir con chicos, pero tiene dudas sobre su sexualidad. Una noche conoce y se enamora inesperadamente de Emma, una joven con el pelo azul. La atracción que despierta en ella una mujer que le muestra el camino del deseo y la madurez, hará que Adèle tenga que sufrir los juicios y prejuicios de familiares y amigos. Adaptación de la novela gráfica \"Blue\", de Julie Maroh.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0478304",
+      "type": "movie",
+      "name": "El árbol de la vida",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5Zc2JGtIX4CGaVFwrHX72Okuek8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/krDjqWqLAewVYiU8fDQLHO7gPmf.jpg",
+      "releaseInfo": "2011",
+      "description": "Jack es un niño que vive con sus hermanos y sus padres en la Norteamérica de los años cincuenta. Mientras que su madre encarna el amor y la ternura en el seno familiar, su padre representa la severidad, pues se cree obligado a enseñarle a enfrentarse a un mundo hostil. Así, este viaje que comienza con la pérdida de la inocencia llegará hasta nuestros días, con Jack ya adulto recordando ciertos momentos trascendentes de su infancia, y la influencia de éstos en lo que él es ahora, y en lo que representa en su vida espiritual el recuerdo de su familia.",
+      "genres": [
+        "Drama",
+        "Fantasía"
+      ],
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0363589",
+      "type": "movie",
+      "name": "Elephant",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/nDony6FyytrekJ3ev9iC29kwhbh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n9irXcigQGlcub5JJ6RV1EdDW1J.jpg",
+      "releaseInfo": "2003",
+      "description": "Recreación de la matanza perpetrada por dos adolescentes en el instituto Columbine. Es un día cualquiera de otoño, y todos los estudiantes hacen su vida rutinaria: Eli, camino de clase, convence a una pareja de rockeros para hacerles unas fotos. Nate termina su entrenamiento de fútbol y queda con su novia Carrie para comer. John deja las llaves del coche de su padre en la conserjería del instituto para que las recoja su hermano. Pero ese día no será como los demás...",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt28607951",
+      "type": "movie",
+      "name": "Anora",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/n5wEFSLkm2fCtN0FVAuphrCAjf8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
+      "releaseInfo": "2024",
+      "description": "Anora, una joven prostituta de Brooklyn, tiene la oportunidad de vivir una historia de Cenicienta cuando conoce e impulsivamente se casa con el hijo de un oligarca. Cuando la noticia llega a Rusia, su cuento de hadas se ve amenazado, ya que los padres parten hacia Nueva York para intentar conseguir la anulación del matrimonio.",
+      "genres": [
+        "Drama",
+        "Comedia",
+        "Romance"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt29002950",
+      "type": "movie",
+      "name": "Resurrection",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vQZK421erWKR5PgF4pbz0lp4o3o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gry8VX2ssomFFv0ogcmlv3ZGUWd.jpg",
+      "releaseInfo": "2025",
+      "description": "En un mundo donde la humanidad ha perdido la capacidad de soñar, una criatura sigue fascinada por las ilusiones que se desvanecen del mundo onírico. Este monstruo, a la deriva en la ensoñación, se aferra a visiones que nadie más puede ver… hasta que aparece una mujer. Dotada del raro poder de percibir estas ilusiones tal como son, decide adentrarse en los sueños del monstruo, decidida a descubrir la verdad que se oculta en su interior.",
+      "genres": [
+        "Ciencia ficción",
+        "Fantasía",
+        "Drama"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt3460252",
+      "type": "movie",
+      "name": "Los odiosos ocho",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7DYGdFT4gtiD5BI6xyOU6v0XXvi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dqQIgYgP65tAOcgzXzjbqOQ2BV9.jpg",
+      "releaseInfo": "2015",
+      "description": "Seis, ocho o doce años después de la Guerra de Secesión, una diligencia avanza a toda velocidad por el invernal paisaje de Wyoming. Los pasajeros, el cazarrecompensas John Ruth y su fugitiva Daisy Domergue, intentan llegar rápidamente al pueblo de Red Rock, donde Ruth, conocido en estos lares como 'el Verdugo', entregará a Domergue a la justicia. Por el camino, se encuentran con dos desconocidos: el mayor Marquis Warren, un antiguo soldado negro de la Unión convertido en cazarrecompensas de mala reputación, y Chris Mannix, un renegado sureño que afirma ser el nuevo sheriff del pueblo. Como una ventisca está a punto de alcanzarlos, Ruth, Domergue, Warren y Mannix se refugian en la Mercería de Minnie, una parada para diligencias de un puerto de montaña. Cuando llegan al local de Minnie, en lugar de recibirlos su dueña, se topan con cuatro rostros desconocidos.",
+      "genres": [
+        "Drama",
+        "Misterio",
+        "Western"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0456149",
+      "type": "movie",
+      "name": "La muerte del Sr. Lazarescu",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dyX6G3czniWmBlkATal6jjf4DFi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pU10J7w0FBaxStZXokKW0adLU16.jpg",
+      "releaseInfo": "2005",
+      "description": "El señor Lazarescu es viudo y vive solo en un apartamento con sus tres gatos. Su hija Bianca se marchó a vivir a Canadá. Una noche, el solitario anciano se siente mal y llama a una ambulancia. Lo llevan a un hospital, y desde allí a otro y a otro más, pero en ninguno pueden atenderlo. Mientras tanto, su estado de salud se va agravando rápidamente.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt1714915",
+      "type": "movie",
+      "name": "Sólo los amantes sobreviven",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/uQoyZrXqkQGTwsBbqTqzz5t3sxL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dwFvtGZ6fUsU9YRWHXbAOXwNQkq.jpg",
+      "releaseInfo": "2013",
+      "description": "Adam es un músico \"underground\" deprimido y decepcionado por la situación que está viviendo a consecuencia de las últimas actividades humanas. Adam y Eve, su amante desde hace siglos, son dos vampiros apasionados por la literatura y la música que luchan por sobrevivir en un mundo donde los seres humanos son simples zombies cuya sangre es incomestible para ellos. Pero el feliz romance pronto se ve alterado por la llegada de la incontrolable hermana pequeña de Eve, que intentará por todos los medios acabar con su relación.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Fantasía"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt12477480",
+      "type": "movie",
+      "name": "Decision to Leave",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/z9Tk2tkXL2zmbAuYr8staL0SZWO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y7efrL5RlIRsGfrhcaiP35V1x2g.jpg",
+      "releaseInfo": "2022",
+      "description": "Hae-Joon, un veterano detective, investiga la sospechosa muerte de un hombre en la cima de una montaña. Pronto, comenzará a sospechar de Sore, la mujer del difunto, mientras la atracción que siente por ella le desestabilizará.",
+      "genres": [
+        "Suspense",
+        "Misterio",
+        "Romance"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt2076220",
+      "type": "movie",
+      "name": "Holy Motors",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/q4QYQ8YfPtO5ohDMiRMSrSY00nK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dCuwNZp2DLOWr8qV0GDBHINhVZM.jpg",
+      "releaseInfo": "2012",
+      "description": "\"Holy Motors\" narra 24 horas en la vida de un ser con múltiples caras: asesino, mendigo, ejecutivo, monstruo, padre de familia... El protagonista tiene una identidad completamente distinta en cada una de estas vidas. Encarna personajes como si se tratase de una película dentro de una película. ¿Pero dónde están las cámaras, el equipo de cine, el escenógrafo? ¿Y dónde está su casa, su refugio?",
+      "genres": [
+        "Drama",
+        "Fantasía"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt10944760",
+      "type": "movie",
+      "name": "Titane",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/A9hn97x78cIJbJL1EjXsqYjR7k6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dVOlJVHYRWx7DhMQRNLnbf5bT1q.jpg",
+      "releaseInfo": "2021",
+      "description": "Una mujer con una placa de metal en la cabeza, secuela de un accidente de coche que sufrió de niña, se embarca en un viaje de lo más extraño. Por el camino se cruza con un bombero que, tras diez años de búsqueda, acaba de reencontrarse con su hijo desaparecido.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Terror"
+      ],
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Dune",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "releaseInfo": "2021",
+      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Parte dos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "releaseInfo": "2024",
+      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt21284358",
+      "type": "movie",
+      "name": "Cerrar los ojos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4hOcyjkcOiCdxW5grPLFYkXgbjm.jpg",
+      "releaseInfo": "2023",
+      "description": "Años después de su misteriosa desaparición, Julio Arenas, un famoso actor español, vuelve a ser noticia gracias a un programa de televisión.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0443844",
+      "type": "movie",
+      "name": "Los amantes habituales",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/utkfH0Np6bz0XgHOiBdDGkRuaLi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e6rmXm2b3OcmHjPDGfVYta0shwy.jpg",
+      "releaseInfo": "2005",
+      "description": "François, un joven poeta, participa en las revueltas de Mayo del 68, en París. Entre la bruma y la confusión, ve a la bella Lilie, a la que conocerá, un año después, en una fiesta en casa de un amigo. Entre ellos nacerá un amor intenso y tierno que hará revivir la ilusión tras el desencanto de la revolución perdida. El sexo, la poesía, el opio, la pintura y la escultura, serán los nuevos territorios frecuentados por el grupo de jóvenes revolucionarios que verán cómo el mundo que habían querido construir se irá desmoronando poco a poco.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt1149362",
+      "type": "movie",
+      "name": "La cinta blanca",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/A67089E4rWUdX7iNWePO9FvwpoM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9Cxi5RQzYAlkNI5FROWkoKgiNkJ.jpg",
+      "releaseInfo": "2009",
+      "description": "En 1913, en vísperas de la Gran Guerra (1914-1918), extraños acontecimientos, que poco a poco toman carácter de castigo ritual, se dan cita en un pequeño pueblo protestante del norte de Alemania. Los niños y adolescentes del coro del colegio y de la iglesia dirigido por el maestro, sus familias, el barón, el encargado, el médico, la comadrona, y los granjeros conforman una historia que reflexiona sobre los orígenes del nazismo en vísperas de la I Guerra Mundial.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0338013",
+      "type": "movie",
+      "name": "¡Olvídate de mí!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2bHEXzzccUsBNOS6rn9uvi3vAGW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+      "releaseInfo": "2004",
+      "description": "Una mujer usa los servicios de una empresa para borrar de su memoria todo recuerdo de su ex pareja. Ofendido, el hombre intenta hacer lo mismo que ella, pero el proceso no sucede según lo esperado y el protagonista debe atravesar la gigantesca marea de recuerdos de su propio cerebro para recomponer las cosas.",
+      "genres": [
+        "Ciencia ficción",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0204700",
+      "type": "movie",
+      "name": "Problema cada día",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/30rGel8D22qKRvTdoO5AH1IQbcQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/urnjWgyzMA6vz7irUqzfNqgqdMU.jpg",
+      "releaseInfo": "2001",
+      "description": "El avión avanza silencioso a través de la noche, de Estados Unidos hacia París. Shane brinda con June, su joven esposa. Una vez que se duerme reclinada en su hombro, éste se deja penetrar un instante por el dolor que le produce la pesadilla que le espera vivir: en París, Léo no sale a recibir a Shane, no sale a recibir a a nadie. Está excluído de los hospitales, de los laboratorios donde se dedicaba a la investigación. Busca cobijo en Corea, en sus andanzas, en su coto de caza.",
+      "genres": [
+        "Drama",
+        "Terror",
+        "Suspense"
+      ],
+      "imdbRating": "5.8"
+    },
+    {
+      "id": "tt1527186",
+      "type": "movie",
+      "name": "Melancolía",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bJJmeU3s1xnvUNRM2SGIEzjZReY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qzrS5ShZZPsPdhM5ZbcQKG7fwFo.jpg",
+      "releaseInfo": "2011",
+      "description": "Justine y Michael celebran su boda con una suntuosa fiesta en casa de su hermana y su cuñado. Mientras tanto, el planeta Melancolía se dirige hacia la Tierra...",
+      "genres": [
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0477348",
+      "type": "movie",
+      "name": "No es país para viejos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/x9sQnOXhvec93L6cfWMGIx7BS4h.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+      "releaseInfo": "2007",
+      "description": "El veterano de la Guerra de Vietnam ahora cazador Llewellyn Moss descubre por casualidad una sangrienta escena en algún lugar de la frontera entre Texas y México, mientras estaba cazando algunos animales en el árido paisaje. Se trata de un negocio que se cerró mal entre contrabandistas de drogas y algunos hombres locales de la zona, provocando la muerte de varios de ellos. Además de los cuerpos y paquetes de heroína, Llewellyn descubre en una maleta algo más de dos millones de dólares. Cuando Llewellyn toma la maleta con el dinero, provoca una reacción en cadena de catastrófica violencia y una carrera sangrienta de los que quieren darle caza.",
+      "genres": [
+        "Crimen",
+        "Suspense",
+        "Western"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt1441395",
+      "type": "movie",
+      "name": "Under the Skin",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/u1k9LrMLcot2XsTaGLPblZ8Dmss.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eS5OdKN3kRZXQbWRSSCJ4Gh0z26.jpg",
+      "releaseInfo": "2014",
+      "description": "Un alien asume la forma de una atractiva mujer y deambula por las calles de Escocia, llevando a hombres solitarios y confiados a su destino fatal en la adaptación surrealista de la novela homónima de Michel Faber.",
+      "genres": [
+        "Suspense",
+        "Ciencia ficción",
+        "Drama"
+      ],
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt1189073",
+      "type": "movie",
+      "name": "La piel que habito",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qLOboFiCtFZXkJJCz0nl5NgXUV1.jpg",
+      "releaseInfo": "2011",
+      "description": "Desde que su mujer murió quemada en un accidente de coche, el Dr. Ledgard, eminente cirujano plástico, se interesa por la creación de una nueva piel con la que hubiera podido salvarla. Doce años después consigue cultivarla en su laboratorio, aprovechando los avances de la terapia celular. Para ello no dudará en traspasar una puerta hasta ahora terminantemente vedada: la transgénesis con seres humanos. Pero ese no será el único crimen que cometerá...",
+      "genres": [
+        "Drama",
+        "Terror",
+        "Misterio",
+        "Suspense"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0468569",
+      "type": "movie",
+      "name": "El caballero oscuro",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8QDQExnfNFOtabLDKqfDQuHDsIg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+      "releaseInfo": "2008",
+      "description": "Batman/Bruce Wayne regresa para continuar su guerra contra el crimen. Con la ayuda del teniente Jim Gordon y del Fiscal del Distrito Harvey Dent, Batman se propone destruir el crimen organizado en la ciudad de Gotham. El triunvirato demuestra su eficacia, pero, de repente, aparece Joker, un nuevo criminal que desencadena el caos y tiene aterrados a los ciudadanos.",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Crimen"
+      ],
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0427312",
+      "type": "movie",
+      "name": "Grizzly Man",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/zuZWpcuye25rpsiZ4XzsAvmLDHG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fTEvG1sGTVKHgiz4NyZBqPetM3i.jpg",
+      "releaseInfo": "2005",
+      "description": "Entre 1990 y 2003, Timothy Treadwell, camarero, actor ocasional y ex-alcohólico, pasó catorce veranos conviviendo con los osos grizzly. Él mismo grabó con su cámara de vídeo sus estancias en Alaska y su obsesiva relación con los plantígrados (unas cien horas). Werner Herzog usó parte de este material. El último verano, uno de los osos atacó a Timothy y a su novia Annie.",
+      "genres": [
+        "Documental"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0477731",
+      "type": "movie",
+      "name": "Síndromes y un siglo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1XUMd93PRMUkCtE2NWn0zQb1NC6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zxxmSDnl5OwIxOmWQbgPvjmSRv3.jpg",
+      "releaseInfo": "2006",
+      "description": "Inspirada en la historia de amor real de los padres del director, ambos médicos, y los recuerdos del propio director.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt0443706",
+      "type": "movie",
+      "name": "Zodiac",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gmoypdRU7rCJZZrZFKGirONbgrI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3zCPI4JFc54xvLaJ71oI2KoP3az.jpg",
+      "releaseInfo": "2007",
+      "description": "El Asesino del Zodiaco mató, entre 1966 y 1978, a numerosas personas en San Francisco, al tiempo que enviaba a los medios de comunicación cartas con pistas. La acción se centra en las largas pesquisas de dos detectives que intentaron darle caza y en las investigaciones de dos periodistas que trataron de averiguar su identidad...",
+      "genres": [
+        "Crimen",
+        "Misterio",
+        "Suspense"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0338564",
+      "type": "movie",
+      "name": "Juego sucio (Infernal Affairs)",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mysrlEo9tI97grfucr75fRwrTcf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Mm5l3TcKGynSNto0eyRJgBrkJ7.jpg",
+      "releaseInfo": "2002",
+      "description": "Ming es un topo infiltrado en el departamento de policía. Se hizo policía a los 18 años siguiendo las órdenes del jefe de una sociedad secreta de carácter criminal. Por su parte, Yan es un topo de la policía infiltrado en la banda desde hace ya diez años. Ambos se sienten cada vez más atrapados en esos mundos a los que no pertenecen.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Crimen"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0212720",
+      "type": "movie",
+      "name": "A.I. Inteligencia Artificial",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5WeNxarV4DNRnuBvUmj5CuwIMbJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
+      "releaseInfo": "2001",
+      "description": "En un futuro donde los avances científicos hacen posible la existencia, los humanos confían todos los aspectos de sus vidas a sofisticados robots denominados Mecas. La emoción es la última frontera en la evolución de las máquinas. Pero cuando un avanzado niño robótico llamado David es programado para amar, los humanos no están preparados para las consecuencias.",
+      "genres": [
+        "Drama",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt1235166",
+      "type": "movie",
+      "name": "Un profeta",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/masLEe2o34cGODUxJ19g1iD0oXf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/CZJ0dZEcbSKdaymUYl3UHqwtbA.jpg",
+      "releaseInfo": "2009",
+      "description": "Condenado a seis años de prisión, Malik El Djebena no sabe leer ni escribir. Cuando llega a la cárcel completamente solo, parece más joven y frágil que los demás presos. Tiene 19 años. Arrinconado por el cabecilla de la banda de corsos que domina la prisión, le encomiendan una serie de “misiones” que debe cumplir para hacerse más fuerte y ganarse la confianza del líder. Pero Malik es valiente y aprende rápido, e incluso se atreve a hacer sus propios planes.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0405159",
+      "type": "movie",
+      "name": "Million Dollar Baby",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3mNb5EaO5HfgrxZGx917c8kNp6E.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
+      "releaseInfo": "2004",
+      "description": "Frankie Dunn, después de haber entrenado y representado a los mejores púgiles, regenta un gimnasio con la ayuda de Scrap, un ex-boxeador que, además, es su único amigo. Frankie es un hombre solitario y adusto que se refugia desde hace años en la religión buscando una redención que no llega. Un día, entra en su gimnasio Maggie Fitzgerald, una voluntariosa chica que quiere boxear y que está dispuesta a luchar denodadamente para conseguirlo. Pero lo que más desea y necesita es que alguien crea en ella. Frankie la rechaza alegando que es demasiado mayor y que, además, él no entrena a chicas. Pero Maggie no se rinde y se machaca cada día en el gimnasio, con el único apoyo de Scrap. Finalmente, convencido de la inquebrantable determinación de Maggie, Frankie decide entrenarla.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt20259142",
+      "type": "movie",
+      "name": "Misterios de Lisboa",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mwU4btZQzJkUMRDtPtJGnpcUPpF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yUnQ34Iv0whw8qh4ai5R5NeJE0i.jpg",
+      "releaseInfo": "2010",
+      "description": "Siglo XIX. A través de un viaje de Portugal a Francia, Italia e incluso Brasil, asistimos a una vorágine de aventuras y fugas, coincidencias y revelaciones, romances, pasiones violentas y venganzas. En Lisboa, una ciudad llena de intrigas e identidades falsas, varios personajes están vinculados de una u otra manera al destino de Pedro da Silva, un huérfano que vive en un internado: el padre Dinis, un descendiente de aristócratas libertinos, que se convierte en héroe defensor de la justicia, una condesa enloquecida por los celos y sedienta de venganza, un próspero hombre de negocios que hizo fortuna como pirata sanguinario... Todos estos personajes tienen un interés común: averiguar la verdadera identidad de Pedro da Silva.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0434008",
+      "type": "movie",
+      "name": "Election",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9Xe32jj6hlf9M1Zy0hDgLvPqZCH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uPk8qtv5noHUOnV26ekuoABAEMH.jpg",
+      "releaseInfo": "2005",
+      "description": "Ha llegado la hora, como sucede cada dos años, para los miembros más veteranos de la tríada más antigua de Hong Kong –la Wo Shing Society– de elegir a su nuevo líder. Las rivalidades feroces emergen entre los dos candidatos a hacerse con el cargo. Lok (Simon Yam) es el favorito para ganar, pero su rival, Big D (Tony Leung Ka-Fai), no se detendrá ante nada para que eso cambie, incluyendo ir en contra de años de tradición e influenciar el voto con el dinero y la violencia. Una lucha por el poder que amenaza con partir a la tríada en dos. ¿Podrá la Wo Shing Society mantener el equilibrio entre sus métodos tradicionales de fraternidad y el mundo de los negocios del siglo XXI?",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt9231040",
+      "type": "movie",
+      "name": "First Cow",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2iVwP1Ou65Ltb4KacvdrcWm53Lr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8P3qur5Xh6dsH6xmZ1O2XS7vnc2.jpg",
+      "releaseInfo": "2020",
+      "description": "Narra la historia de un cocinero contratado por una expedición de cazadores de pieles, en el estado de Oregón, en la década de 1820. También la de un misterioso inmigrante chino que huye de unos hombres que le persiguen, y de la creciente amistad entre ambos en un territorio hostil.",
+      "genres": [
+        "Drama",
+        "Historia",
+        "Western"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0490215",
+      "type": "movie",
+      "name": "Silencio",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7U9ltw1jcv36Rhf9uG889LAV8vC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2tE0A6WjLowwQOUY8se1Xlf3O6U.jpg",
+      "releaseInfo": "2016",
+      "description": "Dos sacerdotes jesuitas, Sebastião Rodrigues y Francisco Garupe, viajan al Japón del siglo XVII que, bajo el shogunato Tokugawa, prohibió el catolicismo y casi todos los contactos extranjeros. Allí son testigos de la persecución de los cristianos japoneses a manos de su propio gobierno, que desea purgar Japón de toda influencia occidental. Eventualmente los sacerdotes se separan y Rodrigues viaja por el campo, preguntándose por qué Dios permanece en silencio mientras sus hijos sufren.",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "La sustancia",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/4cJyrYA7I29QabrQ0S89N1iWUV2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+      "releaseInfo": "2024",
+      "description": "'Tú, pero mejor en todos los sentidos'. Esa es la promesa de la sustancia, un producto revolucionario basado en la división celular, que crea un alter ego más joven, más bello, más perfecto.",
+      "genres": [
+        "Terror",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt1660379",
+      "type": "movie",
+      "name": "Casa de tolerancia",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2yGFjciHSU0u9fJEzDHe7Co4Exy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rVbpucPpRyFXYV73AiCOrKknNJw.jpg",
+      "releaseInfo": "2011",
+      "description": "París, principios del siglo XIX. Está ambientada en un lupanar, en el que un hombre desfigura el rostro de una prostituta. La cicatriz resultante dibuja en su cara una sonrisa trágica que la marcará de por vida.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt4048272",
+      "type": "movie",
+      "name": "Toni Erdmann",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3S7lwDT9pA0TbSbZGZdScaQDBSX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dwBdfo10gulOpTpmlJMczr5GhZ6.jpg",
+      "releaseInfo": "2016",
+      "description": "Inès trabaja en una gran empresa alemana establecida en Bucarest. Su vida está perfectamente organizada hasta que su padre Winfried llega de improvisto y le pregunta ”¿eres feliz?”. Tras su incapacidad para responder, sufre un profundo cambio. Ese padre que a veces estorba y que la avergüenza un poco le va a ayudar a dar nuevamente sentido a su vida gracias a un personaje imaginario: el divertido Toni Erdmann.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0375063",
+      "type": "movie",
+      "name": "Entre copas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ae4kP6wQsBEmDUO8pZ1UVk9WCA7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zmuRxro8AxPDjACjXTIIDCUNwDl.jpg",
+      "releaseInfo": "2004",
+      "description": "Miles, un profesor de instituto divorciado y escritor frustrado, y su amigo Jack, un ex-actor famoso a punto de casarse, se embarcan un buen día en un viaje a través de la ruta vinícola de California. Durante el viaje conocerán a dos mujeres y se preguntarán acerca del rumbo que tienen sus vidas, acerca de la felicidad y de sus relaciones pasadas, presentes y futuras.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0460480",
+      "type": "movie",
+      "name": "Juventud en marcha",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/cGPkNPDwAwbUP2zDlygxbRreO1v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tVYETgmandqHmUpwf68yXAuXpm3.jpg",
+      "releaseInfo": "2006",
+      "description": "Ventura es un obrero jubilado procedente de Cabo Verde que vive en las afueras de Lisboa. Su esposa lo acaba de abandonar, y él se pasa los días deambulando entre el ruinoso alojamiento en el que pasó los últimos 34 años y su nueva residencia, un piso de protección oficial recién construido. Ni él mismo sabe cuántos hijos tiene, ya que todas las pobres almas con las que se encuentra le tratan como padre, aunque no tenga reconocido a ninguno.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt5104604",
+      "type": "movie",
+      "name": "Isla de perros",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/qNsQyfCdgt7ojrf6bGOxXmYvCLN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jB5zHG1eHh0OC1S61itXNApZlLD.jpg",
+      "releaseInfo": "2018",
+      "description": "Un Japón distópico, dentro de 20 años. La saturación canina ha alcanzado proporciones de epidemia en Megasaki. Un brote de gripe canina se propaga, por eso, el Mayor Kabayashi dicta una orden de emergencia decretando la cuarentena. Isla Basura es el lugar donde se evacua a todos los perros. Allí, un grupo de aterradores perros alfa, encabezados por Chief, han perdido toda esperanza de volver con sus dueños. Hasta que un día aparece Atari, un niño de 12 años, sobrino del malvado Mayor, que llega hasta la isla pilotando un avión. Su objetivo es buscar a su perro Spots. Esté donde esté, el niño y la manada perruna lo encontrarán.",
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Animación"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0456396",
+      "type": "movie",
+      "name": "El niño",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oQHsepdRyoCMnNyiIYYPHRko6tB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rCNR48c7ysIXmF2uqn8alwF4HKi.jpg",
+      "releaseInfo": "2005",
+      "description": "Bruno tiene veinte años. Sonia, dieciocho. Son una pareja que sobrevive en los suburbios de Lieja, gracias a que ella cobra un subsidio mientras que él y su banda se dedican al robo. Cuando Sonia da a luz a su hijo Jimmy, entonces empieza a preguntarse si Bruno será capaz de comportarse como un buen padre o seguirá viviendo como siempre de sus trapicheos.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt4768776",
+      "type": "movie",
+      "name": "Ahora sí, antes no",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tjiXAcXsHni5VNvAGGeCJKn9eoN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vOPqsZ8DFfbeuwqjFh5hGW47nTD.jpg",
+      "releaseInfo": "2015",
+      "description": "Un director de cine independiente sale a cenar y se encuentra con una pintora. Los dos empiezan a hablar tras este encuentro fortuito, pero las cosas empiezan a cambiar cuando ella hace una pregunta difícil de responder. A partir de ese instante, nada será igual.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt3235888",
+      "type": "movie",
+      "name": "It Follows",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/r0G73SD2Ij0BQGgKqkjjO6Mx4wn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ikaRI4yMxKOje5SmOlAhOBUnicL.jpg",
+      "releaseInfo": "2015",
+      "description": "Jay, de 18 años, tiene su primer encuentro sexual con su novio en la parte trasera del coche. Tras el hecho, aparentemente inocente, la situación se pone algo tensa cuando su novio hace que ella se desmaye aplicándole cloroformo.  Al despertar, el novio le explica que lo hizo para ahuyentar a una serie de espíritus que lo acosan. A partir de ese momento, es Jay quien sufrirá las consecuencias de ese acoso, encontrándose sumergida en visiones y pesadillas; teniendo la sensación de que alguien o algo la observa.",
+      "genres": [
+        "Terror",
+        "Misterio"
+      ],
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt19770238",
+      "type": "movie",
+      "name": "Aftersun",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/zJd2NwGzciSMppCHividNSROIZR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4jdduww9j5RyzO4ITRcuBFhqNN1.jpg",
+      "releaseInfo": "2022",
+      "description": "Sophie reflexiona sobre la alegría compartida y la melancolía privada de unas vacaciones que hizo con su padre veinte años atrás. Los recuerdos reales e imaginarios llenan los espacios entre las imágenes mientras intenta reconciliar al padre que conoció con el hombre que no conoció.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0399146",
+      "type": "movie",
+      "name": "Una historia de violencia",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rZLpsfxj2qKbJzSzXiKFYrRIeB1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dwdZKVRjMqIGLDkdWAU0qs3VdU.jpg",
+      "releaseInfo": "2005",
+      "description": "Tom Stall lleva una vida feliz y tranquila con su mujer –abogada– y sus dos hijos en la pequeña ciudad de Millbrook (Indiana) hasta que una noche su existencia idílica se ve destrozada cuando frustra un violento intento de robo en su restaurante. Tom percibe el peligro y salva a sus clientes y amigos matando en defensa propia a dos criminales buscados por la justicia. Aplaudido como un héroe, la vida de Tom cambia de la noche a la mañana y de repente se encuentra convertido en el centro de atención de todos los medios de comunicación. Incómodo con esta fama no buscada, intenta volver a su vida normal, pero un hombre amenazante y misterioso llega a la ciudad para enfrentarse a él porque cree que Tom es el hombre con quien tiene una cuenta pendiente del pasado.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Crimen"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt14039582",
+      "type": "movie",
+      "name": "Drive my car",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/iGm0oHpKzFo7z73z82KL1cy9iMX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r6aqhlmJmu8Dv5E7QYEruaEXKYm.jpg",
+      "releaseInfo": "2021",
+      "description": "Pese a no ser capaz de recuperarse de un drama personal, Yusuke Kafuku, actor y director de teatro, acepta montar la obra 'Tío Vania' en un festival de Hiroshima. Allí, conoce a Misaki, una joven reservada que le han asignado como chófer. A medida que pasan los trayectos, la sinceridad creciente de sus conversaciones les obliga a enfrentarse a su pasado.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0335266",
+      "type": "movie",
+      "name": "Lost in Translation",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ybXq8xTs6VMx3hM4RDYMXaDZwcz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6ITVHoipvxAS8luzKtHTbPaHLtT.jpg",
+      "releaseInfo": "2003",
+      "description": "Bob Harris y Charlotte son dos norteamericanos que se encuentran en Tokio. Bob es una estrella de cine de mediana edad que ha venido a rodar un anuncio. Charlotte es una mujer joven que acompaña a todas partes a su marido, un fanático del trabajo. Incapaces de dormir, los caminos de Bob y Charlotte se cruzan por casualidad y no tardará en nacer entre ellos una sorprendente amistad. Se aventuran juntos en la vida nocturna de Tokio, comparten inolvidables experiencias con los habitantes de la ciudad y terminan descubriendo una nueva manera de ver la vida.",
+      "genres": [
+        "Drama",
+        "Comedia",
+        "Romance"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt2494362",
+      "type": "movie",
+      "name": "Bone Tomahawk",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rFAE4LhOsjevrhUmYoVtRLuy6I6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/orXMq2jZy8wFmePv7zXS2Kor7Ug.jpg",
+      "releaseInfo": "2015",
+      "description": "A la localidad de Bright Hope llega un forastero que rápidamente despierta las sospechas del sheriff, que termina por arrestarlo tras dispararle en la pierna. Samantha O'Dwyer se encarga de extraerle la bala en el calabozo. Pero esa noche un joven en un establo es asesinado y el ayudante del sheriff, la Sra. O'Dwyer y el detenido han desaparecido. Siguiendo la única pista que tiene, una flecha india, el sheriff buscará a la joven con la ayuda de algunos hombres, entre ellos un vaquero y un anciano.",
+      "genres": [
+        "Drama",
+        "Terror",
+        "Western"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0430357",
+      "type": "movie",
+      "name": "Corrupción en Miami",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/nvS3fyzSBVDMP6wjQKo0Z8GVWo3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jYhMlpOJMIiDTGcwZsKikZ7FShq.jpg",
+      "releaseInfo": "2006",
+      "description": "En Miami, ciudad en la que los barones de la droga procedentes del Tercer Mundo se codean con industrias corporativas de miles de millones de dólares, “Sonny” Crockett y Ricardo Tubbs, se enteran de que un soplo en las altas esferas ha causado la muerte de dos agentes federales y la masacre de una familia. La investigación de los dos detectives no tarda en llevarlos ante la puerta de los brutales asesinos de la Hermandad Aria y de una sofisticada red de traficantes globalizados protegidos internacionalmente.",
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt16426418",
+      "type": "movie",
+      "name": "Rivales",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/Aiqfn4XtXUPr7QNsDsAKNQ1aOKV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4CcUgdiGe83MeqJW1NyJVmZqRrF.jpg",
+      "releaseInfo": "2024",
+      "description": "Casada con un campeón con una mala racha de derrotas, la estrategia de Tashi para la redención de su marido da un giro sorprendente cuando éste debe enfrentarse a Patrick (su antiguo mejor amigo y ex novio de Tashi). A medida que sus pasados y presentes chocan, y las tensiones se disparan, Tashi debe preguntarse a sí misma cuánto le costará ganar.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0284034",
+      "type": "movie",
+      "name": "Demonlover",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/uXRnGE9cJt6sIy5yGvOxI0mtLj8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iv5ZHMglzn8I9qn1phdP8xSoHKs.jpg",
+      "releaseInfo": "2002",
+      "description": "Diane trabaja para el Volf Group, una multinacional que está a punto de comprar una firma japonesa (Tokyo Anime), que está revolucionando el mercado con sus dibujos animados porno en 3-D. Una de las dos compañías que se disputan los derechos de difusión por Internet del material recién adquirido por Volf contrata a Diane como espía industrial. La otra compañía está involucrada en varias websites ilegales dedicadas a la ultraviolencia y la pornografía. Diane pronto se verá sumergida en una trama de amenazas y enrevesados intereses.",
+      "genres": [
+        "Drama",
+        "Misterio",
+        "Suspense"
+      ],
+      "imdbRating": "5.8"
+    },
+    {
+      "id": "tt0292963",
+      "type": "movie",
+      "name": "Antes que el diablo sepa que has muerto",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/JlwN2hZIdluVIVwWNrLjfeoJ7k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gpRI6UjNMVd63QzGIERYuqFtMLC.jpg",
+      "releaseInfo": "2007",
+      "description": "Dos hermanos de clase burguesa se encuentran en una situación desesperada y necesitan conseguir dinero sea como sea: Andy (Philip Seymour Hoffman), un ambicioso ejecutivo adicto a la heroína le propone a su hermano Hank (Ethan Hawke), cuyo sueldo se va casi íntegramente en pagar la pensión de su ex mujer y su hija, dar un golpe perfecto: atracar la joyería que sus padres tienen en Wetchester (Nueva York). Nada de pistolas, nada de violencia, pero las circunstancias y el azar se conjugan para que nada salga según lo previsto.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt4263482",
+      "type": "movie",
+      "name": "La bruja",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yN7zUze3fkbGNNHI1JYVpRixzAx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nKtwArjSVoS5EmOfVhlMid9SWRv.jpg",
+      "releaseInfo": "2016",
+      "description": "Nueva Inglaterra en el año 1630. Una familia de colonos cristiana, formada por un matrimonio y sus cinco hijos, vive cerca de un bosque que, según las creencias populares, está controlado por un mal sobrenatural. Cuando su hijo recién nacido desaparece y los cultivos no crecen, los miembros de la familia se rebelan los unos contra los otros. Más allá de sus peores temores, un mal sobrenatural les acecha en el bosque cercano.",
+      "genres": [
+        "Terror",
+        "Fantasía",
+        "Misterio"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt1700844",
+      "type": "movie",
+      "name": "The Deep Blue Sea",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/i8XIWXCc0z9yr2kqaGtMyiH2Fwc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iAyzpvldbIxLdDIjRMOJoBORola.jpg",
+      "releaseInfo": "2011",
+      "description": "En la puritana sociedad londinense de los años 50, Hester Collyer (Rachel Weisz), la esposa de un juez del Tribunal Supremo Sir William Collyer (Simon Russell Beale), lleva una vida privilegiada. Pero todo cambia cuando, para asombro de todos, decide dejar a su marido para irse a vivir con Freddie Page (Tom Hiddleston), un joven y apuesto ex piloto de la RAF del que ha caído profundamente enamorada.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt0443453",
+      "type": "movie",
+      "name": "Borat",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9QeXM3HcShCD1qDyBkSn5algCz8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mEagEZkyUp18shDqX05w4zxTnEM.jpg",
+      "releaseInfo": "2006",
+      "description": "Borat, un excéntrico reportero Kazajo, es ordenado por su gobierno a viajar a Estados Unidos para rodar un documental pedagógico, que debe recoger las mejores enseñanzas de los USA para que su país las aproveche. Pero el trabajo no será tan fácil como parece…",
+      "genres": [
+        "Comedia"
+      ],
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt1139797",
+      "type": "movie",
+      "name": "Déjame entrar",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8mw1Iv9o4BVCtfScCL0nhzolOdO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mSl9sxOFwBtl2f1FMprrlLqJqON.jpg",
+      "releaseInfo": "2008",
+      "description": "Oskar, un niño tímido de 12 años, acosado en el colegio por unos compañeros, se hace amigo de Eli, una misteriosa nueva vecina de su edad, cuya llegada coincide con una serie de inexplicables muertes. A pesar de que Oskar piensa que ella es un vampiro, intenta que su amistad esté por encima de su miedo.",
+      "genres": [
+        "Terror",
+        "Drama"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0388795",
+      "type": "movie",
+      "name": "Brokeback Mountain (En terreno vedado)",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kRgrTPM6uDiLBgASk8j3RBTE49d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vXzqV2RtJlT9WhNEM4NYWCEC6ZI.jpg",
+      "releaseInfo": "2005",
+      "description": "Verano de 1963. Dos vaqueros, Ennis Del Mar y Jack Twist, se conocen mientras hacen cola para ser contratados por el ranchero Joe Aguirre. Los dos aspiran a conseguir un trabajo estable, casarse y formar una familia. Cuando Aguirre les envía a cuidar ganado a la majestuosa montaña Brokeback, entre ambos surge un sentimiento de camaradería que deriva hacia una relación íntima. Al concluir el verano, tienen que abandonar Brokeback y seguir caminos diferentes.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0851578",
+      "type": "movie",
+      "name": "Paprika, detective de los sueños",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/j9QZkFkaR9LmvRumn88te0d6qsC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3fgcEjBNrhstYgPlG1c8WT7UpIN.jpg",
+      "releaseInfo": "2006",
+      "description": "El psiquiatra Atsuko Chiba ha desarrollado un método de terapia revolucionario denominado \"PT\", un prototipo de máquina experimental gracias a la cual es posible introducirse en la mente de los pacientes para tratar sus ansiedades. Pero uno de los modelos de PT es robado del laboratorio del Dr. Atsuko, y comienzan a utilizarlo para invadir las mentes de sus creadores, destruyendo sus personalidades mientras duermen.",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0799772",
+      "type": "movie",
+      "name": "Honor de caballería",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9HFSg8Hlwu5QwkyL4im6zCk3Kkg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nRTd6d8hgYugyqOZ721oxH3tkNa.jpg",
+      "releaseInfo": "2006",
+      "description": "El largometraje, una versión libre del Quijote, ha sido rodado con actores no profesionales. Ha contado con un presupuesto mínimo y sigue la estela de austeridad de autores como Bresson, Olmi o Pasolini.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt13238346",
+      "type": "movie",
+      "name": "Vidas pasadas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jWrJrLMD7SZoxc65KSYej6QOw12.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7HR38hMBl23lf38MAN63y4pKsHz.jpg",
+      "releaseInfo": "2023",
+      "description": "La familia de Nora emigra a Canadá cuando ella tiene 10 años. Pierde el contacto con su amor de la infancia. Muchos años después, cuando Nora está estudiando teatro en Nueva York, se reencuentra con él online.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt14821150",
+      "type": "movie",
+      "name": "Vortex",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9bngHGx492AD1tbbkcNGpvn2MBL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/61bIyX4wA7KyXWGHN9DNSBduR6i.jpg",
+      "releaseInfo": "2021",
+      "description": "La historia sigue a una pareja de ancianos. Él tiene problemas de corazón y ella padece Alzheimer. Una mirada cercana a la realidad de este matrimonio que trata de lidiar con sus enfermedades y el paso del tiempo.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt7784604",
+      "type": "movie",
+      "name": "Hereditary",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oE5TS72U6tNdXKK42HpF2NULv4u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pS9Aub8MPyQbENblGD8mHeaqMuv.jpg",
+      "releaseInfo": "2018",
+      "description": "Cosas extrañas comienzan a suceder en casa de los Graham tras la muerte de la abuela y matriarca, que deja en herencia su casa a su hija Annie. Annie Graham, una galerista casada y con dos hijos, no tuvo una infancia demasiado feliz junto a su madre, y cree que la muerte de ésta puede hacer que pase página. Pero todo se complica cuando su hija menor comienza a ver figuras fantasmales, que también empiezan a aparecer ante su hermano.",
+      "genres": [
+        "Terror",
+        "Misterio",
+        "Suspense"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt3808342",
+      "type": "movie",
+      "name": "El hijo de Saúl",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/r5gdjBzn13a8xV9R53QossWecGM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vM7FGdOnzSHYNdlJYxlzKamSPa.jpg",
+      "releaseInfo": "2015",
+      "description": "En el año 1944, durante el horror del campo de concentración de Auschwitz, un prisionero judío húngaro llamado Saul, miembro de los 'Sonderkommando' (encargados de quemar los cadáveres de los prisioneros gaseados nada más llegar al campo y limpiar las cámaras de gas), encuentra cierta supervivencia moral tratando de salvar de los hornos crematorios el cuerpo de un niño que toma como su hijo.",
+      "genres": [
+        "Bélica",
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt4154756",
+      "type": "movie",
+      "name": "Vengadores: Infinity War",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "releaseInfo": "2018",
+      "description": "Una nueva amenaza pone en peligro el universo con la llegada de Thanos, un poderoso tirano intergaláctico decidido a reunir las seis Gemas del Infinito para controlar toda la existencia. Ante semejante peligro, los Vengadores y sus aliados deberán unir sus fuerzas para impedir que consiga su objetivo. Sin embargo, esta vez se enfrentarán a un enemigo mucho más poderoso que cualquier otro al que hayan combatido. Mientras algunos héroes arriesgan sus vidas para proteger las gemas, Thanos avanza implacablemente con sus planes. Una batalla épica en la que el destino de la Tierra y del universo entero estará en juego.",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt4154796",
+      "type": "movie",
+      "name": "Vengadores: Endgame",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "releaseInfo": "2019",
+      "description": "Tras la devastadora victoria de Thanos, el universo ha quedado sumido en el caos y los Vengadores deben afrontar las consecuencias de su derrota. Mientras Iron Man permanece perdido en el espacio, los héroes que aún quedan en la Tierra buscan la manera de revertir la catástrofe y recuperar todo lo que han perdido. Para lograrlo, deberán reunirse una vez más y contar con la ayuda de antiguos aliados, como Ojo de Halcón, Ant-Man y Capitana Marvel. Unidos por un último objetivo, los Vengadores se prepararán para librar la batalla definitiva contra Thanos, en una misión en la que estarán dispuestos a sacrificarlo todo para devolver la esperanza al universo.",
+      "genres": [
+        "Aventura",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt2576852",
+      "type": "movie",
+      "name": "El cuento de la princesa Kaguya",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tCw5ZR5RkmAtCztmkP8dYh1nkoX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lMaWlYThCSnsmW3usxWTpSuyZp1.jpg",
+      "releaseInfo": "2013",
+      "description": "Basada en un cuento popular japonés anónimo del siglo IX, 'El cortador de bambú', la historia comienza cuando una pareja de ancianos campesinos encuentran a una niña diminuta dentro de una planta de bambú y deciden adoptarla como si fuera su hija. Convertida rápidamente en una hermosa mujer, es pretendida por muchos hombres, incluido el emperador, pero ella los rechaza a todos porque asegura venir de la Luna y debe volver allí...",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Fantasía"
+      ],
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt1340800",
+      "type": "movie",
+      "name": "El topo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/azGlnOdCz7hGQM2dRM1Vr8UyQAu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6ZwscHN0bSIueTVTo6mlTGUUP90.jpg",
+      "releaseInfo": "2011",
+      "description": "Años 70, en plena guerra fría. El fracaso de una misión especial en Hungría provoca un cambio en la cúpula de los servicios secretos británicos. Uno de los defenestrados es el agente George Smiley. Sin embargo, cuando ya se había hecho a la idea de retirarse, le encargan una misión especial. Se sospecha que hay un “topo” infiltrado en la cúpula del Servicio y sólo alguien de fuera puede averiguar quién es. Con la ayuda de otros agentes jubilados, Smiley irá recabando información y encajando las piezas para intentar descubrir al traidor.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Misterio"
+      ],
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0423866",
+      "type": "movie",
+      "name": "Hierro 3",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oKg7VIc4oNYsyzqjljPQVg8ND3b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nqY8yuxLU4K9cSCQpsW4PGyotlN.jpg",
+      "releaseInfo": "2004",
+      "description": "Tae-suk es un indigente que lleva una vida espectral. Ocupa temporalmente viviendas cuyos habitantes sabe que están ausentes. No roba ni ocasiona daños en los hogares de sus involuntarios anfitriones. En realidad, es una especie de fantasma que duerme en camas ajenas, come algo de las neveras de esos extraños y retribuye su forzada hospitalidad haciendo la colada o arreglando alguna que otra avería doméstica. Sun-hwa, que en tiempos fue una hermosa modelo, se ha visto convertida en una sombra viviente por un marido que la maltrata, encerrándola en una casa ostentosa. El destino cruza los caminos de Tae-suk y Sun-hwa, aunque sus existencias están abocadas a no dejar huella en el mundo. Se conocen cuando Tae-suk entra en casa de Sun-hwa, y en seguida saben que son almas gemelas. Como si estuvieran unidos por vínculos invisibles, descubren que no pueden separarse y aceptan en silencio su nuevo y extraño destino.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Crimen"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt2872718",
+      "type": "movie",
+      "name": "Nightcrawler",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/prNsmrvXbLaFDq8p5XHBMowhd9A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
+      "releaseInfo": "2014",
+      "description": "Tras ser testigo de un accidente, Lou Bloom (Jake Gyllenhaal), un apasionado joven que no consigue encontrar empleo, descubre como forma de ganar dinero el mundo del periodismo criminalista en la peligrosa ciudad de Los Ángeles. Su trabajo es llegar al escenario de crímenes o accidentes y fotografiar lo sucedido para venderlos al mejor postor.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0206634",
+      "type": "movie",
+      "name": "Hijos de los hombres",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jxVLES5eTLuJgeYs0ywCLZbbQW1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8Y1S9BtmTOh86irwFo7CJ01YPXF.jpg",
+      "releaseInfo": "2006",
+      "description": "Año 2027: el ser humano está al borde de la extinción: los hombres han perdido la capacidad de procrear y se ignora por qué razon todas las mujeres del planeta se han vuelto estériles. Al mismo tiempo, el mundo se estremece cuando muere un muchacho de 18 años, la persona más joven de la Tierra. Se vive, pues, una situación de caos galopante. En tales circunstancias, Theo (Clive Owen), un desilusionado ex-activista radical de Londres convertido en burócrata, es contratado por Julian (Julianne Moore) para que proteja a una mujer que puede tener el secreto de la salvación de la humanidad, la persona más valiosa de la Tierra...",
+      "genres": [
+        "Ciencia ficción",
+        "Suspense",
+        "Acción"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0353969",
+      "type": "movie",
+      "name": "Memories of Murder (Crónica de un asesino en serie)",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/eq4oNv2fcDw8murQ9RYyCVbhPHC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Kn6qW3an3DkPl3MahWemTzrjCt.jpg",
+      "releaseInfo": "2003",
+      "description": "Corea del Sur, 1986. Una joven aparece brutalmente violada y asesinada. Dos meses después, se producen una serie de violaciones y asesinatos en circunstancias similares. Para buscar al asesino, se organiza un destacamento especial, encabezado por un detective de la policía local (Park Doo-man) y un detective de la policía de Seúl (Seo Tae-yoon), que ha solicitado ser asignado al caso.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt2543164",
+      "type": "movie",
+      "name": "La llegada",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tbVITeytclB4JKx2LxxasrCCmZx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+      "releaseInfo": "2016",
+      "description": "Unas misteriosas naves espaciales aterrizan por todo el mundo. Un equipo, liderado por la lingüista Louise Banks, intenta descifrar el motivo de su visita. A medida que la humanidad se tambalea al borde de la guerra, Louise y su equipo luchan contra el tiempo, llegando a poner en peligro su vida y, muy posiblemente, la del resto de la humanidad.",
+      "genres": [
+        "Drama",
+        "Ciencia ficción",
+        "Misterio"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt2358891",
+      "type": "movie",
+      "name": "La gran belleza",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2Ao6h3iC24dA7QvzIsIqlBI9cRt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4T5d7KGrpx3BTDq9IKm6KpMeeNp.jpg",
+      "releaseInfo": "2013",
+      "description": "Una historia ambientada en la ciudad de Roma. Se trata de un retrato desde la mirada de Jap Gambardella, un periodista de 65 años, que regresa a la ciudad en la que nació para recuperar sus recuerdos y esencia juveniles, y con ello reflejar la brillantez, hermosura y variedad de la capital italiana.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt14230458",
+      "type": "movie",
+      "name": "Pobres criaturas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ht3TJvzIrL2vsNrLUnvGDTjRxQQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+      "releaseInfo": "2023",
+      "description": "Bella Baxter es una joven revivida por el brillante y poco ortodoxo científico Dr. Godwin Baxter. Bajo la protección de Baxter, Bella está ansiosa por aprender. Hambrienta de la mundanidad que le falta, Bella se escapa con Duncan Wedderburn, un sofisticado y perverso abogado, en una aventura vertiginosa a través de los continentes. Libre de los prejuicios de su época, Bella se vuelve firme en su propósito de defender la igualdad y la liberación.",
+      "genres": [
+        "Ciencia ficción",
+        "Romance",
+        "Comedia"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt1285016",
+      "type": "movie",
+      "name": "La red social",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2GtDmIdxkJ5NZG97yhJQtM8Wn1H.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+      "releaseInfo": "2010",
+      "description": "Mark Zuckerberg, alumno de Harvard y genio de la programación, se sienta a su ordenador y con empeño y entusiasmo comienza a desarrollar una nueva idea. En un furor de blogging y programación, lo que comenzó en la habitación de su colegio mayor pronto se convirtió en una red social global y una revolución en la comunicación. Seis años y 500 millones de amigos después, Mark Zuckerberg es el billonario más joven de la historia. Pero para este emprendedor, el éxito ha supuesto complicaciones personales y legales...",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0361748",
+      "type": "movie",
+      "name": "Malditos bastardos",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dqu7nUtKTLdpM7DaJvD4zcSXhn1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
+      "releaseInfo": "2009",
+      "description": "Segunda Guerra Mundial. Durante la ocupación de Francia por los alemanes, Shosanna Dreyfus presencia la ejecución de su familia por orden del coronel nazi Hans Landa. Ella consigue huir a París, donde adopta una nueva identidad como propietaria de un cine. En otro lugar de Europa, el teniente Aldo Raine adiestra a un grupo de soldados judíos \"Los bastardos\" para atacar objetivos concretos. Los hombres de Raine y una actriz alemana, que trabaja para los aliados, deben llevar a cabo una misión que hará caer a los jefes del Tercer Reich. El destino quiere que todos se encuentren bajo la marquesina de un cine donde Shosanna espera para vengarse.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Bélica"
+      ],
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt0420509",
+      "type": "movie",
+      "name": "El aura",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1mHxd9DQLVTLJzWQObgsuewn2kx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fvl1geY63c1xoa6r6iRPARGJdJY.jpg",
+      "releaseInfo": "2005",
+      "description": "Un introvertido taxidermista tiene una extraña afición: planificar en su mente atracos perfectos, infalibles gracias a su inteligencia, que él considera superior. El azar hace que un día por fin tenga la oportunidad de llevar a cabo su fantasía, aunque el hecho de sufrir de epilepsia vaya a jugar en su contra.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt16731908",
+      "type": "movie",
+      "name": "El sol del futuro",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/pbUhACwmwC1NS5PtCCOccWIBD4p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/klNuvFdKPROPuEgyISq3lFRATb0.jpg",
+      "releaseInfo": "2023",
+      "description": "Giovanni (Nanni Moretti) un conocido cineasta italiano, se prepara para rodar su nueva película. Pero entre su pareja en crisis, su productor francés al borde de la quiebra y su hija que no le hace caso, ¡todo se ha puesto en su contra! Siempre en el límite, Giovanni va a tener que replantearse su manera de hacer las cosas, si quiere conducir a todo su pequeño mundo hacia un futuro brillante.",
+      "genres": [
+        "Comedia"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt5013056",
+      "type": "movie",
+      "name": "Dunkerque",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/to21T9dJtVoHDQbhHTpcugx7cgf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pTwF9hLkqAtuOqXMdOyPwz4AgnI.jpg",
+      "releaseInfo": "2017",
+      "description": "II Guerra Mundial. Cientos de miles de británicos y tropas aliadas están rodeados por las fuerzas enemigas. Atrapados en la playa con el mar a sus espaldas se enfrentan a una situación imposible mientras el enemigo se acerca. La película relata la Operación Dinamo, también conocida como el milagro de Dunkerque. Se trató de una operación de evacuación de las tropas aliadas en territorio francés, que tuvo lugar a finales de mayo de 1940. La operación permitió el rescate de más de 200.000 soldados británicos y más de 100.000 franceses y belgas.",
+      "genres": [
+        "Bélica",
+        "Acción",
+        "Historia"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0357413",
+      "type": "movie",
+      "name": "El reportero: La leyenda de Ron Burgundy",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ezbEe8jkCnH4hKMVWMEB32oHRYO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dyCvROLb24DQcLA1Bw1CGqhGzhu.jpg",
+      "releaseInfo": "2004",
+      "description": "Ron Burgundy es el presentador de noticias más famoso de San Diego en los años setenta. Cuando se entera de que Veronica Corningstone, una reportera feminista y ambiciosa, va a trabajar con él, Ron está de acuerdo mientras la nueva se ocupe de las exposiciones de gatos, cocina y otras especialidades \"femeninas\". Pero Veronica no está dispuesta a ser un florero: quiere sentarse detrás de la mesa del presentador. A partir de ese momento, ya no se trata de un enfrentamiento, sino de una guerra abierta entre los dos.",
+      "genres": [
+        "Comedia"
+      ],
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt1212428",
+      "type": "movie",
+      "name": "Z, la ciudad perdida",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mu4A882Ew1ng04GFTRVZrViJBZ0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/upatBMqiS0gSiNy52cwxKKcNne2.jpg",
+      "releaseInfo": "2017",
+      "description": "En 1925 el explorador británico Percy Fawcett se aventuró en el Amazonas en busca de una antigua civilización, cuya existencia los europeos llevaban siglos intentando demostrar. La ciudad perdida se conocía como ciudad 'Z', y en su búsqueda habían fallecido cientos de personas.  Sin embargo, la expedición desapareció en la selva, y nunca más se volvió a saber nada de ellos. Ninguna de las expediciones que han seguido los pasos de Fawcett ha conseguido hallar la ciudad 'Z'.",
+      "genres": [
+        "Aventura",
+        "Drama",
+        "Historia"
+      ],
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt0368447",
+      "type": "movie",
+      "name": "El bosque",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2urZW6YNuWHLwY63Q5d6RfCzOdx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/orwHXcN5NLqEG03oQlOigUXSZvE.jpg",
+      "releaseInfo": "2004",
+      "description": "Los vecinos de una pequeña población rural de Pennsylvania viven atemorizados por culpa de unos extraños seres que habitan en los bosques circundantes. Saben perfectamente que para salvarse deben cumplir escrupulosamente ciertas reglas: evitar que vean el color rojo porque los atrae, mantenerse alejados del bosque, donde esperan agazapados la llegada de alguien, y obedecer la campana de alerta, que indica que se acercan a la aldea.",
+      "genres": [
+        "Drama",
+        "Misterio",
+        "Suspense"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt2328813",
+      "type": "movie",
+      "name": "Qué difícil es ser un dios",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/j4kNfMp11HtrFFKGUdnfNXqaLmM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iEOKiQs1Exyuu5eNK3MT8pyen0e.jpg",
+      "releaseInfo": "2014",
+      "description": "Unos científicos son enviados al planeta Arkanar, donde la civilización se ha quedado estancada en plena Edad Media. En ese mundo, uno de los investigadores es tomado por el hijo ilegítimo de Dios. Épica adaptación de la novela de los hermanos Strugatski, rodada y montada durante más de un decenio.",
+      "genres": [
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt0274309",
+      "type": "movie",
+      "name": "24 Hour Party People",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/qypP64i3zjplHGod8wfYc1N9Rkc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ucRD8UUr5tllltg3ZTWoXOyPXyJ.jpg",
+      "releaseInfo": "2002",
+      "description": "En 1976, Tony Wilson descubre que su verdadera vocación es la música. Funda un sello discográfico y se convierte en cazatalentos y promotor musical. Nace así la exitosa discográfica Factory Records de Manchester, de donde proceden grupos como Joy Division, New Order y Happy Mondays. Tony Wilson y sus amigos, tras asistir a un concierto de Sex Pistols, a finales de los años 70, elaboran un plan que cambia por completo el mundo de la música pop y convierte a Manchester en una ciudad famosa. Tras lanzar Factory Records, compran un local y ponen su propia discoteca (Hacienda), que se convierte en una de las más conocidas del mundo.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Música"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt10954984",
+      "type": "movie",
+      "name": "¡Nop!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tfZPQAHZ3xKSdilLywRzHj8xH7p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yRutvYkM3OP8N9oqqfjSK1VC7fs.jpg",
+      "releaseInfo": "2022",
+      "description": "Los habitantes de un remoto pueblo del interior de California, entre los que se encuentran los propietarios de un rancho, James y Jill Haywood, realizan un descubrimiento tan insólito como estremecedor.",
+      "genres": [
+        "Terror",
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt8178634",
+      "type": "movie",
+      "name": "RRR",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ljHw5eIMnki3HekwkKwCCHsRSbH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
+      "releaseInfo": "2022",
+      "description": "Un cuento de ficción sobre dos revolucionarios indios legendarios y su viaje lejos de casa antes de que comenzaran a luchar por su país en la década de 1920.",
+      "genres": [
+        "Acción",
+        "Historia",
+        "Drama"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt6920356",
+      "type": "movie",
+      "name": "El souvenir",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2Nj04HsZ0lNkv07JnfBZ0bAIECn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kIu6aYaUxBUUfJ0l0sLNW1qh45u.jpg",
+      "releaseInfo": "2019",
+      "description": "A principios de los ochenta, una estudiante de cine encuentra la forma de expresarse cuando se involucra emocionalmente con un hombre sofisticado pero turbio.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt6992978",
+      "type": "movie",
+      "name": "The Souvenir: Part II",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fYNvmZ1vW7bNcUhrAzYjUBgKJWP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jyXmcVTExHdtAmil5nldFMGlJd0.jpg",
+      "releaseInfo": "2021",
+      "description": "Como resultado de una turbulenta relación con un hombre mayor carismático y manipulador, Julia empieza a deshacerse de su amor por él a través de la realización de su película de graduación, separando los hechos de su elaborada ficción. 'The Souvenir Part II' de Joanna Hogg es una historia brillante sobre el primer amor y los años de formación de una mujer joven, un retrato de la artista que trasciende los detalles de la vida cotidiana, una mezcla única y alquímica de memorias y fantasía.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt2582782",
+      "type": "movie",
+      "name": "Comanchería",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rGihwoxhAjPrnrjpTPowuIOU3jy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rmPx82V79OetmdWDkyw1gyED6OE.jpg",
+      "releaseInfo": "2016",
+      "description": "Un padre divorciado y su hermano, un ex presidiario recién salido de la cárcel, se dirigen al Oeste de Texas con el objetivo realizar una serie de robos en una serie de sucursales bancarias, con el fin de poder conseguir el dinero suficiente como para poder salvar la granja familiar.",
+      "genres": [
+        "Western",
+        "Crimen",
+        "Drama"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt1185616",
+      "type": "movie",
+      "name": "Vals con Bashir",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tdr54JxHqP01QmgSW53nBvHrxPe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cMoiIk3tD6qshxccYRjjym7l5YV.jpg",
+      "releaseInfo": "2008",
+      "description": "Una noche en un bar, un viejo amigo cuenta al director Ari Folman que tiene una pesadilla recurrente en la que le persiguen 26 perros. Cada noche, el mismo número de animales. Los dos hombres llegan a la conclusión de que hay una conexión entre su sueño y una misión del ejército israelí durante la primera Guerra del Líbano de los años ochenta. Ari se sorprende de no poder recordar nada más de ese periodo de su vida.",
+      "genres": [
+        "Animación",
+        "Documental",
+        "Drama",
+        "Bélica"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0364569",
+      "type": "movie",
+      "name": "Old Boy",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/45kRW1xgTq3QrZltL9mY9e9iYkH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rwf5SUTiEsmfkXAgy15R0UtJUtv.jpg",
+      "releaseInfo": "2003",
+      "description": "Sin tener idea de cómo llegó a ser encarcelado, drogado y torturado durante 15 años, un hombre desesperado busca vengarse de sus captores.",
+      "genres": [
+        "Suspense",
+        "Misterio"
+      ],
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt1451762",
+      "type": "movie",
+      "name": "Tournée",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gHKhipw4s1tp3wENcTyT2UUacu8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eixKV60qwus2JD4wCHUQsw5O4LA.jpg",
+      "releaseInfo": "2010",
+      "description": "Apenas cumplidos los cuarenta años, Joachim, un exitoso productor de televisión parisino, lo deja todo (hijos, amigos, enemigos, amores y remordimientos) para comenzar una nueva vida en América. Algún tiempo después, regresa con el grupo de bailarinas de striptease New Burlesque, cuyas mentes ha llenado de fantasías románticas sobre Francia. De ciudad en ciudad, el humor de los números y el atractivo de las chicas conquistan tanto a hombres como a mujeres. Y a pesar de que la falta de dinero las obliga a alojarse en fríos e impersonales hoteles, las coristas inventan un mundo extravagante de fantasía, calidez y fiestas. Sin embargo, el sueño de concluir la gira a lo grande en París se rompe en mil pedazos: la traición de un viejo amigo hace que Joachim no consiga la sala de espectáculos que había apalabrado. En cualquier caso, el breve viaje de ida y vuelta a la capital, reabrirá violentamente las heridas del pasado... (FILMAFFINITY)",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt1156173",
+      "type": "movie",
+      "name": "Vincere",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vKzbT2kNdRt46jQ1aOlM2e1QpWL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rUVkyw6hhLpDClAqX9SCbMi11X5.jpg",
+      "releaseInfo": "2009",
+      "description": "Principios del siglo XX. Benito Mussolini, un joven revolucionario socialista, conoce a Ida Dalser, una mujer tan pasional como él, que lo apoyará en la lucha política, incluso cuando cambia de rumbo y sustituye el socialismo por el fascismo. Ella pone a su disposición todos sus recursos para que pueda fundar su propio periódico: Il Popolo d'Italia. Se casarán y tendrán un hijo, pero Ida descubre que su matrimonio por la Iglesia tiene mucho menos valor que el que Mussolini ha contraído con Rachele Guidi. Cuando el Duce llega al poder, su decisión de excluir de su vida tanto a Ida como al niño es irrevocable.",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0457430",
+      "type": "movie",
+      "name": "El laberinto del fauno",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6G6nqSW9S7EHA9HrYl0Z8uo2H7f.jpg",
+      "releaseInfo": "2006",
+      "description": "En la España falangista de 1944, una joven aficionada a los libros e hijastra de un sádico oficial del ejército huye a un misterioso pero cautivador mundo de fantasía.",
+      "genres": [
+        "Fantasía",
+        "Drama",
+        "Bélica"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt3716530",
+      "type": "movie",
+      "name": "Elle",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gdzV9fvgonYV4He2ic0Fd5p7YyJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5VApPDSRlONQV2gXugyz1yj7qZm.jpg",
+      "releaseInfo": "2016",
+      "description": "Michelle, una exitosa ejecutiva de una empresa de software, busca venganza tras ser violada en su propia casa por un intruso.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0316654",
+      "type": "movie",
+      "name": "Spider-Man 2",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tGYrkVuskQKyRZ9WRS6wPTPBJpm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6al048Lat3eLVQOuKtc9h6Tu94d.jpg",
+      "releaseInfo": "2004",
+      "description": "Peter Parker intenta compaginar su vida personal con sus responsabilidades como Spider-Man, pero cada vez le resulta más complicado. Sus problemas económicos, los conflictos con su mejor amigo Harry y el amor imposible que siente por Mary Jane lo llevan a cuestionarse si puede seguir siendo un superhéroe. Mientras tanto, el brillante científico Otto Octavius sufre un accidente durante un experimento que provoca que sus brazos mecánicos cobren vida propia y terminen controlando su mente, convirtiéndolo en el peligroso Doctor Octopus. Cuando sus acciones amenazan a las personas que más quiere, Peter deberá recuperar la confianza en sí mismo y asumir una vez más la responsabilidad de proteger a los inocentes.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0370986",
+      "type": "movie",
+      "name": "Mysterious Skin (Oscura inocencia)",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/55S6U4F9nZWoYxsUMu59uWSV4Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fg7n4tQTPnUV5JLjlkI0daeLbbn.jpg",
+      "releaseInfo": "2005",
+      "description": "En 1981, Brian tenía ocho años y estaba sentado en el banquillo durante un partido de la liga juvenil de béisbol. Cinco horas después despierta en el sótano de su casa con una hemorragia nasal y sin recuerdos. Brian moja la cama y tiene pesadillas, también inventa: fue abducido por extraterrestres. Y pasa el tiempo, Brian llega a la adolescencia, torpe, acomplejado y entregado a la causa OVNI, también Neil, su compañero de infancia, se ha hecho mayor. Neil es la antítesis de Brian, él es sexy, jugador estrella y experto en juegos con hombres adultos con los que nunca se compromete. Mientras Brian encuentra en Avalyn Friesen, una discapacitada obsesionada con sus experiencias en la tercera fase, la posibilidad de asumir sus experiencias inhibidas, Neil huye a nueva York a rozar el lado peligroso.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0377556",
+      "type": "movie",
+      "name": "Good Bye, Dragon Inn",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bLCjXfMbFAHg6QvEmQSTjW6VzzN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lch9NDBb4oM0xKNEz0ZN7Mc27MS.jpg",
+      "releaseInfo": "2003",
+      "description": "La película tiene lugar en un viejo cine de Taipei en el que se va a proyectar la épica película de artes marciales de 1967 dirigida por King Hu, Dragon Inn. No será una proyección más, será la última antes de que se cierren sus puertas para siempre.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt1601913",
+      "type": "movie",
+      "name": "Infierno blanco",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/qrLan9yN5LJbJYozrr5VarL1FVh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jBoXeKaF9fJUJmjA0LLbI1O9uet.jpg",
+      "releaseInfo": "2012",
+      "description": "En “Infierno blanco”, el personaje interpretado por Liam Neeson es el líder de un indisciplinado grupo de trabajadores de una refinería cuyo avión se estrella en las remotas montañas de Alaska. Los supervivientes, expuestos a heridas mortales y un tiempo inclemente, disponen de pocos días para escapar de los gélidos elementos. Y por si el terrible frío fuera poco enemigo, una manada de lobos salvajes, amenazantes y sanguinarios, persiguen incansablemente a sus presas humanas. A medida que las indefensas víctimas caen una a una, las posibilidades de supervivencia del último de estos hombres son cada vez más remotas.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Suspense"
+      ],
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt4975722",
+      "type": "movie",
+      "name": "Moonlight",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/4911T5FbJ9eD2Faz5Z8cT3SUhU3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jm1oD3eB08LImSwL1LrzF9AJQ5b.jpg",
+      "releaseInfo": "2016",
+      "description": "Chiron es un joven afroamericano con una difícil infancia y adolescencia, que crece en una zona conflictiva de Miami. A medida que pasan los años, el joven se descubre a sí mismo intentando sobrevivir en diferentes situaciones. Durante todo ese tiempo, Chirón tendrá que hacer frente a la drogadicción de su madre y al violento ambiente de su colegio y su barrio.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0382932",
+      "type": "movie",
+      "name": "Ratatouille",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/nGUelOVetiRpY2wTBMHTbrTIGYC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+      "releaseInfo": "2007",
+      "description": "Remy es una simpática rata que sueña con convertirse en un gran chef francés a pesar de la oposición de su familia y del problema evidente que supone ser una rata en una profesión que detesta a los roedores. El destino lleva entonces a Remy a las alcantarillas de París, pero su situación no podría ser mejor, ya que se encuentra justo debajo de un restaurante que se ha hecho famoso gracias a Auguste Gusteau, una estrella de la cuisine. A pesar del peligro que representa ser un visitante poco común (y desde luego nada deseado) en los fogones de un exquisito restaurante francés, la pasión de Remy por la cocina pone patas arriba el mundo culinario parisino en una agitada y emocionante aventura.",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt10293406",
+      "type": "movie",
+      "name": "El poder del perro",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1l9aOf6vL01NAiljwDczv3YlwHN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gAsHuCQMN7mv4uFIvM4ACQ09hPr.jpg",
+      "releaseInfo": "2021",
+      "description": "Los acaudalados hermanos Phil y George Burbank son las dos caras de la misma moneda. Phil es elegante, genial y cruel, mientras George es impasible, quisquilloso y amable. Juntos son copropietarios de un enorme rancho en Montana. Es un lugar donde la rápida modernización del siglo XX se mantiene y en el que la figura de Bronco Henry, el mayor cowboy que Phil ha conocido jamás, es venerado. Cuando George se casa en secreto con Rose, una viuda del pueblo, Phil, sorprendido y furioso, lleva a cabo una guerra sádica e implacable para destruirla por completo usando a su afeminado hijo, Peter, como peón.",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0246578",
+      "type": "movie",
+      "name": "Donnie Darko",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fK9jj2umCO52GFFoux8tDdrUipK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
+      "releaseInfo": "2001",
+      "description": "Donnie es un chico americano dotado de gran inteligencia e imaginación. Tras escapar milagrosamente de una muerte casi segura, comienza a sufrir alucinaciones que lo llevan a actuar como nunca hubiera imaginado y a descubrir un mundo insólito a su alrededor, pues en sus visiones un gran conejito lo manipula para cometer una serie de crímenes.",
+      "genres": [
+        "Fantasía",
+        "Drama",
+        "Misterio"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt5897636",
+      "type": "movie",
+      "name": "Verano 1993",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/zVOZV7BwuOtuDkKOBBRDfwjHX93.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dH86aTG4xBe7lzyky4NGktehOKa.jpg",
+      "releaseInfo": "2017",
+      "description": "Frida (Laia Artigas), una niña de seis años, afronta el primer verano de su vida con su nueva familia adoptiva tras la muerte de su madre. Lejos de su entorno cercano, en pleno campo, la niña deberá adaptarse a su nueva vida.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0296042",
+      "type": "movie",
+      "name": "Ichi the Killer",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gwF9BGDVZfxvw0I1771avFu1XR8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j3P5wkyiigZW8aeogoZoiNIZySL.jpg",
+      "releaseInfo": "2001",
+      "description": "Un conocido jefe de la Yakuza (la mafia japonesa) desaparece junto con un botín de 100 millones de yenes. Su mano derecha, el sanguinario y masoquista Kakihara, y el resto del clan, emprenden su búsqueda, ya que no creen que se haya fugado. Para encontrarlo utilizarán todos los métodos que consideren oportunos, ya sea torturando o matando. Así, Kakihara consigue averiguar que lo que pensaban que era una desaparición, es en realidad un asesinato, cometido por un hombre llamado Ichi, un esquizofrénico que cuando pierde el control puede hacer picadillo, literalmente, a cualquiera. Con esto, quiere resarcirse de los traumas de la infancia, aunque lo que consigue es lo contrario. Pero Ichi no esta sólo en esta lucha, le acompañan unos repudiados del clan, destacando a Jijii, que es la cabeza del grupo y quien incita al caos que se organiza.",
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Terror"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt3748528",
+      "type": "movie",
+      "name": "Rogue One: Una historia de Star Wars",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mAqgFQxaBaLkcQBRQf9YnAz9sNQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
+      "releaseInfo": "2016",
+      "description": "El Imperio Galáctico ha terminado de construir el arma más poderosa de todas, la Estrella de la muerte, pero un grupo de rebeldes decide realizar una misión de muy alto riesgo: robar los planos de dicha estación antes de que entre en operaciones, mientras se enfrentan también al poderoso Lord Sith conocido como Darth Vader, discípulo del despiadado Emperador Palpatine.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt1249363",
+      "type": "movie",
+      "name": "After",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/4QGHuBUCz0H5HSRQ0zxTfuE6PFx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gK6BkOEQXLyXzN3hkMGQ4PbqBvz.jpg",
+      "releaseInfo": "2009",
+      "description": "Manuel, Ana y Julio, amigos desde la adolescencia, se reencuentran una noche de verano después de mucho tiempo y juntos emprenden un viaje hacia el corazón de la noche.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "4.7"
+    },
+    {
+      "id": "tt0279977",
+      "type": "movie",
+      "name": "La Cuadrilla",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oprtPIkIpT0UY7DUxdadYtTxOU4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y95AoP4rFVhd2GwKZSy14JYXXCT.jpg",
+      "releaseInfo": "2001",
+      "description": "En el sur de Yorkshire, cuando la empresa ferroviaria British Rail es privatizada, los trabajadores se encuentran ante un dilema: acatar las nuevas normas de la compañía o aceptar el despido y pasar a engrosar las listas de las agencias de trabajo temporal.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0250258",
+      "type": "movie",
+      "name": "El experimento",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wDXEOFKT8WMkA0W1aug3Zp3aH2D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uxMcyp2U1SKpAK3gOMkBugCxn0X.jpg",
+      "releaseInfo": "2001",
+      "description": "Llegaron a una cárcel ficticia buscando una forma rápida de ganar dinero fácil. Ahora sólo buscan la manera de sobrevivir. Todo empezó como un experimento científico protagonizado durante dos semanas por veinte hombres que cobrarían por su colaboración 4.000 marcos. El proyecto consistía en estudiar el comportamiento agresivo en un ambiente carcelario simulado. A los participantes se les asigna el papel de guardianes (ocho) o prisioneros (doce). Los prisioneros deben obedecer las órdenes, y los guardias deben mantener el orden. Pero dar a un hombre un poco de poder puede tener consecuencias insospechadas.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0286978",
+      "type": "movie",
+      "name": "Sobibor, 14 Octobre 1943, 16 Heures",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yrXHoAzLTPxdEmT55lc6lA5FVYV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rB27kCEupLtsxqjrcIe7ggggloy.jpg",
+      "releaseInfo": "2001",
+      "genres": [
+        "Documental"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt5742374",
+      "type": "movie",
+      "name": "En realidad, nunca estuviste aquí",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/505AFHvK3BoHC2zwWXBWkevRTYF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g2yZ1kiGwLO5AUSmtsEJeFEWghJ.jpg",
+      "releaseInfo": "2017",
+      "description": "Joe, ex marine y antiguo veterano de guerra, es un tipo solitario que dedica su tiempo a intentar salvar a mujeres que son explotadas sexualmente. No se permite ni amigos ni amantes y se gana la vida rescatando jóvenes de las garras de los tratantes de blancas. Un día recibe la llamada de un político porque su hija ha sido secuestrada.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt1935179",
+      "type": "movie",
+      "name": "Mud",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hw5hg92EP5hYa2i6UEC6NdylEk1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/otmqSaptLwYutON1oZEgBLZeBEQ.jpg",
+      "releaseInfo": "2013",
+      "description": "En una isla del Mississippi, dos chicos descubren a un fugitivo llamado Mud. Ha matado a un hombre para proteger al amor de su vida, Juniper, y ahora se oculta de los cazadores de recompensas. Los chicos acceden a ayudarle a reunirse con Juniper y preparar su huida juntos, sin saber que la aparición de Mud significará el fin de sus infancias.",
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0299478",
+      "type": "movie",
+      "name": "Saraband",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/uoANTZvHzgaFxqcdRZ5qJabF1wy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2el4qMvnUVhe1GF9iJ2m1q2aSbY.jpg",
+      "releaseInfo": "2003",
+      "description": "Treinta años después de divorciarse, Marianne, obedeciendo a un impulso repentino, visita a Johann, que ahora vive retirado en su casa de verano en la isla de Dalarna. Continuación de \"Secretos de un matrimonio\" (1973).",
+      "genres": [
+        "Película de TV",
+        "Drama"
+      ],
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0363226",
+      "type": "movie",
+      "name": "Zatoichi",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/eYq0CnAuR4L6slAcJG8VrUed4wf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kP6WiYHQUUXo6ZaXI06enkMsxkF.jpg",
+      "releaseInfo": "2003",
+      "description": "Japón, siglo XIX. Zatoichi es un vagabundo ciego que vive del juego y de dar masajes. Pero además es un maestro con la espada, rápido y preciso como el mejor samurai. En una ciudad en las montañas, a merced de la banda de Ginzo, Zatoichi y su fiel amigo Shinkichi conocen a un par de geishas, bellas y peligrosas. Okinu y su hermana Osei han llegado a la ciudad a vengar el asesinato de sus padres, y su única pista es el misterioso nombre de Kuchinawa",
+      "genres": [
+        "Aventura",
+        "Drama",
+        "Acción"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1095217",
+      "type": "movie",
+      "name": "Teniente corrupto",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/qxNAEJM8y04zfX2FOYSd3yPuJwO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/abF5X1C7KMJEJnbB7KidfHOIszj.jpg",
+      "releaseInfo": "2009",
+      "description": "Terence McDonagh (Nicolas Cage) es un poco ejemplar teniente de la policía, adicto al juego y a las drogas, que investiga el asesinato de cinco inmigrantes senegaleses en la Nueva Orleans post-Katrina.... Remake de la película \"Teniente corrupto\", dirigida por Abel Ferrara en 1992 y protagonizada entonces por Harvey Keitel.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt0409459",
+      "type": "movie",
+      "name": "Watchmen",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bQ1fT5xjhFesHqKe1NgY088yOT8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dH7ia3vtkYCa3CBvDnvVjqm9uiQ.jpg",
+      "releaseInfo": "2009",
+      "description": "Estados Unidos, años 80. La Guerra Fría está en su apogeo, y los superhéroes, que antes habían sido admirados, ahora son perseguidos por la ley. Un día aparece muerto uno de ellos, \"El Comediante\", que trabajaba para la CIA. Su amigo Rorschach, el único héroe enmascarado en activo, emprenderá la investigación de su muerte, tras la que se oculta algo muy importante. Esperadísima adaptación del cómic de Alan Moore y Dave Gibbons (1986).",
+      "genres": [
+        "Misterio",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "7.4"
+    }
+  ]
+}
