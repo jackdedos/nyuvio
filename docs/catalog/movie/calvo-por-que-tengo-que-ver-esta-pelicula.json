@@ -1,0 +1,81 @@
+{
+  "metas": [
+    {
+      "id": "tt0080855",
+      "type": "movie",
+      "name": "La puerta del cielo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/uDBkPS7hCWFdvKRadUn7QvbX1EN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v0DsJiF7LAeJtqFObQfq3eU6rag.jpg",
+      "releaseInfo": "1980",
+      "description": "En el verano de 1870, Averill e Irvine terminan sus estudios en la Universidad de Harvard. Veinte años después, viven en circunstancias muy distintas. Averill, más serio y visiblemente más viejo, se ha convertido en un \"marshall\" federal. Por su parte, Irvine, destruido y arruinado por la bebida, pero todavía en su sano juicio, es miembro de la asociación Stock Growers Agricultores, que está involucrada en un conflicto.",
+      "genres": [
+        "Drama",
+        "Western",
+        "Historia"
+      ],
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt0133093",
+      "type": "movie",
+      "name": "Matrix",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8rT9kG2EYkZpJmYCuTJNnPDEube.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+      "releaseInfo": "1999",
+      "description": "Thomas Anderson lleva una doble vida: por el día es programador en una importante empresa de software, y por la noche un hacker informático llamado Neo. Su vida no volverá a ser igual cuando unos misteriosos personajes le inviten a descubrir la respuesta a la pregunta que no le deja dormir: ¿qué es Matrix?",
+      "genres": [
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt0056058",
+      "type": "movie",
+      "name": "Harakiri",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/6Cw2LJzt6jRALHystjzWazeB4Pg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg",
+      "releaseInfo": "1962",
+      "description": "Un samurái pide permiso para practicarse el Seppuku (o Harakiri), ceremonia durante la cual se quitará la vida abriéndose el estómago al tiempo que otro samurái lo decapitará. Solicita también poder contar la historia que le ha llevado a tomar tan trágica decisión.",
+      "genres": [
+        "Acción",
+        "Drama",
+        "Historia"
+      ],
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0110057",
+      "type": "movie",
+      "name": "Hoop Dreams",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gLzHl2XBtVwycl8DxdOXRHPm8G3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pYeiEm55NySzK9ksKlQGlFQNapz.jpg",
+      "releaseInfo": "1994",
+      "description": "Retrata las vidas de dos chicos afroamericanos y sus esfuerzos para ser jugadores de baloncesto en la universidad, y así poder llegar a ser profesionales de la NBA.",
+      "genres": [
+        "Documental"
+      ],
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0062229",
+      "type": "movie",
+      "name": "El silencio de un hombre",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rjA2UW47qTIeuL6aNHTbUu6yTP6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/znLq5iyuMVvHwDdgZf6HyVUNjWB.jpg",
+      "releaseInfo": "1967",
+      "description": "La historia de un hermético y frío asesino a sueldo, interpretado por Alain Delon, es una de las obras más notables del cine negro francés.",
+      "genres": [
+        "Crimen",
+        "Suspense",
+        "Drama"
+      ],
+      "imdbRating": "7.8"
+    }
+  ]
+}

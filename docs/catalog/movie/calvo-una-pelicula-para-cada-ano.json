@@ -1,0 +1,86 @@
+{
+  "metas": [
+    {
+      "id": "tt0478304",
+      "type": "movie",
+      "name": "El árbol de la vida",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5Zc2JGtIX4CGaVFwrHX72Okuek8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/krDjqWqLAewVYiU8fDQLHO7gPmf.jpg",
+      "releaseInfo": "2011",
+      "description": "Año 0\n\nJack es un niño que vive con sus hermanos y sus padres en la Norteamérica de los años cincuenta. Mientras que su madre encarna el amor y la ternura en el seno familiar, su padre representa la severidad, pues se cree obligado a enseñarle a enfrentarse a un mundo hostil. Así, este viaje que comienza con la pérdida de la inocencia llegará hasta nuestros días, con Jack ya adulto recordando ciertos momentos trascendentes de su infancia, y la influencia de éstos en lo que él es ahora, y en lo que representa en su vida espiritual el recuerdo de su familia.",
+      "genres": [
+        "Drama",
+        "Fantasía"
+      ],
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0015532",
+      "type": "movie",
+      "name": "Las aventuras del príncipe Achmed",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8mULtFl4xmsma7hwa5zwtfX7rgk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rQp1bOwNytUfo5dntt1cuuhjv7t.jpg",
+      "releaseInfo": "1926",
+      "description": "Año 1\n\nEl día en que se celebra en la ciudad el cumpleaños del gran Califa, aparece el poderoso brujo y presenta su obra milagrosa: un caballo que puede volar por los aires. El Califa quiere poseer a toda costa dicho corcel mágico.",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Fantasía",
+        "Romance"
+      ],
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0018773",
+      "type": "movie",
+      "name": "El circo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vlWZkAzInOFU0snxealMUTpyDCv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hVla7xGSvz2z3Q81Nijax3zc5N5.jpg",
+      "releaseInfo": "1928",
+      "description": "Año 2\n\nÚltimo film mudo de Chaplin. El vagabundo Charlot viaja con un circo ambulante y se enamora de una mujer jinete que está enamorada de un musculoso trapecista. Mientras tanto, le suceden mil y una peripecias.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt0055254",
+      "type": "movie",
+      "name": "101 dálmatas",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2Bt5iwJ0bMPWgIMBVTJPtI7onbe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cZgUATpU4NDlsfGj7sRriKJEiLB.jpg",
+      "releaseInfo": "1961",
+      "description": "Año 3\n\nPongo y Perdita, los dalmatas protagonistas, son una feliz pareja canina que vive rodeada de sus cachorros junto a sus amos, Roger y Anita. Pero la felicidad no es eterna y hay una malvada mujer, que vive en una gran mansion, que es la mayor enemiga del perro.Cuando se entera de que los protagonistas tienen nada menos que quince cachorros dalmatas, su sueño de obtener un exclusivo abrigo de piel de los pequeños perros, se convierte en una obsesion. Para conseguirlo contrata a dos ladrones y pone en marcha un malvado plan con el unico fin de secuestrar a los dalmatas.",
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0072901",
+      "type": "movie",
+      "name": "Las doce pruebas de Astérix",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/pkn8qppaXxAdF0PCNzQUuma4MT6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yQ0Nn4KIiLf60LTMDjEhRzPqTta.jpg",
+      "releaseInfo": "1976",
+      "description": "Año 4\n\nCorre el año 50 A.C. En la Galia, ocupada por los romanos, un pequeño poblado galo resiste de forma victoriosa a los insistentes ataques de los invasores. César sabe que hay que hacer algo para evitar verse humillado y ridiculizado. Por ello obliga a los habitantes del poblado a que elijan dos representantes que deberán superar doce pruebas que sólo los dioses podrían resistir. Lo que no sabe César es que los dos galos elegidos: Astérix, el guerrero, y Obélix, el portador de menhires, cuentan con la ayuda de la poción mágica cuya fórmula secreta solamente conoce el druida Panorámix.",
+      "genres": [
+        "Familia",
+        "Animación",
+        "Comedia",
+        "Aventura"
+      ],
+      "imdbRating": "7.3"
+    }
+  ]
+}

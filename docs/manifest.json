@@ -1,6 +1,6 @@
 {
   "id": "com.jackdedos.nyuvio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Ñuvio",
   "description": "Catálogos personales de cine en español (Alejandro G. Calvo, José Luis Garci, Letterboxd y más)",
   "resources": [
@@ -12,5 +12,16 @@
   "idPrefixes": [
     "tt"
   ],
-  "catalogs": []
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "calvo-una-pelicula-para-cada-ano",
+      "name": "Una película para cada año de tu vida"
+    },
+    {
+      "type": "movie",
+      "id": "calvo-por-que-tengo-que-ver-esta-pelicula",
+      "name": "¿Por qué tengo que ver esta película?"
+    }
+  ]
 }
