@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0054953",
+    "type": "movie",
+    "name": "Los cañones de Navarone",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/61u2a8SB38GOKdPGv8qEiow7rtk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hgFyxEtHCMDJQc2TdXSl3FGIs2.jpg",
+    "releaseInfo": "1961",
+    "description": "Durante la II Guerra Mundial (1939-1945), los alemanes dominan las aguas del Mediterráneo gracias a un eficaz sistema de defensa que los aliados no pueden contrarrestar. La causa de la superioridad alemana es el fortín de Navarone, que, gracias a sus gigantescos cañones, cierra el paso a la navegación por el mar Egeo.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0054953",
+    "trailers": [
+      {
+        "source": "BURMV_Cnm0M",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los cañones de Navarone (Serious Feather)",
+        "description": "Behind the Scenes: The Guns of Navarone (Thompson, 1961) with Gregory Peck and Anthony Quinn"
+      },
+      {
+        "source": "0ORnL9WmOEo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BURMV_Cnm0M",
+        "title": "Making Of — Los cañones de Navarone (Serious Feather)",
+        "description": "Behind the Scenes: The Guns of Navarone (Thompson, 1961) with Gregory Peck and Anthony Quinn"
+      },
+      {
+        "ytId": "0ORnL9WmOEo",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

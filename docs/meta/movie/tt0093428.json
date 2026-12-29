@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0093428",
+    "type": "movie",
+    "name": "Alta tensión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gwJV5Vr4XbLWfPqYUTCJwTEhZUq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ebaq0ecL1Tu39rIExfHwE4ToFl2.jpg",
+    "releaseInfo": "1987",
+    "description": "El agente 007 se enfrenta a una nueva misión en Bratislava: ha sido designado expresamente por el general Koskov para que lo proteja al desertar de la KGB. Tras escapar hacia Austria, Koskov se reúne con la organización de Bond en Londres para ponerlos al corriente de los planes de general Puskin, que tiene la intención de asesinar a una serie de agentes británicos. Bond no cree la historia de Koskov, más aún cuando éste es capturado de nuevo por la KGB. Para dar con el paradero de Koskov, Bond regresa a Bratislav, donde encuentra a la novia del general, que también corre peligro. La ayuda a escapar, y descubre que Koskov se halla en Tanger junto al general Whitaker, traficante de armas.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0093428",
+    "trailers": [
+      {
+        "source": "gkxIIQgEDNI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Alta tensión (Serious Feather)",
+        "description": "Behind the Scenes: The Living Daylights (Glen, 1987) with Timothy Dalton and Maryam d'Abo"
+      },
+      {
+        "source": "fQdNvTgKHng",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Alta tensión - Tráiler español"
+      },
+      {
+        "source": "2m7VT6zXCmE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Living Daylights (1987) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gkxIIQgEDNI",
+        "title": "Making Of — Alta tensión (Serious Feather)",
+        "description": "Behind the Scenes: The Living Daylights (Glen, 1987) with Timothy Dalton and Maryam d'Abo"
+      },
+      {
+        "ytId": "fQdNvTgKHng",
+        "title": "Alta tensión - Tráiler español"
+      },
+      {
+        "ytId": "2m7VT6zXCmE",
+        "title": "The Living Daylights (1987) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

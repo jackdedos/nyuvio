@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0082089",
+    "type": "movie",
+    "name": "Fuego en el cuerpo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/41VIK2UlxXNR28PLVRR1MAWhQ2k.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2LZCclEayw1Un46yAmmM0SXAYJt.jpg",
+    "releaseInfo": "1981",
+    "description": "Ned Racine (William Hurt), un joven abogado de Florida, lleva una vida normal hasta que conoce a Matty Walker (Kathleen Turner), una tentadora y sensual mujer casada con un rico hombre de negocios (Richard Crenna). Ned pronto se da cuenta de que Matty es la clase de mujer por la que un hombre sería capaz de matar.",
+    "genres": [
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0082089",
+    "trailers": [
+      {
+        "source": "fhne76Xjkyk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Fuego en el cuerpo (Serious Feather)",
+        "description": "Behind the Scenes: Body Heat (Kasdan, 1981) with William Hurt and Kathleen Turner"
+      },
+      {
+        "source": "UWnHLgmcwAw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "CYZ3l5bIAgk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Body Heat 1981 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fhne76Xjkyk",
+        "title": "Making Of — Fuego en el cuerpo (Serious Feather)",
+        "description": "Behind the Scenes: Body Heat (Kasdan, 1981) with William Hurt and Kathleen Turner"
+      },
+      {
+        "ytId": "UWnHLgmcwAw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "CYZ3l5bIAgk",
+        "title": "Body Heat 1981 TV trailer"
+      }
+    ]
+  }
+}

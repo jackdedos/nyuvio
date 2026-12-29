@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0064757",
+    "type": "movie",
+    "name": "007 al servicio secreto de su Majestad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qQSbbvP2t3epZCcbo1v3hXqD0jt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1kdyLiE2Mqt7cxnivdPX3qckvfW.jpg",
+    "releaseInfo": "1969",
+    "description": "Tras la marcha temporal de Connery, el actor australiano George Lazenby toma el relevo en esta nueva aventura del agente británico 007, que en esta ocasión se asocia a un mafioso -con cuya sensual hija Tracy Di Vicenzo (Diana Rigg) se llega a casar-, para unir sus fuerzas en la lucha contra la malvada organización Spectra. Ambientada en los alpes suizos, el malvado Stavro Blofeld -Savalas- amenaza al mundo entero con un malvado plan: desarrollar y lanzar una peligrosa bacteria que podría acabar con millones de personal en todo el planeta. La ausencia del actor escocés y el poco carisma de Lazenby hicieron de esta entrega uno de sus mayores fracasos comerciales, pero en años posteriores no han faltado los defensores que la reivindican como una de las más interesantes de toda la saga.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0064757",
+    "trailers": [
+      {
+        "source": "2kNo3wspVUI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — 007 al servicio secreto de su Majestad (Serious Feather)",
+        "description": "Behind the Scenes: On Her Majesty's Secret Service (Hunt, 1969) with George Lazenby and Diana Rigg"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "edF7IuytZ3k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bond and Tracy's wedding"
+      },
+      {
+        "source": "XZhA6FZSbNE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "007 resigns from MI6"
+      },
+      {
+        "source": "EWB3RCDlVyQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Attack on Piz Gloria"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2kNo3wspVUI",
+        "title": "Making Of — 007 al servicio secreto de su Majestad (Serious Feather)",
+        "description": "Behind the Scenes: On Her Majesty's Secret Service (Hunt, 1969) with George Lazenby and Diana Rigg"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "edF7IuytZ3k",
+        "title": "Bond and Tracy's wedding"
+      },
+      {
+        "ytId": "XZhA6FZSbNE",
+        "title": "007 resigns from MI6"
+      },
+      {
+        "ytId": "EWB3RCDlVyQ",
+        "title": "Attack on Piz Gloria"
+      }
+    ]
+  }
+}

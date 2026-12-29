@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0146309",
+    "type": "movie",
+    "name": "Trece días",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6Jm3Uh12E37sfrxYCiH25hL2S7G.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pR3v192B20nFtsHY1jZQS4AkN0a.jpg",
+    "releaseInfo": "2000",
+    "description": "En plena guerra fría, la Administración Kenney se enfrenta a la ofensiva soviética de los misiles en Cuba, capaces de alcanzar en cuestión de minutos diversas ciudades americanas de la Costa Este.Un pulso a vida o muerte entre los Estados Unidos y Rusia, y JFK y sus principales consejeros batallando con el Pentágono y la CIA sobre la conveniencia de un asalto militar en Cuba.Un conflicto nuclear de dimensión internacional está a punto de estallar, y el destino del mundo está en manos de un solo hombre.",
+    "genres": [
+      "Historia",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0146309",
+    "trailers": [
+      {
+        "source": "KFnA9p70FBI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Trece días (Serious Feather)",
+        "description": "Behind the Scenes: Thirteen Days (Donaldson, 2000) with Kevin Costner and Bruce Greenwood"
+      },
+      {
+        "source": "PqM102xIbIs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Re-Release Trailer"
+      },
+      {
+        "source": "-yfIoHXOO9E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Thirteen Days Theatrical Movie Trailer (2001)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KFnA9p70FBI",
+        "title": "Making Of — Trece días (Serious Feather)",
+        "description": "Behind the Scenes: Thirteen Days (Donaldson, 2000) with Kevin Costner and Bruce Greenwood"
+      },
+      {
+        "ytId": "PqM102xIbIs",
+        "title": "Official UK Re-Release Trailer"
+      },
+      {
+        "ytId": "-yfIoHXOO9E",
+        "title": "Thirteen Days Theatrical Movie Trailer (2001)"
+      }
+    ]
+  }
+}

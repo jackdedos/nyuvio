@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0103855",
+    "type": "movie",
+    "name": "El guardaespaldas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pnGQbumT2SejsZprnszaI2bLA4R.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bJyb7Bk9PLUslPggangniTBLzHO.jpg",
+    "releaseInfo": "1992",
+    "description": "Una cantante famosa que recibe constantes cartas anónimas con amenazas de muerte contrata a un guardaespaldas profesional para que la proteja. Sin embargo, la cantante no está de acuerdo con los métodos empleados por su protector.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0103855",
+    "trailers": [
+      {
+        "source": "hFyJ3yQuksM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El guardaespaldas (Serious Feather)",
+        "description": "Behind the Scenes: The Bodyguard (Jackson, 1992) with Kevin Costner and Whitney Houston"
+      },
+      {
+        "source": "Bb9t3YshONs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Bodyguard - Trailer"
+      },
+      {
+        "source": "v4qauDAr_hA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "kQhEG6lW4xk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Full Movie Preview"
+      },
+      {
+        "source": "tx8u3J7TlWg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Frank Protects Rachel"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hFyJ3yQuksM",
+        "title": "Making Of — El guardaespaldas (Serious Feather)",
+        "description": "Behind the Scenes: The Bodyguard (Jackson, 1992) with Kevin Costner and Whitney Houston"
+      },
+      {
+        "ytId": "Bb9t3YshONs",
+        "title": "The Bodyguard - Trailer"
+      },
+      {
+        "ytId": "v4qauDAr_hA",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "kQhEG6lW4xk",
+        "title": "Full Movie Preview"
+      },
+      {
+        "ytId": "tx8u3J7TlWg",
+        "title": "Frank Protects Rachel"
+      }
+    ]
+  }
+}

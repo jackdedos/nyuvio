@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0080716",
+    "type": "movie",
+    "name": "Fama",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iAi4KIi21qUNuvRnaLl3SV3HyqL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jekdv0OUnppLnpbPdBIkwCoeENo.jpg",
+    "releaseInfo": "1980",
+    "description": "En el imaginario de quienes eran adolescentes y jóvenes en los años 80, la serie televisiva \"Fama\" ocupa un lugar de privilegio. Pero antes de la serie hubo la película, este vigoroso musical que dirigió Alan Parker.  Un grupo de jóvenes músicos y bailarines se prepara en una academia de Nueva York para poder triunfar algún día en el mundo del espectáculo. Tuvo un gran éxito de taquilla, lo que dio origen a una famosa serie de TV.",
+    "genres": [
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0080716",
+    "trailers": [
+      {
+        "source": "NAzJmHoHJ3s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Fama (Serious Feather)",
+        "description": "Behind the Scenes: Fame (Parker, 1980) with Irene Cara and Eddie Barth"
+      },
+      {
+        "source": "gUepLHaY760",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fame (1980) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NAzJmHoHJ3s",
+        "title": "Making Of — Fama (Serious Feather)",
+        "description": "Behind the Scenes: Fame (Parker, 1980) with Irene Cara and Eddie Barth"
+      },
+      {
+        "ytId": "gUepLHaY760",
+        "title": "Fame (1980) - Trailer"
+      }
+    ]
+  }
+}

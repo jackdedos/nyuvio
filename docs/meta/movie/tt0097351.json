@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0097351",
+    "type": "movie",
+    "name": "Campo de sueños",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lVjjHrlx7ohGRiMdAkvq3F8Q0uh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g5gwbwR98yN1TvycqHCJZhCPa7O.jpg",
+    "releaseInfo": "1989",
+    "description": "Un granjero de Iowa (Kevin Costner), casado y con una hija, tiene un día una experiencia sobrenatural: una misteriosa voz le ordena construir en sus tierras de cultivo un campo de béisbol para que las viejas glorias de ese deporte bajen del cielo y vuelvan a jugar...",
+    "genres": [
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0097351",
+    "trailers": [
+      {
+        "source": "dW_DXsMV1Yo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Campo de sueños (Serious Feather)",
+        "description": "Behind the Scenes: Field of Dreams (Robinson, 1989) with Kevin Costner and James Earl Jones"
+      },
+      {
+        "source": "7w-ucjRNatA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "30th Anniversary Spot"
+      },
+      {
+        "source": "mXBMqbWcqzg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "People Will Come - Full Scene"
+      },
+      {
+        "source": "MELFuYpwsts",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The First Game"
+      },
+      {
+        "source": "NOPTByHw5RA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"If You Build It, He Will Come\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dW_DXsMV1Yo",
+        "title": "Making Of — Campo de sueños (Serious Feather)",
+        "description": "Behind the Scenes: Field of Dreams (Robinson, 1989) with Kevin Costner and James Earl Jones"
+      },
+      {
+        "ytId": "7w-ucjRNatA",
+        "title": "30th Anniversary Spot"
+      },
+      {
+        "ytId": "mXBMqbWcqzg",
+        "title": "People Will Come - Full Scene"
+      },
+      {
+        "ytId": "MELFuYpwsts",
+        "title": "The First Game"
+      },
+      {
+        "ytId": "NOPTByHw5RA",
+        "title": "\"If You Build It, He Will Come\""
+      }
+    ]
+  }
+}

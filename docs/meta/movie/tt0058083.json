@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0058083",
+    "type": "movie",
+    "name": "Punto límite",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qu15bkb6ii5LVnMjS8UVcO17G7a.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9ugfTLlsflZbMRuD122eQcnPNHr.jpg",
+    "releaseInfo": "1964",
+    "description": "Durante la Guerra Fría, por un error informático un escuadrón de bombarderos del SAC es enviado a destruir Moscú, el presidente de los Estados Unidos (Henry Fonda) trata de hacerlos volver, pero el sofisticado sistema de seguridad impide abortar el ataque, así que debe convencer a la Unión Soviética de que no contraataque.",
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0058083",
+    "trailers": [
+      {
+        "source": "m4Cyh43UH_4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Punto límite (Serious Feather)",
+        "description": "Behind the Scenes: Fail Safe (Lumet, 1964) with Henry Fonda and Walter Matthau"
+      },
+      {
+        "source": "filmUN4W59I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fail-Safe (1964) - Trailer"
+      },
+      {
+        "source": "oicYUhgff7Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fail-Safe - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "m4Cyh43UH_4",
+        "title": "Making Of — Punto límite (Serious Feather)",
+        "description": "Behind the Scenes: Fail Safe (Lumet, 1964) with Henry Fonda and Walter Matthau"
+      },
+      {
+        "ytId": "filmUN4W59I",
+        "title": "Fail-Safe (1964) - Trailer"
+      },
+      {
+        "ytId": "oicYUhgff7Q",
+        "title": "Fail-Safe - Trailer"
+      }
+    ]
+  }
+}

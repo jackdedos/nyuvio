@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0086190",
+    "type": "movie",
+    "name": "El retorno del Jedi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rKMmXzdm7eRgmlwYo7iq3klT7wJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ziECpBRIyclmBNaFSWlvCfsKbMD.jpg",
+    "releaseInfo": "1983",
+    "description": "Luke Skywalker y la princesa Leia deben viajar a Tatooine para liberar a Han Solo. Para conseguirlo, deben infiltrarse en la peligrosa guarida de Jabba the Hutt, el gángster más temido de la galaxia. Una vez reunidos, el equipo recluta a tribus de Ewoks para combatir a las fuerzas imperiales en los bosques de la luna de Endor. Mientras tanto, el Emperador y Darth Vader conspiran para convertir a Luke al lado oscuro, pero el joven Skywalker, por su parte, está decidido a reavivar el espíritu del Jedi en su padre. La guerra civil galáctica culmina en un último enfrentamiento entre las fuerzas rebeldes unificadas y una segunda Estrella de la Muerte, indefensa e incompleta, en una batalla que decidirá el destino de la galaxia.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0086190",
+    "trailers": [
+      {
+        "source": "qQ01NpoXWnQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El retorno del Jedi (Serious Feather)",
+        "description": "Behind the Scenes: Star Wars - Return of the Jedi (Marquand, 1983) with Mark Hamill"
+      },
+      {
+        "source": "yhuKapE-Bio",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Star Wars: Episodio VI - El Retorno del Jedi - Trailer disponible en plataformas digitales | HD"
+      },
+      {
+        "source": "Q4xMJxTaToQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Star Wars Episodio VI: El Regreso del Jedi Trailer Latino"
+      },
+      {
+        "source": "MAW1E3JIQZE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "7L8p7_SLzvU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer 1982"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qQ01NpoXWnQ",
+        "title": "Making Of — El retorno del Jedi (Serious Feather)",
+        "description": "Behind the Scenes: Star Wars - Return of the Jedi (Marquand, 1983) with Mark Hamill"
+      },
+      {
+        "ytId": "yhuKapE-Bio",
+        "title": "Star Wars: Episodio VI - El Retorno del Jedi - Trailer disponible en plataformas digitales | HD"
+      },
+      {
+        "ytId": "Q4xMJxTaToQ",
+        "title": "Star Wars Episodio VI: El Regreso del Jedi Trailer Latino"
+      },
+      {
+        "ytId": "MAW1E3JIQZE",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "7L8p7_SLzvU",
+        "title": "Theatrical Trailer 1982"
+      }
+    ]
+  }
+}

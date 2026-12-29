@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2713180",
+    "type": "movie",
+    "name": "Corazones de acero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kbtH5G8L8REzy72LkLmKYoBVaGv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/95ckrV6wQgbffurAVmETQ5YKASL.jpg",
+    "releaseInfo": "2014",
+    "description": "Abril de 1945. Al mando del veterano sargento Wardaddy, un pelotón de cinco soldados americanos a bordo de un carro de combate -el Fury- ha de luchar contra un ejército nazi al borde de la desesperación, pues los alemanes saben que su derrota estaba ya cantada por aquel entonces.",
+    "genres": [
+      "Bélica",
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt2713180",
+    "trailers": [
+      {
+        "source": "PZb3BGdQaiw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Corazones de acero (Serious Feather)",
+        "description": "Behind the Scenes: Fury (Ayer, 2014) with Brad Pitt and Jon Bernthal"
+      },
+      {
+        "source": "wn-MarXmrbo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "CORAZONES DE ACERO. Tráiler Oficial HD. Ya en cines."
+      },
+      {
+        "source": "09w9MTtZDEM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer 2"
+      },
+      {
+        "source": "q94n3eWOWXM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "zLoXqSQQKPA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PZb3BGdQaiw",
+        "title": "Making Of — Corazones de acero (Serious Feather)",
+        "description": "Behind the Scenes: Fury (Ayer, 2014) with Brad Pitt and Jon Bernthal"
+      },
+      {
+        "ytId": "wn-MarXmrbo",
+        "title": "CORAZONES DE ACERO. Tráiler Oficial HD. Ya en cines."
+      },
+      {
+        "ytId": "09w9MTtZDEM",
+        "title": "Official International Trailer 2"
+      },
+      {
+        "ytId": "q94n3eWOWXM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "zLoXqSQQKPA",
+        "title": "Official International Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0072951",
+    "type": "movie",
+    "name": "La montaña embrujada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jmHujUOPYfe4Sb717MA1qYHsqG2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3m45wVVHCX6iIKFHG6NBd3TkRHZ.jpg",
+    "releaseInfo": "1975",
+    "description": "Tia (Kim Richards) y Tony (Ike Eisenmann) son dos huérfanos con poderes extraordinarios. Lucas Deranian (Donald Pleasence) se hace pasar por su tío para manipularlos y utilizar sus poderes en su propio beneficio. Pero Jason (Eddie Albert) hará todo lo posible para ayudar a los niños a escapar de la montaña embrujada donde han sido encerrados. Una conocida película de la época de Walt Disney que tuvo una secuela en \"Los pequeños extraterrestres\" (Return from Witch Mountain,",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Ciencia ficción",
+      "Familia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0072951",
+    "trailers": [
+      {
+        "source": "lxfRGxitxJs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La montaña embrujada (Serious Feather)",
+        "description": "Behind the Scenes: Escape to Witch Mountain (Hough, 1975) with Eddie Albert and Ray Milland"
+      },
+      {
+        "source": "nswae1s320k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Unofficial Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lxfRGxitxJs",
+        "title": "Making Of — La montaña embrujada (Serious Feather)",
+        "description": "Behind the Scenes: Escape to Witch Mountain (Hough, 1975) with Eddie Albert and Ray Milland"
+      },
+      {
+        "ytId": "nswae1s320k",
+        "title": "Unofficial Official Trailer"
+      }
+    ]
+  }
+}

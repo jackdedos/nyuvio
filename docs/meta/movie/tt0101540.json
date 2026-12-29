@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0101540",
+    "type": "movie",
+    "name": "El cabo del miedo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rEhLntnS2qqZ57O7k5T5XhJvavb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ntgpger7OwFNlEldxuvvFHDKzjW.jpg",
+    "releaseInfo": "1991",
+    "description": "Los Bowden son una pareja feliz: Sam es un abogado de éxito y Leig diseñadora gráfica. Tienen una hija de 15 años, Danielle, y acaban de trasladarse a una preciosa casa en una tranquila ciudad. Max Cady acaba de salir de la cárcel, trás pasar en ella 14 años, acusado de violar y apalear a una adolescente. En prisión ha estudiado leyes, y ha llegado a la conclusión de que el responsable directo de su condena fue su abogado, Sam Bowden. Ahora va a dedicar cada minuto de su existencia a hacerle pagar su error. Candy ejecutará su terrible venganza, aterrorizando a la familia Bowden y convirtiendo su vida en una pesadilla.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0101540",
+    "trailers": [
+      {
+        "source": "Z7ueQcX5BW4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El cabo del miedo (Serious Feather)",
+        "description": "Behind the Scenes: Cape Fear (Scorsese, 1991) with Robert De Niro and Nick Nolte"
+      },
+      {
+        "source": "mPsOIhZJug4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "yR3WXcJN8aA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Stakeout for Max Cady"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Z7ueQcX5BW4",
+        "title": "Making Of — El cabo del miedo (Serious Feather)",
+        "description": "Behind the Scenes: Cape Fear (Scorsese, 1991) with Robert De Niro and Nick Nolte"
+      },
+      {
+        "ytId": "mPsOIhZJug4",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "yR3WXcJN8aA",
+        "title": "The Stakeout for Max Cady"
+      }
+    ]
+  }
+}

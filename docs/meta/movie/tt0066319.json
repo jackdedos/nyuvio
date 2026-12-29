@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0066319",
+    "type": "movie",
+    "name": "La hija de Ryan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xmJ6BCwzyEuycujBEVGjA3Iy8Ht.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g2vbHKY8zFJy5KqlOCObuP2j1SN.jpg",
+    "releaseInfo": "1970",
+    "description": "Irlanda, 1916. Cuando Charles, un maestro rural viudo, vuelve de Dublín a su aldea natal, Rosy, una muchacha muy impulsiva, se encapricha con él y no parará hasta llevarlo al altar. Pero el matrimonio fracasa: Charles es un hombre maduro y sosegado mientras que su esposa es una joven muy apasionada y romántica que acaba enamorándose de un oficial inglés con el que se ve en secreto.",
+    "genres": [
+      "Romance",
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0066319",
+    "trailers": [
+      {
+        "source": "zQh5SDoZjf8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La hija de Ryan (Serious Feather)",
+        "description": "Behind the Scenes: Ryan's Daughter (Lean, 1970) with Robert Mitchum and Sarah Miles"
+      },
+      {
+        "source": "T0qXgUvQo2s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ryan's Daughter (1970) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zQh5SDoZjf8",
+        "title": "Making Of — La hija de Ryan (Serious Feather)",
+        "description": "Behind the Scenes: Ryan's Daughter (Lean, 1970) with Robert Mitchum and Sarah Miles"
+      },
+      {
+        "ytId": "T0qXgUvQo2s",
+        "title": "Ryan's Daughter (1970) Trailer"
+      }
+    ]
+  }
+}

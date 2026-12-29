@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0066434",
+    "type": "movie",
+    "name": "THX 1138",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qrWDcSmo4An9CmIBj9wOWAfYq5f.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fM9ODwfR7m8fI2g99M9WyhvqXtI.jpg",
+    "releaseInfo": "1971",
+    "description": "La gente, en el futuro, vive en una sociedad totalitaria. Un técnico llamado THX 1138 lleva una vida mundana entre el trabajo y el consumo controlado de drogas que el gobierno utiliza para hacer de la gente unos títeres. Cuando THX decide dejar de tomar drogas, se enamora de una mujer y ambos comienzan una relación secreta. La primera película de George Lucas.",
+    "genres": [
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0066434",
+    "trailers": [
+      {
+        "source": "pKVZuaJ0gZM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — THX 1138 (Serious Feather)",
+        "description": "Behind the Scenes: THX 1138 (Lucas, 1971) with Robert Duvall and Donald Pleasence"
+      },
+      {
+        "source": "a64IVhSsjdQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "N_MkTU0SPfU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Car Chase Scene"
+      },
+      {
+        "source": "rO99j_Ty4Hc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THX1138 Director's cut: The Future Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pKVZuaJ0gZM",
+        "title": "Making Of — THX 1138 (Serious Feather)",
+        "description": "Behind the Scenes: THX 1138 (Lucas, 1971) with Robert Duvall and Donald Pleasence"
+      },
+      {
+        "ytId": "a64IVhSsjdQ",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "N_MkTU0SPfU",
+        "title": "Car Chase Scene"
+      },
+      {
+        "ytId": "rO99j_Ty4Hc",
+        "title": "THX1138 Director's cut: The Future Trailer"
+      }
+    ]
+  }
+}

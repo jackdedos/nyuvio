@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0069113",
+    "type": "movie",
+    "name": "La aventura del Poseidón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i3Ozx85FSgiHZl1LgmxhRMkVTSz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ejLsnT6KmMpvtoPHMp40m54hRDd.jpg",
+    "releaseInfo": "1972",
+    "description": "Mientras los 1.500 pasajeros del Poseidón, un lujoso trasatlántico que navega de Estados Unidos a Europa, celebran la Nochevieja, estalla una feroz tormenta y una enorme ola transforma el placentero viaje en una catástrofe que puede acabar con la vida de todos los pasajeros.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0069113",
+    "trailers": [
+      {
+        "source": "8YLE30wJyNk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La aventura del Poseidón (Serious Feather)",
+        "description": "Behind the Scenes: The Poseidon Adventure (Neame, 1972) with Gene Hackman and Ernest Borgnine"
+      },
+      {
+        "source": "H_5w-WmSdz0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8YLE30wJyNk",
+        "title": "Making Of — La aventura del Poseidón (Serious Feather)",
+        "description": "Behind the Scenes: The Poseidon Adventure (Neame, 1972) with Gene Hackman and Ernest Borgnine"
+      },
+      {
+        "ytId": "H_5w-WmSdz0",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

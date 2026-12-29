@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0049223",
+    "type": "movie",
+    "name": "Planeta prohibido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nrmkVoVF8MaIKwBRjzmJjgR7zXA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o2Vx6xE0IHizkYMFqXau2YKLfQp.jpg",
+    "releaseInfo": "1956",
+    "description": "En el siglo XXII, la nave del capitán Adams viaja al remoto planeta Altair IV para rescatar a una expedición perdida. Al llegar, solo encuentran a dos supervivientes: el misterioso doctor Morbius y su hija Altaira, quienes viven aislados junto al icónico Robby, el Robot. Morbius les advierte de que una fuerza invisible y letal habita el planeta, la cual destruyó al resto de su tripulación y ahora amenaza a los recién llegados. El misterio se complica al descubrir que el subsuelo alberga la inmensa tecnología de los Krell, una avanzada raza alienígena extinta. Dato clave: La película es una brillante transposición al espacio de La Tempestad de William Shakespeare, donde Morbius representa al mago Próspero, su hija a Miranda, y el monstruo invisible encarna los peligros del subconsciente humano.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0049223",
+    "trailers": [
+      {
+        "source": "G75kwbtZo-4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Planeta prohibido (Serious Feather)",
+        "description": "Behind the Scenes: Forbidden Planet (Wilcox, 1956) with Walter Pidgeon and Leslie Nielsen"
+      },
+      {
+        "source": "_jnHydCeYcc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Arrow Trailer"
+      },
+      {
+        "source": "IK5ogIE32vA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "dU8g84K2M3Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "F0t2KVRb7JE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip - New dress"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "G75kwbtZo-4",
+        "title": "Making Of — Planeta prohibido (Serious Feather)",
+        "description": "Behind the Scenes: Forbidden Planet (Wilcox, 1956) with Walter Pidgeon and Leslie Nielsen"
+      },
+      {
+        "ytId": "_jnHydCeYcc",
+        "title": "Official Arrow Trailer"
+      },
+      {
+        "ytId": "IK5ogIE32vA",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "dU8g84K2M3Q",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "F0t2KVRb7JE",
+        "title": "Official Clip - New dress"
+      }
+    ]
+  }
+}

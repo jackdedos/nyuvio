@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0070077",
+    "type": "movie",
+    "name": "El confidente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jps3oFSMhg9OMdHkbqoblUy9ZMs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mRRFX4LHJTEEnIfYI7dMCRvAdD3.jpg",
+    "releaseInfo": "1973",
+    "description": "Eddie “Fingers” Coyle (Robert Mitchum), un hombre que se dedica a suministrar armas de todo tipo a los delincuentes de los bajos fondos de Boston, pretende conseguir el apoyo de la policía, delatando los planes de sus clientes.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0070077",
+    "trailers": [
+      {
+        "source": "uLrBxmAI1E0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El confidente (Serious Feather)",
+        "description": "Behind the Scenes: The Friends of Eddie Coyle (Yates, 1973) with Robert Mitchum and Peter Boyle"
+      },
+      {
+        "source": "vWdqoPHW-F8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uLrBxmAI1E0",
+        "title": "Making Of — El confidente (Serious Feather)",
+        "description": "Behind the Scenes: The Friends of Eddie Coyle (Yates, 1973) with Robert Mitchum and Peter Boyle"
+      },
+      {
+        "ytId": "vWdqoPHW-F8",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1692486",
+    "type": "movie",
+    "name": "Un dios salvaje",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mHbO1Q6aphUz3QProHMd143J8eC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mntBeW6TRgm7GkYJwRDy3oJnKtn.jpg",
+    "releaseInfo": "2011",
+    "description": "Adaptación de la obra teatral homónima de la autora francesa Yasmina Reza. Ha sido rodada en Europa, pero la historia se desarrolla en Nueva York. En la obra original, los protagonistas son dos matrimonios que se reúnen, en principio de manera civilizada, para hablar de la reciente pelea que han tenido sus hijos en un parque. Pero el encuentro se complicará hasta límites insospechados.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt1692486",
+    "trailers": [
+      {
+        "source": "Gy5vMtiAkE8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un dios salvaje (Serious Feather)",
+        "description": "Behind the Scenes: Carnage (Polanski, 2011) with Jodie Foster and Kate Winslet"
+      },
+      {
+        "source": "343N7mg_hh8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Un dios salvaje (Carnage) - Trailer español HD"
+      },
+      {
+        "source": "Zvg_wK6smK4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Carnage | Official Trailer HD (2011)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Gy5vMtiAkE8",
+        "title": "Making Of — Un dios salvaje (Serious Feather)",
+        "description": "Behind the Scenes: Carnage (Polanski, 2011) with Jodie Foster and Kate Winslet"
+      },
+      {
+        "ytId": "343N7mg_hh8",
+        "title": "Un dios salvaje (Carnage) - Trailer español HD"
+      },
+      {
+        "ytId": "Zvg_wK6smK4",
+        "title": "Carnage | Official Trailer HD (2011)"
+      }
+    ]
+  }
+}

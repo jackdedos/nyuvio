@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0101393",
+    "type": "movie",
+    "name": "Llamaradas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sXidEP5x5RhUlNUlnHNrfFyActO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sRZjzfBbBwRVI8oO5OtkaCYPFad.jpg",
+    "releaseInfo": "1991",
+    "description": "Brian era un niño cuando vio morir a su padre en acto de servicio durante un incendio. Veinte años después, tiene que someterse a un duro periodo de pruebas en la compañía que manda su exigente hermano Stephen, para ser bombero en Chicago. Superado el escollo, su trabajo consistirá en investigar incendios para descubrir si han sido provocados. Mientras un pirómano se dedica a provocar incendios, los dos hermanos intentan superar las rencillas del pasado.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0101393",
+    "trailers": [
+      {
+        "source": "-2e0i0mI0os",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Llamaradas (Serious Feather)",
+        "description": "Behind the Scenes: Backdraft (Howard, 1991) with Kurt Russell and William Baldwin"
+      },
+      {
+        "source": "EC5G5vqZle0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Kitustrailers : LLAMARADAS (Trailer en Español)"
+      },
+      {
+        "source": "xOhrRGUoIRU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Backdraft | Fighting the Factory Fire in 4K HDR"
+      },
+      {
+        "source": "_4zyHOgShBc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Backdraft (1991) HD Trailer"
+      },
+      {
+        "source": "DlXcUyFjNgA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Backdraft Official Trailer #1 - Donald Sutherland Movie (1991) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-2e0i0mI0os",
+        "title": "Making Of — Llamaradas (Serious Feather)",
+        "description": "Behind the Scenes: Backdraft (Howard, 1991) with Kurt Russell and William Baldwin"
+      },
+      {
+        "ytId": "EC5G5vqZle0",
+        "title": "Kitustrailers : LLAMARADAS (Trailer en Español)"
+      },
+      {
+        "ytId": "xOhrRGUoIRU",
+        "title": "Backdraft | Fighting the Factory Fire in 4K HDR"
+      },
+      {
+        "ytId": "_4zyHOgShBc",
+        "title": "Backdraft (1991) HD Trailer"
+      },
+      {
+        "ytId": "DlXcUyFjNgA",
+        "title": "Backdraft Official Trailer #1 - Donald Sutherland Movie (1991) HD"
+      }
+    ]
+  }
+}

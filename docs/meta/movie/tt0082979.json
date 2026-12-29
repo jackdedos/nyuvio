@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0082979",
+    "type": "movie",
+    "name": "Rojos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kZsJWIKnvqsRkk9kDuj3nKVFmnx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cDdB8JBflT4vBYlftoopSdTf4Wz.jpg",
+    "releaseInfo": "1981",
+    "description": "John Reed (1887-1920) es un legendario periodista y revolucionario americano, pionero del socialismo en Estados Unidos. Corresponsal en la revolución mexicana y la 1ª guerra mundial, es famoso por ser testigo directo de la Revolución de Octubre, que plasmó en su libro 'Diez días que estremecieron al mundo'. Convencido por aquellos acontecimientos, luchó por extender el bolchevismo en EEUU, y trabajó para la Komintern en la Rusia soviética.  En 'Rojos', Warren Beatty escribe, produce, dirige y protagoniza un drama épico sobre su vida y la de su compañera —también escritora— Louise Bryant (Diane Keaton). Con su romance como excusa, la película es un maravilloso retrato de la América de 1912-19, desde la vida bohemia de los artistas del Greenwich Village de Nueva York, al incipiente sindicalismo revolucionario de la Industrial Workers of the World, el movimiento antibélico o la fundación del comunismo americano, salpicado de un toque documental con entrevistas a testigos de aquella era.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0082979",
+    "trailers": [
+      {
+        "source": "UPT9UYweyPM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Rojos (Serious Feather)",
+        "description": "Behind the Scenes: Reds (Beatty, 1981) with Warren Beatty and Diane Keaton"
+      },
+      {
+        "source": "MLAnTuCs6_g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UPT9UYweyPM",
+        "title": "Making Of — Rojos (Serious Feather)",
+        "description": "Behind the Scenes: Reds (Beatty, 1981) with Warren Beatty and Diane Keaton"
+      },
+      {
+        "ytId": "MLAnTuCs6_g",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

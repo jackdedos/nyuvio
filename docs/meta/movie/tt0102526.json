@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0102526",
+    "type": "movie",
+    "name": "New Jack City",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k9VjzXyGElRAxXyXgPvtRRSznyL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u3fFEz0NdoyXL3UUxTPNqeM2vrc.jpg",
+    "releaseInfo": "1991",
+    "description": "Un traficante de drogas consigue el dominio de toda una zona de la ciudad. La policía, en su batalla contra el narcotráfico, decide infiltrar a un topo en su banda para acabar con la inseguridad ciudadana y la droga en los barrios marginales.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0102526",
+    "trailers": [
+      {
+        "source": "HFaEEUcZyQ0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — New Jack City (Serious Feather)",
+        "description": "Behind the Scenes: New Jack City (Peebles, 1991) with Wesley Snipes and Ice-T"
+      },
+      {
+        "source": "V3UsuLYfwKo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      },
+      {
+        "source": "1KixZt8b_MY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Full Movie Preview"
+      },
+      {
+        "source": "pumf6m7d14w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Jack City (1991) Official Trailer - Wesley Snipes, Ice-T Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HFaEEUcZyQ0",
+        "title": "Making Of — New Jack City (Serious Feather)",
+        "description": "Behind the Scenes: New Jack City (Peebles, 1991) with Wesley Snipes and Ice-T"
+      },
+      {
+        "ytId": "V3UsuLYfwKo",
+        "title": "Trailer #1"
+      },
+      {
+        "ytId": "1KixZt8b_MY",
+        "title": "Full Movie Preview"
+      },
+      {
+        "ytId": "pumf6m7d14w",
+        "title": "New Jack City (1991) Official Trailer - Wesley Snipes, Ice-T Movie HD"
+      }
+    ]
+  }
+}

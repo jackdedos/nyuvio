@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0066769",
+    "type": "movie",
+    "name": "La amenaza de Andrómeda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nmTaysdcdR6gZuhXcaQ6If1DHul.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9PPx5qspyRA0LBTBHo0BX57Vzow.jpg",
+    "releaseInfo": "1971",
+    "description": "Después de que un satélite artificial se estrelle en una remota aldea de Nuevo Méjico, el equipo encargado de recuperarlo descubre que casi todos los habitantes del lugar han perecido víctimas de una horrible muerte, con la misteriosa excepción de un niño y un viejo. Los superviventes son trasladados a un laboratorio de avanzadísima tecnología situado a una profundidad de cinco pisos bajo tierra, donde los perplejos científicos tratan de determinar la naturaleza del mortífero microbio antes de que cause estragos en todo el mundo.",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0066769",
+    "trailers": [
+      {
+        "source": "iZk2M3rDSc8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La amenaza de Andrómeda (Serious Feather)",
+        "description": "Behind the Scenes: The Andromeda Strain (Wise, 1971) with James Olson and Arthur Hill"
+      },
+      {
+        "source": "gFc08ijPtkc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Andromeda Strain 1971 TV trailer"
+      },
+      {
+        "source": "YMbSpnlOOtE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Andromeda Strain (1971) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iZk2M3rDSc8",
+        "title": "Making Of — La amenaza de Andrómeda (Serious Feather)",
+        "description": "Behind the Scenes: The Andromeda Strain (Wise, 1971) with James Olson and Arthur Hill"
+      },
+      {
+        "ytId": "gFc08ijPtkc",
+        "title": "The Andromeda Strain 1971 TV trailer"
+      },
+      {
+        "ytId": "YMbSpnlOOtE",
+        "title": "The Andromeda Strain (1971) Trailer"
+      }
+    ]
+  }
+}

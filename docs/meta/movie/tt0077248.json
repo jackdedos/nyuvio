@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0077248",
+    "type": "movie",
+    "name": "Blue Collar (Sed de Poder)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7WBBcgzESyX1qEq9x7tg22dlORL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rLA4Dr4r9JNcc43OLNwMGy1cnFB.jpg",
+    "releaseInfo": "1978",
+    "description": "Tres obreros de la industria del automóvil deciden atracar la sede de su sindicato. Pero en la caja fuerte, en lugar de dinero, encuentran documentos comprometedores para la organización, que no dudará en usar todo su poder para recuperarlos.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0077248",
+    "trailers": [
+      {
+        "source": "a2GAP-chdgk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Blue Collar (Sed de Poder) (Serious Feather)",
+        "description": "Behind the Scenes: Blue Collar (Schrader, 1978) with Richard Pryor and Harvey Keitel"
+      },
+      {
+        "source": "1o9dpyaFKQ8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Paul Schrader x 2: Blue Collar"
+      },
+      {
+        "source": "6DZ2xabwETI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blue Collar (1978) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "a2GAP-chdgk",
+        "title": "Making Of — Blue Collar (Sed de Poder) (Serious Feather)",
+        "description": "Behind the Scenes: Blue Collar (Schrader, 1978) with Richard Pryor and Harvey Keitel"
+      },
+      {
+        "ytId": "1o9dpyaFKQ8",
+        "title": "Paul Schrader x 2: Blue Collar"
+      },
+      {
+        "ytId": "6DZ2xabwETI",
+        "title": "Blue Collar (1978) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0107943",
+    "type": "movie",
+    "name": "Lo que queda del día",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2CNyjpycDAXXmiQdcm5Zk4qcKxa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vFhxd3Z1zaV3Yu5XLpvWzSxJCe8.jpg",
+    "releaseInfo": "1993",
+    "description": "Stevens es el perfecto mayordomo inglés, un ideal que lleva hasta el extremo al servicio de su señor, Lord Darlington. Como muchos otros miembros de la aristocracia británica en los años 30, Darlington es captado por los nazis para intentar establecer una vía de comunicación con el gobierno del Reino Unido. La señorita Kenton es el ama de llaves de la mansión, una mujer joven y llena de vida que contempla horrorizada lo que sucede escaleras arriba. A pesar de sus temores, ella y Stevens se van enamorando poco a poco, aunque ninguno de ellos quiera reconocerlo.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0107943",
+    "trailers": [
+      {
+        "source": "YHugPAfxoGY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lo que queda del día (Serious Feather)",
+        "description": "Behind the Scenes: The Remains of the Day (Ivory, 1993) with Anthony Hopkins and Emma Thompson"
+      },
+      {
+        "source": "jALmEb72beg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "YN2AXsFrbOg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sally and Mr. Stevens Part Ways"
+      },
+      {
+        "source": "Z7RoWHf_pM8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Proposal"
+      },
+      {
+        "source": "_yhZORFsF_I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Romance Novel"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YHugPAfxoGY",
+        "title": "Making Of — Lo que queda del día (Serious Feather)",
+        "description": "Behind the Scenes: The Remains of the Day (Ivory, 1993) with Anthony Hopkins and Emma Thompson"
+      },
+      {
+        "ytId": "jALmEb72beg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "YN2AXsFrbOg",
+        "title": "Sally and Mr. Stevens Part Ways"
+      },
+      {
+        "ytId": "Z7RoWHf_pM8",
+        "title": "The Proposal"
+      },
+      {
+        "ytId": "_yhZORFsF_I",
+        "title": "The Romance Novel"
+      }
+    ]
+  }
+}

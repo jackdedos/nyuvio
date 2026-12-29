@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0080421",
+    "type": "movie",
+    "name": "Los siete magníficos del espacio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ngew26jOG8YhhEdvQiDfb4O357p.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qD3yYekQketJread9YEByPL3HpU.jpg",
+    "releaseInfo": "1980",
+    "description": "Los sucesivos y reiterados ataques sufridos por los habitantes de un pequeño planeta en una lejana galaxia hacen que contraten a un ejército de mercenarios para que les proteja de los invasores. Remake del film de Kurosawa \"Los siete samuráis\", cambiando la ambientación japonesa por un futuro al estilo \"La guerra de las galaxias\".",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0080421",
+    "trailers": [
+      {
+        "source": "hKKfTlm01AQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los siete magníficos del espacio (Serious Feather)",
+        "description": "Behind the Scenes: Battle Beyond the Stars (Murakami, 1980) with Richard Thomas and George Peppard"
+      },
+      {
+        "source": "2t7z_44nGio",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BATTLE BEYOND THE STARS (1980) Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hKKfTlm01AQ",
+        "title": "Making Of — Los siete magníficos del espacio (Serious Feather)",
+        "description": "Behind the Scenes: Battle Beyond the Stars (Murakami, 1980) with Richard Thomas and George Peppard"
+      },
+      {
+        "ytId": "2t7z_44nGio",
+        "title": "BATTLE BEYOND THE STARS (1980) Official Trailer"
+      }
+    ]
+  }
+}

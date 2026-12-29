@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0055254",
+    "type": "movie",
+    "name": "101 dálmatas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2Bt5iwJ0bMPWgIMBVTJPtI7onbe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cZgUATpU4NDlsfGj7sRriKJEiLB.jpg",
+    "releaseInfo": "1961",
+    "description": "Año 3\n\nPongo y Perdita, los dalmatas protagonistas, son una feliz pareja canina que vive rodeada de sus cachorros junto a sus amos, Roger y Anita. Pero la felicidad no es eterna y hay una malvada mujer, que vive en una gran mansion, que es la mayor enemiga del perro.Cuando se entera de que los protagonistas tienen nada menos que quince cachorros dalmatas, su sueño de obtener un exclusivo abrigo de piel de los pequeños perros, se convierte en una obsesion. Para conseguirlo contrata a dos ladrones y pone en marcha un malvado plan con el unico fin de secuestrar a los dalmatas.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0055254",
+    "trailers": [
+      {
+        "source": "iIqI72SP4n4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — 101 dálmatas (Serious Feather)",
+        "description": "Behind the Scenes: 101 Dalmatians (Luske et al, 1961) with Rod Taylor and Betty Lou Gerson"
+      },
+      {
+        "source": "gXgnT50Cr-c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "101 Dálmatas (Tráiler en Vídeo)"
+      },
+      {
+        "source": "d2ALWgaLypE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "101 Dalmatians - Trailer #6 - 1991 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "source": "aWcdHesBruA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "101 Dalmatians - 2008 Platinum Edition DVD Trailer"
+      },
+      {
+        "source": "dp7M8c00efw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "101 Dalmatians - 2015 Diamond Edition Blu-ray Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iIqI72SP4n4",
+        "title": "Making Of — 101 dálmatas (Serious Feather)",
+        "description": "Behind the Scenes: 101 Dalmatians (Luske et al, 1961) with Rod Taylor and Betty Lou Gerson"
+      },
+      {
+        "ytId": "gXgnT50Cr-c",
+        "title": "101 Dálmatas (Tráiler en Vídeo)"
+      },
+      {
+        "ytId": "d2ALWgaLypE",
+        "title": "101 Dalmatians - Trailer #6 - 1991 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "ytId": "aWcdHesBruA",
+        "title": "101 Dalmatians - 2008 Platinum Edition DVD Trailer"
+      },
+      {
+        "ytId": "dp7M8c00efw",
+        "title": "101 Dalmatians - 2015 Diamond Edition Blu-ray Trailer"
+      }
+    ]
+  }
+}

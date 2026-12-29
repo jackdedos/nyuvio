@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0076578",
+    "type": "movie",
+    "name": "Pumping Iron",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/x0zmAcHKzvfjd6nBwUF6T659JjT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pqpOzayMENfhXNE9wzXdRGwUSho.jpg",
+    "releaseInfo": "1977",
+    "description": "Pumping Iron es un documental realizado en el año 1975 (comercializado en el 1977) sobre las competiciones de culturismo para elegir Mr. Olympia del año 1975. El rodaje se centra en las opiniones de Arnold Schwarzenegger y en sus competidores, Lou Ferrigno y Franco Columbu (otros como Ken Waller, Mike Katz, etc.). El documental enseña dos tipos de competiciones: la elección de IFBB Mr. Universe (para amateurs) y Mr. Olympia (para profesionales) en Pretoria, Sudáfrica. Se da protagonismo a Schwarzenegger, dejando espacios para sus competidores: Lou Ferrigno, Franco Columbo, Mike Mentzer, Robby Robinson, Mike Katz, Albert Beckles, Ken Waller, Frank Zane, Paul Grant, Ed Corney, Serge Nubret y Danny Padilla.",
+    "genres": [
+      "Documental"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0076578",
+    "trailers": [
+      {
+        "source": "6cGeh_vbsTI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pumping Iron (Serious Feather)",
+        "description": "Behind the Scenes: Pumping Iron (Butler/Fiore, 1977) with Arnold Schwarzenegger and Lou Ferrigno"
+      },
+      {
+        "source": "TdP20ALOA3Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pumping Iron (1977) - REISSUE TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6cGeh_vbsTI",
+        "title": "Making Of — Pumping Iron (Serious Feather)",
+        "description": "Behind the Scenes: Pumping Iron (Butler/Fiore, 1977) with Arnold Schwarzenegger and Lou Ferrigno"
+      },
+      {
+        "ytId": "TdP20ALOA3Y",
+        "title": "Pumping Iron (1977) - REISSUE TRAILER [HD]"
+      }
+    ]
+  }
+}

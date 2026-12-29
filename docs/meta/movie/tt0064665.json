@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0064665",
+    "type": "movie",
+    "name": "Cowboy de medianoche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/czwhpcAa17QqUextesRPp9YFKLC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wY04PHkTBqdlaEbsDj6cchfRL98.jpg",
+    "releaseInfo": "1969",
+    "description": "Soñando con una vida como cowboy de exhibición, el joven e ingenuo tejano Joe Buck se encamina hacia la ciudad de Nueva York para convertirse en un gigoló, pero pronto descubre que ese mundo no es como él se imaginaba. Sin dinero y sin amigos, conoce a Rico \"Ratso\" Rizzo, un timador que le quiere estafar.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0064665",
+    "trailers": [
+      {
+        "source": "oAqlr1ynae0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cowboy de medianoche (Serious Feather)",
+        "description": "Behind the Scenes: Midnight Cowboy (Schlesinger, 1969) with Dustin Hoffman and Jon Voight"
+      },
+      {
+        "source": "o29GST0Lj28",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "qI-KezdGj0E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2019 Re-Release Trailer"
+      },
+      {
+        "source": "CvoijaczgRw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Rizzo's Apartment"
+      },
+      {
+        "source": "-lVLD4tkeLM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Hustler Gets Hustled"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oAqlr1ynae0",
+        "title": "Making Of — Cowboy de medianoche (Serious Feather)",
+        "description": "Behind the Scenes: Midnight Cowboy (Schlesinger, 1969) with Dustin Hoffman and Jon Voight"
+      },
+      {
+        "ytId": "o29GST0Lj28",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "qI-KezdGj0E",
+        "title": "2019 Re-Release Trailer"
+      },
+      {
+        "ytId": "CvoijaczgRw",
+        "title": "Rizzo's Apartment"
+      },
+      {
+        "ytId": "-lVLD4tkeLM",
+        "title": "The Hustler Gets Hustled"
+      }
+    ]
+  }
+}

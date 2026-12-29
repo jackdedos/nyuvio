@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0104940",
+    "type": "movie",
+    "name": "Los Teleñecos en Cuento de Navidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
+    "releaseInfo": "1992",
+    "description": "El clásico 'Cuento de Navidad' de Charles Dickens brilla con humor y fantasía en las manos de los siempre divertidos Teleñecos. Michael Caine da vida al avaro Mr. Scrooge, en una excelente interpretación que sin embargo no se caracteriza por su buen humor. La noche de navidad los fantasmas visitan a Scrooge y lo transportan a su pasado, presente y futuro, ofreciéndole un panorama muy poco alentador...",
+    "genres": [
+      "Música",
+      "Comedia",
+      "Familia",
+      "Fantasía",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0104940",
+    "trailers": [
+      {
+        "source": "v5WOrnvL1tc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Teleñecos en Cuento de Navidad (Serious Feather)",
+        "description": "Behind the Scenes: The Muppet Christmas Carol (Henson, 1992) with Michael Caine and The Muppets"
+      },
+      {
+        "source": "JXaVI60BFJM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "rQMJQCizF-E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Classic Trailer"
+      },
+      {
+        "source": "8Q_kURgp_ds",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Meet Charles Dickens… AKA Gonzo!"
+      },
+      {
+        "source": "hGZFsgCkge4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Christmas Toast to Mr Scrooge!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "v5WOrnvL1tc",
+        "title": "Making Of — Los Teleñecos en Cuento de Navidad (Serious Feather)",
+        "description": "Behind the Scenes: The Muppet Christmas Carol (Henson, 1992) with Michael Caine and The Muppets"
+      },
+      {
+        "ytId": "JXaVI60BFJM",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "rQMJQCizF-E",
+        "title": "Classic Trailer"
+      },
+      {
+        "ytId": "8Q_kURgp_ds",
+        "title": "Meet Charles Dickens… AKA Gonzo!"
+      },
+      {
+        "ytId": "hGZFsgCkge4",
+        "title": "A Christmas Toast to Mr Scrooge!"
+      }
+    ]
+  }
+}

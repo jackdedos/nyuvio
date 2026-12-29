@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0093058",
+    "type": "movie",
+    "name": "La chaqueta metálica",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6CX7BcyD8Xd5AQ7myNs0UE4mu6c.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+    "releaseInfo": "1987",
+    "description": "Un grupo de reclutas se prepara en Parish Island, centro de entrenamiento de la marina Norteamericana. Allí está el sargento Hartmann, duro e implacable, cuya única misión en la vida es endurecer el cuerpo y el alma de los novatos, para que puedan defenderse del enemigo. Pero no todos los jóvenes soportan igual sus métodos...",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0093058",
+    "trailers": [
+      {
+        "source": "--GrpJRcUsU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La chaqueta metálica (Serious Feather)",
+        "description": "Behind the Scenes: Full Metal Jacket (Kubrick, 1987) with Matthew Modine and Vincent D'Onofrio"
+      },
+      {
+        "source": "7115nOKRFD8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Stanley Kubrick \"La chaqueta metalica\" trailer"
+      },
+      {
+        "source": "n2i917l5RFc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "UuWmCVdwhKg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "3Un-WBlVHPw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "--GrpJRcUsU",
+        "title": "Making Of — La chaqueta metálica (Serious Feather)",
+        "description": "Behind the Scenes: Full Metal Jacket (Kubrick, 1987) with Matthew Modine and Vincent D'Onofrio"
+      },
+      {
+        "ytId": "7115nOKRFD8",
+        "title": "Stanley Kubrick \"La chaqueta metalica\" trailer"
+      },
+      {
+        "ytId": "n2i917l5RFc",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "UuWmCVdwhKg",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "3Un-WBlVHPw",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

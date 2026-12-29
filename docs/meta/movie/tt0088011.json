@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0088011",
+    "type": "movie",
+    "name": "Tras el corazón verde",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/QQIir2gZQCHtSWiq5W1FWMqegd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4nhewKNmy2489ru2RneJJ4GByGt.jpg",
+    "releaseInfo": "1984",
+    "description": "Joan Wilder, una escritora de novelas románticas, debe viajar a Colombia con un misterioso paquete para que su hermana sea liberada por unos traficantes de droga que la han secuestrado. Cuando llega al país sudamericano, alguien está a punto de asesinarla, y es salvada por Jack Colton, un aventurero buscavidas que se parece demasiado al héroe protagonista de sus novelas",
+    "genres": [
+      "Romance",
+      "Comedia",
+      "Aventura"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0088011",
+    "trailers": [
+      {
+        "source": "IKtFeD7anIM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Tras el corazón verde (Serious Feather)",
+        "description": "Behind the Scenes: Romancing the Stone (Zemeckis, 1984) with Michael Douglas and Kathleen Turner"
+      },
+      {
+        "source": "DL40GuLfxA8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Romancing the Stone | #TBT Trailer | 20th Century FOX"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IKtFeD7anIM",
+        "title": "Making Of — Tras el corazón verde (Serious Feather)",
+        "description": "Behind the Scenes: Romancing the Stone (Zemeckis, 1984) with Michael Douglas and Kathleen Turner"
+      },
+      {
+        "ytId": "DL40GuLfxA8",
+        "title": "Romancing the Stone | #TBT Trailer | 20th Century FOX"
+      }
+    ]
+  }
+}

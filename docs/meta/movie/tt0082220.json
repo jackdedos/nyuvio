@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0082220",
+    "type": "movie",
+    "name": "El camino de Cutter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iDKMMWwYs7clBrO1kfQ9hPH1YEZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g8wlcoLYzxOgukkLasp4G8NkpP5.jpg",
+    "releaseInfo": "1981",
+    "description": "Una intriga criminal y tres inadaptados se mezclan en este thriller con aires de cine negro. Según algunos críticos norteamericanos y británicos, uno de los films claves de la década de los ochenta. (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0082220",
+    "trailers": [
+      {
+        "source": "iSkn28xBqLE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El camino de Cutter (Serious Feather)",
+        "description": "Behind the Scenes: Cutter's Way (Passer, 1981) with Jeff Bridges and John Heard"
+      },
+      {
+        "source": "FPFgPSkw6Oo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Radiance Trailer"
+      },
+      {
+        "source": "dgDfrX8I3p8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "q1qmICHfW1I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Cutter and Bone\" Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iSkn28xBqLE",
+        "title": "Making Of — El camino de Cutter (Serious Feather)",
+        "description": "Behind the Scenes: Cutter's Way (Passer, 1981) with Jeff Bridges and John Heard"
+      },
+      {
+        "ytId": "FPFgPSkw6Oo",
+        "title": "Radiance Trailer"
+      },
+      {
+        "ytId": "dgDfrX8I3p8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "q1qmICHfW1I",
+        "title": "\"Cutter and Bone\" Trailer"
+      }
+    ]
+  }
+}

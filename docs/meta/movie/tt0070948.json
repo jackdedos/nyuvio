@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0070948",
+    "type": "movie",
+    "name": "Zardoz",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6qvQhJhvM7wWPB2LjVpivSNraIv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tFvyHuyeYWsUUcSA8kfg4aQYxX9.jpg",
+    "releaseInfo": "1974",
+    "description": "A finales del siglo XXIII, en la Tierra sólo sobreviven dos razas humanas: los inmortales, una casta privilegiada que no envejece y lleva una vida placentera; la otra raza vive miserablemente y sólo confía en Zardoz, el dios al que veneran. Zardoz decide elegir a unos cuantos hombres, les entrega armas y los adiestra para enfrentarse a los inmortales.",
+    "genres": [
+      "Fantasía",
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0070948",
+    "trailers": [
+      {
+        "source": "T__ktmTBNs8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Zardoz (Serious Feather)",
+        "description": "Behind the Scenes: Zardoz (Boorman, 1974) with Sean Connery and Charlotte Rampling"
+      },
+      {
+        "source": "dmmnJ9vbI6w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Zardoz ≣ 1974 ≣ Trailer"
+      },
+      {
+        "source": "FSjCkISrJfQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ZARDOZ Trailer English (HD) Classic Sci-Fi Movie"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "T__ktmTBNs8",
+        "title": "Making Of — Zardoz (Serious Feather)",
+        "description": "Behind the Scenes: Zardoz (Boorman, 1974) with Sean Connery and Charlotte Rampling"
+      },
+      {
+        "ytId": "dmmnJ9vbI6w",
+        "title": "Zardoz ≣ 1974 ≣ Trailer"
+      },
+      {
+        "ytId": "FSjCkISrJfQ",
+        "title": "ZARDOZ Trailer English (HD) Classic Sci-Fi Movie"
+      }
+    ]
+  }
+}

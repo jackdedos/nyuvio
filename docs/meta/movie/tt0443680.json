@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0443680",
+    "type": "movie",
+    "name": "El asesinato de Jesse James por el cobarde Robert Ford",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/azrNQgdyBczVjLwqYqefPf3Vg6X.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3HvQ5PaxwQJEiRSZD5AyVuqEiNn.jpg",
+    "releaseInfo": "2007",
+    "description": "Narra la historia del más famoso forajido del oeste americano, el carismático e impredecible pistolero Jesse James, un bandolero sudista hijo de un predicador. Mientras Jesse planea su próximo gran robo, declara la guerra a sus enemigos, quienes intentan hacerse con la recompensa -y la gloria- que implicaría su captura. Pero la amenaza más importante a su vida puede que venga de aquellos en quienes más confia.",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0443680",
+    "trailers": [
+      {
+        "source": "4sHg6Ta3pu4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El asesinato de Jesse James por el cobarde Robert Ford (Serious Feather)",
+        "description": "Behind the Scenes: The Assassination of Jesse James (Dominik, 2007) with Brad Pitt and Casey Affleck"
+      },
+      {
+        "source": "SrGmmitc62Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "hpoJSNeot7A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Train Robbery"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4sHg6Ta3pu4",
+        "title": "Making Of — El asesinato de Jesse James por el cobarde Robert Ford (Serious Feather)",
+        "description": "Behind the Scenes: The Assassination of Jesse James (Dominik, 2007) with Brad Pitt and Casey Affleck"
+      },
+      {
+        "ytId": "SrGmmitc62Q",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "hpoJSNeot7A",
+        "title": "Train Robbery"
+      }
+    ]
+  }
+}

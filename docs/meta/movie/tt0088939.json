@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0088939",
+    "type": "movie",
+    "name": "El color púrpura",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rSjW6AMQJFJF9WhHdKRvz7f6DVH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lh6MbyxwCribn3hdAo81xLdPGoV.jpg",
+    "releaseInfo": "1985",
+    "description": "Principios del siglo XX. Narra la historia de Celie, una adolescente negra de catorce años que está embarazada de su propio padre, un hombre despótico y cruel. A partir de entonces su vida estará llena de dolor y humillaciones.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0088939",
+    "trailers": [
+      {
+        "source": "KSOKx795t8M",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El color púrpura (Serious Feather)",
+        "description": "Behind the Scenes: The Color Purple (Spielberg, 1985) with Whoopi Goldberg and Danny Glover"
+      },
+      {
+        "source": "_h-efLS7VV4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Ultra HD Official Trailer"
+      },
+      {
+        "source": "QvpgNiU018s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "wDwCATUe5Bk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Reconciliation"
+      },
+      {
+        "source": "hh8JjidQ_3Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "4K Ultra HD Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KSOKx795t8M",
+        "title": "Making Of — El color púrpura (Serious Feather)",
+        "description": "Behind the Scenes: The Color Purple (Spielberg, 1985) with Whoopi Goldberg and Danny Glover"
+      },
+      {
+        "ytId": "_h-efLS7VV4",
+        "title": "4K Ultra HD Official Trailer"
+      },
+      {
+        "ytId": "QvpgNiU018s",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "wDwCATUe5Bk",
+        "title": "Reconciliation"
+      },
+      {
+        "ytId": "hh8JjidQ_3Y",
+        "title": "4K Ultra HD Extended Preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0120669",
+    "type": "movie",
+    "name": "Miedo y asco en Las Vegas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yYoH7nCw1UXdpqZDXPoL8IsUK2y.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hUzs26surgYxbHATjyDIyWat6ZL.jpg",
+    "releaseInfo": "1998",
+    "description": "El periodista deportivo Raoul Duke y su abogado el doctor Gonzo van a Las Vegas para hacer un reportaje sobre una carrera de motos. Su descapotable rojo está equipado con todo tipo de fármacos estimulantes y un arsenal de hierbas dopantes. Esto les permitirá hacer un alucinado viaje, físico y mental, por la decadente América de los setenta.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0120669",
+    "trailers": [
+      {
+        "source": "g-CBxs3Nrmg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Miedo y asco en Las Vegas (Serious Feather)",
+        "description": "Behind the Scenes: Fear and Loathing in Las Vegas (Gilliam, 1998) with Johnny Depp/Benicio Del Toro"
+      },
+      {
+        "source": "Rx-EsbhLZLQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "HUV89CV4BRM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Lizards on the Ceiling"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g-CBxs3Nrmg",
+        "title": "Making Of — Miedo y asco en Las Vegas (Serious Feather)",
+        "description": "Behind the Scenes: Fear and Loathing in Las Vegas (Gilliam, 1998) with Johnny Depp/Benicio Del Toro"
+      },
+      {
+        "ytId": "Rx-EsbhLZLQ",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "HUV89CV4BRM",
+        "title": "Lizards on the Ceiling"
+      }
+    ]
+  }
+}

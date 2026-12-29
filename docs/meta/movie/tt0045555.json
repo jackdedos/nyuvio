@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0045555",
+    "type": "movie",
+    "name": "Los sobornados",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3YPt74p6MtqYE2fyFdRXE5m2I9p.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aqZookq6pJmIT9lVIjDsBY2MNpK.jpg",
+    "releaseInfo": "1953",
+    "description": "Dave Bannion es un honesto policía que investiga el suicidio de un compañero. Bertha, la viuda, le explica a Bannion que a su esposo le habían diagnosticado una grave enfermedad. Pero Lucy, la amante del difunto, le cuenta que, en realidad, el policía había descubierto un complejo entramado de corrupción en su departamento. Cuando Lucy aparece brutalmente asesinada, Bannion decide acusar a Lagana, el mayor mafioso de la ciudad. Al cabo de poco tiempo, el coche de Bannion explota y mata a su esposa, hecho que le llevará a iniciar una salvaje venganza.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0045555",
+    "trailers": [
+      {
+        "source": "kOb1TAZC86Q",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los sobornados (Serious Feather)",
+        "description": "Behind the Scenes: The Big Heat (Lang, 1953) with Glenn Ford and Gloria Grahame"
+      },
+      {
+        "source": "ze6S3zZdSlA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Big Heat (1953) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kOb1TAZC86Q",
+        "title": "Making Of — Los sobornados (Serious Feather)",
+        "description": "Behind the Scenes: The Big Heat (Lang, 1953) with Glenn Ford and Gloria Grahame"
+      },
+      {
+        "ytId": "ze6S3zZdSlA",
+        "title": "The Big Heat (1953) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

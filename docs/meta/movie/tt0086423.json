@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0086423",
+    "type": "movie",
+    "name": "Gracias y favores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vwmN4zZz1VQpFwg9RHWUSIB4MhN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hPIcRAdwsIb3UhHJ3RuyCcDL4qK.jpg",
+    "releaseInfo": "1983",
+    "description": "Mac Sledge, un alcohólico vagabundo que fue en otros tiempos un cantante famoso, entra en la vida de una solitaria viuda, que vive con su hijo en la árida llanura de Texas. El problema es que Mac, antes de empezar una nueva vida, debe enfrentarse a un doloroso pasado.",
+    "genres": [
+      "Drama",
+      "Música",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0086423",
+    "trailers": [
+      {
+        "source": "ZC4uJYNea-8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Gracias y favores (Serious Feather)",
+        "description": "Behind the Scenes: Tender Mercies (Beresford, 1983) with Robert Duvall and Tess Harper"
+      },
+      {
+        "source": "Bms1Yy355gw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "-K-K9Gop8Qw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Remembering Robert Duvall in TENDER MERCIES (1983)"
+      },
+      {
+        "source": "m-ZawEDsop4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tender Mercies - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZC4uJYNea-8",
+        "title": "Making Of — Gracias y favores (Serious Feather)",
+        "description": "Behind the Scenes: Tender Mercies (Beresford, 1983) with Robert Duvall and Tess Harper"
+      },
+      {
+        "ytId": "Bms1Yy355gw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "-K-K9Gop8Qw",
+        "title": "Remembering Robert Duvall in TENDER MERCIES (1983)"
+      },
+      {
+        "ytId": "m-ZawEDsop4",
+        "title": "Tender Mercies - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0159365",
+    "type": "movie",
+    "name": "Cold Mountain",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mKv7wrVVGg7JNLfOnBomEh0hu1n.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xjJz025MAPrSeNj18LPjcyu4xFM.jpg",
+    "releaseInfo": "2003",
+    "description": "Adaptación de una novela de Charles Frazier. A punto de terminar la Guerra Civil americana (1861-1865), Inman (Jude Law), un soldado confederado herido, vive una auténtica odisea para regresar a su casa en Cold Mountain (Carolina del Norte) y reunirse con su prometida Ada (Nicole Kidman), que lleva años esperándolo. En su ausencia, Ada tiene que afrontar enormes dificultades para sobrevivir, pero consigue sacar adelante la granja de su padre con la ayuda de Ruby (Zellwegger), una intrépida y voluntariosa joven.",
+    "genres": [
+      "Bélica",
+      "Historia",
+      "Aventura",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0159365",
+    "trailers": [
+      {
+        "source": "HrJuFW1379w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cold Mountain (Serious Feather)",
+        "description": "Behind the Scenes: Cold Mountain (Minghella, 2003) with Jude Law and Nicole Kidman"
+      },
+      {
+        "source": "Rq7ecfLUtZI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cold Mountain - Trailer"
+      },
+      {
+        "source": "VuGqy7BZyIo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cold Mountain - Official Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HrJuFW1379w",
+        "title": "Making Of — Cold Mountain (Serious Feather)",
+        "description": "Behind the Scenes: Cold Mountain (Minghella, 2003) with Jude Law and Nicole Kidman"
+      },
+      {
+        "ytId": "Rq7ecfLUtZI",
+        "title": "Cold Mountain - Trailer"
+      },
+      {
+        "ytId": "VuGqy7BZyIo",
+        "title": "Cold Mountain - Official Theatrical Trailer"
+      }
+    ]
+  }
+}

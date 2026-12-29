@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0105793",
+    "type": "movie",
+    "name": "Wayne's World: ¡Qué desparrame!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nQ75ReOwRAB8SNeMW0jFjyBcTNC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lAvf5zzyOgTZmpRBRJFa7IVVqCK.jpg",
+    "releaseInfo": "1992",
+    "description": "Cuando un importante ejecutivo de la televisión ofrece a los alocados y poco convencionales Wayne y a Garth un jugoso contrato para hacer en su cadena su peculiar show nocturno, ambos no pueden dar crédito a su suerte. Pero el camino hacia el éxito es muy tortuoso, está lleno de peligros, tentaciones y fiestas salvajes. ¿Podrá Wayne ganar el cariño de la diosa del rock Cassandra? ¿Será Garth capaz de “mojar” con la chica de sus sueños en la tienda de donuts?",
+    "genres": [
+      "Comedia",
+      "Música"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0105793",
+    "trailers": [
+      {
+        "source": "H7x3ZOwQZtA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Wayne's World: ¡Qué desparrame! (Serious Feather)",
+        "description": "Behind the Scenes: Wayne's World (Spheeris, 1992) with Mike Myers and Dana Carvey"
+      },
+      {
+        "source": "eBzr2UDK4DM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "AFDmxX3V8Bc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "25th Anniversary Trailer"
+      },
+      {
+        "source": "MiaYDt0H1Ec",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Wayne and Garth Meet Alice Cooper"
+      },
+      {
+        "source": "4v4i17UIuJA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Oscar Clip\" Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "H7x3ZOwQZtA",
+        "title": "Making Of — Wayne's World: ¡Qué desparrame! (Serious Feather)",
+        "description": "Behind the Scenes: Wayne's World (Spheeris, 1992) with Mike Myers and Dana Carvey"
+      },
+      {
+        "ytId": "eBzr2UDK4DM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "AFDmxX3V8Bc",
+        "title": "25th Anniversary Trailer"
+      },
+      {
+        "ytId": "MiaYDt0H1Ec",
+        "title": "Wayne and Garth Meet Alice Cooper"
+      },
+      {
+        "ytId": "4v4i17UIuJA",
+        "title": "\"Oscar Clip\" Clip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0110308",
+    "type": "movie",
+    "name": "La última seducción",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q1s59C6cEbbMQvyn0k8xyafhMXp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8KbWuuthHkS7U1wntWCrgo36igG.jpg",
+    "releaseInfo": "1994",
+    "description": "Bridget Gregory (Linda Fiorentino) es una mujer fría y calculadora que huye con un millón de dólares que ella y su marido (Bill Pullman) habían conseguido traficando con medicamentos. En un pequeño pueblo conoce a Mike Swale (Peter Berg), un hombre que se enamora perdidamente de ella, pero a Bridget él sólo le interesa como instrumento para librarse definitivamente de su marido y quedarse con el dinero.",
+    "genres": [
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0110308",
+    "trailers": [
+      {
+        "source": "KHbFjMBdVWQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La última seducción (Serious Feather)",
+        "description": "Behind the Scenes: The Last Seduction (Dahl, 1994) with Linda Fiorentino and Bill Pullman"
+      },
+      {
+        "source": "wBAZQ029TBQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Last Seduction (1994) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KHbFjMBdVWQ",
+        "title": "Making Of — La última seducción (Serious Feather)",
+        "description": "Behind the Scenes: The Last Seduction (Dahl, 1994) with Linda Fiorentino and Bill Pullman"
+      },
+      {
+        "ytId": "wBAZQ029TBQ",
+        "title": "The Last Seduction (1994) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

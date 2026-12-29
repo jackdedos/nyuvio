@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0091369",
+    "type": "movie",
+    "name": "Dentro del laberinto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ij9GS6boWQLgTjBrK5ST8OOXao0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mGkleIuPO2flRyvP8yBcUykSQsp.jpg",
+    "releaseInfo": "1986",
+    "description": "Sarah debe atravesar un laberinto para rescatar a su hermano pequeño, que ha sido secuestrado por los duendes y está en manos del poderoso rey Jareth. La niña descubre que ha llegado a un lugar donde las cosas no son siempre lo que parecen.",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0091369",
+    "trailers": [
+      {
+        "source": "AxQ5rTfbMW8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dentro del laberinto (Serious Feather)",
+        "description": "Behind the Scenes: Labyrinth (Henson, 1986) with David Bowie and Jennifer Connelly"
+      },
+      {
+        "source": "8bJy0GF2RZ0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "40th Anniversary | Official 4K Trailer"
+      },
+      {
+        "source": "AXemGGHRr3M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Digital Trailer"
+      },
+      {
+        "source": "qB-3a4virL4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1986 Original Trailer"
+      },
+      {
+        "source": "sjxb2-BU2KM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "40th Anniversary"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AxQ5rTfbMW8",
+        "title": "Making Of — Dentro del laberinto (Serious Feather)",
+        "description": "Behind the Scenes: Labyrinth (Henson, 1986) with David Bowie and Jennifer Connelly"
+      },
+      {
+        "ytId": "8bJy0GF2RZ0",
+        "title": "40th Anniversary | Official 4K Trailer"
+      },
+      {
+        "ytId": "AXemGGHRr3M",
+        "title": "Digital Trailer"
+      },
+      {
+        "ytId": "qB-3a4virL4",
+        "title": "1986 Original Trailer"
+      },
+      {
+        "ytId": "sjxb2-BU2KM",
+        "title": "40th Anniversary"
+      }
+    ]
+  }
+}

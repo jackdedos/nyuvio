@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0085244",
+    "type": "movie",
+    "name": "Reencuentro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gIPdTSNL80qXxy0qNGnZr6qiAkX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rzaoRlc9xzopMvb464kFmotqsES.jpg",
+    "releaseInfo": "1983",
+    "description": "Ocho viejos amigos, compañeros de universidad en la década de los sesenta, vuelven a reunirse un fin de semana con motivo del entierro de uno de los miembros del grupo. El fallecido era un médico brillante que rehusó integrarse en el sistema y que, tras quince años de vagabundeo, acabó por suicidarse en la elegante mansión de uno de sus amigos.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0085244",
+    "trailers": [
+      {
+        "source": "8yoSaeTd_p4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Reencuentro (Serious Feather)",
+        "description": "Behind the Scenes: The Big Chill (Kasdan, 1983) with Tom Berenger and Glenn Close"
+      },
+      {
+        "source": "9K1uV88aWEo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      },
+      {
+        "source": "5XONte9ih9o",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Football Scene"
+      },
+      {
+        "source": "h0KbKONipqg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Heard It Through the Grapevine"
+      },
+      {
+        "source": "hHUwAZdQFBg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8yoSaeTd_p4",
+        "title": "Making Of — Reencuentro (Serious Feather)",
+        "description": "Behind the Scenes: The Big Chill (Kasdan, 1983) with Tom Berenger and Glenn Close"
+      },
+      {
+        "ytId": "9K1uV88aWEo",
+        "title": "Fathom Events Spot"
+      },
+      {
+        "ytId": "5XONte9ih9o",
+        "title": "Football Scene"
+      },
+      {
+        "ytId": "h0KbKONipqg",
+        "title": "Heard It Through the Grapevine"
+      },
+      {
+        "ytId": "hHUwAZdQFBg",
+        "title": "Trailer #1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0078346",
+    "type": "movie",
+    "name": "Superman",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/esDQ66ANmrYR87NxAoP5IpErqwa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5PfHGXosySGs0l1JfeREspy3v6G.jpg",
+    "releaseInfo": "1978",
+    "description": "Desde una galaxia remota, un recién nacido es enviado por sus padres al espacio debido a la inminente destrucción del planeta donde viven. La nave aterriza en la Tierra, y el niño es adoptado por unos granjeros que le inculcan los mejores valores humanos. Con los años el joven se irá a Metrópolis y allí usará sus poderes sobrenaturales para luchar contra el mal.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0078346",
+    "trailers": [
+      {
+        "source": "8ObtzLnOnPw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Superman (Serious Feather)",
+        "description": "Behind the Scenes: Superman (Donner, 1978) with Christopher Reeve and Gene Hackman"
+      },
+      {
+        "source": "vfC6XFYFbyA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Superman (1978) Tráiler subtitulado en español."
+      },
+      {
+        "source": "xXyuUbtpmxE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer Recut"
+      },
+      {
+        "source": "cvrRJ5RzmaI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "pUwxH4SM9Rg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8ObtzLnOnPw",
+        "title": "Making Of — Superman (Serious Feather)",
+        "description": "Behind the Scenes: Superman (Donner, 1978) with Christopher Reeve and Gene Hackman"
+      },
+      {
+        "ytId": "vfC6XFYFbyA",
+        "title": "Superman (1978) Tráiler subtitulado en español."
+      },
+      {
+        "ytId": "xXyuUbtpmxE",
+        "title": "Modern Trailer Recut"
+      },
+      {
+        "ytId": "cvrRJ5RzmaI",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "pUwxH4SM9Rg",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

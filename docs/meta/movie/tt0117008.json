@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0117008",
+    "type": "movie",
+    "name": "Matilda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/icsytUzUc9f97a9SdafFG0eqijR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t3HVA7XdVnQneMjI5hYjEhXmHY3.jpg",
+    "releaseInfo": "1996",
+    "description": "Matilda Wormwood es una jovencita extremadamente curiosa e inteligente, todo lo contrario que sus chabacanos padres, que a menudo la ignoran. A medida que crece va descubriendo que posee poderes telequinéticos, hasta que un día un profesor le enseña que puede usar esos poderes para ayudar a sus amigos. Además las personas que hasta ese momento le han hecho la vida imposible sufrirán las consecuencias.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0117008",
+    "trailers": [
+      {
+        "source": "ZXNMqhxOO58",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Matilda (Serious Feather)",
+        "description": "Behind the Scenes: Matilda (DeVito, 1996) with Mara Wilson and Danny DeVito"
+      },
+      {
+        "source": "c2DK0o-uEnU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer (35mm)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZXNMqhxOO58",
+        "title": "Making Of — Matilda (Serious Feather)",
+        "description": "Behind the Scenes: Matilda (DeVito, 1996) with Mara Wilson and Danny DeVito"
+      },
+      {
+        "ytId": "c2DK0o-uEnU",
+        "title": "Theatrical Trailer (35mm)"
+      }
+    ]
+  }
+}

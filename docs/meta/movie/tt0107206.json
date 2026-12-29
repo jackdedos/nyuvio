@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0107206",
+    "type": "movie",
+    "name": "En la línea de fuego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dIlYnflFMZleQXHt6uqSNc1P5aB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zYM9IbF08gB1Ip3Qee19HPvNY8T.jpg",
+    "releaseInfo": "1993",
+    "description": "Frank Horrigan es un veterano escolta, que conoció tiempos mejores cuando llegó a ser guardaespaldas del Presidente Kennedy. Muchos años después, a punto de retirarse, está atravesando una crisis profesional y personal, pero decide volver al servicio de la Casa Blanca cuando en una investigación rutinaria descubre que un psicópata llamado Mitch Leary está amenazando de muerte al Presidente de los Estados Unidos. El presidente recibe unas 1400 amenazas cada año, pero estas parecen creíbles y provenientes de un tipo peligroso.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0107206",
+    "trailers": [
+      {
+        "source": "wvR4PrMmArM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — En la línea de fuego (Serious Feather)",
+        "description": "Behind the Scenes: In the Line of Fire (Petersen, 1993) with Clint Eastwood and John Malkovich"
+      },
+      {
+        "source": "Oc-4t7LI68M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "In the Line of Fire (1993) Official HD Trailer [1080p]"
+      },
+      {
+        "source": "FuZdS9da4S4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "In the Line of Fire (1993) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wvR4PrMmArM",
+        "title": "Making Of — En la línea de fuego (Serious Feather)",
+        "description": "Behind the Scenes: In the Line of Fire (Petersen, 1993) with Clint Eastwood and John Malkovich"
+      },
+      {
+        "ytId": "Oc-4t7LI68M",
+        "title": "In the Line of Fire (1993) Official HD Trailer [1080p]"
+      },
+      {
+        "ytId": "FuZdS9da4S4",
+        "title": "In the Line of Fire (1993) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

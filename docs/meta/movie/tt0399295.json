@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0399295",
+    "type": "movie",
+    "name": "El señor de la guerra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tzmXFYq9OhUNYATAtbCuNr1Nin9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aDswjn9q5QCtLi7DaoJ21rq2pm8.jpg",
+    "releaseInfo": "2005",
+    "description": "Basada en una historia real, situada en el mundo internacional de la trata de armas. La película explora una consecuencia poco conocida del final de la Guerra Fría, la enorme cantidad de armas que de repente quedó disponible en los antiguos estados soviéticos para vender a los países en desarrollo (sobre todo de África) y las inmensas sumas de dinero amasadas por los traficantes de armas que las vendieron. Muchos piensan que es el mayor atraco del siglo 20. Sólo en Ucrania, entre 1982 y 1992 se robaron más de treinta y dos mil millones de dólares en armas. Ningún culpable ha sido jamás atrapado ni procesado.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0399295",
+    "trailers": [
+      {
+        "source": "Lwz5Sr5-ztM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El señor de la guerra (Serious Feather)",
+        "description": "Behind the Scenes: Lord of War (Niccol, 2005) with Nicolas Cage and Ethan Hawke"
+      },
+      {
+        "source": "w6Zj29q8uC8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El señor de la guerra   Trailer Español HD 2005"
+      },
+      {
+        "source": "AL8jpJkKUnM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lord of War (2005) Trailer"
+      },
+      {
+        "source": "AXgyoER0aRc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lord of War (2005) Official Trailer #1 - Nicolas Cage Movie"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Lwz5Sr5-ztM",
+        "title": "Making Of — El señor de la guerra (Serious Feather)",
+        "description": "Behind the Scenes: Lord of War (Niccol, 2005) with Nicolas Cage and Ethan Hawke"
+      },
+      {
+        "ytId": "w6Zj29q8uC8",
+        "title": "El señor de la guerra   Trailer Español HD 2005"
+      },
+      {
+        "ytId": "AL8jpJkKUnM",
+        "title": "Lord of War (2005) Trailer"
+      },
+      {
+        "ytId": "AXgyoER0aRc",
+        "title": "Lord of War (2005) Official Trailer #1 - Nicolas Cage Movie"
+      }
+    ]
+  }
+}

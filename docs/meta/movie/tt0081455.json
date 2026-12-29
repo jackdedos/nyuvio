@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0081455",
+    "type": "movie",
+    "name": "Scanners",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sRMqNuggnx3NN28PP8ogkUegIMJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1qxQvGJXlkFRqfGallca9DXmynS.jpg",
+    "releaseInfo": "1981",
+    "description": "237 personas en todo el mundo son \"scanners\", personas con unos increíbles poderes mentales. Darryl Revok es el más poderoso de los integrantes del grupo clandestino que ellos constituyen. Es el líder. Todos ellos poseen enormes poderes físicos con los que son capaces de controlar las mentes de los demás. Pueden provocar enormes dosis de dolor y sufrimiento en sus víctimas. El Doctor Paul Ruth descubre un scanner con más poderes que Revok y decidirá utilizarlo para acabar con el grupo.",
+    "genres": [
+      "Ciencia ficción",
+      "Terror"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0081455",
+    "trailers": [
+      {
+        "source": "OD7nWWI6Zis",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Scanners (Serious Feather)",
+        "description": "Behind the Scenes: Scanners (Cronenberg, 1981) with Stephen Lack and Michael Ironside"
+      },
+      {
+        "source": "UveLSA7Hoj8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Scanners (1981) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "FoIy7Y7H72Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Scanners (1981) US trailer"
+      },
+      {
+        "source": "adxyW-rANuU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Scanners (Trailer For TV, 1981)"
+      },
+      {
+        "source": "8C_yd8Dufhw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Scanners, David Cronenberg - Original Trailer HD - By Film&Clips"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OD7nWWI6Zis",
+        "title": "Making Of — Scanners (Serious Feather)",
+        "description": "Behind the Scenes: Scanners (Cronenberg, 1981) with Stephen Lack and Michael Ironside"
+      },
+      {
+        "ytId": "UveLSA7Hoj8",
+        "title": "Scanners (1981) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "FoIy7Y7H72Q",
+        "title": "Scanners (1981) US trailer"
+      },
+      {
+        "ytId": "adxyW-rANuU",
+        "title": "Scanners (Trailer For TV, 1981)"
+      },
+      {
+        "ytId": "8C_yd8Dufhw",
+        "title": "Scanners, David Cronenberg - Original Trailer HD - By Film&Clips"
+      }
+    ]
+  }
+}

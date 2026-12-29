@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0086993",
+    "type": "movie",
+    "name": "Motín a bordo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2aVXzfz0DQ9AthmroxXUtsv1FrR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aOHACmU6271TJjzK5X8bF6wISVM.jpg",
+    "releaseInfo": "1984",
+    "description": "La conocida historia del teniente Bligh, cuya crueldad conduce a un motín en su barco. Esta versión sigue los esfuerzos tanto de Fletcher Christian para llevar a sus hombres más allá del alcance de la flota británica, y el épico viaje del teniente Bligh para llegar con los que se mantienen leales a Timor Oriental en un pequeño bote salvavidas.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0086993",
+    "trailers": [
+      {
+        "source": "Wt31pWCpL2Q",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Motín a bordo (Serious Feather)",
+        "description": "Behind the Scenes: The Bounty (Donaldson, 1984) with Mel Gibson and Anthony Hopkins"
+      },
+      {
+        "source": "EP1t8lSp8Zc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Bounty ≣ 1984 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Wt31pWCpL2Q",
+        "title": "Making Of — Motín a bordo (Serious Feather)",
+        "description": "Behind the Scenes: The Bounty (Donaldson, 1984) with Mel Gibson and Anthony Hopkins"
+      },
+      {
+        "ytId": "EP1t8lSp8Zc",
+        "title": "The Bounty ≣ 1984 ≣ Trailer"
+      }
+    ]
+  }
+}

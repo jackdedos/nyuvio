@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1764234",
+    "type": "movie",
+    "name": "Mátalos suavemente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3b1Gbv2N13ZaTTEsDyDXUqrsPx6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4xGuNyCX46pwEpdQISRYiaBXEN7.jpg",
+    "releaseInfo": "2012",
+    "description": "Cuando una partida ilegal de póquer es saqueada, los bajos fondos se sacuden. Para investigar el caso sin levantar sospechas, los jefes de la mafia se pondrán en contacto con Jackie Cogan (Brad Pitt, 'Seven') para encontrar a los culpables y que paguen por su osadía. Pero la cosa comenzará a complicarse cada vez más, entre los miembros del clan indecisos a la hora de ejecutar las órdenes, los estafadores de medio pelo que se encuentran pululando alrededor, los asesinos que van unos detrás de los otros y aquellos que incitaron a realizar el golpe, la situación se encuentra en estado de ebullición, a punto de explotar por todos los frentes. En medio de todo esto, Jackie Cogan intentará mantener el control antes de que la situación termine salpicándole.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt1764234",
+    "trailers": [
+      {
+        "source": "JvUcS2FnQoU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Mátalos suavemente (Serious Feather)",
+        "description": "Behind the Scenes: Killing Them Softly (Dominik, 2012) with Brad Pitt and Ray Liotta"
+      },
+      {
+        "source": "BIaomPBmICo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mátalos suavemente - Tráiler"
+      },
+      {
+        "source": "B7E-Gypls8Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MÁTALOS SUAVEMENTE - TRÁILER EN ESPAÑOL"
+      },
+      {
+        "source": "qZT98W6GZpA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Banned Trailer"
+      },
+      {
+        "source": "xNoSRlOJXm0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JvUcS2FnQoU",
+        "title": "Making Of — Mátalos suavemente (Serious Feather)",
+        "description": "Behind the Scenes: Killing Them Softly (Dominik, 2012) with Brad Pitt and Ray Liotta"
+      },
+      {
+        "ytId": "BIaomPBmICo",
+        "title": "Mátalos suavemente - Tráiler"
+      },
+      {
+        "ytId": "B7E-Gypls8Q",
+        "title": "MÁTALOS SUAVEMENTE - TRÁILER EN ESPAÑOL"
+      },
+      {
+        "ytId": "qZT98W6GZpA",
+        "title": "Banned Trailer"
+      },
+      {
+        "ytId": "xNoSRlOJXm0",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

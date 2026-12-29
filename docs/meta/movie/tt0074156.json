@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0074156",
+    "type": "movie",
+    "name": "Asalto a la comisaría del distrito 13",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7j9KMKPJqa1jsMM0WAHfZ7wy9gU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dm1bqDSw3MJTjYCeuNUv122BXFp.jpg",
+    "releaseInfo": "1976",
+    "description": "Un policía de Los Angeles recibe su primer destino en una comisaría que está siendo trasladada a un nuevo edificio. Nada parece que vaya a turbiar la paz del lugar, hasta la llegada de un furgón que custodia a un famoso criminal, que ha de pasar la noche en la comisaría.",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0074156",
+    "trailers": [
+      {
+        "source": "K4sUfoP4CaI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Asalto a la comisaría del distrito 13 (Serious Feather)",
+        "description": "Behind the Scenes: Assault on Precinct 13 (Carpenter, 1976) with Austin Stoker and Darwin Joston"
+      },
+      {
+        "source": "SmuM704bMjM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "7wnAjYDVObs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "4TaWr1PiETI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Police Officer Shot Right Outside Of Police Station"
+      },
+      {
+        "source": "onANQ4SJ0po",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Unlocking the Prisoners"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "K4sUfoP4CaI",
+        "title": "Making Of — Asalto a la comisaría del distrito 13 (Serious Feather)",
+        "description": "Behind the Scenes: Assault on Precinct 13 (Carpenter, 1976) with Austin Stoker and Darwin Joston"
+      },
+      {
+        "ytId": "SmuM704bMjM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "7wnAjYDVObs",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "4TaWr1PiETI",
+        "title": "Police Officer Shot Right Outside Of Police Station"
+      },
+      {
+        "ytId": "onANQ4SJ0po",
+        "title": "Unlocking the Prisoners"
+      }
+    ]
+  }
+}

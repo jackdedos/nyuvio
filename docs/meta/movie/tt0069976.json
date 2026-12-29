@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0069976",
+    "type": "movie",
+    "name": "Dillinger",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tujo7CH847Ar50sEKoH73AKLoNu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bcoGYfydURioZifRIONTaOBQNVc.jpg",
+    "releaseInfo": "1973",
+    "description": "En 1933, cinco agentes del FBI son acribillados a balazos. Melvin Purvis, un importante miembro de la agencia, jura vengarlos y se dedica a perseguir, con saña, al gángster John Dillinger y a su banda.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0069976",
+    "trailers": [
+      {
+        "source": "ADe5hVmy80M",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dillinger (Serious Feather)",
+        "description": "Behind the Scenes: Dillinger (Milius, 1973) with Warren Oates and Ben Johnson"
+      },
+      {
+        "source": "_SXg43m8bTI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "xkjyYSPKm78",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Breaking Out Of Jail"
+      },
+      {
+        "source": "9DY_7nVkMx8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bank Robbery Gone Wrong"
+      },
+      {
+        "source": "Gd_LXJPP9vI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dillinger Robs A Bar"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ADe5hVmy80M",
+        "title": "Making Of — Dillinger (Serious Feather)",
+        "description": "Behind the Scenes: Dillinger (Milius, 1973) with Warren Oates and Ben Johnson"
+      },
+      {
+        "ytId": "_SXg43m8bTI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "xkjyYSPKm78",
+        "title": "Breaking Out Of Jail"
+      },
+      {
+        "ytId": "9DY_7nVkMx8",
+        "title": "Bank Robbery Gone Wrong"
+      },
+      {
+        "ytId": "Gd_LXJPP9vI",
+        "title": "Dillinger Robs A Bar"
+      }
+    ]
+  }
+}

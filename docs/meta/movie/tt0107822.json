@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0107822",
+    "type": "movie",
+    "name": "El piano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6Dr3APk7mPUpiqbLrHXQG9nJ0R9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c2O99arhWcuLexMHiuRfSuDMpYm.jpg",
+    "releaseInfo": "1993",
+    "description": "Año 57\n\nAño 1851. Ada, que es muda desde niña, acaba de enviudar. Un matrimonio concertado la obliga a dejar su Escocia natal y viajar a Nueva Zelanda, acompañada de su hija y de su piano. Allí conoce a su futuro marido, un próspero granjero que se niega a llevar a casa el piano. Abandonado en la playa, el instrumento será rescatado por un vecino que establece un extraño pacto con Ada: él la dejará usar su piano a cambio de que ella se deje tocar.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0107822",
+    "trailers": [
+      {
+        "source": "SuHv0uo-bcE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El piano (Serious Feather)",
+        "description": "Behind the Scenes: The Piano (Campion, 1993) with Holly Hunter and Harvey Keitel"
+      },
+      {
+        "source": "IeHHVJGrfpk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Remastered | Official Trailer"
+      },
+      {
+        "source": "61ooIf1QDZo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 25th Anniversary Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SuHv0uo-bcE",
+        "title": "Making Of — El piano (Serious Feather)",
+        "description": "Behind the Scenes: The Piano (Campion, 1993) with Holly Hunter and Harvey Keitel"
+      },
+      {
+        "ytId": "IeHHVJGrfpk",
+        "title": "4K Remastered | Official Trailer"
+      },
+      {
+        "ytId": "61ooIf1QDZo",
+        "title": "Official 25th Anniversary Trailer"
+      }
+    ]
+  }
+}

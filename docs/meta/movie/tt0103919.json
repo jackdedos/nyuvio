@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0103919",
+    "type": "movie",
+    "name": "Candyman. El dominio de la mente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mtsYyv3s7x8xwOxNB4e2a7Ecz58.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/l0JgqFNxeMb1OoHq1CzdYC3Y5J8.jpg",
+    "releaseInfo": "1992",
+    "description": "En la Universidad de Chicago la estudiante graduada Helen Lyle se da cuenta de la superstición prevaleciente que rodea la leyenda de Candyman (un fantasma con un gancho en vez de mano que aparecerá si su nombre se dice cinco veces en un espejo) entre los arrendatarios del Cabrini del proyecto Verde de Chicago. El profesor, oyendo hablar de la investigación de Helen, explica la base histórica para la leyenda y detalla cómo se cree que Candyman es el espíritu vengativo de un esclavo que fue mutilado por una chusma enloquecida cuando se lo acusó de violar a una mujer blanca. Cuando Helen prueba su confianza intelectual recitando el nombre de Candyman cinco veces, ella pone en movimiento una serie inevitable de eventos sobrenaturales, culminando en una serie de matanzas espantosas en las que Helen sostiene el arma del asesinato. Aunque ella es capturada por la policía, se pone en evidencia para Helen que Candyman está guiando su destino.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0103919",
+    "trailers": [
+      {
+        "source": "6AjyK0_9Keo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Candyman. El dominio de la mente (Serious Feather)",
+        "description": "Behind the Scenes: Candyman (Rose, 1992) with Virginia Madsen and Tony Todd"
+      },
+      {
+        "source": "CeLZMhkFTuU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "KN68BE7p7rE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Helen's Haunting Revenge - Full Ending"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6AjyK0_9Keo",
+        "title": "Making Of — Candyman. El dominio de la mente (Serious Feather)",
+        "description": "Behind the Scenes: Candyman (Rose, 1992) with Virginia Madsen and Tony Todd"
+      },
+      {
+        "ytId": "CeLZMhkFTuU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "KN68BE7p7rE",
+        "title": "Helen's Haunting Revenge - Full Ending"
+      }
+    ]
+  }
+}

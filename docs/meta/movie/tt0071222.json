@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0071222",
+    "type": "movie",
+    "name": "Navidades negras",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7nxNnR9yftqVUoFvBdfr2akgu2A.jpg",
+    "releaseInfo": "1974",
+    "description": "Durante el descanso de Navidad, las chicas de una fraternidad se preparan para retornar con sus familias, pero antes deciden hacer una fiesta. Durante la misma, las jóvenes reciben llamadas extrañas de un acosador, quien hace sonidos escalofriantes y se oyen diferentes voces, así como frases obcenas. Posteriormente, una de las chicas desaparece.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0071222",
+    "trailers": [
+      {
+        "source": "jmSKsNpNSGk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Navidades negras (Serious Feather)",
+        "description": "Behind the Scenes: Black Christmas (Clark, 1974) with Olivia Hussey and Margot Kidder"
+      },
+      {
+        "source": "TbzMWFXkOaY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Arrow Trailer"
+      },
+      {
+        "source": "qxeHd1qIxpM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "l2mt1Sv6Rc8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Theatrical Trailer - AGFA"
+      },
+      {
+        "source": "k6JuJHmVsh4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jmSKsNpNSGk",
+        "title": "Making Of — Navidades negras (Serious Feather)",
+        "description": "Behind the Scenes: Black Christmas (Clark, 1974) with Olivia Hussey and Margot Kidder"
+      },
+      {
+        "ytId": "TbzMWFXkOaY",
+        "title": "Official Arrow Trailer"
+      },
+      {
+        "ytId": "qxeHd1qIxpM",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "l2mt1Sv6Rc8",
+        "title": "Official Theatrical Trailer - AGFA"
+      },
+      {
+        "ytId": "k6JuJHmVsh4",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

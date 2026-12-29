@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0079501",
+    "type": "movie",
+    "name": "Mad Max. Salvajes de la autopista",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vWa1DEwV5RbAOiuAm0WNXD3Aydw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oQIBypbvcAwtTVu26G81Xxhd57x.jpg",
+    "releaseInfo": "1979",
+    "description": "En las autopistas desiertas de una Australia desconocida, tiene lugar una guerra sin merced entre motoristas forajidos y policías Interceptor, que intentan triunfar sobre la gentuza al volante de coches con motores trucados. En un mundo en plena decadencia, la moral se difuminará en el escenario post apocalíptico donde lo único que tiene valor es el bien más preciado: la gasolina. La depravación, crueldad y salvajismo reinan en las bandas que no dudarán en perseguir y acabar con cualquiera que se ponga entre ellos y su ansia destruir y ser los amos de la carretera. Max se cruzará en su camino y lo que empieza como un acto de justicia no tardará en tornarse una lucha personal para acabar con ellos.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0079501",
+    "trailers": [
+      {
+        "source": "TZcch2drhyQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Mad Max. Salvajes de la autopista (Serious Feather)",
+        "description": "Behind the Scenes: Mad Max (Miller, 1979) with Mel Gibson and Joanne Samuel"
+      },
+      {
+        "source": "caHnaRq8Qlg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Official Trailer: Mad Max (1979)"
+      },
+      {
+        "source": "Kwmj2a7NGSQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "NpVlJJQK0LY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jessie Escapes The Motorcycle Gang"
+      },
+      {
+        "source": "zHuqKbBrRNM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "I Am the Nightrider"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TZcch2drhyQ",
+        "title": "Making Of — Mad Max. Salvajes de la autopista (Serious Feather)",
+        "description": "Behind the Scenes: Mad Max (Miller, 1979) with Mel Gibson and Joanne Samuel"
+      },
+      {
+        "ytId": "caHnaRq8Qlg",
+        "title": "Official Trailer: Mad Max (1979)"
+      },
+      {
+        "ytId": "Kwmj2a7NGSQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "NpVlJJQK0LY",
+        "title": "Jessie Escapes The Motorcycle Gang"
+      },
+      {
+        "ytId": "zHuqKbBrRNM",
+        "title": "I Am the Nightrider"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0067328",
+    "type": "movie",
+    "name": "La última película",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gVexULn5yuHV5dfPGyjkc5VySzB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fvmbYtOzQJqj0Y60UwyIB9iAaMD.jpg",
+    "releaseInfo": "1971",
+    "description": "En la década de los 50, en una pequeña ciudad de Texas, un grupo de jóvenes afronta el paso de la adolescencia a la madurez dentro de una sociedad represora y cambiante en la que el cine y todo lo que representa muere en manos de la televisión.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0067328",
+    "trailers": [
+      {
+        "source": "vqCVsB6I4Bo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La última película (Serious Feather)",
+        "description": "Behind the Scenes: The Last Picture Show (Bogdanovich, 1971) with Timothy Bottoms and Jeff Bridges"
+      },
+      {
+        "source": "NufO2KXHbKQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AFS PRESENTS: THE LAST PICTURE SHOW"
+      },
+      {
+        "source": "vSVR_j10oLE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "An Illicit Kiss"
+      },
+      {
+        "source": "bP1KaJCC0Y0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Last Picture Show ≣ 1971 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vqCVsB6I4Bo",
+        "title": "Making Of — La última película (Serious Feather)",
+        "description": "Behind the Scenes: The Last Picture Show (Bogdanovich, 1971) with Timothy Bottoms and Jeff Bridges"
+      },
+      {
+        "ytId": "NufO2KXHbKQ",
+        "title": "AFS PRESENTS: THE LAST PICTURE SHOW"
+      },
+      {
+        "ytId": "vSVR_j10oLE",
+        "title": "An Illicit Kiss"
+      },
+      {
+        "ytId": "bP1KaJCC0Y0",
+        "title": "The Last Picture Show ≣ 1971 ≣ Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0082096",
+    "type": "movie",
+    "name": "El submarino (Das Boot)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qXeULeu5uHHXYHRsbITzuLN51EB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zzzhbZnSPMOON9uGt0LsdUJWYoC.jpg",
+    "releaseInfo": "1981",
+    "description": "Un submarino alemán de la Segunda Guerra Mundial es el escenario en el que un grupo de jóvenes soldados, dispuesto a defender su patria, tendrá que someterse a una dura convivencia, tras descubrir que han sido enviados a realizar una misión probablemente suicida.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0082096",
+    "trailers": [
+      {
+        "source": "f2DDACe5MhY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El submarino (Das Boot) (Serious Feather)",
+        "description": "Behind the Scenes: Das Boot (Petersen, 1981) with Jürgen Prochnow and Herbert Grönemeyer"
+      },
+      {
+        "source": "r37MmBuFoc0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Das Boot (director's Cut) (Subtitles)- Trailer"
+      },
+      {
+        "source": "KhNnU4h1Q50",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Das Boot (1981) REMASTERED TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f2DDACe5MhY",
+        "title": "Making Of — El submarino (Das Boot) (Serious Feather)",
+        "description": "Behind the Scenes: Das Boot (Petersen, 1981) with Jürgen Prochnow and Herbert Grönemeyer"
+      },
+      {
+        "ytId": "r37MmBuFoc0",
+        "title": "Das Boot (director's Cut) (Subtitles)- Trailer"
+      },
+      {
+        "ytId": "KhNnU4h1Q50",
+        "title": "Das Boot (1981) REMASTERED TRAILER [HD]"
+      }
+    ]
+  }
+}

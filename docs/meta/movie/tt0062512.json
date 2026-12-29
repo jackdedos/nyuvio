@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0062512",
+    "type": "movie",
+    "name": "Sólo se vive dos veces",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wMNRcC9NUaR1L5awvfLYGqcLkOq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cpZAXIYA0lkZMpAt7d1MmH8ojNV.jpg",
+    "releaseInfo": "1967",
+    "description": "Dos naves espaciales, una norteamericana y otra rusa, han sido secuestradas en la órbita terrestre. Todo depende ahora de la intervención del Agente 007 -Sean Connery- para prevenir una guerra nuclear entre las dos superpotencias. Su misión consistirá en viajar hasta Japón y desenmascarar a la peligrosa organización Spectra y a su diabólico líder, Ernest Stavro Blofeld -Donald Pleasence.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Aventura"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0062512",
+    "trailers": [
+      {
+        "source": "dulrNN4tk_o",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sólo se vive dos veces (Serious Feather)",
+        "description": "Behind the Scenes: You Only Live Twice (Gilbert, 1967) with Sean Connery and Akiko Wakabayashi"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "KHpQudsVOJg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "YOU ONLY LIVE TWICE | Helga Brandt abandons Bond mid-air"
+      },
+      {
+        "source": "gMXuLObYidM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "You Only Live Twice (1967) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dulrNN4tk_o",
+        "title": "Making Of — Sólo se vive dos veces (Serious Feather)",
+        "description": "Behind the Scenes: You Only Live Twice (Gilbert, 1967) with Sean Connery and Akiko Wakabayashi"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "KHpQudsVOJg",
+        "title": "YOU ONLY LIVE TWICE | Helga Brandt abandons Bond mid-air"
+      },
+      {
+        "ytId": "gMXuLObYidM",
+        "title": "You Only Live Twice (1967) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

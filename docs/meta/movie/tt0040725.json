@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0040725",
+    "type": "movie",
+    "name": "Las zapatillas rojas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5RZH2gXSFTWHvVTe2k5zQF6yKqi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/Aa1jUhkenqspgGQlqbsXFax6iW.jpg",
+    "releaseInfo": "1948",
+    "description": "Año 72\n\nDrama ambientado en el mundo del ballet que trata sobre los sacrificios realizados para alcanzar el éxito profesional. Un empresario obliga a una bailarina a anteponer su carrera al amor.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0040725",
+    "trailers": [
+      {
+        "source": "oSghc44xxlg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Las zapatillas rojas (Serious Feather)",
+        "description": "Behind the Scenes: The Red Shoes (Powell/Pressburger, 1948) with Moira Shearer and Anton Walbrook"
+      },
+      {
+        "source": "_mHgGU4AbOA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "75th anniversary re-release trailer"
+      },
+      {
+        "source": "eX6e8A9mk-g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Ballet of The Red Shoes | TCM"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oSghc44xxlg",
+        "title": "Making Of — Las zapatillas rojas (Serious Feather)",
+        "description": "Behind the Scenes: The Red Shoes (Powell/Pressburger, 1948) with Moira Shearer and Anton Walbrook"
+      },
+      {
+        "ytId": "_mHgGU4AbOA",
+        "title": "75th anniversary re-release trailer"
+      },
+      {
+        "ytId": "eX6e8A9mk-g",
+        "title": "The Ballet of The Red Shoes | TCM"
+      }
+    ]
+  }
+}

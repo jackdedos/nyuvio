@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0379725",
+    "type": "movie",
+    "name": "Truman Capote",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lDHZ9BtlA5VMTjRaW00B375VhPk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/taOYgqsAQz5nugWXw3KnS6VmJmx.jpg",
+    "releaseInfo": "2005",
+    "description": "Capote es una película sobre escritor Truman Capote y la investigación que tuvo que realizar para escribir \"A sangre fría\", un libro basado en hechos reales. Philip Seymour Hoffman ganó un Oscar al mejor actor por su interpretación de Truman Capote.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0379725",
+    "trailers": [
+      {
+        "source": "hdI2QkqBWbM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Truman Capote (Serious Feather)",
+        "description": "Behind the Scenes: Capote (Miller, 2005) with Philip Seymour Hoffman and Clifton Collins Jr."
+      },
+      {
+        "source": "BoRX7e5_nO0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Capote Oscar 2006"
+      },
+      {
+        "source": "vq-kLlga0EI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "_YBIRqMWdUo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "RALriMzRVv4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hdI2QkqBWbM",
+        "title": "Making Of — Truman Capote (Serious Feather)",
+        "description": "Behind the Scenes: Capote (Miller, 2005) with Philip Seymour Hoffman and Clifton Collins Jr."
+      },
+      {
+        "ytId": "BoRX7e5_nO0",
+        "title": "Trailer Capote Oscar 2006"
+      },
+      {
+        "ytId": "vq-kLlga0EI",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "_YBIRqMWdUo",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "RALriMzRVv4",
+        "title": "Trailer 1"
+      }
+    ]
+  }
+}

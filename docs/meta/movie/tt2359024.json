@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2359024",
+    "type": "movie",
+    "name": "Blue Ruin",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q0itEsso2drJXqH9kfdidxIT5dF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/epIcUGDXIZVs1jNNFI5lWgWNUIM.jpg",
+    "releaseInfo": "2014",
+    "description": "La tranquila vida de un vagabundo se vuelve patas arriba por una terrible noticia. Así se dirige a la casa de su infancia para planear un acto de venganza.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt2359024",
+    "trailers": [
+      {
+        "source": "Dd8fr4UzmWA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Blue Ruin (Serious Feather)",
+        "description": "Behind the Scenes: Blue Ruin (Saulnier, 2013) with Macon Blair and Devin Ratray"
+      },
+      {
+        "source": "W0XGOxFnm9A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer #2"
+      },
+      {
+        "source": "Qy4IoArzmn4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      },
+      {
+        "source": "hCXRTdzkDas",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "fiA5yQL8Ihs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip #3"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Dd8fr4UzmWA",
+        "title": "Making Of — Blue Ruin (Serious Feather)",
+        "description": "Behind the Scenes: Blue Ruin (Saulnier, 2013) with Macon Blair and Devin Ratray"
+      },
+      {
+        "ytId": "W0XGOxFnm9A",
+        "title": "UK Trailer #2"
+      },
+      {
+        "ytId": "Qy4IoArzmn4",
+        "title": "UK Trailer"
+      },
+      {
+        "ytId": "hCXRTdzkDas",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "fiA5yQL8Ihs",
+        "title": "Clip #3"
+      }
+    ]
+  }
+}

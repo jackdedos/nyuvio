@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0070518",
+    "type": "movie",
+    "name": "Pat Garrett y Billy el Niño",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eGfUVB3myNH4T8qa48SYkfw50RO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mEEJC1tHmxJZ49L0Gc7jsFlvQXJ.jpg",
+    "releaseInfo": "1973",
+    "description": "La historia de Pat Garrett y Billy the Kid, los dos compañeros de fatigas y temidos forajidos que en el Viejo Oeste tomaron rumbos separados para uno de ellos, Pat, convertirse en sheriff y el otro, Billy, seguir viviendo sin horizontes, cansado y sin dirección.",
+    "genres": [
+      "Western",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0070518",
+    "trailers": [
+      {
+        "source": "LD4Jrd99nNU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pat Garrett y Billy el Niño (Serious Feather)",
+        "description": "Behind the Scenes: Pat Garrett and Billy the Kid (Peckinpah, 1973) with Kris Kristofferson"
+      },
+      {
+        "source": "RbGE0xx6w4A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Billy el niño (llamando a las puertas del cielo).avi"
+      },
+      {
+        "source": "SVDryeFDRPs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2b"
+      },
+      {
+        "source": "WKQV0cko9u0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Billy the Kid is Arrested"
+      },
+      {
+        "source": "7PfsZPOcEwM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Fort Sumner Shootout and Knockin' on Heaven's Door"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LD4Jrd99nNU",
+        "title": "Making Of — Pat Garrett y Billy el Niño (Serious Feather)",
+        "description": "Behind the Scenes: Pat Garrett and Billy the Kid (Peckinpah, 1973) with Kris Kristofferson"
+      },
+      {
+        "ytId": "RbGE0xx6w4A",
+        "title": "Billy el niño (llamando a las puertas del cielo).avi"
+      },
+      {
+        "ytId": "SVDryeFDRPs",
+        "title": "Trailer 2b"
+      },
+      {
+        "ytId": "WKQV0cko9u0",
+        "title": "Billy the Kid is Arrested"
+      },
+      {
+        "ytId": "7PfsZPOcEwM",
+        "title": "Fort Sumner Shootout and Knockin' on Heaven's Door"
+      }
+    ]
+  }
+}

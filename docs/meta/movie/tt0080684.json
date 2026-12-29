@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0080684",
+    "type": "movie",
+    "name": "El imperio contraataca",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eU7KcNAOeZj9PBIcGUMSsuJz8qj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mHqT2YbPHcVtuZIIi8KrbZiLPKp.jpg",
+    "releaseInfo": "1980",
+    "description": "Tras un ataque sorpresa de las tropas imperiales a las bases camufladas de la alianza rebelde, Luke Skywalker, en compañía de R2D2, parte hacia el planeta Dagobah en busca de Yoda, el último maestro Jedi, para que le enseñe los secretos de la Fuerza. Mientras, Han Solo, la princesa Leia, Chewbacca, y C3PO esquivan a las fuerzas imperiales y piden refugio al antiguo propietario del Halcón Milenario, Lando Calrissian, en la ciudad minera de Bespin, donde les prepara una trampa urdida por Darth Vader.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt0080684",
+    "trailers": [
+      {
+        "source": "N5GRPnlzNtg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El imperio contraataca (Serious Feather)",
+        "description": "Behind the Scenes: Star Wars - The Empire Strikes Back (Kershner, 1980) with Mark Hamill"
+      },
+      {
+        "source": "xr3hPFJAHO4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer en español"
+      },
+      {
+        "source": "FetTsrYnGqM",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Escena en español: 'Yo soy tu padre'"
+      },
+      {
+        "source": "vU6L3jXt2r8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Empire Strikes Back - Star Wars: The Digital Movie Collection"
+      },
+      {
+        "source": "4_46P3Dzvvw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N5GRPnlzNtg",
+        "title": "Making Of — El imperio contraataca (Serious Feather)",
+        "description": "Behind the Scenes: Star Wars - The Empire Strikes Back (Kershner, 1980) with Mark Hamill"
+      },
+      {
+        "ytId": "xr3hPFJAHO4",
+        "title": "Trailer en español"
+      },
+      {
+        "ytId": "FetTsrYnGqM",
+        "title": "Escena en español: 'Yo soy tu padre'"
+      },
+      {
+        "ytId": "vU6L3jXt2r8",
+        "title": "The Empire Strikes Back - Star Wars: The Digital Movie Collection"
+      },
+      {
+        "ytId": "4_46P3Dzvvw",
+        "title": "Theatrical Trailer #2"
+      }
+    ]
+  }
+}

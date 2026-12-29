@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0092965",
+    "type": "movie",
+    "name": "El imperio del sol",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6SSK8aSYTJMLogy9I6CGSmVnPeb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xt7boIC763DdceVQIGJdnmKlDVu.jpg",
+    "releaseInfo": "1987",
+    "description": "Cuando, en diciembre de 1941, el ejército japonés ocupa Shanghai, la privilegiada vida de James Graham, un niño inglés de clase alta, toca a su fin. Es separado de sus padres y confinado en un campo de concentración próximo a un aeropuerto militar chino. En un ambiente dominado por la tristeza y la miseria se verá obligado a madurar prematuramente, y eso condicionará su visión del mundo.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0092965",
+    "trailers": [
+      {
+        "source": "SiIb-EWaYO4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El imperio del sol (Serious Feather)",
+        "description": "Behind the Scenes: Empire of the Sun (Spielberg, 1987) with Christian Bale and John Malkovich"
+      },
+      {
+        "source": "NsU11wxFMbY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "P8HIRZqusIk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Americans Bomb The Camp"
+      },
+      {
+        "source": "eINukxtu02U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Property of the Japanese Emperor"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SiIb-EWaYO4",
+        "title": "Making Of — El imperio del sol (Serious Feather)",
+        "description": "Behind the Scenes: Empire of the Sun (Spielberg, 1987) with Christian Bale and John Malkovich"
+      },
+      {
+        "ytId": "NsU11wxFMbY",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "P8HIRZqusIk",
+        "title": "Americans Bomb The Camp"
+      },
+      {
+        "ytId": "eINukxtu02U",
+        "title": "Property of the Japanese Emperor"
+      }
+    ]
+  }
+}

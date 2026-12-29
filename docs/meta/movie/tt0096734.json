@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0096734",
+    "type": "movie",
+    "name": "No matarás... al vecino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zbQPkq3vTd25Iyg1kYK67r80Jht.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pyeknyOKRLBd4ROOeYL6kV103ov.jpg",
+    "releaseInfo": "1989",
+    "description": "En un típico vecindario norteamericano de los suburbios llegan unos vecinos nuevos a instalarse al lado de la casa de Ray Peterson. Pero estos nuevos vecinos son realmente extraños: nadie los ha visto y por la noche se pueden escuchar extraños sonidos provenientes del sótano. Lo único que conocen es su apellido: los Klopeks. Un día Walter, un anciano del vecindario, desaparece y todos comienzan a sospechar de ellos.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0096734",
+    "trailers": [
+      {
+        "source": "Wfv2DoXEwA0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — No matarás... al vecino (Serious Feather)",
+        "description": "Behind the Scenes: The 'Burbs (Dante, 1989) with Tom Hanks and Carrie Fisher"
+      },
+      {
+        "source": "cJ7bZpwzNfg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The 'Burbs (1989) Official Trailer - Tom Hanks, Bruce Dern Movie HD"
+      },
+      {
+        "source": "qg7RpL3kTBk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"The 'Burbs (1989)\" Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Wfv2DoXEwA0",
+        "title": "Making Of — No matarás... al vecino (Serious Feather)",
+        "description": "Behind the Scenes: The 'Burbs (Dante, 1989) with Tom Hanks and Carrie Fisher"
+      },
+      {
+        "ytId": "cJ7bZpwzNfg",
+        "title": "The 'Burbs (1989) Official Trailer - Tom Hanks, Bruce Dern Movie HD"
+      },
+      {
+        "ytId": "qg7RpL3kTBk",
+        "title": "\"The 'Burbs (1989)\" Theatrical Trailer"
+      }
+    ]
+  }
+}

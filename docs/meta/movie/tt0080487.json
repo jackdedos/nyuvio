@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0080487",
+    "type": "movie",
+    "name": "El club de los chalados",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k63H8ThR663EVCB1cIbxHlYgvA9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3tqRm30c1Nbe82xvBOdRhYh0Uet.jpg",
+    "releaseInfo": "1980",
+    "description": "En un exclusivo club de campo, un caddy joven y ambicioso, Danny Noonan, persigue con avidez una beca caddy con la esperanza de asistir a la universidad y, a su vez, evitar un trabajo en el aserradero. Para tener éxito, primero debe ganar el favor del Juez Smails, y luego el torneo de golf caddy que Smails patrocina.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0080487",
+    "trailers": [
+      {
+        "source": "p1ZDkQDt-yM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El club de los chalados (Serious Feather)",
+        "description": "Behind the Scenes: Caddyshack (Ramis, 1980) with Chevy Chase and Bill Murray"
+      },
+      {
+        "source": "vKlecXacidE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "VeItvjWc6G8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Full Movie Preview"
+      },
+      {
+        "source": "4Bs4ypnAXaI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Kill All The Gophers\""
+      },
+      {
+        "source": "BZZJA1uc-VU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Caddyshack 1980 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "p1ZDkQDt-yM",
+        "title": "Making Of — El club de los chalados (Serious Feather)",
+        "description": "Behind the Scenes: Caddyshack (Ramis, 1980) with Chevy Chase and Bill Murray"
+      },
+      {
+        "ytId": "vKlecXacidE",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "VeItvjWc6G8",
+        "title": "Full Movie Preview"
+      },
+      {
+        "ytId": "4Bs4ypnAXaI",
+        "title": "\"Kill All The Gophers\""
+      },
+      {
+        "ytId": "BZZJA1uc-VU",
+        "title": "Caddyshack 1980 TV trailer"
+      }
+    ]
+  }
+}

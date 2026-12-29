@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0108358",
+    "type": "movie",
+    "name": "Tombstone: La leyenda de Wyatt Earp",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/moAfncos756VZqsrJiZ62nB7mYT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/djPXXv9pPyTLGl9kMPCTyiBmIA5.jpg",
+    "releaseInfo": "1993",
+    "description": "En 1879 y tras la sangrienta Guerra Civil norteamericana, mucha gente emigró hacia el oeste del país en busca de prosperidad y fortuna. entre ellos, Wyatt Earp, un hombre de la ley que había abandonado la placa y la pistola para formar una familia, o John \"Doc\"Hollyday, un ex caballero del sur reconvertido en pistolero y jugador.",
+    "genres": [
+      "Western",
+      "Acción"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0108358",
+    "trailers": [
+      {
+        "source": "DuBRHjy95rE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Tombstone: La leyenda de Wyatt Earp (Serious Feather)",
+        "description": "Behind the Scenes: Tombstone (Cosmatos, 1993) with Kurt Russell and Val Kilmer"
+      },
+      {
+        "source": "XTWYKf5hXIg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Tombstone (1993)\" Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DuBRHjy95rE",
+        "title": "Making Of — Tombstone: La leyenda de Wyatt Earp (Serious Feather)",
+        "description": "Behind the Scenes: Tombstone (Cosmatos, 1993) with Kurt Russell and Val Kilmer"
+      },
+      {
+        "ytId": "XTWYKf5hXIg",
+        "title": "\"Tombstone (1993)\" Theatrical Trailer"
+      }
+    ]
+  }
+}

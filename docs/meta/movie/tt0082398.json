@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0082398",
+    "type": "movie",
+    "name": "Sólo para sus ojos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nrnqY3O3TEjiKYvCKv4aZf02wUv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/z7Jp7HAsY7MqXzPYzTjJnmOQk2r.jpg",
+    "releaseInfo": "1981",
+    "description": "El agente 007 debe acudir a recuperar el ATAC, un dispositivo militar secreto de guía por satélite, antes de que sea vendido a los rusos.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0082398",
+    "trailers": [
+      {
+        "source": "IR4-Y_BmD3I",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sólo para sus ojos (Serious Feather)",
+        "description": "Behind the Scenes: For Your Eyes Only (Glen, 1981) with Roger Moore and Topol"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "27EeX86rj2g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "For Your Eyes Only (1981) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IR4-Y_BmD3I",
+        "title": "Making Of — Sólo para sus ojos (Serious Feather)",
+        "description": "Behind the Scenes: For Your Eyes Only (Glen, 1981) with Roger Moore and Topol"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "27EeX86rj2g",
+        "title": "For Your Eyes Only (1981) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

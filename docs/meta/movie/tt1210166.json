@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt1210166",
+    "type": "movie",
+    "name": "Moneyball: Rompiendo las reglas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ms9WEALWyumQ80Zkkb94gyUsjIZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y5PH2cM3mHt2Q74lMzhuqQi93sh.jpg",
+    "releaseInfo": "2011",
+    "description": "Billy Beane (Brad Pitt) es el gerente general del equipo de béisbol Atléticos de Oakland, que acaba de perder otra temporada más. Decidido a relanzar el equipo, y con la ayuda del joven economista Peter Brand (Jonah Hill), utilizará las estadísticas de éste para fichar a los jugadores que cree más oportunos. Un método que no es compartido por sus compañeros, ni por el entrenador del equipo Art Howe (Philip Seymour Hoffman).",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1210166",
+    "trailers": [
+      {
+        "source": "ZSUXBEZL0RA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Moneyball: Rompiendo las reglas (Serious Feather)",
+        "description": "Behind the Scenes: Moneyball (Miller, 2011) with Brad Pitt and Jonah Hill"
+      },
+      {
+        "source": "RAG74hfW4pM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Australian Trailer"
+      },
+      {
+        "source": "D1R-LwHbld4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "rdXU4OP02rQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Moneyball 30\" TV Spot"
+      },
+      {
+        "source": "RtK-TumMMew",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Moneyball 20\" TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZSUXBEZL0RA",
+        "title": "Making Of — Moneyball: Rompiendo las reglas (Serious Feather)",
+        "description": "Behind the Scenes: Moneyball (Miller, 2011) with Brad Pitt and Jonah Hill"
+      },
+      {
+        "ytId": "RAG74hfW4pM",
+        "title": "Australian Trailer"
+      },
+      {
+        "ytId": "D1R-LwHbld4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "rdXU4OP02rQ",
+        "title": "Moneyball 30\" TV Spot"
+      },
+      {
+        "ytId": "RtK-TumMMew",
+        "title": "Moneyball 20\" TV Spot"
+      }
+    ]
+  }
+}

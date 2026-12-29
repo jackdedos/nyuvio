@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0089017",
+    "type": "movie",
+    "name": "Buscando a Susan desesperadamente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xQbzYRuMes3RuabXR0t0WlbJ3EV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hr1JookM2iftEu2k8HaFfDD6QSC.jpg",
+    "releaseInfo": "1985",
+    "description": "Roberta Glass es una veinteañera aficionada a leer los anuncios personales del periódico. Es así como se entera de que alguien está buscando desesperadamente a una tal Susan. También ella quiere encontrarla para poder alejarse de su marido, un triunfador guapo y enérgico, incapaz de comprender sus sueños. Cuando, por fin, la localiza, se verá envuelta en numerosos líos, ya que Susan es una mujer que vive según sus deseos y que concibe la vida como una gran aventura.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0089017",
+    "trailers": [
+      {
+        "source": "KeyVtFWxZkk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Buscando a Susan desesperadamente (Serious Feather)",
+        "description": "Behind the Scenes: Desperately Seeking Susan (Seidelman, 1985) with Rosanna Arquette and Madonna"
+      },
+      {
+        "source": "ngAdpRVhHzY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ZuZp0vU17eY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Desperately Seeking Susan (1985) Teaser (VHS Capture)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KeyVtFWxZkk",
+        "title": "Making Of — Buscando a Susan desesperadamente (Serious Feather)",
+        "description": "Behind the Scenes: Desperately Seeking Susan (Seidelman, 1985) with Rosanna Arquette and Madonna"
+      },
+      {
+        "ytId": "ngAdpRVhHzY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ZuZp0vU17eY",
+        "title": "Desperately Seeking Susan (1985) Teaser (VHS Capture)"
+      }
+    ]
+  }
+}

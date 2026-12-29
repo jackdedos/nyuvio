@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0088258",
+    "type": "movie",
+    "name": "Así es Spinal Tap",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b3lllDltoBws5uKZzBYVSjpjjJx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a3FaHEGActk76BeCBingyOvEqnm.jpg",
+    "releaseInfo": "1984",
+    "description": "Documental, más bien rockumental, sobre la banda de rock más ruidosa de la historia, el grupo de heavy metal \"Spinal Tap\". (FILMAFFINITY)",
+    "genres": [
+      "Comedia",
+      "Música"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0088258",
+    "trailers": [
+      {
+        "source": "d1qn5T8Jk8s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Así es Spinal Tap (Serious Feather)",
+        "description": "Behind the Scenes: This Is Spinal Tap (Reiner, 1984) with Michael McKean and Christopher Guest"
+      },
+      {
+        "source": "_9leMez8sQ8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "41st Anniversary Official Trailer"
+      },
+      {
+        "source": "rLVl8BQ3RvI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Exploding drummers. Tiny Stonehenges."
+      },
+      {
+        "source": "x3vGfEMc1s4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Prepare to enter a new dimension of K."
+      },
+      {
+        "source": "IVbnbQ8sx8o",
+        "type": "Clip",
+        "lang": "en",
+        "name": "These Go to Eleven"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d1qn5T8Jk8s",
+        "title": "Making Of — Así es Spinal Tap (Serious Feather)",
+        "description": "Behind the Scenes: This Is Spinal Tap (Reiner, 1984) with Michael McKean and Christopher Guest"
+      },
+      {
+        "ytId": "_9leMez8sQ8",
+        "title": "41st Anniversary Official Trailer"
+      },
+      {
+        "ytId": "rLVl8BQ3RvI",
+        "title": "Exploding drummers. Tiny Stonehenges."
+      },
+      {
+        "ytId": "x3vGfEMc1s4",
+        "title": "Prepare to enter a new dimension of K."
+      },
+      {
+        "ytId": "IVbnbQ8sx8o",
+        "title": "These Go to Eleven"
+      }
+    ]
+  }
+}

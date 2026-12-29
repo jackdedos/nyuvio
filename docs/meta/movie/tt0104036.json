@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0104036",
+    "type": "movie",
+    "name": "Juego de lágrimas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lYxwV0lL28j7JjOPtKcxJ1Byiud.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k4ZrvqTWADP1nzgXNSKDNk4xOEB.jpg",
+    "releaseInfo": "1992",
+    "description": "La organización terrorista IRA secuestra a un soldado británico. Durante su confinamiento, el prisionero entabla amistad con Fergus, uno de los terroristas, y le pide que, si lo matan, vaya a ver a su novia. Más tarde, Fergus, huyendo de sus compañeros, acude al pub donde trabaja Dil, la novia del soldado británico.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0104036",
+    "trailers": [
+      {
+        "source": "-ut8lsWPtcc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Juego de lágrimas (Serious Feather)",
+        "description": "Behind the Scenes: The Crying Game (Jordan, 1992) with Stephen Rea and Jaye Davidson"
+      },
+      {
+        "source": "FRxmK7Q3yF4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ov9tdqv8Cw8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Crying Game ≣ 1992 ≣ Trailer"
+      },
+      {
+        "source": "8vs_4-QQACo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Crying Game (1992) - Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-ut8lsWPtcc",
+        "title": "Making Of — Juego de lágrimas (Serious Feather)",
+        "description": "Behind the Scenes: The Crying Game (Jordan, 1992) with Stephen Rea and Jaye Davidson"
+      },
+      {
+        "ytId": "FRxmK7Q3yF4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ov9tdqv8Cw8",
+        "title": "The Crying Game ≣ 1992 ≣ Trailer"
+      },
+      {
+        "ytId": "8vs_4-QQACo",
+        "title": "The Crying Game (1992) - Original Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0765429",
+    "type": "movie",
+    "name": "American Gangster",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pn4A89Rdv0fI7KuugdhSbgfJZs7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y42MEf1rvoLEWYEyNuOADxQ6MQ7.jpg",
+    "releaseInfo": "2007",
+    "description": "Nueva York, 1968. Frank Lucas es el taciturno chófer de un importante mafioso negro de Harlem. Cuando su jefe muere inesperadamente, Frank aprovecha la oportunidad para construir su propio imperio. Gracias a su talento, se convierte no sólo en el principal narcotraficante de la ciudad, inundando las calles con productos de mejor calidad y precio, sino también en un hombre público muy respetado. Richie Roberts, un policía incorruptible marginado por su honradez que conoce bien las calles, se da cuenta de que una persona ajena a los clanes trepa por la escalera del poder. Tanto Roberts como Lucas comparten un estricto código ético que les aparta de los demás y los convierte en dos figuras solitarias en lados opuestos de la ley. Cuando se encuentren, el enfrentamiento entre ellos será inevitable.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0765429",
+    "trailers": [
+      {
+        "source": "WFfie4aDmRw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — American Gangster (Serious Feather)",
+        "description": "Behind the Scenes: American Gangster (Scott, 2007) with Denzel Washington and Russell Crowe"
+      },
+      {
+        "source": "97xpveHWaz8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer American Gangster - Español"
+      },
+      {
+        "source": "134FTuHbw2g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Frank Lucas Snitches on Corrupt Police"
+      },
+      {
+        "source": "TwXX0BBbTHY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "What You Gonna Do? Extended Preview"
+      },
+      {
+        "source": "VzfoxpKofDI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Never Come Here Unannounced"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WFfie4aDmRw",
+        "title": "Making Of — American Gangster (Serious Feather)",
+        "description": "Behind the Scenes: American Gangster (Scott, 2007) with Denzel Washington and Russell Crowe"
+      },
+      {
+        "ytId": "97xpveHWaz8",
+        "title": "Trailer American Gangster - Español"
+      },
+      {
+        "ytId": "134FTuHbw2g",
+        "title": "Frank Lucas Snitches on Corrupt Police"
+      },
+      {
+        "ytId": "TwXX0BBbTHY",
+        "title": "What You Gonna Do? Extended Preview"
+      },
+      {
+        "ytId": "VzfoxpKofDI",
+        "title": "Never Come Here Unannounced"
+      }
+    ]
+  }
+}

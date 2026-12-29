@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0082533",
+    "type": "movie",
+    "name": "Aullidos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kQNKyEjUZrNk2HeIDU5XpmEePa1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iOKTQKvH6VQBIfm7DKeqp86b2xp.jpg",
+    "releaseInfo": "1981",
+    "description": "Karen, una popular presentadora de televisión de Los Ángeles, sufre una crisis nerviosa al estar a punto de ser asaltada por un violador. Para superar el trauma sigue el consejo de un psicólogo que le recomienda retirarse a descansar al campo. Viaja entonces a la costa norte de California, y allí su marido sufre un cambio de personalidad al ser atacado por un extraño animal, mitad hombre, mitad lobo.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0082533",
+    "trailers": [
+      {
+        "source": "D0tgUOZJGME",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Aullidos (Serious Feather)",
+        "description": "Behind the Scenes: The Howling (Dante, 1981) with Dee Wallace and Patrick Macnee"
+      },
+      {
+        "source": "yI7qGLXZQJI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Howling - Trailer"
+      },
+      {
+        "source": "24l2CKEo3Bg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE HOWLING Trailer [1981]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "D0tgUOZJGME",
+        "title": "Making Of — Aullidos (Serious Feather)",
+        "description": "Behind the Scenes: The Howling (Dante, 1981) with Dee Wallace and Patrick Macnee"
+      },
+      {
+        "ytId": "yI7qGLXZQJI",
+        "title": "The Howling - Trailer"
+      },
+      {
+        "ytId": "24l2CKEo3Bg",
+        "title": "THE HOWLING Trailer [1981]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0077588",
+    "type": "movie",
+    "name": "La furia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oURIkXKGTBJ2R3rw61SIEWYmhq3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bgTgA6ZckxKMy0oQyEFenxmxdGK.jpg",
+    "releaseInfo": "1978",
+    "description": "Una joven con poderes extrasensoriales intenta ayudar a un desesperado exagente del gobierno (Kirk Douglas) cuyo hijo, también con el mismo don, ha sido secuestrado por una organización que desea utilizar sus facultades paranormales.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0077588",
+    "trailers": [
+      {
+        "source": "1ctHM3F1mqE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La furia (Serious Feather)",
+        "description": "Behind the Scenes: The Fury (De Palma, 1978) with Kirk Douglas and Amy Irving"
+      },
+      {
+        "source": "bphHHR2aVM0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Fury (1978) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1ctHM3F1mqE",
+        "title": "Making Of — La furia (Serious Feather)",
+        "description": "Behind the Scenes: The Fury (De Palma, 1978) with Kirk Douglas and Amy Irving"
+      },
+      {
+        "ytId": "bphHHR2aVM0",
+        "title": "The Fury (1978) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

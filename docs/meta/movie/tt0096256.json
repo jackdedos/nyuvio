@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0096256",
+    "type": "movie",
+    "name": "Están vivos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/KI0X2vFzWOaMF32TnW6zIpronv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bwyLycDaQdS3rS4crpbYssYLJRy.jpg",
+    "releaseInfo": "1988",
+    "description": "Un trabajador encuentra ocasionalmente unas gafas que permiten ver a las personas en su aspecto auténtico, así descubrirá que importantes personajes de la política y social son en realidad extraterrestres. Durante su particular cruzada podrá observar como esta raza alienígena ha llenado el mundo de mensajes subliminales que pretenden convertir a los humanos en una especie esclava.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0096256",
+    "trailers": [
+      {
+        "source": "lKQTlC2hYJo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Están vivos (Serious Feather)",
+        "description": "Behind the Scenes: They Live (Carpenter, 1988) with Roddy Piper and Keith David"
+      },
+      {
+        "source": "vSVQ975eTBI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "dN8Z7y_QcwE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Long Fight"
+      },
+      {
+        "source": "Bwmf5NgsKjc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Meg Foster Hits Roddy Piper With a Bottle"
+      },
+      {
+        "source": "PDIYxdE-wuQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "I Have Come Here to Chew Bubblegum and Kick Ass"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lKQTlC2hYJo",
+        "title": "Making Of — Están vivos (Serious Feather)",
+        "description": "Behind the Scenes: They Live (Carpenter, 1988) with Roddy Piper and Keith David"
+      },
+      {
+        "ytId": "vSVQ975eTBI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "dN8Z7y_QcwE",
+        "title": "The Long Fight"
+      },
+      {
+        "ytId": "Bwmf5NgsKjc",
+        "title": "Meg Foster Hits Roddy Piper With a Bottle"
+      },
+      {
+        "ytId": "PDIYxdE-wuQ",
+        "title": "I Have Come Here to Chew Bubblegum and Kick Ass"
+      }
+    ]
+  }
+}

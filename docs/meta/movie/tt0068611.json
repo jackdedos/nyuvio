@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0068611",
+    "type": "movie",
+    "name": "Frenesí",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6K4ETSV7NRzJOVatqB1lQDxtsFX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/feiECea2yhyiNRAfvqXzbQFgR1W.jpg",
+    "releaseInfo": "1972",
+    "description": "En el Támesis ha aparecido una mujer estrangulada con indicios de haber sido violada.  Días más tarde, aparece el cadáver de la señora Blaney, estrangulada también, que era dueña de una agencia matrimonial que contactaba parejas.  Todas las sospechas recaen sobre el señor Blaney como principal autor de los asesinatos hasta que aparece muerte una camarera amiga suya.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0068611",
+    "trailers": [
+      {
+        "source": "GNm0ultOUC0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Frenesí (Serious Feather)",
+        "description": "Behind the Scenes: Frenzy (Hitchcock, 1972) with Jon Finch and Barry Foster"
+      },
+      {
+        "source": "jkTD3hPWVRc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Necktie Killer Takes Brenda"
+      },
+      {
+        "source": "pKMf6o0tQnE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Opening Scene"
+      },
+      {
+        "source": "4JIMbdJObGM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Blaney Down On His Luck"
+      },
+      {
+        "source": "RthSlD1uKc8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dinner Looks... Lovely?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GNm0ultOUC0",
+        "title": "Making Of — Frenesí (Serious Feather)",
+        "description": "Behind the Scenes: Frenzy (Hitchcock, 1972) with Jon Finch and Barry Foster"
+      },
+      {
+        "ytId": "jkTD3hPWVRc",
+        "title": "The Necktie Killer Takes Brenda"
+      },
+      {
+        "ytId": "pKMf6o0tQnE",
+        "title": "Opening Scene"
+      },
+      {
+        "ytId": "4JIMbdJObGM",
+        "title": "Blaney Down On His Luck"
+      },
+      {
+        "ytId": "RthSlD1uKc8",
+        "title": "Dinner Looks... Lovely?"
+      }
+    ]
+  }
+}

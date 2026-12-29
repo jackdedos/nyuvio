@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1095217",
+    "type": "movie",
+    "name": "Teniente corrupto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qxNAEJM8y04zfX2FOYSd3yPuJwO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/abF5X1C7KMJEJnbB7KidfHOIszj.jpg",
+    "releaseInfo": "2009",
+    "description": "Terence McDonagh (Nicolas Cage) es un poco ejemplar teniente de la policía, adicto al juego y a las drogas, que investiga el asesinato de cinco inmigrantes senegaleses en la Nueva Orleans post-Katrina.... Remake de la película \"Teniente corrupto\", dirigida por Abel Ferrara en 1992 y protagonizada entonces por Harvey Keitel.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1095217",
+    "trailers": [
+      {
+        "source": "ruRTuQcj2Fg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Teniente corrupto (Serious Feather)",
+        "description": "Behind the Scenes: Bad Lieutenant: Port of Call New Orleans (Herzog, 2009) with Nicolas Cage"
+      },
+      {
+        "source": "k3jUOiGyUa8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teniente Corrupto - Trailer Español"
+      },
+      {
+        "source": "R0zPHEAphTM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ruRTuQcj2Fg",
+        "title": "Making Of — Teniente corrupto (Serious Feather)",
+        "description": "Behind the Scenes: Bad Lieutenant: Port of Call New Orleans (Herzog, 2009) with Nicolas Cage"
+      },
+      {
+        "ytId": "k3jUOiGyUa8",
+        "title": "Teniente Corrupto - Trailer Español"
+      },
+      {
+        "ytId": "R0zPHEAphTM",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

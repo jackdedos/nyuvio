@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0099871",
+    "type": "movie",
+    "name": "La escalera de Jacob",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1wSyCFk53Xx7kVU76bLEDWk6BgA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oubk1SEFtg3Q8eOncFvGQVa6OoP.jpg",
+    "releaseInfo": "1990",
+    "description": "El cartero neoyorkino Jacob Singer intenta evitar que los jirones de su vida terminen de deshilacharse. Lo acosan incesantes flashbacks de su primer matrimonio, de su hijo muerto y de su periodo de servicio en Vietnam. En su nueva esposa busca un asidero hacia la lucidez, pero la línea entre la realidad y el delirio se hace cada vez más delgada. Tim Robbins protagoniza una escalofriante historia de un hombre que desciende al infierno, brillantemente dirigida por Adrian Lyne.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Terror"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0099871",
+    "trailers": [
+      {
+        "source": "YsSyRl_ea14",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La escalera de Jacob (Serious Feather)",
+        "description": "Behind the Scenes: Jacob's Ladder (Lyne, 1990) with Tim Robbins and Elizabeth Peña"
+      },
+      {
+        "source": "2AiwCLI04PY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer"
+      },
+      {
+        "source": "aUHugu1Fhwc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer"
+      },
+      {
+        "source": "U6lHSvKD4uk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "JACOB'S LADDER - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YsSyRl_ea14",
+        "title": "Making Of — La escalera de Jacob (Serious Feather)",
+        "description": "Behind the Scenes: Jacob's Ladder (Lyne, 1990) with Tim Robbins and Elizabeth Peña"
+      },
+      {
+        "ytId": "2AiwCLI04PY",
+        "title": "4K Restoration Trailer"
+      },
+      {
+        "ytId": "aUHugu1Fhwc",
+        "title": "New Trailer"
+      },
+      {
+        "ytId": "U6lHSvKD4uk",
+        "title": "JACOB'S LADDER - Trailer"
+      }
+    ]
+  }
+}

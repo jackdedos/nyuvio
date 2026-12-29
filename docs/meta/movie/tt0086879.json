@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0086879",
+    "type": "movie",
+    "name": "Amadeus",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nI24KqCadkHbjF4LpVHmUhQRNDn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rnQyWw68dPHPRtvSWMtLSueXf05.jpg",
+    "releaseInfo": "1984",
+    "description": "Antonio Salieri es el músico más destacado de la corte del Emperador José II de Austria. Entregado completamente a la música, le promete a Dios humildad y castidad si, a cambio, conserva sus extraordinarias dotes musicales. Pero, después de la llegada a la corte de un joven llamado Wolfang Amadeus Mozart, Salieri queda relegado a un segundo plano. Irritado por la pérdida de protagonismo, hará todo lo posible para arruinar la carrera del joven músico. Mientras tanto, Mozart, ajeno a las maquinaciones de Salieri, sorprende a todos con su genialidad como músico, pero también con sus excentricidades.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Música"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0086879",
+    "trailers": [
+      {
+        "source": "KpqKGixntl4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Amadeus (Serious Feather)",
+        "description": "Behind the Scenes: Amadeus (Forman, 1984) with F. Murray Abraham and Tom Hulce"
+      },
+      {
+        "source": "yE9X2RC0Vj0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "AMADEUS MOZART (MI PARTE FAVORITA ).mpg"
+      },
+      {
+        "source": "pNnugovJdzM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK 4K Restoration Trailer"
+      },
+      {
+        "source": "ZQV9yySOmhs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Ultra HD Trailer"
+      },
+      {
+        "source": "_R4fbdzzXok",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KpqKGixntl4",
+        "title": "Making Of — Amadeus (Serious Feather)",
+        "description": "Behind the Scenes: Amadeus (Forman, 1984) with F. Murray Abraham and Tom Hulce"
+      },
+      {
+        "ytId": "yE9X2RC0Vj0",
+        "title": "AMADEUS MOZART (MI PARTE FAVORITA ).mpg"
+      },
+      {
+        "ytId": "pNnugovJdzM",
+        "title": "Official UK 4K Restoration Trailer"
+      },
+      {
+        "ytId": "ZQV9yySOmhs",
+        "title": "4K Ultra HD Trailer"
+      },
+      {
+        "ytId": "_R4fbdzzXok",
+        "title": "Original Theatrical Trailer"
+      }
+    ]
+  }
+}

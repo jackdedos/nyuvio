@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0066026",
+    "type": "movie",
+    "name": "M.A.S.H.",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xteeXKr4FpusQGzT9NUfhFqeEoI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3YWL6rZmvZxCQw2qEwxPGrqhYku.jpg",
+    "releaseInfo": "1970",
+    "description": "M.A.S.H. narra las aventuras de dos cirujanos del ejército destinados a una unidad móvil médica en Corea durante la guerra. Tanto ellos como su equipo de enfermeras se toman el trabajo muy en serio pero, en su tiempo libre, las bromas constantes y la ironía hacen más llevadera la situación.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0066026",
+    "trailers": [
+      {
+        "source": "r8-LXFurp_o",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — M.A.S.H. (Serious Feather)",
+        "description": "Behind the Scenes: M*A*S*H (Altman, 1970) with Donald Sutherland and Elliott Gould"
+      },
+      {
+        "source": "NJ6quIFtbXs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "MASH"
+      },
+      {
+        "source": "62R01V7tV-M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "M*A*S*H ≣ 1970 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "r8-LXFurp_o",
+        "title": "Making Of — M.A.S.H. (Serious Feather)",
+        "description": "Behind the Scenes: M*A*S*H (Altman, 1970) with Donald Sutherland and Elliott Gould"
+      },
+      {
+        "ytId": "NJ6quIFtbXs",
+        "title": "MASH"
+      },
+      {
+        "ytId": "62R01V7tV-M",
+        "title": "M*A*S*H ≣ 1970 ≣ Trailer"
+      }
+    ]
+  }
+}

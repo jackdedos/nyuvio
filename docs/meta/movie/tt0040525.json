@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0040525",
+    "type": "movie",
+    "name": "La dama de Shanghai",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uW5BCzJuYVgoSvQOC0bIYevUpXX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ehgX2eTBOgqB1Py3vSTKf3LXbEv.jpg",
+    "releaseInfo": "1947",
+    "description": "Michael O'Hara (Orson Welles), un marinero irlandés, entra a trabajar en un yate a las órdenes de un inválido casado con una mujer fatal (Rita Hayworth) y queda atrapado en una maraña de intrigas y asesinatos.",
+    "genres": [
+      "Misterio",
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0040525",
+    "trailers": [
+      {
+        "source": "HOvy7BnI624",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La dama de Shanghai (Serious Feather)",
+        "description": "Behind the Scenes: The Lady from Shanghai (Welles, 1947) with Rita Hayworth and Orson Welles"
+      },
+      {
+        "source": "il2aAU6LuXw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La dama de Shangai"
+      },
+      {
+        "source": "R3lW5UKsbP4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "THE LADY FROM SHANGHAI - Trailer"
+      },
+      {
+        "source": "C_FTmZ0Y_hw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Lady from Shanghai (1947) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HOvy7BnI624",
+        "title": "Making Of — La dama de Shanghai (Serious Feather)",
+        "description": "Behind the Scenes: The Lady from Shanghai (Welles, 1947) with Rita Hayworth and Orson Welles"
+      },
+      {
+        "ytId": "il2aAU6LuXw",
+        "title": "La dama de Shangai"
+      },
+      {
+        "ytId": "R3lW5UKsbP4",
+        "title": "THE LADY FROM SHANGHAI - Trailer"
+      },
+      {
+        "ytId": "C_FTmZ0Y_hw",
+        "title": "The Lady from Shanghai (1947) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

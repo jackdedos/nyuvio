@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0272207",
+    "type": "movie",
+    "name": "Narc",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/brUEvDF6P8B1ek4EhA72LQzNNfU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lu1eTRsyZztMmfR5Q30k2jFPMri.jpg",
+    "releaseInfo": "2002",
+    "description": "Un agente secreto se ve obligado a colaborar en el caso del asesinato de un policía, al desvanecerse el rastro que seguían en la investigación.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0272207",
+    "trailers": [
+      {
+        "source": "Iq5Y097EZr4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Narc (Serious Feather)",
+        "description": "Behind the Scenes: Narc (Carnahan, 2002) with Ray Liotta and Jason Patric"
+      },
+      {
+        "source": "f3sk4PIBfbk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "eHOp6K4HYGw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Iq5Y097EZr4",
+        "title": "Making Of — Narc (Serious Feather)",
+        "description": "Behind the Scenes: Narc (Carnahan, 2002) with Ray Liotta and Jason Patric"
+      },
+      {
+        "ytId": "f3sk4PIBfbk",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "eHOp6K4HYGw",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0058385",
+    "type": "movie",
+    "name": "My Fair Lady (Mi bella dama)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e9iY66L0QbSrfLtmFACvTrNVsZN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xMoQjqa3JUc2unO4nF9PmM1JTQu.jpg",
+    "releaseInfo": "1964",
+    "description": "En una lluviosa noche de 1912, el excéntrico y snob lingüista Henry Higgins conoce a Eliza Doolittle, una harapienta y ordinaria vendedora de violetas. El vulgar lenguaje de la florista despierta tanto su interés que hace una arriesgada apuesta con su amigo, el coronel Pickering: se compromete a enseñarle a hablar correctamente el inglés y a hacerla pasar por una dama de la alta sociedad en un plazo de seis meses.",
+    "genres": [
+      "Comedia",
+      "Música",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0058385",
+    "trailers": [
+      {
+        "source": "ullDXXi-G9o",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — My Fair Lady (Mi bella dama) (Serious Feather)",
+        "description": "Behind the Scenes: My Fair Lady (Cukor, 1964) with Audrey Hepburn and Rex Harrison"
+      },
+      {
+        "source": "ZJBM6qs22sE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "86JALxpEFEc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Restored Blu-ray Trailer"
+      },
+      {
+        "source": "m9UkrdWKkPo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "kO4hJ09UKGo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #4"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ullDXXi-G9o",
+        "title": "Making Of — My Fair Lady (Mi bella dama) (Serious Feather)",
+        "description": "Behind the Scenes: My Fair Lady (Cukor, 1964) with Audrey Hepburn and Rex Harrison"
+      },
+      {
+        "ytId": "ZJBM6qs22sE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "86JALxpEFEc",
+        "title": "Restored Blu-ray Trailer"
+      },
+      {
+        "ytId": "m9UkrdWKkPo",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "kO4hJ09UKGo",
+        "title": "Trailer #4"
+      }
+    ]
+  }
+}

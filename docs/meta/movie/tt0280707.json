@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0280707",
+    "type": "movie",
+    "name": "Gosford Park",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3Qvvdk1qtBzdpEWyg2JAFeUkaQR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/936dZMmlCejiIzDe5jWsxdTSoOf.jpg",
+    "releaseInfo": "2001",
+    "description": "Noviembre de 1932. Godsford Park es la magnífica mansión campestre a la que Sir William McCordle y su esposa Lady Sylvia invitan a familiares y amigos para una partida de caza. Los invitados son muy dispares: una condesa, un héroe de la Primera guerra mundial, el ídolo de masas Ivor Novello, y un productor de cine norteamericano. Mientras los invitados ocupan las lujosas habitaciones de arriba, sus criados conviven abajo con la servidumbre de los anfitriones. Sin embargo, no todo es lo que parece, ni entre los huéspedes ni entre los criados que se afanan por el bienestar de sus amos.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0280707",
+    "trailers": [
+      {
+        "source": "WXsbGF1XXMI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Gosford Park (Serious Feather)",
+        "description": "Behind the Scenes: Gosford Park (Altman, 2001) with Maggie Smith and Michael Gambon"
+      },
+      {
+        "source": "o0m00hg1PKY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "4snt-oRclDY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Party (Full Scene)"
+      },
+      {
+        "source": "vz6JBbqPB0I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Elsie Defends Sir William"
+      },
+      {
+        "source": "ykcaS7BDKkI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"The Land of Might-Have-Been\" Performed by Jeremy Northam"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WXsbGF1XXMI",
+        "title": "Making Of — Gosford Park (Serious Feather)",
+        "description": "Behind the Scenes: Gosford Park (Altman, 2001) with Maggie Smith and Michael Gambon"
+      },
+      {
+        "ytId": "o0m00hg1PKY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "4snt-oRclDY",
+        "title": "The Party (Full Scene)"
+      },
+      {
+        "ytId": "vz6JBbqPB0I",
+        "title": "Elsie Defends Sir William"
+      },
+      {
+        "ytId": "ykcaS7BDKkI",
+        "title": "\"The Land of Might-Have-Been\" Performed by Jeremy Northam"
+      }
+    ]
+  }
+}

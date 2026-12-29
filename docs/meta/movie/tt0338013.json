@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0338013",
+    "type": "movie",
+    "name": "¡Olvídate de mí!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2bHEXzzccUsBNOS6rn9uvi3vAGW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+    "releaseInfo": "2004",
+    "description": "Una mujer usa los servicios de una empresa para borrar de su memoria todo recuerdo de su ex pareja. Ofendido, el hombre intenta hacer lo mismo que ella, pero el proceso no sucede según lo esperado y el protagonista debe atravesar la gigantesca marea de recuerdos de su propio cerebro para recomponer las cosas.",
+    "genres": [
+      "Ciencia ficción",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0338013",
+    "trailers": [
+      {
+        "source": "3APoOs8GmRk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Olvídate de mí! (Serious Feather)",
+        "description": "Behind the Scenes: Eternal Sunshine of the Spotless Mind (Gondry, 2004) with Jim Carrey"
+      },
+      {
+        "source": "O6p-kwixXFg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Olvidate de mí [TRAILER ESPAÑOL]"
+      },
+      {
+        "source": "JrEj-tVUxu8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"This is the Day We Met\""
+      },
+      {
+        "source": "OeRV2pvx1UU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Joel Finds Out Clem Erased Him From Her Memory"
+      },
+      {
+        "source": "2CVQJNuFJO0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Moment Clementine Meets Joel on the Train"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3APoOs8GmRk",
+        "title": "Making Of — ¡Olvídate de mí! (Serious Feather)",
+        "description": "Behind the Scenes: Eternal Sunshine of the Spotless Mind (Gondry, 2004) with Jim Carrey"
+      },
+      {
+        "ytId": "O6p-kwixXFg",
+        "title": "Olvidate de mí [TRAILER ESPAÑOL]"
+      },
+      {
+        "ytId": "JrEj-tVUxu8",
+        "title": "\"This is the Day We Met\""
+      },
+      {
+        "ytId": "OeRV2pvx1UU",
+        "title": "Joel Finds Out Clem Erased Him From Her Memory"
+      },
+      {
+        "ytId": "2CVQJNuFJO0",
+        "title": "The Moment Clementine Meets Joel on the Train"
+      }
+    ]
+  }
+}

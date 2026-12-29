@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0292963",
+    "type": "movie",
+    "name": "Antes que el diablo sepa que has muerto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/JlwN2hZIdluVIVwWNrLjfeoJ7k.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gpRI6UjNMVd63QzGIERYuqFtMLC.jpg",
+    "releaseInfo": "2007",
+    "description": "Dos hermanos de clase burguesa se encuentran en una situación desesperada y necesitan conseguir dinero sea como sea: Andy (Philip Seymour Hoffman), un ambicioso ejecutivo adicto a la heroína le propone a su hermano Hank (Ethan Hawke), cuyo sueldo se va casi íntegramente en pagar la pensión de su ex mujer y su hija, dar un golpe perfecto: atracar la joyería que sus padres tienen en Wetchester (Nueva York). Nada de pistolas, nada de violencia, pero las circunstancias y el azar se conjugan para que nada salga según lo previsto.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0292963",
+    "trailers": [
+      {
+        "source": "UU4N_ft-Rs4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Antes que el diablo sepa que has muerto (Serious Feather)",
+        "description": "Behind the Scenes: Before the Devil Knows You're Dead (Lumet, 2007) with Philip Seymour Hoffman"
+      },
+      {
+        "source": "kiE8t8xbCog",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "4a55PnIKoz0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Before the Devil Knows You're Dead (7/11) Movie CLIP - Try to Look Normal (2007) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UU4N_ft-Rs4",
+        "title": "Making Of — Antes que el diablo sepa que has muerto (Serious Feather)",
+        "description": "Behind the Scenes: Before the Devil Knows You're Dead (Lumet, 2007) with Philip Seymour Hoffman"
+      },
+      {
+        "ytId": "kiE8t8xbCog",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "4a55PnIKoz0",
+        "title": "Before the Devil Knows You're Dead (7/11) Movie CLIP - Try to Look Normal (2007) HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0086969",
+    "type": "movie",
+    "name": "Birdy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r79GeBQjHfhhnPiUU5XlIBgqjT2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7dfXj49DeTmx3Nl5CffBfBQ5LmC.jpg",
+    "releaseInfo": "1984",
+    "description": "Un adolescente de Philadelphia siente una gran pasión por los pájaros. Esta afición desata en él un deseo irresistible de aprender a volar, un interés que lo lleva incluso a apartarse del mundo y a hacer diversos experimentos, algunos de los cuales ponen en peligro su vida. El mejor amigo de \"Birdy\" es Al, el prototipo de joven sano y normal. Los dos intervienen en la guerra del Vietnam, de la que \"Birdy\" vuelve convencido de que es un pájaro.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0086969",
+    "trailers": [
+      {
+        "source": "natt8JLTkfw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Birdy (Serious Feather)",
+        "description": "Behind the Scenes: Birdy (Parker, 1984) with Matthew Modine and Nicolas Cage"
+      },
+      {
+        "source": "IVEzG-u5x84",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "natt8JLTkfw",
+        "title": "Making Of — Birdy (Serious Feather)",
+        "description": "Behind the Scenes: Birdy (Parker, 1984) with Matthew Modine and Nicolas Cage"
+      },
+      {
+        "ytId": "IVEzG-u5x84",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

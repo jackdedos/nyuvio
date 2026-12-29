@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0091886",
+    "type": "movie",
+    "name": "Salvador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tfUPNBXTqp55y7e3eYyUwc6HFug.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6DSXD0cSOOQJd9YX7KUekv6bKLr.jpg",
+    "releaseInfo": "1986",
+    "description": "Tragedia sobre las guerras civiles de Centroamérica en los años ochenta. Richard Boyle fue un reportero norteamericano que trabajó en El Salvador en este periodo. La conmoción que experimentó al descubrir por sí mismo ciertos aspectos de la realidad que ignoraba lo impulsó a comprometerse y a tomar partido.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0091886",
+    "trailers": [
+      {
+        "source": "v93p-jUPw-A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Salvador (Serious Feather)",
+        "description": "Behind the Scenes: Salvador (Stone, 1986) with James Woods and Jim Belushi"
+      },
+      {
+        "source": "JyRHCEt4JHs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Salvador (1986) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "v93p-jUPw-A",
+        "title": "Making Of — Salvador (Serious Feather)",
+        "description": "Behind the Scenes: Salvador (Stone, 1986) with James Woods and Jim Belushi"
+      },
+      {
+        "ytId": "JyRHCEt4JHs",
+        "title": "Salvador (1986) Original Trailer [HD]"
+      }
+    ]
+  }
+}

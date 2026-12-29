@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0083111",
+    "type": "movie",
+    "name": "La presa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lNGMz8imt2suKcfDa8BAy06larm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1pXco8EiCGtYyBZuNSQIu6980lf.jpg",
+    "releaseInfo": "1981",
+    "description": "Estando de maniobras, un grupo de la Guardia Nacional provoca un sangriento incidente en los pantanos de Louisiana. A continuación los miembros del pelotón van siendo exterminados por los violentos cajuns de la región...",
+    "genres": [
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0083111",
+    "trailers": [
+      {
+        "source": "8PFek9RwXos",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La presa (Serious Feather)",
+        "description": "Behind the Scenes: Southern Comfort (Hill, 1981) with Keith Carradine and Powers Boothe"
+      },
+      {
+        "source": "SbjrFYzVnDw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Vinegar Syndrome Promo Trailer"
+      },
+      {
+        "source": "rhuheuyD9Zs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "eSe9i0R4ss8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hunting Dogs Attack"
+      },
+      {
+        "source": "xOnYk70oTlc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Welcome to Louisiana"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8PFek9RwXos",
+        "title": "Making Of — La presa (Serious Feather)",
+        "description": "Behind the Scenes: Southern Comfort (Hill, 1981) with Keith Carradine and Powers Boothe"
+      },
+      {
+        "ytId": "SbjrFYzVnDw",
+        "title": "Vinegar Syndrome Promo Trailer"
+      },
+      {
+        "ytId": "rhuheuyD9Zs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "eSe9i0R4ss8",
+        "title": "Hunting Dogs Attack"
+      },
+      {
+        "ytId": "xOnYk70oTlc",
+        "title": "Welcome to Louisiana"
+      }
+    ]
+  }
+}

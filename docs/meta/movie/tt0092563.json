@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0092563",
+    "type": "movie",
+    "name": "El corazón del ángel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/c46aCm8HWL87c3QUdZ4v5mxqvta.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/viDonz5uLmengw9RUAh3Rf65dQG.jpg",
+    "releaseInfo": "1987",
+    "description": "A Harry Angel, detective privado en horas bajas de la ciudad de Nueva Orleans, lo contrata en Nueva York un misterioso personaje llamado Louis Cyphre para que encuentre a un hombre desaparecido. Conforme avanza la investigación y conoce a Epiphany Proudfoot, hija de un sacerdote vudú, se suceden extrañas muertes, que parecen estar relacionadas con la magia negra y el vudú, y que implican a Harry de una manera cada vez más personal.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0092563",
+    "trailers": [
+      {
+        "source": "Zbfr56r2Zok",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El corazón del ángel (Serious Feather)",
+        "description": "Behind the Scenes: Angel Heart (Parker, 1987) with Mickey Rourke and Robert De Niro"
+      },
+      {
+        "source": "oLNHY7x055E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration | Official Trailer"
+      },
+      {
+        "source": "Y1Rp1JyYrpg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Angel Heart | Best Scenes | Starring Mickey Rourke & Robert De Niro"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Zbfr56r2Zok",
+        "title": "Making Of — El corazón del ángel (Serious Feather)",
+        "description": "Behind the Scenes: Angel Heart (Parker, 1987) with Mickey Rourke and Robert De Niro"
+      },
+      {
+        "ytId": "oLNHY7x055E",
+        "title": "4K Restoration | Official Trailer"
+      },
+      {
+        "ytId": "Y1Rp1JyYrpg",
+        "title": "Angel Heart | Best Scenes | Starring Mickey Rourke & Robert De Niro"
+      }
+    ]
+  }
+}

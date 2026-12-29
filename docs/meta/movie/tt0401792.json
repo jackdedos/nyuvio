@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0401792",
+    "type": "movie",
+    "name": "Sin City: Ciudad del pecado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u4MK2f3AgG6nlJdJPxtJKiCN3G6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t9kQnqiaxQ8TLB25rTzDKLd0fdM.jpg",
+    "releaseInfo": "2005",
+    "description": "Bienvenidos a Sin City, ciudad de policías corruptos, atractivas damas y vigilantes desesperados. Unos buscan venganza, otros redención, y algunos, buscan ambas cosas. Un universo de héroes inverosímiles que intentan hacer lo correcto. Sin City es una ciudad que vive entre la luz y la oscuridad, llena de personajes singulares.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0401792",
+    "trailers": [
+      {
+        "source": "9UJUK85zrLE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sin City: Ciudad del pecado (Serious Feather)",
+        "description": "Behind the Scenes: Sin City (Rodriguez/Miller/Tarantino, 2005) with Mickey Rourke and Bruce Willis"
+      },
+      {
+        "source": "-kN3rEbRvGw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Sin City"
+      },
+      {
+        "source": "0p0h_YCinMs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sin City (2005) Original Trailer [FHD]"
+      },
+      {
+        "source": "h2QJMfXJZaY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sin City (2005) Official Trailer [4k Remaster]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9UJUK85zrLE",
+        "title": "Making Of — Sin City: Ciudad del pecado (Serious Feather)",
+        "description": "Behind the Scenes: Sin City (Rodriguez/Miller/Tarantino, 2005) with Mickey Rourke and Bruce Willis"
+      },
+      {
+        "ytId": "-kN3rEbRvGw",
+        "title": "TRAILER Sin City"
+      },
+      {
+        "ytId": "0p0h_YCinMs",
+        "title": "Sin City (2005) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "h2QJMfXJZaY",
+        "title": "Sin City (2005) Official Trailer [4k Remaster]"
+      }
+    ]
+  }
+}

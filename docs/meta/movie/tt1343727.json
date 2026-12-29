@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1343727",
+    "type": "movie",
+    "name": "Dredd",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qXBx3n0e86mjBznuIRz6EmRv8Mv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jUqDBi02CDjqrroC3Zl8hroBbSr.jpg",
+    "releaseInfo": "2012",
+    "description": "En un futuro cercano, Norteamérica se ha convertido en un páramo asolado por la radiactividad. Una única y gran megalópolis se extiende a lo largo de la costa este: Mega City 1. Esta inmensa y violenta urbe cuenta con una población de más de 800 millones de personas, cada una de las cuales es un infractor en potencia. Los encargados de acabar con el caos e imponer el orden son unos individuos que actúan a la vez como agentes de la ley, jueces, jurados y verdugos. Al frente de ellos está Dredd (Karl Urban), una leyenda viva de la justicia que vive entregado por entero a hacer cumplir la ley. En una misión aparentemente rutinaria junto a Cassandra Anderson (Olivia Thrilby), una juez novata dotada de grandes habilidades psíquicas, se disponen a investigar un homicidio en un peligroso rascacielos de 200 pisos de altura, controlado por el clan de la despiadada Ma-Ma (Lena Headley).",
+    "genres": [
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1343727",
+    "trailers": [
+      {
+        "source": "oPbeK8ClcDs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dredd (Serious Feather)",
+        "description": "Behind the Scenes: Dredd (Travis, 2012) with Karl Urban and Olivia Thirlby"
+      },
+      {
+        "source": "EErKLJcnWPQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "DREDD Trailer HD. Estreno 7 de Septiembre."
+      },
+      {
+        "source": "3Sp-2FvUNv0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ViaVision 4K Trailer"
+      },
+      {
+        "source": "qv-6dNqqnMA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "JqqgrUna28w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oPbeK8ClcDs",
+        "title": "Making Of — Dredd (Serious Feather)",
+        "description": "Behind the Scenes: Dredd (Travis, 2012) with Karl Urban and Olivia Thirlby"
+      },
+      {
+        "ytId": "EErKLJcnWPQ",
+        "title": "DREDD Trailer HD. Estreno 7 de Septiembre."
+      },
+      {
+        "ytId": "3Sp-2FvUNv0",
+        "title": "ViaVision 4K Trailer"
+      },
+      {
+        "ytId": "qv-6dNqqnMA",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "JqqgrUna28w",
+        "title": "Official Trailer #1"
+      }
+    ]
+  }
+}

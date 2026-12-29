@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0094964",
+    "type": "movie",
+    "name": "Inseparables",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1D0YPN2hgbATowuNIYGdKSZtHVq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/n3QtJ6tqE0fnf4Qaxb0iujBk0lH.jpg",
+    "releaseInfo": "1988",
+    "description": "Historia de dos gemelos idénticos, el encantador Elliot y el introvertido Beverly. Son las caras opuestas de una misma personalidad: comparten las mismas costumbres, el mismo apartamento y la misma mujer. Pero, cuando entra en sus vidas una mujer especial, el vínculo que une a los gemelos, se ve, por primera vez, amenazado. Y esta amenaza se traduce en el descenso a un abismo de perversión, drogas y locura.",
+    "genres": [
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0094964",
+    "trailers": [
+      {
+        "source": "FOEqcvRJCVQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Inseparables (Serious Feather)",
+        "description": "Behind the Scenes: Dead Ringers (Cronenberg, 1988) with Jeremy Irons and Geneviève Bujold"
+      },
+      {
+        "source": "-ZHbu3msmes",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "7iFUnw9ewhk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Inseparabili - Trailer originale"
+      },
+      {
+        "source": "FGR7vn-9GOE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Stay With Me"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FOEqcvRJCVQ",
+        "title": "Making Of — Inseparables (Serious Feather)",
+        "description": "Behind the Scenes: Dead Ringers (Cronenberg, 1988) with Jeremy Irons and Geneviève Bujold"
+      },
+      {
+        "ytId": "-ZHbu3msmes",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "7iFUnw9ewhk",
+        "title": "Inseparabili - Trailer originale"
+      },
+      {
+        "ytId": "FGR7vn-9GOE",
+        "title": "Stay With Me"
+      }
+    ]
+  }
+}

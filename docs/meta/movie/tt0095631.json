@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0095631",
+    "type": "movie",
+    "name": "Huida a medianoche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fEA1MuEdubDun5OzKPJvCT2INYZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5bJuEI1jHkZIktD3vnshdWkJSH8.jpg",
+    "releaseInfo": "1988",
+    "description": "Un ex-policía de Chicago, que se dedica a capturar forajidos, recibe una oferta de cien mil dólares a cambio de encontrar a un contable que se ha fugado con dinero de la mafia. A primera vista, parece un trabajo sencillo, pero resulta que hay otro cazador de recompensas que busca al mismo individuo.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0095631",
+    "trailers": [
+      {
+        "source": "u-gudeMIzyM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Huida a medianoche (Serious Feather)",
+        "description": "Behind the Scenes: Midnight Run (Brest, 1988) with Robert De Niro and Charles Grodin"
+      },
+      {
+        "source": "DzFR27Oj5Fs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Midnight Run | Jack Walsh and The Duke Escape the Mob"
+      },
+      {
+        "source": "Geo_tNuNgD8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Midnight Run (1988) Theatrical Trailer #2 [4K] [FTD-1032]"
+      },
+      {
+        "source": "IlTrGwowJdc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Midnight Run 1988 TV  trailer"
+      },
+      {
+        "source": "r9nG9RByMRI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Midnight Run (2/9) Movie CLIP - Come Fly With Me (1988) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u-gudeMIzyM",
+        "title": "Making Of — Huida a medianoche (Serious Feather)",
+        "description": "Behind the Scenes: Midnight Run (Brest, 1988) with Robert De Niro and Charles Grodin"
+      },
+      {
+        "ytId": "DzFR27Oj5Fs",
+        "title": "Midnight Run | Jack Walsh and The Duke Escape the Mob"
+      },
+      {
+        "ytId": "Geo_tNuNgD8",
+        "title": "Midnight Run (1988) Theatrical Trailer #2 [4K] [FTD-1032]"
+      },
+      {
+        "ytId": "IlTrGwowJdc",
+        "title": "Midnight Run 1988 TV  trailer"
+      },
+      {
+        "ytId": "r9nG9RByMRI",
+        "title": "Midnight Run (2/9) Movie CLIP - Come Fly With Me (1988) HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0043338",
+    "type": "movie",
+    "name": "El gran carnaval",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tJNUItBnWB003o14WgBMHYxPfaZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bG8EGUNGvZ6vNcBKlXa8Xkoe3kS.jpg",
+    "releaseInfo": "1951",
+    "description": "Charles Tatum es un periodista sin escrúpulos que atraviesa una mala racha a causa de su adicción al alcohol, razón por la que se ha visto obligado a trabajar en un pequeño diario de Nuevo México. Cuando un minero indio se queda atrapado en un túnel, Tatum ve la oportunidad de volver a triunfar en el mundo del periodismo. Entonces, en connivencia con el sheriff del pueblo, no sólo convierte el caso en un espectáculo, sino que, además, retrasa cuanto puede el rescate.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0043338",
+    "trailers": [
+      {
+        "source": "evnM2ZJODB0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El gran carnaval (Serious Feather)",
+        "description": "Behind the Scenes: Ace in the Hole (Wilder, 1951) with Kirk Douglas and Jan Sterling"
+      },
+      {
+        "source": "AX8GLtyWpOY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ace in the Hole | Original Trailer [HD] | Coolidge Corner Theatre"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "evnM2ZJODB0",
+        "title": "Making Of — El gran carnaval (Serious Feather)",
+        "description": "Behind the Scenes: Ace in the Hole (Wilder, 1951) with Kirk Douglas and Jan Sterling"
+      },
+      {
+        "ytId": "AX8GLtyWpOY",
+        "title": "Ace in the Hole | Original Trailer [HD] | Coolidge Corner Theatre"
+      }
+    ]
+  }
+}

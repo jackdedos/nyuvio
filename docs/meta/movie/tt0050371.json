@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0050371",
+    "type": "movie",
+    "name": "Un rostro en la multitud",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bjPvs6MY6Rv0DIiJ9rgx2TMEkAk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kTFXaktj0cRqshYzWvlhCQ1yAGy.jpg",
+    "releaseInfo": "1957",
+    "description": "Una cadena de televisión convierte en estrella televisiva a un vagabundo. La sorprendente reacción del público hacia el personaje cambiará su vida por completo, convirtiéndolo en una víctima de los medios de comunicación.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0050371",
+    "trailers": [
+      {
+        "source": "K0SQU238z8Y",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un rostro en la multitud (Serious Feather)",
+        "description": "Behind the Scenes: A Face in the Crowd (Kazan, 1957) with Andy Griffith and Patricia Neal"
+      },
+      {
+        "source": "wKqOfUt_bKs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Face in the Crowd (1957) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "K0SQU238z8Y",
+        "title": "Making Of — Un rostro en la multitud (Serious Feather)",
+        "description": "Behind the Scenes: A Face in the Crowd (Kazan, 1957) with Andy Griffith and Patricia Neal"
+      },
+      {
+        "ytId": "wKqOfUt_bKs",
+        "title": "A Face in the Crowd (1957) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

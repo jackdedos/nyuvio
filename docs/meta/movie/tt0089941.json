@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0089941",
+    "type": "movie",
+    "name": "El tren del infierno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5PFHKPqFmQP7WOcj0aoGYlu7WuB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9GHsA3bt6MYW7Cpur91GeVBQKIC.jpg",
+    "releaseInfo": "1985",
+    "description": "Manny, el recluso más duro de una remota cárcel de Alaska, elabora un audaz plan y consigue evadirse con su compañero Buck. En un tren de mercancías, Manny y Buck van camino de la libertad; pero, de repente, el maquinista sufre un infarto y muere. Entonces los dos fugitivos se sienten atrapados, solos y lanzados a toda velocidad hacia una muerte segura. Hasta que descubren a un tercer pasajero: una hermosa ferroviaria que está tan desesperada y decidida a salvarse como ellos.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0089941",
+    "trailers": [
+      {
+        "source": "yMXsEnh6kj0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El tren del infierno (Serious Feather)",
+        "description": "Behind the Scenes: Runaway Train (Konchalovsky, 1985) with Jon Voight and Eric Roberts"
+      },
+      {
+        "source": "lj8EMv98tzw",
+        "type": "Clip",
+        "lang": "es",
+        "name": "El Tren Del Infierno 1985-Leccion de Vida.flv"
+      },
+      {
+        "source": "nOgYzEV-XFQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Runaway Train (1985) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yMXsEnh6kj0",
+        "title": "Making Of — El tren del infierno (Serious Feather)",
+        "description": "Behind the Scenes: Runaway Train (Konchalovsky, 1985) with Jon Voight and Eric Roberts"
+      },
+      {
+        "ytId": "lj8EMv98tzw",
+        "title": "El Tren Del Infierno 1985-Leccion de Vida.flv"
+      },
+      {
+        "ytId": "nOgYzEV-XFQ",
+        "title": "Runaway Train (1985) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

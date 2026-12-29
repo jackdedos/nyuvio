@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0097714",
+    "type": "movie",
+    "name": "Última salida, Brooklyn",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/89Lg30XE7gwVZpJUk0RKqV8CtND.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8sCgnu9ijQdfo6CVLFjseBHrZ9E.jpg",
+    "releaseInfo": "1989",
+    "description": "Oscuro y violento drama, con escenas realmente duras, que retrata los ambientes de marginación y violencia que sufre el barrio de Brooklyn durante los años cincuenta. El realizador, que ya había mostrado el mundo de las drogas en la descorazonadora \"Christianne F.\", se rodeó de un reparto americano que ayudó a distribuir internacionalmente su film. (FILMAFFINITY)",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0097714",
+    "trailers": [
+      {
+        "source": "LgmtOwB7Yg4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Última salida, Brooklyn (Serious Feather)",
+        "description": "Behind the Scenes: Last Exit to Brooklyn (Edel, 1989) with Jennifer Jason Leigh and Stephen Lang"
+      },
+      {
+        "source": "tYZxzZ-25wo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Last Exit to Brooklyn\" (1990) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LgmtOwB7Yg4",
+        "title": "Making Of — Última salida, Brooklyn (Serious Feather)",
+        "description": "Behind the Scenes: Last Exit to Brooklyn (Edel, 1989) with Jennifer Jason Leigh and Stephen Lang"
+      },
+      {
+        "ytId": "tYZxzZ-25wo",
+        "title": "\"Last Exit to Brooklyn\" (1990) Trailer"
+      }
+    ]
+  }
+}

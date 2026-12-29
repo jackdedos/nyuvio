@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0101587",
+    "type": "movie",
+    "name": "Cowboys de ciudad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tRNBZCO752GH1xdO4apxvcuFK8l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6aavXoygR0nZP4kIKQLdaXLO3z0.jpg",
+    "releaseInfo": "1991",
+    "description": "El paso de los años hace que Mitch se sienta cada vez más deprimido. Sus dos mejores amigos también tienen problemas: Phil vive atormentado por su dominante mujer, y Ed, recién casado con una bella modelo, duda de que su mujer pueda serle fiel. Dada la situación, los tres amigos deciden dejarlo todo y empezar una nueva vida en Nuevo México.",
+    "genres": [
+      "Comedia",
+      "Western"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0101587",
+    "trailers": [
+      {
+        "source": "ndKkkEd7xBI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cowboys de ciudad (Serious Feather)",
+        "description": "Behind the Scenes: City Slickers (Underwood, 1991) with Billy Crystal and Jack Palance"
+      },
+      {
+        "source": "o4k7AK6oK9U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "LHxVJSKTe74",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cowboy 101"
+      },
+      {
+        "source": "4NHKIYMjUXM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sheriff Curly"
+      },
+      {
+        "source": "MlhYPlXtrNY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cow Coffee"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ndKkkEd7xBI",
+        "title": "Making Of — Cowboys de ciudad (Serious Feather)",
+        "description": "Behind the Scenes: City Slickers (Underwood, 1991) with Billy Crystal and Jack Palance"
+      },
+      {
+        "ytId": "o4k7AK6oK9U",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "LHxVJSKTe74",
+        "title": "Cowboy 101"
+      },
+      {
+        "ytId": "4NHKIYMjUXM",
+        "title": "Sheriff Curly"
+      },
+      {
+        "ytId": "MlhYPlXtrNY",
+        "title": "Cow Coffee"
+      }
+    ]
+  }
+}

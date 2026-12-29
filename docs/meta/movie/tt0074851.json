@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0074851",
+    "type": "movie",
+    "name": "El hombre que cayó a la Tierra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3BESsAVymU5q2emICGNnLWuN2k0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ew3x9p8A28p3sLE8OaHwUsb1mSQ.jpg",
+    "releaseInfo": "1976",
+    "description": "Un extraterrestre viene a la Tierra con forma humana con la intención de conseguir agua para su propio planeta, que está moribundo. Una vez aquí, y dada su inteligencia superior, el alienígena comienza a escalar social y financieramente para conseguir su propósito.",
+    "genres": [
+      "Ciencia ficción",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0074851",
+    "trailers": [
+      {
+        "source": "eUvsr2QEt0Q",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El hombre que cayó a la Tierra (Serious Feather)",
+        "description": "Behind the Scenes: The Man Who Fell to Earth (Roeg, 1976) with David Bowie and Candy Clark"
+      },
+      {
+        "source": "y72dBnyXUho",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Re-Release Trailer"
+      },
+      {
+        "source": "jyEV4Y2NnxM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "35th Anniversary Trailer"
+      },
+      {
+        "source": "KUtJ5FnwfCk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE MAN WHO FELL TO EARTH - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eUvsr2QEt0Q",
+        "title": "Making Of — El hombre que cayó a la Tierra (Serious Feather)",
+        "description": "Behind the Scenes: The Man Who Fell to Earth (Roeg, 1976) with David Bowie and Candy Clark"
+      },
+      {
+        "ytId": "y72dBnyXUho",
+        "title": "Theatrical Re-Release Trailer"
+      },
+      {
+        "ytId": "jyEV4Y2NnxM",
+        "title": "35th Anniversary Trailer"
+      },
+      {
+        "ytId": "KUtJ5FnwfCk",
+        "title": "THE MAN WHO FELL TO EARTH - Trailer"
+      }
+    ]
+  }
+}

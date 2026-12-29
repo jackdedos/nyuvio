@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0032551",
+    "type": "movie",
+    "name": "Las uvas de la ira",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xwWtL3H1dOiDxToKTOIYHK3QUgu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r7AcmVk6kGhdFdesViGaI3dEHWd.jpg",
+    "releaseInfo": "1940",
+    "description": "Tom Joad regresa a su hogar tras cumplir condena en prisión, pero la ilusión de volver a ver a los suyos se transforma en frustración al ver cómo los expulsan de sus tierras. Para escapar al hambre y a la pobreza, la familia no tiene más remedio que emprender un larguísimo viaje lleno de penalidades con la esperanza de encontrar una oportunidad en California, la tierra prometida.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0032551",
+    "trailers": [
+      {
+        "source": "kM7lzX43IhA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Las uvas de la ira (Serious Feather)",
+        "description": "Behind the Scenes: The Grapes of Wrath (Ford, 1940) with Henry Fonda and Jane Darwell"
+      },
+      {
+        "source": "e8C_eK2ra3s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE GRAPES OF WRATH ('40) - Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kM7lzX43IhA",
+        "title": "Making Of — Las uvas de la ira (Serious Feather)",
+        "description": "Behind the Scenes: The Grapes of Wrath (Ford, 1940) with Henry Fonda and Jane Darwell"
+      },
+      {
+        "ytId": "e8C_eK2ra3s",
+        "title": "THE GRAPES OF WRATH ('40) - Original Trailer"
+      }
+    ]
+  }
+}

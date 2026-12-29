@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0074593",
+    "type": "movie",
+    "name": "Grizzly",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3LMJ0l4ckAf0e7zzK0l8ptsrhGJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jGIYenhvcaxSbpErtYh0SicFunF.jpg",
+    "releaseInfo": "1976",
+    "description": "El terror hace su entrada en el Parque Nacional en forma de oso gris gigante, único en superviviente de una subespecie prehístorica. Para satisfacer su hambre asalta a un grupo desprevenido de excursionistas. Mientras el número de muertes aumenta, se intenta acabar por todos los medios con la carncería y los continuos ataques del animal.",
+    "genres": [
+      "Terror",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0074593",
+    "trailers": [
+      {
+        "source": "hsaX5mivzac",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Grizzly (Serious Feather)",
+        "description": "Behind the Scenes: Grizzly (Girdler, 1976) with Christopher George and Andrew Prine"
+      },
+      {
+        "source": "CExyNKuEjXo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Grizzly (1976) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hsaX5mivzac",
+        "title": "Making Of — Grizzly (Serious Feather)",
+        "description": "Behind the Scenes: Grizzly (Girdler, 1976) with Christopher George and Andrew Prine"
+      },
+      {
+        "ytId": "CExyNKuEjXo",
+        "title": "Grizzly (1976) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

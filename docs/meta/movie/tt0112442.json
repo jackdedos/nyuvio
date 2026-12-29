@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0112442",
+    "type": "movie",
+    "name": "Dos policías rebeldes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nHalcWY9Ed5KSl35r9ddU2dnyJA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wOLTJxfv98miIQcn0oNXq9fIgXM.jpg",
+    "releaseInfo": "1995",
+    "description": "Mike Lowrey y Marcus Burnett son dos policías de Miami con personalidades y estilos de vida completamente opuestos, pero unidos por una gran amistad. Mientras Mike es un seductor despreocupado y amante del lujo, Marcus es un hombre tranquilo, casado y dedicado a su familia. Sus diferencias pondrán a prueba su compañerismo cuando desaparezcan cien kilos de heroína de las propias dependencias policiales. Obligados a trabajar juntos, ambos se embarcarán en una peligrosa investigación para recuperar la droga y descubrir a los responsables, enfrentándose a situaciones inesperadas en una misión llena de acción, humor y persecuciones.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0112442",
+    "trailers": [
+      {
+        "source": "gf_DA-0pN8s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dos policías rebeldes (Serious Feather)",
+        "description": "Behind the Scenes: Bad Boys (Bay, 1995) with Will Smith and Martin Lawrence"
+      },
+      {
+        "source": "OLYENHi4IIc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bad Boys (1995) | Official Trailer"
+      },
+      {
+        "source": "jqBLf1EjAPE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "6T6p56VVRY0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "BAD BOYS (1995) – Official Extended Preview (HD)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gf_DA-0pN8s",
+        "title": "Making Of — Dos policías rebeldes (Serious Feather)",
+        "description": "Behind the Scenes: Bad Boys (Bay, 1995) with Will Smith and Martin Lawrence"
+      },
+      {
+        "ytId": "OLYENHi4IIc",
+        "title": "Bad Boys (1995) | Official Trailer"
+      },
+      {
+        "ytId": "jqBLf1EjAPE",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "6T6p56VVRY0",
+        "title": "BAD BOYS (1995) – Official Extended Preview (HD)"
+      }
+    ]
+  }
+}

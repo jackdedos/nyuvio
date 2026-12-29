@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0051201",
+    "type": "movie",
+    "name": "Testigo de cargo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zvhSdC8NmanfKdmE2em57Eei5TG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/evUB9YKE5IPPtQOchcEF6hS90BO.jpg",
+    "releaseInfo": "1957",
+    "description": "Leonard Vole, un hombre joven y atractivo, es acusado del asesinato de la señora French, una rica anciana con quien mantenía una relacion de carácter amistoso. El presunto móvil del crimen era la posibilidad de heredar los bienes de la difunta. A pesar de que las pruebas en su contra son demoledoras, Sir Wilfrid Roberts, un prestigioso abogado criminalista londinense, se hace cargo de su defensa.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0051201",
+    "trailers": [
+      {
+        "source": "4LjToAFYkCM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Testigo de cargo (Serious Feather)",
+        "description": "Behind the Scenes: Witness for the Prosecution (Wilder, 1957) with Charles Laughton/Marlene Dietrich"
+      },
+      {
+        "source": "CgjVcXRDU0I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "WITNESS FOR THE PROSECUTION (Masters of Cinema) New & Exclusive Trailer"
+      },
+      {
+        "source": "GMlJfiA2u7Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Witness for the Prosecution (1957) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4LjToAFYkCM",
+        "title": "Making Of — Testigo de cargo (Serious Feather)",
+        "description": "Behind the Scenes: Witness for the Prosecution (Wilder, 1957) with Charles Laughton/Marlene Dietrich"
+      },
+      {
+        "ytId": "CgjVcXRDU0I",
+        "title": "WITNESS FOR THE PROSECUTION (Masters of Cinema) New & Exclusive Trailer"
+      },
+      {
+        "ytId": "GMlJfiA2u7Y",
+        "title": "Witness for the Prosecution (1957) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

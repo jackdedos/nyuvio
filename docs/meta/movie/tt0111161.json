@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0111161",
+    "type": "movie",
+    "name": "Cadena perpetua",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+    "releaseInfo": "1994",
+    "description": "Acusado del asesinato de su mujer, Andrew Dufresne, tras ser condenado a cadena perpetua, es enviado a la prisión de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros presidiarios, especialmente de Red, el jefe de la mafia de los sobornos.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "8.7",
+    "imdb_id": "tt0111161",
+    "trailers": [
+      {
+        "source": "k4PYoamgJ3E",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cadena perpetua (Serious Feather)",
+        "description": "Behind the Scenes: The Shawshank Redemption (Darabont, 1994) with Tim Robbins and Morgan Freeman"
+      },
+      {
+        "source": "4u87tmlj4oE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Cadena Perpetua Trailer"
+      },
+      {
+        "source": "PLl99DlL6b4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "xyXX8LXiNJ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "3tCXwPWajQM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Get Busy Living or Get Busy Dying"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "k4PYoamgJ3E",
+        "title": "Making Of — Cadena perpetua (Serious Feather)",
+        "description": "Behind the Scenes: The Shawshank Redemption (Darabont, 1994) with Tim Robbins and Morgan Freeman"
+      },
+      {
+        "ytId": "4u87tmlj4oE",
+        "title": "Cadena Perpetua Trailer"
+      },
+      {
+        "ytId": "PLl99DlL6b4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "xyXX8LXiNJ4",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "3tCXwPWajQM",
+        "title": "Get Busy Living or Get Busy Dying"
+      }
+    ]
+  }
+}

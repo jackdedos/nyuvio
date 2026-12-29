@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0078492",
+    "type": "movie",
+    "name": "Patos salvajes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3XOmGLPIUwTzN1YlgMr8WLmDzrL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/egamWHfqdyHwHHHTFp6hyjG0hT9.jpg",
+    "releaseInfo": "1978",
+    "description": "Película de acción con un argumento muy similar al de \"Los profesionales\", pero ambientada en África. Granger es un hombre de negocios británico que contrata a Burton y sus mercenarios para realizar una peligrosa misión en Rhodesia: liberar a un líder del movimiento liberal negro liberal que está en poder de un dictador.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0078492",
+    "trailers": [
+      {
+        "source": "IeOPDRNjPBQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Patos salvajes (Serious Feather)",
+        "description": "Behind the Scenes: The Wild Geese (McLaglen, 1978) with Richard Burton and Roger Moore"
+      },
+      {
+        "source": "qFzd_fJx36I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Re-Release Trailer"
+      },
+      {
+        "source": "Tg_kgX2CEOU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Vintage UHD Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IeOPDRNjPBQ",
+        "title": "Making Of — Patos salvajes (Serious Feather)",
+        "description": "Behind the Scenes: The Wild Geese (McLaglen, 1978) with Richard Burton and Roger Moore"
+      },
+      {
+        "ytId": "qFzd_fJx36I",
+        "title": "UK Re-Release Trailer"
+      },
+      {
+        "ytId": "Tg_kgX2CEOU",
+        "title": "Vintage UHD Trailer"
+      }
+    ]
+  }
+}

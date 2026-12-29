@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0102307",
+    "type": "movie",
+    "name": "Posibilidad de escape",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/w3JpJkg91Olqsct2wejrXXhu8YK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kTu8o04UGSB1n0OV8cXwenHzg2k.jpg",
+    "releaseInfo": "1992",
+    "description": "Tiempos de cambio se avecinan para John Le Tour, camello de lujo. Lleva muchos años trabajando para Ann, su jefa. Ya no es joven y debe pensar en el futuro, pues la empresa va a cerrar. Un día de lluvia encuentra a Marianne, la ex esposa junto a la que vivió diez tumultuosos años de drogadicción. Él se desenganchó tiempo atrás. Ella asegura que también.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0102307",
+    "trailers": [
+      {
+        "source": "u97j7Vc992g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Posibilidad de escape (Serious Feather)",
+        "description": "Behind the Scenes: Light Sleeper (Schrader, 1992) with Willem Dafoe and Susan Sarandon"
+      },
+      {
+        "source": "1-p6vuNObhg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Excerpt"
+      },
+      {
+        "source": "s8g8-5qSmFk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Light Sleeper (1992) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u97j7Vc992g",
+        "title": "Making Of — Posibilidad de escape (Serious Feather)",
+        "description": "Behind the Scenes: Light Sleeper (Schrader, 1992) with Willem Dafoe and Susan Sarandon"
+      },
+      {
+        "ytId": "1-p6vuNObhg",
+        "title": "Excerpt"
+      },
+      {
+        "ytId": "s8g8-5qSmFk",
+        "title": "Light Sleeper (1992) Original Trailer [HD]"
+      }
+    ]
+  }
+}

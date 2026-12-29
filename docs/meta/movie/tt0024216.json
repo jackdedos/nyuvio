@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0024216",
+    "type": "movie",
+    "name": "King Kong",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wlRhyQOC67Q9dxqd2Fpsh64kFHh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lYfHa1AtkUMtplrKx7SRLHpwonW.jpg",
+    "releaseInfo": "1933",
+    "description": "Un equipo de cine va a rodar una película a la misteriosa isla de Teschio, al este de Sumatra. Allí descubren la existencia de una civilización prehistórica y de una tribu ancestral que secuestra a la atractiva Ann, la actriz protagonista, para ofrecerla en sacrificio ritual a King, un gigantesco gorila.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Terror"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0024216",
+    "trailers": [
+      {
+        "source": "2WfHWBcEUis",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — King Kong (Serious Feather)",
+        "description": "Behind the Scenes: King Kong (Cooper/Schoedsack, 1933) with Fay Wray and Robert Armstrong"
+      },
+      {
+        "source": "I8P7RzqOU_M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "_BTWv7vFvxI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Kong Breaks Loose | Empire State Building FULL SCENE"
+      },
+      {
+        "source": "H0WpKl2A_2k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "King Kong Trailer (1933)"
+      },
+      {
+        "source": "rnaCi4rBfqw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "King Kong (1933) - The Bride of Kong Scene (1/10) | Movieclips"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2WfHWBcEUis",
+        "title": "Making Of — King Kong (Serious Feather)",
+        "description": "Behind the Scenes: King Kong (Cooper/Schoedsack, 1933) with Fay Wray and Robert Armstrong"
+      },
+      {
+        "ytId": "I8P7RzqOU_M",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "_BTWv7vFvxI",
+        "title": "Kong Breaks Loose | Empire State Building FULL SCENE"
+      },
+      {
+        "ytId": "H0WpKl2A_2k",
+        "title": "King Kong Trailer (1933)"
+      },
+      {
+        "ytId": "rnaCi4rBfqw",
+        "title": "King Kong (1933) - The Bride of Kong Scene (1/10) | Movieclips"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0093177",
+    "type": "movie",
+    "name": "Hellraiser",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lfE0u0Th1thZ4slkEtIgvreauh4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j4irvwRLITgGr6vcP8NIKCUA67y.jpg",
+    "releaseInfo": "1987",
+    "description": "Frank Cotton tiene en su poder un enigmático cubo dotado de poderes extraordinarios. Según antiguas leyendas, es una especie de puerta a seres de otra dimensión que pueden proporcionar placeres sensuales inimaginables. Cotton convoca a estas criaturas, pero sólo le inflingirán tormentos y dolor hasta acabar con él. 20 años después, dos nuevos inquilinos se instalan en la antigua casa de Frank: su hermano y su esposa. La aparición del espíritu de Frank es el principio de una vorágine de horror en estado puro.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0093177",
+    "trailers": [
+      {
+        "source": "Il_lH1sxVLs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Hellraiser (Serious Feather)",
+        "description": "Behind the Scenes: Hellraiser (Barker, 1987) with Andrew Robinson and Clare Higgins"
+      },
+      {
+        "source": "tOcth6-HjPg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "vKXGMaD71Ck",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "mtJDaFk_va4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "ve9jO5l2mUA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Il_lH1sxVLs",
+        "title": "Making Of — Hellraiser (Serious Feather)",
+        "description": "Behind the Scenes: Hellraiser (Barker, 1987) with Andrew Robinson and Clare Higgins"
+      },
+      {
+        "ytId": "tOcth6-HjPg",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "vKXGMaD71Ck",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "mtJDaFk_va4",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "ve9jO5l2mUA",
+        "title": "Fathom Events Spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0057115",
+    "type": "movie",
+    "name": "La gran evasión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zyXTt4nDNBbS0oULtDuiFpzhA4x.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zlg0d4pnq1xDOU4cQxqGG8bX5l0.jpg",
+    "releaseInfo": "1963",
+    "description": "En 1943 los nazis, exasperados por el número de fugas de sus prisiones por un número relativamente pequeño de prisioneros aliados, deciden trasladarlos a todos a una prisión de alta seguridad \"a prueba de fugas\" durante el resto de la guerra. Los presos no tardan en trazar el plan de uno de los intentos de fuga más ambiciosos de la Segunda Guerra Mundial. Basado en una historia real.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0057115",
+    "trailers": [
+      {
+        "source": "zhjPdP89JIk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La gran evasión (Serious Feather)",
+        "description": "Behind the Scenes: The Great Escape (Sturges, 1963) with Steve McQueen and James Garner"
+      },
+      {
+        "source": "8No6XGbvr0w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "nzHYjrKwZgo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "M2bEzJFVdQ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ZWiy2qEGXbk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Steve McQueen Tries To Find a Way out of a POW Camp | The Great Escape | TCM"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zhjPdP89JIk",
+        "title": "Making Of — La gran evasión (Serious Feather)",
+        "description": "Behind the Scenes: The Great Escape (Sturges, 1963) with Steve McQueen and James Garner"
+      },
+      {
+        "ytId": "8No6XGbvr0w",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "nzHYjrKwZgo",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "M2bEzJFVdQ4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ZWiy2qEGXbk",
+        "title": "Steve McQueen Tries To Find a Way out of a POW Camp | The Great Escape | TCM"
+      }
+    ]
+  }
+}

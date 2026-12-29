@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0106977",
+    "type": "movie",
+    "name": "El fugitivo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aLcB1uBxkNghyiD797ZRBBRz5lj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tN7ZVNWLgh57iZzMyvuhunIuUVd.jpg",
+    "releaseInfo": "1993",
+    "description": "El doctor Richard Kimble es un prestigioso cirujano de Chicago con una vida prácticamente perfecta: una bella esposa, una casa de lujo en un elegante barrio de Chicago... Su vida se desmorona el día que su mujer es brutalmente asesinada en manos de un misterioso hombre manco. Kimble es acusado del crimen y, aunque él es inocente, es sentenciado con la pena de muerte. Camino de la cárcel, el autobús donde es transportado Kimble sufre un accidente de tráfico. Varios prisioneros consiguen escapar, entre ellos el propio Kimble. El detective Samuel Gerard es el encargado de realizar la investigación. Todos los fugados son atrapados, excepto el esquivo Kimble, que se le escapa de las manos por unos segundos. Ahora que está en libertad, Kimble sabe que solamente tiene una manera de probar su inocencia: encontrar al verdadero asesino. Perseguido por Gerard, inicia la búsqueda del manco.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0106977",
+    "trailers": [
+      {
+        "source": "z8oCbLtqaN8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El fugitivo (Serious Feather)",
+        "description": "Behind the Scenes: The Fugitive (Davis, 1993) with Harrison Ford and Tommy Lee Jones"
+      },
+      {
+        "source": "e6rHvHfrGDw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL FUGITIVO Trailer (Subtitulos Argentinos)"
+      },
+      {
+        "source": "OlYsVq6FpuU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Ultra HD Official Trailer"
+      },
+      {
+        "source": "lSu5iYQsvs4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "lnbtFY1SvUc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Available for the First Time on 4K Ultra HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "z8oCbLtqaN8",
+        "title": "Making Of — El fugitivo (Serious Feather)",
+        "description": "Behind the Scenes: The Fugitive (Davis, 1993) with Harrison Ford and Tommy Lee Jones"
+      },
+      {
+        "ytId": "e6rHvHfrGDw",
+        "title": "EL FUGITIVO Trailer (Subtitulos Argentinos)"
+      },
+      {
+        "ytId": "OlYsVq6FpuU",
+        "title": "4K Ultra HD Official Trailer"
+      },
+      {
+        "ytId": "lSu5iYQsvs4",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "lnbtFY1SvUc",
+        "title": "Available for the First Time on 4K Ultra HD"
+      }
+    ]
+  }
+}

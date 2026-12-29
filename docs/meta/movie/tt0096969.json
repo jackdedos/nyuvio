@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0096969",
+    "type": "movie",
+    "name": "Nacido el cuatro de julio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wube6W2ntQeuIO42ND76oUP25Y1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y9QjSsIH4vBIIqGmAFT1zJzsqPh.jpg",
+    "releaseInfo": "1989",
+    "description": "Inspirada en la autobiografía de Ron Kovic. Segunda parte de la trilogía sobre Vietnam: muestra la historia de un joven que se alista como voluntario para ir a la guerra, convencido de que defender a su país es la mejor manera de demostrarle su amor. Pero sus convicciones cambiarán radicalmente cuando regrese como veterano de guerra, postrado en una silla de ruedas y atendido en un cochambroso hospital.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0096969",
+    "trailers": [
+      {
+        "source": "6ZSKFngmVCM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Nacido el cuatro de julio (Serious Feather)",
+        "description": "Behind the Scenes: Born on the Fourth of July (Stone, 1989) with Tom Cruise and Bryan Larkin"
+      },
+      {
+        "source": "bAMxcUoZ-nc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tom Cruise Breaks Down"
+      },
+      {
+        "source": "MSfiuDEjgDg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tom Cruise Dances With Donna Before Leaving for Marines Boot Camp"
+      },
+      {
+        "source": "VKlOA3-_fJs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"I Love America\""
+      },
+      {
+        "source": "75sZjnTWur0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6ZSKFngmVCM",
+        "title": "Making Of — Nacido el cuatro de julio (Serious Feather)",
+        "description": "Behind the Scenes: Born on the Fourth of July (Stone, 1989) with Tom Cruise and Bryan Larkin"
+      },
+      {
+        "ytId": "bAMxcUoZ-nc",
+        "title": "Tom Cruise Breaks Down"
+      },
+      {
+        "ytId": "MSfiuDEjgDg",
+        "title": "Tom Cruise Dances With Donna Before Leaving for Marines Boot Camp"
+      },
+      {
+        "ytId": "VKlOA3-_fJs",
+        "title": "\"I Love America\""
+      },
+      {
+        "ytId": "75sZjnTWur0",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

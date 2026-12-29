@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0085255",
+    "type": "movie",
+    "name": "El Trueno Azul",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bjQG6ZPx3p18c5jmbKajozoK2ti.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jmHM6qTdb9WuKkwywDhPdXeQdav.jpg",
+    "releaseInfo": "1983",
+    "description": "Los Ángeles, California. El oficial Murphy, un veterano piloto de helicóptero de la Policía Metropolitana que sufre un grave trauma debido a las duras experiencias que vivió durante la guerra de Vietnam, y Lymangood, su ingenioso nuevo compañero, reciben el encargo de probar un avanzado y fuertemente armado helicóptero experimental conocido como Trueno Azul.",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0085255",
+    "trailers": [
+      {
+        "source": "SY9ZgxoxA0Y",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El Trueno Azul (Serious Feather)",
+        "description": "Behind the Scenes: Blue Thunder (Badham, 1983) with Roy Scheider and Warren Oates"
+      },
+      {
+        "source": "aI_GoXZqoYs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "-sXVcdpEPJQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SY9ZgxoxA0Y",
+        "title": "Making Of — El Trueno Azul (Serious Feather)",
+        "description": "Behind the Scenes: Blue Thunder (Badham, 1983) with Roy Scheider and Warren Oates"
+      },
+      {
+        "ytId": "aI_GoXZqoYs",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "-sXVcdpEPJQ",
+        "title": "TV Spot"
+      }
+    ]
+  }
+}

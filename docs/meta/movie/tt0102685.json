@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0102685",
+    "type": "movie",
+    "name": "Le llaman Bodhi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rxgvvm3j2jA4Flh2k9Hrvq2T7Vs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yGOHbICOQwlJ20UjK8F2ChGJjvl.jpg",
+    "releaseInfo": "1991",
+    "description": "Johnny Utah, un joven agente del FBI, se infiltra en los ambientes del surf para desenmascarar a una banda de atracadores que, como sello de identidad, usan caretas de presidentes de los Estados Unidos durante sus golpes. Pero Johnny pronto se encapricha de la guapa Tyler y, además, conoce a Bodhi, el jefe de la banda, un hombre que vive al límite y que acaba ejerciendo una gran influencia sobre el joven policía.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0102685",
+    "trailers": [
+      {
+        "source": "C4n7Pax1klU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Le llaman Bodhi (Serious Feather)",
+        "description": "Behind the Scenes: Point Break (Bigelow, 1991) with Patrick Swayze and Keanu Reeves"
+      },
+      {
+        "source": "KywiWyPjrOg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK 4K Restoration Trailer"
+      },
+      {
+        "source": "yDxIlCevlC8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK 4K UHD Trailer"
+      },
+      {
+        "source": "n14e2u35rUU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Point Break | Original Trailer [HD] | Coolidge Corner Theatre"
+      },
+      {
+        "source": "chuOpxbN3SM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "35th Anniversary"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "C4n7Pax1klU",
+        "title": "Making Of — Le llaman Bodhi (Serious Feather)",
+        "description": "Behind the Scenes: Point Break (Bigelow, 1991) with Patrick Swayze and Keanu Reeves"
+      },
+      {
+        "ytId": "KywiWyPjrOg",
+        "title": "UK 4K Restoration Trailer"
+      },
+      {
+        "ytId": "yDxIlCevlC8",
+        "title": "UK 4K UHD Trailer"
+      },
+      {
+        "ytId": "n14e2u35rUU",
+        "title": "Point Break | Original Trailer [HD] | Coolidge Corner Theatre"
+      },
+      {
+        "ytId": "chuOpxbN3SM",
+        "title": "35th Anniversary"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0086465",
+    "type": "movie",
+    "name": "Entre pillos anda el juego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bwmqcucVleqUTKUKw7K3hlvUGKC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3FO1kbQmRlU1H6Kmn7sTfmd7mw9.jpg",
+    "releaseInfo": "1983",
+    "description": "Dos hombres de negocios sostienen distintas tesis sobre las condiciones de la naturaleza humana. Para uno es cuestión de genética, para el otro es cuestión de educación. Para corroborar sus teorías hacen una apuesta para lo cual cambian los destinos de dos personas socialmente antagónicas.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0086465",
+    "trailers": [
+      {
+        "source": "haROKnXnqK4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Entre pillos anda el juego (Serious Feather)",
+        "description": "Behind the Scenes: Trading Places (Landis, 1983) with Eddie Murphy and Dan Aykroyd"
+      },
+      {
+        "source": "rxz036jbrmI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Entre Pillos Anda el Juego - Trailer"
+      },
+      {
+        "source": "Fupg2r1EJ9w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "fR5FYTi8mlI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Eddie Murphy Bailed Out of Jail by Millionaires (Full Scene)"
+      },
+      {
+        "source": "4ehVgQYed60",
+        "type": "Clip",
+        "lang": "en",
+        "name": "It's All Yours"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "haROKnXnqK4",
+        "title": "Making Of — Entre pillos anda el juego (Serious Feather)",
+        "description": "Behind the Scenes: Trading Places (Landis, 1983) with Eddie Murphy and Dan Aykroyd"
+      },
+      {
+        "ytId": "rxz036jbrmI",
+        "title": "Entre Pillos Anda el Juego - Trailer"
+      },
+      {
+        "ytId": "Fupg2r1EJ9w",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "fR5FYTi8mlI",
+        "title": "Eddie Murphy Bailed Out of Jail by Millionaires (Full Scene)"
+      },
+      {
+        "ytId": "4ehVgQYed60",
+        "title": "It's All Yours"
+      }
+    ]
+  }
+}

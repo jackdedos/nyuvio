@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0120780",
+    "type": "movie",
+    "name": "Un romance muy peligroso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mOtCHelBjQFX5WuFRhIbj9K0NjP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nNN43jQtLtBjzkbXbrlHKb4JHI3.jpg",
+    "releaseInfo": "1998",
+    "description": "Jack Foley, un elegante atracador de bancos, es detenido tras un atraco fallido e ingresa en prisión. Estando en la cárcel Jack planea un plan de fuga en el que contará con la ayuda de su socio Buddy Bragg. Pero durante la huida se ven obligados a tomar como rehén a Karen Sisco, una agente federal muy propensa a las atracciones fatales por los criminales que debe capturar.",
+    "genres": [
+      "Romance",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0120780",
+    "trailers": [
+      {
+        "source": "0vWX7XUFwQ8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un romance muy peligroso (Serious Feather)",
+        "description": "Behind the Scenes: Out of Sight (Soderbergh, 1998) with George Clooney and Jennifer Lopez"
+      },
+      {
+        "source": "FnDdvyAI-OU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The “What If” Scene"
+      },
+      {
+        "source": "WE49DjCAZCc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0vWX7XUFwQ8",
+        "title": "Making Of — Un romance muy peligroso (Serious Feather)",
+        "description": "Behind the Scenes: Out of Sight (Soderbergh, 1998) with George Clooney and Jennifer Lopez"
+      },
+      {
+        "ytId": "FnDdvyAI-OU",
+        "title": "The “What If” Scene"
+      },
+      {
+        "ytId": "WE49DjCAZCc",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

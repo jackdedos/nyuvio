@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0112740",
+    "type": "movie",
+    "name": "Marea roja",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9biXf0EATwtMLOKsG6SoYM2eegU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mjlRoaURNhcW5YmXev8Z4UrV7x6.jpg",
+    "releaseInfo": "1995",
+    "description": "Un grupo de nacionalistas rusos se ha apoderado de una base estratégica de misiles nucleares, y amenaza al mundo. \"El Crimson Tide\", el submarino nuclear más poderoso de los Estados Unidos, recibe entonces la orden de acercarse a las costas de Rusia. El Estado Mayor del submarino recibe la orden de bombardear a Rusia, justo cuando llega un segundo mensaje indescifrable... El Capitán Frank Ramsey y el segundo Comandante, Teniente Coronel Ron Hunter, se enfrentan entre sí al dudar de la legalidad de las órdenes y luchan por el control de la nave.",
+    "genres": [
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0112740",
+    "trailers": [
+      {
+        "source": "axo_n9zgDjc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Marea roja (Serious Feather)",
+        "description": "Behind the Scenes: Crimson Tide (Scott, 1995) with Gene Hackman and Denzel Washington"
+      },
+      {
+        "source": "cc0Az3IJFOU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Crimson Tide"
+      },
+      {
+        "source": "7_7Khp85YVA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Crimson Tide Trailer  4K"
+      },
+      {
+        "source": "BjsH5vuNdOY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Crimson Tide (1995) original theatrical trailer [FTD-0181]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "axo_n9zgDjc",
+        "title": "Making Of — Marea roja (Serious Feather)",
+        "description": "Behind the Scenes: Crimson Tide (Scott, 1995) with Gene Hackman and Denzel Washington"
+      },
+      {
+        "ytId": "cc0Az3IJFOU",
+        "title": "Crimson Tide"
+      },
+      {
+        "ytId": "7_7Khp85YVA",
+        "title": "Crimson Tide Trailer  4K"
+      },
+      {
+        "ytId": "BjsH5vuNdOY",
+        "title": "Crimson Tide (1995) original theatrical trailer [FTD-0181]"
+      }
+    ]
+  }
+}

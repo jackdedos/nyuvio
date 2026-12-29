@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0388795",
+    "type": "movie",
+    "name": "Brokeback Mountain (En terreno vedado)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kRgrTPM6uDiLBgASk8j3RBTE49d.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vXzqV2RtJlT9WhNEM4NYWCEC6ZI.jpg",
+    "releaseInfo": "2005",
+    "description": "Verano de 1963. Dos vaqueros, Ennis Del Mar y Jack Twist, se conocen mientras hacen cola para ser contratados por el ranchero Joe Aguirre. Los dos aspiran a conseguir un trabajo estable, casarse y formar una familia. Cuando Aguirre les envía a cuidar ganado a la majestuosa montaña Brokeback, entre ambos surge un sentimiento de camaradería que deriva hacia una relación íntima. Al concluir el verano, tienen que abandonar Brokeback y seguir caminos diferentes.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0388795",
+    "trailers": [
+      {
+        "source": "1jNSQoV19pI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Brokeback Mountain (En terreno vedado) (Serious Feather)",
+        "description": "Behind the Scenes: Brokeback Mountain (Lee, 2005) with Heath Ledger and Jake Gyllenhaal"
+      },
+      {
+        "source": "Jd_yMVG9oM0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "BROKEBACK MOUNTAIN: EN TERRENO VEDADO - Trailer Español HD"
+      },
+      {
+        "source": "xZvu-SczR1Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary Release Official Trailer"
+      },
+      {
+        "source": "Wm7WfkjDdBs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Some Difficult Conversations"
+      },
+      {
+        "source": "sDmO3bJLJGU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip - I Wish I Knew How To Quit You"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1jNSQoV19pI",
+        "title": "Making Of — Brokeback Mountain (En terreno vedado) (Serious Feather)",
+        "description": "Behind the Scenes: Brokeback Mountain (Lee, 2005) with Heath Ledger and Jake Gyllenhaal"
+      },
+      {
+        "ytId": "Jd_yMVG9oM0",
+        "title": "BROKEBACK MOUNTAIN: EN TERRENO VEDADO - Trailer Español HD"
+      },
+      {
+        "ytId": "xZvu-SczR1Y",
+        "title": "20th Anniversary Release Official Trailer"
+      },
+      {
+        "ytId": "Wm7WfkjDdBs",
+        "title": "Some Difficult Conversations"
+      },
+      {
+        "ytId": "sDmO3bJLJGU",
+        "title": "Clip - I Wish I Knew How To Quit You"
+      }
+    ]
+  }
+}

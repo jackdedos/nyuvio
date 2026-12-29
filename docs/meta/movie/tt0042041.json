@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0042041",
+    "type": "movie",
+    "name": "Al rojo vivo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ih5QqEMXE6UwrbGEjRFGIcGri83.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cap8458wFeRCJSKxL758dI82TRK.jpg",
+    "releaseInfo": "1949",
+    "description": "Cody Jarrett y su banda asaltan un tren que transporta 300.000 dólares, asesinan a los conductores y huyen con el dinero. Poco después, los agentes federales inician la persecución, convencidos de que él es el autor del asalto. Cody se entrega a la policía y es condenado a sólo dos años de prisión, ya que ha preparado una coartada perfecta. Sin embargo, los agentes del tesoro están convencidos de que fue el cerebro del asalto y le tienden una trampa.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0042041",
+    "trailers": [
+      {
+        "source": "_N-Z4W5FgKo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Al rojo vivo (Serious Feather)",
+        "description": "Behind the Scenes: White Heat (Walsh, 1949) with James Cagney and Virginia Mayo"
+      },
+      {
+        "source": "3bMtOABixrQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "White Heat (1949) Official Trailer - James Cagney Movie"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_N-Z4W5FgKo",
+        "title": "Making Of — Al rojo vivo (Serious Feather)",
+        "description": "Behind the Scenes: White Heat (Walsh, 1949) with James Cagney and Virginia Mayo"
+      },
+      {
+        "ytId": "3bMtOABixrQ",
+        "title": "White Heat (1949) Official Trailer - James Cagney Movie"
+      }
+    ]
+  }
+}

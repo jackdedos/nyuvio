@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0077631",
+    "type": "movie",
+    "name": "Grease",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/flSy0dexE82TiS6Si2FtulSHk8o.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2SRJMIoJzABzgyGw01U6VbQbvJD.jpg",
+    "releaseInfo": "1978",
+    "description": "Sandy y Danny han pasado un romántico y maravilloso verano juntos, pero las vacaciones se acabaron y sus caminos se separaron. Al regresar al instituto Rydell, ambos vuelven a encontrarse de manera sorpresiva, pero el problema es que la imagen y actitud de Danny no es la misma que durante el verano: ya no es el encantador y atento chico que encandiló a Sandy, sino alguien engreído e insensible que sólo quiere presumir de duro delante de sus amigos.",
+    "genres": [
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0077631",
+    "trailers": [
+      {
+        "source": "3y-6jJnI0Fs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Grease (Serious Feather)",
+        "description": "Behind the Scenes: Grease (Kleiser, 1978) with John Travolta and Olivia Newton-John"
+      },
+      {
+        "source": "THd96gHV7Tg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "PGApZ63IcB4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "45th Anniversary Spot"
+      },
+      {
+        "source": "hkKpSalOszY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Event"
+      },
+      {
+        "source": "KQB_QvXMWXY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"What's The Matter With You\" Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3y-6jJnI0Fs",
+        "title": "Making Of — Grease (Serious Feather)",
+        "description": "Behind the Scenes: Grease (Kleiser, 1978) with John Travolta and Olivia Newton-John"
+      },
+      {
+        "ytId": "THd96gHV7Tg",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "PGApZ63IcB4",
+        "title": "45th Anniversary Spot"
+      },
+      {
+        "ytId": "hkKpSalOszY",
+        "title": "Fathom Event"
+      },
+      {
+        "ytId": "KQB_QvXMWXY",
+        "title": "\"What's The Matter With You\" Clip"
+      }
+    ]
+  }
+}

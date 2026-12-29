@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0099674",
+    "type": "movie",
+    "name": "El padrino III",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/l2D8Gzuzw8hN41UthdqM9Osu9I3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zNnjHLDtV8Ti3aworltaeaLMov4.jpg",
+    "releaseInfo": "1990",
+    "description": "Michael Corleone, heredero del imperio de don Vito Corleone, intenta rehabilitarse socialmente y legitimar todas las posesiones de la familia negociando con el Vaticano. Después de luchar toda su vida se encuentra cansado y centra todas sus esperanzas en encontrar un sucesor que se haga cargo de los negocios. Vincent, el hijo ilegítimo de su hermano Sonny, parece ser el elegido.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0099674",
+    "trailers": [
+      {
+        "source": "CrsZzZZEpqg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El padrino III (Serious Feather)",
+        "description": "Behind the Scenes: The Godfather Trilogy (Coppola, 1972-1990) with Al Pacino and Diane Keaton"
+      },
+      {
+        "source": "05bJF54X5-0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Padrino 3 - Trailer V.O."
+      },
+      {
+        "source": "qQR85-nGk2M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "VIDEO UNAVAILABLE"
+      },
+      {
+        "source": "ipLJ2_fgmgk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Godfather: Part III (1990) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CrsZzZZEpqg",
+        "title": "Making Of — El padrino III (Serious Feather)",
+        "description": "Behind the Scenes: The Godfather Trilogy (Coppola, 1972-1990) with Al Pacino and Diane Keaton"
+      },
+      {
+        "ytId": "05bJF54X5-0",
+        "title": "El Padrino 3 - Trailer V.O."
+      },
+      {
+        "ytId": "qQR85-nGk2M",
+        "title": "VIDEO UNAVAILABLE"
+      },
+      {
+        "ytId": "ipLJ2_fgmgk",
+        "title": "The Godfather: Part III (1990) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

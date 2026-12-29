@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0040366",
+    "type": "movie",
+    "name": "La fuerza del destino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/x33LVKf4yWdjMeczJkzE5sIw4VG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mo0NlwRLaV8DBUi6Tdn0ymIHe7K.jpg",
+    "releaseInfo": "1950",
+    "description": "Joe Morse trabaja como abogado para Ben Tucker, un hombre que se ha enriquecido gracias a un negocio ilegal de apuestas. Para asegurar y ampliar sus maniobras necesitan dar un golpe que implique la desaparición de todos los pequeños bancos de apuestas clandestinos. Uno de ellos esta dirigido por el hermano de Joe Morse.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0040366",
+    "trailers": [
+      {
+        "source": "INogkBvGLDc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La fuerza del destino (Serious Feather)",
+        "description": "Behind the Scenes: Force of Evil (Polonsky, 1948) with John Garfield and Thomas Gomez"
+      },
+      {
+        "source": "mL5HOk2TvPs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Force of Evil (1948) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "INogkBvGLDc",
+        "title": "Making Of — La fuerza del destino (Serious Feather)",
+        "description": "Behind the Scenes: Force of Evil (Polonsky, 1948) with John Garfield and Thomas Gomez"
+      },
+      {
+        "ytId": "mL5HOk2TvPs",
+        "title": "Force of Evil (1948) Trailer"
+      }
+    ]
+  }
+}

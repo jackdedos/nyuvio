@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0093773",
+    "type": "movie",
+    "name": "Depredador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bzLLeqhNBNmO6WImHrrmLNyhMxi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/YL3GPOiDcNraIJOVDCZsoOBoDy.jpg",
+    "releaseInfo": "1987",
+    "description": "Un comando de mercenarios es contratados por la CIA para rescatar a unos pilotos apresados por las guerrillas en la selva Centroamericana. La misión resulta satisfactoria, pero durante su viaje de regreso se dan cuenta de que algo está dándoles caza uno a uno, ese algo resulta ser un cazador alienígena que se queda con las calaveras de sus víctimas como trofeos",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0093773",
+    "trailers": [
+      {
+        "source": "LfkovHlyVT4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Depredador (Serious Feather)",
+        "description": "Behind the Scenes: Predator (McTiernan, 1987) with Arnold Schwarzenegger and Carl Weathers"
+      },
+      {
+        "source": "RinHCS85Wt8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "trailer Depredador"
+      },
+      {
+        "source": "SFoQL6gqhFM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Trailer"
+      },
+      {
+        "source": "Vo3FmkleTEQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "XY6d4LGd8YM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "PREDATOR Official Trailer [1987]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LfkovHlyVT4",
+        "title": "Making Of — Depredador (Serious Feather)",
+        "description": "Behind the Scenes: Predator (McTiernan, 1987) with Arnold Schwarzenegger and Carl Weathers"
+      },
+      {
+        "ytId": "RinHCS85Wt8",
+        "title": "trailer Depredador"
+      },
+      {
+        "ytId": "SFoQL6gqhFM",
+        "title": "30th Anniversary Trailer"
+      },
+      {
+        "ytId": "Vo3FmkleTEQ",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "XY6d4LGd8YM",
+        "title": "PREDATOR Official Trailer [1987]"
+      }
+    ]
+  }
+}

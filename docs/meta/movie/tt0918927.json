@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0918927",
+    "type": "movie",
+    "name": "La Duda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nBPFDieZolSEoq4fcilOmsIJkdD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sd37prLFqNbL9ES2OTUBiEAcwIH.jpg",
+    "releaseInfo": "2008",
+    "description": "En 1964, en la parroquia de San Nicolás, en el Bronx, un apasionado y carismático sacerdote, el padre Flynn (Philip Seymour Hoffman) está tratando de cambiar las rígidas normas del colegio, que durante años han sido celosamente salvaguardadas por la hermana Aloysius Beauvier (Meryl Streep), una estricta directora que cree firmemente en el poder de la disciplina. Vientos de cambio político están barriendo la comunidad, y de hecho el colegio ha aceptado a su primer alumno negro, Donald Miller. Pero cuando la hermana James (Amy Adams), inocentemente, le cuenta a la hermana Aloysius sus sospechas de que el padre Flynn presta demasiada atención a Donald, la superiora, sin contar con una sola prueba, comienza una cruzada personal para sacar a la luz la verdad y expulsar a Flynn del colegio por abusar del alumno. Esta batalla amenaza con desgarrar la comunidad de manera irreversible. Basada en una obra ganadora del Premio Pulitzter y de un Premio Toni en su adaptación teatral.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0918927",
+    "trailers": [
+      {
+        "source": "APF5cPhmuig",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La Duda (Serious Feather)",
+        "description": "Behind the Scenes: Doubt (Shanley, 2008) with Philip Seymour Hoffman and Meryl Streep"
+      },
+      {
+        "source": "f8S0ANEp4vc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Doubt | Official Trailer (HD) - Amy Adams, Meryl Streep, Phllip Seymour Hoffman | MIRAMAX"
+      },
+      {
+        "source": "ie4LuDp6HUs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Doubt - Trailer"
+      },
+      {
+        "source": "ThsZ8wfhJpk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Doubt - Meryl Streep and Viola Davis"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "APF5cPhmuig",
+        "title": "Making Of — La Duda (Serious Feather)",
+        "description": "Behind the Scenes: Doubt (Shanley, 2008) with Philip Seymour Hoffman and Meryl Streep"
+      },
+      {
+        "ytId": "f8S0ANEp4vc",
+        "title": "Doubt | Official Trailer (HD) - Amy Adams, Meryl Streep, Phllip Seymour Hoffman | MIRAMAX"
+      },
+      {
+        "ytId": "ie4LuDp6HUs",
+        "title": "Doubt - Trailer"
+      },
+      {
+        "ytId": "ThsZ8wfhJpk",
+        "title": "Doubt - Meryl Streep and Viola Davis"
+      }
+    ]
+  }
+}

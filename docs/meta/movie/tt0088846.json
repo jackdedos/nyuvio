@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0088846",
+    "type": "movie",
+    "name": "Brazil",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/x7N8ZbCw7ojT8XbvoeGL0LXTK8E.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9IYyCLf5NNAQFK9pNtqzEU9HWzM.jpg",
+    "releaseInfo": "1985",
+    "description": "En un extraño y deprimente universo futurista donde reinan las máquinas, una mosca cae dentro de un ordenador y cambia el apellido del guerrillero Harry Tuttle por el del tranquilo padre de familia Harry Buttle, que es detenido y asesinado por el aparato represor del Estado. El tranquilo burócrata Sam Lowry es el encargado de devolver un talón a la familia de la víctima, circunstancia que le permite conocer a Jill Layton, la mujer de sus sueños. Y, mientras la persigue, hace amistad con Harry Tuttle y se convierte en su cómplice.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0088846",
+    "trailers": [
+      {
+        "source": "CBm7bwqLNVM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Brazil (Serious Feather)",
+        "description": "Behind the Scenes: Brazil (Gilliam, 1985) with Jonathan Pryce and Kim Greist"
+      },
+      {
+        "source": "SRYdjfC7D28",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Castellano - Brazil (1985)"
+      },
+      {
+        "source": "MC61Lxd_4as",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Harry Tuttle's Insane Break In"
+      },
+      {
+        "source": "aYzUishMeck",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Three Reasons: Brazil"
+      },
+      {
+        "source": "A_7ATU9dslE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Brazil (1985) Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CBm7bwqLNVM",
+        "title": "Making Of — Brazil (Serious Feather)",
+        "description": "Behind the Scenes: Brazil (Gilliam, 1985) with Jonathan Pryce and Kim Greist"
+      },
+      {
+        "ytId": "SRYdjfC7D28",
+        "title": "Trailer Castellano - Brazil (1985)"
+      },
+      {
+        "ytId": "MC61Lxd_4as",
+        "title": "Harry Tuttle's Insane Break In"
+      },
+      {
+        "ytId": "aYzUishMeck",
+        "title": "Three Reasons: Brazil"
+      },
+      {
+        "ytId": "A_7ATU9dslE",
+        "title": "Brazil (1985) Original Trailer"
+      }
+    ]
+  }
+}

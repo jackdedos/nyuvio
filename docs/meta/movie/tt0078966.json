@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0078966",
+    "type": "movie",
+    "name": "El síndrome de China",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kUNV9uuKJWTucD68gXUFYFhvt9e.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/d9a6o3l2XajYaurLCUH4UctS0Qa.jpg",
+    "releaseInfo": "1979",
+    "description": "Durante la realización de un reportaje rutinario sobre el funcionamiento de una central nuclear, una reportera de televisión y su fotógrafo descubren un posible accidente que puede poner en peligro la seguridad de la planta y de la ciudad de Los Angeles.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0078966",
+    "trailers": [
+      {
+        "source": "I8ejX1GsK54",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El síndrome de China (Serious Feather)",
+        "description": "Behind the Scenes: The China Syndrome (Bridges, 1979) with Jane Fonda and Jack Lemmon"
+      },
+      {
+        "source": "g9PVGGgpfJU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El síndrome de China (1979) de James Bridges (El Despotricador Cinéfilo)"
+      },
+      {
+        "source": "HFLb5hpbIeg",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Cine con mayúsculas: El síndrome de China"
+      },
+      {
+        "source": "bIGH1AfIS18",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The China Syndrome (1979) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "jR-r5tq16OQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The China Syndrome 1979 TV trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "I8ejX1GsK54",
+        "title": "Making Of — El síndrome de China (Serious Feather)",
+        "description": "Behind the Scenes: The China Syndrome (Bridges, 1979) with Jane Fonda and Jack Lemmon"
+      },
+      {
+        "ytId": "g9PVGGgpfJU",
+        "title": "El síndrome de China (1979) de James Bridges (El Despotricador Cinéfilo)"
+      },
+      {
+        "ytId": "HFLb5hpbIeg",
+        "title": "Cine con mayúsculas: El síndrome de China"
+      },
+      {
+        "ytId": "bIGH1AfIS18",
+        "title": "The China Syndrome (1979) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "jR-r5tq16OQ",
+        "title": "The China Syndrome 1979 TV trailer #2"
+      }
+    ]
+  }
+}

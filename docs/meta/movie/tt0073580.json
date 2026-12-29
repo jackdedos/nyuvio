@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0073580",
+    "type": "movie",
+    "name": "El reportero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hZlGUlzEsMrmGA2DhswGXwqzjno.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9H64mSSezN1T9CQKgbgV06BCZM4.jpg",
+    "releaseInfo": "1975",
+    "description": "Un desilusionado periodista emprende una peligrosa investigación sobre las intrigas políticas internacionales que facilitan la implantación de regímenes dictatoriales en algunos países africanos, lo que le hará vivir situaciones muy arriesgadas.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0073580",
+    "trailers": [
+      {
+        "source": "Nmp-oyladCA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El reportero (Serious Feather)",
+        "description": "Behind the Scenes: The Passenger (Antonioni, 1975) with Jack Nicholson and Maria Schneider"
+      },
+      {
+        "source": "fkA5YIzrAmI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Passenger (1975) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Nmp-oyladCA",
+        "title": "Making Of — El reportero (Serious Feather)",
+        "description": "Behind the Scenes: The Passenger (Antonioni, 1975) with Jack Nicholson and Maria Schneider"
+      },
+      {
+        "ytId": "fkA5YIzrAmI",
+        "title": "The Passenger (1975) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

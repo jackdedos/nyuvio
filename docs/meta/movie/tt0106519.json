@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0106519",
+    "type": "movie",
+    "name": "Atrapado por su pasado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yX9vWug1cGtJ6hKhLZDz4fR71Zy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9s4ZDw0j6qByLgwJtUsRcepBXSw.jpg",
+    "releaseInfo": "1993",
+    "description": "Carlitos Brigante, un antiguo traficante de heroína de origen portorriqueño, sale de la cárcel después de cinco años de reclusión, dispuesto a dejar el tráfico de drogas. Con la ayuda de un abogado cocainómano consigue hacerse socio de un club nocturno e intenta reanudar la relación con su ex-novia, pero no es fácil seguir el buen camino dentro del mundo del crimen.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0106519",
+    "trailers": [
+      {
+        "source": "fAERW3uLn1s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Atrapado por su pasado (Serious Feather)",
+        "description": "Behind the Scenes: Carlito's Way (De Palma, 1993) with Al Pacino and Sean Penn"
+      },
+      {
+        "source": "4fF8WR2Gj7g",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "pv977Ie4vlg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Al Pacino's First Day Out Of Prison - Extended Preview"
+      },
+      {
+        "source": "qL-SEjl5iwk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Subway Chase in 4K HDR - Full Scene"
+      },
+      {
+        "source": "xUg0hbydtWA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Al Pacino, Luis Guzmán & John Leguizamo Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fAERW3uLn1s",
+        "title": "Making Of — Atrapado por su pasado (Serious Feather)",
+        "description": "Behind the Scenes: Carlito's Way (De Palma, 1993) with Al Pacino and Sean Penn"
+      },
+      {
+        "ytId": "4fF8WR2Gj7g",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "pv977Ie4vlg",
+        "title": "Al Pacino's First Day Out Of Prison - Extended Preview"
+      },
+      {
+        "ytId": "qL-SEjl5iwk",
+        "title": "The Subway Chase in 4K HDR - Full Scene"
+      },
+      {
+        "ytId": "xUg0hbydtWA",
+        "title": "Al Pacino, Luis Guzmán & John Leguizamo Scene"
+      }
+    ]
+  }
+}

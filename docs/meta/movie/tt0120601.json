@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0120601",
+    "type": "movie",
+    "name": "Cómo ser John Malkovich",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wkjcsh2phfBeSAgvR1wzzzHaLWu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1Nyjb7aeRKynWgmOl8he5ZcvWLm.jpg",
+    "releaseInfo": "1999",
+    "description": "La vida de Craig Schwartz está llegando al final de un ciclo. Craig es un marionetista callejero con un gran talento, pero él tiene la impresión de que su vida carece de sentido. Nueva York ha cambiado mucho y la gente no le presta mucha atención. Lleva diez años casado con Lotte, que trabaja en una tienda de animales y está obsesionada con su trabajo. Él consigue encontrar trabajo en la planta 7'5 del edificio Mertin-Flemmer de Manhattan, donde encuentra una pequeña puerta que le permite el acceso a un pasillo secreto que le aspira y que le permite acceder al cerebro de John Malkovich.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0120601",
+    "trailers": [
+      {
+        "source": "V7OtlMV8TBE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cómo ser John Malkovich (Serious Feather)",
+        "description": "Behind the Scenes: Being John Malkovich (Jonze, 1999) with John Cusack and Cameron Diaz"
+      },
+      {
+        "source": "sfVor5JLBM4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Como ser John Malkovich Trailer."
+      },
+      {
+        "source": "LEtlqumjXLw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "c2fVfIejbfM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "John Malkovich Goes Into His Own Head"
+      },
+      {
+        "source": "CjeTpRTH3lQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Malkovich's Masterful Marionettes"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V7OtlMV8TBE",
+        "title": "Making Of — Cómo ser John Malkovich (Serious Feather)",
+        "description": "Behind the Scenes: Being John Malkovich (Jonze, 1999) with John Cusack and Cameron Diaz"
+      },
+      {
+        "ytId": "sfVor5JLBM4",
+        "title": "Como ser John Malkovich Trailer."
+      },
+      {
+        "ytId": "LEtlqumjXLw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "c2fVfIejbfM",
+        "title": "John Malkovich Goes Into His Own Head"
+      },
+      {
+        "ytId": "CjeTpRTH3lQ",
+        "title": "Malkovich's Masterful Marionettes"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0049470",
+    "type": "movie",
+    "name": "El hombre que sabía demasiado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/spS9xPGJSSpNjsPCarL8kM3Upx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bXPKTWAuRO8Mu5rLCORFagX0YZ1.jpg",
+    "releaseInfo": "1956",
+    "description": "Una familia americana, compuesta por el doctor Ben MacKenna, su mujer y su hijo Hank, está pasando unas vacaciones en Marruecos. Tras la muerte de un espía en brazos de Ben, mientras visitaban el mercado de Marrakech, el matrimonio descubre que su hijo ha sido secuestrado. Sin saber en quién confiar, los MacKenna se ven envueltos en una angustiosa pesadilla que tiene que ver con una operación de espionaje internacional.",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0049470",
+    "trailers": [
+      {
+        "source": "UAA6DFY-Kd4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El hombre que sabía demasiado (Serious Feather)",
+        "description": "Behind the Scenes: The Man Who Knew Too Much (Hitchcock, 1956) with James Stewart and Doris Day"
+      },
+      {
+        "source": "YP8brOVQnKA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Man Who Knew Too Much Original Theatrical Trailer"
+      },
+      {
+        "source": "zAzetzbI45M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Doris Day Sings Que Sera At Bedtime | Hitchcock Presents"
+      },
+      {
+        "source": "by2uRvrxucA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Chase  - \"The Man Who Knew Too Much\" | Hitchcock Presents"
+      },
+      {
+        "source": "9FkWnwK08IQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Moroccan Eating Etiquette - \"The Man Who Knew Too Much\" | Hitchcock Presents"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UAA6DFY-Kd4",
+        "title": "Making Of — El hombre que sabía demasiado (Serious Feather)",
+        "description": "Behind the Scenes: The Man Who Knew Too Much (Hitchcock, 1956) with James Stewart and Doris Day"
+      },
+      {
+        "ytId": "YP8brOVQnKA",
+        "title": "The Man Who Knew Too Much Original Theatrical Trailer"
+      },
+      {
+        "ytId": "zAzetzbI45M",
+        "title": "Doris Day Sings Que Sera At Bedtime | Hitchcock Presents"
+      },
+      {
+        "ytId": "by2uRvrxucA",
+        "title": "The Chase  - \"The Man Who Knew Too Much\" | Hitchcock Presents"
+      },
+      {
+        "ytId": "9FkWnwK08IQ",
+        "title": "Moroccan Eating Etiquette - \"The Man Who Knew Too Much\" | Hitchcock Presents"
+      }
+    ]
+  }
+}

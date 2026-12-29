@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0085859",
+    "type": "movie",
+    "name": "Un tipo genial",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qYdhMwsIs6KLBfGNJ9l1n9iSTpY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tfiFC0pw1ccJFBkYkhP9uWeQ1S1.jpg",
+    "releaseInfo": "1983",
+    "description": "En un idílico pueblo costero escocés Macintyre (Peter Riegert), el enviado de una compañia petrolífera, negocia la compra de todas las propiedades de la zona para construir una refinería. Los habitantes del pueblo ven una oportunidad para enriquecerse, pero la obstinación del viejo Ben (Fulton Mackay), propietario de una playa, impide el trato. Mac sólo puede ofrecerle dinero y la playa es todo lo que Ben ambiciona. Mientras, el recién llegado se sumerge en un modo de vida que se mueve a un ritmo pausado, donde el paisaje y la comunidad lo envuelven en sus lazos.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0085859",
+    "trailers": [
+      {
+        "source": "7gj2W2U0JpM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un tipo genial (Serious Feather)",
+        "description": "Behind the Scenes: Local Hero (Forsyth, 1983) with Burt Lancaster and Peter Riegert"
+      },
+      {
+        "source": "4TLRaiBK688",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Local Hero - Trailer"
+      },
+      {
+        "source": "VCFhg6Q6gXU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Local Hero (1983) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7gj2W2U0JpM",
+        "title": "Making Of — Un tipo genial (Serious Feather)",
+        "description": "Behind the Scenes: Local Hero (Forsyth, 1983) with Burt Lancaster and Peter Riegert"
+      },
+      {
+        "ytId": "4TLRaiBK688",
+        "title": "Local Hero - Trailer"
+      },
+      {
+        "ytId": "VCFhg6Q6gXU",
+        "title": "Local Hero (1983) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

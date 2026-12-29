@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0076752",
+    "type": "movie",
+    "name": "La espía que me amó",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mbLDXDyPUPpjrL2jtc7jfwMN30B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lhPq8R8qgoyLNWvVTiqZSkYGLPX.jpg",
+    "releaseInfo": "1977",
+    "description": "La misteriosa desaparición de dos submarinos nucleares hace que colaboren los mejores operativos de los servicios secretos británico y soviético: James Bond y la mayor Amasova. Detrás de todo se encuentra el magnate Stromberg, cuya finalidad es la destrucción de la \"corrupta\" humanidad para fundar una civilización pura bajo el mar.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0076752",
+    "trailers": [
+      {
+        "source": "oK4po5V1aSM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La espía que me amó (Serious Feather)",
+        "description": "Behind the Scenes: The Spy Who Loved Me (Gilbert, 1977) with Roger Moore and Barbara Bach"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "HWTPl3jzg7M",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "40th Anniversary"
+      },
+      {
+        "source": "DIYUmsm2N0I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Liparus tanker fight"
+      },
+      {
+        "source": "h0_sE00LS2c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "“Let’s try reverse… that’s backwards.”"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oK4po5V1aSM",
+        "title": "Making Of — La espía que me amó (Serious Feather)",
+        "description": "Behind the Scenes: The Spy Who Loved Me (Gilbert, 1977) with Roger Moore and Barbara Bach"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "HWTPl3jzg7M",
+        "title": "40th Anniversary"
+      },
+      {
+        "ytId": "DIYUmsm2N0I",
+        "title": "Liparus tanker fight"
+      },
+      {
+        "ytId": "h0_sE00LS2c",
+        "title": "“Let’s try reverse… that’s backwards.”"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0070355",
+    "type": "movie",
+    "name": "Harry el fuerte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zaiCwmc4iEBjAQgl7Xisg80B00l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7QPcmXePg5U4hmUzugFPX44ntxK.jpg",
+    "releaseInfo": "1973",
+    "description": "Los principales asesinos de la ciudad están siendo asesinados en San Francisco. Uno a uno, los criminales que han escapado de una acción judicial están recibiendo la justicia que merecen, un tipo de justicia que haría pensar que el detective de homicidios Harry Callahan está utilizando sus métodos implacables. Pero los asesinos han juzgado mal a Harry, que deberá enfrentarse esta vez a un inesperado escuadrón de la muerte que lleva placa policial. Su enemigo verdadero es el sistema. Pero Harry ha jurado proteger el sistema con su Magnum 44.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Acción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0070355",
+    "trailers": [
+      {
+        "source": "XDqTFryqrgU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry el fuerte (Serious Feather)",
+        "description": "Behind the Scenes: Magnum Force (Post, 1973) with Clint Eastwood and Hal Holbrook"
+      },
+      {
+        "source": "tHncLdFbhd8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Harry el fuerte (VE) - Tráiler"
+      },
+      {
+        "source": "83iV6rVG-qw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Magnum Force - Theatrical Trailer"
+      },
+      {
+        "source": "DBtRz1YAWBM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dirty Harry Stops the Robbery"
+      },
+      {
+        "source": "-eZxbChZV78",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shootout between Dirty Harry and the Mob"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XDqTFryqrgU",
+        "title": "Making Of — Harry el fuerte (Serious Feather)",
+        "description": "Behind the Scenes: Magnum Force (Post, 1973) with Clint Eastwood and Hal Holbrook"
+      },
+      {
+        "ytId": "tHncLdFbhd8",
+        "title": "Harry el fuerte (VE) - Tráiler"
+      },
+      {
+        "ytId": "83iV6rVG-qw",
+        "title": "Magnum Force - Theatrical Trailer"
+      },
+      {
+        "ytId": "DBtRz1YAWBM",
+        "title": "Dirty Harry Stops the Robbery"
+      },
+      {
+        "ytId": "-eZxbChZV78",
+        "title": "Shootout between Dirty Harry and the Mob"
+      }
+    ]
+  }
+}

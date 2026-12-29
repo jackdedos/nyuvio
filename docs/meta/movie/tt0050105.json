@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0050105",
+    "type": "movie",
+    "name": "Tú y yo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mNnUtqK6O4jyLX91RKUE8TfsnSG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/coEqWrercSh1vwbuLGgxHD0kgWo.jpg",
+    "releaseInfo": "1957",
+    "description": "Un elegante playboy y una bella cantante de un club nocturno se conocen a bordo de un lujoso transatlántico y surge entre ellos un apasionado romance. Aunque ambos están comprometidos (ella es la amante de un magnate y él se va a casar con una rica heredera), establecen un pacto antes de abandonar el barco: encontrarse en el Empire State Building en un plazo de seis meses si siguen sintiendo lo mismo el uno por el otro.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0050105",
+    "trailers": [
+      {
+        "source": "z7JXBYPD1JQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Tú y yo (Serious Feather)",
+        "description": "Behind the Scenes: An Affair to Remember (McCarey, 1957) with Cary Grant and Deborah Kerr"
+      },
+      {
+        "source": "1qFSl4DiKXA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "An Affair to Remember 1957 Trailer HD | Cary Grant | Deborah Kerr"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "z7JXBYPD1JQ",
+        "title": "Making Of — Tú y yo (Serious Feather)",
+        "description": "Behind the Scenes: An Affair to Remember (McCarey, 1957) with Cary Grant and Deborah Kerr"
+      },
+      {
+        "ytId": "1qFSl4DiKXA",
+        "title": "An Affair to Remember 1957 Trailer HD | Cary Grant | Deborah Kerr"
+      }
+    ]
+  }
+}

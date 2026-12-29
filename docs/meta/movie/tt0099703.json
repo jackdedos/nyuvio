@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0099703",
+    "type": "movie",
+    "name": "Los timadores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ogft6ISyzMI0EkFIOD59CmW6ZLz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/i8vHWue4YFBQPI4wsnnBJq2RQV9.jpg",
+    "releaseInfo": "1990",
+    "description": "Seducción, traición, asesinato, ¿quién está timando a quién? Roy Dillon, hijo bastardo de una prostituta y timador de poca monta, ve cómo su vida se complica cuando después de muchos años reaparece su madre, Lilly, una mujer, posesiva y autoritaria que trata de evadir a la justicia. Roy se verá en medio del amor que siente por Myra, su atractiva y calculadora novia, y el dominio que Lilly ejerce sobre él. Surge entre ellas una competencia feroz por ganar la atención de Roy. Myra, como treta para alejarlo de la influencia materna, propone formar un equipo para dar golpes cada vez más rentables y arriesgados.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0099703",
+    "trailers": [
+      {
+        "source": "EhfOIYwuM8Q",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los timadores (Serious Feather)",
+        "description": "Behind the Scenes: The Grifters (Frears, 1990) with John Cusack and Anjelica Huston"
+      },
+      {
+        "source": "NwfzWxQgukI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "‘A Gut Feeling’"
+      },
+      {
+        "source": "rzkI5Sy2sP8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Train Tricks"
+      },
+      {
+        "source": "EDKxDo3GynU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "‘I Am in School’"
+      },
+      {
+        "source": "P-E0TMK55mQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Oranges"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EhfOIYwuM8Q",
+        "title": "Making Of — Los timadores (Serious Feather)",
+        "description": "Behind the Scenes: The Grifters (Frears, 1990) with John Cusack and Anjelica Huston"
+      },
+      {
+        "ytId": "NwfzWxQgukI",
+        "title": "‘A Gut Feeling’"
+      },
+      {
+        "ytId": "rzkI5Sy2sP8",
+        "title": "Train Tricks"
+      },
+      {
+        "ytId": "EDKxDo3GynU",
+        "title": "‘I Am in School’"
+      },
+      {
+        "ytId": "P-E0TMK55mQ",
+        "title": "The Oranges"
+      }
+    ]
+  }
+}

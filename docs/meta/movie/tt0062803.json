@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0062803",
+    "type": "movie",
+    "name": "Chitty Chitty Bang Bang",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3wOBAUPf4vGM6iH2OFkjiA84EX0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vOl8p3u3MKjACtpTn6CV3BB7HY.jpg",
+    "releaseInfo": "1968",
+    "description": "Dick Van Dyke interpreta a un excéntrico inventor de nombre Caractacus Potts, que consigue convertir un viejo coche de carreras (llamado originalmente \"Paragon Panther\") en un vehículo que podía volar y flotar sobre el agua al que denominó Chitty Chitty Bang Bang. Con este coche viaja junto a su padre (Lionel Jeffries), sus hijos (Heather Ripley y Adrian Hall) y a su bella enamorada (Sally Ann Howes) al mundo mágico de los piratas, castillos y viven aventuras sin fin. Juntos se enfrentan al Barón Bomburst (Gert Fröbe) y a otros villanos. Destaca también en el reparto James Robertson Justice en el papel de Lorde Scrumptious.",
+    "genres": [
+      "Familia",
+      "Aventura",
+      "Fantasía",
+      "Comedia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0062803",
+    "trailers": [
+      {
+        "source": "AYCdMw0E_Tg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Chitty Chitty Bang Bang (Serious Feather)",
+        "description": "Behind the Scenes: Chitty Chitty Bang Bang (Hughes, 1968) with Dick Van Dyke and Sally Ann Howes"
+      },
+      {
+        "source": "CV75eP3_WF4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "5DfCS08FsRw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Me Ol’ Bam-boo"
+      },
+      {
+        "source": "93gVdi4Dv7c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Automatic Haircut Invention"
+      },
+      {
+        "source": "eH6bETJ1_Ok",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Truly Meets The Family"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AYCdMw0E_Tg",
+        "title": "Making Of — Chitty Chitty Bang Bang (Serious Feather)",
+        "description": "Behind the Scenes: Chitty Chitty Bang Bang (Hughes, 1968) with Dick Van Dyke and Sally Ann Howes"
+      },
+      {
+        "ytId": "CV75eP3_WF4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "5DfCS08FsRw",
+        "title": "Me Ol’ Bam-boo"
+      },
+      {
+        "ytId": "93gVdi4Dv7c",
+        "title": "Automatic Haircut Invention"
+      },
+      {
+        "ytId": "eH6bETJ1_Ok",
+        "title": "Truly Meets The Family"
+      }
+    ]
+  }
+}

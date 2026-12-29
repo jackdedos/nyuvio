@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0057076",
+    "type": "movie",
+    "name": "Desde Rusia con amor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/thl6AUDMzpY7ikEaZa1XEhHr3z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8JMiQa0OqsCYvbNUrQIrMzwV7g2.jpg",
+    "releaseInfo": "1963",
+    "description": "Una máquina que descifra los más complicados sistemas de comunicación es el objetivo del agente británico James Bond, que esta vez tiene que viajar hasta Estambul para desarrollar su misión.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Aventura"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0057076",
+    "trailers": [
+      {
+        "source": "5dQqAh-2LUI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Desde Rusia con amor (Serious Feather)",
+        "description": "Behind the Scenes: From Russia with Love (Young, 1963) with Sean Connery and Robert Shaw"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "t9AeIdMQqR8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "From Russia With Love (1963) Official Trailer - Sean Connery James Bond Movie HD"
+      },
+      {
+        "source": "sqebrE47m9c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "James Bond 007: From Russia With Love - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5dQqAh-2LUI",
+        "title": "Making Of — Desde Rusia con amor (Serious Feather)",
+        "description": "Behind the Scenes: From Russia with Love (Young, 1963) with Sean Connery and Robert Shaw"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "t9AeIdMQqR8",
+        "title": "From Russia With Love (1963) Official Trailer - Sean Connery James Bond Movie HD"
+      },
+      {
+        "ytId": "sqebrE47m9c",
+        "title": "James Bond 007: From Russia With Love - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0042593",
+    "type": "movie",
+    "name": "En un lugar solitario",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/taBbWy7bdDZR2iFzUOok7fkceXg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5fuZzGsUZtF9esFFBHPwysB6b6a.jpg",
+    "releaseInfo": "1950",
+    "description": "Steele, un guionista con fama de conflictivo y violento, tiene que afrontar la difícil tarea de adaptar un best-seller de nula calidad literaria. Casualmente se entera de que Mildred, la chica del guardarropa del club que frecuenta, ha leído la obra en cuestión. Decide entonces llevársela a su casa para que le cuente el argumento. Pero, a la mañana siguiente, la policía se presenta en su casa y le comunica que Mildred  ha sido asesinada, y Steele se convierte en el principal sospechoso.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Romance",
+      "Misterio"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0042593",
+    "trailers": [
+      {
+        "source": "N9T_qKn9ghk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — En un lugar solitario (Serious Feather)",
+        "description": "Behind the Scenes: In a Lonely Place (Ray, 1950) with Humphrey Bogart and Gloria Grahame"
+      },
+      {
+        "source": "68C2IFX60CU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "In a Lonely Place (1950) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N9T_qKn9ghk",
+        "title": "Making Of — En un lugar solitario (Serious Feather)",
+        "description": "Behind the Scenes: In a Lonely Place (Ray, 1950) with Humphrey Bogart and Gloria Grahame"
+      },
+      {
+        "ytId": "68C2IFX60CU",
+        "title": "In a Lonely Place (1950) Original Trailer [HD]"
+      }
+    ]
+  }
+}

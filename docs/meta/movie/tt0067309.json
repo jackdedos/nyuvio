@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0067309",
+    "type": "movie",
+    "name": "Klute",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zjy0vxp3YMU6rFRxZxEuZbxLeyX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bxh7ybql4p24u9WsX1GI9v9PDLg.jpg",
+    "releaseInfo": "1971",
+    "description": "En Nueva York, un hombre ha desaparecido sin dejar rastro. Klute (Donald Sutherland), un policía íntimo amigo suyo, encuentra una pista en las cartas que aquél le escribía a una prostituta llamada Bree (Jane Fonda). Va a verla para interrogarla y surge entre ellos una apasionada relación amorosa. Mientras Klute prosigue sus investigaciones en los bajos fondos, empiezan a aparecer prostitutas asesinadas; entonces le asalta la sospecha de que Bree pueda ser la próxima víctima.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0067309",
+    "trailers": [
+      {
+        "source": "lOw-h2z-eH4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Klute (Serious Feather)",
+        "description": "Behind the Scenes: Klute (Pakula, 1971) with Jane Fonda and Donald Sutherland"
+      },
+      {
+        "source": "3S4rxnjwFDg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "vuO7-unTLNw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "John Questions Bree’s Former Pimp (Clip)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lOw-h2z-eH4",
+        "title": "Making Of — Klute (Serious Feather)",
+        "description": "Behind the Scenes: Klute (Pakula, 1971) with Jane Fonda and Donald Sutherland"
+      },
+      {
+        "ytId": "3S4rxnjwFDg",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "vuO7-unTLNw",
+        "title": "John Questions Bree’s Former Pimp (Clip)"
+      }
+    ]
+  }
+}

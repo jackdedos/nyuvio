@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0085333",
+    "type": "movie",
+    "name": "Christine",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AtgrsSurLLrzGL3Bh7pLcg1QHki.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6goydaLavDu3d2g3kFJHECZiddt.jpg",
+    "releaseInfo": "1983",
+    "description": "Nació en Detroit en una línea de montaje de automóviles, pero no es un coche cualquiera. En el fondo de su chasis se aloja el mismísimo diablo. Es Christine un Plymouth Fury de 1958, rojo y blanco, cuyo único equipo \"normalizado\" comprende un deseo de venganza insaciable, que hiela la sangre a cualquiera y destruye todo aquello que encuentra en su camino.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0085333",
+    "trailers": [
+      {
+        "source": "d4kNty2SsK8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Christine (Serious Feather)",
+        "description": "Behind the Scenes: Christine (Carpenter, 1983) with Keith Gordon and John Stockwell"
+      },
+      {
+        "source": "wMoHFqV3aX8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "40th Anniversary Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d4kNty2SsK8",
+        "title": "Making Of — Christine (Serious Feather)",
+        "description": "Behind the Scenes: Christine (Carpenter, 1983) with Keith Gordon and John Stockwell"
+      },
+      {
+        "ytId": "wMoHFqV3aX8",
+        "title": "40th Anniversary Official Trailer"
+      }
+    ]
+  }
+}

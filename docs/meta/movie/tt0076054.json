@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0076054",
+    "type": "movie",
+    "name": "Viernes loco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wNfrU0ofMa3NU8JwQ4X5AJOilJV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wsapbputwZHPNUy3fLnEjmc7QZw.jpg",
+    "releaseInfo": "1976",
+    "description": "Un viernes 13, una chica intercambia su cuerpo con su madre puritana y debe hacer frente a las responsabilidades domésticas. Mamá se enfrenta a retos escolares, deportivos y ¡más, mucho más!",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0076054",
+    "trailers": [
+      {
+        "source": "VZXpDSt3moQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Viernes loco (Serious Feather)",
+        "description": "Behind the Scenes: Freaky Friday (Nelson, 1976) with Jodie Foster and Barbara Harris"
+      },
+      {
+        "source": "RQXG0wBV6So",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Freaky Friday (1977)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VZXpDSt3moQ",
+        "title": "Making Of — Viernes loco (Serious Feather)",
+        "description": "Behind the Scenes: Freaky Friday (Nelson, 1976) with Jodie Foster and Barbara Harris"
+      },
+      {
+        "ytId": "RQXG0wBV6So",
+        "title": "Freaky Friday (1977)"
+      }
+    ]
+  }
+}

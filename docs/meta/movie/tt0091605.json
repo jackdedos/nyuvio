@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0091605",
+    "type": "movie",
+    "name": "El nombre de la rosa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/w7xf0xY21dwGBOx1s1Sc28BiSiP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/v4d6PPfqHeUNSdcyBVQ2Xb8yBk0.jpg",
+    "releaseInfo": "1986",
+    "description": "Siglo XIV. Todo comienza una hermosa mañana de finales de noviembre de 1327, cuando un monje franciscano y antiguo inquisidor, acompañado de su novicio discípulo –quien relata la historia– acuden a una abadía benedictina situada en el norte de Italia para intentar resolver un crimen. Durante su estancia van desapareciendo misteriosamente más religiosos, a quienes después hallan muertos. Poco a poco, gracias a la información aportada por algunos monjes, Guillermo va esclareciendo los hechos. El móvil de los crímenes parecen ser unos antiguos tratados que se custodian en la biblioteca del complejo, de la cual se dice que es la mayor del mundo cristiano. ¿Quién es el asesino? ¿Qué motivó la muerte de sus víctimas? Nadie lo sabe…",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0091605",
+    "trailers": [
+      {
+        "source": "Uz_IDGljFvw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El nombre de la rosa (Serious Feather)",
+        "description": "Behind the Scenes: The Name of the Rose (Annaud, 1986) with Sean Connery and Christian Slater"
+      },
+      {
+        "source": "BX2u0cxj-KU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Name of the Rose (1986) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Uz_IDGljFvw",
+        "title": "Making Of — El nombre de la rosa (Serious Feather)",
+        "description": "Behind the Scenes: The Name of the Rose (Annaud, 1986) with Sean Connery and Christian Slater"
+      },
+      {
+        "ytId": "BX2u0cxj-KU",
+        "title": "The Name of the Rose (1986) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

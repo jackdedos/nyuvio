@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0086567",
+    "type": "movie",
+    "name": "Juegos de guerra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tFnhVopdrik99QC71sbbvLG6rLc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qtamfYGFfDLfGRcucx1zNwohRts.jpg",
+    "releaseInfo": "1983",
+    "description": "A David Lughtman, estudiante de diecisiete años, le han suspendido varias asignaturas. Pero haciendo uso de su gran habilidad con las computadoras, logra cambiar las notas y aprobar el curso. Un día, jugando con su máquina, David entra en contacto con \"Joshua\", la computadora del Departamento de Defensa de los Estados Unidos, y decide \"jugar a la guerra\". El muchacho cree que es un juego más pero, sin darse cuenta, desafía a \"Joshua\" a un escalofriante juego de guerra termonuclear mundial. Entre las dos máquinas planean desplegar todas las estrategias y opciones para una Tercera Guerra Mundial.",
+    "genres": [
+      "Drama",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0086567",
+    "trailers": [
+      {
+        "source": "kdYamCJ3xZ4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Juegos de guerra (Serious Feather)",
+        "description": "Behind the Scenes: WarGames (Badham, 1983) with Matthew Broderick and Ally Sheedy"
+      },
+      {
+        "source": "-OyoNR4kiJ0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "WarGames (Trailer 1983)"
+      },
+      {
+        "source": "-hfz7qDg-Bg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "TQUsLAAZuhU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "YIh41wZEd5c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Shall We Play A Game?\" Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kdYamCJ3xZ4",
+        "title": "Making Of — Juegos de guerra (Serious Feather)",
+        "description": "Behind the Scenes: WarGames (Badham, 1983) with Matthew Broderick and Ally Sheedy"
+      },
+      {
+        "ytId": "-OyoNR4kiJ0",
+        "title": "WarGames (Trailer 1983)"
+      },
+      {
+        "ytId": "-hfz7qDg-Bg",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "TQUsLAAZuhU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "YIh41wZEd5c",
+        "title": "\"Shall We Play A Game?\" Scene"
+      }
+    ]
+  }
+}

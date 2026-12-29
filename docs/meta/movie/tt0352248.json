@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0352248",
+    "type": "movie",
+    "name": "Cinderella Man. El hombre que no se dejó tumbar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9qJlfL3fB5d8MotO4kUtDgH4Yr8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oO5sMDETneOPCneX3jfXMFfPh9E.jpg",
+    "releaseInfo": "2005",
+    "description": "Basada en una historia real. Después de haberse retirado del boxeo, James J. Braddock decidió volver al cuadrilátero durante los años de la Gran Depresión para poder alimentar a su familia. No era un boxeador con talento, pero su coraje, sacrificio y dignidad lo llevaron hasta la cumbre.",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0352248",
+    "trailers": [
+      {
+        "source": "R8FC-VtgGOQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cinderella Man. El hombre que no se dejó tumbar (Serious Feather)",
+        "description": "Behind the Scenes: Cinderella Man (Howard, 2005) with Russell Crowe and Renée Zellweger"
+      },
+      {
+        "source": "PpdRWplFjG8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cinderella Man - Official® Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "R8FC-VtgGOQ",
+        "title": "Making Of — Cinderella Man. El hombre que no se dejó tumbar (Serious Feather)",
+        "description": "Behind the Scenes: Cinderella Man (Howard, 2005) with Russell Crowe and Renée Zellweger"
+      },
+      {
+        "ytId": "PpdRWplFjG8",
+        "title": "Cinderella Man - Official® Trailer [HD]"
+      }
+    ]
+  }
+}

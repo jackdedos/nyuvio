@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0071230",
+    "type": "movie",
+    "name": "Sillas de montar calientes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kDvMQxOR91G3kwF6jEYqmg31Bjx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/syUzOlwPqM8pGRhUxPOnmrcGcHb.jpg",
+    "releaseInfo": "1974",
+    "description": "El avaricioso gobernador Lepetomane y su malvado ayudante Hedley Lamarr quieren que los habitantes de Rock Ridge abandonen la ciudad, para vender los terrenos a una compañía de ferrocarril. Para facilitar sus maquiavélicos planes, nombran sheriff a Bart, un negro condenado a la horca, para que fomente el desorden y la anarquía en la ciudad.",
+    "genres": [
+      "Western",
+      "Comedia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0071230",
+    "trailers": [
+      {
+        "source": "hmR4OgYTQJs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sillas de montar calientes (Serious Feather)",
+        "description": "Behind the Scenes: Blazing Saddles (Brooks, 1974) with Gene Wilder and Cleavon Little"
+      },
+      {
+        "source": "tb2fYUKJdN8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 4K Ultra HD"
+      },
+      {
+        "source": "bsP7QaMlzQk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "DGDpVQ2Cq9A",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "50th Anniversary Spot"
+      },
+      {
+        "source": "UZHTd-QAwjc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Waco Kid"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hmR4OgYTQJs",
+        "title": "Making Of — Sillas de montar calientes (Serious Feather)",
+        "description": "Behind the Scenes: Blazing Saddles (Brooks, 1974) with Gene Wilder and Cleavon Little"
+      },
+      {
+        "ytId": "tb2fYUKJdN8",
+        "title": "Official Trailer 4K Ultra HD"
+      },
+      {
+        "ytId": "bsP7QaMlzQk",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "DGDpVQ2Cq9A",
+        "title": "50th Anniversary Spot"
+      },
+      {
+        "ytId": "UZHTd-QAwjc",
+        "title": "The Waco Kid"
+      }
+    ]
+  }
+}

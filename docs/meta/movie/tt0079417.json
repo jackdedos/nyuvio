@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0079417",
+    "type": "movie",
+    "name": "Kramer contra Kramer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rGi1u8XoXPsJ5mUiZcl0Fjctna6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9pUh1fC8TqVtYPeKpdfNyVK0qnn.jpg",
+    "releaseInfo": "1979",
+    "description": "El ejecutivo publicitario Ted Kramer consigue la mejor cuenta de la agencia el mismo día en que su mujer decide divorciarse, dejándole solo con su hijo de 7 años. Comienza así una dura etapa en la que tendrá que ejercer de padre soltero de un niño que echa de menos a su madre y, al mismo tiempo, no descuidar su carrera profesional. Cuando tras un tiempo parece que la relación con su hijo va mejorando, la madre aparece para pedir la custodia del pequeño.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0079417",
+    "trailers": [
+      {
+        "source": "BmhYMOHb7K8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Kramer contra Kramer (Serious Feather)",
+        "description": "Behind the Scenes: Kramer vs. Kramer (Benton, 1979) with Dustin Hoffman and Meryl Streep"
+      },
+      {
+        "source": "OXw67SqTtNg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "tTAXYxj1Q0Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'How Do I Look?' 'Terrific'"
+      },
+      {
+        "source": "liPgvxvvAHw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Ted Is Not The Same Man'"
+      },
+      {
+        "source": "p0OkwVgg9pQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ted and Joanna Meet Again"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BmhYMOHb7K8",
+        "title": "Making Of — Kramer contra Kramer (Serious Feather)",
+        "description": "Behind the Scenes: Kramer vs. Kramer (Benton, 1979) with Dustin Hoffman and Meryl Streep"
+      },
+      {
+        "ytId": "OXw67SqTtNg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "tTAXYxj1Q0Y",
+        "title": "'How Do I Look?' 'Terrific'"
+      },
+      {
+        "ytId": "liPgvxvvAHw",
+        "title": "'Ted Is Not The Same Man'"
+      },
+      {
+        "ytId": "p0OkwVgg9pQ",
+        "title": "Ted and Joanna Meet Again"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0085382",
+    "type": "movie",
+    "name": "Cujo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/x8PUdXCGSM6iDzzMonLRJukgGci.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8MHv31RHBbyvBiC4AjJx6opebTm.jpg",
+    "releaseInfo": "1983",
+    "description": "En una pequeña población norteamericana, un murciélago muerde a un entrañable perro San Bernardo y le contagia la rabia. A medida que avanza la enfermedad, el perro se vuelve más agresivo hasta llegar a aterrorizar a todo el vecindario.",
+    "genres": [
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0085382",
+    "trailers": [
+      {
+        "source": "wnUc7zV_qRA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cujo (Serious Feather)",
+        "description": "Behind the Scenes: Cujo (Teague, 1983) with Dee Wallace and Daniel Hugh Kelly"
+      },
+      {
+        "source": "5BmCj5jlj8k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "vFUD8b-BZCc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Eureka Trailer"
+      },
+      {
+        "source": "45vzCiU01O4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cujo - Trailer"
+      },
+      {
+        "source": "irQ-hQ6uy_g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cujo (1983) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wnUc7zV_qRA",
+        "title": "Making Of — Cujo (Serious Feather)",
+        "description": "Behind the Scenes: Cujo (Teague, 1983) with Dee Wallace and Daniel Hugh Kelly"
+      },
+      {
+        "ytId": "5BmCj5jlj8k",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "vFUD8b-BZCc",
+        "title": "Eureka Trailer"
+      },
+      {
+        "ytId": "45vzCiU01O4",
+        "title": "Cujo - Trailer"
+      },
+      {
+        "ytId": "irQ-hQ6uy_g",
+        "title": "Cujo (1983) - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0069704",
+    "type": "movie",
+    "name": "American Graffiti",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9rvox1lGhLtUj0djMtr44CuxYE1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xdofxnT2FADbSFOJflOTLnCoZe9.jpg",
+    "releaseInfo": "1973",
+    "description": "Es la última noche del verano de 1962, y los jóvenes de Modesto, California, quieren divertirse antes de que lleguen sus resonsabilidades como adultos. Así, todos los adolescentes del pueblo salen esa noche para beber, ligar, pasearse con el coche, ir a la bolera o bailar un rato...",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0069704",
+    "trailers": [
+      {
+        "source": "SXmHeYnnQuM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — American Graffiti (Serious Feather)",
+        "description": "Behind the Scenes: American Graffiti (Lucas, 1973) with Richard Dreyfuss and Ron Howard"
+      },
+      {
+        "source": "T-78MPSpx-w",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Toad Tries to Steal Back Steve's Car (Clip)"
+      },
+      {
+        "source": "_3wqdjH-IuM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Car Revenge Prank"
+      },
+      {
+        "source": "nEmOhRPe55k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Steve Bolander and Laurie Henderson Lead Off the Snowball Dance"
+      },
+      {
+        "source": "CcJvyrHfvvA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Harrison Ford and Paul Le Mat's Explosive Drag Race"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SXmHeYnnQuM",
+        "title": "Making Of — American Graffiti (Serious Feather)",
+        "description": "Behind the Scenes: American Graffiti (Lucas, 1973) with Richard Dreyfuss and Ron Howard"
+      },
+      {
+        "ytId": "T-78MPSpx-w",
+        "title": "Toad Tries to Steal Back Steve's Car (Clip)"
+      },
+      {
+        "ytId": "_3wqdjH-IuM",
+        "title": "The Car Revenge Prank"
+      },
+      {
+        "ytId": "nEmOhRPe55k",
+        "title": "Steve Bolander and Laurie Henderson Lead Off the Snowball Dance"
+      },
+      {
+        "ytId": "CcJvyrHfvvA",
+        "title": "Harrison Ford and Paul Le Mat's Explosive Drag Race"
+      }
+    ]
+  }
+}

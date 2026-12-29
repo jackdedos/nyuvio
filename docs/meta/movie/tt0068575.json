@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0068575",
+    "type": "movie",
+    "name": "Fat City, ciudad dorada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7ag7BOMnAuDKwNyI0wc8jTeimRb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fHKyWtxGIDQ21JcL7Le6rmX36Q1.jpg",
+    "releaseInfo": "1972",
+    "description": "En Stockton, ciudad de California, un veterano púgil en decadencia (Stacy Keach), que sobrevive trabajando como jornalero agrícola, conoce a un muchacho que quiere ser boxeador (Jeff Bridges) y se lo recomienda a su antiguo mánager, otro perdedor. \"Fat City\" es una expresión de la jerga boxística que quiere decir \"paraíso en la tierra\".",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0068575",
+    "trailers": [
+      {
+        "source": "n_Qs0swDFd0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Fat City, ciudad dorada (Serious Feather)",
+        "description": "Behind the Scenes: Fat City (Huston, 1972) with Stacy Keach and Jeff Bridges"
+      },
+      {
+        "source": "sVXhoiS0BPA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fat City - Trailer | Crackle"
+      },
+      {
+        "source": "WncSPrCNblQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fat City (1972) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "voMK5RG-4WA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Susan Tyrrell in Fat City"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n_Qs0swDFd0",
+        "title": "Making Of — Fat City, ciudad dorada (Serious Feather)",
+        "description": "Behind the Scenes: Fat City (Huston, 1972) with Stacy Keach and Jeff Bridges"
+      },
+      {
+        "ytId": "sVXhoiS0BPA",
+        "title": "Fat City - Trailer | Crackle"
+      },
+      {
+        "ytId": "WncSPrCNblQ",
+        "title": "Fat City (1972) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "voMK5RG-4WA",
+        "title": "Susan Tyrrell in Fat City"
+      }
+    ]
+  }
+}

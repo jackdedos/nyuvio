@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0094898",
+    "type": "movie",
+    "name": "El príncipe de Zamunda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i9YDwvJpQ1aAwuAY66nbe94DDKY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vsCIw7ARCKQVPT2K2hkkFVl7yo5.jpg",
+    "releaseInfo": "1988",
+    "description": "El principe Akeen del africano reino de Zamunda cumple veintiún años. Su futura esposa ya ha sido elegida por el rey y es presentada en la corte. Akeen decide ir a Norteamérica para buscar novia de su gusto. Un barrio marginal de Nueva York será su morada.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0094898",
+    "trailers": [
+      {
+        "source": "ScyBdgOsIDk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El príncipe de Zamunda (Serious Feather)",
+        "description": "Behind the Scenes: Coming to America (Landis, 1988) with Eddie Murphy and Arsenio Hall"
+      },
+      {
+        "source": "ZDme5Y5E-bI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "6-v-ie4M0yQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sanitation Duties Clip"
+      },
+      {
+        "source": "dh2weY3zYN8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Basketball Clip"
+      },
+      {
+        "source": "9bATb97kSbE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Armed Robbery Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ScyBdgOsIDk",
+        "title": "Making Of — El príncipe de Zamunda (Serious Feather)",
+        "description": "Behind the Scenes: Coming to America (Landis, 1988) with Eddie Murphy and Arsenio Hall"
+      },
+      {
+        "ytId": "ZDme5Y5E-bI",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "6-v-ie4M0yQ",
+        "title": "Sanitation Duties Clip"
+      },
+      {
+        "ytId": "dh2weY3zYN8",
+        "title": "Basketball Clip"
+      },
+      {
+        "ytId": "9bATb97kSbE",
+        "title": "Armed Robbery Clip"
+      }
+    ]
+  }
+}

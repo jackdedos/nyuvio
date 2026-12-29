@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0115736",
+    "type": "movie",
+    "name": "Lazos ardientes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/umrpj8XNAzvePGRXvTIh4x5TvxP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pMvTpyls1l3OEGKBvgRwKMT8a6O.jpg",
+    "releaseInfo": "1996",
+    "description": "Corky, una dura expresidiaria que trabaja en la renovación de un apartamento en un edificio de Chicago, conoce a la pareja que vive al lado, Caesar, un mafioso paranoico, y Violet, su seductora novia, que se siente inmediatamente atraída por ella…",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0115736",
+    "trailers": [
+      {
+        "source": "yiyFMGT-MXI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lazos ardientes (Serious Feather)",
+        "description": "Behind the Scenes: Bound (Wachowskis, 1996) with Jennifer Tilly and Gina Gershon"
+      },
+      {
+        "source": "WHBmxInOC4E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bound (1996) Trailer #1 | Gina Gershon, Jennifer Tilly"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yiyFMGT-MXI",
+        "title": "Making Of — Lazos ardientes (Serious Feather)",
+        "description": "Behind the Scenes: Bound (Wachowskis, 1996) with Jennifer Tilly and Gina Gershon"
+      },
+      {
+        "ytId": "WHBmxInOC4E",
+        "title": "Bound (1996) Trailer #1 | Gina Gershon, Jennifer Tilly"
+      }
+    ]
+  }
+}

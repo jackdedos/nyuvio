@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0177789",
+    "type": "movie",
+    "name": "Héroes fuera de órbita",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/baZFHHGuy08feYHrJM1fmayiVLd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yzQ0mkz1OUJKtUK1NWp53jiGcaJ.jpg",
+    "releaseInfo": "1999",
+    "description": "Galaxy Quest es el título de una serie de televisión que se ha emitido con gran éxito durante treinta años. Una vez que deja de emitirse, sus protagonistas se dedican a pasear sus antiguos uniformes por convenciones y programas especiales. Lo que no saben es que una raza alienígena del espacio exterior, los Thermians, captaban la serie creyendo que se trataba de un documento histórico. En su lucha contra el perverso Roth'h'ar Sarris, deciden secuestrar a los protagonistas para que les ayuden a combatirlo.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0177789",
+    "trailers": [
+      {
+        "source": "umJz1jRCaCo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Héroes fuera de órbita (Serious Feather)",
+        "description": "Behind the Scenes: Galaxy Quest (Parisot, 1999) with Tim Allen and Sigourney Weaver"
+      },
+      {
+        "source": "Szmskr-DLFM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Galaxy Quest: Héroes fuera de órbita (1999) Trailer Español HD"
+      },
+      {
+        "source": "rzwJgFhMbL4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Galaxy Quest (1999) Theatrical Trailer"
+      },
+      {
+        "source": "B34jbC43XzA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "6gMur6YlYHc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"This Episode Was Badly Written!\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "umJz1jRCaCo",
+        "title": "Making Of — Héroes fuera de órbita (Serious Feather)",
+        "description": "Behind the Scenes: Galaxy Quest (Parisot, 1999) with Tim Allen and Sigourney Weaver"
+      },
+      {
+        "ytId": "Szmskr-DLFM",
+        "title": "Galaxy Quest: Héroes fuera de órbita (1999) Trailer Español HD"
+      },
+      {
+        "ytId": "rzwJgFhMbL4",
+        "title": "Galaxy Quest (1999) Theatrical Trailer"
+      },
+      {
+        "ytId": "B34jbC43XzA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "6gMur6YlYHc",
+        "title": "\"This Episode Was Badly Written!\""
+      }
+    ]
+  }
+}

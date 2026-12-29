@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0067093",
+    "type": "movie",
+    "name": "El violinista en el tejado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/waP7s3uinY79ekh6vGw61vAeKE5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/n1pItGYLcgAh7c0ewjWeXKTjXFT.jpg",
+    "releaseInfo": "1971",
+    "description": "Teyve es el lechero de un pueblo ucraniano. Vive feliz con su esposa y sus cinco hijas, todas ellas solteras. Una tarde, mientras hace su reparto, conoce a Perchick, un pobre estudiante de Kiev con ideales revolucionarios. Los dos simpatizan y Teyve le ofrece casa y comida a cambio de que le dé clases a una de sus hijas. Al mismo tiempo, Lazar Wolf, un rudo carnicero que se ha quedado viudo, pide a Teyve la mano de Tzeitel, su hija mayor, y éste se la concede.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0067093",
+    "trailers": [
+      {
+        "source": "N8XKHN-FT60",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El violinista en el tejado (Serious Feather)",
+        "description": "Behind the Scenes: Fiddler on the Roof (Jewison, 1971) with Topol and Norma Crane"
+      },
+      {
+        "source": "2EIHYqVFguw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fiddler on the Roof (1971) Re-Release Trailer"
+      },
+      {
+        "source": "1Aq5H3PX9xM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fiddler on the Roof (1971) Trailer"
+      },
+      {
+        "source": "QegNUOg2ajE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fiddler On The Roof - Trailer"
+      },
+      {
+        "source": "yYmOYzxcCE4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fiddler on the Roof 1979 re-release TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N8XKHN-FT60",
+        "title": "Making Of — El violinista en el tejado (Serious Feather)",
+        "description": "Behind the Scenes: Fiddler on the Roof (Jewison, 1971) with Topol and Norma Crane"
+      },
+      {
+        "ytId": "2EIHYqVFguw",
+        "title": "Fiddler on the Roof (1971) Re-Release Trailer"
+      },
+      {
+        "ytId": "1Aq5H3PX9xM",
+        "title": "Fiddler on the Roof (1971) Trailer"
+      },
+      {
+        "ytId": "QegNUOg2ajE",
+        "title": "Fiddler On The Roof - Trailer"
+      },
+      {
+        "ytId": "yYmOYzxcCE4",
+        "title": "Fiddler on the Roof 1979 re-release TV trailer"
+      }
+    ]
+  }
+}

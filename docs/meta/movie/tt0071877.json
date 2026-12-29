@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0071877",
+    "type": "movie",
+    "name": "Asesinato en el Orient Express",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mxqvVIP3gcAgnLZgfCJzlOnkZj3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tAXK5R0ytrN2l2qgGfyxums5J0w.jpg",
+    "releaseInfo": "1974",
+    "description": "La investigación de un asesinato perpetrado durante un viaje en el legendario Orient Express conducida por del famoso detective Hercule Poirot para encontrar al culpable, tropieza con grandes dificultades, pues los ilustres pasajeros disponen de una coartada que parece excluirles como sospechosos.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0071877",
+    "trailers": [
+      {
+        "source": "eCD67-79UTE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Asesinato en el Orient Express (Serious Feather)",
+        "description": "Behind the Scenes: Murder on the Orient Express (Lumet, 1974) with Albert Finney and Lauren Bacall"
+      },
+      {
+        "source": "E-YJjWoanCo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer - MURDER ON THE ORIENT EXPRESS (1974, ALbert Finney, Lauren Bacall, Sean Connery)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eCD67-79UTE",
+        "title": "Making Of — Asesinato en el Orient Express (Serious Feather)",
+        "description": "Behind the Scenes: Murder on the Orient Express (Lumet, 1974) with Albert Finney and Lauren Bacall"
+      },
+      {
+        "ytId": "E-YJjWoanCo",
+        "title": "Official Trailer - MURDER ON THE ORIENT EXPRESS (1974, ALbert Finney, Lauren Bacall, Sean Connery)"
+      }
+    ]
+  }
+}

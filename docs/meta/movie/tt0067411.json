@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0067411",
+    "type": "movie",
+    "name": "Los vividores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pSBoPqIWaUNZB98JEWnCutyy0QR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zaZVjkAwPsaBTsoyJMPWqnsPOM5.jpg",
+    "releaseInfo": "1971",
+    "description": "A principios del siglo XX, John McCabe, un hombre con un misterioso pasado, llega a Presbyterian Church, frío y solitario pueblo del Noroeste de Estados Unidos. Allí monta el primer prostíbulo de la ciudad, que consiste en una serie de viejas tiendas de campaña. Tiempo después, Constance Miller, madame del burdel, una inteligente mujer con mucho mundo, transforma el negocio de McCabe, en uno de los más famosos y prósperos de toda la región...",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0067411",
+    "trailers": [
+      {
+        "source": "zC2v0RORoYE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los vividores (Serious Feather)",
+        "description": "Behind the Scenes: McCabe & Mrs. Miller (Altman, 1971) with Warren Beatty and Julie Christie"
+      },
+      {
+        "source": "QhZFjfO92kQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AFS Trailer"
+      },
+      {
+        "source": "Xkr5p0XCaUQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mccabe & Mrs. Miller - Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zC2v0RORoYE",
+        "title": "Making Of — Los vividores (Serious Feather)",
+        "description": "Behind the Scenes: McCabe & Mrs. Miller (Altman, 1971) with Warren Beatty and Julie Christie"
+      },
+      {
+        "ytId": "QhZFjfO92kQ",
+        "title": "AFS Trailer"
+      },
+      {
+        "ytId": "Xkr5p0XCaUQ",
+        "title": "Mccabe & Mrs. Miller - Trailer #1"
+      }
+    ]
+  }
+}

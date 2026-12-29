@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0109686",
+    "type": "movie",
+    "name": "Dos tontos muy tontos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oJSYzIRoJLqNcMMgy8ErCJjSJf9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8uBTDGRcNHhYChcoazP5rleRME7.jpg",
+    "releaseInfo": "1994",
+    "description": "La vida de Lloyd y Harry, dos amigos de una estupidez supina, es un auténtico desastre. El primero trabaja como chófer de una limousina, y el segundo se dedica a transportar perros. Cuando Lloyd se enamora de una chica de buena posición, que deja olvidado un maletín en el coche, los dos amigos emprenden un viaje por todo el país para devolvérselo.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0109686",
+    "trailers": [
+      {
+        "source": "WEyOfeeQ2Hg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dos tontos muy tontos (Serious Feather)",
+        "description": "Behind the Scenes: Dumb and Dumber (Farrelly, 1994) with Jim Carrey and Jeff Daniels"
+      },
+      {
+        "source": "wWBsRJguJqg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tonto y Retonto - Pajarito, puedes decir pajarito."
+      },
+      {
+        "source": "OyJhN2Es7Cw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "j18RMmxT78c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "-UY1Bezv8hM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Pretty Bird"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WEyOfeeQ2Hg",
+        "title": "Making Of — Dos tontos muy tontos (Serious Feather)",
+        "description": "Behind the Scenes: Dumb and Dumber (Farrelly, 1994) with Jim Carrey and Jeff Daniels"
+      },
+      {
+        "ytId": "wWBsRJguJqg",
+        "title": "Tonto y Retonto - Pajarito, puedes decir pajarito."
+      },
+      {
+        "ytId": "OyJhN2Es7Cw",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "j18RMmxT78c",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "-UY1Bezv8hM",
+        "title": "Pretty Bird"
+      }
+    ]
+  }
+}

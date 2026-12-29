@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0170016",
+    "type": "movie",
+    "name": "El Grinch",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+    "releaseInfo": "2000",
+    "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0170016",
+    "trailers": [
+      {
+        "source": "6IiB-eytX4U",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El Grinch (Serious Feather)",
+        "description": "Behind the Scenes: How the Grinch Stole Christmas (Howard, 2000) with Jim Carrey and Taylor Momsen"
+      },
+      {
+        "source": "SL0YugjtkiI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Grinch (Trailer)"
+      },
+      {
+        "source": "UnyPPS1Z-Vs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary Trailer"
+      },
+      {
+        "source": "YQV5Pr7pWtM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "BI9NJoZP-SA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6IiB-eytX4U",
+        "title": "Making Of — El Grinch (Serious Feather)",
+        "description": "Behind the Scenes: How the Grinch Stole Christmas (Howard, 2000) with Jim Carrey and Taylor Momsen"
+      },
+      {
+        "ytId": "SL0YugjtkiI",
+        "title": "El Grinch (Trailer)"
+      },
+      {
+        "ytId": "UnyPPS1Z-Vs",
+        "title": "25th Anniversary Trailer"
+      },
+      {
+        "ytId": "YQV5Pr7pWtM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "BI9NJoZP-SA",
+        "title": "Fathom Events Spot"
+      }
+    ]
+  }
+}

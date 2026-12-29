@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0084287",
+    "type": "movie",
+    "name": "Made in Britain",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4knR2kM9WYSwb0UVArlwA8MbFf5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ozqCSHGpJz0cZmNS6yVFX0sWGMw.jpg",
+    "releaseInfo": "1983",
+    "description": "Trevor es un chaval de 16 años cuyo temperamento está marcado por la violencia y el odio xenófobo, sin ningún respeto por la autoridad. Pasa casi tanto tiempo robando coches como sentado en el centro de detención donde le mandan cada vez que le pillan. En el centro, intentarán sin éxito hacer que respete las normas sociales.",
+    "genres": [
+      "Película de TV",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0084287",
+    "trailers": [
+      {
+        "source": "IFhU3wtcY78",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Made in Britain (Serious Feather)",
+        "description": "Behind the Scenes: Made in Britain (Clarke, 1983) with Tim Roth and Terry Richards"
+      },
+      {
+        "source": "7g48giVjmf0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Made in Britain Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IFhU3wtcY78",
+        "title": "Making Of — Made in Britain (Serious Feather)",
+        "description": "Behind the Scenes: Made in Britain (Clarke, 1983) with Tim Roth and Terry Richards"
+      },
+      {
+        "ytId": "7g48giVjmf0",
+        "title": "Made in Britain Trailer"
+      }
+    ]
+  }
+}

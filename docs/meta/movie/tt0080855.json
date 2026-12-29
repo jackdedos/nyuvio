@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0080855",
+    "type": "movie",
+    "name": "La puerta del cielo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uDBkPS7hCWFdvKRadUn7QvbX1EN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/v0DsJiF7LAeJtqFObQfq3eU6rag.jpg",
+    "releaseInfo": "1980",
+    "description": "En el verano de 1870, Averill e Irvine terminan sus estudios en la Universidad de Harvard. Veinte años después, viven en circunstancias muy distintas. Averill, más serio y visiblemente más viejo, se ha convertido en un \"marshall\" federal. Por su parte, Irvine, destruido y arruinado por la bebida, pero todavía en su sano juicio, es miembro de la asociación Stock Growers Agricultores, que está involucrada en un conflicto.",
+    "genres": [
+      "Drama",
+      "Western",
+      "Historia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0080855",
+    "trailers": [
+      {
+        "source": "xf3uvEfBdx0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La puerta del cielo (Serious Feather)",
+        "description": "Behind the Scenes: Heaven's Gate (Cimino, 1980) with Kris Kristofferson and Christopher Walken"
+      },
+      {
+        "source": "3Q3dHN9uWTY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "YmTI3xYO6mQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-release Trailer"
+      },
+      {
+        "source": "GH764Zg5Y7k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "How To Catch Wolves With Your Bare Hands"
+      },
+      {
+        "source": "ViVy4I-JnCY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "James & Ella’s Waltz"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xf3uvEfBdx0",
+        "title": "Making Of — La puerta del cielo (Serious Feather)",
+        "description": "Behind the Scenes: Heaven's Gate (Cimino, 1980) with Kris Kristofferson and Christopher Walken"
+      },
+      {
+        "ytId": "3Q3dHN9uWTY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "YmTI3xYO6mQ",
+        "title": "Re-release Trailer"
+      },
+      {
+        "ytId": "GH764Zg5Y7k",
+        "title": "How To Catch Wolves With Your Bare Hands"
+      },
+      {
+        "ytId": "ViVy4I-JnCY",
+        "title": "James & Ella’s Waltz"
+      }
+    ]
+  }
+}

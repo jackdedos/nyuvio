@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0100814",
+    "type": "movie",
+    "name": "Temblores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gGg2haDaZF3vklYQXPPQ6ccCNj0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3L3DUwfRLW18OUiLSdmovfICyY3.jpg",
+    "releaseInfo": "1990",
+    "description": "En Perfección, un pequeño pueblo al borde del desierto de Nevada, algo parece suceder debajo de la tierra. Cuando las líneas telefónicas y las carreteras quedan cortadas, los habitantes comienzan a sentir pánico, pues todo parece indicar que hay algo vivo y terrorífico bajo las arenas del desierto.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0100814",
+    "trailers": [
+      {
+        "source": "2Fo1hC42_bU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Temblores (Serious Feather)",
+        "description": "Behind the Scenes: Tremors (Underwood, 1990) with Kevin Bacon and Fred Ward"
+      },
+      {
+        "source": "msngBcC75LI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "UeSd1GoUW-M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Broke Into The Wrong Rec Room!\" | Tremors (1990)"
+      },
+      {
+        "source": "ORQ41I6lWYY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Fishing With Dynamite | Tremors (1990)"
+      },
+      {
+        "source": "uJIBJPVVABs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Break In Walter's Store | Tremors (1990)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2Fo1hC42_bU",
+        "title": "Making Of — Temblores (Serious Feather)",
+        "description": "Behind the Scenes: Tremors (Underwood, 1990) with Kevin Bacon and Fred Ward"
+      },
+      {
+        "ytId": "msngBcC75LI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "UeSd1GoUW-M",
+        "title": "\"Broke Into The Wrong Rec Room!\" | Tremors (1990)"
+      },
+      {
+        "ytId": "ORQ41I6lWYY",
+        "title": "Fishing With Dynamite | Tremors (1990)"
+      },
+      {
+        "ytId": "uJIBJPVVABs",
+        "title": "Break In Walter's Store | Tremors (1990)"
+      }
+    ]
+  }
+}

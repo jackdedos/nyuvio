@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0078841",
+    "type": "movie",
+    "name": "Bienvenido Mr. Chance",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vjVUeQluMfAwbP5MFwDVULTKmu5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hddFwpiSpmAsVtCvKuKEUEmXAlr.jpg",
+    "releaseInfo": "1979",
+    "description": "Chance es un hombre peculiar. Su vida se reduce a cuidar el jardín de la mansión de un hombre adinerado y a ver la televisión el resto del día. Pero, cuando el dueño de la casa muere y Chance es despedido, no está preparado para hacer frente al mundo exterior. Tiene, sin embargo, la suerte de conocer a Eve, una buena mujer que lo acoge en su casa. Lo paradójico es que, poco a poco, este hombre analfabeto conseguirá engañar a muchos haciéndoles creer que es un gran político.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0078841",
+    "trailers": [
+      {
+        "source": "8zcYa7ExiMg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Bienvenido Mr. Chance (Serious Feather)",
+        "description": "Behind the Scenes: Being There (Ashby, 1979) with Peter Sellers and Shirley MacLaine"
+      },
+      {
+        "source": "oOOghKacg40",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "V-x9U5CAYao",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Final Scene: Walking On Water"
+      },
+      {
+        "source": "jOTeqjbWoC0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Being There (1979) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8zcYa7ExiMg",
+        "title": "Making Of — Bienvenido Mr. Chance (Serious Feather)",
+        "description": "Behind the Scenes: Being There (Ashby, 1979) with Peter Sellers and Shirley MacLaine"
+      },
+      {
+        "ytId": "oOOghKacg40",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "V-x9U5CAYao",
+        "title": "Final Scene: Walking On Water"
+      },
+      {
+        "ytId": "jOTeqjbWoC0",
+        "title": "Being There (1979) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

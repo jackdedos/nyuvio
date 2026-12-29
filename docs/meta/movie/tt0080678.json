@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0080678",
+    "type": "movie",
+    "name": "El hombre elefante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4LcuKThKDHtERDV27xXr8hJvMNm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yiwSVKLj1iJlzY11g8mlFcMe7gY.jpg",
+    "releaseInfo": "1980",
+    "description": "A finales del siglo XIX, el doctor Frederick Treves descubre en un circo a un hombre llamado John Merrick. Se trata de un ciudadano británico con la cabeza monstruosamente deformada, que vive en una situación de constante humillación y sufrimiento al ser exhibido diariamente como una atracción de feria.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0080678",
+    "trailers": [
+      {
+        "source": "I7mSDv1WDgo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El hombre elefante (Serious Feather)",
+        "description": "Behind the Scenes: The Elephant Man (Lynch, 1980) with Anthony Hopkins and John Hurt"
+      },
+      {
+        "source": "fuN3-e-8P5k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El hombre elefante | Tráiler español VOSE | Avalon"
+      },
+      {
+        "source": "kxb_1457gGs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 40th Anniversary Restoration Trailer"
+      },
+      {
+        "source": "AF9gNKJi79g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "pjIdxoAcSUk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Emotional scene from THE ELEPHANT MAN"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "I7mSDv1WDgo",
+        "title": "Making Of — El hombre elefante (Serious Feather)",
+        "description": "Behind the Scenes: The Elephant Man (Lynch, 1980) with Anthony Hopkins and John Hurt"
+      },
+      {
+        "ytId": "fuN3-e-8P5k",
+        "title": "El hombre elefante | Tráiler español VOSE | Avalon"
+      },
+      {
+        "ytId": "kxb_1457gGs",
+        "title": "Official 40th Anniversary Restoration Trailer"
+      },
+      {
+        "ytId": "AF9gNKJi79g",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "pjIdxoAcSUk",
+        "title": "Emotional scene from THE ELEPHANT MAN"
+      }
+    ]
+  }
+}

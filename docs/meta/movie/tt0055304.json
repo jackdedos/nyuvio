@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0055304",
+    "type": "movie",
+    "name": "El péndulo de la muerte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8o9BzlUUsKIjt8j1F7WMAiBtRq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lmGgzIXXWcGgHF4SpwDyfg7ql5T.jpg",
+    "releaseInfo": "1961",
+    "description": "Francis Barnard llega a un siniestro castillo para averiguar la causa de la muerte de su hermana Elizabeth, esposa del atormentado Nicolás Medina, hijo de un cruel inquisidor español.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0055304",
+    "trailers": [
+      {
+        "source": "VfdVO6feVKk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El péndulo de la muerte (Serious Feather)",
+        "description": "Behind the Scenes: The Pit and the Pendulum (Corman, 1961) with Vincent Price and Barbara Steele"
+      },
+      {
+        "source": "8WvtaqAcTZg",
+        "type": "Clip",
+        "lang": "es",
+        "name": "El péndulo de la muerte (1961) de Roger Corman (El Despotricador Cinéfilo)"
+      },
+      {
+        "source": "QChBy15UiTs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer - The Pit and the Pendulum (Vincent Price)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VfdVO6feVKk",
+        "title": "Making Of — El péndulo de la muerte (Serious Feather)",
+        "description": "Behind the Scenes: The Pit and the Pendulum (Corman, 1961) with Vincent Price and Barbara Steele"
+      },
+      {
+        "ytId": "8WvtaqAcTZg",
+        "title": "El péndulo de la muerte (1961) de Roger Corman (El Despotricador Cinéfilo)"
+      },
+      {
+        "ytId": "QChBy15UiTs",
+        "title": "Theatrical Trailer - The Pit and the Pendulum (Vincent Price)"
+      }
+    ]
+  }
+}

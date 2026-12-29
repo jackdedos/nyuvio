@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0072308",
+    "type": "movie",
+    "name": "El coloso en llamas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7ktKwJnZp87FjT23CEpAC7y8h7o.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gT3hatcFDbZWUlLZ7TClRDhZ9Pa.jpg",
+    "releaseInfo": "1974",
+    "description": "La noche en que se inaugura un gigantesco rascacielos de 138 plantas en la ciudad de San Francisco y se celebra una fiesta a la que acude un amplio grupo de personas, que incluye a las autoridades locales y a las principales personalidades de la ciudad, un cortocircuito en el piso 81 genera un terrible incendio que termina en tragedia.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0072308",
+    "trailers": [
+      {
+        "source": "nfFdGHk_nCg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El coloso en llamas (Serious Feather)",
+        "description": "Behind the Scenes: The Towering Inferno (Guillermin, 1974) with Paul Newman and Steve McQueen"
+      },
+      {
+        "source": "nyTqrtZFWeQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Towering Inferno (1974) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nfFdGHk_nCg",
+        "title": "Making Of — El coloso en llamas (Serious Feather)",
+        "description": "Behind the Scenes: The Towering Inferno (Guillermin, 1974) with Paul Newman and Steve McQueen"
+      },
+      {
+        "ytId": "nyTqrtZFWeQ",
+        "title": "The Towering Inferno (1974) - Trailer"
+      }
+    ]
+  }
+}

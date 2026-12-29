@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0095953",
+    "type": "movie",
+    "name": "Rain Man",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mPX2v7MbalB9FbGsUylKW91J68E.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/b3tos7Tsd6lsTe52Nn4TMrEQg65.jpg",
+    "releaseInfo": "1988",
+    "description": "Charlie Babbitt, un joven sin corazón, espera recibir una considerable herencia tras la muerte de su padre, del que estaba distanciado. Sin embargo, alguien a quien Charlie no ha tenido en absoluto en cuenta, su hermano mayor Raymond, recluido en una institución medica, recibe toda la fortuna del testamento. Raymond es un autista con capacidad mental limitada en algunos aspectos, pero con dotes de genio en otros.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0095953",
+    "trailers": [
+      {
+        "source": "KtTmq-bFCsU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Rain Man (Serious Feather)",
+        "description": "Behind the Scenes: Rain Man (Levinson, 1988) with Dustin Hoffman and Tom Cruise"
+      },
+      {
+        "source": "wwmctS4nldM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "10t45xhMzb0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "How Many Toothpicks?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KtTmq-bFCsU",
+        "title": "Making Of — Rain Man (Serious Feather)",
+        "description": "Behind the Scenes: Rain Man (Levinson, 1988) with Dustin Hoffman and Tom Cruise"
+      },
+      {
+        "ytId": "wwmctS4nldM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "10t45xhMzb0",
+        "title": "How Many Toothpicks?"
+      }
+    ]
+  }
+}

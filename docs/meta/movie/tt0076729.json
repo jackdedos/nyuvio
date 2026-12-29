@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0076729",
+    "type": "movie",
+    "name": "Los caraduras",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1QhXk2eyso4DvB8Viw70fJUWlwB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5P7uWjqxprRWVbKJFgxZs4iJOrU.jpg",
+    "releaseInfo": "1977",
+    "description": "Bandit, el camionero rey de la carretera, se enfrenta a todo un reto, recoger un camión de cerveza en Texarkana, el lugar más cercano donde se puede vender legalmente esa bebida, y conducirlo a través del país hasta Atlanta en solo 48 horas. ¿La recompensa? ¡80.000 dólares! ¿El resultado? La persecución y los accidentes de coches más salvajes jamás vistos. ¿El motivo? Un sheriff de Texas, Buford T. Justice alias \"Smokey\", obsesionado con capturar al escurridizo Bandit, desde que la novia de su hijo lo abandonara por el rey de la carretera.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0076729",
+    "trailers": [
+      {
+        "source": "7n2y6io79hk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los caraduras (Serious Feather)",
+        "description": "Behind the Scenes: Smokey and the Bandit (Needham, 1977) with Burt Reynolds and Sally Field"
+      },
+      {
+        "source": "l-H-uCm_WPU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "“For The Money, For The Glory” - Extended Preview"
+      },
+      {
+        "source": "-urHZC1hahk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"A Diablo Sandwich and a Dr Pepper!\" - Full Scene"
+      },
+      {
+        "source": "3U7j296Nxcs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Smokey and the Bandit (1977) - Trailer HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7n2y6io79hk",
+        "title": "Making Of — Los caraduras (Serious Feather)",
+        "description": "Behind the Scenes: Smokey and the Bandit (Needham, 1977) with Burt Reynolds and Sally Field"
+      },
+      {
+        "ytId": "l-H-uCm_WPU",
+        "title": "“For The Money, For The Glory” - Extended Preview"
+      },
+      {
+        "ytId": "-urHZC1hahk",
+        "title": "\"A Diablo Sandwich and a Dr Pepper!\" - Full Scene"
+      },
+      {
+        "ytId": "3U7j296Nxcs",
+        "title": "Smokey and the Bandit (1977) - Trailer HD 1080p"
+      }
+    ]
+  }
+}

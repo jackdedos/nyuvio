@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0942385",
+    "type": "movie",
+    "name": "Tropic Thunder, ¡una guerra muy perra!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rETp4g3xc3Zt8L3lMgFPsb1bKQC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4pLi4QMm0MZ9TSoF3l8qQmY9HNO.jpg",
+    "releaseInfo": "2008",
+    "description": "En la selva del sureste de Asia se rueda una superproducción sobre la guerra de Vietnam en la que intervienen varias estrellas: Kirk Lazarus, un actor que ha ganado tres Oscar; Jeff Portnoy, estrella de una popular y grosera saga de películas, Alpa Chino, estrella del hip-hop metido a actor, y el novato Kevin Sandusky. A medida que avanza el rodaje, las cosas van de mal en peor, sobre todo para Damien, el director de la cinta. Llega un momento en que los actores, perdidos en mitad de la jungla, llegan a creer que Damien sigue rodando con cámaras ocultas; lo cierto es que están realmente perdidos y tienen que enfrentarse a una verdadera guerra y actuar como si fueran auténticos soldados si quieren salir con vida de ese infierno.",
+    "genres": [
+      "Comedia",
+      "Bélica",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0942385",
+    "trailers": [
+      {
+        "source": "z9pTDcaKeYA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Tropic Thunder, ¡una guerra muy perra! (Serious Feather)",
+        "description": "Behind the Scenes: Tropic Thunder (Stiller, 2008) with Ben Stiller and Robert Downey Jr."
+      },
+      {
+        "source": "ASJvlHExnMA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "TROPIC THUNDER (2008) | Theatrical Trailer"
+      },
+      {
+        "source": "lfeo12qvxxw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "TROPIC THUNDER (2008) | Red Band Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "z9pTDcaKeYA",
+        "title": "Making Of — Tropic Thunder, ¡una guerra muy perra! (Serious Feather)",
+        "description": "Behind the Scenes: Tropic Thunder (Stiller, 2008) with Ben Stiller and Robert Downey Jr."
+      },
+      {
+        "ytId": "ASJvlHExnMA",
+        "title": "TROPIC THUNDER (2008) | Theatrical Trailer"
+      },
+      {
+        "ytId": "lfeo12qvxxw",
+        "title": "TROPIC THUNDER (2008) | Red Band Trailer"
+      }
+    ]
+  }
+}

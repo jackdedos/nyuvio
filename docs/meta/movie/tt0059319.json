@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0059319",
+    "type": "movie",
+    "name": "Ipcress",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/86N5UgRWswSUz9m1mApak0Utf97.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/w9j0ec619bykL0i9ED1LZXiUy9.jpg",
+    "releaseInfo": "1965",
+    "description": "A Harry Palmer no le gusta el mundo del espionaje, pero no conoce otro tipo de vida. En esta ocasión, la misión de Harry consiste en localizar al doctor Aubrey Richards, que ha desaparecido teniendo en su poder un valioso archivo que puede haber llegado a manos del enemigo. El gobierno también teme que Richards haya sido sometido a un lavado de cerebro, como ya había pasado con otros dos científicos británicos...",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0059319",
+    "trailers": [
+      {
+        "source": "mDjvJZfpvr0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ipcress (Serious Feather)",
+        "description": "Behind the Scenes: The Ipcress File (Furie, 1965) with Michael Caine and Nigel Green"
+      },
+      {
+        "source": "pM_ZdfzwgY8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "EHbvZ1FBqjI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ipcress File (1965) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mDjvJZfpvr0",
+        "title": "Making Of — Ipcress (Serious Feather)",
+        "description": "Behind the Scenes: The Ipcress File (Furie, 1965) with Michael Caine and Nigel Green"
+      },
+      {
+        "ytId": "pM_ZdfzwgY8",
+        "title": "Clip"
+      },
+      {
+        "ytId": "EHbvZ1FBqjI",
+        "title": "The Ipcress File (1965) Original Trailer [HD]"
+      }
+    ]
+  }
+}

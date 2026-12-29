@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0080009",
+    "type": "movie",
+    "name": "Tess",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kqj85CXA41qPwYBE1ndXkGfDwOb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hEVAABU2c86MU42jlnGRM9FcCq5.jpg",
+    "releaseInfo": "1979",
+    "description": "En Inglaterra, a finales del siglo XIX, la humilde familia Durbeyfield descubre que en realidad desciende del ilustre clan de los d'Urberville. La hermosa y joven hija Durbeyfield, Tess, es enviada a la cercana mansión de los d'Urberville para retomar la relación con sus ricos parientes. Así comienza la entrada de la inocente Tess en un juego de ilusiones y seducciones en el que podría encontrar al amor de su vida.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0080009",
+    "trailers": [
+      {
+        "source": "IEylmJ-bxwY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Tess (Serious Feather)",
+        "description": "Behind the Scenes: Tess (Polanski, 1979) with Nastassja Kinski and Peter Firth"
+      },
+      {
+        "source": "lpWLhVkZb-g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Nastassja Kinski in Tess"
+      },
+      {
+        "source": "hKZQ7xJvTgA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IEylmJ-bxwY",
+        "title": "Making Of — Tess (Serious Feather)",
+        "description": "Behind the Scenes: Tess (Polanski, 1979) with Nastassja Kinski and Peter Firth"
+      },
+      {
+        "ytId": "lpWLhVkZb-g",
+        "title": "Nastassja Kinski in Tess"
+      },
+      {
+        "ytId": "hKZQ7xJvTgA",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

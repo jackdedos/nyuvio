@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0061452",
+    "type": "movie",
+    "name": "Casino Royale",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5mXtdNHRv3rckWq9KkZ0Qf2ng5v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9VwBq0txiiCaoOlTZb2q9PWasVR.jpg",
+    "releaseInfo": "1967",
+    "description": "James Bond, en su dorado retiro, se deja convencer por una delegación de las grandes potencias para participar en una investigación sobre la SMERSH, una misteriosa organización internacional que pretende acabar con la estabilidad mundial.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Comedia"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0061452",
+    "trailers": [
+      {
+        "source": "8qap7PlpltQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Casino Royale (Serious Feather)",
+        "description": "Behind the Scenes: Casino Royale (Hughes et al, 1967) with David Niven and Peter Sellers"
+      },
+      {
+        "source": "e_YndB3k170",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "CASINO ROYALE Official Trailer [1967]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8qap7PlpltQ",
+        "title": "Making Of — Casino Royale (Serious Feather)",
+        "description": "Behind the Scenes: Casino Royale (Hughes et al, 1967) with David Niven and Peter Sellers"
+      },
+      {
+        "ytId": "e_YndB3k170",
+        "title": "CASINO ROYALE Official Trailer [1967]"
+      }
+    ]
+  }
+}

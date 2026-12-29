@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0087363",
+    "type": "movie",
+    "name": "Gremlins",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/73Lf0JYHyWyZQGu04wvzzM3hh0l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+    "releaseInfo": "1984",
+    "description": "Rand es un viajante que un día regala a su hijo Billy una tierna y extraña criatura, un mogwai. El inocente regalo, sin embargo, será el origen de toda una ola de gamberradas y fechorías en un pequeño pueblo de Estados Unidos. Todo empieza cuando son infringidas, una tras otra, las tres reglas básicas que deben seguirse para cuidar a un mogwai: no darle de comer después de medianoche, no mojarlo y evitar que le dé la luz del Sol.",
+    "genres": [
+      "Fantasía",
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0087363",
+    "trailers": [
+      {
+        "source": "T62xBSVlNR8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Gremlins (Serious Feather)",
+        "description": "Behind the Scenes: Gremlins (Dante, 1984) with Zach Galligan and Phoebe Cates"
+      },
+      {
+        "source": "XXxC0Geijzs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER gremlins"
+      },
+      {
+        "source": "PXXZx6skXrw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "GEu13j7hOvQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "26TJGkNzceA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rerelease Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "T62xBSVlNR8",
+        "title": "Making Of — Gremlins (Serious Feather)",
+        "description": "Behind the Scenes: Gremlins (Dante, 1984) with Zach Galligan and Phoebe Cates"
+      },
+      {
+        "ytId": "XXxC0Geijzs",
+        "title": "TRAILER gremlins"
+      },
+      {
+        "ytId": "PXXZx6skXrw",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "GEu13j7hOvQ",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "26TJGkNzceA",
+        "title": "Rerelease Trailer"
+      }
+    ]
+  }
+}

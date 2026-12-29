@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0076740",
+    "type": "movie",
+    "name": "Carga maldita",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bQDI2LFEoNJWgmsQIaVvfV0jnOi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g7prwSflNODkHZI6792MYoU4qoh.jpg",
+    "releaseInfo": "1977",
+    "description": "Cuatro hombres de diferente nacionalidad, escondidos de su pasado en una remota ciudad sudamericana, se unen para transportar una peligrosa carga de dinamita a través de la selva.  Remake de \"El salario del miedo\", de Clouzot (1953).",
+    "genres": [
+      "Suspense",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0076740",
+    "trailers": [
+      {
+        "source": "YsN-gGuJs-U",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Carga maldita (Serious Feather)",
+        "description": "Behind the Scenes: Sorcerer (Friedkin, 1977) with Roy Scheider and Bruno Cremer"
+      },
+      {
+        "source": "Hqc4R0b9Zac",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Broken Bridge"
+      },
+      {
+        "source": "RlfJcU3nnl8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sorcerer (Modern Trailer)"
+      },
+      {
+        "source": "394A13kSfLs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "William Friedkin's SORCERER - HD Trailer!  The Lost Classic at the Warren Oldtown Theatre!"
+      },
+      {
+        "source": "3BDbIzovuos",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sorcerer 1977 trailer HD remaster"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YsN-gGuJs-U",
+        "title": "Making Of — Carga maldita (Serious Feather)",
+        "description": "Behind the Scenes: Sorcerer (Friedkin, 1977) with Roy Scheider and Bruno Cremer"
+      },
+      {
+        "ytId": "Hqc4R0b9Zac",
+        "title": "Broken Bridge"
+      },
+      {
+        "ytId": "RlfJcU3nnl8",
+        "title": "Sorcerer (Modern Trailer)"
+      },
+      {
+        "ytId": "394A13kSfLs",
+        "title": "William Friedkin's SORCERER - HD Trailer!  The Lost Classic at the Warren Oldtown Theatre!"
+      },
+      {
+        "ytId": "3BDbIzovuos",
+        "title": "Sorcerer 1977 trailer HD remaster"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0087553",
+    "type": "movie",
+    "name": "Los gritos del silencio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qo5q1bZI1kCPOZroV1Fx5f1ozAU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c7OeJd34rc9bI1DXqd4ucb1wVrf.jpg",
+    "releaseInfo": "1984",
+    "description": "Sydney es un periodista del \"The New York Times\" enviado a Camboya en 1972 como corresponsal de guerra. Una vez allí, conoce a Dith Pran, un nativo que le sirve de guía e intérprete durante la guerra. En 1975, al caer el gobierno camboyano, los EE.UU. se retiran del país, y toda la familia de Pran emigra a Norteamérica excepto él, que decide quedarse con el periodista para seguir ayudándole. Ambos viven refugiados en la embajada francesa, pero cuando deciden abandonar Camboya, el ejército revolucionario prohíbe salir del país a Pran, que es recluido en un campo de concentración.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0087553",
+    "trailers": [
+      {
+        "source": "BzZj_Bh27d4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los gritos del silencio (Serious Feather)",
+        "description": "Behind the Scenes: The Killing Fields (Joffé, 1984) with Sam Waterston and Haing S. Ngor"
+      },
+      {
+        "source": "veocZuzDT7U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K UHD + Blu-ray Limited Edition hardbox Trailer"
+      },
+      {
+        "source": "mTfqXmVVjPU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      },
+      {
+        "source": "lCYiMgX2QMs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Escape Through the Killing Fields"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BzZj_Bh27d4",
+        "title": "Making Of — Los gritos del silencio (Serious Feather)",
+        "description": "Behind the Scenes: The Killing Fields (Joffé, 1984) with Sam Waterston and Haing S. Ngor"
+      },
+      {
+        "ytId": "veocZuzDT7U",
+        "title": "4K UHD + Blu-ray Limited Edition hardbox Trailer"
+      },
+      {
+        "ytId": "mTfqXmVVjPU",
+        "title": "Trailer #1"
+      },
+      {
+        "ytId": "lCYiMgX2QMs",
+        "title": "Escape Through the Killing Fields"
+      }
+    ]
+  }
+}

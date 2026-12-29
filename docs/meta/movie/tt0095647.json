@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0095647",
+    "type": "movie",
+    "name": "Arde Mississippi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2KcLTGJaY2wD6jaZrOra36Eekqz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sYpNbnOlIKW5nlrPDFOGpnCUlz9.jpg",
+    "releaseInfo": "1988",
+    "description": "En 1964, en un pueblo sureño, donde el racismo está profundamente arraigado y el Ku Klux Klan sigue celebrando sus ritos y reuniones, tres activistas defensores de los derechos humanos desaparecen sin dejar rastro. Dos agentes del FBI, de caracteres muy diferentes, se harán cargo de la investigación. Allí chocarán con un comisario racista.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0095647",
+    "trailers": [
+      {
+        "source": "g5jWeJYV2XY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Arde Mississippi (Serious Feather)",
+        "description": "Behind the Scenes: Mississippi Burning (Parker, 1988) with Gene Hackman and Willem Dafoe"
+      },
+      {
+        "source": "0nxToB95XJg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "udhzc8YTqP0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Talking To The Locals"
+      },
+      {
+        "source": "gXLf3aafQRE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Agents Find The Missing Teen's Car"
+      },
+      {
+        "source": "AldzuR42sWo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Agent Anderson Investigates The Barbershop"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g5jWeJYV2XY",
+        "title": "Making Of — Arde Mississippi (Serious Feather)",
+        "description": "Behind the Scenes: Mississippi Burning (Parker, 1988) with Gene Hackman and Willem Dafoe"
+      },
+      {
+        "ytId": "0nxToB95XJg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "udhzc8YTqP0",
+        "title": "Talking To The Locals"
+      },
+      {
+        "ytId": "gXLf3aafQRE",
+        "title": "The Agents Find The Missing Teen's Car"
+      },
+      {
+        "ytId": "AldzuR42sWo",
+        "title": "Agent Anderson Investigates The Barbershop"
+      }
+    ]
+  }
+}

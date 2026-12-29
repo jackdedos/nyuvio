@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0100157",
+    "type": "movie",
+    "name": "Misery",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eyfEYdJlKKWD9NlMxj3ebphv0Ts.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rUAn3Ul1tL7JXMjZ951UOI3F0UA.jpg",
+    "releaseInfo": "1990",
+    "description": "Un escritor llamado Paul Sheldon lleva años malgastando su talento con unas románticas historias, de gran éxito comercial, cuya protagonista es una mujer llamada Misery. Decidido a acabar con esta situación, mata al personaje y se refugia en Colorado para escribir una novela seria. Terminado su trabajo, emprende el regreso, pero en una carretera de montaña, pierde el control de su coche y sufre un grave accidente. Annie Wilkes, una brusca e impetuosa mujer, gran admiradora suya, lo rescata, se lo lleva a su casa y lo cuida con esmero. Obsesionada con el personaje de Misery, retiene a Sheldon para obligarlo a escribir una nueva historia en la que resucite al personaje.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0100157",
+    "trailers": [
+      {
+        "source": "1-abjQbGIwc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Misery (Serious Feather)",
+        "description": "Behind the Scenes: Misery (Reiner, 1990) with James Caan and Kathy Bates"
+      },
+      {
+        "source": "qM20YWFOGgY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "pK688v_xFxc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "9HU-RfV7QA0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "XHQ9CPRfDsw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1-abjQbGIwc",
+        "title": "Making Of — Misery (Serious Feather)",
+        "description": "Behind the Scenes: Misery (Reiner, 1990) with James Caan and Kathy Bates"
+      },
+      {
+        "ytId": "qM20YWFOGgY",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "pK688v_xFxc",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "9HU-RfV7QA0",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "XHQ9CPRfDsw",
+        "title": "Official Trailer #1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0065724",
+    "type": "movie",
+    "name": "Mi vida es mi vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gsEPayncbQETdSG3DPHivtATNhg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y7pnEmBotaowRY0o8V33r4JuRNS.jpg",
+    "releaseInfo": "1970",
+    "description": "Robert Dupea, que fue un niño prodigio como pianista, trabaja en unas explotaciones petrolíferas. Cuando vuelve a ver a su hermana, convertida en una famosa pianista, decide volver a sus orígenes y al camino que abandonó.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0065724",
+    "trailers": [
+      {
+        "source": "5IBatlmIcuo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Mi vida es mi vida (Serious Feather)",
+        "description": "Behind the Scenes: Five Easy Pieces (Rafelson, 1970) with Jack Nicholson and Karen Black"
+      },
+      {
+        "source": "VkcXtLz-BaM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "PIYMRqq7cJA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Three Reasons: FIVE EASY PIECES"
+      },
+      {
+        "source": "HwBz5xxdn20",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Five Easy Pieces (1970) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5IBatlmIcuo",
+        "title": "Making Of — Mi vida es mi vida (Serious Feather)",
+        "description": "Behind the Scenes: Five Easy Pieces (Rafelson, 1970) with Jack Nicholson and Karen Black"
+      },
+      {
+        "ytId": "VkcXtLz-BaM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "PIYMRqq7cJA",
+        "title": "Three Reasons: FIVE EASY PIECES"
+      },
+      {
+        "ytId": "HwBz5xxdn20",
+        "title": "Five Easy Pieces (1970) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

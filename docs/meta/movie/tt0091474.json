@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0091474",
+    "type": "movie",
+    "name": "Hunter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wmHocNihxPpngL6wJ32ec63SEux.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zOO8GRa02x9o1iGOIIAJD50YcMW.jpg",
+    "releaseInfo": "1986",
+    "description": "Will Graham (William Petersen) regresa a la policía persuadido por un compañero. Encargado de la difícil tarea de dar caza a un escurridizo asesino que ataca sólo los días de luna llena, Graham decide emplear métodos poco convencionales. De este modo, recurre al doctor Hannibal Lecter (Brian Cox), otro asesino en serie, para entrar en la mente del asesino, pero esto le llevará a estar expuesto a la inteligencia de un genio poniendo en peligro su salud mental.",
+    "genres": [
+      "Crimen",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0091474",
+    "trailers": [
+      {
+        "source": "aSzaaAtIiwE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Hunter (Serious Feather)",
+        "description": "Behind the Scenes: Manhunter (Mann, 1986) with William Petersen and Tom Noonan"
+      },
+      {
+        "source": "fywNBuzD2SU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Final Cut | Official Trailer"
+      },
+      {
+        "source": "zrwMd5snOk8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "XC9Y3OhwWCo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K UHD & Blu-ray Promo Trailer"
+      },
+      {
+        "source": "LbleF1Sql6s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Graham vs. Lecktor Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aSzaaAtIiwE",
+        "title": "Making Of — Hunter (Serious Feather)",
+        "description": "Behind the Scenes: Manhunter (Mann, 1986) with William Petersen and Tom Noonan"
+      },
+      {
+        "ytId": "fywNBuzD2SU",
+        "title": "The Final Cut | Official Trailer"
+      },
+      {
+        "ytId": "zrwMd5snOk8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "XC9Y3OhwWCo",
+        "title": "4K UHD & Blu-ray Promo Trailer"
+      },
+      {
+        "ytId": "LbleF1Sql6s",
+        "title": "Graham vs. Lecktor Clip"
+      }
+    ]
+  }
+}

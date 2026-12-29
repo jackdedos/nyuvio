@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0057372",
+    "type": "movie",
+    "name": "El profesor chiflado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/emO5eQK7szRVPlUZwf7dda9U0jc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kTgPUrv6jICp5CDDq5vS40zvVKX.jpg",
+    "releaseInfo": "1963",
+    "description": "Un profesor universitario de química no muy agraciado y con poco éxito en sus contactos sociales, Julius Kelp, inventa una fórmula que le convierte en otra persona muy diferente, arrogante y bien parecido, Buddy Love.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0057372",
+    "trailers": [
+      {
+        "source": "WNKdqisLCQk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El profesor chiflado (Serious Feather)",
+        "description": "Behind the Scenes: The Nutty Professor (Lewis, 1963) with Jerry Lewis and Stella Stevens"
+      },
+      {
+        "source": "1DUkGjWVOlc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Nutty Professor (1963) trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WNKdqisLCQk",
+        "title": "Making Of — El profesor chiflado (Serious Feather)",
+        "description": "Behind the Scenes: The Nutty Professor (Lewis, 1963) with Jerry Lewis and Stella Stevens"
+      },
+      {
+        "ytId": "1DUkGjWVOlc",
+        "title": "The Nutty Professor (1963) trailer"
+      }
+    ]
+  }
+}

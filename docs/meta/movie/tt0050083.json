@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0050083",
+    "type": "movie",
+    "name": "Doce hombres sin piedad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/t88XfoxO5cX3f0qaSxWsBS0Lc3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+    "releaseInfo": "1957",
+    "description": "Tras escuchar todos los testimonios y valorar las pruebas presentadas, un jurado popular compuesto por doce hombres tiene que decidir, por unanimidad, si absuelve o condena a muerte a un joven acusado de haber matado a su padre. Al principio, once están completamente convencidos de su culpabilidad y se inclinan por la condena, pero el que discrepa empieza a plantear dudas razonables que, poco a poco, van resquebrajando la inicial seguridad de los demás.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.6",
+    "imdb_id": "tt0050083",
+    "trailers": [
+      {
+        "source": "5MFgjm2QML4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Doce hombres sin piedad (Serious Feather)",
+        "description": "Behind the Scenes: 12 Angry Men (Lumet, 1957) with Henry Fonda and Lee J. Cobb"
+      },
+      {
+        "source": "TEN-2uTi2c0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "KhnmAwiHtzo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Henry Fonda Calls For a Secret Ballot | 12 Angry Men (1957) | TCM"
+      },
+      {
+        "source": "4_q_IA6LeUw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Knife Scene"
+      },
+      {
+        "source": "lhUoMSahX58",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Knife Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5MFgjm2QML4",
+        "title": "Making Of — Doce hombres sin piedad (Serious Feather)",
+        "description": "Behind the Scenes: 12 Angry Men (Lumet, 1957) with Henry Fonda and Lee J. Cobb"
+      },
+      {
+        "ytId": "TEN-2uTi2c0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "KhnmAwiHtzo",
+        "title": "Henry Fonda Calls For a Secret Ballot | 12 Angry Men (1957) | TCM"
+      },
+      {
+        "ytId": "4_q_IA6LeUw",
+        "title": "Knife Scene"
+      },
+      {
+        "ytId": "lhUoMSahX58",
+        "title": "Knife Scene"
+      }
+    ]
+  }
+}

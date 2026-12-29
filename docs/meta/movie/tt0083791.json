@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0083791",
+    "type": "movie",
+    "name": "Cristal oscuro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vNv1gozXLXkfWRQ4ppUJxYiQ8zb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dlIkuHYT977POygUBGZyOszFUB.jpg",
+    "releaseInfo": "1982",
+    "description": "En otro mundo, en otro tiempo... En la época de la fantasía... habitaban el mundo unos seres llamados Urskeks, que vivían en paz y armonía... Hasta que uno de ellos dañó el centro de su mundo, su más preciado tesoro: el Cristal Oscuro. Su mundo cambió a partir de ese momento. Los Urskeks se dividieron en dos razas, los sabios Místicos, que viven en continua meditación apartados de la sociedad, y los malvados Skeksis, quienes reinan sobre la tierra, dominando a todas las razas con su crueldad. Místicos y Skeksis viven interconectados: cada uno de ellos tiene una contrapartida en la raza opuesta. Así, cuando un Místico sufre una herida su Skeksis correspondiente recibe el mismo daño, y cuando muere un Skeksis muere un Místico del mismo modo, y viceversa.",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0083791",
+    "trailers": [
+      {
+        "source": "9pORaier4j8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cristal oscuro (Serious Feather)",
+        "description": "Behind the Scenes: The Dark Crystal (Henson/Oz, 1982) with Jim Henson and Frank Oz"
+      },
+      {
+        "source": "P5Dj3jhy7xM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Digital Trailer"
+      },
+      {
+        "source": "eaH6cOR8NKc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "GTPtptbQnVw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "40 Anniversary Spot"
+      },
+      {
+        "source": "vqY_4w3YnRc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9pORaier4j8",
+        "title": "Making Of — Cristal oscuro (Serious Feather)",
+        "description": "Behind the Scenes: The Dark Crystal (Henson/Oz, 1982) with Jim Henson and Frank Oz"
+      },
+      {
+        "ytId": "P5Dj3jhy7xM",
+        "title": "Digital Trailer"
+      },
+      {
+        "ytId": "eaH6cOR8NKc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "GTPtptbQnVw",
+        "title": "40 Anniversary Spot"
+      },
+      {
+        "ytId": "vqY_4w3YnRc",
+        "title": "Fathom Events Spot"
+      }
+    ]
+  }
+}

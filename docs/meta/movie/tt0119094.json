@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0119094",
+    "type": "movie",
+    "name": "Cara a cara",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/alizmPaRHq7sGHW5eoshoYzWjf9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tsSWHgaFlzzkp3o976juBZbmcs2.jpg",
+    "releaseInfo": "1997",
+    "description": "Para vengar la muerte de su hijo, el Agente del FBI San Archer se hace una peligrosa operación consistente en cambiar su cara por la del terrorista Castor Troy, que está en estado de coma. Peor cuando Castor despierta y toma la identidad de Sean, comienza para éste su peor pesadilla, teniendo que luchar no sólo por salvar su vida sino la de su mujer e hija.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0119094",
+    "trailers": [
+      {
+        "source": "TL9I0rkOIjA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cara a cara (Serious Feather)",
+        "description": "Behind the Scenes: Face/Off (Woo, 1997) with John Travolta and Nicolas Cage"
+      },
+      {
+        "source": "i4Vi61_Laxc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Cara a cara (Face/Off) (1997) Trailer español"
+      },
+      {
+        "source": "5SVNLZXQcP0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "FACE/OFF trailer (HD) Blast the Gates"
+      },
+      {
+        "source": "3zebJ_NoduE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TL9I0rkOIjA",
+        "title": "Making Of — Cara a cara (Serious Feather)",
+        "description": "Behind the Scenes: Face/Off (Woo, 1997) with John Travolta and Nicolas Cage"
+      },
+      {
+        "ytId": "i4Vi61_Laxc",
+        "title": "Cara a cara (Face/Off) (1997) Trailer español"
+      },
+      {
+        "ytId": "5SVNLZXQcP0",
+        "title": "FACE/OFF trailer (HD) Blast the Gates"
+      },
+      {
+        "ytId": "3zebJ_NoduE",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

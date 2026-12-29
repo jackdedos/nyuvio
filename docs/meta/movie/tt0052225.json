@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0052225",
+    "type": "movie",
+    "name": "Al sur del Pacífico",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nJTqcKOPuf4quy0pYTGIMDPtBV8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1l0rx8cwekCKlGPO9iWFtHvQ7nL.jpg",
+    "releaseInfo": "1958",
+    "description": "En 1943, la Armada de los Estados Unidos ha establecido numerosas bases en las islas Salomón, con el objetivo de prepararse para una posible invasión en las costas de Nueva Guinea. En una de las islas vive un jardinero francés llamado Emile de Becque, a quien la Armada busca para contratar como \"elemento de reconocimiento\" y obtener información de las tropas japonesas invasoras. Antes de completar su misión, Becque se encuentra con la enfermera Nellie Forbush de la Armada. En medio de un musical, la trama restante se devela.\r South Pacific es una adaptación cinematográfica de 1958 del musical South Pacific, basado en la novela Tales of the South Pacific, de James A. Michener.",
+    "genres": [
+      "Música",
+      "Romance",
+      "Bélica"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0052225",
+    "trailers": [
+      {
+        "source": "AflGj1somSU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Al sur del Pacífico (Serious Feather)",
+        "description": "Behind the Scenes: South Pacific (Logan, 1958) with Rossano Brazzi and Mitzi Gaynor"
+      },
+      {
+        "source": "LSuPYEdeLPI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "South Pacific (1958) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AflGj1somSU",
+        "title": "Making Of — Al sur del Pacífico (Serious Feather)",
+        "description": "Behind the Scenes: South Pacific (Logan, 1958) with Rossano Brazzi and Mitzi Gaynor"
+      },
+      {
+        "ytId": "LSuPYEdeLPI",
+        "title": "South Pacific (1958) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

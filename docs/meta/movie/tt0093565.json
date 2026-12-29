@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0093565",
+    "type": "movie",
+    "name": "Hechizo de luna",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kb5aX2cyEvtVHKI3b7IBZ1u1311.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5RQ5SIcrtKeUYeYeJLRTljR8LcN.jpg",
+    "releaseInfo": "1987",
+    "description": "Loretta, una viuda de origen italiano que vive en Nueva York, decide contraer matrimonio con Johnny, un solterón de carácter débil al que maneja a su antojo. De repente, Johnny tiene que ir a Sicilia para visitar a su madre enferma; entonces le pide a Loretta que se encargue de invitar a la boda a su hermano Ronnie, del que está distanciado desde hace tiempo.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0093565",
+    "trailers": [
+      {
+        "source": "5YIfcjAFWBw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Hechizo de luna (Serious Feather)",
+        "description": "Behind the Scenes: Moonstruck (Jewison, 1987) with Cher and Nicolas Cage"
+      },
+      {
+        "source": "GMN48paEZSw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "40th Anniversary 4K Restoration | Official Trailer"
+      },
+      {
+        "source": "MN3sPq9RJKM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "hv7PsLO-E68",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Love Don't Make Things Nice"
+      },
+      {
+        "source": "BLoJ9A-wpDg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Date at the Opera"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5YIfcjAFWBw",
+        "title": "Making Of — Hechizo de luna (Serious Feather)",
+        "description": "Behind the Scenes: Moonstruck (Jewison, 1987) with Cher and Nicolas Cage"
+      },
+      {
+        "ytId": "GMN48paEZSw",
+        "title": "40th Anniversary 4K Restoration | Official Trailer"
+      },
+      {
+        "ytId": "MN3sPq9RJKM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "hv7PsLO-E68",
+        "title": "Love Don't Make Things Nice"
+      },
+      {
+        "ytId": "BLoJ9A-wpDg",
+        "title": "Date at the Opera"
+      }
+    ]
+  }
+}

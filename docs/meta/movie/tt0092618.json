@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0092618",
+    "type": "movie",
+    "name": "El borracho",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4JJP5cgZLEPxWjd00XX7ihoPvXR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/whKhDehBYjOlJboo3by0JTSQsjv.jpg",
+    "releaseInfo": "1987",
+    "description": "Henry Chinaski es un escritor alcohólico y genial que se pasa la vida en los bares. Su preferido es el \"Golden Horn\", frecuentado por un variopinto grupo de vagabundos, prostitutas y otros desechos de la sociedad. Henry se lleva muy bien con Jim, el barman de día, pero discute frecuentemente con Eddie, el barman de noche, un hombre iracundo y fanfarrón. Sus peleas son objeto de apuestas por parte de los clientes. Cuando Henry gana, gasta su dinero recorriendo los demás bares del barrio. Así es cómo conoce a Wanda, una mujer todavía bella y tan alcohólica como él",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0092618",
+    "trailers": [
+      {
+        "source": "vncfGYqgUU0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El borracho (Serious Feather)",
+        "description": "Behind the Scenes: Barfly (Schroeder, 1987) with Mickey Rourke and Faye Dunaway"
+      },
+      {
+        "source": "8USMIMdzaTA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Barfly ≣ 1987 ≣ Trailer"
+      },
+      {
+        "source": "SrpTDaSjfaM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Barfly trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vncfGYqgUU0",
+        "title": "Making Of — El borracho (Serious Feather)",
+        "description": "Behind the Scenes: Barfly (Schroeder, 1987) with Mickey Rourke and Faye Dunaway"
+      },
+      {
+        "ytId": "8USMIMdzaTA",
+        "title": "Barfly ≣ 1987 ≣ Trailer"
+      },
+      {
+        "ytId": "SrpTDaSjfaM",
+        "title": "Barfly trailer"
+      }
+    ]
+  }
+}

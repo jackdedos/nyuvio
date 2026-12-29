@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0887912",
+    "type": "movie",
+    "name": "En tierra hostil",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q57Kw9mCuqAa2cP2qHaU9zFxgdM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/off0xgvtfHY82l3MC4mDpCk1APY.jpg",
+    "releaseInfo": "2008",
+    "description": "Año 41\n\nEn Irak, una unidad de élite de artificieros norteamericanos actúa en una caótica ciudad donde cualquier persona puede ser un enemigo y cualquier objeto, una bomba. El jefe del grupo, el sargento Thompson, muere en el transcurso de una misión y es sustituido por el impredecible y temerario sargento William James. Cuando falta poco para que la brigada sea relevada, el imprudente comportamiento de James hará que dos de sus subordinados, se planteen seriamente el riesgo que corren.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0887912",
+    "trailers": [
+      {
+        "source": "MjJyFdObAFg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — En tierra hostil (Serious Feather)",
+        "description": "Behind the Scenes: The Hurt Locker (Bigelow, 2008)"
+      },
+      {
+        "source": "MLTteBwHxlY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "En Tierra Hostil (The Hurt Locker) - Trailer Español"
+      },
+      {
+        "source": "4mgWq9wZs2o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Australian Trailer"
+      },
+      {
+        "source": "HIoctqfxNYY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "WRQSe13R_fM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip - The Bomb"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MjJyFdObAFg",
+        "title": "Making Of — En tierra hostil (Serious Feather)",
+        "description": "Behind the Scenes: The Hurt Locker (Bigelow, 2008)"
+      },
+      {
+        "ytId": "MLTteBwHxlY",
+        "title": "En Tierra Hostil (The Hurt Locker) - Trailer Español"
+      },
+      {
+        "ytId": "4mgWq9wZs2o",
+        "title": "Official Australian Trailer"
+      },
+      {
+        "ytId": "HIoctqfxNYY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "WRQSe13R_fM",
+        "title": "Official Clip - The Bomb"
+      }
+    ]
+  }
+}

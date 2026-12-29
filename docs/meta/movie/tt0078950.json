@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0078950",
+    "type": "movie",
+    "name": "Campeón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jJ1F8Dtb9eDyz5F3qZyrknaLqSK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/op0a9xUPuGskQKwuXr3omz3K158.jpg",
+    "releaseInfo": "1979",
+    "description": "Un ex campeón de boxeo, que vive con su hijo pequeño, lleva una vida disipada, dedicada por entero a la bebida y al juego. Él desea cambiar, pero no puede. Sin embargo, cuando su mujer vuelve con él, el deseo de rehacer su vida con los suyos lo lleva a reanudar su carrera.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0078950",
+    "trailers": [
+      {
+        "source": "kEIMIdlf7SE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Campeón (Serious Feather)",
+        "description": "Behind the Scenes: The Champ (Zeffirelli, 1979) with Jon Voight and Faye Dunaway"
+      },
+      {
+        "source": "6w5Gqdono-M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Champ ≣ 1979 ≣ Trailer ≣ Remastered"
+      },
+      {
+        "source": "BZy04-UWe00",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Champ 1979 (Trailor)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kEIMIdlf7SE",
+        "title": "Making Of — Campeón (Serious Feather)",
+        "description": "Behind the Scenes: The Champ (Zeffirelli, 1979) with Jon Voight and Faye Dunaway"
+      },
+      {
+        "ytId": "6w5Gqdono-M",
+        "title": "The Champ ≣ 1979 ≣ Trailer ≣ Remastered"
+      },
+      {
+        "ytId": "BZy04-UWe00",
+        "title": "The Champ 1979 (Trailor)"
+      }
+    ]
+  }
+}

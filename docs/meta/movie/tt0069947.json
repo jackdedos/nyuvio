@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0069947",
+    "type": "movie",
+    "name": "Chacal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5ocSLBdyVGv34tain3zdeggmW1h.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dbYaUQz3oeu4Pyedyy9fxB5AHyU.jpg",
+    "releaseInfo": "1973",
+    "description": "La OAS, un grupo ultra francés, contrata a un asesino profesional, cuya verdadera identidad nadie sabe, conocido como Chacal para que acabe con la vida del general De Gaulle, Presidente de la República Francesa. La policía francesa descubre el plan e inicia una operación contrarreloj para localizar y detener al asesino.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0069947",
+    "trailers": [
+      {
+        "source": "7XPJ78iA5gE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Chacal (Serious Feather)",
+        "description": "Behind the Scenes: The Day of the Jackal (Zinnemann, 1973) with Edward Fox and Terence Alexander"
+      },
+      {
+        "source": "2rY6hFgC0XI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Day of the Jackal (1973) Trailer HD | Edward Fox | Terence Alexander"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7XPJ78iA5gE",
+        "title": "Making Of — Chacal (Serious Feather)",
+        "description": "Behind the Scenes: The Day of the Jackal (Zinnemann, 1973) with Edward Fox and Terence Alexander"
+      },
+      {
+        "ytId": "2rY6hFgC0XI",
+        "title": "The Day of the Jackal (1973) Trailer HD | Edward Fox | Terence Alexander"
+      }
+    ]
+  }
+}

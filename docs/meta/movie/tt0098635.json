@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0098635",
+    "type": "movie",
+    "name": "Cuando Harry encontró a Sally",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dHUhjAPViRGTU9CFBt4JoANWHiK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dbdegCWeD4iK5LXxSBjGdIRsVXS.jpg",
+    "releaseInfo": "1989",
+    "description": "Harry Burns y Sally Albright se conocen fortuitamente cuando ella se ofrece para llevarle en su coche hasta la ciudad, entablan una conversación sobre la amistad entre personas de diferente sexo; la conversación acaba en discusión, pero entre ellos nace algo muy especial. Son un hombre y una mujer que se han pasado mucho tiempo intentando averiguar cómo seguir siendo amigos. Sin embargo, Harry tiene una firme creencia: que dos personas de sexo opuesto no pueden ser simplemente amigos, la relación siempre acaba en la cama o en el altar.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0098635",
+    "trailers": [
+      {
+        "source": "5QFkGcgEzZ8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cuando Harry encontró a Sally (Serious Feather)",
+        "description": "Behind the Scenes: When Harry Met Sally... (Reiner, 1989) with Billy Crystal and Meg Ryan"
+      },
+      {
+        "source": "Lv8W7PPpkdo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "-E10AcydCuk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "macBREqJAkk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "First Kiss"
+      },
+      {
+        "source": "uC2sCQTPEN0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Double Date"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5QFkGcgEzZ8",
+        "title": "Making Of — Cuando Harry encontró a Sally (Serious Feather)",
+        "description": "Behind the Scenes: When Harry Met Sally... (Reiner, 1989) with Billy Crystal and Meg Ryan"
+      },
+      {
+        "ytId": "Lv8W7PPpkdo",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "-E10AcydCuk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "macBREqJAkk",
+        "title": "First Kiss"
+      },
+      {
+        "ytId": "uC2sCQTPEN0",
+        "title": "The Double Date"
+      }
+    ]
+  }
+}

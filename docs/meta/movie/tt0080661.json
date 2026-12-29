@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0080661",
+    "type": "movie",
+    "name": "Vestida para matar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sQG4e8r3QeBH02qDoEotL5F6dCL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8UZfEjAlFq1iUiAkHMkJViq4ZO0.jpg",
+    "releaseInfo": "1980",
+    "description": "Kate Miller es una atractiva mujer, insatisfecha sexualmente, a quien asesinan en un ascensor tras salir de su primera sesión con el psiquiatra Robert Elliott. Liz Blake, una joven prostituta, es testigo del crimen y decide intentar detener al culpable con la ayuda de Peter, el hijo de la víctima.",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Terror"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0080661",
+    "trailers": [
+      {
+        "source": "ziGONiH0U4I",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vestida para matar (Serious Feather)",
+        "description": "Behind the Scenes: Dressed to Kill (De Palma, 1980) with Michael Caine and Angie Dickinson"
+      },
+      {
+        "source": "aR8tpdj5WL8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "9cxVqKbiYjY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Subway"
+      },
+      {
+        "source": "v10w80ZSrhI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Dressed to Kill (1980) - Teaser Trailer HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ziGONiH0U4I",
+        "title": "Making Of — Vestida para matar (Serious Feather)",
+        "description": "Behind the Scenes: Dressed to Kill (De Palma, 1980) with Michael Caine and Angie Dickinson"
+      },
+      {
+        "ytId": "aR8tpdj5WL8",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "9cxVqKbiYjY",
+        "title": "Subway"
+      },
+      {
+        "ytId": "v10w80ZSrhI",
+        "title": "Dressed to Kill (1980) - Teaser Trailer HD 1080p"
+      }
+    ]
+  }
+}

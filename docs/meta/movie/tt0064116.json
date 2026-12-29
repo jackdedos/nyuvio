@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0064116",
+    "type": "movie",
+    "name": "Hasta que llegó su hora",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/upiek8u4rHTrOJW9B0woXe4A4h7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h31SOVlekuHXsMWVGxI8nPPfY82.jpg",
+    "releaseInfo": "1968",
+    "description": "Mientras los constructores del ferrocarril avanzan imparables por el desierto de Arizona en su camino hacia el mar, Jill llega al pequeño pueblo de Flagstone con la intención de empezar una nueva vida.",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0064116",
+    "trailers": [
+      {
+        "source": "_ihv-q3YIOc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Hasta que llegó su hora (Serious Feather)",
+        "description": "Behind the Scenes: Once Upon a Time in the West (Leone, 1968) with Charles Bronson and Henry Fonda"
+      },
+      {
+        "source": "m69ro53XbjU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Hasta que llegó su hora 1968 | Trailer"
+      },
+      {
+        "source": "CPuHpKxo0A0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Epic Final Duel"
+      },
+      {
+        "source": "Yw-Av9BpC-w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_ihv-q3YIOc",
+        "title": "Making Of — Hasta que llegó su hora (Serious Feather)",
+        "description": "Behind the Scenes: Once Upon a Time in the West (Leone, 1968) with Charles Bronson and Henry Fonda"
+      },
+      {
+        "ytId": "m69ro53XbjU",
+        "title": "Hasta que llegó su hora 1968 | Trailer"
+      },
+      {
+        "ytId": "CPuHpKxo0A0",
+        "title": "Epic Final Duel"
+      },
+      {
+        "ytId": "Yw-Av9BpC-w",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0101761",
+    "type": "movie",
+    "name": "The Doors",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xa5dn3u0pwFcbWqANxZt0LTQCka.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4Ou1hHBpN7lksTVtrdJTBf4DtR1.jpg",
+    "releaseInfo": "1991",
+    "description": "Jim Morrison, cabeza visible de The Doors, para muchos fue un regalo de Dios; para otros, un vástago del Diablo. Vivió al límite, en una anárquica carrera autodestructiva salpicada de escándalos y arrebatos de ira y de pasión que lo hundieron en un abismo de sexo, alcohol y drogas.",
+    "genres": [
+      "Música",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0101761",
+    "trailers": [
+      {
+        "source": "J2vwBpA1XE4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Doors (Serious Feather)",
+        "description": "Behind the Scenes: The Doors (Stone, 1991) with Val Kilmer and Meg Ryan"
+      },
+      {
+        "source": "MyhbdG10zBY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Doors - The movie trailer (Subtitulado al español)"
+      },
+      {
+        "source": "qJu9nfVCQmk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer"
+      },
+      {
+        "source": "JkUx9kS6oBQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Doors ≣ 1991 ≣ Trailer"
+      },
+      {
+        "source": "IERQmR2qESU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Doors (1991) Official Movie Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "J2vwBpA1XE4",
+        "title": "Making Of — The Doors (Serious Feather)",
+        "description": "Behind the Scenes: The Doors (Stone, 1991) with Val Kilmer and Meg Ryan"
+      },
+      {
+        "ytId": "MyhbdG10zBY",
+        "title": "The Doors - The movie trailer (Subtitulado al español)"
+      },
+      {
+        "ytId": "qJu9nfVCQmk",
+        "title": "4K Restoration Trailer"
+      },
+      {
+        "ytId": "JkUx9kS6oBQ",
+        "title": "The Doors ≣ 1991 ≣ Trailer"
+      },
+      {
+        "ytId": "IERQmR2qESU",
+        "title": "The Doors (1991) Official Movie Trailer"
+      }
+    ]
+  }
+}

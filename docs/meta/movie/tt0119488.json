@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0119488",
+    "type": "movie",
+    "name": "L.A. Confidential",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3xQXLqCXMTizZ7ibSERqaBKvPhY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hUn13Hom8OWMYpR1ay0diwswwdP.jpg",
+    "releaseInfo": "1997",
+    "description": "Los Ángeles, años 50. El departamento de policía vive tiempos agitados en una ciudad revuelta y sacudida continuamente por escándalos que destapa la prensa sensacionalista, y donde todo el mundo busca la fama, drogas, alcohol, sexo o dinero. Dos agentes de caracteres opuestos, en cambio, guian sus acciones por nobles sentimientos: Bud White (Russell Crowe) se mete en todo tipo de líos pero no soporta que maltraten a una mujer. Mientras, Ed Exley (Guy Pearce) es un novato que quiere \"limpiar\" el cuerpo de policía de la corrupción imparable que invade todo el escalafón policial, aunque le cueste el desprecio de sus compañeros. Cada uno tiene sus tareas y sus problemas, hasta que una noche aparecen muertos varios agentes en un local nocturno.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0119488",
+    "trailers": [
+      {
+        "source": "_LHu9itiMPA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — L.A. Confidential (Serious Feather)",
+        "description": "Behind the Scenes: L.A. Confidential (Hanson, 1997) with Guy Pearce and Russell Crowe"
+      },
+      {
+        "source": "QeIoelqDzsA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary Trailer"
+      },
+      {
+        "source": "kF2btFEyKrA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_LHu9itiMPA",
+        "title": "Making Of — L.A. Confidential (Serious Feather)",
+        "description": "Behind the Scenes: L.A. Confidential (Hanson, 1997) with Guy Pearce and Russell Crowe"
+      },
+      {
+        "ytId": "QeIoelqDzsA",
+        "title": "20th Anniversary Trailer"
+      },
+      {
+        "ytId": "kF2btFEyKrA",
+        "title": "Original Theatrical Trailer"
+      }
+    ]
+  }
+}

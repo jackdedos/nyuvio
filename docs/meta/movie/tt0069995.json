@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0069995",
+    "type": "movie",
+    "name": "Amenaza en la sombra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iQF9xwvo5uNK7QTtge8TBlHySqk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8qi3gplNf48uLZnne09iiL4OvFG.jpg",
+    "releaseInfo": "1973",
+    "description": "Para intentar superar la reciente y trágica pérdida de su hija, el arquitecto John Baxter y su mujer Laura se trasladan a Venecia con el encargo de restaurar una vieja iglesia. Durante su estancia conocerán a un par de ancianas que dicen haber entrado en comunicación con su difunta hija y que les advierten de un peligro inminente.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0069995",
+    "trailers": [
+      {
+        "source": "aKEh2ygvX4U",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Amenaza en la sombra (Serious Feather)",
+        "description": "Behind the Scenes: Don't Look Now (Roeg, 1973) with Donald Sutherland and Julie Christie"
+      },
+      {
+        "source": "xXP8OaJGxrM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Re-Release Trailer"
+      },
+      {
+        "source": "3-Sxk0MxKR8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "BI9bYR0SoMs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Don't Look Now (1973) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aKEh2ygvX4U",
+        "title": "Making Of — Amenaza en la sombra (Serious Feather)",
+        "description": "Behind the Scenes: Don't Look Now (Roeg, 1973) with Donald Sutherland and Julie Christie"
+      },
+      {
+        "ytId": "xXP8OaJGxrM",
+        "title": "Official Re-Release Trailer"
+      },
+      {
+        "ytId": "3-Sxk0MxKR8",
+        "title": "Clip"
+      },
+      {
+        "ytId": "BI9bYR0SoMs",
+        "title": "Don't Look Now (1973) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0114709",
+    "type": "movie",
+    "name": "Toy Story",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jvn7wy3RSNEXnFSXLpH2of2LcV6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+    "releaseInfo": "1995",
+    "description": "Los juguetes de Andy, un niño de seis años, temen que haya llegado su hora y que un nuevo regalo de cumpleaños les sustituya en el corazón de su dueño. Woody, un vaquero que ha sido hasta ahora el juguete favorito de Andy, trata de tranquilizarlos hasta que aparece Buzz Lightyear, un héroe espacial dotado de todo tipo de avances tecnológicos. Woody es relegado a un segundo plano, pero su constante rivalidad se transformará en una gran amistad cuando ambos se pierden en la ciudad sin saber cómo volver a casa.",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Animación",
+      "Aventura"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0114709",
+    "trailers": [
+      {
+        "source": "KrnYJeNfcnk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Toy Story (Serious Feather)",
+        "description": "Behind the Scenes: Toy Story (Lasseter, 1995) with Tom Hanks and Tim Allen"
+      },
+      {
+        "source": "CxwTLktovTU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "g2IF5NG2vU4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Woody Meets Buzz!"
+      },
+      {
+        "source": "wogrp3GNUM8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Buzz and Woody Rocket"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KrnYJeNfcnk",
+        "title": "Making Of — Toy Story (Serious Feather)",
+        "description": "Behind the Scenes: Toy Story (Lasseter, 1995) with Tom Hanks and Tim Allen"
+      },
+      {
+        "ytId": "CxwTLktovTU",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "g2IF5NG2vU4",
+        "title": "Woody Meets Buzz!"
+      },
+      {
+        "ytId": "wogrp3GNUM8",
+        "title": "Buzz and Woody Rocket"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0066995",
+    "type": "movie",
+    "name": "Diamantes para la eternidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zV5qtjJws8jBA2QCOIJswvZw6b5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pyTDtQCn5sG8gi2zkM5ZylSNmtJ.jpg",
+    "releaseInfo": "1971",
+    "description": "Tras pasar unas merecidas vacaciones en Francia, el agente secreto James Bond recibe una llamada del Jefe M para realizar una peligrosa misión relacionada con unos diamantes en bruto desaparecidos.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0066995",
+    "trailers": [
+      {
+        "source": "YiQ8NX5ddvI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Diamantes para la eternidad (Serious Feather)",
+        "description": "Behind the Scenes: Diamonds Are Forever (Hamilton, 1971) with Sean Connery and Jill St. John"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "eblH_hfmOS4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Diamonds Are Forever (1971) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YiQ8NX5ddvI",
+        "title": "Making Of — Diamantes para la eternidad (Serious Feather)",
+        "description": "Behind the Scenes: Diamonds Are Forever (Hamilton, 1971) with Sean Connery and Jill St. John"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "eblH_hfmOS4",
+        "title": "Diamonds Are Forever (1971) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0044706",
+    "type": "movie",
+    "name": "Solo ante el peligro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9wGUWTtUfCvW5qVv8kHkPZBikKd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/raYHhtIDyh3qDS6WdyRzeqjLyIK.jpg",
+    "releaseInfo": "1952",
+    "description": "Will Kane, el sheriff del pequeño pueblo de Hadleyville, acaba de contraer matrimonio con Amy. Los recién casados proyectan trasladarse a la ciudad y abrir un pequeño negocio; pero, de repente, empieza a correr por el pueblo la noticia de que Frank Miller, un criminal que Kane había atrapado y llevado ante la justicia, ha salido de la cárcel y llegará al pueblo en el tren del mediodía para vengarse de Kane. El tiempo va pasando lentamente, pero nadie en el pueblo está dispuesto a ayudar al sheriff.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0044706",
+    "trailers": [
+      {
+        "source": "fi98KfcmjAQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Solo ante el peligro (Serious Feather)",
+        "description": "Behind the Scenes: High Noon (Zinnemann, 1952) with Gary Cooper and Grace Kelly"
+      },
+      {
+        "source": "vFRm6xPDLFc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original 1952 Trailer"
+      },
+      {
+        "source": "Dl4BeXVHb1w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Masters of Cinema Official Trailer"
+      },
+      {
+        "source": "BralwMf3Awg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer"
+      },
+      {
+        "source": "VLkTfujiiwQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Its no good, I've got to go back\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fi98KfcmjAQ",
+        "title": "Making Of — Solo ante el peligro (Serious Feather)",
+        "description": "Behind the Scenes: High Noon (Zinnemann, 1952) with Gary Cooper and Grace Kelly"
+      },
+      {
+        "ytId": "vFRm6xPDLFc",
+        "title": "Original 1952 Trailer"
+      },
+      {
+        "ytId": "Dl4BeXVHb1w",
+        "title": "Masters of Cinema Official Trailer"
+      },
+      {
+        "ytId": "BralwMf3Awg",
+        "title": "4K Restoration Trailer"
+      },
+      {
+        "ytId": "VLkTfujiiwQ",
+        "title": "\"Its no good, I've got to go back\""
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0063462",
+    "type": "movie",
+    "name": "Los productores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aDQbEv2f3obMNv1JGA355yB9r4i.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hQPDNRs6Zvt1pwss7DSu5Cihtim.jpg",
+    "releaseInfo": "1968",
+    "description": "Un productor de Broadway, que está en la ruina, y un contable organizan un plan que consiste en estafar a varias ancianas con el fin de recaudar fondos para financiar una pésima obra musical. El inevitable fracaso de la obra les permitiría quedarse con todo el dinero",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0063462",
+    "trailers": [
+      {
+        "source": "m6WpTzl7lE8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los productores (Serious Feather)",
+        "description": "Behind the Scenes: The Producers (Brooks, 1967) with Zero Mostel and Gene Wilder"
+      },
+      {
+        "source": "Lt19Wna_sG4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE PRODUCERS - Newly restored in 4K - Dir. by Mel Brooks and starring Gene Wilder"
+      },
+      {
+        "source": "z51xeox0Jlg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Producers (1967) Official Trailer"
+      },
+      {
+        "source": "fP5FnWZr9_U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Producers ≣ 1967 ≣ Trailer"
+      },
+      {
+        "source": "tCNjOBzg8tc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Producers (1968) trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "m6WpTzl7lE8",
+        "title": "Making Of — Los productores (Serious Feather)",
+        "description": "Behind the Scenes: The Producers (Brooks, 1967) with Zero Mostel and Gene Wilder"
+      },
+      {
+        "ytId": "Lt19Wna_sG4",
+        "title": "THE PRODUCERS - Newly restored in 4K - Dir. by Mel Brooks and starring Gene Wilder"
+      },
+      {
+        "ytId": "z51xeox0Jlg",
+        "title": "The Producers (1967) Official Trailer"
+      },
+      {
+        "ytId": "fP5FnWZr9_U",
+        "title": "The Producers ≣ 1967 ≣ Trailer"
+      },
+      {
+        "ytId": "tCNjOBzg8tc",
+        "title": "The Producers (1968) trailer"
+      }
+    ]
+  }
+}

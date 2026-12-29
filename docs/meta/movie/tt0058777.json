@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0058777",
+    "type": "movie",
+    "name": "Zulú",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9V7tl1kIb67ZPRRNlUdy3JvqEiA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/41ZWAGMttCr74dq7sAeh44QSJTQ.jpg",
+    "releaseInfo": "1964",
+    "description": "Sudáfrica, 1879. Un centenar de soldados ingleses esperan el ataque de 4.000 guerreros zulúes. Tienen órdenes de resistir en su puesto y, a pesar de la aplastante superioridad numérica del enemigo (40 a 1), están dispuestos a luchar hasta el final.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0058777",
+    "trailers": [
+      {
+        "source": "nun9uerO2jQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Zulú (Serious Feather)",
+        "description": "Behind the Scenes: Zulu (Endfield, 1964) with Stanley Baker and Michael Caine"
+      },
+      {
+        "source": "6WuoiR0I8Es",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Zulu (1964) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nun9uerO2jQ",
+        "title": "Making Of — Zulú (Serious Feather)",
+        "description": "Behind the Scenes: Zulu (Endfield, 1964) with Stanley Baker and Michael Caine"
+      },
+      {
+        "ytId": "6WuoiR0I8Es",
+        "title": "Zulu (1964) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

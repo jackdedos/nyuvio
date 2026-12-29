@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0125664",
+    "type": "movie",
+    "name": "Man on the Moon",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/n87yAedIOaGLj1heKh72iIKgbCc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c6jFpztvihsXraV51up2nxXfm5t.jpg",
+    "releaseInfo": "1999",
+    "description": "Cuando Andy Kaufman era un niño ya le gustaba organizar espectáculos de variedades, aunque no tuviera público. De adulto empieza a destacar como humorista y es descubierto por el cazatalentos George Shapiro, que le consigue un papel en \"Taxi\", una famosa serie de televisión, en la que, gracias a sus dotes cómicas, alcanza una gran popularidad. A pesar de ello, se plantea nuevos retos: con su colega Bob Zmuda crea el personaje de Tony Clifton, su \"alter ego\"; además, organiza espectáculos de lucha libre entre mujeres que le ocasionan numerosos problemas.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0125664",
+    "trailers": [
+      {
+        "source": "clpss9tByd8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Man on the Moon (Serious Feather)",
+        "description": "Behind the Scenes: Man on the Moon (Forman, 1999) with Jim Carrey and Danny DeVito"
+      },
+      {
+        "source": "wTn7CLNzGt8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jim Carrey’s Legendary Carter & Elvis Impressions"
+      },
+      {
+        "source": "cvaHj0np8GM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Man on the Moon (1999) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "clpss9tByd8",
+        "title": "Making Of — Man on the Moon (Serious Feather)",
+        "description": "Behind the Scenes: Man on the Moon (Forman, 1999) with Jim Carrey and Danny DeVito"
+      },
+      {
+        "ytId": "wTn7CLNzGt8",
+        "title": "Jim Carrey’s Legendary Carter & Elvis Impressions"
+      },
+      {
+        "ytId": "cvaHj0np8GM",
+        "title": "Man on the Moon (1999) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

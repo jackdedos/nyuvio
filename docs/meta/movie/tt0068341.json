@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0068341",
+    "type": "movie",
+    "name": "Los secretos de la Cosa Nostra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sMUqTNQt0fKtgCb1Ro3psUxtpAt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bdevgK9EAitedDkROxhREXbuW4y.jpg",
+    "releaseInfo": "1972",
+    "description": "La mafia neoyorquina se ve amenazada por Joe Valachi, el primer arrepentido de la \"Cosa Nostra\". El antiguo gángster se ha convertido en el principal testigo en un juicio que será retransmitido por televisión a todo el país. Delante de las cámaras, Valachi contará su vida dentro de la organización criminal.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0068341",
+    "trailers": [
+      {
+        "source": "iLtaG11_Oxs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los secretos de la Cosa Nostra (Serious Feather)",
+        "description": "Behind the Scenes: The Valachi Papers (Young, 1972) with Charles Bronson and Lino Ventura"
+      },
+      {
+        "source": "6fSMaU24zto",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Valachi Papers ≣ 1972 ≣ Trailer"
+      },
+      {
+        "source": "G_RjUCcWNpk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Valachi Papers (1972) Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iLtaG11_Oxs",
+        "title": "Making Of — Los secretos de la Cosa Nostra (Serious Feather)",
+        "description": "Behind the Scenes: The Valachi Papers (Young, 1972) with Charles Bronson and Lino Ventura"
+      },
+      {
+        "ytId": "6fSMaU24zto",
+        "title": "The Valachi Papers ≣ 1972 ≣ Trailer"
+      },
+      {
+        "ytId": "G_RjUCcWNpk",
+        "title": "The Valachi Papers (1972) Original Trailer"
+      }
+    ]
+  }
+}

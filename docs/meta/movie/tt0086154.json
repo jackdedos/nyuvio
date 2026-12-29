@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0086154",
+    "type": "movie",
+    "name": "Psicosis II: El regreso de Norman",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ooXqxgRqJQwpjuiYftvFfBjE7tb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6w4WKcZc0Qqi1fm9LfaIER7Hr0L.jpg",
+    "releaseInfo": "1983",
+    "description": "Después de veintidós años encerrado en un psiquiátrico y, aparentemente curado, Norman Bates (Anthony Perkins) queda en libertad pese a las protestas de Lila, la hermana de Marion Crane (Vera Miles) y viuda de Sam Loomis, el antiguo novio de su hermana. Acompañado por su psiquiatra, el doctor Raymond, Norman regresa al motel Bates y se hace cargo de él. Tras hacer amistad con una joven, empiezan a ocurrir hechos extraños y crímenes inexplicables...",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0086154",
+    "trailers": [
+      {
+        "source": "MnxGF-tAweA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Psicosis II: El regreso de Norman (Serious Feather)",
+        "description": "Behind the Scenes: Psycho II (Franklin, 1983) with Anthony Perkins and Vera Miles"
+      },
+      {
+        "source": "5Z-boNBbohc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "E4Di_7N4MNU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original TV Spot"
+      },
+      {
+        "source": "cu5uZtRtpRk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Mother Gets Knife Happy"
+      },
+      {
+        "source": "yMw-fauS54U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Norman Can't Keep It Together"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MnxGF-tAweA",
+        "title": "Making Of — Psicosis II: El regreso de Norman (Serious Feather)",
+        "description": "Behind the Scenes: Psycho II (Franklin, 1983) with Anthony Perkins and Vera Miles"
+      },
+      {
+        "ytId": "5Z-boNBbohc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "E4Di_7N4MNU",
+        "title": "Original TV Spot"
+      },
+      {
+        "ytId": "cu5uZtRtpRk",
+        "title": "Mother Gets Knife Happy"
+      },
+      {
+        "ytId": "yMw-fauS54U",
+        "title": "Norman Can't Keep It Together"
+      }
+    ]
+  }
+}

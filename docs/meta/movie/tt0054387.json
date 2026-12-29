@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt0054387",
+    "type": "movie",
+    "name": "El tiempo en sus manos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rqR0I0EITpG6uY27aQYDxItXH4a.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oYPYDBPlvvc2ABkf9f4jCCPAswj.jpg",
+    "releaseInfo": "1960",
+    "description": "El tiempo en sus manos cuenta como en 1899 un científico finaliza la construcción de un vehículo que le permite viajar a través del tiempo.Poco después, inicia un alucinante viaje a través de los siglos, y es testigo entre otros acontecimientos, de la Segunda Guerra Mundial y de un holocausto atómico en 1966, del que sale ileso.Su último destino es un paradisiaco lugar, localizado en una era muy posterior a la nuestra, concretamente en el año el año 802701, donde vivirá una increíble aventura.",
+    "genres": [
+      "Suspense",
+      "Aventura",
+      "Fantasía",
+      "Ciencia ficción",
+      "Romance"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0054387",
+    "trailers": [
+      {
+        "source": "RkTU9xsOPLE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El tiempo en sus manos (Serious Feather)",
+        "description": "Behind the Scenes: The Time Machine (Pal, 1960) with Rod Taylor and Alan Young"
+      },
+      {
+        "source": "2GZnAbgGFxg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Time Machine 1971 re-release TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RkTU9xsOPLE",
+        "title": "Making Of — El tiempo en sus manos (Serious Feather)",
+        "description": "Behind the Scenes: The Time Machine (Pal, 1960) with Rod Taylor and Alan Young"
+      },
+      {
+        "ytId": "2GZnAbgGFxg",
+        "title": "The Time Machine 1971 re-release TV trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0091209",
+    "type": "movie",
+    "name": "Carretera al Infierno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kAoHTN3GXHt5kKIjVVzCwxFC0eU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/frs1y0gf2En7REwpCcOeU9WbNMK.jpg",
+    "releaseInfo": "1986",
+    "description": "Una noche de tormenta, el joven Jim, que transporta un coche de lujo desde Chicago a California para entregárselo a su dueño, sintiéndose cansado y somnoliento, recoge a un misterioso autoestopista aparecido de la nada, pensando que una buena conversación le ayudará a no quedarse dormido. Jim tendrá tiempo suficiente para lamentar profundamente haber tomado una decisión tan precipitada.",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0091209",
+    "trailers": [
+      {
+        "source": "P3H4bdmkXcQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Carretera al Infierno (Serious Feather)",
+        "description": "Behind the Scenes: The Hitcher (Harmon, 1986) with Rutger Hauer and C. Thomas Howell"
+      },
+      {
+        "source": "9G0UT94gfMM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K UHD & Blu-ray Trailer"
+      },
+      {
+        "source": "dTs-9jKh5_U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Hitcher (1986) Original Trailer [FHD]"
+      },
+      {
+        "source": "7cn8Gl-UaYw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser"
+      },
+      {
+        "source": "HfKSBdu2XcM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Hitcher (1986) - Jim meets Ryder"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "P3H4bdmkXcQ",
+        "title": "Making Of — Carretera al Infierno (Serious Feather)",
+        "description": "Behind the Scenes: The Hitcher (Harmon, 1986) with Rutger Hauer and C. Thomas Howell"
+      },
+      {
+        "ytId": "9G0UT94gfMM",
+        "title": "4K UHD & Blu-ray Trailer"
+      },
+      {
+        "ytId": "dTs-9jKh5_U",
+        "title": "The Hitcher (1986) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "7cn8Gl-UaYw",
+        "title": "Teaser"
+      },
+      {
+        "ytId": "HfKSBdu2XcM",
+        "title": "The Hitcher (1986) - Jim meets Ryder"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0070672",
+    "type": "movie",
+    "name": "Los Implacables, Patrulla Especial",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7p8s3a1jdNfYeNFHj6z7p079iqf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/Am1TyZKV2ayIwGM76rB5CAw36Gj.jpg",
+    "releaseInfo": "1973",
+    "description": "En Nueva York, para reforzar la lucha contra la mafia y los gángters, se ha creado un grupo especial de la Policía, formado por siete hombres, con total independencia y amparados en su anonimato. Son los \"seven-ups\", un grupo de élite que pronto se demuestra muy eficaz contra el crimen... El director Phillip D'Antoni -que no dirigió luego más películas- había sido el productor de éxitos similares anteriores como \"Bullitt\" (1968) and \"French Connection\"",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0070672",
+    "trailers": [
+      {
+        "source": "sQ1K-38faDM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Implacables, Patrulla Especial (Serious Feather)",
+        "description": "Behind the Scenes: The Seven-Ups (D'Antoni, 1973) with Roy Scheider and Tony Lo Bianco"
+      },
+      {
+        "source": "JVmcBXVy8Og",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Seven-Ups (1973) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sQ1K-38faDM",
+        "title": "Making Of — Los Implacables, Patrulla Especial (Serious Feather)",
+        "description": "Behind the Scenes: The Seven-Ups (D'Antoni, 1973) with Roy Scheider and Tony Lo Bianco"
+      },
+      {
+        "ytId": "JVmcBXVy8Og",
+        "title": "The Seven-Ups (1973) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

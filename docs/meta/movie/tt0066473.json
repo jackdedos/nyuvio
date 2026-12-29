@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0066473",
+    "type": "movie",
+    "name": "Tora! Tora! Tora!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yYZW7AofHO3oXKBR51qChxySrK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/z2mntgw06VvPybd1YlNBi5prg7N.jpg",
+    "releaseInfo": "1970",
+    "description": "Tora! Tora! Tora! es la señal japonesa para atacar. La película reproduce de manera meticulosa el ataque a Pearl Harbor y todos los hechos que le precedieron. Las primeras escenas nos muestran las diferencias entre ambas posturas: por una parte los imperialistas japoneses deciden realizar un ataque por etapas, por otro lado los altos mandos del ejército americano ignoran esta posibilidad. A pesar de que algunos mensajes interceptados a los japoneses advertían de este peligro, éstos nunca llegaron a las manos de la alta comandancia del ejército americano. Los avisos de los radares son ignorados, incluso la caza de un submarino japonés en Pearl Harbor antes del ataque no se reporta.",
+    "genres": [
+      "Bélica",
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0066473",
+    "trailers": [
+      {
+        "source": "uKdNj2vNhA4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Tora! Tora! Tora! (Serious Feather)",
+        "description": "Behind the Scenes: Tora! Tora! Tora! (Fleischer et al, 1970) with Jason Robards and Martin Balsam"
+      },
+      {
+        "source": "jp6chxICfTQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tora! Tora! Tora! ≣ 1970 ≣ Trailer"
+      },
+      {
+        "source": "-n1pKsGqrqQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tora! Tora! Tora! - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uKdNj2vNhA4",
+        "title": "Making Of — Tora! Tora! Tora! (Serious Feather)",
+        "description": "Behind the Scenes: Tora! Tora! Tora! (Fleischer et al, 1970) with Jason Robards and Martin Balsam"
+      },
+      {
+        "ytId": "jp6chxICfTQ",
+        "title": "Tora! Tora! Tora! ≣ 1970 ≣ Trailer"
+      },
+      {
+        "ytId": "-n1pKsGqrqQ",
+        "title": "Tora! Tora! Tora! - Trailer"
+      }
+    ]
+  }
+}

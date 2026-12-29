@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0078446",
+    "type": "movie",
+    "name": "Como humo se va",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/93r1M4Nf9L9vEhfnLYhWnmxDeur.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eEG0Wq8TFg11HFuaKnetw0dQNUy.jpg",
+    "releaseInfo": "1978",
+    "description": "Cheech y Chong debutan con esta disparatada comedia rokera, ofreciendo toda la locura, estilo de vida y números que les hicieron vender más de diez millones de discos a comienzos de los años 70. El peculiar humor repleto de marihuana de Cheech y Chong, hace que vuelen muy alto y que todo culmine en un final increíble en el Teatro Roxy de Los Ángeles, donde Cheech actúa con tutú rosa y Chong con una enorme túnica roja -información de la distribuidora-.",
+    "genres": [
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0078446",
+    "trailers": [
+      {
+        "source": "RrP2d4kR94c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Como humo se va (Serious Feather)",
+        "description": "Behind the Scenes: Up in Smoke (Adler/Chong, 1978) with Cheech Marin and Tommy Chong"
+      },
+      {
+        "source": "zpvv81988v0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Up in Smoke (1978) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RrP2d4kR94c",
+        "title": "Making Of — Como humo se va (Serious Feather)",
+        "description": "Behind the Scenes: Up in Smoke (Adler/Chong, 1978) with Cheech Marin and Tommy Chong"
+      },
+      {
+        "ytId": "zpvv81988v0",
+        "title": "Up in Smoke (1978) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

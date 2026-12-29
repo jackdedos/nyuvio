@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0038559",
+    "type": "movie",
+    "name": "Gilda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zTYrR5zXBCtWPsBLg8QU1rSp1ii.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2oQ9hnAYsoZH61PnjSkuX4Uvd2d.jpg",
+    "releaseInfo": "1946",
+    "description": "Johnny Farrell, un aventurero que vive de hacer trampas en el juego, recala en Buenos Aires. Allí le saca de un apuro un hombre llamado Ballin Mundson, propietario de un lujoso casino. El recién llegado termina convirtiéndose en el individuo de confianza de su anfitrión. Un día, su superior le presenta a su esposa, Gilda. Él reacciona con perplejidad, ya que ella lo convirtió en el ser amargado y cínico que es ahora.",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0038559",
+    "trailers": [
+      {
+        "source": "vZ9-SZKyAeU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Gilda (Serious Feather)",
+        "description": "Behind the Scenes: Gilda (Vidor, 1946) with Rita Hayworth and Glenn Ford"
+      },
+      {
+        "source": "BAFw3FXx8uE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Mundson Returns"
+      },
+      {
+        "source": "hllEi7bJ4os",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Put The Blame On Me' Performance"
+      },
+      {
+        "source": "c2TDYcoyePg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Gilda Is Betrayed"
+      },
+      {
+        "source": "JN8IT4YMhVw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Johnny & Gilda's Passionate Kiss"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vZ9-SZKyAeU",
+        "title": "Making Of — Gilda (Serious Feather)",
+        "description": "Behind the Scenes: Gilda (Vidor, 1946) with Rita Hayworth and Glenn Ford"
+      },
+      {
+        "ytId": "BAFw3FXx8uE",
+        "title": "Mundson Returns"
+      },
+      {
+        "ytId": "hllEi7bJ4os",
+        "title": "'Put The Blame On Me' Performance"
+      },
+      {
+        "ytId": "c2TDYcoyePg",
+        "title": "Gilda Is Betrayed"
+      },
+      {
+        "ytId": "JN8IT4YMhVw",
+        "title": "Johnny & Gilda's Passionate Kiss"
+      }
+    ]
+  }
+}

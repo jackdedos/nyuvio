@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0086197",
+    "type": "movie",
+    "name": "Elegidos para la gloria",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bCM5AF6kaL86aW4udTe22SAqMk6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jPdRlbRBHGl2POLLk6Oylbav7ac.jpg",
+    "releaseInfo": "1983",
+    "description": "El libro de Tom Wolfe sobre la historia del programa espacial de los Estados Unidos, se lee como si fuera una novela, y la película mantiene esa misma emocionante apariencia de ficción. Hace un recorrido desde la rotura de la barrera del sonido por Chuck Yeager en la base de la Fuerza Aérea de Edwards hasta los 7 astronautas seleccionados para el programa Mercurio, el primer proyecto de los Estados Unidos para enviar personas al espacio. Muestra que nadie tenía ni idea de cómo desarrollar un programa espacial o cual era la forma de seleccionar a las personas que debían participar en ella. Emocionante, divertido y encantador, todo a la vez.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0086197",
+    "trailers": [
+      {
+        "source": "pTY9XSHkcFM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Elegidos para la gloria (Serious Feather)",
+        "description": "Behind the Scenes: The Right Stuff (Kaufman, 1983) with Sam Shepard and Ed Harris"
+      },
+      {
+        "source": "G6dFmkvEKGE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "Rob345BElts",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Full Movie Preview"
+      },
+      {
+        "source": "1xFqA5iVCnE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Vice President"
+      },
+      {
+        "source": "Te_3gfOoh8c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Failed Launches"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pTY9XSHkcFM",
+        "title": "Making Of — Elegidos para la gloria (Serious Feather)",
+        "description": "Behind the Scenes: The Right Stuff (Kaufman, 1983) with Sam Shepard and Ed Harris"
+      },
+      {
+        "ytId": "G6dFmkvEKGE",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "Rob345BElts",
+        "title": "Full Movie Preview"
+      },
+      {
+        "ytId": "1xFqA5iVCnE",
+        "title": "Vice President"
+      },
+      {
+        "ytId": "Te_3gfOoh8c",
+        "title": "Failed Launches"
+      }
+    ]
+  }
+}

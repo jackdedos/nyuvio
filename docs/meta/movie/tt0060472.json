@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0060472",
+    "type": "movie",
+    "name": "Grand Prix",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sAHaS1oYrJstZ5YiXPUeE6N3R9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/96etD6qTLBfoGYZsLb9AAcSETjE.jpg",
+    "releaseInfo": "1966",
+    "description": "Pete Aron, corredor del Grand Prix americano, es expulsado de su equipo, el Jordan-BRM, por su responsabilidad en un accidente, en Mónaco, en el que resultó herido su compañero, el británico Scott Stoddard. Al mismo tiempo que empieza a competir en un equipo japonés, mantiene relación con la mujer de Stoddard.",
+    "genres": [
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0060472",
+    "trailers": [
+      {
+        "source": "ZllpZ0PmrYs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Grand Prix (Serious Feather)",
+        "description": "Behind the Scenes: Grand Prix (Frankenheimer, 1966) with James Garner and Eva Marie Saint"
+      },
+      {
+        "source": "UHkdux17PBs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "yCszz8E9XdE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Crash Into the Mediterranean"
+      },
+      {
+        "source": "ROAf8avntvY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Can't Finish The Race"
+      },
+      {
+        "source": "JUNfIAC4uNs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Interview With The Racers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZllpZ0PmrYs",
+        "title": "Making Of — Grand Prix (Serious Feather)",
+        "description": "Behind the Scenes: Grand Prix (Frankenheimer, 1966) with James Garner and Eva Marie Saint"
+      },
+      {
+        "ytId": "UHkdux17PBs",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "yCszz8E9XdE",
+        "title": "Crash Into the Mediterranean"
+      },
+      {
+        "ytId": "ROAf8avntvY",
+        "title": "Can't Finish The Race"
+      },
+      {
+        "ytId": "JUNfIAC4uNs",
+        "title": "Interview With The Racers"
+      }
+    ]
+  }
+}

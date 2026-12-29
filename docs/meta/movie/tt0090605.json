@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0090605",
+    "type": "movie",
+    "name": "Aliens: El regreso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3QU9EP8BFLnTh6w9ycDSCvhqbRU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+    "releaseInfo": "1986",
+    "description": "Alien es un organismo perfecto, una máquina de matar cuya superioridad física sólo puede competir con su agresividad. La oficial Ripley y la tripulación de la nave «Nostromo» se habían enfrentado, en el pasado, a esa monstruosa criatura. Y sólo Ripley sobrevivió a la masacre. Después de vagar por el espacio durante varios años, Ripley fue rescatada. Durante ese tiempo, el planeta de Alien ha sido colonizado. Pero, de repente, se pierde la comunicación con la colonia y, para investigar los motivos, se envía una expedición de marines espaciales, capitaneados por Ripley. Allí les esperan miles de espeluznantes criaturas. Alien se ha reproducido y esta vez la lucha es por la supervivencia de la Humanidad.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0090605",
+    "trailers": [
+      {
+        "source": "DEhOEErou8I",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Aliens: El regreso (Serious Feather)",
+        "description": "Behind the Scenes: Aliens (Cameron, 1986) with Sigourney Weaver and Bill Paxton"
+      },
+      {
+        "source": "Rgjo6j5eNGk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER cines ALIEN 2 aliens el regreso"
+      },
+      {
+        "source": "c5Bw_G_dJSo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER ALIEN 2 aliens el regreso"
+      },
+      {
+        "source": "8OxirbuHsBA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "Ahi3JNdCD2U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DEhOEErou8I",
+        "title": "Making Of — Aliens: El regreso (Serious Feather)",
+        "description": "Behind the Scenes: Aliens (Cameron, 1986) with Sigourney Weaver and Bill Paxton"
+      },
+      {
+        "ytId": "Rgjo6j5eNGk",
+        "title": "TRAILER cines ALIEN 2 aliens el regreso"
+      },
+      {
+        "ytId": "c5Bw_G_dJSo",
+        "title": "TRAILER ALIEN 2 aliens el regreso"
+      },
+      {
+        "ytId": "8OxirbuHsBA",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "Ahi3JNdCD2U",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

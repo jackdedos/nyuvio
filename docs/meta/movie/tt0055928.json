@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0055928",
+    "type": "movie",
+    "name": "Agente 007 contra el Dr. No",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/51Sy8Uu8Qwz6WWeqY17zHqXZU5d.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/srgq7bzZsuDw7NoGXdazRXp7Hl6.jpg",
+    "releaseInfo": "1962",
+    "description": "James Bond llega a Jamaica con la misión de investigar los asesinatos de un agente especial británico y su secretaria. Pero, al mismo tiempo, descubre la existencia de una siniestra organización en la isla Crab Key. En esta ocasión su enemigo es el Doctor No, que, ayudado por su cómplice, el profesor Dent, se propone ejecutar un siniestro plan: desviar la trayectoria de los cohetes de Cabo Cañaveral.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0055928",
+    "trailers": [
+      {
+        "source": "NAQv5ai_xEY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Agente 007 contra el Dr. No (Serious Feather)",
+        "description": "Behind the Scenes: Dr. No (Young, 1962) with Sean Connery and Ursula Andress"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "2v0O_IsENEk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bond, James Bond."
+      },
+      {
+        "source": "fh7L0Vs6i6s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bond wakes up with a tarantula in his bed"
+      },
+      {
+        "source": "FQXnfjBd-hA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bond meets Honey"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NAQv5ai_xEY",
+        "title": "Making Of — Agente 007 contra el Dr. No (Serious Feather)",
+        "description": "Behind the Scenes: Dr. No (Young, 1962) with Sean Connery and Ursula Andress"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "2v0O_IsENEk",
+        "title": "Bond, James Bond."
+      },
+      {
+        "ytId": "fh7L0Vs6i6s",
+        "title": "Bond wakes up with a tarantula in his bed"
+      },
+      {
+        "ytId": "FQXnfjBd-hA",
+        "title": "Bond meets Honey"
+      }
+    ]
+  }
+}

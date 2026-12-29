@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0964517",
+    "type": "movie",
+    "name": "The Fighter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k8v2FzmpOARVGI3BTINSqtrERD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2kqmEQZqime0G3ULgrKtAq3WVdH.jpg",
+    "releaseInfo": "2010",
+    "description": "Massachusetts, años 80. Dicky Eklund, un boxeador conflictivo pero con talento, intenta redimirse entrenando a su hermano menor. En sus buenos tiempos había sido el orgullo de la ciudad de Lowell, en Massachusetts, por haber tumbado una vez al campeón del mundo Sugar Ray Leonard; pero después vinieron los tiempos difíciles en los que se hundió en una peligrosa mezcla de drogas y delincuencia. Mientras tanto, su hermano Micky Ward se ha convertido en una promesa del boxeo, y las riendas de su carrera las lleva su madre. Sin embargo, a pesar de su potente gancho de izquierdas, siempre acaba derrotado. Tras un combate que nunca debió celebrarse, Micky decide seguir el consejo de su novia Charlene y alejarse de su familia.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0964517",
+    "trailers": [
+      {
+        "source": "I0BN0DOLwkY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Fighter (Serious Feather)",
+        "description": "Behind the Scenes: The Fighter (Russell, 2010) with Mark Wahlberg and Christian Bale"
+      },
+      {
+        "source": "MkbSJm2-ngc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Fighter - Trailer Version Original Subtitulado en español"
+      },
+      {
+        "source": "LRIZ4mCi5Ps",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Fighter Movie Trailer (HD)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "I0BN0DOLwkY",
+        "title": "Making Of — The Fighter (Serious Feather)",
+        "description": "Behind the Scenes: The Fighter (Russell, 2010) with Mark Wahlberg and Christian Bale"
+      },
+      {
+        "ytId": "MkbSJm2-ngc",
+        "title": "The Fighter - Trailer Version Original Subtitulado en español"
+      },
+      {
+        "ytId": "LRIZ4mCi5Ps",
+        "title": "The Fighter Movie Trailer (HD)"
+      }
+    ]
+  }
+}

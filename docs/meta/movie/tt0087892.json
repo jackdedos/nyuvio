@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0087892",
+    "type": "movie",
+    "name": "Pasaje a la India",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ki58NEeFxHZFvJ4984WjRbaC9nD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vhexJUk3sTEldSl3cI3eRzt6SZ5.jpg",
+    "releaseInfo": "1984",
+    "description": "Adaptación de una novela del escritor inglés E.M. Forster. India colonial, años 20. Adela, una joven inglesa, viaja a la India, en compañía de su futura suegra, para contraer matrimonio con un magistrado de Chandrapore. La joven está obsesionada por conocer a fondo la realidad del país y encuentra la oportunidad de satisfacer su deseo gracias al doctor Aziv, un médico hindú. Sin embargo, cuando éste organiza una excursión para mostrarle las cuevas de Marabar, ocurre algo absolutamente impensable.",
+    "genres": [
+      "Drama",
+      "Aventura",
+      "Historia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0087892",
+    "trailers": [
+      {
+        "source": "6MQ4tvbjChY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pasaje a la India (Serious Feather)",
+        "description": "Behind the Scenes: A Passage to India (Lean, 1984) with Judy Davis and Peggy Ashcroft"
+      },
+      {
+        "source": "7mIHIofacDg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Passage to India Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6MQ4tvbjChY",
+        "title": "Making Of — Pasaje a la India (Serious Feather)",
+        "description": "Behind the Scenes: A Passage to India (Lean, 1984) with Judy Davis and Peggy Ashcroft"
+      },
+      {
+        "ytId": "7mIHIofacDg",
+        "title": "A Passage to India Trailer"
+      }
+    ]
+  }
+}

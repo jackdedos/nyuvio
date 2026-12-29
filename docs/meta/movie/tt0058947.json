@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0058947",
+    "type": "movie",
+    "name": "La batalla de las Ardenas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uWNzZB3Jv7SmJQe4uC6Oad2CMA2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oy6iVutVLwR4nj4iykeie0vsbXe.jpg",
+    "releaseInfo": "1965",
+    "description": "Diciembre de 1944. Cinco meses después del Día D, la mayoría de los soldados estadounidenses piensan que el ejército alemán está acabado. Los alemanes no comparten esta opinión. En un intento de ganar tiempo para llenar el cielo con sus invencibles nuevos aviones, lanzan una rápida, última y furiosa ofensiva: la batalla de las Ardenas.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0058947",
+    "trailers": [
+      {
+        "source": "xRqxHRsEPy4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La batalla de las Ardenas (Serious Feather)",
+        "description": "Behind the Scenes: Battle of the Bulge (Annakin, 1965) with Henry Fonda and Robert Shaw"
+      },
+      {
+        "source": "mdjau_yi5AY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "uO7sZ4FuQwU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tank Battle: Keep Burning Their Gas"
+      },
+      {
+        "source": "nzqdUa46i9s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bridge Has Not Been Blown!"
+      },
+      {
+        "source": "nnsBPsLA5eA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Final Tank Battle: Destroying The Fuel Depot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xRqxHRsEPy4",
+        "title": "Making Of — La batalla de las Ardenas (Serious Feather)",
+        "description": "Behind the Scenes: Battle of the Bulge (Annakin, 1965) with Henry Fonda and Robert Shaw"
+      },
+      {
+        "ytId": "mdjau_yi5AY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "uO7sZ4FuQwU",
+        "title": "Tank Battle: Keep Burning Their Gas"
+      },
+      {
+        "ytId": "nzqdUa46i9s",
+        "title": "Bridge Has Not Been Blown!"
+      },
+      {
+        "ytId": "nnsBPsLA5eA",
+        "title": "Final Tank Battle: Destroying The Fuel Depot"
+      }
+    ]
+  }
+}

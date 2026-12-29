@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0093779",
+    "type": "movie",
+    "name": "La princesa prometida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nHDpaLB6gMKyD8hMtSthtV7yPt9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/onACwa3TjpeaY7EVHSZZbeNkd2q.jpg",
+    "releaseInfo": "1987",
+    "description": "Después de buscar fortuna durante cinco años, Westley retorna a su tierra para casarse con su amada, la bella Buttercup, a la que había jurado amor eterno. Sin embargo, para recuperarla habrá de enfrentarse a Vizzini y sus esbirros. Una vez derrotados éstos, tendrá que superar el peor de los obstáculos: el príncipe Humperdinck pretende desposar a la desdichada Buttercup, pese a que ella no lo ama, ya que sigue enamorada de Westley.",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Romance",
+      "Aventura"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0093779",
+    "trailers": [
+      {
+        "source": "FOG2r_hnZ6g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (Serious Feather)",
+        "description": "Behind the Scenes: The Princess Bride (Reiner, 1987) with Cary Elwes and Mandy Patinkin"
+      },
+      {
+        "source": "HFv8r4CKwTM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA PRINCESA PROMETIDA - CASTELLANO"
+      },
+      {
+        "source": "KmXptjknRa8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "P9FRDyTerZA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Trailer"
+      },
+      {
+        "source": "ygO5HEtx6PI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "30th Anniversary (1987) Presented by TCM"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FOG2r_hnZ6g",
+        "title": "Making Of — La princesa prometida (Serious Feather)",
+        "description": "Behind the Scenes: The Princess Bride (Reiner, 1987) with Cary Elwes and Mandy Patinkin"
+      },
+      {
+        "ytId": "HFv8r4CKwTM",
+        "title": "LA PRINCESA PROMETIDA - CASTELLANO"
+      },
+      {
+        "ytId": "KmXptjknRa8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "P9FRDyTerZA",
+        "title": "30th Anniversary Trailer"
+      },
+      {
+        "ytId": "ygO5HEtx6PI",
+        "title": "30th Anniversary (1987) Presented by TCM"
+      }
+    ]
+  }
+}

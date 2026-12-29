@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0091763",
+    "type": "movie",
+    "name": "Platoon",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/Aeo2CHf8oWQzxAw4QpB43YfqxEF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5hRvPi8z7XaGQJi1OZ3QKyJiAaA.jpg",
+    "releaseInfo": "1986",
+    "description": "Chris Taylor es un ingenuo joven estadounidense que, a su llegada a Vietnam, descubre que no sólo debe combatir contra los soldados vietnamitas sino también contra el miedo que le atormenta, el cansancio y la rabia que le invade. Mientras sus dos oficiales al mando libran su propia batalla personal, el conflicto, el caos y el odio hacen mella en Taylor, confundiendo su realidad e insensibilizándole ante el valor más preciado del ser humano... la vida.",
+    "genres": [
+      "Drama",
+      "Bélica",
+      "Acción"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0091763",
+    "trailers": [
+      {
+        "source": "zUuQB81L4r0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Platoon (Serious Feather)",
+        "description": "Behind the Scenes: Platoon (Stone, 1986) with Charlie Sheen and Tom Berenger"
+      },
+      {
+        "source": "R8weLPF4qBQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "_darMOZ-oZw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "We're Going To Lose This War"
+      },
+      {
+        "source": "aDXO5RMO7Ag",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Elias Confronts Barnes"
+      },
+      {
+        "source": "HNKBo0whRA8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Take The Pain"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zUuQB81L4r0",
+        "title": "Making Of — Platoon (Serious Feather)",
+        "description": "Behind the Scenes: Platoon (Stone, 1986) with Charlie Sheen and Tom Berenger"
+      },
+      {
+        "ytId": "R8weLPF4qBQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "_darMOZ-oZw",
+        "title": "We're Going To Lose This War"
+      },
+      {
+        "ytId": "aDXO5RMO7Ag",
+        "title": "Elias Confronts Barnes"
+      },
+      {
+        "ytId": "HNKBo0whRA8",
+        "title": "Take The Pain"
+      }
+    ]
+  }
+}

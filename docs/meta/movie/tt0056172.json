@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0056172",
+    "type": "movie",
+    "name": "Lawrence de Arabia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/UmgjvObk7ugIDLLcwJsqNF1TIC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eULrEMwgXnWmzdowUfegaw2YYgD.jpg",
+    "releaseInfo": "1962",
+    "description": "Biografía de T.E. Lawrence. El Cairo, 1917. Un conflictivo y enigmático oficial británico es enviado al desierto árabe durante la Gran Guerra en la campaña de ayuda a Arabia contra Turquía. En el desierto, se hace amigo de Sherif Ali Ben El Kharish y pone todo su empeño en la ayuda a los árabes. Éstos creen que Lawrence es otro amante del desierto que ayuda porque cree que Arabia es débil, mientras que sus superiores británicos creen que se ha vuelto loco. Cuando los planes de Lawrence consiguen llevarse a cabo con éxito, comienza a ganarse enemigos.",
+    "genres": [
+      "Aventura",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0056172",
+    "trailers": [
+      {
+        "source": "wUMrx_RfXXY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lawrence de Arabia (Serious Feather)",
+        "description": "Behind the Scenes: Lawrence of Arabia (Lean, 1962) with Peter O'Toole and Omar Sharif"
+      },
+      {
+        "source": "KR1yTI8zFJk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fathom Events Trailer"
+      },
+      {
+        "source": "i0IzV1q9g9Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "_AznzZAlwVA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Re-Release Trailer"
+      },
+      {
+        "source": "LNS89ycJE0g",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM Fathom Events Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wUMrx_RfXXY",
+        "title": "Making Of — Lawrence de Arabia (Serious Feather)",
+        "description": "Behind the Scenes: Lawrence of Arabia (Lean, 1962) with Peter O'Toole and Omar Sharif"
+      },
+      {
+        "ytId": "KR1yTI8zFJk",
+        "title": "Fathom Events Trailer"
+      },
+      {
+        "ytId": "i0IzV1q9g9Q",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "_AznzZAlwVA",
+        "title": "UK Re-Release Trailer"
+      },
+      {
+        "ytId": "LNS89ycJE0g",
+        "title": "TCM Fathom Events Spot"
+      }
+    ]
+  }
+}

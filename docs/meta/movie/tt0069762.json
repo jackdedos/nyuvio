@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0069762",
+    "type": "movie",
+    "name": "Malas tierras",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kzsNBEiSN9tciZCTNMeS91s2Gdv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5rp9Jydh9RxrvVBW2lr27B8NYiT.jpg",
+    "releaseInfo": "1973",
+    "description": "Dakota del Sur, 1959. Cuando el joven Kit Carruthers (Martin Sheen) conoce a Holly (Sissy Spacek), decide dejar atrás su mediocre vida y alcanzar el triunfo sea como sea. Pero tras un trágico incidente, ambos jóvenes se convierten en fugitivos.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Crimen"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0069762",
+    "trailers": [
+      {
+        "source": "0coTFlP8LyI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Malas tierras (Serious Feather)",
+        "description": "Behind the Scenes: Badlands (Malick, 1973) with Martin Sheen and Sissy Spacek"
+      },
+      {
+        "source": "qKykxE7CBbc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "DYqWIC4DM34",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The First Four Minutes"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0coTFlP8LyI",
+        "title": "Making Of — Malas tierras (Serious Feather)",
+        "description": "Behind the Scenes: Badlands (Malick, 1973) with Martin Sheen and Sissy Spacek"
+      },
+      {
+        "ytId": "qKykxE7CBbc",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "DYqWIC4DM34",
+        "title": "The First Four Minutes"
+      }
+    ]
+  }
+}

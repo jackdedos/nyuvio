@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0100685",
+    "type": "movie",
+    "name": "El clan de los irlandeses",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qp0C6pmpI71P9vxPtpkDExU3IfG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rQfoRwxlkU8hdUnruoicnCuc4XO.jpg",
+    "releaseInfo": "1990",
+    "description": "Hell's Kitchen, Nueva York. Terry Noonan vuelve a casa después de diez años de ausencia. Pronto se reencuentra con Jackie, un amigo de la infancia miembro de la mafia irlandesa, y reaviva su relación amorosa con Kathleen, la hermana de Jackie.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0100685",
+    "trailers": [
+      {
+        "source": "vZ2DUvtX6cs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El clan de los irlandeses (Serious Feather)",
+        "description": "Behind the Scenes: State of Grace (Joanou, 1990) with Sean Penn and Gary Oldman"
+      },
+      {
+        "source": "ndeXbZgJ9fw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New 4K UHD Restoration Trailer"
+      },
+      {
+        "source": "lzGjJyPMGUQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "State of Grace | Modern Trailer"
+      },
+      {
+        "source": "PN_L96iEQfQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vZ2DUvtX6cs",
+        "title": "Making Of — El clan de los irlandeses (Serious Feather)",
+        "description": "Behind the Scenes: State of Grace (Joanou, 1990) with Sean Penn and Gary Oldman"
+      },
+      {
+        "ytId": "ndeXbZgJ9fw",
+        "title": "New 4K UHD Restoration Trailer"
+      },
+      {
+        "ytId": "lzGjJyPMGUQ",
+        "title": "State of Grace | Modern Trailer"
+      },
+      {
+        "ytId": "PN_L96iEQfQ",
+        "title": "Official Trailer #1"
+      }
+    ]
+  }
+}

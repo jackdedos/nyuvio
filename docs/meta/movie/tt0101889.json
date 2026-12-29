@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0101889",
+    "type": "movie",
+    "name": "El rey pescador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z54BZc6P8Ur5ONzMIYjWeG9KmA1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3NyCi98Y2lqLawrV41kNCcyo6Ab.jpg",
+    "releaseInfo": "1991",
+    "description": "En la imponente Nueva York, Jack (Jeff Bridges), un locutor de radio caído en desgracia, y Parry (Robin Williams), un enajenado profesor de historia, emprenden la búsqueda del Santo Grial.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0101889",
+    "trailers": [
+      {
+        "source": "f0dMfhgRWo8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El rey pescador (Serious Feather)",
+        "description": "Behind the Scenes: The Fisher King (Gilliam, 1991) with Jeff Bridges and Robin Williams"
+      },
+      {
+        "source": "zyKILTuhFFg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Fisher King (1991) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f0dMfhgRWo8",
+        "title": "Making Of — El rey pescador (Serious Feather)",
+        "description": "Behind the Scenes: The Fisher King (Gilliam, 1991) with Jeff Bridges and Robin Williams"
+      },
+      {
+        "ytId": "zyKILTuhFFg",
+        "title": "The Fisher King (1991) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

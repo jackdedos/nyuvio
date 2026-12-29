@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0073092",
+    "type": "movie",
+    "name": "El luchador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v53HZLIKHkv1rlJ67P9lfiUrT7w.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cjA8bxjXcw3I63DlO3qa6uFwrH4.jpg",
+    "releaseInfo": "1975",
+    "description": "En plena Gran Depresión americana, Chaney, un duro y silencioso boxeador callejero, se une a Speed, un avispado promotor de peleas clandestinas en las que se hacen apuestas. Ambos marchan a Nueva Orleans, donde Speed pide prestado dinero para apostar por Chaney, pero luego sucumbe a sus instintos y se juega las ganancias, perdiendo todo el dinero.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0073092",
+    "trailers": [
+      {
+        "source": "1_UbzmKMP-M",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El luchador (Serious Feather)",
+        "description": "Behind the Scenes: Hard Times (Hill, 1975) with Charles Bronson and James Coburn"
+      },
+      {
+        "source": "qMRuVNx32AU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "HARD TIMES (Masters of Cinema) New & Exclusive HD Trailer"
+      },
+      {
+        "source": "Q3yN9U5aPrI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hard Times (1975) - Trailer HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1_UbzmKMP-M",
+        "title": "Making Of — El luchador (Serious Feather)",
+        "description": "Behind the Scenes: Hard Times (Hill, 1975) with Charles Bronson and James Coburn"
+      },
+      {
+        "ytId": "qMRuVNx32AU",
+        "title": "HARD TIMES (Masters of Cinema) New & Exclusive HD Trailer"
+      },
+      {
+        "ytId": "Q3yN9U5aPrI",
+        "title": "Hard Times (1975) - Trailer HD 1080p"
+      }
+    ]
+  }
+}

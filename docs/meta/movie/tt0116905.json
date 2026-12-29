@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0116905",
+    "type": "movie",
+    "name": "Lone Star",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lBxY8znsRoqa9Dy2NCe8I6GPsRm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vsxo1dkhRHd9YT9Um5IaxvnF8Yt.jpg",
+    "releaseInfo": "1996",
+    "description": "En el desierto de Texas, en un pueblo con numerosos inmigrantes mexicanos, aparece un hombre muerto. Durante la investigación, el sheriff encargado del caso tendrá que enfrentarse con algunos enigmas de su pasado.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Western"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0116905",
+    "trailers": [
+      {
+        "source": "10xLJIQHvRw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lone Star (Serious Feather)",
+        "description": "Behind the Scenes: Lone Star (Sayles, 1996) with Chris Cooper and Elizabeth Peña"
+      },
+      {
+        "source": "plMNsde4_-M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lone Star - Trailer"
+      },
+      {
+        "source": "UffK-IHM1B0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lone Star (1996) Official Trailer - Chris Cooper, Elizabeth Peña Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "10xLJIQHvRw",
+        "title": "Making Of — Lone Star (Serious Feather)",
+        "description": "Behind the Scenes: Lone Star (Sayles, 1996) with Chris Cooper and Elizabeth Peña"
+      },
+      {
+        "ytId": "plMNsde4_-M",
+        "title": "Lone Star - Trailer"
+      },
+      {
+        "ytId": "UffK-IHM1B0",
+        "title": "Lone Star (1996) Official Trailer - Chris Cooper, Elizabeth Peña Movie HD"
+      }
+    ]
+  }
+}

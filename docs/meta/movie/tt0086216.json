@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0086216",
+    "type": "movie",
+    "name": "La ley de la calle",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nhkBx2ehlxZVLclBXuojUZuSjB6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g2SvOk7ZEgV1VyOfJB2CwFyqgmF.jpg",
+    "releaseInfo": "1983",
+    "description": "Rusty James (Matt Dillon) es un joven que sueña con volver a los tiempos de las pandillas juveniles para emular a su hermano mayor (Mickey Rourke), que en su día fue líder de una de ellas y que arrastra una reputación de rebelde e intocable como \"el chico de la moto\". Pero ahora su hermano ya no está, pues hace dos meses que se marchó, y a Rusty le han citado para una pelea.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0086216",
+    "trailers": [
+      {
+        "source": "FMMg1P7UsoM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La ley de la calle (Serious Feather)",
+        "description": "Behind the Scenes: Rumble Fish (Coppola, 1983) with Matt Dillon and Mickey Rourke"
+      },
+      {
+        "source": "09SzubNNEdA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original theatrical trailer"
+      },
+      {
+        "source": "pmEeokjWkN8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rumble Fish (Modern Trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FMMg1P7UsoM",
+        "title": "Making Of — La ley de la calle (Serious Feather)",
+        "description": "Behind the Scenes: Rumble Fish (Coppola, 1983) with Matt Dillon and Mickey Rourke"
+      },
+      {
+        "ytId": "09SzubNNEdA",
+        "title": "Original theatrical trailer"
+      },
+      {
+        "ytId": "pmEeokjWkN8",
+        "title": "Rumble Fish (Modern Trailer)"
+      }
+    ]
+  }
+}

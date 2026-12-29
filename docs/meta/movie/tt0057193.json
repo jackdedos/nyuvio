@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0057193",
+    "type": "movie",
+    "name": "El mundo está loco, loco, loco, loco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vMZuce5JbBpRkeQtofMeQDW37yN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wSiBXaJ2PtlxUGH2waIxQZjFPhg.jpg",
+    "releaseInfo": "1963",
+    "description": "Un grupo de automovilistas viaja por un agreste paisaje del sur de California. De pronto, un coche les adelanta a gran velocidad pero, al tomar una curva, se precipita por un barranco. Los automovilistas se detienen e intentan ayudar a los ocupantes del vehículo siniestrado, pero llegan tarde, y el conductor moribundo confiesa que tiene escondido un botín de trescientos mil dólares en el parque de Santa Rosita.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0057193",
+    "trailers": [
+      {
+        "source": "WaFmvXWc4Fs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El mundo está loco, loco, loco, loco (Serious Feather)",
+        "description": "Behind the Scenes: It's a Mad, Mad, Mad, Mad World (Kramer 1963) with Spencer Tracy and Milton Berle"
+      },
+      {
+        "source": "Oly0EY47Ht4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "qrSISPJOpjk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Anybody Can Fly A Plane"
+      },
+      {
+        "source": "4KNBVKZmkjY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Fight At The Gas Station"
+      },
+      {
+        "source": "5iOIv-a1UzQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Smiler Grogan Kicks The Bucket"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WaFmvXWc4Fs",
+        "title": "Making Of — El mundo está loco, loco, loco, loco (Serious Feather)",
+        "description": "Behind the Scenes: It's a Mad, Mad, Mad, Mad World (Kramer 1963) with Spencer Tracy and Milton Berle"
+      },
+      {
+        "ytId": "Oly0EY47Ht4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "qrSISPJOpjk",
+        "title": "Anybody Can Fly A Plane"
+      },
+      {
+        "ytId": "4KNBVKZmkjY",
+        "title": "Fight At The Gas Station"
+      },
+      {
+        "ytId": "5iOIv-a1UzQ",
+        "title": "Smiler Grogan Kicks The Bucket"
+      }
+    ]
+  }
+}

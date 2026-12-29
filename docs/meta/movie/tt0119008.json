@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0119008",
+    "type": "movie",
+    "name": "Donnie Brasco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8ZtSStirIYiGF6HWjYTSWppo6c6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gXWzBnxUfLCT0w0WzAmJ5wF37hC.jpg",
+    "releaseInfo": "1997",
+    "description": "Basada en hechos reales, narra la historia del agente del FBI, Joe Pistone, que abandona temporalmente a su familia y se hace pasar por gángster, el joyero Donnie Brasco, y que para ser aceptado por los mafiosos debe probar su lealtad y su disposición para cometer crímenes. Para acceder al corazón de las actividades del clan de los Bonnano, Donnie se gana la confianza de Lefty Ruggiero, un cínico pistolero en decadencia que nunca consiguió entrar en las altas esferas del poder.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0119008",
+    "trailers": [
+      {
+        "source": "u1c1_znVl10",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Donnie Brasco (Serious Feather)",
+        "description": "Behind the Scenes: Donnie Brasco (Newell, 1997) with Al Pacino and Johnny Depp"
+      },
+      {
+        "source": "TDWkpydv51k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Donnie Brasco (1997) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u1c1_znVl10",
+        "title": "Making Of — Donnie Brasco (Serious Feather)",
+        "description": "Behind the Scenes: Donnie Brasco (Newell, 1997) with Al Pacino and Johnny Depp"
+      },
+      {
+        "ytId": "TDWkpydv51k",
+        "title": "Donnie Brasco (1997) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

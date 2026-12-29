@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0079714",
+    "type": "movie",
+    "name": "Phantasma",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3cV302yuv4Dr3p4Nm566CtbhINc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/71L3VXCRqpfdrSVy3iIWmyKXLTX.jpg",
+    "releaseInfo": "1979",
+    "description": "Mike, un joven que acaba de perder a sus padres, observa a su hermano Jody mientras éste asiste al entierro de su mejor amigo. Mike ha seguido a su hermano sin que él lo sepa, obsesionado con la idea de que, tras el funeral, abandone la ciudad para siempre. A la salida del cementerio, Mike es testigo de una escena muy extraña: un hombre alto alza el féretro, lo introduce en un coche fúnebre y desaparece. Mike describe la escena a su hermano, quién lo toma por loco. Molesto por la incredulidad de Jody, Mike vuelve al cementerio de Morningside al anochecer, infiltrándose en la morgue donde además de descubrir una serie de extrañas criaturas espectrales, se hace con una poderosa esfera de plata que pertenece al misterioso hombre alto.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0079714",
+    "trailers": [
+      {
+        "source": "D1HMV3ZQzvU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Phantasma (Serious Feather)",
+        "description": "Behind the Scenes: Phantasm (Coscarelli, 1979) with Angus Scrimm and A. Michael Baldwin"
+      },
+      {
+        "source": "xOi66melBOY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Phantasm (1979) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "D1HMV3ZQzvU",
+        "title": "Making Of — Phantasma (Serious Feather)",
+        "description": "Behind the Scenes: Phantasm (Coscarelli, 1979) with Angus Scrimm and A. Michael Baldwin"
+      },
+      {
+        "ytId": "xOi66melBOY",
+        "title": "Phantasm (1979) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

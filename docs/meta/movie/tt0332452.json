@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0332452",
+    "type": "movie",
+    "name": "Troya",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rthioP0Xgfl818DJeHcyiHxWHPN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
+    "releaseInfo": "2004",
+    "description": "A lo largo de los tiempos, los hombres han hecho la guerra. Unos por poder, otros por gloria o por honor, y algunos por amor. En la antigua Grecia, la pasión de dos de los amantes más legendarios de la historia, Paris, príncipe de Troya y Helena, reina de Esparta, desencadena una guerra que asolará una civilización. El rapto de Helena por Paris, separándola de su esposo, el rey Menelao, es un insulto que El orgullo familiar establece que una afrenta a Menelao es una afrenta a su hermano Agamenón, el poderoso rey de Micenas, que no tarda en reunir a todas las grandes tribus de Grecia para recuperar a Helena de manos de los troyanos y defender el honor de su hermano. La verdad es que la lucha por el honor por parte de Agamenón está corrompida por su incontenible codicia ya que necesita conquistar Troya para asumir el control del mar Egeo.",
+    "genres": [
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0332452",
+    "trailers": [
+      {
+        "source": "P6OFhV7aHtA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Troya (Serious Feather)",
+        "description": "Behind the Scenes: Troy (Petersen, 2004) with Brad Pitt and Eric Bana"
+      },
+      {
+        "source": "ORKSndBYAPk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Troya - Trailer Oficial Español - mivideo.club"
+      },
+      {
+        "source": "P8xLgg-MNKw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "SalHFAZVxAg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "6FG3BfPuwBA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "P6OFhV7aHtA",
+        "title": "Making Of — Troya (Serious Feather)",
+        "description": "Behind the Scenes: Troy (Petersen, 2004) with Brad Pitt and Eric Bana"
+      },
+      {
+        "ytId": "ORKSndBYAPk",
+        "title": "Troya - Trailer Oficial Español - mivideo.club"
+      },
+      {
+        "ytId": "P8xLgg-MNKw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "SalHFAZVxAg",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "6FG3BfPuwBA",
+        "title": "Original Theatrical Trailer"
+      }
+    ]
+  }
+}

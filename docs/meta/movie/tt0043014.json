@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0043014",
+    "type": "movie",
+    "name": "El crepúsculo de los dioses",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sVILYytrnjsEXBcZyxHMJ5jP74t.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/p47ihFj4A7EpBjmPHdTj4ipyq1S.jpg",
+    "releaseInfo": "1950",
+    "description": "Año 73\n\nJoe Gillis es un joven escritor de segunda fila que, acosado por sus acreedores, se refugia casualmente en la mansión de Norma Desmond, antigua estrella del cine mudo, que vive fuera de la realidad, acompañada únicamente de su fiel criado Max. A partir de ese momento, la actriz pretende que Joe corrija un guión que ella ha escrito y que va a significar su regreso al cine.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0043014",
+    "trailers": [
+      {
+        "source": "Wu1wVaWJs2g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El crepúsculo de los dioses (Serious Feather)",
+        "description": "Behind the Scenes: Sunset Boulevard (Wilder, 1950) with Gloria Swanson and William Holden"
+      },
+      {
+        "source": "yMhVPorOZ_I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Crepusculo de los Dioses (1950).avi"
+      },
+      {
+        "source": "ZQWqIA1-kvA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "75th Anniversary Trailer"
+      },
+      {
+        "source": "p32W7uJl3G4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "75th Anniversary Spot"
+      },
+      {
+        "source": "UvD-F5hqLU8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"I Am Big, It's the Pictures That Got Small\" Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Wu1wVaWJs2g",
+        "title": "Making Of — El crepúsculo de los dioses (Serious Feather)",
+        "description": "Behind the Scenes: Sunset Boulevard (Wilder, 1950) with Gloria Swanson and William Holden"
+      },
+      {
+        "ytId": "yMhVPorOZ_I",
+        "title": "El Crepusculo de los Dioses (1950).avi"
+      },
+      {
+        "ytId": "ZQWqIA1-kvA",
+        "title": "75th Anniversary Trailer"
+      },
+      {
+        "ytId": "p32W7uJl3G4",
+        "title": "75th Anniversary Spot"
+      },
+      {
+        "ytId": "UvD-F5hqLU8",
+        "title": "\"I Am Big, It's the Pictures That Got Small\" Clip"
+      }
+    ]
+  }
+}

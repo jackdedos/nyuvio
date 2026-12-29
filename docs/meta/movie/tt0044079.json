@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0044079",
+    "type": "movie",
+    "name": "Extraños en un tren",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4o0mXvFkVBr7lzH5sOsHGKmsNI5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8Tnn2UOlecCKNLKG8ZK5Mu6bK94.jpg",
+    "releaseInfo": "1951",
+    "description": "Inspirada en la novela homónima de Patricia Higsmith. Durante un viaje en tren, Guy, un joven campeón de tenis (Farley Granger), es abordado por Bruno (Walker), un joven que conoce su vida y milagros a través de la prensa y que, inesperadamente, le propone un doble asesinato, pero intercambiando las víctimas con el fin de garantizarse recíprocamente la impunidad. Así podrían resolver sus respectivos problemas: él suprimiría a la mujer de Guy (que no quiere concederle el divorcio) y, a cambio, Guy debería asesinar al padre de Bruno para que éste pudiera heredar una gran fortuna y vivir a su aire.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0044079",
+    "trailers": [
+      {
+        "source": "VSP4CUf13P4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Extraños en un tren (Serious Feather)",
+        "description": "Behind the Scenes: Strangers on a Train (Hitchcock, 1951) with Farley Granger and Robert Walker"
+      },
+      {
+        "source": "tLlpZ591HqM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Runaway Carousel Fight"
+      },
+      {
+        "source": "Bp8cIQUCTpU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Swap"
+      },
+      {
+        "source": "flGzyqXUj68",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Divorce"
+      },
+      {
+        "source": "PC62NBWBkjM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Strangers on a Train • 1951 • Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VSP4CUf13P4",
+        "title": "Making Of — Extraños en un tren (Serious Feather)",
+        "description": "Behind the Scenes: Strangers on a Train (Hitchcock, 1951) with Farley Granger and Robert Walker"
+      },
+      {
+        "ytId": "tLlpZ591HqM",
+        "title": "Runaway Carousel Fight"
+      },
+      {
+        "ytId": "Bp8cIQUCTpU",
+        "title": "Swap"
+      },
+      {
+        "ytId": "flGzyqXUj68",
+        "title": "Divorce"
+      },
+      {
+        "ytId": "PC62NBWBkjM",
+        "title": "Strangers on a Train • 1951 • Theatrical Trailer"
+      }
+    ]
+  }
+}

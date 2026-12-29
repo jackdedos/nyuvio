@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0266987",
+    "type": "movie",
+    "name": "Spy Game (Juego de espías)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iTskKA7RkHPIAJqXAi1brYwdJsI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7Hfatv0lZkMyxw8UBZmiK2qSXDR.jpg",
+    "releaseInfo": "2001",
+    "description": "Corre el año 1991, y al veterano agente de la CIA Nathan Muir tan sólo le queda un día para retirarse, cuando recibe la noticia de que aquel que fuera su discípulo, Tom Bishop, está en un buen lío. Hecho preso en una cárcel extranjera bajo la acusación de espionaje, Bishop ha sido hallado culpable y se prevé ejecutarlo en 24 horas. Temiendo un incidente de alcance internacional, la CIA decide que es muy arriesgado tratar de salvarlo. Así las cosas, todo depende de Muir. Habiendo toda una nueva generación al cargo de la Agencia, Muir, partidario de los antiguos métodos, está a punto de dejar de pertenecer a la organización a la que ha servido durante tantos años, y deberá hallar el modo de burlarla mientras batalla por conseguir más detalles acerca de la situación de Bishop.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0266987",
+    "trailers": [
+      {
+        "source": "emSr9-2DDoQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Spy Game (Juego de espías) (Serious Feather)",
+        "description": "Behind the Scenes: Spy Game (Scott, 2001) with Robert Redford and Brad Pitt"
+      },
+      {
+        "source": "VbOTZMNOECo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Spy Game (Juego de espías) Trailer español"
+      },
+      {
+        "source": "S7m6SWDODMA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Re-Release Trailer"
+      },
+      {
+        "source": "M1f0c3utHGI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Spy Game Official Trailer #1   Brad Pitt Movie 2001) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "emSr9-2DDoQ",
+        "title": "Making Of — Spy Game (Juego de espías) (Serious Feather)",
+        "description": "Behind the Scenes: Spy Game (Scott, 2001) with Robert Redford and Brad Pitt"
+      },
+      {
+        "ytId": "VbOTZMNOECo",
+        "title": "Spy Game (Juego de espías) Trailer español"
+      },
+      {
+        "ytId": "S7m6SWDODMA",
+        "title": "Official UK Re-Release Trailer"
+      },
+      {
+        "ytId": "M1f0c3utHGI",
+        "title": "Spy Game Official Trailer #1   Brad Pitt Movie 2001) HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0066011",
+    "type": "movie",
+    "name": "Love Story",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/481Gqiduk65xY89ur65VbhcgSv5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jZC1xS5DVTe4T5azqJ4NB2QBpgt.jpg",
+    "releaseInfo": "1970",
+    "description": "Historia de amor de dos universitarios de Harvard que pertenecen a clases sociales muy distintas. Él, Oliver Barrett IV, es hijo de un poderoso banquero, mientras que el padre de Jenny es un humilde emigrante italiano. A pesar de ello, se enamoran, pero una enfermedad los enfrentará a algo mucho más grave que sus diferencias sociales.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0066011",
+    "trailers": [
+      {
+        "source": "_67Un6KjE5g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Love Story (Serious Feather)",
+        "description": "Behind the Scenes: Love Story (Hiller, 1970) with Ali MacGraw and Ryan O'Neal"
+      },
+      {
+        "source": "fgfy2guZu58",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Love Story (1970) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_67Un6KjE5g",
+        "title": "Making Of — Love Story (Serious Feather)",
+        "description": "Behind the Scenes: Love Story (Hiller, 1970) with Ali MacGraw and Ryan O'Neal"
+      },
+      {
+        "ytId": "fgfy2guZu58",
+        "title": "Love Story (1970) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

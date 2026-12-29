@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0080139",
+    "type": "movie",
+    "name": "Muertes de invierno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qDGAY2FCuRX82VOfi0Lr47SCnTl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2u0VxcEoI9RqnV7yugE5Dihlkc6.jpg",
+    "releaseInfo": "1979",
+    "description": "Diecinueve años después del asesinato de un Presidente, su hermano investiga su misteriosa muerte. (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense",
+      "Comedia"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0080139",
+    "trailers": [
+      {
+        "source": "SSHKzWfdn-s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Muertes de invierno (Serious Feather)",
+        "description": "Behind the Scenes: Winter Kills (Richert, 1979) with Jeff Bridges and John Huston"
+      },
+      {
+        "source": "wMCJcLvTKY8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "WINTER KILLS - Rialto Pictures Trailer"
+      },
+      {
+        "source": "hTIotCkUdZc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Winter Kills (1979) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SSHKzWfdn-s",
+        "title": "Making Of — Muertes de invierno (Serious Feather)",
+        "description": "Behind the Scenes: Winter Kills (Richert, 1979) with Jeff Bridges and John Huston"
+      },
+      {
+        "ytId": "wMCJcLvTKY8",
+        "title": "WINTER KILLS - Rialto Pictures Trailer"
+      },
+      {
+        "ytId": "hTIotCkUdZc",
+        "title": "Winter Kills (1979) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

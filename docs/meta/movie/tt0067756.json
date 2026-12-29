@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0067756",
+    "type": "movie",
+    "name": "Naves misteriosas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nw9Y61x0aDZsFkGza2mSLa8vBUE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iapOB1ZbZbrxmGaCKc9ndAv7M1a.jpg",
+    "releaseInfo": "1972",
+    "description": "La última vegetación terrestre se encuentra a bordo de una nave espacial. Un solitario biólogo se encarga de su cuidado. Cuando es ordenado a destruir sus plantas y volver a casa él se resiste. Una película de ciencia ficción del artista en efectos especiales Douglas Trumbull y un paso hacia el \"nuevo Hollywood\".",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0067756",
+    "trailers": [
+      {
+        "source": "-94vaetnrDk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Naves misteriosas (Serious Feather)",
+        "description": "Behind the Scenes: Silent Running (Trumbull, 1972) with Bruce Dern and Cliff Potts"
+      },
+      {
+        "source": "p69lEMn0I8k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "UpvWL6igYHw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Silent Running (50th Anniversary) | Bruce Dern Teaches Poker to Robots"
+      },
+      {
+        "source": "X1C3YB4dJnU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Silent Running HD Trailer Remastered and Reconstructed"
+      },
+      {
+        "source": "gsNBcmD3gnA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Silent Running (1972) - Saying Goodbye Scene (10/10) | Movieclips"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-94vaetnrDk",
+        "title": "Making Of — Naves misteriosas (Serious Feather)",
+        "description": "Behind the Scenes: Silent Running (Trumbull, 1972) with Bruce Dern and Cliff Potts"
+      },
+      {
+        "ytId": "p69lEMn0I8k",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "UpvWL6igYHw",
+        "title": "Silent Running (50th Anniversary) | Bruce Dern Teaches Poker to Robots"
+      },
+      {
+        "ytId": "X1C3YB4dJnU",
+        "title": "Silent Running HD Trailer Remastered and Reconstructed"
+      },
+      {
+        "ytId": "gsNBcmD3gnA",
+        "title": "Silent Running (1972) - Saying Goodbye Scene (10/10) | Movieclips"
+      }
+    ]
+  }
+}

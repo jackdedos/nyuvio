@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0077474",
+    "type": "movie",
+    "name": "Driver",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iO27iCI707KQJI5Z9fAuEoyQN1U.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zpEaWvV60jjg58DUx812JItoqfW.jpg",
+    "releaseInfo": "1978",
+    "description": "Año 50\n\nNarra la arriesgada lucha de un detective por cazar a su eterno y malvado enemigo, un conductor que se ha escapado de las manos de la justicia y que es enormemente peligroso.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0077474",
+    "trailers": [
+      {
+        "source": "TXDlHrgOmlc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Driver (Serious Feather)",
+        "description": "Behind the Scenes: The Driver (Hill, 1978) with Ryan O'Neal and Bruce Dern"
+      },
+      {
+        "source": "43zcvKPnc60",
+        "type": "Clip",
+        "lang": "es",
+        "name": "The Driver (1978) Police Chase Scene - High Quality"
+      },
+      {
+        "source": "K9HIFF8_26M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Official Trailer"
+      },
+      {
+        "source": "l7ggaSPRyMk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K Teaser Spot"
+      },
+      {
+        "source": "DHphfIAkAfg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Driver (1978) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TXDlHrgOmlc",
+        "title": "Making Of — Driver (Serious Feather)",
+        "description": "Behind the Scenes: The Driver (Hill, 1978) with Ryan O'Neal and Bruce Dern"
+      },
+      {
+        "ytId": "43zcvKPnc60",
+        "title": "The Driver (1978) Police Chase Scene - High Quality"
+      },
+      {
+        "ytId": "K9HIFF8_26M",
+        "title": "4K Restoration Official Trailer"
+      },
+      {
+        "ytId": "l7ggaSPRyMk",
+        "title": "4K Teaser Spot"
+      },
+      {
+        "ytId": "DHphfIAkAfg",
+        "title": "The Driver (1978) - Trailer"
+      }
+    ]
+  }
+}

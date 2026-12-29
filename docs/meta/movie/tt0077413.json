@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0077413",
+    "type": "movie",
+    "name": "Muerte en el Nilo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xNMrF4eRxaPV8wqf2udKxDVCH9C.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/esdhJI8DcJuRJooQ7pAtK2ekNqE.jpg",
+    "releaseInfo": "1978",
+    "description": "A bordo de un lujoso barco fluvial, el Karnak, se dan cita diez personas que se ven implicadas en el misterioso asesinato de una rica heredera norteamericana. Mientras remontan las tranquilas aguas del Nilo, Hercules Poirot se hace cargo de la investigación y poco a poco va desentrañando el enigmático crimen.",
+    "genres": [
+      "Misterio"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0077413",
+    "trailers": [
+      {
+        "source": "noK9gt5ILyg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Muerte en el Nilo (Serious Feather)",
+        "description": "Behind the Scenes: Death on the Nile (Guillermin, 1978) with Peter Ustinov and Bette Davis"
+      },
+      {
+        "source": "rDh1vt5kRTY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Agatha Christie's DEATH ON THE NILE - Tango Film Clip - Hercule Poirot"
+      },
+      {
+        "source": "eW6DslVaG_s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "DEATH ON THE NILE - 'Set Sail' Film Clip - Agatha Christie Hercule Poirot"
+      },
+      {
+        "source": "_zEfPyO14J4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Death on the Nile 1974 trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "noK9gt5ILyg",
+        "title": "Making Of — Muerte en el Nilo (Serious Feather)",
+        "description": "Behind the Scenes: Death on the Nile (Guillermin, 1978) with Peter Ustinov and Bette Davis"
+      },
+      {
+        "ytId": "rDh1vt5kRTY",
+        "title": "Agatha Christie's DEATH ON THE NILE - Tango Film Clip - Hercule Poirot"
+      },
+      {
+        "ytId": "eW6DslVaG_s",
+        "title": "DEATH ON THE NILE - 'Set Sail' Film Clip - Agatha Christie Hercule Poirot"
+      },
+      {
+        "ytId": "_zEfPyO14J4",
+        "title": "Death on the Nile 1974 trailer"
+      }
+    ]
+  }
+}

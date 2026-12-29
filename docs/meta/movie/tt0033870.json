@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0033870",
+    "type": "movie",
+    "name": "El halcón maltés",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zFs0brybfDHNwpfXQVyjFyam8uw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5lMm0MmAviP6DF45nxBVOT9LCwK.jpg",
+    "releaseInfo": "1941",
+    "description": "Un detective privado es abordado por una misteriosa mujer, que dice estar amenazada. Pero tanto el perseguidor como el hombre encargado de su protección aparecen muertos. Todo parece girar alrededor de una estatua de un halcón de valor incalculable.",
+    "genres": [
+      "Misterio",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0033870",
+    "trailers": [
+      {
+        "source": "d1lB35TcRtM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El halcón maltés (Serious Feather)",
+        "description": "Behind the Scenes: The Maltese Falcon (Huston, 1941) with Humphrey Bogart and Mary Astor"
+      },
+      {
+        "source": "Yv-BPuqhW9U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "boZoLR17If8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "YpP_tEnztRY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "85th Anniversary"
+      },
+      {
+        "source": "UModwbjcurU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "80th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d1lB35TcRtM",
+        "title": "Making Of — El halcón maltés (Serious Feather)",
+        "description": "Behind the Scenes: The Maltese Falcon (Huston, 1941) with Humphrey Bogart and Mary Astor"
+      },
+      {
+        "ytId": "Yv-BPuqhW9U",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "boZoLR17If8",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "YpP_tEnztRY",
+        "title": "85th Anniversary"
+      },
+      {
+        "ytId": "UModwbjcurU",
+        "title": "80th Anniversary Spot"
+      }
+    ]
+  }
+}

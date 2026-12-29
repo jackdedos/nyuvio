@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0047396",
+    "type": "movie",
+    "name": "La ventana indiscreta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fH1MipE8PXGg0rlI5cUdzxKnyA2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
+    "releaseInfo": "1954",
+    "description": "Un reportero fotográfico se ve obligado a permanecer en reposo con una pierna escayolada. A pesar de la compañía de su novia y de su enfermera, procura escapar al tedio, observando desde la ventana de su apartamento con unos prismáticos lo que ocurre en las viviendas de enfrente. Debido a una serie de extrañas circunstancias empieza a sospechar de un vecino cuya mujer ha desaparecido.",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Drama"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0047396",
+    "trailers": [
+      {
+        "source": "8q6YRqB4riQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La ventana indiscreta (Serious Feather)",
+        "description": "Behind the Scenes: Rear Window (Hitchcock, 1954) with James Stewart and Grace Kelly"
+      },
+      {
+        "source": "iZOTTxwzyMU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "REAR WINDOW ('54) - Re-issue Trailer"
+      },
+      {
+        "source": "HejJ-yLmf3Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rear Window Original Theatrical Trailer"
+      },
+      {
+        "source": "f9fz8q962Dc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rear Window - Trailer"
+      },
+      {
+        "source": "5czfrlJk954",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom's Big Screen Classics: 70th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8q6YRqB4riQ",
+        "title": "Making Of — La ventana indiscreta (Serious Feather)",
+        "description": "Behind the Scenes: Rear Window (Hitchcock, 1954) with James Stewart and Grace Kelly"
+      },
+      {
+        "ytId": "iZOTTxwzyMU",
+        "title": "REAR WINDOW ('54) - Re-issue Trailer"
+      },
+      {
+        "ytId": "HejJ-yLmf3Y",
+        "title": "Rear Window Original Theatrical Trailer"
+      },
+      {
+        "ytId": "f9fz8q962Dc",
+        "title": "Rear Window - Trailer"
+      },
+      {
+        "ytId": "5czfrlJk954",
+        "title": "Fathom's Big Screen Classics: 70th Anniversary Spot"
+      }
+    ]
+  }
+}

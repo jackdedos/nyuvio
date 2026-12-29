@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0059800",
+    "type": "movie",
+    "name": "Operación Trueno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lKBdubreFeS8IizIEr7bFmCcKtG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7DLCXCQx52YLle1qTokrjROTwVV.jpg",
+    "releaseInfo": "1965",
+    "description": "La organización secreta Spectra se propone infiltrar en la base inglesa de la OTAN a un impostor llamado Angelo, y así lograr apoderarse de un bombardero Vulcan Vindicator equipado con dos bombas nucleares. Cuando logra su propósito, la organización amenaza con destruir una ciudad de EE.UU. o Inglaterra si no le dan 100 millones de libras esterlinas. El agente 007 es el encargado de seguir el caso, y en las Islas Bahamas conoce a Dominó, atractiva amante del misterioso Emilio Largo, que aparenta ser un ocioso millonario pero que en realidad es el número dos de Spectra. Mientras intenta localizar el avión secuestrado, James Bond debe enfrentarse con la cabecilla de los asesinos, Fiona Volpe, y con los secuaces de Emilio Largo.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0059800",
+    "trailers": [
+      {
+        "source": "Qt9s_F4wYMs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Operación Trueno (Serious Feather)",
+        "description": "Behind the Scenes: Thunderball (Young, 1965) with Sean Connery and Claudine Auger"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "UPb52WKR93I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Q introduces Bond to his new gadgets"
+      },
+      {
+        "source": "KyDGRZE6Jp0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bond swims with the sharks"
+      },
+      {
+        "source": "uKtjinFswX0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "“I think he got the point.”"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Qt9s_F4wYMs",
+        "title": "Making Of — Operación Trueno (Serious Feather)",
+        "description": "Behind the Scenes: Thunderball (Young, 1965) with Sean Connery and Claudine Auger"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "UPb52WKR93I",
+        "title": "Q introduces Bond to his new gadgets"
+      },
+      {
+        "ytId": "KyDGRZE6Jp0",
+        "title": "Bond swims with the sharks"
+      },
+      {
+        "ytId": "uKtjinFswX0",
+        "title": "“I think he got the point.”"
+      }
+    ]
+  }
+}

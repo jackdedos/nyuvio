@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0311113",
+    "type": "movie",
+    "name": "Master and commander: Al otro lado del mundo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6wk7lrTxk6Adnzp1mVWexM1lj5b.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zMHyNxNt4zhL939XX8QLBW3gWfu.jpg",
+    "releaseInfo": "2003",
+    "description": "Durante las guerras napoleónicas, un impetuoso capitán británico llevará su barco y a su tripulación al límite en una formidable persecución por las costas de Sudamérica tras un gran buque de guerra francés.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0311113",
+    "trailers": [
+      {
+        "source": "UZy6l8ke0Rg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Master and commander: Al otro lado del mundo (Serious Feather)",
+        "description": "Behind the Scenes: Master and Commander: The Far Side of the World (Weir, 2003) with Russell Crowe"
+      },
+      {
+        "source": "CAHnATci56k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Español Master and Commander (Fanmade) | VCreating"
+      },
+      {
+        "source": "tHTHCNYiiHk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Master and Commander: The Far Side of the World (2003) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UZy6l8ke0Rg",
+        "title": "Making Of — Master and commander: Al otro lado del mundo (Serious Feather)",
+        "description": "Behind the Scenes: Master and Commander: The Far Side of the World (Weir, 2003) with Russell Crowe"
+      },
+      {
+        "ytId": "CAHnATci56k",
+        "title": "Trailer Español Master and Commander (Fanmade) | VCreating"
+      },
+      {
+        "ytId": "tHTHCNYiiHk",
+        "title": "Master and Commander: The Far Side of the World (2003) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

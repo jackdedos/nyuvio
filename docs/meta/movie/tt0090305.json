@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0090305",
+    "type": "movie",
+    "name": "La mujer explosiva",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6Mv2FE516JfpLwy8teQOKi1MESS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2oaTLhpbnX8kfrlJTostT27uL5j.jpg",
+    "releaseInfo": "1985",
+    "description": "Gary y Wyatt son dos adolescentes que no gozan de lo que se dice demasiada popularidad entre las chicas. Un día, aprovechando que los padres no están en casa, deciden crear por ordenador una mujer espectacular que les obedezca en todo, para poder presumir delante de sus amigos y no requerir la atención del resto de las chicas.",
+    "genres": [
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0090305",
+    "trailers": [
+      {
+        "source": "sRvdm9bAxsY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La mujer explosiva (Serious Feather)",
+        "description": "Behind the Scenes: Weird Science (Hughes, 1985) with Anthony Michael Hall and Ilan Mitchell-Smith"
+      },
+      {
+        "source": "hnLH2f7ZTm0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "jgtPNGLxMZc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "STEAM Day"
+      },
+      {
+        "source": "-mHM1P2Kytk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Showering's Real Fun, Isn't It?\" - Extended Preview"
+      },
+      {
+        "source": "y60GlyEawvM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Weird Science (1985) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sRvdm9bAxsY",
+        "title": "Making Of — La mujer explosiva (Serious Feather)",
+        "description": "Behind the Scenes: Weird Science (Hughes, 1985) with Anthony Michael Hall and Ilan Mitchell-Smith"
+      },
+      {
+        "ytId": "hnLH2f7ZTm0",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "jgtPNGLxMZc",
+        "title": "STEAM Day"
+      },
+      {
+        "ytId": "-mHM1P2Kytk",
+        "title": "\"Showering's Real Fun, Isn't It?\" - Extended Preview"
+      },
+      {
+        "ytId": "y60GlyEawvM",
+        "title": "Weird Science (1985) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

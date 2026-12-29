@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0108122",
+    "type": "movie",
+    "name": "Vidas cruzadas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/djb04es37zyRLkBOOFyDDkZTNpo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j44XhCxpLTi8WnrX52H83Z86ovG.jpg",
+    "releaseInfo": "1993",
+    "description": "Adaptación de varios relatos del escritor norteamericano Raymond Carver (1939-1988). Retrato de la vida cotidiana de un grupo muy heterogéneo de personas que viven en Los Ángeles e intentan afrontar como pueden las dificultades de su vida laboral y personal, gentes que se cruzan indiferentes ignorando los dramas ajenos. Sin embargo, en medio de tanta cotidianeidad, late la presencia del terror.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0108122",
+    "trailers": [
+      {
+        "source": "Bok3uZNus6c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vidas cruzadas (Serious Feather)",
+        "description": "Behind the Scenes: Short Cuts (Altman, 1993) with Tim Robbins and Andie MacDowell"
+      },
+      {
+        "source": "ePyhGz9_RCI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Short Cuts ≣ 1993 ≣ Trailer ≣ Remastered"
+      },
+      {
+        "source": "sTipAEA2hsM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Criterion Trailer 256: Short Cuts"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Bok3uZNus6c",
+        "title": "Making Of — Vidas cruzadas (Serious Feather)",
+        "description": "Behind the Scenes: Short Cuts (Altman, 1993) with Tim Robbins and Andie MacDowell"
+      },
+      {
+        "ytId": "ePyhGz9_RCI",
+        "title": "Short Cuts ≣ 1993 ≣ Trailer ≣ Remastered"
+      },
+      {
+        "ytId": "sTipAEA2hsM",
+        "title": "Criterion Trailer 256: Short Cuts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0067992",
+    "type": "movie",
+    "name": "Un mundo de fantasía",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/liuz3OF2Vu2C3u2xPKlArlVkLzX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ko7hMSCtXoJFfpYAIbrowwgH0eq.jpg",
+    "releaseInfo": "1971",
+    "description": "Willy Wonka es el excéntrico dueño de una gran fábrica de chocolate. Un día decide ofrecer a cinco niños una entrada dorada que les permitirá recorrer la dulce fábrica. Uno de los ganadores es Charlie Bucket, un niño pobre de buen corazón que espera un futuro mejor para él, para su madre y sus cuatro abuelos. Los otros ganadores resultan ser cuatro insoportables niños.",
+    "genres": [
+      "Familia",
+      "Fantasía",
+      "Comedia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0067992",
+    "trailers": [
+      {
+        "source": "iJjpixaAJBw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un mundo de fantasía (Serious Feather)",
+        "description": "Behind the Scenes: Willy Wonka and the Chocolate Factory (Stuart, 1971) with Gene Wilder"
+      },
+      {
+        "source": "2WKPKnggJqk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Trailer"
+      },
+      {
+        "source": "hKw_GXWD5ps",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "SFfHLzpZeGs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Digital Trailer"
+      },
+      {
+        "source": "rbx5DVT8qGg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "55th Anniversary"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iJjpixaAJBw",
+        "title": "Making Of — Un mundo de fantasía (Serious Feather)",
+        "description": "Behind the Scenes: Willy Wonka and the Chocolate Factory (Stuart, 1971) with Gene Wilder"
+      },
+      {
+        "ytId": "2WKPKnggJqk",
+        "title": "Official 4K Trailer"
+      },
+      {
+        "ytId": "hKw_GXWD5ps",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "SFfHLzpZeGs",
+        "title": "Digital Trailer"
+      },
+      {
+        "ytId": "rbx5DVT8qGg",
+        "title": "55th Anniversary"
+      }
+    ]
+  }
+}

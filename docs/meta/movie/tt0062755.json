@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0062755",
+    "type": "movie",
+    "name": "El Estrangulador De Boston",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/66I7nU6FoX97wuSnoRjLiCSfPEU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eOezHJhtwK0sFaOKmTI2IvC8cNn.jpg",
+    "releaseInfo": "1968",
+    "description": "Basado en sucesos reales. En Boston, entre 1962 y 1964, trece mujeres fueron brutalmente estranguladas por Robert de Salvo, un fontanero felizmente casado y con una vida aparentemente normal.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0062755",
+    "trailers": [
+      {
+        "source": "8PZr_X082IY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El Estrangulador De Boston (Serious Feather)",
+        "description": "Behind the Scenes: The Boston Strangler (Fleischer, 1968) with Tony Curtis and Henry Fonda"
+      },
+      {
+        "source": "wIx0Xv5BPok",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Boston Strangler 1968 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8PZr_X082IY",
+        "title": "Making Of — El Estrangulador De Boston (Serious Feather)",
+        "description": "Behind the Scenes: The Boston Strangler (Fleischer, 1968) with Tony Curtis and Henry Fonda"
+      },
+      {
+        "ytId": "wIx0Xv5BPok",
+        "title": "The Boston Strangler 1968 Trailer"
+      }
+    ]
+  }
+}

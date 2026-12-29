@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0083908",
+    "type": "movie",
+    "name": "Muerte bajo el sol",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/utPJlU3OoBeCqVrjRA3gSXkxWym.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kv20JYfmzLyYi1vV0ocryyju3zl.jpg",
+    "releaseInfo": "1982",
+    "description": "La investigación sobre un diamante falso lleva al detective Hércules Poirot a alojarse en un hotel donde coincide con Arlena, una actriz con un pasado tumultuoso a la que los demás huéspedes parecen odiar.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Misterio",
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0083908",
+    "trailers": [
+      {
+        "source": "TKvWscvYxx4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Muerte bajo el sol (Serious Feather)",
+        "description": "Behind the Scenes: Evil Under the Sun (Hamilton, 1982) with Peter Ustinov and Maggie Smith"
+      },
+      {
+        "source": "ySOqao8nB0A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Evil Under the Sun (1982) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TKvWscvYxx4",
+        "title": "Making Of — Muerte bajo el sol (Serious Feather)",
+        "description": "Behind the Scenes: Evil Under the Sun (Hamilton, 1982) with Peter Ustinov and Maggie Smith"
+      },
+      {
+        "ytId": "ySOqao8nB0A",
+        "title": "Evil Under the Sun (1982) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

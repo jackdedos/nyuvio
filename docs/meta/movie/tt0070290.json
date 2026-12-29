@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0070290",
+    "type": "movie",
+    "name": "El último deber",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4z2BORHDNpNvAJt4BLNbsdPHjTP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kyDesXA3VEx74ua1ZGAoYmzvjCc.jpg",
+    "releaseInfo": "1973",
+    "description": "Dos apuestos oficiales de la marina tienen que escoltar a un marinero hasta la prisión naval de New Hampshire, donde tendrá que cumplir una condena de ocho años por una falta trivial. Durante el viaje los tres tendrán la oportunidad de conocerse y de compartir experiencias y situaciones que les llevarán a cuestionarse su visión de la vida.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0070290",
+    "trailers": [
+      {
+        "source": "o8b0l8LQCIg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El último deber (Serious Feather)",
+        "description": "Behind the Scenes: The Last Detail (Ashby, 1973) with Jack Nicholson and Randy Quaid"
+      },
+      {
+        "source": "3y_I3gWGtyk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Last Detail - Trailer"
+      },
+      {
+        "source": "y1abZRduz5E",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Excerpt"
+      },
+      {
+        "source": "6ZUfuN2DNJ0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Last Detail Theatrical Trailer"
+      },
+      {
+        "source": "X1pdy4MFlq4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Last Detail"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "o8b0l8LQCIg",
+        "title": "Making Of — El último deber (Serious Feather)",
+        "description": "Behind the Scenes: The Last Detail (Ashby, 1973) with Jack Nicholson and Randy Quaid"
+      },
+      {
+        "ytId": "3y_I3gWGtyk",
+        "title": "The Last Detail - Trailer"
+      },
+      {
+        "ytId": "y1abZRduz5E",
+        "title": "Excerpt"
+      },
+      {
+        "ytId": "6ZUfuN2DNJ0",
+        "title": "The Last Detail Theatrical Trailer"
+      },
+      {
+        "ytId": "X1pdy4MFlq4",
+        "title": "The Last Detail"
+      }
+    ]
+  }
+}

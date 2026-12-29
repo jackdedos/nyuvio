@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0059578",
+    "type": "movie",
+    "name": "La muerte tenía un precio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1jYm6eU09zX3D5RlTGiCWbJzn5p.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
+    "releaseInfo": "1965",
+    "description": "Dos cazadores de asesinos, rivales entre sí al principio, acaban por unirse para conseguir una misma presa, \"El Indio\", un peligroso y sanguinario bandido por el que se ofrece la más alta recompensa conocida. Cada uno tiene motivos diferentes para dar caza al bandido, uno, su obsesión por conseguir el dinero que ofrecen, y el otro, para vengar el asesinato de su hija a manos del brutal asesino. También sus estilos son distintos, aunque infalibles, uno rápido y el otro frío y técnico.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0059578",
+    "trailers": [
+      {
+        "source": "Kpi3-398uYs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La muerte tenía un precio (Serious Feather)",
+        "description": "Behind the Scenes: For a Few Dollars More (Leone, 1965) with Clint Eastwood and Lee Van Cleef"
+      },
+      {
+        "source": "xZm8i5sGlWI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "bNt9NcLteoU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "flZ-im6YMGI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Mortimer Arrives in Town"
+      },
+      {
+        "source": "NJ0tF1Vdy9U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Gunfight In The Church Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Kpi3-398uYs",
+        "title": "Making Of — La muerte tenía un precio (Serious Feather)",
+        "description": "Behind the Scenes: For a Few Dollars More (Leone, 1965) with Clint Eastwood and Lee Van Cleef"
+      },
+      {
+        "ytId": "xZm8i5sGlWI",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "bNt9NcLteoU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "flZ-im6YMGI",
+        "title": "Mortimer Arrives in Town"
+      },
+      {
+        "ytId": "NJ0tF1Vdy9U",
+        "title": "Gunfight In The Church Scene"
+      }
+    ]
+  }
+}

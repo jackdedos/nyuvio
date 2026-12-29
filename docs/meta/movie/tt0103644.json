@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0103644",
+    "type": "movie",
+    "name": "Alien III",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i95rnANKzRZn9qolyXzSqhymiR1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mqmQWkg8djY2G7v2xTmW9csE3K.jpg",
+    "releaseInfo": "1992",
+    "description": "Tras conseguir escapar con Newt, Hicks y Bishop de un planeta alienígena, la teniente Ellen Ripley recala accidentalmente en Fiorina 161, una remota cárcel galáctica cuyos peligrosos reclusos están absolutamente abandonados a su suerte.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Terror"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0103644",
+    "trailers": [
+      {
+        "source": "gzCukEiePjU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Alien III (Serious Feather)",
+        "description": "Behind the Scenes: Alien 3 (Fincher, 1992) with Sigourney Weaver and Charles Dance"
+      },
+      {
+        "source": "TNZmaiW-0Us",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER ALIEN 3"
+      },
+      {
+        "source": "e45rAwndek8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Throwback Trailer"
+      },
+      {
+        "source": "TtOBa2SMSPs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Throwback Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gzCukEiePjU",
+        "title": "Making Of — Alien III (Serious Feather)",
+        "description": "Behind the Scenes: Alien 3 (Fincher, 1992) with Sigourney Weaver and Charles Dance"
+      },
+      {
+        "ytId": "TNZmaiW-0Us",
+        "title": "TRAILER ALIEN 3"
+      },
+      {
+        "ytId": "e45rAwndek8",
+        "title": "Throwback Trailer"
+      },
+      {
+        "ytId": "TtOBa2SMSPs",
+        "title": "Throwback Trailer"
+      }
+    ]
+  }
+}

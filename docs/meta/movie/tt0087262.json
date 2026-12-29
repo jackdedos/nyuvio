@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0087262",
+    "type": "movie",
+    "name": "Ojos de fuego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pImLBctjfRhdFPJsD1G6sYbOF1F.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tGvV6JZJxOh7yTRfcR5Hvo22aln.jpg",
+    "releaseInfo": "1984",
+    "description": "Drew Barrymore interpreta a una niña de ocho años que está dotada con un poder sobrenatural que le permite provocar incendios con la mente. Esta imparable y peligrosa habilidad fue adquirida por la niña a raíz de un experimento respaldado por el gobierno de los Estados Unidos, que buscan explotar como un arma secreta los poderes de la pequeña.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0087262",
+    "trailers": [
+      {
+        "source": "E0a4rcyDZjM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ojos de fuego (Serious Feather)",
+        "description": "Behind the Scenes: Firestarter (Lester, 1984) with Drew Barrymore and David Keith"
+      },
+      {
+        "source": "DfcuksWVRt8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "FXYRCWJGK90",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip: Charlene"
+      },
+      {
+        "source": "VsXdQUjIvtM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Firestarter - Trailer"
+      },
+      {
+        "source": "fhH7vtfReUs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Firestarter TV trailer 1984"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "E0a4rcyDZjM",
+        "title": "Making Of — Ojos de fuego (Serious Feather)",
+        "description": "Behind the Scenes: Firestarter (Lester, 1984) with Drew Barrymore and David Keith"
+      },
+      {
+        "ytId": "DfcuksWVRt8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "FXYRCWJGK90",
+        "title": "Clip: Charlene"
+      },
+      {
+        "ytId": "VsXdQUjIvtM",
+        "title": "Firestarter - Trailer"
+      },
+      {
+        "ytId": "fhH7vtfReUs",
+        "title": "Firestarter TV trailer 1984"
+      }
+    ]
+  }
+}

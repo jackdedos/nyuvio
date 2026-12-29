@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0040068",
+    "type": "movie",
+    "name": "Abbott y Costello contra los fantasmas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kSGe2LjR8RcX98OlvAGI8YciMuN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8yTwhCYrDrllDiwKwCuAXnlo2Xx.jpg",
+    "releaseInfo": "1948",
+    "description": "En el Museo del Terror de Londres van a exhibir los cuerpos de dos de las figuras más escalofriantes de todos los tiempos, dos de los monstruos más importantes dentro del imaginario terrorífico de la historia de la literatura fantástica. Se trata, nada más y nada menos, que del conde Drácula (interpretado por el mítico Bela Lugosi) y Frankenstein (encarnado por Glenn Strange).",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0040068",
+    "trailers": [
+      {
+        "source": "frJfSFFzOeQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Abbott y Costello contra los fantasmas (Serious Feather)",
+        "description": "Behind the Scenes: Abbott and Costello Meet Frankenstein (Barton/Lantz, 1948)"
+      },
+      {
+        "source": "3NzfaLvm4Po",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Abbott and Costello Meet Frankenstein (1948) Trailer"
+      },
+      {
+        "source": "j6l8auIACyc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Abbott and Costello Meet Frankenstein Official Trailer #1 - (1948) HD"
+      },
+      {
+        "source": "qhquCQirt48",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Abbott and Costello Meet Frankenstein (7/11) Movie CLIP - Return of the Count (1948) HD"
+      },
+      {
+        "source": "RjYsIv90zWk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Abbott and Costello Meet Frankenstein (6/11) Movie CLIP - Where Are They? (1948) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "frJfSFFzOeQ",
+        "title": "Making Of — Abbott y Costello contra los fantasmas (Serious Feather)",
+        "description": "Behind the Scenes: Abbott and Costello Meet Frankenstein (Barton/Lantz, 1948)"
+      },
+      {
+        "ytId": "3NzfaLvm4Po",
+        "title": "Abbott and Costello Meet Frankenstein (1948) Trailer"
+      },
+      {
+        "ytId": "j6l8auIACyc",
+        "title": "Abbott and Costello Meet Frankenstein Official Trailer #1 - (1948) HD"
+      },
+      {
+        "ytId": "qhquCQirt48",
+        "title": "Abbott and Costello Meet Frankenstein (7/11) Movie CLIP - Return of the Count (1948) HD"
+      },
+      {
+        "ytId": "RjYsIv90zWk",
+        "title": "Abbott and Costello Meet Frankenstein (6/11) Movie CLIP - Where Are They? (1948) HD"
+      }
+    ]
+  }
+}

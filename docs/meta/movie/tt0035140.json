@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0035140",
+    "type": "movie",
+    "name": "La extraña pasajera",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iqGhTDyGGuU1c54G1N2uzkfVOR7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lAqTraujV7MQUnMZ78XD07Tv5lQ.jpg",
+    "releaseInfo": "1942",
+    "description": "Charlotte Vale, una mujer de mediana edad que pertenece a una familia acomodada de Boston, vive reprimida y totalmente controlada por su dominante e insensible madre. Gracias a la ayuda de un amable psiquiatra, Charlotte consigue recuperar la autoestima y superar sus miedos. Además, se vuelve mucho más extrovertida y empieza a sentirse incluso atractiva. Dispuesta a disfrutar de su nueva vida, hace un crucero por América del Sur y en el barco conocerá a un apuesto arquitecto infelizmente casado.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0035140",
+    "trailers": [
+      {
+        "source": "l7-wZJsJA_E",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La extraña pasajera (Serious Feather)",
+        "description": "Behind the Scenes: Now, Voyager (Rapper, 1942) with Bette Davis and Paul Henreid"
+      },
+      {
+        "source": "0cr2sS2WN7w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BFI Restoration Trailer"
+      },
+      {
+        "source": "t861z2ww0-Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Now, Voyager - Trailer"
+      },
+      {
+        "source": "-fN6TnXZbhQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Don't Let's Ask for the Moon, We Have the Stars"
+      },
+      {
+        "source": "kwhlzMsdtOU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "We Have the Stars"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "l7-wZJsJA_E",
+        "title": "Making Of — La extraña pasajera (Serious Feather)",
+        "description": "Behind the Scenes: Now, Voyager (Rapper, 1942) with Bette Davis and Paul Henreid"
+      },
+      {
+        "ytId": "0cr2sS2WN7w",
+        "title": "BFI Restoration Trailer"
+      },
+      {
+        "ytId": "t861z2ww0-Q",
+        "title": "Now, Voyager - Trailer"
+      },
+      {
+        "ytId": "-fN6TnXZbhQ",
+        "title": "Don't Let's Ask for the Moon, We Have the Stars"
+      },
+      {
+        "ytId": "kwhlzMsdtOU",
+        "title": "We Have the Stars"
+      }
+    ]
+  }
+}

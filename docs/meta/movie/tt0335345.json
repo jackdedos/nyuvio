@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0335345",
+    "type": "movie",
+    "name": "La pasión de Cristo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qPSyfz3yzTHXh1s8KRNy5YMNQJL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4840rkbpsiuow5ew155oVKcqJwj.jpg",
+    "releaseInfo": "2004",
+    "description": "Año 33 de nuestra era. En la provincia romana de Judea, un misterioso carpintero llamado Jesús de Nazareth comienza a anunciar la llegada del \"reino de Dios\" y se rodea de un grupo de humildes pescadores: los Apóstoles. Durante siglos, el pueblo judío había esperado la llegada del Mesías - personaje providencial que liberaría su sagrada patria e instauraría un nuevo orden basado en la justicia-. Las enseñanzas de Jesús atraen a una gran multitud de seguidores que lo reconocen como el Mesías. Alarmado por la situación, el Sanedrín, con la ayuda de Judas Iscariote, uno de los doce Apóstoles, arresta a Jesús. Acusado de traición a Roma, Cristo es entregado a Poncio Pilato, quien, para evitar un motín, lo condena a a morir en la cruz como un vulgar criminal.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0335345",
+    "trailers": [
+      {
+        "source": "tiggOFlj84s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La pasión de Cristo (Serious Feather)",
+        "description": "Behind the Scenes: The Passion of the Christ (Gibson, 2004) with Jim Caviezel and Maia Morgenstern"
+      },
+      {
+        "source": "XdQ4XnShG_o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Pasion de Cristo 2004 Trailer (HD)"
+      },
+      {
+        "source": "ezOafmA21NY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer ‘Fathom Screening Event’"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tiggOFlj84s",
+        "title": "Making Of — La pasión de Cristo (Serious Feather)",
+        "description": "Behind the Scenes: The Passion of the Christ (Gibson, 2004) with Jim Caviezel and Maia Morgenstern"
+      },
+      {
+        "ytId": "XdQ4XnShG_o",
+        "title": "La Pasion de Cristo 2004 Trailer (HD)"
+      },
+      {
+        "ytId": "ezOafmA21NY",
+        "title": "Official Trailer ‘Fathom Screening Event’"
+      }
+    ]
+  }
+}

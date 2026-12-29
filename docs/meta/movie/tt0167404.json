@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0167404",
+    "type": "movie",
+    "name": "El sexto sentido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pvjph7FouToPBY3PhTvTyOYoJDX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+    "releaseInfo": "1999",
+    "description": "El Dr. Malcom Crowe es un conocido psicólogo infantil obsesionado con el doloroso recuerdo de un joven paciente desequilibrado al que fue incapaz de ayudar. Cole Sear es un aterrorizado y confuso niño de ocho años que necesita tratamiento, y Crowe ve la oportunidad de redimirse haciendo todo lo posible por ayudarle. Sin embargo, el psicólogo infantil no está preparado para conocer la terrible verdad acerca del don sobrenatural de su paciente: recibe visitas no deseadas de espíritus atormentados.",
+    "genres": [
+      "Misterio",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0167404",
+    "trailers": [
+      {
+        "source": "9MJ6ml9iW_s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El sexto sentido (Serious Feather)",
+        "description": "Behind the Scenes: The Sixth Sense (Shyamalan, 1999) with Bruce Willis and Haley Joel Osment"
+      },
+      {
+        "source": "HXG4HTIlc1U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sixth Sense (1999) Original Trailer [HD]"
+      },
+      {
+        "source": "3-ZP95NF_Wk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sixth Sense (1999) Trailer #1 | Movieclips Classic Trailers"
+      },
+      {
+        "source": "VG9AGf66tXM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sixth Sense Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9MJ6ml9iW_s",
+        "title": "Making Of — El sexto sentido (Serious Feather)",
+        "description": "Behind the Scenes: The Sixth Sense (Shyamalan, 1999) with Bruce Willis and Haley Joel Osment"
+      },
+      {
+        "ytId": "HXG4HTIlc1U",
+        "title": "The Sixth Sense (1999) Original Trailer [HD]"
+      },
+      {
+        "ytId": "3-ZP95NF_Wk",
+        "title": "The Sixth Sense (1999) Trailer #1 | Movieclips Classic Trailers"
+      },
+      {
+        "ytId": "VG9AGf66tXM",
+        "title": "The Sixth Sense Trailer HD"
+      }
+    ]
+  }
+}

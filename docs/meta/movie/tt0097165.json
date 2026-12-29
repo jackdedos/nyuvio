@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0097165",
+    "type": "movie",
+    "name": "El club de los poetas muertos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vsLcmuk8KBN73spAIEwm1nLNSjc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+    "releaseInfo": "1989",
+    "description": "En un elitista y estricto colegio privado de Nueva Inglaterra, un grupo de alumnos descubrirá la poesía, el significado de \"Carpe Diem\" -aprovechar el momento- y la importancia de perseguir los sueños, gracias a un excéntrico profesor que despierta sus mentes por medio de métodos poco convencionales.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0097165",
+    "trailers": [
+      {
+        "source": "Gi0SyH9KcvI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El club de los poetas muertos (Serious Feather)",
+        "description": "Behind the Scenes: Dead Poets Society (Weir, 1989) with Robin Williams and Ethan Hawke"
+      },
+      {
+        "source": "S52E2aje2l0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Club de los poetas muertos (VE) - Tráiler"
+      },
+      {
+        "source": "l8TYfccpdEU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dead Poets Society (1989) Theatrical trailer [4K] [FTD-0905]"
+      },
+      {
+        "source": "s_jsDreXFZU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dead Poets Society (1989) Trailer Full HD"
+      },
+      {
+        "source": "ye4KFyWu2do",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dead Poets Society (1989) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Gi0SyH9KcvI",
+        "title": "Making Of — El club de los poetas muertos (Serious Feather)",
+        "description": "Behind the Scenes: Dead Poets Society (Weir, 1989) with Robin Williams and Ethan Hawke"
+      },
+      {
+        "ytId": "S52E2aje2l0",
+        "title": "El Club de los poetas muertos (VE) - Tráiler"
+      },
+      {
+        "ytId": "l8TYfccpdEU",
+        "title": "Dead Poets Society (1989) Theatrical trailer [4K] [FTD-0905]"
+      },
+      {
+        "ytId": "s_jsDreXFZU",
+        "title": "Dead Poets Society (1989) Trailer Full HD"
+      },
+      {
+        "ytId": "ye4KFyWu2do",
+        "title": "Dead Poets Society (1989) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0070034",
+    "type": "movie",
+    "name": "Operación Dragón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ssZnHf4cPRJGpQGv9unW8B76nrb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xSWgB3VlKagr3mJzRb38H4fGwoo.jpg",
+    "releaseInfo": "1973",
+    "description": "Un joven, experto en artes marciales, es reclutado por el servicio de inteligencia inglés. Su misión es viajar a Hong Kong y desenmascarar las fraudulentas actividades de un hombre de negocios.",
+    "genres": [
+      "Acción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0070034",
+    "trailers": [
+      {
+        "source": "oDX5E1ff_yo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Operación Dragón (Serious Feather)",
+        "description": "Behind the Scenes: Enter the Dragon (Clouse, 1973) with Bruce Lee and John Saxon"
+      },
+      {
+        "source": "CDUw0ruKzNY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Official Trailer"
+      },
+      {
+        "source": "5RGju9NuoOU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Official Trailer"
+      },
+      {
+        "source": "_NKUZjfTESM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "nc3db9APMqY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "50th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oDX5E1ff_yo",
+        "title": "Making Of — Operación Dragón (Serious Feather)",
+        "description": "Behind the Scenes: Enter the Dragon (Clouse, 1973) with Bruce Lee and John Saxon"
+      },
+      {
+        "ytId": "CDUw0ruKzNY",
+        "title": "4K Restoration Official Trailer"
+      },
+      {
+        "ytId": "5RGju9NuoOU",
+        "title": "4K Official Trailer"
+      },
+      {
+        "ytId": "_NKUZjfTESM",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "nc3db9APMqY",
+        "title": "50th Anniversary Spot"
+      }
+    ]
+  }
+}

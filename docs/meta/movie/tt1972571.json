@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt1972571",
+    "type": "movie",
+    "name": "El hombre más buscado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5hkdjO3VEcU5ZpHpj3VeBcJ2ZKL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4lxHAMXrKeSm6Ft5PXyldmjujnL.jpg",
+    "releaseInfo": "2014",
+    "description": "Un joven ruso, sin papeles, consigue llegar a Hamburgo. Lleva encima una extraordinaria cantidad de dinero, se declara musulmán devoto y presenta signos de haber sido torturado. Los espías de tres naciones, dedicados a la lucha antiterrorista, están convencidos de que han localizado a un importante terrorista islámico. Una abogada idealista, defensora de los derechos humanos, y un poderoso banquero son los únicos que conocen la verdadera identidad del joven.",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1972571",
+    "trailers": [
+      {
+        "source": "XbPfePotHQ8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El hombre más buscado (Serious Feather)",
+        "description": "Behind the Scenes: A Most Wanted Man (Corbijn, 2014) with Philip Seymour Hoffman and Rachel McAdams"
+      },
+      {
+        "source": "p3fHnTKtM1U",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "'El hombre más buscado' - tráiler. Estreno en cines 12 de septiembre de 2014"
+      },
+      {
+        "source": "x_brlcjskE0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XbPfePotHQ8",
+        "title": "Making Of — El hombre más buscado (Serious Feather)",
+        "description": "Behind the Scenes: A Most Wanted Man (Corbijn, 2014) with Philip Seymour Hoffman and Rachel McAdams"
+      },
+      {
+        "ytId": "p3fHnTKtM1U",
+        "title": "'El hombre más buscado' - tráiler. Estreno en cines 12 de septiembre de 2014"
+      },
+      {
+        "ytId": "x_brlcjskE0",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

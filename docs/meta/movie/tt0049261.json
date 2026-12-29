@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0049261",
+    "type": "movie",
+    "name": "Gigante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oruoMYVned5WVdd5uRBXIuRcE1B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sm3ErHMXQLaNdo74vbIa1JRXIXS.jpg",
+    "releaseInfo": "1956",
+    "description": "Jordan \"Bick\" Benedict, un joven terrateniente, llega a su inmenso rancho de Texas con su flamante esposa Leslie Benedict, una rica y bella muchacha del Este. No tardan mucho en descubrir que pertenecen a mundos radicalmente opuestos y que los separa un abismo. Jett Rink es un arrogante y joven empleado de los Benedict que tiene la suerte de encontrar petróleo en unas tierras que le ha dejado en su testamento Luz, la hermana de Jordan; pero, a pesar de su inmensa fortuna, no consigue lo que realmente le importa: Leslie.",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0049261",
+    "trailers": [
+      {
+        "source": "9Ly9VcelMiA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Gigante (Serious Feather)",
+        "description": "Behind the Scenes: Giant (Stevens, 1956) with Elizabeth Taylor and Rock Hudson"
+      },
+      {
+        "source": "SZZTWO4_wto",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      },
+      {
+        "source": "83_C5KdJ1Bg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Walking"
+      },
+      {
+        "source": "KkUeztGivQg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Strike Oil"
+      },
+      {
+        "source": "WJ8AFEisYLo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Fight"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9Ly9VcelMiA",
+        "title": "Making Of — Gigante (Serious Feather)",
+        "description": "Behind the Scenes: Giant (Stevens, 1956) with Elizabeth Taylor and Rock Hudson"
+      },
+      {
+        "ytId": "SZZTWO4_wto",
+        "title": "Trailer #2"
+      },
+      {
+        "ytId": "83_C5KdJ1Bg",
+        "title": "Walking"
+      },
+      {
+        "ytId": "KkUeztGivQg",
+        "title": "Strike Oil"
+      },
+      {
+        "ytId": "WJ8AFEisYLo",
+        "title": "Fight"
+      }
+    ]
+  }
+}

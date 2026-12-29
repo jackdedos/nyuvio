@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0077889",
+    "type": "movie",
+    "name": "Magic: El muñeco diabólico",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nRmfyw0Dea3wEwYJ3kFaWi1Jttc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ai8qwjUNpdkgkVFS6cbF6IUILqS.jpg",
+    "releaseInfo": "1978",
+    "description": "Los espectáculos de magia de Corky empiezan a triunfar cuando los combina con la ventriloquia. Gracias a su muñeco Fats, alcanza pronto la fama. Pero el muñeco, que parece tener una mente propia, quiere controlar a su amo y consigue desencadenar una serie de acontecimientos que sembrarán el terror por doquier.",
+    "genres": [
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0077889",
+    "trailers": [
+      {
+        "source": "-hFGmRBCQq0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Magic: El muñeco diabólico (Serious Feather)",
+        "description": "Behind the Scenes: Magic (Attenborough, 1978) with Anthony Hopkins and Ann-Margret"
+      },
+      {
+        "source": "PxgVoUL22s8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "GjKHbdQRHeo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 1"
+      },
+      {
+        "source": "LILPGEy_DgY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Magic (1978) - Trailer"
+      },
+      {
+        "source": "y_uXeqjjkPU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Magic (1978) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-hFGmRBCQq0",
+        "title": "Making Of — Magic: El muñeco diabólico (Serious Feather)",
+        "description": "Behind the Scenes: Magic (Attenborough, 1978) with Anthony Hopkins and Ann-Margret"
+      },
+      {
+        "ytId": "PxgVoUL22s8",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "GjKHbdQRHeo",
+        "title": "Official Trailer 1"
+      },
+      {
+        "ytId": "LILPGEy_DgY",
+        "title": "Magic (1978) - Trailer"
+      },
+      {
+        "ytId": "y_uXeqjjkPU",
+        "title": "Magic (1978) - Trailer"
+      }
+    ]
+  }
+}

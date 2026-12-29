@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0090329",
+    "type": "movie",
+    "name": "Único testigo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pHlVtaZ7Djv8EeIPMWoZjtwYGrP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aDn3wL0ObbA5TCn5ZLri9xI2kUZ.jpg",
+    "releaseInfo": "1985",
+    "description": "En su primer viaje a Philadelphia, Samuel Lap, un niño de una comunidad \"amish\", presencia por casualidad el brutal asesinato de un hombre. John Book (Harrison Ford) será el policía encargado de protegerles, a él y a su madre, de quienes quieren eliminar al niño sea como sea. Cuando Book se entera de que el asesinato está relacionado con una trama de corrupción en el seno de la policía, decide refugiarse en el poblado amish.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0090329",
+    "trailers": [
+      {
+        "source": "X04q0-xkH9w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Único testigo (Serious Feather)",
+        "description": "Behind the Scenes: Witness (Weir, 1985) with Harrison Ford and Kelly McGillis"
+      },
+      {
+        "source": "Spwdv0OkNRc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Kitustrailers : UNICO TESTIGO (Trailer en Español)"
+      },
+      {
+        "source": "dMie2KoPVkc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "WY1e01OVu-Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "X04q0-xkH9w",
+        "title": "Making Of — Único testigo (Serious Feather)",
+        "description": "Behind the Scenes: Witness (Weir, 1985) with Harrison Ford and Kelly McGillis"
+      },
+      {
+        "ytId": "Spwdv0OkNRc",
+        "title": "Kitustrailers : UNICO TESTIGO (Trailer en Español)"
+      },
+      {
+        "ytId": "dMie2KoPVkc",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "WY1e01OVu-Y",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

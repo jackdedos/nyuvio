@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0265459",
+    "type": "movie",
+    "name": "Retratos de una obsesión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1xynnAiIp20CuXJHN3bqljtWgGO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uwbp1RJkFR5vhaMJPujoB7Qkkgc.jpg",
+    "releaseInfo": "2002",
+    "description": "Sy Parrish es un hombre anodino y tímido que dirige desde hace años el laboratorio fotográfico de los grandes almacenes “SavMart”. Vive solo, adora su trabajo y es un auténtico perfeccionista a la hora de revelar los negativos. Cientos de fotos, en las que aparece la familia Yorkin, tapizan las paredes de su vivienda. Desde hace años, los Yorkin llevan sus fotos a revelar a SavMart. Son una perfecta familia de los suburbios y Sy no puede resistirse a seguir sus vidas a través de las copias de sus fotos. Pero un día, el director de los grandes almacenes, Bill Owens, lo despide. Sy consigue hacerse con una serie de fotografías donde aparece Will Yorkin en pleno adulterio y, consternado por el comportamiento del padre de esta familia “perfecta”, Sy decide hacer algo al respecto.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0265459",
+    "trailers": [
+      {
+        "source": "KkuQn6rR-pw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Retratos de una obsesión (Serious Feather)",
+        "description": "Behind the Scenes: One Hour Photo (Romanek, 2002) with Robin Williams and Connie Nielsen"
+      },
+      {
+        "source": "eWzILZ6wE9Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "One Hour Photo (2002) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KkuQn6rR-pw",
+        "title": "Making Of — Retratos de una obsesión (Serious Feather)",
+        "description": "Behind the Scenes: One Hour Photo (Romanek, 2002) with Robin Williams and Connie Nielsen"
+      },
+      {
+        "ytId": "eWzILZ6wE9Y",
+        "title": "One Hour Photo (2002) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

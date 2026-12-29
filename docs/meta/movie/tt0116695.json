@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0116695",
+    "type": "movie",
+    "name": "Jerry Maguire",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wyEECX6JopQfJPbfVi4sRVLKGpy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a66PKC32YVZISoqZtRQyz8c9Vx6.jpg",
+    "releaseInfo": "1996",
+    "description": "Jerry Maguire es un agente de deportes cínico y prometedor que es despedido de la empresa en que trabaja por haber redactado una declaración de principios en la que se lamenta de la falta de ética en su profesión. Sin trabajo y con un único cliente, debe empezar una nueva vida, ayudado por una secretaria que ha decidido abandonarlo todo para trabajar a su lado.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0116695",
+    "trailers": [
+      {
+        "source": "yy3sDULQVEo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Jerry Maguire (Serious Feather)",
+        "description": "Behind the Scenes: Jerry Maguire (Crowe, 1996) with Tom Cruise and Cuba Gooding Jr."
+      },
+      {
+        "source": "x1V_WduwrE8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary - Official Trailer"
+      },
+      {
+        "source": "KUd3gwaf0KQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Zviihhy8SLs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Wedding"
+      },
+      {
+        "source": "B1OrKS5RQHI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jerry's Proposal"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yy3sDULQVEo",
+        "title": "Making Of — Jerry Maguire (Serious Feather)",
+        "description": "Behind the Scenes: Jerry Maguire (Crowe, 1996) with Tom Cruise and Cuba Gooding Jr."
+      },
+      {
+        "ytId": "x1V_WduwrE8",
+        "title": "30th Anniversary - Official Trailer"
+      },
+      {
+        "ytId": "KUd3gwaf0KQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Zviihhy8SLs",
+        "title": "The Wedding"
+      },
+      {
+        "ytId": "B1OrKS5RQHI",
+        "title": "Jerry's Proposal"
+      }
+    ]
+  }
+}

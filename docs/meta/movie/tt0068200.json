@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0068200",
+    "type": "movie",
+    "name": "The Amazing Mr. Blunden",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7ZnQAGqE26ys2QFk4SgZJ7FtuU9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rfaffjv5oyDX08GdkkPeFKlFi2S.jpg",
+    "releaseInfo": "1972",
+    "genres": [
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0068200",
+    "trailers": [
+      {
+        "source": "HyRS7CmdFjs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Amazing Mr. Blunden (Serious Feather)",
+        "description": "Behind the Scenes: The Amazing Mr Blunden (Jeffries, 1972) with Laurence Naismith and Graham Crowden"
+      },
+      {
+        "source": "rCBsyQ62td4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Amazing Mr Blunden Easter 2020"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HyRS7CmdFjs",
+        "title": "Making Of — The Amazing Mr. Blunden (Serious Feather)",
+        "description": "Behind the Scenes: The Amazing Mr Blunden (Jeffries, 1972) with Laurence Naismith and Graham Crowden"
+      },
+      {
+        "ytId": "rCBsyQ62td4",
+        "title": "The Amazing Mr Blunden Easter 2020"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0074958",
+    "type": "movie",
+    "name": "Network, un mundo implacable",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r8CrxsvFK8JIBUpIZX0rBmojsC9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m4Iyzh9YVOh0ra7UwdMoJcrjxkx.jpg",
+    "releaseInfo": "1976",
+    "description": "Tras 25 años trabajando en una cadena, el veterano presentador Howard Beale debe abandonar su puesto por el bajo nivel de audiencia. Su jefe y mejor amigo, Max Schumacher, le da dos semanas para despedirse de los espectadores. Beale, viudo y alcohólico, queda trastocado y decide anunciar durante una emisión que se suicidará en su último programa ante las cámaras. El hecho sin precedentes provoca una gran expectación y los propios compañeros tratarán de convertir la destrucción de este hombre en un negocio rentable.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0074958",
+    "trailers": [
+      {
+        "source": "UX031J6Fo1w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Network, un mundo implacable (Serious Feather)",
+        "description": "Behind the Scenes: Network (Lumet, 1976) with Faye Dunaway and William Holden"
+      },
+      {
+        "source": "T-PyQ1gMT6o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "xxajGBZeQZc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Network - Trailer"
+      },
+      {
+        "source": "D-VF24H4Xrc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "I'm Mad as Hell | Full Scene"
+      },
+      {
+        "source": "M96UAUJWW3Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Peter Finch Is Mad as Hell"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UX031J6Fo1w",
+        "title": "Making Of — Network, un mundo implacable (Serious Feather)",
+        "description": "Behind the Scenes: Network (Lumet, 1976) with Faye Dunaway and William Holden"
+      },
+      {
+        "ytId": "T-PyQ1gMT6o",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "xxajGBZeQZc",
+        "title": "Network - Trailer"
+      },
+      {
+        "ytId": "D-VF24H4Xrc",
+        "title": "I'm Mad as Hell | Full Scene"
+      },
+      {
+        "ytId": "M96UAUJWW3Y",
+        "title": "Peter Finch Is Mad as Hell"
+      }
+    ]
+  }
+}

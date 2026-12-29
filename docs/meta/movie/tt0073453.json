@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0073453",
+    "type": "movie",
+    "name": "La noche se mueve",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u8rKmCgubVHITPPJAxxgbhF38nL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bXZhQAI5Gm06QtN7Kj6JHIuSzc5.jpg",
+    "releaseInfo": "1975",
+    "description": "Al detective privado Harry Moseby lo contrata una actriz hollywoodiense decadente y alcohólica para que encuentre a su hija.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0073453",
+    "trailers": [
+      {
+        "source": "nMOH2K6qO8g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La noche se mueve (Serious Feather)",
+        "description": "Behind the Scenes: Night Moves (Penn, 1975) with Gene Hackman and Jennifer Warren"
+      },
+      {
+        "source": "6iP6ugUiM4Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "ikZlkaDkQ0Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Harry Confronts Marty"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nMOH2K6qO8g",
+        "title": "Making Of — La noche se mueve (Serious Feather)",
+        "description": "Behind the Scenes: Night Moves (Penn, 1975) with Gene Hackman and Jennifer Warren"
+      },
+      {
+        "ytId": "6iP6ugUiM4Y",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "ikZlkaDkQ0Y",
+        "title": "Harry Confronts Marty"
+      }
+    ]
+  }
+}

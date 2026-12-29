@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0067588",
+    "type": "movie",
+    "name": "Escalofrío en la noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vvQoEJtBNc6JgE0CEL0MxmHbHsB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1hVYX8rmxkMpifYsTERkUyrz3ay.jpg",
+    "releaseInfo": "1971",
+    "description": "Dave Garland, locutor de radio en California, recibe frecuentes llamadas de una mujer llamada Evelyn. Tras una de estas llamadas, decide quedar con ella, pero descubrirá que Evelyn no es la chica dulce que ella cree, sino una fan obsesionada con él.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0067588",
+    "trailers": [
+      {
+        "source": "y2Gw5xS_yb8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Escalofrío en la noche (Serious Feather)",
+        "description": "Behind the Scenes: Play Misty for Me (Eastwood, 1971) with Clint Eastwood and Jessica Walter"
+      },
+      {
+        "source": "6Y9J7QjN1gg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Play Misty for Me (1971) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "y2Gw5xS_yb8",
+        "title": "Making Of — Escalofrío en la noche (Serious Feather)",
+        "description": "Behind the Scenes: Play Misty for Me (Eastwood, 1971) with Clint Eastwood and Jessica Walter"
+      },
+      {
+        "ytId": "6Y9J7QjN1gg",
+        "title": "Play Misty for Me (1971) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

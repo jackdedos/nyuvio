@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0077975",
+    "type": "movie",
+    "name": "Desmadre a la americana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uVdwQLsOAxfvOpXBQLaXWqAU1ch.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dBTWOjGU7ry4jGgP9fp63FZs83y.jpg",
+    "releaseInfo": "1978",
+    "description": "El Faber College es una Universidad privada de EE.UU, fundada a finales del siglo pasado por Emil Faber. Sin embargo, posee algunas características que la hacen diferente del resto, por su carácter especialmente clasista. Existen en su organización dos partes: la Casa Omega está integrada por estudiantes serios y estirados; los de la Casa Delta son todo lo contrario... Comedia que obtuvo un enorme éxito de taquilla en Estados Unidos; de hecho se mantuvo durante décadas como una de las películas más taquilleras.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0077975",
+    "trailers": [
+      {
+        "source": "ApjBYb8Ynsw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Desmadre a la americana (Serious Feather)",
+        "description": "Behind the Scenes: Animal House (Landis, 1978) with John Belushi and Tom Hulce"
+      },
+      {
+        "source": "ee6pcGG4mYo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      },
+      {
+        "source": "jkAkmL8_JKQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Toga Party Scene"
+      },
+      {
+        "source": "04C8K1l0OUU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Kent and Larry Rush the Omega and Delta Fraternities"
+      },
+      {
+        "source": "cFbGv4zQfpM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bluto's Speech"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ApjBYb8Ynsw",
+        "title": "Making Of — Desmadre a la americana (Serious Feather)",
+        "description": "Behind the Scenes: Animal House (Landis, 1978) with John Belushi and Tom Hulce"
+      },
+      {
+        "ytId": "ee6pcGG4mYo",
+        "title": "Fathom Events Spot"
+      },
+      {
+        "ytId": "jkAkmL8_JKQ",
+        "title": "Toga Party Scene"
+      },
+      {
+        "ytId": "04C8K1l0OUU",
+        "title": "Kent and Larry Rush the Omega and Delta Fraternities"
+      },
+      {
+        "ytId": "cFbGv4zQfpM",
+        "title": "Bluto's Speech"
+      }
+    ]
+  }
+}

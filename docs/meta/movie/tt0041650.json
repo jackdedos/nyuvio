@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0041650",
+    "type": "movie",
+    "name": "El gran gorila",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/agCOJE73PRdor30xpKlaOKkErVE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a2KwDRJyXFk4fFI9GccAozOEVLx.jpg",
+    "releaseInfo": "1949",
+    "description": "En un viaje a África, un empresario del mundo del espectáculo descubre un enorme gorila de diez pies de altura, junto al que vive una hermosa joven que lo tiene de mascota. El empresario le convence para que vayan a Hollywood y allí presenta al gorila como \"Míster Joseph Young de África\". Obtiene un gran éxito como atracción de un club nocturno, pero algunos espectadores desaprensivos emborrachan al gorila, lo que da lugar a una serie de conflictos.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0041650",
+    "trailers": [
+      {
+        "source": "vAgualzWpi4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El gran gorila (Serious Feather)",
+        "description": "Behind the Scenes: Mighty Joe Young (Schoedsack, 1949) with Terry Moore and Ben Johnson"
+      },
+      {
+        "source": "46AyCmufOs8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mighty Joe Young - Original Theatrical Trailer (Special Effects Collection)"
+      },
+      {
+        "source": "TsWJVnvODvw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mighty Joe Young ≣ 1949 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vAgualzWpi4",
+        "title": "Making Of — El gran gorila (Serious Feather)",
+        "description": "Behind the Scenes: Mighty Joe Young (Schoedsack, 1949) with Terry Moore and Ben Johnson"
+      },
+      {
+        "ytId": "46AyCmufOs8",
+        "title": "Mighty Joe Young - Original Theatrical Trailer (Special Effects Collection)"
+      },
+      {
+        "ytId": "TsWJVnvODvw",
+        "title": "Mighty Joe Young ≣ 1949 ≣ Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0069865",
+    "type": "movie",
+    "name": "La gran estafa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qPG2VPNA72he1Kczm2yFmslPNZN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rGiCR9lAKxzPKglgXONAjP7wUIb.jpg",
+    "releaseInfo": "1973",
+    "description": "Un ladrón, con la colaboración de su mujer y de un amigo, roba un banco sin saber que la mafia guarda allí su dinero. A partir de ese momento, el infeliz criminal deberá huir de los gángsters al mismo tiempo que trata de esquivar a la policía.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0069865",
+    "trailers": [
+      {
+        "source": "tWI77EquMsU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La gran estafa (Serious Feather)",
+        "description": "Behind the Scenes: Charley Varrick (Siegel, 1973) with Walter Matthau and Joe Don Baker"
+      },
+      {
+        "source": "vTaHRkAdBAw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Charley Varrick ≣ 1973 ≣ Trailer"
+      },
+      {
+        "source": "TxaqjQWQVAk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Charley Varrick (1973) Official Trailer - Walter Matthau, Joe Don Baker Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tWI77EquMsU",
+        "title": "Making Of — La gran estafa (Serious Feather)",
+        "description": "Behind the Scenes: Charley Varrick (Siegel, 1973) with Walter Matthau and Joe Don Baker"
+      },
+      {
+        "ytId": "vTaHRkAdBAw",
+        "title": "Charley Varrick ≣ 1973 ≣ Trailer"
+      },
+      {
+        "ytId": "TxaqjQWQVAk",
+        "title": "Charley Varrick (1973) Official Trailer - Walter Matthau, Joe Don Baker Movie HD"
+      }
+    ]
+  }
+}

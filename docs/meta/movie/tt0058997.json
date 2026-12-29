@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0058997",
+    "type": "movie",
+    "name": "El rapto de Bunny Lake",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pO6kLI48AIurQluaXpIy5HVHTGY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u6cyzNiF95GaZFRmNYRDQJoU0Av.jpg",
+    "releaseInfo": "1965",
+    "description": "Recién instalada en Londres, Ann Lake lleva a la escuela a su hija Bunny el primer día de clase; pero, cuando vuelve a recogerla, de la niña no hay rastro por ninguna parte. La madre denuncia la desaparición a la policía, pero las investigaciones de los agentes no conducen a ninguna parte, es como si se la hubiera tragado la tierra. Poco a poco, en comisaría empiezan a preguntarse si no se tratará de una fantasía de Ann.",
+    "genres": [
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0058997",
+    "trailers": [
+      {
+        "source": "fjayoaN-4Nc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El rapto de Bunny Lake (Serious Feather)",
+        "description": "Behind the Scenes: Bunny Lake Is Missing (Preminger, 1965) with Carol Lynley and Keir Dullea"
+      },
+      {
+        "source": "Nmy8NFY_19k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bunny Lake Is Missing (1965) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fjayoaN-4Nc",
+        "title": "Making Of — El rapto de Bunny Lake (Serious Feather)",
+        "description": "Behind the Scenes: Bunny Lake Is Missing (Preminger, 1965) with Carol Lynley and Keir Dullea"
+      },
+      {
+        "ytId": "Nmy8NFY_19k",
+        "title": "Bunny Lake Is Missing (1965) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

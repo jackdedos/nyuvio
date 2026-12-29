@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0078480",
+    "type": "movie",
+    "name": "Orejas largas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8vybS7nR2MABHMKfUQPBW4llluJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fcp2yZ6ZzrV7RVVbU8BSKhOmpzN.jpg",
+    "releaseInfo": "1978",
+    "description": "En los pacificos prados de Inglaterra vive una comunidad de conejos. Cuando su madriguera se ve amenazada, un pequeño grupo de valientes conejos escapa de la madriguera en busca de un nuevo hogar. Conducidos por Fiver el visionario, Bigwig el valeroso, y el honorable Hazel hacen frente a multitud de desafíos y peligros que superan gracias a su fuerza y astucia para sobrevivir, mientras persiguen su sueño.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0078480",
+    "trailers": [
+      {
+        "source": "LAfhdw-NCDA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Orejas largas (Serious Feather)",
+        "description": "Behind the Scenes: Watership Down (Rosen/Hubley, 1978) with John Hurt and Richard Briers"
+      },
+      {
+        "source": "T67u55jjMbY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer"
+      },
+      {
+        "source": "PKYgmsjZzUM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LAfhdw-NCDA",
+        "title": "Making Of — Orejas largas (Serious Feather)",
+        "description": "Behind the Scenes: Watership Down (Rosen/Hubley, 1978) with John Hurt and Richard Briers"
+      },
+      {
+        "ytId": "T67u55jjMbY",
+        "title": "4K Restoration Trailer"
+      },
+      {
+        "ytId": "PKYgmsjZzUM",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

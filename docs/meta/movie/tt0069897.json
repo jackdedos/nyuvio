@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0069897",
+    "type": "movie",
+    "name": "Coffy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/Aq6BQsgDGgdwhaY8vbFgClmvNFF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jztSvvmOUEP8V85xadxMRoE5e2O.jpg",
+    "releaseInfo": "1973",
+    "description": "Coffy es una enfermera cuya hermana de doce años está en un centro de desintoxicación. Ante la pasividad de las autoridades de la policía, Coffy decide tomarse la justicia por su mano.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0069897",
+    "trailers": [
+      {
+        "source": "mcaNiCph8xM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Coffy (Serious Feather)",
+        "description": "Behind the Scenes: Coffy (Hill, 1973) with Pam Grier and Booker Bradshaw"
+      },
+      {
+        "source": "dyz9XeQwggQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Coffy (1973) - Trailer HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mcaNiCph8xM",
+        "title": "Making Of — Coffy (Serious Feather)",
+        "description": "Behind the Scenes: Coffy (Hill, 1973) with Pam Grier and Booker Bradshaw"
+      },
+      {
+        "ytId": "dyz9XeQwggQ",
+        "title": "Coffy (1973) - Trailer HD 1080p"
+      }
+    ]
+  }
+}

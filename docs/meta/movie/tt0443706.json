@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0443706",
+    "type": "movie",
+    "name": "Zodiac",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gmoypdRU7rCJZZrZFKGirONbgrI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3zCPI4JFc54xvLaJ71oI2KoP3az.jpg",
+    "releaseInfo": "2007",
+    "description": "El Asesino del Zodiaco mató, entre 1966 y 1978, a numerosas personas en San Francisco, al tiempo que enviaba a los medios de comunicación cartas con pistas. La acción se centra en las largas pesquisas de dos detectives que intentaron darle caza y en las investigaciones de dos periodistas que trataron de averiguar su identidad...",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0443706",
+    "trailers": [
+      {
+        "source": "u0v4XHMUtV8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Zodiac (Serious Feather)",
+        "description": "Behind the Scenes: Zodiac (Fincher, 2007) with Jake Gyllenhaal and Robert Downey Jr."
+      },
+      {
+        "source": "QI1jajUjzMw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Zodiac - Trailer Español HD"
+      },
+      {
+        "source": "yNncHPl1UXg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u0v4XHMUtV8",
+        "title": "Making Of — Zodiac (Serious Feather)",
+        "description": "Behind the Scenes: Zodiac (Fincher, 2007) with Jake Gyllenhaal and Robert Downey Jr."
+      },
+      {
+        "ytId": "QI1jajUjzMw",
+        "title": "Zodiac - Trailer Español HD"
+      },
+      {
+        "ytId": "yNncHPl1UXg",
+        "title": "Trailer #1"
+      }
+    ]
+  }
+}

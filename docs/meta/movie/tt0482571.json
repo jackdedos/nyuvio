@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0482571",
+    "type": "movie",
+    "name": "El truco final (El prestigio)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lIl2CrnWohGrZSO9eyKRptxZ7Hs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
+    "releaseInfo": "2006",
+    "description": "Robert Angier es un ilusionista respetado que se obsesiona con uno de los trucos de su rival Alfred Borden. Para conseguir el truco hará todo lo posible, sin saber hasta qué punto cambiará su vida...",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0482571",
+    "trailers": [
+      {
+        "source": "5i9w61SIrII",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El truco final (El prestigio) (Serious Feather)",
+        "description": "Behind the Scenes: The Prestige (Nolan, 2006) with Christian Bale and Hugh Jackman"
+      },
+      {
+        "source": "DHoXum3M9eE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Prestige: Official Trailer (2006) - HD"
+      },
+      {
+        "source": "evIumJkQ8c4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary Trailer"
+      },
+      {
+        "source": "ijXruSzfGEc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "IK4ExT-KZUM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Announce"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5i9w61SIrII",
+        "title": "Making Of — El truco final (El prestigio) (Serious Feather)",
+        "description": "Behind the Scenes: The Prestige (Nolan, 2006) with Christian Bale and Hugh Jackman"
+      },
+      {
+        "ytId": "DHoXum3M9eE",
+        "title": "The Prestige: Official Trailer (2006) - HD"
+      },
+      {
+        "ytId": "evIumJkQ8c4",
+        "title": "20th Anniversary Trailer"
+      },
+      {
+        "ytId": "ijXruSzfGEc",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "IK4ExT-KZUM",
+        "title": "Official Announce"
+      }
+    ]
+  }
+}

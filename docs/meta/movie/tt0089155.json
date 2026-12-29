@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0089155",
+    "type": "movie",
+    "name": "Fletch, el camaleón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6nLgme5eAxKCZlolhJXvHsSKbXo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f0PLes7bOUKJ0APvSqV6aRtTtV1.jpg",
+    "releaseInfo": "1985",
+    "description": "Hasta la semana pasada, Fletch era tan sólo uno de esos reporteros amables que luchaba por la verdad, la justicia y un despacho con ventana. Pero las cosas cambian cuando se hace pasar por drogadicto para seguir la pista a unos traficantes. Es entonces cuando conoce a Stanwyk, que tiene cáncer de huesos y le pide que le mate para que su esposa pueda cobrar el seguro. Stanwyk ha organizado el crimen perfecto: un robo fingido, un Jaguar para escapar y un billete de primera a Río... Pero hay algo que le huele a chamusquina. Mientras intenta descubrir la verdad disfrazado de mil maneras, Fletch se ve víctimas de amenazas, disparos, acusaciones y un arresto. ¡Y eso que sólo quería ayudar!",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0089155",
+    "trailers": [
+      {
+        "source": "El7ZGWTw-74",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Fletch, el camaleón (Serious Feather)",
+        "description": "Behind the Scenes: Fletch (Ritchie, 1985) with Chevy Chase and Joe Don Baker"
+      },
+      {
+        "source": "VYsRIZsd2xI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fletch (1985) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "El7ZGWTw-74",
+        "title": "Making Of — Fletch, el camaleón (Serious Feather)",
+        "description": "Behind the Scenes: Fletch (Ritchie, 1985) with Chevy Chase and Joe Don Baker"
+      },
+      {
+        "ytId": "VYsRIZsd2xI",
+        "title": "Fletch (1985) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

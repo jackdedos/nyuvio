@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0093010",
+    "type": "movie",
+    "name": "Atracción fatal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1SwLxBkQw6T2XRVa5ZiHJ7tMXwS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2UlBdiveZcOVrlNe5MYcI6TYeA7.jpg",
+    "releaseInfo": "1987",
+    "description": "Mientras su mujer y su hija pasan el fin de semana fuera de casa, Dan tiene una aventura con Alex, una compañera de trabajo. Pero lo que para él no es más que una excitante pasatiempo, para ella es mucho más. Por eso, cuando Dan le comunica que quiere dejar de verla, enloquece.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0093010",
+    "trailers": [
+      {
+        "source": "fGEHNIeJj5g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Atracción fatal (Serious Feather)",
+        "description": "Behind the Scenes: Fatal Attraction (Lyne, 1987) with Michael Douglas and Glenn Close"
+      },
+      {
+        "source": "HXQhUukZqkA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Atracción fatal tráiler en castellano"
+      },
+      {
+        "source": "e3oF8Po4qWc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fatal Attraction - Trailer"
+      },
+      {
+        "source": "m5Jia5CBjzU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fatal Attraction (1987) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fGEHNIeJj5g",
+        "title": "Making Of — Atracción fatal (Serious Feather)",
+        "description": "Behind the Scenes: Fatal Attraction (Lyne, 1987) with Michael Douglas and Glenn Close"
+      },
+      {
+        "ytId": "HXQhUukZqkA",
+        "title": "Atracción fatal tráiler en castellano"
+      },
+      {
+        "ytId": "e3oF8Po4qWc",
+        "title": "Fatal Attraction - Trailer"
+      },
+      {
+        "ytId": "m5Jia5CBjzU",
+        "title": "Fatal Attraction (1987) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0063415",
+    "type": "movie",
+    "name": "El guateque",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oZCvEh35Ys4mCLVwKq6feY1gXDX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jqw9t9nshz9mV79C66PV2giHVw6.jpg",
+    "releaseInfo": "1968",
+    "description": "Hrundi V. Bakshi es un patoso actor de origen hindú que se encuentra rodadando una película en el desierto. Sus continuas meteduras de pata le llevan a ser despedido del rodaje. Curiosamente recibe la invitación a una fiesta organizada por el productor de su última película. En la fiesta todos parecen felices, pero Hrundi no conoce a nadie y ante tanta sofisticación social, empezarán a sucederse curiosas situaciones.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0063415",
+    "trailers": [
+      {
+        "source": "G4yKsfMVYMU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El guateque (Serious Feather)",
+        "description": "Behind the Scenes: The Party (Edwards, 1968) with Peter Sellers and Claudine Longet"
+      },
+      {
+        "source": "VvgkolEbjeI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Blu-ray Trailer"
+      },
+      {
+        "source": "PhZGIw27dfE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "G4yKsfMVYMU",
+        "title": "Making Of — El guateque (Serious Feather)",
+        "description": "Behind the Scenes: The Party (Edwards, 1968) with Peter Sellers and Claudine Longet"
+      },
+      {
+        "ytId": "VvgkolEbjeI",
+        "title": "Official Blu-ray Trailer"
+      },
+      {
+        "ytId": "PhZGIw27dfE",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

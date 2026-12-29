@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0100260",
+    "type": "movie",
+    "name": "Razas de noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qRkKJLHR5c1rhFjhDFugpynxAs0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vt7ZQ38ZLOpq63DXu7pi3Rf5T24.jpg",
+    "releaseInfo": "1990",
+    "description": "Las razas de la noche son unas criaturas mutantes, monstruosos e infernales seres de ultratumba, que han permanecido escondidos durante siglos en la subterránea ciudad de Midian. A este inframundo llega un joven obsesionado por terribles y recurrentes pesadillas.",
+    "genres": [
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0100260",
+    "trailers": [
+      {
+        "source": "4yMReTxShAE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Razas de noche (Serious Feather)",
+        "description": "Behind the Scenes: Nightbreed (Barker, 1990) with Craig Sheffer and David Cronenberg"
+      },
+      {
+        "source": "RONWKox8jm0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Razas de Noche"
+      },
+      {
+        "source": "55kw4xDCs3A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "xZcFmfsXv78",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "gKXnT8FVleY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4yMReTxShAE",
+        "title": "Making Of — Razas de noche (Serious Feather)",
+        "description": "Behind the Scenes: Nightbreed (Barker, 1990) with Craig Sheffer and David Cronenberg"
+      },
+      {
+        "ytId": "RONWKox8jm0",
+        "title": "Razas de Noche"
+      },
+      {
+        "ytId": "55kw4xDCs3A",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "xZcFmfsXv78",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "gKXnT8FVleY",
+        "title": "Original Theatrical Trailer"
+      }
+    ]
+  }
+}

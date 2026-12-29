@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0039628",
+    "type": "movie",
+    "name": "De ilusión también se vive",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kV6xtZpp69JKy5RvFKEX0uGbP3B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
+    "releaseInfo": "1947",
+    "description": "Durante un desfile navideño organizado por las grandes almacenes Macy de Nueva York, el hombre que encarna a Santa Claus ha de ser sustituido porque se encuentra indispuesto. Un anciano llamado Kris Kringle es contratado para el trabajo, pero todo se complica cuando asegura que es el auténtico Santa Claus.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0039628",
+    "trailers": [
+      {
+        "source": "2yoiODOCAsE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — De ilusión también se vive (Serious Feather)",
+        "description": "Behind the Scenes: Miracle on 34th Street (Seaton, 1947) with Maureen O'Hara and Edmund Gwenn"
+      },
+      {
+        "source": "kUwyGo6PQzY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Miracle On 34th Street | #TBT Trailer | 20th Century FOX"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2yoiODOCAsE",
+        "title": "Making Of — De ilusión también se vive (Serious Feather)",
+        "description": "Behind the Scenes: Miracle on 34th Street (Seaton, 1947) with Maureen O'Hara and Edmund Gwenn"
+      },
+      {
+        "ytId": "kUwyGo6PQzY",
+        "title": "Miracle On 34th Street | #TBT Trailer | 20th Century FOX"
+      }
+    ]
+  }
+}

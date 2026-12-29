@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0059646",
+    "type": "movie",
+    "name": "Repulsión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4GQ8F7Dd9oV493LvtdhgmukXl1I.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5rbPwIdEZTyLTkpAgvGdacgCr7T.jpg",
+    "releaseInfo": "1965",
+    "description": "Carol Ledoux es una bella y reprimida joven belga que vive con su hermana Helen en un apartamento de Londres. Carol experimenta sentimientos simultáneos y contradictorios de atracción y repulsión hacia los hombres; por eso para ella resulta tan incómoda la relación que mantiene su hermana con un hombre casado. Cuando la pareja se marcha de vacaciones, Carol comienza a tener alucinaciones y su mente se desquicia.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0059646",
+    "trailers": [
+      {
+        "source": "Wrzm03De9tY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Repulsión (Serious Feather)",
+        "description": "Behind the Scenes: Repulsion (Polanski, 1965) with Catherine Deneuve and Ian Hendry"
+      },
+      {
+        "source": "BYZzJC_DqBI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Repulsion 1965 Trailer"
+      },
+      {
+        "source": "kMziXjk1bqc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Repulsion ≣ 1965 ≣ Trailer"
+      },
+      {
+        "source": "-jdUAZ-tstk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Repulsion (1965) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Wrzm03De9tY",
+        "title": "Making Of — Repulsión (Serious Feather)",
+        "description": "Behind the Scenes: Repulsion (Polanski, 1965) with Catherine Deneuve and Ian Hendry"
+      },
+      {
+        "ytId": "BYZzJC_DqBI",
+        "title": "Repulsion 1965 Trailer"
+      },
+      {
+        "ytId": "kMziXjk1bqc",
+        "title": "Repulsion ≣ 1965 ≣ Trailer"
+      },
+      {
+        "ytId": "-jdUAZ-tstk",
+        "title": "Repulsion (1965) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

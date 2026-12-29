@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0080339",
+    "type": "movie",
+    "name": "Aterriza como puedas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5ZT6eyz8U3ZeefZh8CqqlOAv2VY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg",
+    "releaseInfo": "1980",
+    "description": "El vuelo 209 de la Trans American sale de Los Ángeles con destino a Chicago. Entre el pasaje se encuentran una serie de curiosos personajes. Entre ellos, un ex-piloto de combate que, en pleno vuelo, se verá obligado a hacerse con el mando del avión comercial, tras quedar los pilotos indispuestos por una comida en mal estado.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0080339",
+    "trailers": [
+      {
+        "source": "rWGxV0ogeOk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Aterriza como puedas (Serious Feather)",
+        "description": "Behind the Scenes: Airplane! (Abrahams, Zucker, Zucker, 1980) with Robert Hays and Julie Hagerty"
+      },
+      {
+        "source": "HMnVs287AJ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Airplane! - Trailer"
+      },
+      {
+        "source": "JWNBROLN8Oc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Airplane! (1980) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rWGxV0ogeOk",
+        "title": "Making Of — Aterriza como puedas (Serious Feather)",
+        "description": "Behind the Scenes: Airplane! (Abrahams, Zucker, Zucker, 1980) with Robert Hays and Julie Hagerty"
+      },
+      {
+        "ytId": "HMnVs287AJ4",
+        "title": "Airplane! - Trailer"
+      },
+      {
+        "ytId": "JWNBROLN8Oc",
+        "title": "Airplane! (1980) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

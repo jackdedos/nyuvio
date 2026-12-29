@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0070666",
+    "type": "movie",
+    "name": "Serpico",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wrtRPZcMPDdHyRMP8akf6QxRDPS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dXlO2Ri2RvVYWRtBsr6GsIVkleX.jpg",
+    "releaseInfo": "1973",
+    "description": "Años 70. Relato biográfico sobre Frank Serpico, un policía íntegro, de principios incorruptibles que, a diferencia de sus colegas, nunca se dejó sobornar y, precisamente por ello, siempre tuvo problemas con sus compañeros de profesión y se vio expuesto a situaciones muy peligrosas.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0070666",
+    "trailers": [
+      {
+        "source": "B2Ma03-KP6E",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Serpico (Serious Feather)",
+        "description": "Behind the Scenes: Serpico (Lumet, 1973) with Al Pacino and John Randolph"
+      },
+      {
+        "source": "eoP6bH2ymFo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "SERPICO (1973) | 4K Restoration | Official Trailer | Dir. by Sidney Lumet & starring Al Pacino"
+      },
+      {
+        "source": "avLhMiVq0hM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Serpico (1973) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "B2Ma03-KP6E",
+        "title": "Making Of — Serpico (Serious Feather)",
+        "description": "Behind the Scenes: Serpico (Lumet, 1973) with Al Pacino and John Randolph"
+      },
+      {
+        "ytId": "eoP6bH2ymFo",
+        "title": "SERPICO (1973) | 4K Restoration | Official Trailer | Dir. by Sidney Lumet & starring Al Pacino"
+      },
+      {
+        "ytId": "avLhMiVq0hM",
+        "title": "Serpico (1973) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

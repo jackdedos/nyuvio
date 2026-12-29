@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0097216",
+    "type": "movie",
+    "name": "Haz lo que debas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fu5kXCAX9xcjpCSeEROYZ3iBdLb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xnLh9CNRxkpkSNikVhi5qLwcfUG.jpg",
+    "releaseInfo": "1989",
+    "description": "Año 26\n\nEn uno de los barrios más humildes de Brooklyn, Bedford Stuyvesant, conviven atropelladamente varias familias de raza negra, algunos hispanos, una pareja de comerciantes vietnamitas y una familia de italoamericanos que tienen una pizzeria. Mookie, un chico que trabaja de repartidor de pizzas, es un testigo privilegiado de los personajes y de los hechos cotidianos que tienen lugar en el barrio, así como de las tensiones y las actitudes racistas de algunos de sus habitantes",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0097216",
+    "trailers": [
+      {
+        "source": "1wCft6oS8eE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Haz lo que debas (Serious Feather)",
+        "description": "Behind the Scenes: Do the Right Thing (Lee, 1989) with Danny Aiello and Spike Lee"
+      },
+      {
+        "source": "yVAD4fYRcvA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Restored Trailer"
+      },
+      {
+        "source": "0ok6LEdgt3Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Here It Is; Love and Hate!\" (Radio Raheem's Speech)"
+      },
+      {
+        "source": "MJ0KJtou-VM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Spike Lee Deals With Trouble At Sal's Pizzeria"
+      },
+      {
+        "source": "2BN5xMV1jag",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Radio Raheem's Death Sparks Riot in 4K HDR"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1wCft6oS8eE",
+        "title": "Making Of — Haz lo que debas (Serious Feather)",
+        "description": "Behind the Scenes: Do the Right Thing (Lee, 1989) with Danny Aiello and Spike Lee"
+      },
+      {
+        "ytId": "yVAD4fYRcvA",
+        "title": "Restored Trailer"
+      },
+      {
+        "ytId": "0ok6LEdgt3Y",
+        "title": "\"Here It Is; Love and Hate!\" (Radio Raheem's Speech)"
+      },
+      {
+        "ytId": "MJ0KJtou-VM",
+        "title": "Spike Lee Deals With Trouble At Sal's Pizzeria"
+      },
+      {
+        "ytId": "2BN5xMV1jag",
+        "title": "Radio Raheem's Death Sparks Riot in 4K HDR"
+      }
+    ]
+  }
+}

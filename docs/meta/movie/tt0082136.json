@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0082136",
+    "type": "movie",
+    "name": "Los locos del Cannonball",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AoaKL53l0oNUKquJiWjhMIaG8QZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rj0zDvpfitanLSS1v0MHZ0Xr1Tp.jpg",
+    "releaseInfo": "1981",
+    "description": "Popular comedia de los años ochenta que tiene como eje central una frenética carrera de coches. Varios personajes se reúnen para competir en una importante carrera automovilística transcontinental denominada Cannonball. El motivo de la carrera es atravesar de costa a costa los Estados Unidos, y no existe ningún tipo de reglas ni normas. Los concursantes harán todo lo posible para ganar la competición, y utilizarán toda clase de trucos para acabar con sus contrincantes.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0082136",
+    "trailers": [
+      {
+        "source": "YVvoYQ29twM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los locos del Cannonball (Serious Feather)",
+        "description": "Behind the Scenes: The Cannonball Run (Needham, 1981) with Burt Reynolds and Roger Moore"
+      },
+      {
+        "source": "GD0rhgkewqk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "45RKZDSsdvY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "j2hGFN8NlLQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Cannonball Run (trailer)"
+      },
+      {
+        "source": "2-ImC8yOjMk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Cannonball Run 1981 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YVvoYQ29twM",
+        "title": "Making Of — Los locos del Cannonball (Serious Feather)",
+        "description": "Behind the Scenes: The Cannonball Run (Needham, 1981) with Burt Reynolds and Roger Moore"
+      },
+      {
+        "ytId": "GD0rhgkewqk",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "45RKZDSsdvY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "j2hGFN8NlLQ",
+        "title": "The Cannonball Run (trailer)"
+      },
+      {
+        "ytId": "2-ImC8yOjMk",
+        "title": "The Cannonball Run 1981 TV trailer"
+      }
+    ]
+  }
+}

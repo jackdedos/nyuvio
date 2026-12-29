@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0067741",
+    "type": "movie",
+    "name": "Las noches rojas de Harlem (Shaft)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nU34jJN7PqweqiE6XCZLJzycynf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bKHTti0HkETmAr24eUVkPWdI5kj.jpg",
+    "releaseInfo": "1971",
+    "description": "El detective privado John Shaft recibe la visita de un policía que le pide información sobre un mafioso de Harlem llamado Bumpy. Poco después, será el mafioso quien solicita ayuda al detective para rescatar a su hija, que ha sido secuestrada por una banda rival. Shaft y un viejo amigo deciden investigar el asunto y se infiltran en el mundo del hampa para encontrar a la chica. Pero Shaft acaba averiguando que el gángster lo está utilizando.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0067741",
+    "trailers": [
+      {
+        "source": "RSUwjTeTiWo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Las noches rojas de Harlem (Shaft) (Serious Feather)",
+        "description": "Behind the Scenes: Shaft (Parks, 1971) with Richard Roundtree and Moses Gunn"
+      },
+      {
+        "source": "hwrLNTN7-Fs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Shaft • 1971 • Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RSUwjTeTiWo",
+        "title": "Making Of — Las noches rojas de Harlem (Shaft) (Serious Feather)",
+        "description": "Behind the Scenes: Shaft (Parks, 1971) with Richard Roundtree and Moses Gunn"
+      },
+      {
+        "ytId": "hwrLNTN7-Fs",
+        "title": "Shaft • 1971 • Theatrical Trailer"
+      }
+    ]
+  }
+}

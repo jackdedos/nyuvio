@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0067893",
+    "type": "movie",
+    "name": "Carretera asfaltada en dos direcciones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8GSjw941Maq4oDvbYqbyc6UM8WH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tdNMIUmeCSJcLN672JNIxNFp1Zi.jpg",
+    "releaseInfo": "1971",
+    "description": "Dos chicos recorren las carreteras de Estados Unidos en un polvoriento Chevrolet del 55 y compiten en carreras ilegales. Eso es lo único que les importa, ni hablan ni se divierten. Un día se cruza en su camino GTO, un peculiar conductor que los desafía. Fue un fracaso comercial, pero se convirtió en película de culto como otras road-movies de la época (“Easy Ryder”, por ejemplo).",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0067893",
+    "trailers": [
+      {
+        "source": "FyqFIhtbAHI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Carretera asfaltada en dos direcciones (Serious Feather)",
+        "description": "Behind the Scenes: Two-Lane Blacktop (Hellman, 1971) with James Taylor and Warren Oates"
+      },
+      {
+        "source": "J5sxfIBCTY0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Two-Lane Blacktop (1971) ORIGINAL TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FyqFIhtbAHI",
+        "title": "Making Of — Carretera asfaltada en dos direcciones (Serious Feather)",
+        "description": "Behind the Scenes: Two-Lane Blacktop (Hellman, 1971) with James Taylor and Warren Oates"
+      },
+      {
+        "ytId": "J5sxfIBCTY0",
+        "title": "Two-Lane Blacktop (1971) ORIGINAL TRAILER [HD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0099528",
+    "type": "movie",
+    "name": "El exorcista III",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b0S5zj0vA6XsPB3jcMTNaBRN5n5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2JnyyxTibd5ZdMKMePY7zSyedmi.jpg",
+    "releaseInfo": "1990",
+    "description": "Una mujer que se arrastra por el techo. Un criminal muerto hace tiempo que asesina víctima tras víctima. Las llamas estallan, las serpientes se deslizan, la tierra se abre revelando el tormentoso infierno. El demonio ha vuelto... pero el sacerdote Damien Karras vuelve a notar la presencia del maligno, y pedirá la ayuda del escéptico detective Kinderman para derrotarle.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0099528",
+    "trailers": [
+      {
+        "source": "73i-76gWwJA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El exorcista III (Serious Feather)",
+        "description": "Behind the Scenes: The Exorcist III (Blatty, 1990) with George C. Scott and Brad Dourif"
+      },
+      {
+        "source": "-LGHQo6KvLA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "BXsj26KH4jk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Zu8V0cgSSPw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      },
+      {
+        "source": "5rgWsQo5l8I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Graveyard"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "73i-76gWwJA",
+        "title": "Making Of — El exorcista III (Serious Feather)",
+        "description": "Behind the Scenes: The Exorcist III (Blatty, 1990) with George C. Scott and Brad Dourif"
+      },
+      {
+        "ytId": "-LGHQo6KvLA",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "BXsj26KH4jk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Zu8V0cgSSPw",
+        "title": "TV Spot"
+      },
+      {
+        "ytId": "5rgWsQo5l8I",
+        "title": "The Graveyard"
+      }
+    ]
+  }
+}

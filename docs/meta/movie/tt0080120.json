@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0080120",
+    "type": "movie",
+    "name": "The Warriors (Los amos de la noche)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aKsIY5nZ7EF11dtUY3f4PCSQR6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7GDAldgmycOxNfEcycEX9IvVvIk.jpg",
+    "releaseInfo": "1979",
+    "description": "Una batalla de proporciones gigantescas va a tener lugar en los bajos fondos de la ciudad de Nueva York. Los ejércitos de la noche, con más de 100.000 integrantes, quintuplican los efectivos de la policía. Se enfrentan a los Warriors, una banda callejera a la que acusan injustamente del asesinato del líder de un grupo rival. Es la historia de un mundo insólito de subculturas, de guerrillas entre bandas nocturnas, desde Coney Island a Manhattan, pasando por el Bronx. Los miembros de los Warriors luchan por sus vidas, intentan sobrevivir en la jungla urbana y aprenden el significado de la lealtad.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0080120",
+    "trailers": [
+      {
+        "source": "4d5M19g-34k",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Warriors (Los amos de la noche) (Serious Feather)",
+        "description": "Behind the Scenes: The Warriors (Hill, 1979) with Michael Beck and James Remar"
+      },
+      {
+        "source": "IAn_PrquNIY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "SjO5W6RHuuo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Imprint Blu-ray Trailer"
+      },
+      {
+        "source": "1wMPnoMhgwk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4d5M19g-34k",
+        "title": "Making Of — The Warriors (Los amos de la noche) (Serious Feather)",
+        "description": "Behind the Scenes: The Warriors (Hill, 1979) with Michael Beck and James Remar"
+      },
+      {
+        "ytId": "IAn_PrquNIY",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "SjO5W6RHuuo",
+        "title": "Imprint Blu-ray Trailer"
+      },
+      {
+        "ytId": "1wMPnoMhgwk",
+        "title": "Clip"
+      }
+    ]
+  }
+}

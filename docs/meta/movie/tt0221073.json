@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0221073",
+    "type": "movie",
+    "name": "Chopper",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8Ua4voSMwqzlL8DzYi6dOOe1Dxw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t2voKheYY22L3IM18oavWN164Da.jpg",
+    "releaseInfo": "2000",
+    "description": "Historia de un asesino basado en sus propias experiencias, un film muy polémico por sus violentas escenas. (FILMAFFINITY)",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0221073",
+    "trailers": [
+      {
+        "source": "fiJRuKFuVlQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Chopper (Serious Feather)",
+        "description": "Behind the Scenes: Chopper (Dominik, 2000) with Eric Bana and Simon Lyndon"
+      },
+      {
+        "source": "VSELr4Dk3eo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "J964uJZgOWI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Chopper - Clip - Neville Bartos No Cash Here"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fiJRuKFuVlQ",
+        "title": "Making Of — Chopper (Serious Feather)",
+        "description": "Behind the Scenes: Chopper (Dominik, 2000) with Eric Bana and Simon Lyndon"
+      },
+      {
+        "ytId": "VSELr4Dk3eo",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "J964uJZgOWI",
+        "title": "Chopper - Clip - Neville Bartos No Cash Here"
+      }
+    ]
+  }
+}

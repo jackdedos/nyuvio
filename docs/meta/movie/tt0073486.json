@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0073486",
+    "type": "movie",
+    "name": "Alguien voló sobre el nido del cuco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lBYmCynNEPt7HVaJvuXgfHvLhbJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vMylmakO2K9cZexNUze8wa9muJp.jpg",
+    "releaseInfo": "1975",
+    "description": "Randle McMurphy (Jack Nicholson), un violador de espíritu libre, que vive contracorriente, es recluido en un hospital psiquiátrico. La inflexible disciplina del centro acentúa su contagiosa tendencia al desorden, que acabará desencadenando una guerra entre los pacientes y el personal de la clínica con la fría y severa enfermera Ratched (Louise Fletcher) a la cabeza. La suerte de cada paciente del pabellón está en juego.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt0073486",
+    "trailers": [
+      {
+        "source": "FS219uod4y0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Alguien voló sobre el nido del cuco (Serious Feather)",
+        "description": "Behind the Scenes: One Flew Over the Cuckoo's Nest (Forman, 1975) with Jack Nicholson"
+      },
+      {
+        "source": "F4da9uRIg8c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration - Official UK Trailer"
+      },
+      {
+        "source": "3NSVJlBeGBA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BFI Trailer"
+      },
+      {
+        "source": "NWZXL_anruA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "6EtSEbg9Mnc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "50th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FS219uod4y0",
+        "title": "Making Of — Alguien voló sobre el nido del cuco (Serious Feather)",
+        "description": "Behind the Scenes: One Flew Over the Cuckoo's Nest (Forman, 1975) with Jack Nicholson"
+      },
+      {
+        "ytId": "F4da9uRIg8c",
+        "title": "4K Restoration - Official UK Trailer"
+      },
+      {
+        "ytId": "3NSVJlBeGBA",
+        "title": "BFI Trailer"
+      },
+      {
+        "ytId": "NWZXL_anruA",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "6EtSEbg9Mnc",
+        "title": "50th Anniversary Spot"
+      }
+    ]
+  }
+}

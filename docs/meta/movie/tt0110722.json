@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0110722",
+    "type": "movie",
+    "name": "Oleanna",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8WqNryGHUxtVqvQK7JZYy2jnpxA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6bXAJ2pMeFaIs6YuajYlAgBf8m8.jpg",
+    "releaseInfo": "1994",
+    "description": "Carol, una estudiante universitaria, acude al despacho de John, su profesor, para discutir sobre la nota que ha recibido por uno de sus trabajos.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0110722",
+    "trailers": [
+      {
+        "source": "cA8JXhhWnqo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Oleanna (Serious Feather)",
+        "description": "Behind the Scenes: Oleanna (Mamet, 1994) with William H. Macy and Debra Eisenstadt"
+      },
+      {
+        "source": "rmzD1a8AVoU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cA8JXhhWnqo",
+        "title": "Making Of — Oleanna (Serious Feather)",
+        "description": "Behind the Scenes: Oleanna (Mamet, 1994) with William H. Macy and Debra Eisenstadt"
+      },
+      {
+        "ytId": "rmzD1a8AVoU",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

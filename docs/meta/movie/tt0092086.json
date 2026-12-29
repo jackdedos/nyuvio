@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0092086",
+    "type": "movie",
+    "name": "¡Tres amigos!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rwwOz8ACJcy9WK8Z7hFw0C6yaXb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sBt6tZpyzgZxc7woBn6vhyHEX1u.jpg",
+    "releaseInfo": "1986",
+    "description": "Tres actores de cine mudo y sin empleo, Dusty Bottoms (Chevy Chase), Lucky Day (Steve Martin) y Ned Nederlander (Martin Short), llegan por accidente a un pueblo mexicano que está siendo asolado por una banda de forajidos dirigida por \"El Guapo\" (Alfonso Arau). Pensando haber sido contratados para una actuación, los habitantes del pueblo creen que serán sus salvadores frente a los peligrosos delincuentes.",
+    "genres": [
+      "Comedia",
+      "Western"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0092086",
+    "trailers": [
+      {
+        "source": "dXMEKUrjnfE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Tres amigos! (Serious Feather)",
+        "description": "Behind the Scenes: Three Amigos (Landis, 1986) with Steve Martin and Chevy Chase"
+      },
+      {
+        "source": "xgOcejbMuq0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "¡Three Amigos! ≣ 1986 ≣ Trailer"
+      },
+      {
+        "source": "3tFFFUw4D5I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Three Amigos 1986 December TV trailer"
+      },
+      {
+        "source": "_d4QbEknbbM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Three Amigos trailer"
+      },
+      {
+        "source": "WUTl8DSYUQA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Three Amigos Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dXMEKUrjnfE",
+        "title": "Making Of — ¡Tres amigos! (Serious Feather)",
+        "description": "Behind the Scenes: Three Amigos (Landis, 1986) with Steve Martin and Chevy Chase"
+      },
+      {
+        "ytId": "xgOcejbMuq0",
+        "title": "¡Three Amigos! ≣ 1986 ≣ Trailer"
+      },
+      {
+        "ytId": "3tFFFUw4D5I",
+        "title": "Three Amigos 1986 December TV trailer"
+      },
+      {
+        "ytId": "_d4QbEknbbM",
+        "title": "The Three Amigos trailer"
+      },
+      {
+        "ytId": "WUTl8DSYUQA",
+        "title": "Three Amigos Trailer HD"
+      }
+    ]
+  }
+}

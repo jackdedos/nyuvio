@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0051207",
+    "type": "movie",
+    "name": "Falso culpable",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6cOkJ4wuwKGnpfjuswPdxinNObV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/e0tZ5Kjg5mukFGcxEddCZymAxH4.jpg",
+    "releaseInfo": "1956",
+    "description": "Manny es un músico de jazz que vive apaciblemente en Nueva York con su esposa Rose y sus dos hijos pequeños. En una aseguradora, una empleada lo confunde con un ladrón que había robado allí unos días antes y lo denuncia a la policía. Comienza entonces para él una angustiosa pesadilla: es detenido y acusado de una serie de hurtos perpetrados en el barrio. Lo terrible es que todos los testigos y las pruebas caligráficas corroboran su culpabilidad. Tras salir bajo fianza, intentará demostrar su inocencia. Mientras tanto, su esposa sufre una aguda crisis nerviosa y es internada en un psiquiátrico.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0051207",
+    "trailers": [
+      {
+        "source": "-BKwpMw4HtA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Falso culpable (Serious Feather)",
+        "description": "Behind the Scenes: The Wrong Man (Hitchcock, 1956) with Henry Fonda and Vera Miles"
+      },
+      {
+        "source": "5NQ_9OYmovo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Wrong Man - Trailer"
+      },
+      {
+        "source": "9RKEUzQe30M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Wrong Man (1956) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-BKwpMw4HtA",
+        "title": "Making Of — Falso culpable (Serious Feather)",
+        "description": "Behind the Scenes: The Wrong Man (Hitchcock, 1956) with Henry Fonda and Vera Miles"
+      },
+      {
+        "ytId": "5NQ_9OYmovo",
+        "title": "The Wrong Man - Trailer"
+      },
+      {
+        "ytId": "9RKEUzQe30M",
+        "title": "The Wrong Man (1956) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

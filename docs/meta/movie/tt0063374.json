@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0063374",
+    "type": "movie",
+    "name": "La extraña pareja",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zbzJbRwDgtgH0yIegJ0tqylzo1n.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h63N8AZ0kzC1qTqo2bXI33lXkJe.jpg",
+    "releaseInfo": "1968",
+    "description": "En Nueva York, Felix, un neurótico redactor de noticias que acaba de romper con su esposa, es instado por su caótico amigo Oscar, un periodista deportivo, a mudarse con él; pero sus estilos de vida son tan diferentes como lo son la noche y el día, de modo que muy pronto las estrictas ideas de Felix sobre cómo mantener limpio un hogar comienzan a irritar a Oscar.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0063374",
+    "trailers": [
+      {
+        "source": "DQJmpblg-H4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La extraña pareja (Serious Feather)",
+        "description": "Behind the Scenes: The Odd Couple (Saks, 1968) with Jack Lemmon and Walter Matthau"
+      },
+      {
+        "source": "A58OtN9h918",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DQJmpblg-H4",
+        "title": "Making Of — La extraña pareja (Serious Feather)",
+        "description": "Behind the Scenes: The Odd Couple (Saks, 1968) with Jack Lemmon and Walter Matthau"
+      },
+      {
+        "ytId": "A58OtN9h918",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

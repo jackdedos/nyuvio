@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0083943",
+    "type": "movie",
+    "name": "Firefox. El arma definitiva",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3tK4wCy3lr3X3RjT20iFVOzCZTy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a4Ul1hWrq1tS4lW39OCmei8B9GO.jpg",
+    "releaseInfo": "1982",
+    "description": "Los soviéticos han desarrollado un revolucionario caza, nombre en clave \"Firefox\". Naturalmente, los ingleses están preocupados por la capacidad del avión para lanzar ataques sorpresa, puesto que se rumorea que es indetectable al radar. Por ello, envían al piloto Mitchell Grant, ex-combatiente de la Guerra de Viertnam, en misión secreta para robar el Firefox.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0083943",
+    "trailers": [
+      {
+        "source": "66Xx8ceQG5Q",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Firefox. El arma definitiva (Serious Feather)",
+        "description": "Behind the Scenes: Firefox (Eastwood, 1982) with Clint Eastwood and Freddie Jones"
+      },
+      {
+        "source": "T5W4MiBuEnY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "dE1zM96Nl7c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Stealing the Soviet MiG-31 Fighter Jet"
+      },
+      {
+        "source": "7qJSXyrO5Ig",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Firefox (1982) 35mm film teaser trailer, flat open matte, 2160p"
+      },
+      {
+        "source": "59kcEzkRzFI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Firefox trailer [1982]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "66Xx8ceQG5Q",
+        "title": "Making Of — Firefox. El arma definitiva (Serious Feather)",
+        "description": "Behind the Scenes: Firefox (Eastwood, 1982) with Clint Eastwood and Freddie Jones"
+      },
+      {
+        "ytId": "T5W4MiBuEnY",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "dE1zM96Nl7c",
+        "title": "Stealing the Soviet MiG-31 Fighter Jet"
+      },
+      {
+        "ytId": "7qJSXyrO5Ig",
+        "title": "Firefox (1982) 35mm film teaser trailer, flat open matte, 2160p"
+      },
+      {
+        "ytId": "59kcEzkRzFI",
+        "title": "Firefox trailer [1982]"
+      }
+    ]
+  }
+}

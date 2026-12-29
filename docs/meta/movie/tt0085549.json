@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0085549",
+    "type": "movie",
+    "name": "Flashdance",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pCZAf3d14wzhLPZRAOWjRpqgvWG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4taRyneJlNDhuEkfX5QU6CG6Vbh.jpg",
+    "releaseInfo": "1983",
+    "description": "Alex Owens es una joven huérfana que sueña con llegar a ser bailarina. Para poder vivir y, además, pagar sus clases de baile, durante el día trabaja como soldadora y de noche bailando en un club nocturno.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0085549",
+    "trailers": [
+      {
+        "source": "ffToecjT-Ms",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Flashdance (Serious Feather)",
+        "description": "Behind the Scenes: Flashdance (Lyne, 1983) with Jennifer Beals and Michael Nouri"
+      },
+      {
+        "source": "NV6IbcZVjuk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Flashdance - Trailer"
+      },
+      {
+        "source": "hjcbKDW-M9E",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "40th Anniversary Spot"
+      },
+      {
+        "source": "t9GJ9AWE9M4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Flashdance (1983) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ffToecjT-Ms",
+        "title": "Making Of — Flashdance (Serious Feather)",
+        "description": "Behind the Scenes: Flashdance (Lyne, 1983) with Jennifer Beals and Michael Nouri"
+      },
+      {
+        "ytId": "NV6IbcZVjuk",
+        "title": "Flashdance - Trailer"
+      },
+      {
+        "ytId": "hjcbKDW-M9E",
+        "title": "40th Anniversary Spot"
+      },
+      {
+        "ytId": "t9GJ9AWE9M4",
+        "title": "Flashdance (1983) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

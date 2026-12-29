@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0104691",
+    "type": "movie",
+    "name": "El último mohicano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mM9ewvwSZM5DdHFeSaFtRJYDCij.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fUYxUbxnDH5r6vLc6eqkHhPltYv.jpg",
+    "releaseInfo": "1992",
+    "description": "En 1757, a orillas del río Hudson, tropas francesas e inglesas luchan por el dominio de la región. Los ingleses reclutan a los granjeros asentados en esas tierras para formar un ejército capaz de enfrentarse a las tropas franco-indias. Hawkeye -Ojo de halcón- (Daniel Day-Lewis) es un hombre blanco adoptado por los indios mohicanos que vive con su padre (Russell Means) y su hermano Uncas (Eric Schweig). Tras rescatar de una emboscada de los hurones a Cora Munro (Madeleine Stowe) y a su hermana pequeña Alice (Jodhi May), hijas de un oficial británico, los tres deciden acompañarlas al fuerte inglés William Henry, que está siendo asediado por franceses y hurones. Allí les obligan a quedarse con un grupo de británicos que acaban de llegar de las colonias...",
+    "genres": [
+      "Historia",
+      "Bélica",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0104691",
+    "trailers": [
+      {
+        "source": "anBAK5EDsdE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El último mohicano (Serious Feather)",
+        "description": "Behind the Scenes: The Last of the Mohicans (Mann, 1992) with Daniel Day-Lewis and Madeleine Stowe"
+      },
+      {
+        "source": "IHVnrh1y2Aw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Ultimo de los Mohicanos"
+      },
+      {
+        "source": "c9TED2yeoRo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Last of the Mohicans (1992) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "anBAK5EDsdE",
+        "title": "Making Of — El último mohicano (Serious Feather)",
+        "description": "Behind the Scenes: The Last of the Mohicans (Mann, 1992) with Daniel Day-Lewis and Madeleine Stowe"
+      },
+      {
+        "ytId": "IHVnrh1y2Aw",
+        "title": "El Ultimo de los Mohicanos"
+      },
+      {
+        "ytId": "c9TED2yeoRo",
+        "title": "The Last of the Mohicans (1992) Original Trailer [HD]"
+      }
+    ]
+  }
+}

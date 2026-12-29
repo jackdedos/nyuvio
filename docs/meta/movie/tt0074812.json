@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0074812",
+    "type": "movie",
+    "name": "La fuga de Logan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5pOe5QHIQOLjuRSNhciuamfQsCK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yJXAo8N60RaVC6pEuXUQ6wFBCCA.jpg",
+    "releaseInfo": "1976",
+    "description": "La vida transcurre plácidamente en una megalópolis del siglo XXIII. Sus habitantes dedican la mayor parte del tiempo a gozar de los placeres de la vida y frecuentan tiendas en las que pueden cambiar de personalidad y de aspecto físico, gracias a la cirugía plástica instantánea. Sin embargo, al cumplir los 30 años, deben morir. Logan, un policía encargado de cazar a los que huyen de la muerte, decide también rebelarse y huir hacia el desierto que rodea la ciudad.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0074812",
+    "trailers": [
+      {
+        "source": "hBzneOUIzRQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La fuga de Logan (Serious Feather)",
+        "description": "Behind the Scenes: Logan's Run (Anderson, 1976) with Michael York and Jenny Agutter"
+      },
+      {
+        "source": "5jmuBjgvnuQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "esuOdZxk434",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "JPauhZFMXo8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2b"
+      },
+      {
+        "source": "HVjiialgveU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip -  \"Are you too startled?\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hBzneOUIzRQ",
+        "title": "Making Of — La fuga de Logan (Serious Feather)",
+        "description": "Behind the Scenes: Logan's Run (Anderson, 1976) with Michael York and Jenny Agutter"
+      },
+      {
+        "ytId": "5jmuBjgvnuQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "esuOdZxk434",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "JPauhZFMXo8",
+        "title": "Trailer #2b"
+      },
+      {
+        "ytId": "HVjiialgveU",
+        "title": "Official Clip -  \"Are you too startled?\""
+      }
+    ]
+  }
+}

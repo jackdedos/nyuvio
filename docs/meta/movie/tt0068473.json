@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0068473",
+    "type": "movie",
+    "name": "Defensa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e1bVo5ehfvRDBh4IulHzmVXfVCh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aaqbyTRo1bZB34ZdjeWyqnL0qz0.jpg",
+    "releaseInfo": "1972",
+    "description": "Cuatro amigos que viven en la ciudad deciden pasar un fin de semana en los Montes Apalaches. Quieren bajar en canoa un río que atraviesa un bosque que pronto será inundado para la construcción de una presa. Tras una jornada placentera, el encuentro con los indígenas de la zona, convierte la excursión en una angustiosa pesadilla.",
+    "genres": [
+      "Drama",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0068473",
+    "trailers": [
+      {
+        "source": "CqHYfBiSpHY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Defensa (Serious Feather)",
+        "description": "Behind the Scenes: Deliverance (Boorman, 1972) with Jon Voight and Burt Reynolds"
+      },
+      {
+        "source": "iuOUF1-4P3c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "E52bMN_9Jc4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Lewis, You're Ruined!"
+      },
+      {
+        "source": "OhDozag67GE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Extended Preview"
+      },
+      {
+        "source": "qdi4msopIBw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Ability to Survive"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CqHYfBiSpHY",
+        "title": "Making Of — Defensa (Serious Feather)",
+        "description": "Behind the Scenes: Deliverance (Boorman, 1972) with Jon Voight and Burt Reynolds"
+      },
+      {
+        "ytId": "iuOUF1-4P3c",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "E52bMN_9Jc4",
+        "title": "Lewis, You're Ruined!"
+      },
+      {
+        "ytId": "OhDozag67GE",
+        "title": "Extended Preview"
+      },
+      {
+        "ytId": "qdi4msopIBw",
+        "title": "The Ability to Survive"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0067541",
+    "type": "movie",
+    "name": "Despertar en el infierno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/onb6TYgt8btVqIMvbaUBqx2xepe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6EHp4gjYmXaevHMnlYnH1abTEdt.jpg",
+    "releaseInfo": "1971",
+    "description": "John Grant, un excelente profesor que llega a una ciudad de mineros situada en un inhóspito desierto, decide pasar allí la noche antes de coger un avión para Sydney. Pero pasan cinco noches y parece que Grant se está acercando poco a poco a la autodestrucción. Cuando los efectos del alcohol empiezan a distorsionar su percepción de las cosas, surgirá un aspecto de su personalidad muy poco agradable, que se traduce en un gran desprecio por sí mismo.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0067541",
+    "trailers": [
+      {
+        "source": "y8M-DVc-q5w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Despertar en el infierno (Serious Feather)",
+        "description": "Behind the Scenes: Wake in Fright (Kotcheff, 1971) with Donald Pleasence and Gary Bond"
+      },
+      {
+        "source": "yqwDmHioWcE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Arrow Trailer"
+      },
+      {
+        "source": "2A3b9H0-yFY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "7Cv75ZDOVx8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Restoration Trailer"
+      },
+      {
+        "source": "0mh7qZq0f_w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "y8M-DVc-q5w",
+        "title": "Making Of — Despertar en el infierno (Serious Feather)",
+        "description": "Behind the Scenes: Wake in Fright (Kotcheff, 1971) with Donald Pleasence and Gary Bond"
+      },
+      {
+        "ytId": "yqwDmHioWcE",
+        "title": "Official Arrow Trailer"
+      },
+      {
+        "ytId": "2A3b9H0-yFY",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "7Cv75ZDOVx8",
+        "title": "Official Restoration Trailer"
+      },
+      {
+        "ytId": "0mh7qZq0f_w",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

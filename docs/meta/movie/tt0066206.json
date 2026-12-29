@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0066206",
+    "type": "movie",
+    "name": "Patton",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1jCaXkBMi9onVxeqqN9v7kovp3u.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/txXPooNu7fr4YhLwx7AlXkU0PnN.jpg",
+    "releaseInfo": "1970",
+    "description": "Biografía del general norteamericano George S. Patton, quien, tras vencer al mariscal alemán Rommel en el norte de África, condujo a sus tropas de manera imparable a través de Europa.",
+    "genres": [
+      "Bélica",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0066206",
+    "trailers": [
+      {
+        "source": "peyqTZuQB_8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Patton (Serious Feather)",
+        "description": "Behind the Scenes: Patton (Schaffner, 1970) with George C. Scott and Karl Malden"
+      },
+      {
+        "source": "bLXzqSmxGaM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Patton | #TBT Trailer | 20th Century FOX"
+      },
+      {
+        "source": "a59n_hk2F6w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Patton (1970) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "peyqTZuQB_8",
+        "title": "Making Of — Patton (Serious Feather)",
+        "description": "Behind the Scenes: Patton (Schaffner, 1970) with George C. Scott and Karl Malden"
+      },
+      {
+        "ytId": "bLXzqSmxGaM",
+        "title": "Patton | #TBT Trailer | 20th Century FOX"
+      },
+      {
+        "ytId": "a59n_hk2F6w",
+        "title": "Patton (1970) Trailer"
+      }
+    ]
+  }
+}

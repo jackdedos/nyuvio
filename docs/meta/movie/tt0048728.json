@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0048728",
+    "type": "movie",
+    "name": "Atrapa a un ladrón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8sB6VNy6XTPh0f1x2EKQLSwRNEP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jGyDvz8WjVZzHX573WDs8BTIUU9.jpg",
+    "releaseInfo": "1955",
+    "description": "A pesar de que John Robie 'El Gato' es un ladrón de joyas reformado, se convierte en el principal sospechoso de una serie de robos de piedras preciosas en los más lujosos hoteles de la Riviera francesa, así que no tendrá más remedio que demostrar su inocencia. Cuando conoce a la caprichosa heredera Frances, ve la oportunidad de desenmascarar al misterioso ladrón utilizando como señuelo las fabulosas joyas de la madre de la joven.",
+    "genres": [
+      "Misterio",
+      "Romance",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0048728",
+    "trailers": [
+      {
+        "source": "62Dpqx-bQ_s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Atrapa a un ladrón (Serious Feather)",
+        "description": "Behind the Scenes: To Catch a Thief (Hitchcock, 1955) with Cary Grant and Grace Kelly"
+      },
+      {
+        "source": "YIc5SDKEC6g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "62Dpqx-bQ_s",
+        "title": "Making Of — Atrapa a un ladrón (Serious Feather)",
+        "description": "Behind the Scenes: To Catch a Thief (Hitchcock, 1955) with Cary Grant and Grace Kelly"
+      },
+      {
+        "ytId": "YIc5SDKEC6g",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

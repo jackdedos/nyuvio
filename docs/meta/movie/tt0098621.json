@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0098621",
+    "type": "movie",
+    "name": "La guerra de los Rose",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1fM7eMDZQ6MlamjGmBWhIJnH3wm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2fdvCbGsTMIoOS2mRXCTy52FvCH.jpg",
+    "releaseInfo": "1989",
+    "description": "La desintegración de un matrimonio perfecto, tan modélico que resultan insultantes sus vidas tan cómodas como vacías, se produce cuando la esposa, madre y ama de casa perfecta, con una eficaz y oronda sirvienta alemana que completa el cuadro familiar, cae en la cuenta de que desea algo más: recobrar su propia identidad.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0098621",
+    "trailers": [
+      {
+        "source": "7LjDe-CAZ4U",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La guerra de los Rose (Serious Feather)",
+        "description": "Behind the Scenes: The War of the Roses (DeVito, 1989) with Michael Douglas and Kathleen Turner"
+      },
+      {
+        "source": "CU-kRUErQdQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Christmas Trailer"
+      },
+      {
+        "source": "N6qxQGvv2Nw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer #2"
+      },
+      {
+        "source": "hspMWLB7GYk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer #1"
+      },
+      {
+        "source": "eB1-PbY0ogw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7LjDe-CAZ4U",
+        "title": "Making Of — La guerra de los Rose (Serious Feather)",
+        "description": "Behind the Scenes: The War of the Roses (DeVito, 1989) with Michael Douglas and Kathleen Turner"
+      },
+      {
+        "ytId": "CU-kRUErQdQ",
+        "title": "Christmas Trailer"
+      },
+      {
+        "ytId": "N6qxQGvv2Nw",
+        "title": "Teaser Trailer #2"
+      },
+      {
+        "ytId": "hspMWLB7GYk",
+        "title": "Teaser Trailer #1"
+      },
+      {
+        "ytId": "eB1-PbY0ogw",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

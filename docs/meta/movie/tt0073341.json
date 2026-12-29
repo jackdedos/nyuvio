@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0073341",
+    "type": "movie",
+    "name": "El hombre que pudo reinar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aBXbJrFhhfyhdVIQbDkd8mTirvT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
+    "releaseInfo": "1975",
+    "description": "Danny Dravot y Peachy Carnehan son dos aventureros que viajan a la India en 1880 y sobreviven gracias al contrabando de armas y otras mercancías. Un día deciden hacer fortuna en el legendario reino de Kafiristán. Después de un durísimo viaje a través del Himalaya, alcanzan su meta justo a tiempo para hacer uso de su experiencia en el combate y salvar a un pueblo de sus asaltantes. Está inspirada en un relato de Kipling.",
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0073341",
+    "trailers": [
+      {
+        "source": "d7k9orU8u3A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El hombre que pudo reinar (Serious Feather)",
+        "description": "Behind the Scenes: The Man Who Would Be King (Huston, 1975) with Sean Connery and Michael Caine"
+      },
+      {
+        "source": "bUWYGiOd9Is",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El hombre que pudo reinar"
+      },
+      {
+        "source": "pJA9HIPbERk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Imprint Blu-ray Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d7k9orU8u3A",
+        "title": "Making Of — El hombre que pudo reinar (Serious Feather)",
+        "description": "Behind the Scenes: The Man Who Would Be King (Huston, 1975) with Sean Connery and Michael Caine"
+      },
+      {
+        "ytId": "bUWYGiOd9Is",
+        "title": "El hombre que pudo reinar"
+      },
+      {
+        "ytId": "pJA9HIPbERk",
+        "title": "Imprint Blu-ray Trailer"
+      }
+    ]
+  }
+}

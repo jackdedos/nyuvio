@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0048424",
+    "type": "movie",
+    "name": "La noche del cazador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fpRmDxRLAKCSW3HiJSz3RnBb5GI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7cVEnb4Pth3STa7YfVOk9RtzDLB.jpg",
+    "releaseInfo": "1955",
+    "description": "Año 79\n\nTras realizar un atraco en el que han muerto dos personas, Ben Harper regresa a su casa y esconde el botín confiando el secreto a sus hijos. En la cárcel, antes de ser ejecutado, comparte celda con Harry Powell y en sueños habla del dinero. Tras ser puesto en libertad, Powell, obsesionado por apoderarse del botín, va al pueblo de Harper, enamora a su viuda y se casa con ella.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0048424",
+    "trailers": [
+      {
+        "source": "M9kBKMr4f9w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La noche del cazador (Serious Feather)",
+        "description": "Behind the Scenes: The Night of the Hunter (Laughton, 1955) with Robert Mitchum and Shelley Winters"
+      },
+      {
+        "source": "Y8dX6ZKJe2o",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "GAxs6tChiKo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Night of the Hunter (1955) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "M9kBKMr4f9w",
+        "title": "Making Of — La noche del cazador (Serious Feather)",
+        "description": "Behind the Scenes: The Night of the Hunter (Laughton, 1955) with Robert Mitchum and Shelley Winters"
+      },
+      {
+        "ytId": "Y8dX6ZKJe2o",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "GAxs6tChiKo",
+        "title": "The Night of the Hunter (1955) Original Trailer [HD]"
+      }
+    ]
+  }
+}

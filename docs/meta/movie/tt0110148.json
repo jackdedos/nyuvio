@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0110148",
+    "type": "movie",
+    "name": "Entrevista con el vampiro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/921DrRqvdnX90grWPkuRnOoko5l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6cwkM6dkWU4F9YM0JCIqLDK2Aue.jpg",
+    "releaseInfo": "1994",
+    "description": "En \"Entrevista con el Vampiro\" somos testigos de cómo el vampiro llamado Louis revela a un periodista su condición sobrenatural y su extensa \"vida\" a través de los últimos dos siglos. Una historia que comienza en la vieja Nueva Orleans del siglo dieciocho, cuando franceses y españoles habitaban las costas del Mississipi. Lestat, un vampiro pomposo y arrogante, acento francés, arrebata la vida humana de Louis de Pointe du Lac, joven criollo y terrateniente signado por desgracias familiares, para otorgarle el don oscuro: lo convierte en uno de los de su clase. A partir de ese momento los une no sólo su condición vampírica sino un afecto-odio que los llevará al principio por caminos similares y luego a la más trágica separación. Conforme pasan las décadas, estos personajes inmortales crean a una niña vampira de nombre Claudia, la cual influirá indefectiblemente en su separación.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0110148",
+    "trailers": [
+      {
+        "source": "8GWZa79nsp0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Entrevista con el vampiro (Serious Feather)",
+        "description": "Behind the Scenes: Interview with the Vampire (Jordan, 1994) with Tom Cruise and Brad Pitt"
+      },
+      {
+        "source": "qmFYu8x46VY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "1lw9PluVDCM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Lestat’s Cruel Game"
+      },
+      {
+        "source": "uKiVjl642nc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "She Burns In Sunlight - Movie Clip"
+      },
+      {
+        "source": "6jTPdndhit8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Louis’ First Taste - Full Movie Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8GWZa79nsp0",
+        "title": "Making Of — Entrevista con el vampiro (Serious Feather)",
+        "description": "Behind the Scenes: Interview with the Vampire (Jordan, 1994) with Tom Cruise and Brad Pitt"
+      },
+      {
+        "ytId": "qmFYu8x46VY",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "1lw9PluVDCM",
+        "title": "Lestat’s Cruel Game"
+      },
+      {
+        "ytId": "uKiVjl642nc",
+        "title": "She Burns In Sunlight - Movie Clip"
+      },
+      {
+        "ytId": "6jTPdndhit8",
+        "title": "Louis’ First Taste - Full Movie Preview"
+      }
+    ]
+  }
+}

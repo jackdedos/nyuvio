@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0120382",
+    "type": "movie",
+    "name": "El show de Truman",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8eWVXQZ6yqKfkuHhWD5RcdHnszT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+    "releaseInfo": "1998",
+    "description": "Truman Burbank es un hombre corriente y algo ingenuo que ha vivido toda su vida en uno de esos pueblos donde nunca pasa nada. Sin embargo, de repente, unos extraños sucesos le hacen sospechar que algo anormal está ocurriendo. Todos sus amigos son actores, toda su ciudad es un plató, toda su vida está siendo filmada y emitida como el reality más ambicioso de la historia.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0120382",
+    "trailers": [
+      {
+        "source": "rDl-MtIZ01A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El show de Truman (Serious Feather)",
+        "description": "Behind the Scenes: The Truman Show (Weir, 1998) with Jim Carrey and Ed Harris"
+      },
+      {
+        "source": "c3gI9ms8Fdc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "THE TRUMAN SHOW (1998) - Official Movie Trailer"
+      },
+      {
+        "source": "N1VlDVRiFrk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Truman Show - Trailer"
+      },
+      {
+        "source": "gPPN8OPYMsQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Escape Town on a Bus\" Clip"
+      },
+      {
+        "source": "TcG157VFbuY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Every Time Jim Carrey Spots a Creepy Fake Ad"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rDl-MtIZ01A",
+        "title": "Making Of — El show de Truman (Serious Feather)",
+        "description": "Behind the Scenes: The Truman Show (Weir, 1998) with Jim Carrey and Ed Harris"
+      },
+      {
+        "ytId": "c3gI9ms8Fdc",
+        "title": "THE TRUMAN SHOW (1998) - Official Movie Trailer"
+      },
+      {
+        "ytId": "N1VlDVRiFrk",
+        "title": "The Truman Show - Trailer"
+      },
+      {
+        "ytId": "gPPN8OPYMsQ",
+        "title": "\"Escape Town on a Bus\" Clip"
+      },
+      {
+        "ytId": "TcG157VFbuY",
+        "title": "Every Time Jim Carrey Spots a Creepy Fake Ad"
+      }
+    ]
+  }
+}

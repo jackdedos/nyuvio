@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0070334",
+    "type": "movie",
+    "name": "Un largo adiós",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3qiEp9ElWRWI8vIdQDuDr9BGUqu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eXCKkX8LVo1vRK4GhVoo0bA8jHM.jpg",
+    "releaseInfo": "1973",
+    "description": "Una noche de verano, Terry Lennox aterriza en el ático de su amigo Philip Marlowe y le pide que lo acompañe hasta la frontera mejicana para cambiar de aires. Marlowe acepta la propuesta, pero al regresar a su casa se encuentra con que la policía le pide explicaciones sobre ese viaje. Marlowe termina entre rejas acusado de complicidad en el asesinato de la mujer de Terry, que ha aparecido brutalmente apaleada",
+    "genres": [
+      "Misterio",
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0070334",
+    "trailers": [
+      {
+        "source": "cN4mJRS8OVI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un largo adiós (Serious Feather)",
+        "description": "Behind the Scenes: The Long Goodbye (Altman, 1973) with Elliott Gould and Nina van Pallandt"
+      },
+      {
+        "source": "XqLUx8RF0EQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AFS HELLO GOODBYE: THE LONG GOODBYE"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cN4mJRS8OVI",
+        "title": "Making Of — Un largo adiós (Serious Feather)",
+        "description": "Behind the Scenes: The Long Goodbye (Altman, 1973) with Elliott Gould and Nina van Pallandt"
+      },
+      {
+        "ytId": "XqLUx8RF0EQ",
+        "title": "AFS HELLO GOODBYE: THE LONG GOODBYE"
+      }
+    ]
+  }
+}

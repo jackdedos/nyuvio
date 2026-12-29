@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0071807",
+    "type": "movie",
+    "name": "El hombre de la pistola de oro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8EIjhHuUK3CdyGyLRMWXCYBtxUZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vcj47nTm1fDlkxUwDb2GgYbKDDW.jpg",
+    "releaseInfo": "1974",
+    "description": "El superagente británico 007 habrá de vérselas ahora con el más peligroso asesino a sueldo del momento: un hombre llamado Scaramanga, más conocido como el hombre de la pistola de oro, que tratará de deshacerse de Bond con los más sofisticados recursos.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0071807",
+    "trailers": [
+      {
+        "source": "M5K1VNRjfUg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El hombre de la pistola de oro (Serious Feather)",
+        "description": "Behind the Scenes: The Man with the Golden Gun (Hamilton, 1974) with Roger Moore and Christopher Lee"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "QUvKxtSrHJs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Man with the Golden Gun (1974) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "M5K1VNRjfUg",
+        "title": "Making Of — El hombre de la pistola de oro (Serious Feather)",
+        "description": "Behind the Scenes: The Man with the Golden Gun (Hamilton, 1974) with Roger Moore and Christopher Lee"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "QUvKxtSrHJs",
+        "title": "The Man with the Golden Gun (1974) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

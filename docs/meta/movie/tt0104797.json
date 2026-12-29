@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0104797",
+    "type": "movie",
+    "name": "Malcolm X",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/o2s9ow0uRRm1BcF3teznk5twd90.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yj9VAqzlA0kasae8rK1VG3NvDZk.jpg",
+    "releaseInfo": "1992",
+    "description": "Malcolm Little (1925–1965) nació en Omaha (Nebraska). Su padre, ministro baptista, murió siendo él niño, y su madre acabó en un psiquiátrico cuando el Ku Klux Klan incendió su casa. Después de ser rechazado por el ejército, cayó en la delincuencia y fue a parar a la cárcel. Allí se convirtió al Islam y cambió radicalmente su vida, convirtiéndose pronto en un carismático líder del movimiento de liberación de la comunidad negra norteamericana.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0104797",
+    "trailers": [
+      {
+        "source": "vrtzB75c9BA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Malcolm X (Serious Feather)",
+        "description": "Behind the Scenes: Malcolm X (Lee, 1992) with Denzel Washington and Angela Bassett"
+      },
+      {
+        "source": "0hMpERkER6s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK 4K UHD Trailer"
+      },
+      {
+        "source": "jNMWdwvZjsw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #3"
+      },
+      {
+        "source": "m86rRpx-ssk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Meeting West Indian Archie"
+      },
+      {
+        "source": "uKqrNu5YO6o",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Full Movie Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vrtzB75c9BA",
+        "title": "Making Of — Malcolm X (Serious Feather)",
+        "description": "Behind the Scenes: Malcolm X (Lee, 1992) with Denzel Washington and Angela Bassett"
+      },
+      {
+        "ytId": "0hMpERkER6s",
+        "title": "UK 4K UHD Trailer"
+      },
+      {
+        "ytId": "jNMWdwvZjsw",
+        "title": "Trailer #3"
+      },
+      {
+        "ytId": "m86rRpx-ssk",
+        "title": "Meeting West Indian Archie"
+      },
+      {
+        "ytId": "uKqrNu5YO6o",
+        "title": "Full Movie Preview"
+      }
+    ]
+  }
+}

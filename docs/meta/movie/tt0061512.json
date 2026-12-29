@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0061512",
+    "type": "movie",
+    "name": "La leyenda del indomable",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pFMISXcKgTS27ZYgM5tIGIpzPJo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9TDi0FPOSAePfVLZXAUgFZhiMLf.jpg",
+    "releaseInfo": "1967",
+    "description": "El impulsivo Luke Jackson ha sido condenado a dos años de trabajos forzados. Su delito fue romper en plena borrachera un poste de aparcamiento. La vida en el penal es durísima: tiene que convivir con presos condenados por delitos muy graves y, además, la violencia tanto de los presos como de los carceleros se ha convertido en un hábito imposible de erradicar. Luke, es un veterano de guerra que no está dispuesto a ceder, pero tendrá que pagar un alto precio por seguir siendo quien es.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0061512",
+    "trailers": [
+      {
+        "source": "_KAXcz5V4As",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La leyenda del indomable (Serious Feather)",
+        "description": "Behind the Scenes: Cool Hand Luke (Rosenberg, 1967) with Paul Newman and George Kennedy"
+      },
+      {
+        "source": "cxKUupk0kbY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "EdMpFEl7DhY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Abwh6VfRu3Q",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Failure to Communicate"
+      },
+      {
+        "source": "O6gWC-VstgU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Luke Boxes Dragline"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_KAXcz5V4As",
+        "title": "Making Of — La leyenda del indomable (Serious Feather)",
+        "description": "Behind the Scenes: Cool Hand Luke (Rosenberg, 1967) with Paul Newman and George Kennedy"
+      },
+      {
+        "ytId": "cxKUupk0kbY",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "EdMpFEl7DhY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Abwh6VfRu3Q",
+        "title": "Failure to Communicate"
+      },
+      {
+        "ytId": "O6gWC-VstgU",
+        "title": "Luke Boxes Dragline"
+      }
+    ]
+  }
+}

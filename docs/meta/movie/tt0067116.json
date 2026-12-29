@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0067116",
+    "type": "movie",
+    "name": "French Connection. Contra el imperio de la droga",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aLtuKxMwNksQp8v09rWOBwIHDsL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AsaW2VwcArvQmYjf2wsDjqWEn6f.jpg",
+    "releaseInfo": "1971",
+    "description": "Jimmy Doyle y Buddy Rosso son dos policías neoyorquinos que siguen la pista de una red de traficantes de drogas. El primero, que confía en su olfato, sospecha que una confitería de Brooklyn está implicada y convence a su jefe para intervenir la línea telefónica. Poco después, Doyle y sus hombres siguen al dueño de la confitería, que los conduce hasta Nicoly y Charnier, dos franceses que acaban de llegar a Estados Unidos.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0067116",
+    "trailers": [
+      {
+        "source": "aZOOwN2RttQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — French Connection. Contra el imperio de la droga (Serious Feather)",
+        "description": "Behind the Scenes: The French Connection (Friedkin, 1971) with Gene Hackman and Roy Scheider"
+      },
+      {
+        "source": "jNLH00BX1Hw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The French Connection- Trailer español(castellano)"
+      },
+      {
+        "source": "T76K3RxJY0A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "_4fzme-qjko",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Detective Popeye Kills Pierre"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aZOOwN2RttQ",
+        "title": "Making Of — French Connection. Contra el imperio de la droga (Serious Feather)",
+        "description": "Behind the Scenes: The French Connection (Friedkin, 1971) with Gene Hackman and Roy Scheider"
+      },
+      {
+        "ytId": "jNLH00BX1Hw",
+        "title": "The French Connection- Trailer español(castellano)"
+      },
+      {
+        "ytId": "T76K3RxJY0A",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "_4fzme-qjko",
+        "title": "Detective Popeye Kills Pierre"
+      }
+    ]
+  }
+}

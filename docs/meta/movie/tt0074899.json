@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0074899",
+    "type": "movie",
+    "name": "La batalla de Midway",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kqkx3phBHwNmPuZL8NLr8fnOtRO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2QCwYIcWkRcGMNSqHFrbdppZgX6.jpg",
+    "releaseInfo": "1976",
+    "description": "Segunda Guerra Mundial. En el verano de 1942 empezó la guerra naval, en la que norteamericanos y japoneses se enfrentaron por el dominio del Pacífico. Mientras la flota de portaaviones japoneses luchaba para tomar Midway y destruir las naves enemigas, las fuerzas estadounidenses, formadas por tres portaaviones y numerosos barcos de apoyo, intentaban resistir el envite.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0074899",
+    "trailers": [
+      {
+        "source": "At-vxOsCgXA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La batalla de Midway (Serious Feather)",
+        "description": "Behind the Scenes: Midway (Smight, 1976) with Charlton Heston and Henry Fonda"
+      },
+      {
+        "source": "AqicyECDtuI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Massive Air Assault of Midway Island"
+      },
+      {
+        "source": "uDzoBJWnkGQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tom Needs His Dad's Help - \"She's Been Arrested\""
+      },
+      {
+        "source": "2CGbpbclYyQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Midway Official Trailer #1 - Charlton Heston Movie (1976) HD"
+      },
+      {
+        "source": "WjofsqGsDvY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "MIDWAY(1976) Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "At-vxOsCgXA",
+        "title": "Making Of — La batalla de Midway (Serious Feather)",
+        "description": "Behind the Scenes: Midway (Smight, 1976) with Charlton Heston and Henry Fonda"
+      },
+      {
+        "ytId": "AqicyECDtuI",
+        "title": "Massive Air Assault of Midway Island"
+      },
+      {
+        "ytId": "uDzoBJWnkGQ",
+        "title": "Tom Needs His Dad's Help - \"She's Been Arrested\""
+      },
+      {
+        "ytId": "2CGbpbclYyQ",
+        "title": "Midway Official Trailer #1 - Charlton Heston Movie (1976) HD"
+      },
+      {
+        "ytId": "WjofsqGsDvY",
+        "title": "MIDWAY(1976) Original Theatrical Trailer"
+      }
+    ]
+  }
+}

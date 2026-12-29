@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0472062",
+    "type": "movie",
+    "name": "La guerra de Charlie Wilson",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nOg0axtt1u1HlMuKPkpYJGCtbo8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7k6VuqGQsAgxJBtnLiGOTtkznRU.jpg",
+    "releaseInfo": "2007",
+    "description": "Un drama basado en las relaciones encubiertas en Afganistán del miembro del congreso de Texas Charlie Wilson, y de sus esfuerzos para ayudar a los rebeldes en su guerra contra los soviéticos, que tienen algunos efectos imprevistos y de largo alcance.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0472062",
+    "trailers": [
+      {
+        "source": "CgnVTr5viSs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La guerra de Charlie Wilson (Serious Feather)",
+        "description": "Behind the Scenes: Charlie Wilson's War (Nichols, 2007) with Tom Hanks and Julia Roberts"
+      },
+      {
+        "source": "eUWXQLIgk8A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CgnVTr5viSs",
+        "title": "Making Of — La guerra de Charlie Wilson (Serious Feather)",
+        "description": "Behind the Scenes: Charlie Wilson's War (Nichols, 2007) with Tom Hanks and Julia Roberts"
+      },
+      {
+        "ytId": "eUWXQLIgk8A",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

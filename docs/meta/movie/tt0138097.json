@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0138097",
+    "type": "movie",
+    "name": "Shakespeare enamorado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uLfSzGBT218PQXLWH8L0Q4IclxG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/i16MjvM9YsQ85ejdB63gtGXDu4W.jpg",
+    "releaseInfo": "1998",
+    "description": "Londres, 1593, reinado de Isabel I Tudor. William Shakespeare, joven dramaturgo de gran talento, necesita urgentemente poner fin a la mala racha por la que está pasando su carrera. Por mucho que lo intenta, y a pesar de la presión de los productores y de los dueños de salas de teatro, no consigue concentrarse en su nueva obra: \"Romeo y Ethel, la hija del pirata\". Lo que Will necesita es una musa y la encontrará en la bella Lady Viola, con la que mantiene un romance secreto. Ahora bien, Lady Viola guarda dos secretos que él debe descubrir.",
+    "genres": [
+      "Romance",
+      "Historia",
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0138097",
+    "trailers": [
+      {
+        "source": "jLj8loaDMEo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Shakespeare enamorado (Serious Feather)",
+        "description": "Behind the Scenes: Shakespeare in Love (Madden, 1998) with Gwyneth Paltrow and Joseph Fiennes"
+      },
+      {
+        "source": "P_rHx-Yv7zQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Shakespeare Enamorado (Tráiler V.O.S.E)"
+      },
+      {
+        "source": "_CxNF4eA6yw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Shakespeare in Love - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jLj8loaDMEo",
+        "title": "Making Of — Shakespeare enamorado (Serious Feather)",
+        "description": "Behind the Scenes: Shakespeare in Love (Madden, 1998) with Gwyneth Paltrow and Joseph Fiennes"
+      },
+      {
+        "ytId": "P_rHx-Yv7zQ",
+        "title": "Shakespeare Enamorado (Tráiler V.O.S.E)"
+      },
+      {
+        "ytId": "_CxNF4eA6yw",
+        "title": "Shakespeare in Love - Trailer"
+      }
+    ]
+  }
+}

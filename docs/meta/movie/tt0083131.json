@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0083131",
+    "type": "movie",
+    "name": "El pelotón chiflado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AJbbPq0XI54ueCkVHzMfXI9t1n.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/RtNJPHoCYXLdc0ckyBd4E3Xlkf.jpg",
+    "releaseInfo": "1981",
+    "description": "Dos jóvenes, aburridos de la vida, deciden alistarse en el ejército. Pero pronto se dan cuenta de que la vida militar es tan caótica y disparatada como la vida cotidiana. Bajo la influencia de un sargento chiflado y de unos compañeros extravagantes, se verán en seguida envueltos en una serie de aventuras.",
+    "genres": [
+      "Acción",
+      "Comedia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0083131",
+    "trailers": [
+      {
+        "source": "SyywFmuQO0k",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El pelotón chiflado (Serious Feather)",
+        "description": "Behind the Scenes: Stripes (Reitman, 1981) with Bill Murray and Harold Ramis"
+      },
+      {
+        "source": "sKHwEoCIYqA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "CZwpFjkP8Ms",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Stripes 1981 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SyywFmuQO0k",
+        "title": "Making Of — El pelotón chiflado (Serious Feather)",
+        "description": "Behind the Scenes: Stripes (Reitman, 1981) with Bill Murray and Harold Ramis"
+      },
+      {
+        "ytId": "sKHwEoCIYqA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "CZwpFjkP8Ms",
+        "title": "Stripes 1981 TV trailer"
+      }
+    ]
+  }
+}

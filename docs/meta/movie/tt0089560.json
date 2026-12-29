@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0089560",
+    "type": "movie",
+    "name": "Máscara",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lfWLrwXST3hEaUwVftSGskjmuEs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xhaIbAXa6HOpYFn387a63Ser2wy.jpg",
+    "releaseInfo": "1985",
+    "description": "Rusty Dennis es la madre de Rocky, un joven que sufre una severa deformación del cráneo a causa de una enfermedad que le provoca una acumulación excesiva de calcio y que le da un aspecto monstruoso, pero ello no impide que sea extremadamente inteligente y cariñoso. Rusty tiene un estilo de vida salvaje a pesar de ser excesivamente proteccionista con Rocky, y está determinada a conseguir que su hijo tenga las mismas oportunidades que cualquier otra persona",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0089560",
+    "trailers": [
+      {
+        "source": "CCroXERAaFI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Máscara (Serious Feather)",
+        "description": "Behind the Scenes: Mask (Bogdanovich, 1985) with Cher and Eric Stoltz"
+      },
+      {
+        "source": "w7-ucmtqITc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Rocky’s First Day of School"
+      },
+      {
+        "source": "hEt-7A3EugY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mask (1985) - Official Trailer"
+      },
+      {
+        "source": "VbH-Q3OL63M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mask 1985 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CCroXERAaFI",
+        "title": "Making Of — Máscara (Serious Feather)",
+        "description": "Behind the Scenes: Mask (Bogdanovich, 1985) with Cher and Eric Stoltz"
+      },
+      {
+        "ytId": "w7-ucmtqITc",
+        "title": "Rocky’s First Day of School"
+      },
+      {
+        "ytId": "hEt-7A3EugY",
+        "title": "Mask (1985) - Official Trailer"
+      },
+      {
+        "ytId": "VbH-Q3OL63M",
+        "title": "Mask 1985 TV trailer"
+      }
+    ]
+  }
+}

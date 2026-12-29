@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0061811",
+    "type": "movie",
+    "name": "En el calor de la noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lRkD04pmGpVSYsObL4LZctxiCt9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xY5sgU09cOsvEAgJZaYo2aOZEFi.jpg",
+    "releaseInfo": "1967",
+    "description": "En una pequeña población de Mississippi, el policía Sam Wood descubre el cadáver de un industrial. Poco después, detiene en la estación a un hombre negro que, tras ser interrogado por el jefe de la policía local, Billl Gillespie, resulta ser un inspector de la policía de Filadelfia llamado Virgil Tibbs. Ambos policías deciden colaborar para investigar el asesinato.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0061811",
+    "trailers": [
+      {
+        "source": "snKvKfbIVb8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — En el calor de la noche (Serious Feather)",
+        "description": "Behind the Scenes: In the Heat of the Night (Jewison, 1967) with Sidney Poitier and Rod Steiger"
+      },
+      {
+        "source": "d15DhX_ltls",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "xIpWyKoxdFg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM Big Screen Classics 55th Anniversary Spot"
+      },
+      {
+        "source": "tQwTeqmH_IU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Detective Tibbs Outsmarts the Coroner | In the Heat of the Night (1967) | TCM"
+      },
+      {
+        "source": "QuMrUU0_lIE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"I'm A Police Officer\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "snKvKfbIVb8",
+        "title": "Making Of — En el calor de la noche (Serious Feather)",
+        "description": "Behind the Scenes: In the Heat of the Night (Jewison, 1967) with Sidney Poitier and Rod Steiger"
+      },
+      {
+        "ytId": "d15DhX_ltls",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "xIpWyKoxdFg",
+        "title": "TCM Big Screen Classics 55th Anniversary Spot"
+      },
+      {
+        "ytId": "tQwTeqmH_IU",
+        "title": "Detective Tibbs Outsmarts the Coroner | In the Heat of the Night (1967) | TCM"
+      },
+      {
+        "ytId": "QuMrUU0_lIE",
+        "title": "\"I'm A Police Officer\""
+      }
+    ]
+  }
+}

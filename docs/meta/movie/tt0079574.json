@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0079574",
+    "type": "movie",
+    "name": "Moonraker",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kyisfNtn0cmQA4e39H9VCa5CkN6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mrDC5DLx2wljt4HZGwgkmqlzfcF.jpg",
+    "releaseInfo": "1979",
+    "description": "El agente secreto James Bond recibe de sus superiores la orden de localizar el paradero de la nave espacial Moonraker, que ha desaparecido misteriosamente. Sus primeras investigaciones le llevan a seguir la pista del millonario Hugo Drax, constructor de la cápsula. Después de investigar en Venecia y en Río de Janeiro, Bond es capturado por Drax, y descubre que el villano posee una base de lanzamiento para cohetes espaciales, con los que se propone esparcir un gas tóxico que acabe con le vida terrestre, siendo ésta la primera fase de un perverso plan que el agente, ayudado por la Doctora Goodhead, intentará frustrar.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0079574",
+    "trailers": [
+      {
+        "source": "SwI4gHlMZL4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Moonraker (Serious Feather)",
+        "description": "Behind the Scenes: Moonraker (Gilbert, 1979) with Roger Moore and Lois Chiles"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "qz7uoU7Xvjg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Moonraker (1979) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SwI4gHlMZL4",
+        "title": "Making Of — Moonraker (Serious Feather)",
+        "description": "Behind the Scenes: Moonraker (Gilbert, 1979) with Roger Moore and Lois Chiles"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "qz7uoU7Xvjg",
+        "title": "Moonraker (1979) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

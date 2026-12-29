@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0103759",
+    "type": "movie",
+    "name": "Teniente corrupto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jB5NBpNXbjONvQqu8NZzYPD11r7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m7NNNH0fAhkyIc4eEMUdyQy9NOB.jpg",
+    "releaseInfo": "1992",
+    "description": "Dura y polémica película sobre la corrupción policial. Un policía (Harvey Keitel) agobiado por las enormes deudas contraídas en el juego y que comete toda clase de abusos de autoridad, decide replantearse su vida y su profesión cuando investiga el caso de una joven monja que ha sido violada.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0103759",
+    "trailers": [
+      {
+        "source": "ptubBx7obxA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Teniente corrupto (Serious Feather)",
+        "description": "Behind the Scenes: Bad Lieutenant (Ferrara, 1992) with Harvey Keitel and Brian McElroy"
+      },
+      {
+        "source": "Yhb2lT8Kktc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bad Lieutenant Trailer"
+      },
+      {
+        "source": "__pnjXUWWbA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Don't Talk Back!' Scene"
+      },
+      {
+        "source": "DdgpXN-q9BQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'She Forgives You' Scene"
+      },
+      {
+        "source": "jV6XDoZ9_8I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Jesus Christ' Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ptubBx7obxA",
+        "title": "Making Of — Teniente corrupto (Serious Feather)",
+        "description": "Behind the Scenes: Bad Lieutenant (Ferrara, 1992) with Harvey Keitel and Brian McElroy"
+      },
+      {
+        "ytId": "Yhb2lT8Kktc",
+        "title": "Bad Lieutenant Trailer"
+      },
+      {
+        "ytId": "__pnjXUWWbA",
+        "title": "'Don't Talk Back!' Scene"
+      },
+      {
+        "ytId": "DdgpXN-q9BQ",
+        "title": "'She Forgives You' Scene"
+      },
+      {
+        "ytId": "jV6XDoZ9_8I",
+        "title": "'Jesus Christ' Scene"
+      }
+    ]
+  }
+}

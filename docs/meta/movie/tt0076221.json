@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0076221",
+    "type": "movie",
+    "name": "La bestia del reino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/upzQCJCFX2tBrWQIRPuibWbzPWm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hMtePcTyWLQjBbujHd4kiquQcZ3.jpg",
+    "releaseInfo": "1977",
+    "description": "Michael Palin interpreta a un campesino del medievo que tratará de matar a un monstruo que está arrasando los pueblos allá por donde pasa.",
+    "genres": [
+      "Fantasía",
+      "Comedia"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0076221",
+    "trailers": [
+      {
+        "source": "okmMoHrqQVo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La bestia del reino (Serious Feather)",
+        "description": "Behind the Scenes: Jabberwocky (Gilliam, 1977) with Michael Palin and Warren Mitchell"
+      },
+      {
+        "source": "KxDCqwf9o08",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Exclusive clip from Terry Gilliam's Jabberwocky - new 4K restoration | BFI"
+      },
+      {
+        "source": "9CLlFk97FBk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jabberwocky (1977) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "okmMoHrqQVo",
+        "title": "Making Of — La bestia del reino (Serious Feather)",
+        "description": "Behind the Scenes: Jabberwocky (Gilliam, 1977) with Michael Palin and Warren Mitchell"
+      },
+      {
+        "ytId": "KxDCqwf9o08",
+        "title": "Exclusive clip from Terry Gilliam's Jabberwocky - new 4K restoration | BFI"
+      },
+      {
+        "ytId": "9CLlFk97FBk",
+        "title": "Jabberwocky (1977) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

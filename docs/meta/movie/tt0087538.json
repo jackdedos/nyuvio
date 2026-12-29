@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0087538",
+    "type": "movie",
+    "name": "Karate Kid, el momento de la verdad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qupC1Jxss4YH5Y2ZeIB4XXokGcd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j1xaeJZOEOiVBD1rk3dg4YaAk23.jpg",
+    "releaseInfo": "1984",
+    "description": "Daniel Larusso llega a Los Angeles procedente de la costa Este de Estados Unidos dispuesto a hacer nuevos amigos. Sin embargo, se convierte en el blanco de los ataques de los Cobras, un hostil grupo de estudiantes de kárate, cuando comienza a salir con Ali, la antigua novia del cabecilla del grupo. En tal situación, no tiene más remedio que pedirle ayuda a Miyagi, un maestro de artes marciales, para que le enseñe kárate. Bajo la tutela de Miyagi, Daniel desarrolla no sólo sus aptitudes físicas, sino también la seguridad en sí mismo que necesita para superar todos los obstáculos.",
+    "genres": [
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0087538",
+    "trailers": [
+      {
+        "source": "u6vX4t9o5xA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Karate Kid, el momento de la verdad (Serious Feather)",
+        "description": "Behind the Scenes: The Karate Kid (Avildsen, 1984) with Ralph Macchio and Pat Morita"
+      },
+      {
+        "source": "r_8Rw16uscg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "F_hRZsL3ZO0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "40th Anniversary Throwback Commercial"
+      },
+      {
+        "source": "f1eXZFcLskk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Extended Preview"
+      },
+      {
+        "source": "p-ES4AiOZCs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Wax On, Wax Off\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u6vX4t9o5xA",
+        "title": "Making Of — Karate Kid, el momento de la verdad (Serious Feather)",
+        "description": "Behind the Scenes: The Karate Kid (Avildsen, 1984) with Ralph Macchio and Pat Morita"
+      },
+      {
+        "ytId": "r_8Rw16uscg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "F_hRZsL3ZO0",
+        "title": "40th Anniversary Throwback Commercial"
+      },
+      {
+        "ytId": "f1eXZFcLskk",
+        "title": "Official Extended Preview"
+      },
+      {
+        "ytId": "p-ES4AiOZCs",
+        "title": "\"Wax On, Wax Off\""
+      }
+    ]
+  }
+}

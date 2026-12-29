@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0091530",
+    "type": "movie",
+    "name": "La misión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rubwmohm8t5TTtBZyYQ9BHOwDUQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gfulsIIZteeWYkPH8Ou5J0fF2lj.jpg",
+    "releaseInfo": "1986",
+    "description": "Siglo XVIII. Los grandes imperios colonialistas, España y Portugal, se disputan el dominio de Ámerica del Sur. El padre Gabriel dirige una misión en lo alto de las montañas de Brasil, donde los nativos son evangelizados y llevan una vida pacífica. Hasta allí llega Mendoza, un mercader arrepentido, en busca de redención que, fascinado por la labor del padre Gabriel, se ordena sacerdote. La presión llevada a cabo por Portugal obliga a la Iglesia a ceder las tierras en las que se haya la misión. El padre Gabriel y Mendoza, aunque por caminos muy diferentes, harán lo imposible por defender la obra y evitar que los nativos sean esclavizados.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Acción",
+      "Historia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0091530",
+    "trailers": [
+      {
+        "source": "QlS7JNfR3zo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La misión (Serious Feather)",
+        "description": "Behind the Scenes: The Mission (Joffé, 1986) with Robert De Niro and Jeremy Irons"
+      },
+      {
+        "source": "ocMtdaHVx0E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "lms8JNQMfpU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K UHD + Blu-ray Limited Edition Hardbox Trailer"
+      },
+      {
+        "source": "HU14R9hbUFc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QlS7JNfR3zo",
+        "title": "Making Of — La misión (Serious Feather)",
+        "description": "Behind the Scenes: The Mission (Joffé, 1986) with Robert De Niro and Jeremy Irons"
+      },
+      {
+        "ytId": "ocMtdaHVx0E",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "lms8JNQMfpU",
+        "title": "4K UHD + Blu-ray Limited Edition Hardbox Trailer"
+      },
+      {
+        "ytId": "HU14R9hbUFc",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

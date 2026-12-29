@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0094291",
+    "type": "movie",
+    "name": "Wall Street",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7h3EEemfL5OATfAy97I2hQa5pQK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/v46Uq29FXcl4huvu1Nh7tJ5qAjZ.jpg",
+    "releaseInfo": "1987",
+    "description": "Bud Fox es un joven y ambicioso corredor de bolsa que logró finalizar sus estudios universitarios gracias a su esfuerzo y al de su padre, mecánico y jefe de sindicato. Su mayor deseo es trabajar con el hombre al que admira, Gordon Gekko, un individuo sin escrúpulos hecho a sí mismo que, en poco tiempo, ha conseguido amasar una gran fortuna en el mundo de la bolsa. Gracias a su insistencia, Bud consigue introducirse en el círculo privado del todopoderoso Gekko y comienza a colaborar con él en sus negocios e inversiones.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0094291",
+    "trailers": [
+      {
+        "source": "BidFGtGldDw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Wall Street (Serious Feather)",
+        "description": "Behind the Scenes: Wall Street (Stone, 1987) with Charlie Sheen and Michael Douglas"
+      },
+      {
+        "source": "LO3aipUvfK8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Wall Street 1987, Best Trailer (subtitulado)"
+      },
+      {
+        "source": "Q21U6TxveU0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary | \"Greed Is Good\" Trailer"
+      },
+      {
+        "source": "2KqKHuPa2J8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "#TBT Trailer"
+      },
+      {
+        "source": "n-6a5G5QUAs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "30th Anniversary"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BidFGtGldDw",
+        "title": "Making Of — Wall Street (Serious Feather)",
+        "description": "Behind the Scenes: Wall Street (Stone, 1987) with Charlie Sheen and Michael Douglas"
+      },
+      {
+        "ytId": "LO3aipUvfK8",
+        "title": "Wall Street 1987, Best Trailer (subtitulado)"
+      },
+      {
+        "ytId": "Q21U6TxveU0",
+        "title": "30th Anniversary | \"Greed Is Good\" Trailer"
+      },
+      {
+        "ytId": "2KqKHuPa2J8",
+        "title": "#TBT Trailer"
+      },
+      {
+        "ytId": "n-6a5G5QUAs",
+        "title": "30th Anniversary"
+      }
+    ]
+  }
+}

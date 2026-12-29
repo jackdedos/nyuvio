@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0074119",
+    "type": "movie",
+    "name": "Todos los hombres del presidente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wmocd5vF8Nt0oz06qCKMEL1mjBD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/p2U4wScUValTXnvikXy7kfQNDsH.jpg",
+    "releaseInfo": "1976",
+    "description": "En 1972, dos jóvenes periodistas del diario The Washington Post, Bob Woodward y Carl Bernstein, comienzan a investigar el allanamiento del cuartel general del Partido Demócrata en Washington. Sus descubrimientos desencadenan el llamado 'caso Watergate', que provocó la dimisión del presidente Richard Nixon.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0074119",
+    "trailers": [
+      {
+        "source": "xaD_Sc69XpM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Todos los hombres del presidente (Serious Feather)",
+        "description": "Behind the Scenes: All the President's Men (Pakula, 1976) with Robert Redford and Dustin Hoffman"
+      },
+      {
+        "source": "k5y8SW2KyTY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "c-FS7jJckug",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Follow The Money - Movie Clip"
+      },
+      {
+        "source": "--XAvNe_h5M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Run The Story"
+      },
+      {
+        "source": "UmLNzZsEgA4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dahlberg's Check - Robert Redford's One Shot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xaD_Sc69XpM",
+        "title": "Making Of — Todos los hombres del presidente (Serious Feather)",
+        "description": "Behind the Scenes: All the President's Men (Pakula, 1976) with Robert Redford and Dustin Hoffman"
+      },
+      {
+        "ytId": "k5y8SW2KyTY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "c-FS7jJckug",
+        "title": "Follow The Money - Movie Clip"
+      },
+      {
+        "ytId": "--XAvNe_h5M",
+        "title": "Run The Story"
+      },
+      {
+        "ytId": "UmLNzZsEgA4",
+        "title": "Dahlberg's Check - Robert Redford's One Shot"
+      }
+    ]
+  }
+}

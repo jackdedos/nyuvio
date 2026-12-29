@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0093137",
+    "type": "movie",
+    "name": "La colina de la hamburguesa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8O0ZennG3GC26z0gLnRJ5N0F8Ne.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pRpg9OAe4hrThTPxPSPzc185f0D.jpg",
+    "releaseInfo": "1987",
+    "description": "Una división de soldados norteamericanos, muchos de ellos novatos, es transportada a un punto estratégico, desde donce partirán para tomar una colina, en manos del Vietcom. En esas fechas Vietnam era un infierno para unos, y para otros la capital mundial de la diversión. La misión de la compañía Bravo, que en un principio parecía un mero trámite, se convierte en una masacre de la que el ejército estadounidense no sabe cómo salir.",
+    "genres": [
+      "Bélica",
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0093137",
+    "trailers": [
+      {
+        "source": "ZDpdZ3ou73o",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La colina de la hamburguesa (Serious Feather)",
+        "description": "Behind the Scenes: Hamburger Hill (Irvin, 1987) with Michael Boatman and Don Cheadle"
+      },
+      {
+        "source": "WMZfJk7LoK4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hamburger Hill (1987) ORIGINAL TRAILER [HD]"
+      },
+      {
+        "source": "58n3NpuYw9Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hamburger Hill ≣ 1987 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZDpdZ3ou73o",
+        "title": "Making Of — La colina de la hamburguesa (Serious Feather)",
+        "description": "Behind the Scenes: Hamburger Hill (Irvin, 1987) with Michael Boatman and Don Cheadle"
+      },
+      {
+        "ytId": "WMZfJk7LoK4",
+        "title": "Hamburger Hill (1987) ORIGINAL TRAILER [HD]"
+      },
+      {
+        "ytId": "58n3NpuYw9Q",
+        "title": "Hamburger Hill ≣ 1987 ≣ Trailer"
+      }
+    ]
+  }
+}

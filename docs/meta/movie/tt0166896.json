@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0166896",
+    "type": "movie",
+    "name": "Una historia verdadera",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qakfW6Mt0iJ4HziS5OOuLTfOihJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1S81PpyGwS8eVx4W75uSKzMw4B0.jpg",
+    "releaseInfo": "1999",
+    "description": "Alvin Straight (Richard Farnsworth) es un achacoso anciano que vive en Iowa con una hija discapacitada (Sissy Spacek). Además de sufrir un enfisema y pérdida de visión, tiene graves problemas de cadera que casi le impiden permanecer de pie. Cuando recibe la noticia de que su hermano Lyle (Stanton), con el que está enemistado desde hace diez años, ha sufrido un infarto, a pesar de su precario estado de salud, decide ir a verlo a Wisconsin. Para ello tendrá que recorrer unos 500 kilometros, y lo hace en el único medio de transporte del que dispone: una máquina cortacésped.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0166896",
+    "trailers": [
+      {
+        "source": "RkpQNe7s96w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Una historia verdadera (Serious Feather)",
+        "description": "Behind the Scenes: The Straight Story (Lynch, 1999) with Richard Farnsworth and Sissy Spacek"
+      },
+      {
+        "source": "XVUoVTbfJj8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Una historia verdadera - Trailer español"
+      },
+      {
+        "source": "lcMyFckt_Hs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Restoration Trailer"
+      },
+      {
+        "source": "ckrwH3Qdhz0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "BauhJIjn9Uk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RkpQNe7s96w",
+        "title": "Making Of — Una historia verdadera (Serious Feather)",
+        "description": "Behind the Scenes: The Straight Story (Lynch, 1999) with Richard Farnsworth and Sissy Spacek"
+      },
+      {
+        "ytId": "XVUoVTbfJj8",
+        "title": "Una historia verdadera - Trailer español"
+      },
+      {
+        "ytId": "lcMyFckt_Hs",
+        "title": "Official 4K Restoration Trailer"
+      },
+      {
+        "ytId": "ckrwH3Qdhz0",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "BauhJIjn9Uk",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

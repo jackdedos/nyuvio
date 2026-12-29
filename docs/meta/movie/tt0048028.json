@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0048028",
+    "type": "movie",
+    "name": "Al este del Edén",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/scR9IoLj0zGwR5d3yc0NyjsjYsw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u7i1XtbOubq0xwRy2Zbgmox6g9W.jpg",
+    "releaseInfo": "1955",
+    "description": "Un granjero californiano tiene dos hijos, Cal y Aron, de caracteres muy diferentes, pero ambos compiten por el cariño de su padre. La situación de Cal se complica cuando averigua que, en realidad, su madre no sólo no está muerta, sino que además regenta un local de alterne.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0048028",
+    "trailers": [
+      {
+        "source": "miXRw65_O-E",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Al este del Edén (Serious Feather)",
+        "description": "Behind the Scenes: East of Eden (Kazan, 1955) with James Dean and Julie Harris"
+      },
+      {
+        "source": "Yi_wwgJOEwk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "g-dfNh8fO78",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K Ultra HD Promo"
+      },
+      {
+        "source": "10plSaikpac",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Trouble At The Fair"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "miXRw65_O-E",
+        "title": "Making Of — Al este del Edén (Serious Feather)",
+        "description": "Behind the Scenes: East of Eden (Kazan, 1955) with James Dean and Julie Harris"
+      },
+      {
+        "ytId": "Yi_wwgJOEwk",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "g-dfNh8fO78",
+        "title": "4K Ultra HD Promo"
+      },
+      {
+        "ytId": "10plSaikpac",
+        "title": "Trouble At The Fair"
+      }
+    ]
+  }
+}

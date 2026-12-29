@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0098206",
+    "type": "movie",
+    "name": "Road House (De profesión: duro)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dybDmuoy3xhnsPrrMvp8tANs8a1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cUrFALlZP6Zh5SYRPSUnOYXfMhr.jpg",
+    "releaseInfo": "1989",
+    "description": "Dalton tiene un doctorado en Filosofía, pero ha optado por ganarse la vida como vigilante de locales de alterne, una profesión bastante bien remunerada. Contratado para mantener el orden en el Double Duce en Jasper, Missouri, resulta herido en su primera noche en el local y es atendido por \"Doc\" Clay, una bella doctora de la localidad. Enseguida se enamora de ella, pero hay otro hombre que se interpone entre ambos: Brad Wesley, un extorsionista y capo mafioso.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0098206",
+    "trailers": [
+      {
+        "source": "uIFXEWKXlPE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Road House (De profesión: duro) (Serious Feather)",
+        "description": "Behind the Scenes: Road House (Herrington, 1989) with Patrick Swayze and Sam Elliott"
+      },
+      {
+        "source": "xbN9m-1vIZc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "YH3BMICpXyA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Ku-f67Mb92o",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K Ultra HD + Blu-ray Promo Trailer"
+      },
+      {
+        "source": "paAxgy63qjE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Date With The Doctor"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uIFXEWKXlPE",
+        "title": "Making Of — Road House (De profesión: duro) (Serious Feather)",
+        "description": "Behind the Scenes: Road House (Herrington, 1989) with Patrick Swayze and Sam Elliott"
+      },
+      {
+        "ytId": "xbN9m-1vIZc",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "YH3BMICpXyA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Ku-f67Mb92o",
+        "title": "4K Ultra HD + Blu-ray Promo Trailer"
+      },
+      {
+        "ytId": "paAxgy63qjE",
+        "title": "Date With The Doctor"
+      }
+    ]
+  }
+}

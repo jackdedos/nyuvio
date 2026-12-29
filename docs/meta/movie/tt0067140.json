@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0067140",
+    "type": "movie",
+    "name": "¡Agáchate, maldito!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zHzv1nA9azV2lLR0nu8dhIsmbjY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2ZbYjD4j3RzUZ7PvPb8toKQeF4.jpg",
+    "releaseInfo": "1971",
+    "description": "Juan Miranda y John Mallory, veterano del IRA, se conocen en México y planean trabajar juntos robando bancos. Un día dinamitan lo que creían que era un banco local y resulta ser una prisión. La explosión libera a los revolucionarios que estaban presos y ambos se convierten en héroes de la revolución. Poco tiempo después, las tropas del gobierno, comandadas por el coronel Gutiérrez, comienzan a seguirles los pasos.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0067140",
+    "trailers": [
+      {
+        "source": "c5mQnmYGrm4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Agáchate, maldito! (Serious Feather)",
+        "description": "Behind the Scenes: A Fistful of Dynamite / Duck, You Sucker! (Leone, 1971) with James Coburn"
+      },
+      {
+        "source": "EccOlGxfwJI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "bSgFupyWN_0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A FISTFUL OF DYNAMITE (Masters of Cinema) Trailer"
+      },
+      {
+        "source": "zlbkDgELdzQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A FISTFUL OF DYNAMITE [Duck, You Sucker!] (1972) | Carriage Explosion Scene | MGM"
+      },
+      {
+        "source": "SZUNsQdYSuQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A FISTFUL OF DYNAMITE [Duck, You Sucker!] (1972) | James Coburn Scene | MGM"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "c5mQnmYGrm4",
+        "title": "Making Of — ¡Agáchate, maldito! (Serious Feather)",
+        "description": "Behind the Scenes: A Fistful of Dynamite / Duck, You Sucker! (Leone, 1971) with James Coburn"
+      },
+      {
+        "ytId": "EccOlGxfwJI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "bSgFupyWN_0",
+        "title": "A FISTFUL OF DYNAMITE (Masters of Cinema) Trailer"
+      },
+      {
+        "ytId": "zlbkDgELdzQ",
+        "title": "A FISTFUL OF DYNAMITE [Duck, You Sucker!] (1972) | Carriage Explosion Scene | MGM"
+      },
+      {
+        "ytId": "SZUNsQdYSuQ",
+        "title": "A FISTFUL OF DYNAMITE [Duck, You Sucker!] (1972) | James Coburn Scene | MGM"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0043265",
+    "type": "movie",
+    "name": "La reina de África",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kKFqbL0Sz26hwTXC792TybDlCdi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wCJP24CYlsx632qYknoJkMRmvP7.jpg",
+    "releaseInfo": "1952",
+    "description": "Durante la Primera Guerra Mundial, un capitán de barco con tendencia a la bebida y una estirada misionera huyen de las tropas alemanas en una ruinosa embarcación y se ven obligados a remontar un peligroso río. Son, a primera vista, dos seres antagónicos, incompatibles, pero la convivencia y, sobre todo, las penalidades que tendrán que afrontar juntos para sobrevivir harán cambiar radicalmente su relación.",
+    "genres": [
+      "Aventura",
+      "Romance",
+      "Bélica",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0043265",
+    "trailers": [
+      {
+        "source": "OGp5-GhiyYE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La reina de África (Serious Feather)",
+        "description": "Behind the Scenes: The African Queen (Huston, 1951) with Humphrey Bogart and Katharine Hepburn"
+      },
+      {
+        "source": "sFVu74-A6kI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Trailer"
+      },
+      {
+        "source": "jnHgAPs9whY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "rwDJuJUlrMs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Masters of Cinema Trailer"
+      },
+      {
+        "source": "HUKpm2bcIz8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OGp5-GhiyYE",
+        "title": "Making Of — La reina de África (Serious Feather)",
+        "description": "Behind the Scenes: The African Queen (Huston, 1951) with Humphrey Bogart and Katharine Hepburn"
+      },
+      {
+        "ytId": "sFVu74-A6kI",
+        "title": "Official 4K Trailer"
+      },
+      {
+        "ytId": "jnHgAPs9whY",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "rwDJuJUlrMs",
+        "title": "Masters of Cinema Trailer"
+      },
+      {
+        "ytId": "HUKpm2bcIz8",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

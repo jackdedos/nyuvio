@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0067334",
+    "type": "movie",
+    "name": "Las 24 horas de Le Mans",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3NkMJMTd9siWesEYI2HTnPt8M6M.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ruIjq7TYVsy83Wo9Arb7rWjR1EU.jpg",
+    "releaseInfo": "1971",
+    "description": "Cuarenta y cinco estrellas internacionales de la competición automovilística se unen a Steve McQueen en esta emocionante e impresionante recreación de la carrera de coches más dura del mundo: Le Mans. Un piloto americano vuelve a Francia para participar tras un año alejado por una herida, enamorándose de la viuda de otro piloto que murió en el mismo accidente. Rodada en escenarios naturales de Francia, su fascinante fotografía ofrece un aspecto deslumbrante de los coches más extraordinarios del mundo y de las increíbles personalidades de la gente que se ve atraída por el círculo automovilístico. Steve McQueen, auténtico campeón de las carreras, condujo él mismo en el angustioso circuito de Le Mans y en ocasiones a velocidades que superaban los 300 kilómetros por hora.",
+    "genres": [
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0067334",
+    "trailers": [
+      {
+        "source": "1eH1T_nFavU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Las 24 horas de Le Mans (Serious Feather)",
+        "description": "Behind the Scenes: Le Mans (Katzin/Sturges, 1971) with Steve McQueen and Siegfried Rauch"
+      },
+      {
+        "source": "228f-dPxI3Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Le Mans (1971) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "xvgpbsr-mCE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Le Mans (1971) Steve McQueen: Racing is Life."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1eH1T_nFavU",
+        "title": "Making Of — Las 24 horas de Le Mans (Serious Feather)",
+        "description": "Behind the Scenes: Le Mans (Katzin/Sturges, 1971) with Steve McQueen and Siegfried Rauch"
+      },
+      {
+        "ytId": "228f-dPxI3Q",
+        "title": "Le Mans (1971) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "xvgpbsr-mCE",
+        "title": "Le Mans (1971) Steve McQueen: Racing is Life."
+      }
+    ]
+  }
+}

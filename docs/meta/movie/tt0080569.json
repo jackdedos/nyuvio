@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0080569",
+    "type": "movie",
+    "name": "A la caza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3k3EXk62w39xEnLmmn1a5wnRcP3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6Dm3hMRAFJqMS9wGkCY14XbZFrm.jpg",
+    "releaseInfo": "1980",
+    "description": "Un policía se ve obligado a infiltrarse en los ambientes gays más sórdidos de Nueva York para atrapar a un asesino de homosexuales.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0080569",
+    "trailers": [
+      {
+        "source": "WidsqG4G1O8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — A la caza (Serious Feather)",
+        "description": "Behind the Scenes: Cruising (Friedkin, 1980) with Al Pacino and Paul Sorvino"
+      },
+      {
+        "source": "NAiaQ__zlFU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "IymZTPZ5Tng",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "VSpbPGJUBBk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "hgNP881USEU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WidsqG4G1O8",
+        "title": "Making Of — A la caza (Serious Feather)",
+        "description": "Behind the Scenes: Cruising (Friedkin, 1980) with Al Pacino and Paul Sorvino"
+      },
+      {
+        "ytId": "NAiaQ__zlFU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "IymZTPZ5Tng",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "VSpbPGJUBBk",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "hgNP881USEU",
+        "title": "Original Teaser"
+      }
+    ]
+  }
+}

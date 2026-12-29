@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0246578",
+    "type": "movie",
+    "name": "Donnie Darko",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fK9jj2umCO52GFFoux8tDdrUipK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
+    "releaseInfo": "2001",
+    "description": "Donnie es un chico americano dotado de gran inteligencia e imaginación. Tras escapar milagrosamente de una muerte casi segura, comienza a sufrir alucinaciones que lo llevan a actuar como nunca hubiera imaginado y a descubrir un mundo insólito a su alrededor, pues en sus visiones un gran conejito lo manipula para cometer una serie de crímenes.",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0246578",
+    "trailers": [
+      {
+        "source": "UjHIhP8fZZ0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Donnie Darko (Serious Feather)",
+        "description": "Behind the Scenes: Donnie Darko (Kelly, 2001) with Jake Gyllenhaal and Jena Malone"
+      },
+      {
+        "source": "iVdehGAy4zA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary Trailer"
+      },
+      {
+        "source": "71RaE7JYTUU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Trailer"
+      },
+      {
+        "source": "fA3DZa6bifE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-release Trailer"
+      },
+      {
+        "source": "bzLn8sYeM9o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UjHIhP8fZZ0",
+        "title": "Making Of — Donnie Darko (Serious Feather)",
+        "description": "Behind the Scenes: Donnie Darko (Kelly, 2001) with Jake Gyllenhaal and Jena Malone"
+      },
+      {
+        "ytId": "iVdehGAy4zA",
+        "title": "25th Anniversary Trailer"
+      },
+      {
+        "ytId": "71RaE7JYTUU",
+        "title": "Official 4K Trailer"
+      },
+      {
+        "ytId": "fA3DZa6bifE",
+        "title": "Re-release Trailer"
+      },
+      {
+        "ytId": "bzLn8sYeM9o",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0058150",
+    "type": "movie",
+    "name": "James Bond contra Goldfinger",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tA0AqFwuFvQCzLdBzEnIlK4RayX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mM4WeXqJd2tu1gCF5GYyAZf2Npl.jpg",
+    "releaseInfo": "1964",
+    "description": "Un malvado magnate, Auric Goldfinger, quiere hacer estallar una bomba atómica en Fort Knox, donde está toda la reserva federal de oro de los Estados Unidos, para poder así incrementar enormemente el precio del metal dorado.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0058150",
+    "trailers": [
+      {
+        "source": "F9DWjWuo06w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — James Bond contra Goldfinger (Serious Feather)",
+        "description": "Behind the Scenes: Goldfinger (Hamilton, 1964) with Sean Connery and Gert Fröbe"
+      },
+      {
+        "source": "Ha94ny648TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "source": "2QXCWW--DlY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "GOLDFINGER | Q introduces Bond to his DB5"
+      },
+      {
+        "source": "xI4vbUvezLU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "007: Goldfinger (1964) Trailer"
+      },
+      {
+        "source": "MA65V-oLKa8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Goldfinger Official Trailer #1 - Sean Connery Movie (1964) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "F9DWjWuo06w",
+        "title": "Making Of — James Bond contra Goldfinger (Serious Feather)",
+        "description": "Behind the Scenes: Goldfinger (Hamilton, 1964) with Sean Connery and Gert Fröbe"
+      },
+      {
+        "ytId": "Ha94ny648TQ",
+        "title": "TRAILER FELIZ ANIVERSARIO 007 JAMES BOND mp4"
+      },
+      {
+        "ytId": "2QXCWW--DlY",
+        "title": "GOLDFINGER | Q introduces Bond to his DB5"
+      },
+      {
+        "ytId": "xI4vbUvezLU",
+        "title": "007: Goldfinger (1964) Trailer"
+      },
+      {
+        "ytId": "MA65V-oLKa8",
+        "title": "Goldfinger Official Trailer #1 - Sean Connery Movie (1964) HD"
+      }
+    ]
+  }
+}

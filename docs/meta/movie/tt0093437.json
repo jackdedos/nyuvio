@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0093437",
+    "type": "movie",
+    "name": "Jóvenes ocultos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/w93f1iH59LfCJEpZujk45L6kjWk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6zvbeKxgc80xQsZLJ4eQVZSKXO8.jpg",
+    "releaseInfo": "1987",
+    "description": "Sam y su hermano mayor Michael son los típicos jóvenes americanos con intereses normales. Pero nada más instalarse en la tranquila ciudad de Santa Carla, California, las cosas misteriosamente empiezan a cambiar. La personalidad de Michael se transforma. Y a su madre no le gustaría ver en lo que se está convirtiendo.",
+    "genres": [
+      "Terror",
+      "Comedia",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0093437",
+    "trailers": [
+      {
+        "source": "5J7EZVuQ5OA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Jóvenes ocultos (Serious Feather)",
+        "description": "Behind the Scenes: The Lost Boys (Schumacher, 1987) with Jason Patric and Kiefer Sutherland"
+      },
+      {
+        "source": "Q786UsnOcsY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K UHD Trailer"
+      },
+      {
+        "source": "RbiOaaE2RGg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "y-Rqxj2DLho",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Frog Brothers"
+      },
+      {
+        "source": "pgsbyMbSDfY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Awesome Monster Bashers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5J7EZVuQ5OA",
+        "title": "Making Of — Jóvenes ocultos (Serious Feather)",
+        "description": "Behind the Scenes: The Lost Boys (Schumacher, 1987) with Jason Patric and Kiefer Sutherland"
+      },
+      {
+        "ytId": "Q786UsnOcsY",
+        "title": "4K UHD Trailer"
+      },
+      {
+        "ytId": "RbiOaaE2RGg",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "y-Rqxj2DLho",
+        "title": "The Frog Brothers"
+      },
+      {
+        "ytId": "pgsbyMbSDfY",
+        "title": "Awesome Monster Bashers"
+      }
+    ]
+  }
+}

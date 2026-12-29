@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0078718",
+    "type": "movie",
+    "name": "Justicia para todos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zNEaRi4Vsh0Fkk3CuweY5oue0Bp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2Le14AZIvSfi08Cr2XA2UFJ8mdR.jpg",
+    "releaseInfo": "1979",
+    "description": "Un abogado debe defender a un juez corrupto acusado de violación. Se trata de un magistrado con el que tuvo serios problemas profesionales, pues en una ocasión se negó a admitir, por pequeñas formalidades, pruebas irrefutables que demostraban la inocencia de uno de sus clientes.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0078718",
+    "trailers": [
+      {
+        "source": "vWH5jlRLNaM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Justicia para todos (Serious Feather)",
+        "description": "Behind the Scenes: And Justice for All (Jewison, 1979) with Al Pacino and Jack Warden"
+      },
+      {
+        "source": "m6-tlGGKYcI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "...And Justice for All (1979) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vWH5jlRLNaM",
+        "title": "Making Of — Justicia para todos (Serious Feather)",
+        "description": "Behind the Scenes: And Justice for All (Jewison, 1979) with Al Pacino and Jack Warden"
+      },
+      {
+        "ytId": "m6-tlGGKYcI",
+        "title": "...And Justice for All (1979) Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0070328",
+    "type": "movie",
+    "name": "Vive y deja morir",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qBELm7q6mgRzmutILvWIxFd3Fhe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/v28YYcN5p9hD8PKGAeWLz0ugsfX.jpg",
+    "releaseInfo": "1973",
+    "description": "En tan sólo veinticuatro horas, tres agentes del servicio secreto británico que investigaban una red de tráfico de drogas aparecen asesinados en extrañas circunstancias. Todas las pistas conducen a Mr. Big, y a un diplomático llamado Katanga. El agente 007, James Bond, es enviado a Nueva York para investigar al enigmático personaje.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0070328",
+    "trailers": [
+      {
+        "source": "ukn-Vgk8ZCM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vive y deja morir (Serious Feather)",
+        "description": "Behind the Scenes: Live and Let Die (Hamilton, 1973) with Roger Moore and Yaphet Kotto"
+      },
+      {
+        "source": "PL2Y3tSF-aQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "007 Vive y Deja Morir Fan Trailer"
+      },
+      {
+        "source": "n3O8os7ABNE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bayou Boat Chase"
+      },
+      {
+        "source": "sMnxRwWc5s4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "007 Arrives in New York"
+      },
+      {
+        "source": "wyYuTht2tFA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Sheer Magnetism, Darling.\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ukn-Vgk8ZCM",
+        "title": "Making Of — Vive y deja morir (Serious Feather)",
+        "description": "Behind the Scenes: Live and Let Die (Hamilton, 1973) with Roger Moore and Yaphet Kotto"
+      },
+      {
+        "ytId": "PL2Y3tSF-aQ",
+        "title": "007 Vive y Deja Morir Fan Trailer"
+      },
+      {
+        "ytId": "n3O8os7ABNE",
+        "title": "Bayou Boat Chase"
+      },
+      {
+        "ytId": "sMnxRwWc5s4",
+        "title": "007 Arrives in New York"
+      },
+      {
+        "ytId": "wyYuTht2tFA",
+        "title": "\"Sheer Magnetism, Darling.\""
+      }
+    ]
+  }
+}

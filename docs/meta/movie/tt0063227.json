@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0063227",
+    "type": "movie",
+    "name": "El león en invierno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bcr96pyEByNBxbipCB8f9lmTpKQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u8EQqjCeaYDkgACV4mMfkPHLqpP.jpg",
+    "releaseInfo": "1968",
+    "description": "Año 1183. El rey de Inglaterra Enrique II Plantagenet reúne a toda su familia para pasar las Navidades y decidir quién le sucederá en el trono. Manda llamar a su esposa, la maquiavélica Leonor de Aquitania, a quien mantiene encerrada en una torre después de haberla repudiado, y también a sus tres hijos: el taimado Geoffrey, el insignificante John (Juan sin Tierra) y el colérico Richard (Ricardo I Corazón de León). Conviene tener en cuenta que, algunos años antes (1173-1174), los tres, incitados por su ambiciosa madre, se habían sublevado contra su padre.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0063227",
+    "trailers": [
+      {
+        "source": "3q04HNCfEiA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El león en invierno (Serious Feather)",
+        "description": "Behind the Scenes: The Lion in Winter (Harvey, 1968) with Peter O'Toole and Katharine Hepburn"
+      },
+      {
+        "source": "Pqz3gkrmBbo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration - Official Trailer"
+      },
+      {
+        "source": "fKoYHKpCSc4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3q04HNCfEiA",
+        "title": "Making Of — El león en invierno (Serious Feather)",
+        "description": "Behind the Scenes: The Lion in Winter (Harvey, 1968) with Peter O'Toole and Katharine Hepburn"
+      },
+      {
+        "ytId": "Pqz3gkrmBbo",
+        "title": "4K Restoration - Official Trailer"
+      },
+      {
+        "ytId": "fKoYHKpCSc4",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

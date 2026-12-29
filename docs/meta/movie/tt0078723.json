@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0078723",
+    "type": "movie",
+    "name": "1941",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/j4JacynSkTBgAAptXykK3tHlHYo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5VRYjrYIr2fEjvkoivGmfxEjZ0.jpg",
+    "releaseInfo": "1979",
+    "description": "La histeria colectiva se apodera de los habitantes de las costas de California en los días posteriores al ataque japonés contra Pearl Harbor. Un submarino nipón se ha extraviado y la población teme una invasión.",
+    "genres": [
+      "Comedia",
+      "Bélica"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0078723",
+    "trailers": [
+      {
+        "source": "O32BbvQ6tXM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — 1941 (Serious Feather)",
+        "description": "Behind the Scenes: 1941 (Spielberg, 1979) with John Belushi and Dan Aykroyd"
+      },
+      {
+        "source": "6_KOLqpo7z8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1941 Official Trailer #1 - (1979) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "O32BbvQ6tXM",
+        "title": "Making Of — 1941 (Serious Feather)",
+        "description": "Behind the Scenes: 1941 (Spielberg, 1979) with John Belushi and Dan Aykroyd"
+      },
+      {
+        "ytId": "6_KOLqpo7z8",
+        "title": "1941 Official Trailer #1 - (1979) HD"
+      }
+    ]
+  }
+}

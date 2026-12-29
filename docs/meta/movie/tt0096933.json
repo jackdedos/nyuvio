@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0096933",
+    "type": "movie",
+    "name": "Black Rain",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lXxHkjwIVyvIhOi2eCRkzgFYfT8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4xAxAvrcnelGOBA5mQsW0aEHpqW.jpg",
+    "releaseInfo": "1989",
+    "description": "Una pareja de policías de Nueva York viaja a Japón para entregar a un mafioso a la policía nipona, pero éste logra escapar. De modo obsesivo decide quedarse en Japón para capturarle, pero choca con las tradiciones del país.",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0096933",
+    "trailers": [
+      {
+        "source": "dQOoILGOraM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Black Rain (Serious Feather)",
+        "description": "Behind the Scenes: Black Rain (Scott, 1989) with Michael Douglas and Andy Garcia"
+      },
+      {
+        "source": "RBP-zNZyewo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Black Rain (1989) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dQOoILGOraM",
+        "title": "Making Of — Black Rain (Serious Feather)",
+        "description": "Behind the Scenes: Black Rain (Scott, 1989) with Michael Douglas and Andy Garcia"
+      },
+      {
+        "ytId": "RBP-zNZyewo",
+        "title": "Black Rain (1989) Original Trailer [HD]"
+      }
+    ]
+  }
+}

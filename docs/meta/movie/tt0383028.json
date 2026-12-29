@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0383028",
+    "type": "movie",
+    "name": "Synecdoche, New York",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5UwdhrjXhUgsiDhe1dpS9z4yj7q.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/insPcjOIWFf6Uc9DR0ORgXATqSM.jpg",
+    "releaseInfo": "2008",
+    "description": "Un director de teatro pelea con su trabajo y la mujer de su vida, en su intento de crear una réplica a tamaño natural de Nueva York dentro de un almacén como parte de su nueva obra.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0383028",
+    "trailers": [
+      {
+        "source": "WyBEiERVAjA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Synecdoche, New York (Serious Feather)",
+        "description": "Behind the Scenes: Synecdoche, New York (Kaufman, 2008) with Philip Seymour Hoffman"
+      },
+      {
+        "source": "i2q8F0yRmrs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "-GlaTwRLQtU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Glad to be weirdly close.\""
+      },
+      {
+        "source": "ELoyScC8xSQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"You're actors playing actors.\""
+      },
+      {
+        "source": "me6UjryGMSM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Sammy's not here.\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WyBEiERVAjA",
+        "title": "Making Of — Synecdoche, New York (Serious Feather)",
+        "description": "Behind the Scenes: Synecdoche, New York (Kaufman, 2008) with Philip Seymour Hoffman"
+      },
+      {
+        "ytId": "i2q8F0yRmrs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "-GlaTwRLQtU",
+        "title": "\"Glad to be weirdly close.\""
+      },
+      {
+        "ytId": "ELoyScC8xSQ",
+        "title": "\"You're actors playing actors.\""
+      },
+      {
+        "ytId": "me6UjryGMSM",
+        "title": "\"Sammy's not here.\""
+      }
+    ]
+  }
+}

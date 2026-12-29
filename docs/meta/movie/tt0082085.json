@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0082085",
+    "type": "movie",
+    "name": "Impacto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vbHo8X0Zpny7rSovAdAEJeXVRwK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nk87CtgZ7wd86W37oJHGYAJbmLz.jpg",
+    "releaseInfo": "1981",
+    "description": "El protagonista es un ingeniero de sonido que trabaja en películas de terror baratas. Una noche, mientras graba efectos sonoros, observa cómo un coche en el que viaja una pareja cae desde un puente a un río. A pesar de sus esfuerzos, sólo consigue salvar a la chica. Cuando se entera de que el hombre muerto era un candidato a la Presidencia de la Nación, recuerda haber escuchado un disparo antes del accidente y, entonces, empieza a sospechar que fue un atentado.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0082085",
+    "trailers": [
+      {
+        "source": "WK4Gt2ux0PU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Impacto (Serious Feather)",
+        "description": "Behind the Scenes: Blow Out (De Palma, 1981) with John Travolta and Nancy Allen"
+      },
+      {
+        "source": "rDve1A5EAvk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BLOW OUT (1981) Trailer"
+      },
+      {
+        "source": "egvlvWvpzRE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Three Reasons: Blow Out"
+      },
+      {
+        "source": "dgWfyFgEsO8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blow Out Official Trailer #2 - John Travolta Movie (1981) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WK4Gt2ux0PU",
+        "title": "Making Of — Impacto (Serious Feather)",
+        "description": "Behind the Scenes: Blow Out (De Palma, 1981) with John Travolta and Nancy Allen"
+      },
+      {
+        "ytId": "rDve1A5EAvk",
+        "title": "BLOW OUT (1981) Trailer"
+      },
+      {
+        "ytId": "egvlvWvpzRE",
+        "title": "Three Reasons: Blow Out"
+      },
+      {
+        "ytId": "dgWfyFgEsO8",
+        "title": "Blow Out Official Trailer #2 - John Travolta Movie (1981) HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0210945",
+    "type": "movie",
+    "name": "Titanes, hicieron historia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fh9fyi0pEpsY1vli8b0myyqRuJ2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7lwo8VLHD8Va49DKuszabpm41V9.jpg",
+    "releaseInfo": "2000",
+    "description": "Corre el año 1971, cuando en la ciudad de Alexandria, Virginia, se tomó la polémica decisión de integrar en el Secundario T.C. Williams a los estudiantes de raza negra con los de raza blanca. Los jugadores blancos veían con temor el ingreso de jugadores negros al equipo, llamado \"Los Titanes\", pues ponía en peligro sus puestos. Su miedo aumentó cuando el hasta entonces entrenador Bill Yoast es reemplazado en su cargo por Herman Boone, de raza afroamericana.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0210945",
+    "trailers": [
+      {
+        "source": "_UCriRo0pb8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Titanes, hicieron historia (Serious Feather)",
+        "description": "Behind the Scenes: Remember the Titans (Yakin, 2000) with Denzel Washington and Will Patton"
+      },
+      {
+        "source": "nPhu9XsRl4M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Remember The Titans [Official Trailer]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_UCriRo0pb8",
+        "title": "Making Of — Titanes, hicieron historia (Serious Feather)",
+        "description": "Behind the Scenes: Remember the Titans (Yakin, 2000) with Denzel Washington and Will Patton"
+      },
+      {
+        "ytId": "nPhu9XsRl4M",
+        "title": "Remember The Titans [Official Trailer]"
+      }
+    ]
+  }
+}

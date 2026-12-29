@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1798709",
+    "type": "movie",
+    "name": "Her",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xPby6SuDafflEL7EWVHTFmhJsDp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1YnZchmaGc8dchgRPDpR1KGrixA.jpg",
+    "releaseInfo": "2013",
+    "description": "En un futuro cercano, Theodore, un hombre solitario a punto de divorciarse que trabaja en una empresa como escritor de cartas para terceras personas, compra un día un nuevo sistema operativo basado en el modelo de Inteligencia Artificial, diseñado para satisfacer todas las necesidades del usuario. Para su sorpresa, se crea una relación romántica entre él y Samantha, la voz femenina de ese sistema operativo.",
+    "genres": [
+      "Romance",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt1798709",
+    "trailers": [
+      {
+        "source": "ZvzpR7VqTl4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Her (Serious Feather)",
+        "description": "Behind the Scenes: Her (Jonze, 2013) with Joaquin Phoenix and Scarlett Johansson"
+      },
+      {
+        "source": "ne6p6MfLBxc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "XsQqMwacZQw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 1"
+      },
+      {
+        "source": "OPLcKRMAwiA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "J5R_fmB9_uk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Her | \"What Do You Love About Samantha?\" Clip | Warner Bros. Entertainment"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZvzpR7VqTl4",
+        "title": "Making Of — Her (Serious Feather)",
+        "description": "Behind the Scenes: Her (Jonze, 2013) with Joaquin Phoenix and Scarlett Johansson"
+      },
+      {
+        "ytId": "ne6p6MfLBxc",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "XsQqMwacZQw",
+        "title": "Official Trailer 1"
+      },
+      {
+        "ytId": "OPLcKRMAwiA",
+        "title": "Clip"
+      },
+      {
+        "ytId": "J5R_fmB9_uk",
+        "title": "Her | \"What Do You Love About Samantha?\" Clip | Warner Bros. Entertainment"
+      }
+    ]
+  }
+}

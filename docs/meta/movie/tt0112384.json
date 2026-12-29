@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0112384",
+    "type": "movie",
+    "name": "Apolo 13",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/h6RBssorNWZQYZN5M4ys9V6Uy0I.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/n0FDJI9c0uWiZwm8wgXVjaMBn96.jpg",
+    "releaseInfo": "1995",
+    "description": "El Apolo 13 inicia su viaje a la luna en abril de 1970. Cuando la tripulación está a punto de llegar a su destino, una explosión en el espacio les hace perder oxígeno, energía y el curso de la nave... Todo se convierte en una situación desesperada para los tres hombres tripulantes, especialmente cuando el oxígeno amenaza con agotarse. Mientras, el mundo entero, que apenas un año antes conoció la gloria de la aventura espacial cuando el hombre pisó la luna, contiene la respiración a la espera de ver cómo acaba tan angustiosa espera.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0112384",
+    "trailers": [
+      {
+        "source": "89FupIam-9w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Apolo 13 (Serious Feather)",
+        "description": "Behind the Scenes: Apollo 13 (Howard, 1995) with Tom Hanks and Bill Paxton"
+      },
+      {
+        "source": "TS-xd9ecgKM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Apollo 13 - Trailer Subtitulos Español"
+      },
+      {
+        "source": "B1KJ9XeZuxA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Trailer"
+      },
+      {
+        "source": "e3ZtOS4MCkk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "QEUoSVCRUBA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Epic Re-Entry and Splashdown"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "89FupIam-9w",
+        "title": "Making Of — Apolo 13 (Serious Feather)",
+        "description": "Behind the Scenes: Apollo 13 (Howard, 1995) with Tom Hanks and Bill Paxton"
+      },
+      {
+        "ytId": "TS-xd9ecgKM",
+        "title": "Apollo 13 - Trailer Subtitulos Español"
+      },
+      {
+        "ytId": "B1KJ9XeZuxA",
+        "title": "30th Anniversary Trailer"
+      },
+      {
+        "ytId": "e3ZtOS4MCkk",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "QEUoSVCRUBA",
+        "title": "The Epic Re-Entry and Splashdown"
+      }
+    ]
+  }
+}

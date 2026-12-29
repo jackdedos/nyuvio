@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0090670",
+    "type": "movie",
+    "name": "Hombres frente a frente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mis5r2maMped7HpudNlQIhvihJB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ceFgHH7mnpwrKoK8dVRjfvIVr5e.jpg",
+    "releaseInfo": "1986",
+    "description": "Un adolescente en busca de aventura se enfrenta con su padre, el persuasivo jefe de un grupo de familia, en este convincente e inquietante relato basado en la vida real del asesino Bruce Johnston. Sean Penn (nominado a un Oscar® por Pena de Muerte) y Christopher Walken (ganador de un Oscar® por Pulp Fiction) son los protagonistas de esa saga sobre una familia de criminales norteamericanos.  El delincuente juvenil Brand Whitewood, Jr. (Penn) tiene cierta experiencia en delitos menores, pero quiere dinero, el suficiente para cambiar su aburrida vida y salir de su pueblo en busca de su viejo (Walken). Brad quiere ser como su padre, un experto ladrón conocedor del negocio.  El padre de Brad , seductor y siniestro, consigue que su vida delictiva resulte atractiva de una manera extraña e inquietante. Pero, cuando Brad presencia cómo su padre mata a alguien deliberadamente, comprende que, además de verse implicado en algo demasiado grande... puede acabar en un callejón sin salida.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0090670",
+    "trailers": [
+      {
+        "source": "knX8cgb5BXM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Hombres frente a frente (Serious Feather)",
+        "description": "Behind the Scenes: At Close Range (Foley, 1986) with Sean Penn and Christopher Walken"
+      },
+      {
+        "source": "7xFJiylekCQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "xSkrldMo3NA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "hXwrk4GUboE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Cinématographe 4K UHD/Blu-ray Promo Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "knX8cgb5BXM",
+        "title": "Making Of — Hombres frente a frente (Serious Feather)",
+        "description": "Behind the Scenes: At Close Range (Foley, 1986) with Sean Penn and Christopher Walken"
+      },
+      {
+        "ytId": "7xFJiylekCQ",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "xSkrldMo3NA",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "hXwrk4GUboE",
+        "title": "Cinématographe 4K UHD/Blu-ray Promo Trailer"
+      }
+    ]
+  }
+}

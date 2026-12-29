@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0075029",
+    "type": "movie",
+    "name": "El fuera de la ley",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5TzrWk1mSoavRcdkNEhVpKftICv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nEe0ziWyVhGTtuoXe2msdkz6NlO.jpg",
+    "releaseInfo": "1976",
+    "description": "A punto de finalizar la Guerra de Secesión, un grupo de unionistas, liderados por el sádico capitán Terrill, asesina a la familia de un granjero llamado Joseph Wales. Movido por el odio y el deseo de venganza, se une a un grupo de rebeldes. Poco después, finaliza la contienda, el ejército de la Unión ofrece la amnistía a todas las guerrillas y sus compañeros aceptan. La rabia y el dolor siguen vivos dentro de Wales, y no se rendirá tan fácilmente.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0075029",
+    "trailers": [
+      {
+        "source": "xB9x-sSn1_k",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El fuera de la ley (Serious Feather)",
+        "description": "Behind the Scenes: The Outlaw Josey Wales (Eastwood, 1976) with Clint Eastwood and Chief Dan George"
+      },
+      {
+        "source": "YvXl6Ij-LhQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Ultra HD Movie Trailer"
+      },
+      {
+        "source": "_MvhJIq4FIk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "RaMIZZc08tg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Josey Wales Defeats Captain Terrill"
+      },
+      {
+        "source": "-xab2fkvTkE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Turn Back - Movie Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xB9x-sSn1_k",
+        "title": "Making Of — El fuera de la ley (Serious Feather)",
+        "description": "Behind the Scenes: The Outlaw Josey Wales (Eastwood, 1976) with Clint Eastwood and Chief Dan George"
+      },
+      {
+        "ytId": "YvXl6Ij-LhQ",
+        "title": "4K Ultra HD Movie Trailer"
+      },
+      {
+        "ytId": "_MvhJIq4FIk",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "RaMIZZc08tg",
+        "title": "Josey Wales Defeats Captain Terrill"
+      },
+      {
+        "ytId": "-xab2fkvTkE",
+        "title": "Turn Back - Movie Clip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0063811",
+    "type": "movie",
+    "name": "El más valiente entre mil",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7BunneihstY1BXQIWEYQ3utXUXf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u6QeHLm3NNAYwVzFnIiHtjqXowQ.jpg",
+    "releaseInfo": "1967",
+    "description": "Will Penny es un vaquero veterano que se encarga de vigilar las lindes de un gran rancho. Un día, al regresar a su cabaña en las montañas, descubre que ha sido ocupada por una mujer que se dirigía a Oregón con su hijo para reunirse con su marido, pero que ha sido abandonada por su guía. Incapaz de echarlos en medio del crudo invierno, accede a compartir la cabaña con ellos.",
+    "genres": [
+      "Western",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0063811",
+    "trailers": [
+      {
+        "source": "YOQSmbSyLek",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El más valiente entre mil (Serious Feather)",
+        "description": "Behind the Scenes: Will Penny (Gries, 1967) with Charlton Heston and Joan Hackett"
+      },
+      {
+        "source": "XA1CdNzjMM0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Will Penny - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YOQSmbSyLek",
+        "title": "Making Of — El más valiente entre mil (Serious Feather)",
+        "description": "Behind the Scenes: Will Penny (Gries, 1967) with Charlton Heston and Joan Hackett"
+      },
+      {
+        "ytId": "XA1CdNzjMM0",
+        "title": "Will Penny - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0072281",
+    "type": "movie",
+    "name": "Los tres mosqueteros. Los diamantes de la reina",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cHAf36HKT29Ae5x8JGLhZRcn5ys.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ljZtX8UZhGOOpQrgtcqSwPTTZJv.jpg",
+    "releaseInfo": "1973",
+    "description": "Francia, siglo XVII. El joven y valeroso D'Artagnan se dirige a París para cumplir su sueño de ingresar en el cuerpo de los mosqueteros. Al llegar tiene un enfrentamiento con Athos, Porthos y Aramis, sin sospechar quiénes son. A continuación, se entera de que el Cardenal Richelieu ha disuelto la guardia de los mosqueteros, a pesar de lo cual ellos, con la ayuda de D'Artagnan, están decididos a seguir protegiendo al rey Luis XIII de las intrigas del Cardenal.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0072281",
+    "trailers": [
+      {
+        "source": "UzKDyFy2cTE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los tres mosqueteros. Los diamantes de la reina (Serious Feather)",
+        "description": "Behind the Scenes: The Three Musketeers (Lester, 1973) with Michael York and Raquel Welch"
+      },
+      {
+        "source": "_-LfUtHnEBY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Three Musketeers Theatrical Trailer"
+      },
+      {
+        "source": "Ubpu8IGJpNc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Three Musketeers (1973) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UzKDyFy2cTE",
+        "title": "Making Of — Los tres mosqueteros. Los diamantes de la reina (Serious Feather)",
+        "description": "Behind the Scenes: The Three Musketeers (Lester, 1973) with Michael York and Raquel Welch"
+      },
+      {
+        "ytId": "_-LfUtHnEBY",
+        "title": "The Three Musketeers Theatrical Trailer"
+      },
+      {
+        "ytId": "Ubpu8IGJpNc",
+        "title": "The Three Musketeers (1973) Original Trailer [HD]"
+      }
+    ]
+  }
+}

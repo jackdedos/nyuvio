@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0081633",
+    "type": "movie",
+    "name": "Los héroes del tiempo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mU1A4f9T8rfE7hBERz6mN5jT6v4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qKERrt3UU1ml8Q9zdsLPpoQ5r3.jpg",
+    "releaseInfo": "1981",
+    "description": "A Kevin, un chico con una imaginación desbordante, una noche lo despierta un grupo de enanos que sale de su propio armario. Estos personajes eran antiguos criados del \"Ser Supremo\", pero, cansados de trabajar para él, decidieron robarle un mapa para poder viajar a través del tiempo y del espacio con la intención de robar grandes tesoros en distintas épocas. Además, sus viajes les han permitido conocer a diversos personajes históricos: Napoleón, Agamenón, el rey de Micenas, e incluso Robin Hood.",
+    "genres": [
+      "Familia",
+      "Fantasía",
+      "Ciencia ficción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0081633",
+    "trailers": [
+      {
+        "source": "qzoYZkyoMVg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los héroes del tiempo (Serious Feather)",
+        "description": "Behind the Scenes: Time Bandits (Gilliam, 1981) with David Rappaport and David Warner"
+      },
+      {
+        "source": "0J27T4s3S94",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "oBWBPJSW0AE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Time Bandits ≣ 1981 ≣ Trailer #1"
+      },
+      {
+        "source": "vioocIR0gHQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Time Bandits (1981) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qzoYZkyoMVg",
+        "title": "Making Of — Los héroes del tiempo (Serious Feather)",
+        "description": "Behind the Scenes: Time Bandits (Gilliam, 1981) with David Rappaport and David Warner"
+      },
+      {
+        "ytId": "0J27T4s3S94",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "oBWBPJSW0AE",
+        "title": "Time Bandits ≣ 1981 ≣ Trailer #1"
+      },
+      {
+        "ytId": "vioocIR0gHQ",
+        "title": "Time Bandits (1981) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

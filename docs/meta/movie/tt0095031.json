@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0095031",
+    "type": "movie",
+    "name": "Un par de seductores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dzoavZcv9EnNhqHKAMN9Hcw16u7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cDDH3WzL2qqpGB45NNolZhRJRBA.jpg",
+    "releaseInfo": "1988",
+    "description": "Lawrence Jamieson (Caine), seductor profesional que opera en la Riviera francesa, donde estafa a mujeres ricas, observa con desagrado cómo lo imita Freddy Benson (Martin), un advenedizo que pone en peligro su agradable y fácil modo de ganarse la vida. La competencia entre ambos dará lugar a las más disparatadas aventuras. Divertido filme de timadores.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0095031",
+    "trailers": [
+      {
+        "source": "D4qnl8K8aMg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un par de seductores (Serious Feather)",
+        "description": "Behind the Scenes: Dirty Rotten Scoundrels (Oz, 1988) with Michael Caine and Steve Martin"
+      },
+      {
+        "source": "jb8ialk-J4c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "DIRTY ROTTEN SCOUNDRELS (1988) | Official Trailer | MGM"
+      },
+      {
+        "source": "exqXoi878M4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "8Ff8IuggqzQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bailing Out Freddie"
+      },
+      {
+        "source": "i2IZMHrA9iA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Wheelchair Con"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "D4qnl8K8aMg",
+        "title": "Making Of — Un par de seductores (Serious Feather)",
+        "description": "Behind the Scenes: Dirty Rotten Scoundrels (Oz, 1988) with Michael Caine and Steve Martin"
+      },
+      {
+        "ytId": "jb8ialk-J4c",
+        "title": "DIRTY ROTTEN SCOUNDRELS (1988) | Official Trailer | MGM"
+      },
+      {
+        "ytId": "exqXoi878M4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "8Ff8IuggqzQ",
+        "title": "Bailing Out Freddie"
+      },
+      {
+        "ytId": "i2IZMHrA9iA",
+        "title": "The Wheelchair Con"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0169547",
+    "type": "movie",
+    "name": "American Beauty",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wdXHzwh4DCifigYD50YEYM6CJS3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kEA3iOrV1DpHQ3Z01Q28y2Qoc89.jpg",
+    "releaseInfo": "1999",
+    "description": "Divertida, inquietante y sorprendente incursión en la América suburbana a través de las vidas de Lester y Carolyn, una pareja perteneciente a la clase medio-alta cuyo matrimonio -y cuyas vidas- lentamente se deshacen. Carolyn odia a su marido, su hija lo desprecia y su jefe está a punto de despedirlo. Así que Lester decide cambiar algunas cosas en su vida; a medida que va siendo más libre, consigue ser más feliz, lo que enfurece más a su esposa y a su hija.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0169547",
+    "trailers": [
+      {
+        "source": "0iHmHnZcPLE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — American Beauty (Serious Feather)",
+        "description": "Behind the Scenes: American Beauty (Mendes, 1999) with Kevin Spacey and Annette Bening"
+      },
+      {
+        "source": "CQH51MGFwpY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "American Beauty (1999) Trailer Subtitulado"
+      },
+      {
+        "source": "XCxzXblZyfQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "ID8Z5qYSyI4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer 2"
+      },
+      {
+        "source": "3ycmmJ6rxA8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0iHmHnZcPLE",
+        "title": "Making Of — American Beauty (Serious Feather)",
+        "description": "Behind the Scenes: American Beauty (Mendes, 1999) with Kevin Spacey and Annette Bening"
+      },
+      {
+        "ytId": "CQH51MGFwpY",
+        "title": "American Beauty (1999) Trailer Subtitulado"
+      },
+      {
+        "ytId": "XCxzXblZyfQ",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "ID8Z5qYSyI4",
+        "title": "Theatrical Trailer 2"
+      },
+      {
+        "ytId": "3ycmmJ6rxA8",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

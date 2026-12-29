@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0058213",
+    "type": "movie",
+    "name": "Canción de cuna para un cadáver",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tB6lSTZVEiWnrGxrb6cAxP5uoJj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oe9YRZv9FTtOJ9IKbJxyh23MYO1.jpg",
+    "releaseInfo": "1964",
+    "description": "Cuando el Estado intenta expropiar su plantación para construir una autopista, Charlotte Hollis, una solterona acaudalada del Sur que lleva treinta años recluida llorando la muerte del hombre que amó, pide ayuda a su prima Miriam y a su viejo amigo Drew.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0058213",
+    "trailers": [
+      {
+        "source": "lGc_COI7jaQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Canción de cuna para un cadáver (Serious Feather)",
+        "description": "Behind the Scenes: Hush...Hush, Sweet Charlotte (Aldrich, 1964) with Bette Davis"
+      },
+      {
+        "source": "-NHC-Re-kfo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Masters of Cinema Trailer"
+      },
+      {
+        "source": "3-X39vcwi1g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hush... Hush, Sweet Charlotte ≣ 1964 ≣ Trailer #2"
+      },
+      {
+        "source": "cDtJ9sar-bM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hush... Hush, Sweet Charlotte ≣ 1964 ≣ Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lGc_COI7jaQ",
+        "title": "Making Of — Canción de cuna para un cadáver (Serious Feather)",
+        "description": "Behind the Scenes: Hush...Hush, Sweet Charlotte (Aldrich, 1964) with Bette Davis"
+      },
+      {
+        "ytId": "-NHC-Re-kfo",
+        "title": "Masters of Cinema Trailer"
+      },
+      {
+        "ytId": "3-X39vcwi1g",
+        "title": "Hush... Hush, Sweet Charlotte ≣ 1964 ≣ Trailer #2"
+      },
+      {
+        "ytId": "cDtJ9sar-bM",
+        "title": "Hush... Hush, Sweet Charlotte ≣ 1964 ≣ Trailer #1"
+      }
+    ]
+  }
+}
