@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt10288566",
+    "type": "movie",
+    "name": "Otra ronda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fIsfoGihrmtOQZ7JtgxOc59V9ix.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a2pPepVPtKY7E4XEkT7W3ZxUOY5.jpg",
+    "releaseInfo": "2020",
+    "description": "Cuatro profesores de instituto se embarcan en un experimento sociológico en el que cada uno de ellos deberá mantener la tasa de alcohol en su cuerpo al mismo nivel, durante su vida diaria, intentando demostrar de esa manera que pueden mejorar en todos los aspectos de su vida.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt10288566",
+    "trailers": [
+      {
+        "source": "tK_-UbKH53o",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Otra ronda",
+        "description": "El último programa: 'Otra ronda' de Thomas Vinterberg"
+      },
+      {
+        "source": "PbMZ6KprSI4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "OTRA RONDA"
+      },
+      {
+        "source": "xlwAgvn1e5E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ANOTHER ROUND - Starring Mads Mikkelsen"
+      },
+      {
+        "source": "p0dWIbY1XrY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Another Round (2020) Teaser Trailer – In Cinemas Now"
+      },
+      {
+        "source": "7dKlv1I8XmE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Best scenes from ANOTHER ROUND Starring Mads Mikkelsen"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tK_-UbKH53o",
+        "title": "El último programa — Otra ronda",
+        "description": "El último programa: 'Otra ronda' de Thomas Vinterberg"
+      },
+      {
+        "ytId": "PbMZ6KprSI4",
+        "title": "OTRA RONDA"
+      },
+      {
+        "ytId": "xlwAgvn1e5E",
+        "title": "ANOTHER ROUND - Starring Mads Mikkelsen"
+      },
+      {
+        "ytId": "p0dWIbY1XrY",
+        "title": "Another Round (2020) Teaser Trailer – In Cinemas Now"
+      },
+      {
+        "ytId": "7dKlv1I8XmE",
+        "title": "Best scenes from ANOTHER ROUND Starring Mads Mikkelsen"
+      }
+    ]
+  }
+}

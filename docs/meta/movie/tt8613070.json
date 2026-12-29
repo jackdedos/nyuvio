@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt8613070",
+    "type": "movie",
+    "name": "Retrato de una mujer en llamas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iFEBLWA0nnkIuqN1hEKhRpKa7UI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ivJ5UzT6IzucLVfbZwCCwiJJoBz.jpg",
+    "releaseInfo": "2019",
+    "description": "Año 20\n\nBretaña francesa, 1770. Marianne es una pintora que debe realizar el retrato matrimonial de Héloïse, una joven que acaba de dejar el convento. Héloïse no acepta su destino como mujer casada y se niega a posar, por lo que Marianne debe trabajar en secreto. Para ello, se hace pasar por dama de compañía, para así observarla de día y pintarla de noche. Su relación se vuelve más intensa a medida que comparten juntas los últimos momentos de libertad de Héloïse antes de su boda.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt8613070",
+    "trailers": [
+      {
+        "source": "2-vmz5TWsow",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Retrato de una mujer en llamas",
+        "description": "El último programa: 'Retrato de una mujer en llamas' de Céline Sciamma"
+      },
+      {
+        "source": "X1Z-_QG-0Gw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "RETRATO DE UNA MUJER EN LLAMAS | Tráiler oficial en español"
+      },
+      {
+        "source": "R-fQPTwma9o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "Bn_-YoG69Sw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "xUF1tjxV2P0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "One-Week Limited Engagement in NY & LA"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2-vmz5TWsow",
+        "title": "El último programa — Retrato de una mujer en llamas",
+        "description": "El último programa: 'Retrato de una mujer en llamas' de Céline Sciamma"
+      },
+      {
+        "ytId": "X1Z-_QG-0Gw",
+        "title": "RETRATO DE UNA MUJER EN LLAMAS | Tráiler oficial en español"
+      },
+      {
+        "ytId": "R-fQPTwma9o",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "Bn_-YoG69Sw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "xUF1tjxV2P0",
+        "title": "One-Week Limited Engagement in NY & LA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0037387",
+    "type": "movie",
+    "name": "La torre de los siete jorobados",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iVymYeVZ2uO0UZmhLpzdepQKmh8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9RqaH5kQ00irgaL9DPeT4saslJb.jpg",
+    "releaseInfo": "1944",
+    "description": "En Madrid, España, a finales del siglo XIX, el joven y atolondrado Basilio parece ser la única persona que percibe la espectral presencia del profesor Robinsón de Mantua, que le ruega que cuide de su sobrina Inés, pues la acecha un grave peligro.",
+    "genres": [
+      "Comedia",
+      "Fantasía",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0037387",
+    "trailers": [
+      {
+        "source": "c0V3iNBCFlY",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — La torre de los siete jorobados",
+        "description": "El último programa 'La torre de los siete jorobados' de Edgar Neville"
+      },
+      {
+        "source": "FXEr8fuqi4Y",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La torre de los siete jorobados (1944) de Edgar Neville (El Despotricador Cinéfilo)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "c0V3iNBCFlY",
+        "title": "El último programa — La torre de los siete jorobados",
+        "description": "El último programa 'La torre de los siete jorobados' de Edgar Neville"
+      },
+      {
+        "ytId": "FXEr8fuqi4Y",
+        "title": "La torre de los siete jorobados (1944) de Edgar Neville (El Despotricador Cinéfilo)"
+      }
+    ]
+  }
+}

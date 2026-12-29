@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt2735996",
+    "type": "movie",
+    "name": "Nadie quiere la noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5hRfayy18L0qeIUopSFleNvxo7V.jpg",
+    "releaseInfo": "2015",
+    "description": "Isla de Ellesmere, norte de Canadá, 1908. Josephine, una mujer valiente pero ingenua, emprende un peligroso viaje por inhóspitas regiones en busca de su esposo, el explorador Robert Peary, que intenta encontrar una ruta hacia el Polo Norte.",
+    "genres": [
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt2735996",
+    "trailers": [
+      {
+        "source": "TUpoGk1_20Q",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Nadie quiere la noche",
+        "description": "El último programa 'Nadie quiere la noche' y 'Un amor' de Isabel Coixet"
+      },
+      {
+        "source": "3KJwXhVZddc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Berlinale 2015: Nobody wants the night - Trailer"
+      },
+      {
+        "source": "RiVzbPxmCEg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TUpoGk1_20Q",
+        "title": "El último programa — Nadie quiere la noche",
+        "description": "El último programa 'Nadie quiere la noche' y 'Un amor' de Isabel Coixet"
+      },
+      {
+        "ytId": "3KJwXhVZddc",
+        "title": "Berlinale 2015: Nobody wants the night - Trailer"
+      },
+      {
+        "ytId": "RiVzbPxmCEg",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

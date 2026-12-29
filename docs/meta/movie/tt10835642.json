@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt10835642",
+    "type": "movie",
+    "name": "Chavalas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/x6AG1U0zK5R0rR2tr8Nhr2LYpV4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gnjiQSM8jEbPsR9RFwPkA11EV2D.jpg",
+    "releaseInfo": "2021",
+    "description": "Marta, Desi, Soraya y Bea, amigas inseparables en la adolescencia, vuelven a encontrarse en el barrio para revivir una auténtica y tragicómica amistad. Una realidad que las obligará a enfrentarse a aquellas adolescentes que fueron y a las mujeres que quieren ser. Casi sin darse cuenta, se ayudarán a tomar decisiones importantes en sus vidas. El paso del tiempo y lo distintas que son no será excusa para que su amistad prevalezca sobre todo lo demás.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt10835642",
+    "trailers": [
+      {
+        "source": "A0lMgGeNExo",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Chavalas",
+        "description": "El último programa 'Chavalas' de Carol Rodríguez Colás"
+      },
+      {
+        "source": "6to3PdHnMPA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "CHAVALAS. Tráiler oficial. 3 de septiembre en cines"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "A0lMgGeNExo",
+        "title": "El último programa — Chavalas",
+        "description": "El último programa 'Chavalas' de Carol Rodríguez Colás"
+      },
+      {
+        "ytId": "6to3PdHnMPA",
+        "title": "CHAVALAS. Tráiler oficial. 3 de septiembre en cines"
+      }
+    ]
+  }
+}

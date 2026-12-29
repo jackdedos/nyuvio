@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt26744818",
+    "type": "movie",
+    "name": "Un amor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/34VeLVwFihUvhlqk8U7QiNlbbkU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aU8POCo7adWGBObJjV6wQUyyo60.jpg",
+    "releaseInfo": "2023",
+    "description": "Nat, una joven e inexperta traductora, acaba de mudarse. Su casero, que le regala un perro como gesto de bienvenida, no tardará en mostrar su verdadera cara, y los conflictos en torno a la casa alquilada —una construcción pobre, llena de grietas y goteras— se convertirán en una verdadera obsesión para ella.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt26744818",
+    "trailers": [
+      {
+        "source": "TUpoGk1_20Q",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Un amor",
+        "description": "El último programa 'Nadie quiere la noche' y 'Un amor' de Isabel Coixet"
+      },
+      {
+        "source": "x__7f5grhRs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "UN AMOR de Isabel Coixet"
+      },
+      {
+        "source": "VmgeP_gAR38",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "UN AMOR de Isabel Coixet"
+      },
+      {
+        "source": "DEEc_cn6z9c",
+        "type": "Clip",
+        "lang": "es",
+        "name": "UN AMOR - PRIMERAS IMÁGENES"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TUpoGk1_20Q",
+        "title": "El último programa — Un amor",
+        "description": "El último programa 'Nadie quiere la noche' y 'Un amor' de Isabel Coixet"
+      },
+      {
+        "ytId": "x__7f5grhRs",
+        "title": "UN AMOR de Isabel Coixet"
+      },
+      {
+        "ytId": "VmgeP_gAR38",
+        "title": "UN AMOR de Isabel Coixet"
+      },
+      {
+        "ytId": "DEEc_cn6z9c",
+        "title": "UN AMOR - PRIMERAS IMÁGENES"
+      }
+    ]
+  }
+}

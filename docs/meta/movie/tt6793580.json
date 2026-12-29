@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt6793580",
+    "type": "movie",
+    "name": "Campeones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8s231Ufkl9jF2JVnoZtQUxPXsSl.jpg",
+    "releaseInfo": "2018",
+    "description": "Marco, un entrenador profesional de baloncesto, se encuentra un día, en medio de una crisis personal, entrenando a un equipo compuesto por personas con discapacidad intelectual. Lo que comienza como un problema se acaba convirtiendo en una lección de vida.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt6793580",
+    "trailers": [
+      {
+        "source": "TqxB_T1Ki9I",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Campeones",
+        "description": "El último programa 'Campeones' de Javier Fesser"
+      },
+      {
+        "source": "a3e0hWT09YY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "CAMPEONES - Tráiler 1 (UNIVERSAL) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TqxB_T1Ki9I",
+        "title": "El último programa — Campeones",
+        "description": "El último programa 'Campeones' de Javier Fesser"
+      },
+      {
+        "ytId": "a3e0hWT09YY",
+        "title": "CAMPEONES - Tráiler 1 (UNIVERSAL) HD"
+      }
+    ]
+  }
+}

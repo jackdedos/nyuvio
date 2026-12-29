@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2278871",
+    "type": "movie",
+    "name": "La vida de Adèle",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/en27JWtPoF2nsWPqFoI8lj3y66d.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bEmPrq7Y4MubVATOCtOacY3eXQ5.jpg",
+    "releaseInfo": "2013",
+    "description": "Adèle tiene quince años y sabe que lo normal es salir con chicos, pero tiene dudas sobre su sexualidad. Una noche conoce y se enamora inesperadamente de Emma, una joven con el pelo azul. La atracción que despierta en ella una mujer que le muestra el camino del deseo y la madurez, hará que Adèle tenga que sufrir los juicios y prejuicios de familiares y amigos. Adaptación de la novela gráfica \"Blue\", de Julie Maroh.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt2278871",
+    "trailers": [
+      {
+        "source": "HDtoytJyqK8",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — La vida de Adèle",
+        "description": "El último programa 'La vida de Adèle' de Abdellatif Kechiche"
+      },
+      {
+        "source": "J_ekBcdPzIk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blue Is the Warmest Color - Red Band Trailer | HD | IFC Films"
+      },
+      {
+        "source": "qOiug_u7Wns",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blue is the Warmest Colour (2014) Official Trailer"
+      },
+      {
+        "source": "aQGSlVJgGlI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blue is the Warmest Color - US Theatrical Trailer | HD | Sundance Selects"
+      },
+      {
+        "source": "JviWJYxKNCs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip: Blue is the Warmest Color, \"Bench\" (NYFF51)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HDtoytJyqK8",
+        "title": "El último programa — La vida de Adèle",
+        "description": "El último programa 'La vida de Adèle' de Abdellatif Kechiche"
+      },
+      {
+        "ytId": "J_ekBcdPzIk",
+        "title": "Blue Is the Warmest Color - Red Band Trailer | HD | IFC Films"
+      },
+      {
+        "ytId": "qOiug_u7Wns",
+        "title": "Blue is the Warmest Colour (2014) Official Trailer"
+      },
+      {
+        "ytId": "aQGSlVJgGlI",
+        "title": "Blue is the Warmest Color - US Theatrical Trailer | HD | Sundance Selects"
+      },
+      {
+        "ytId": "JviWJYxKNCs",
+        "title": "Clip: Blue is the Warmest Color, \"Bench\" (NYFF51)"
+      }
+    ]
+  }
+}

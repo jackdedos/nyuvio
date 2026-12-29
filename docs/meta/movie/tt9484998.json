@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt9484998",
+    "type": "movie",
+    "name": "Palm Springs",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eYNS3rNpLDxx5NJ16dwczAf4a7e.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/d7JUXVvjvVCXWs1mlpyO5ESdWdT.jpg",
+    "releaseInfo": "2020",
+    "description": "Cuando el desenfadado Nyles y su reticente dama de honor Sarah tienen la oportunidad de encontrarse en una boda de Palm Springs, las cosas se complican al verse incapaces de escapar del lugar y el uno del otro",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt9484998",
+    "trailers": [
+      {
+        "source": "VtibmwwyaJc",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Palm Springs",
+        "description": "El último programa 'Palm Springs' de Max Barbakow"
+      },
+      {
+        "source": "K67K5aY3n3o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Palm Springs en castellano"
+      },
+      {
+        "source": "CpBLtXduh_k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer (Official)"
+      },
+      {
+        "source": "Zd7Uz_-5SDY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Nyles Gives The Perfect Wedding Speech"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VtibmwwyaJc",
+        "title": "El último programa — Palm Springs",
+        "description": "El último programa 'Palm Springs' de Max Barbakow"
+      },
+      {
+        "ytId": "K67K5aY3n3o",
+        "title": "Trailer Palm Springs en castellano"
+      },
+      {
+        "ytId": "CpBLtXduh_k",
+        "title": "Trailer (Official)"
+      },
+      {
+        "ytId": "Zd7Uz_-5SDY",
+        "title": "Nyles Gives The Perfect Wedding Speech"
+      }
+    ]
+  }
+}

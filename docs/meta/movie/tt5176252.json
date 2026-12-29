@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt5176252",
+    "type": "movie",
+    "name": "La llamada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1HvtsruMolE6w59HETXMfInc2DA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/msj2VmaHEvJ0cKLZkdMLE6AO5dc.jpg",
+    "releaseInfo": "2017",
+    "description": "María y Susana son dos jóvenes que pasan el verano en un campamento de monjas en Segovia, un lugar aislado y rodeado de naturaleza. Pero las chicas quieren divertirse y, como buenas amantes de la fiesta y el electro latino, se van por la noche de ruta por las discotecas cercanas, intentando que las hermanas Bernarda y Milagros no descubran sus salidas. Una noche, tras haberlo dado todo en la pista de baile, a María se le aparece el mismísimo Dios, que tratará de cautivarla con música de Whitney Houston. Mientras ella vive su particular viaje de redescubrimiento, su amiga Susana también experimentará una revelación. Así, las cuatro mujeres harán grandes descubrimientos sobre ellas mismas y el mundo que las rodea.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt5176252",
+    "trailers": [
+      {
+        "source": "wXUrjcWuO8o",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — La llamada",
+        "description": "El último programa: 'La llamada' de Los Javis"
+      },
+      {
+        "source": "--iC9GzoZEU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Llamada - Tráiler oficial - ¡En cines 29 de septiembre!"
+      },
+      {
+        "source": "WJooYRR2vCQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Holy Camp Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wXUrjcWuO8o",
+        "title": "El último programa — La llamada",
+        "description": "El último programa: 'La llamada' de Los Javis"
+      },
+      {
+        "ytId": "--iC9GzoZEU",
+        "title": "La Llamada - Tráiler oficial - ¡En cines 29 de septiembre!"
+      },
+      {
+        "ytId": "WJooYRR2vCQ",
+        "title": "Holy Camp Trailer"
+      }
+    ]
+  }
+}

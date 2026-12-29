@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt8406738",
+    "type": "movie",
+    "name": "Ventajas de viajar en tren",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6C8uJnxoBZVYY7iueExVL423RLI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/enP0oniuGoWgVe2639Q3TjuYTnd.jpg",
+    "releaseInfo": "2019",
+    "description": "Después de internar a su trastornado marido en un remoto hospital psiquiátrico, la editora de libros Helga Pato regresa a casa en tren, donde conoce a un hombre misterioso que dice ser psiquiatra.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt8406738",
+    "trailers": [
+      {
+        "source": "s6h1aiM6KSg",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Ventajas de viajar en tren",
+        "description": "El último programa 'Ventajas de viajar en tren' de Aritz Moreno"
+      },
+      {
+        "source": "FgS_tWjkLN4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "6K89j7lleB8",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Teaser"
+      },
+      {
+        "source": "tF3aV5G_VGA",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Teaser"
+      },
+      {
+        "source": "3H2l1Vk_yY8",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Gárate y Rosa"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "s6h1aiM6KSg",
+        "title": "El último programa — Ventajas de viajar en tren",
+        "description": "El último programa 'Ventajas de viajar en tren' de Aritz Moreno"
+      },
+      {
+        "ytId": "FgS_tWjkLN4",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "6K89j7lleB8",
+        "title": "Teaser"
+      },
+      {
+        "ytId": "tF3aV5G_VGA",
+        "title": "Teaser"
+      },
+      {
+        "ytId": "3H2l1Vk_yY8",
+        "title": "Gárate y Rosa"
+      }
+    ]
+  }
+}

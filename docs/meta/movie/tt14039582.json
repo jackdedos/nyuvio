@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt14039582",
+    "type": "movie",
+    "name": "Drive my car",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iGm0oHpKzFo7z73z82KL1cy9iMX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r6aqhlmJmu8Dv5E7QYEruaEXKYm.jpg",
+    "releaseInfo": "2021",
+    "description": "Pese a no ser capaz de recuperarse de un drama personal, Yusuke Kafuku, actor y director de teatro, acepta montar la obra 'Tío Vania' en un festival de Hiroshima. Allí, conoce a Misaki, una joven reservada que le han asignado como chófer. A medida que pasan los trayectos, la sinceridad creciente de sus conversaciones les obliga a enfrentarse a su pasado.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt14039582",
+    "trailers": [
+      {
+        "source": "b2kgT0wxQ4Y",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Drive My Car",
+        "description": "El último programa 'Drive My Car' de Ryûsuke Hamaguchi"
+      },
+      {
+        "source": "oQ6bRIe0dMo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler en español"
+      },
+      {
+        "source": "uGm4Dnyn1_g",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler en VOSE"
+      },
+      {
+        "source": "YyDSxD51WRE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "6BPKPb_RTwI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "b2kgT0wxQ4Y",
+        "title": "El último programa — Drive My Car",
+        "description": "El último programa 'Drive My Car' de Ryûsuke Hamaguchi"
+      },
+      {
+        "ytId": "oQ6bRIe0dMo",
+        "title": "Tráiler en español"
+      },
+      {
+        "ytId": "uGm4Dnyn1_g",
+        "title": "Tráiler en VOSE"
+      },
+      {
+        "ytId": "YyDSxD51WRE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "6BPKPb_RTwI",
+        "title": "Official US Trailer"
+      }
+    ]
+  }
+}

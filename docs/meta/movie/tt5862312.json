@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt5862312",
+    "type": "movie",
+    "name": "Verónica",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oM2F7l8zNXV12Obe48IpQbH3crK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uBgibL16LuvsEmqOSfj19uTDnOP.jpg",
+    "releaseInfo": "2017",
+    "description": "Está inspirada en el único caso en la historia que la policía española clasifica como sobrenatural y queda sin resolver hasta la fecha.  Durante un eclipse total de sol, Verónica y dos amigas deciden hacer una ouija para invocar el espíritu de su padre. Después de romperse la ouija, Verónica entra en una especie de trance y se desmaya ante el pavor de sus amigos. Una vez recuperada, empieza a percibir cosas extrañas en su hogar que le hacen pensar que trajo a su padre de vuelta al mundo de los vivos.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt5862312",
+    "trailers": [
+      {
+        "source": "eWKNE8Iv0HM",
+        "type": "El último programa",
+        "lang": "es",
+        "name": "El último programa — Verónica",
+        "description": "El último programa 'Verónica' de Paco Plaza"
+      },
+      {
+        "source": "wNlMIvKnjOQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "VERÓNICA. Tráiler Oficial HD. Ya en cines."
+      },
+      {
+        "source": "NBPIP_EE5Mg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "VERÓNICA, dirigida por Paco Plaza. Teaser Tráiler Oficial HD. Ya en cines."
+      },
+      {
+        "source": "lQW5I5tCy28",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "🎥 VERONICA (2017) | Full Movie Trailer in Full HD | 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eWKNE8Iv0HM",
+        "title": "El último programa — Verónica",
+        "description": "El último programa 'Verónica' de Paco Plaza"
+      },
+      {
+        "ytId": "wNlMIvKnjOQ",
+        "title": "VERÓNICA. Tráiler Oficial HD. Ya en cines."
+      },
+      {
+        "ytId": "NBPIP_EE5Mg",
+        "title": "VERÓNICA, dirigida por Paco Plaza. Teaser Tráiler Oficial HD. Ya en cines."
+      },
+      {
+        "ytId": "lQW5I5tCy28",
+        "title": "🎥 VERONICA (2017) | Full Movie Trailer in Full HD | 1080p"
+      }
+    ]
+  }
+}
