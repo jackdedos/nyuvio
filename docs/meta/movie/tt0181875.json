@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0181875",
+    "type": "movie",
+    "name": "Casi famosos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2fEy9iTquhFy3aB2XACKjQ6wGRh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AqLtFRKVX2G0ghMnMnQoSGan4pY.jpg",
+    "releaseInfo": "2000",
+    "description": "Homenaje al rock de los 70. Gracias a sus buenas críticas musicales, un adolescente que aspira a ser periodista es contratado por la revista \"Rolling Stone\" para cubrir la gira de una famosa banda. A pesar de su juventud y de la oposición de su madre, el chico vivirá con los músicos y sus fans una aventura inolvidable. Basada en la propia experiencia de Crowe.",
+    "genres": [
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0181875",
+    "trailers": [
+      {
+        "source": "BPKVq1zbWWg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Casi famosos (BonusFeaturesDVD)",
+        "description": "Almost Famous (2000) | The Making Of Documentary DVD (Bonus Features)"
+      },
+      {
+        "source": "4U07rtBNa2g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "6iyp0qcf7-w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "klinRidgXko",
+        "type": "Clip",
+        "lang": "en",
+        "name": "If you never take it seriously, you never get hurt."
+      },
+      {
+        "source": "YS4MHu4FChE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Honey, You're Too Sweet For Rock and Rock\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BPKVq1zbWWg",
+        "title": "Making Of — Casi famosos (BonusFeaturesDVD)",
+        "description": "Almost Famous (2000) | The Making Of Documentary DVD (Bonus Features)"
+      },
+      {
+        "ytId": "4U07rtBNa2g",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "6iyp0qcf7-w",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "klinRidgXko",
+        "title": "If you never take it seriously, you never get hurt."
+      },
+      {
+        "ytId": "YS4MHu4FChE",
+        "title": "\"Honey, You're Too Sweet For Rock and Rock\""
+      }
+    ]
+  }
+}

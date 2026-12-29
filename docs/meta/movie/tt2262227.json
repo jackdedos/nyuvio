@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "id": "tt2262227",
+    "type": "movie",
+    "name": "El libro de la vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k669nOalwu7NKhW7aWNJKN7Nxvi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/b0XkgWgCBurkCZdNXp7kEZdgxEi.jpg",
+    "releaseInfo": "2014",
+    "description": "La película cuenta el viaje de Manolo, un joven torero que se debate entre cumplir con las expectativas de su familia o seguir su corazón y dedicarse a su verdadera pasión: la música. Antes de escoger el camino que seguirá, emprende una aventura recorriendo tres mundos fantásticos, donde tendrá que superar sus peores miedos.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt2262227",
+    "trailers": [
+      {
+        "source": "Bf5GVegs4rE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El libro de la vida (Un Análisis a fondo de El Libro de la Vida, ContenidoExtra)",
+        "description": "Como se hizo: El Libro de la Vida 1/3 - Un Análisis a fondo de El Libro de la Vida (SUB. EN ESPAÑOL)"
+      },
+      {
+        "source": "QnOujvn1ZSQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El libro de la vida (Carpinteros Digitales, ContenidoExtra)",
+        "description": "Como se hizo: El Libro de la Vida 2/3 - Carpinteros Digitales (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "BqYE6c4RzkY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El libro de la vida (La Música de la Vida, ContenidoExtra)",
+        "description": "Como se hizo: El Libro de la Vida 3/3 - La Música de la Vida (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "_i69CJc1BgE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Book of Life Official Trailer #1 (2014) - Channing Tatum, Zoe Saldana Animated Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Bf5GVegs4rE",
+        "title": "Making Of — El libro de la vida (Un Análisis a fondo de El Libro de la Vida, ContenidoExtra)",
+        "description": "Como se hizo: El Libro de la Vida 1/3 - Un Análisis a fondo de El Libro de la Vida (SUB. EN ESPAÑOL)"
+      },
+      {
+        "ytId": "QnOujvn1ZSQ",
+        "title": "Making Of — El libro de la vida (Carpinteros Digitales, ContenidoExtra)",
+        "description": "Como se hizo: El Libro de la Vida 2/3 - Carpinteros Digitales (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "BqYE6c4RzkY",
+        "title": "Making Of — El libro de la vida (La Música de la Vida, ContenidoExtra)",
+        "description": "Como se hizo: El Libro de la Vida 3/3 - La Música de la Vida (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "_i69CJc1BgE",
+        "title": "The Book of Life Official Trailer #1 (2014) - Channing Tatum, Zoe Saldana Animated Movie HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "id": "tt0119282",
+    "type": "movie",
+    "name": "Hércules",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iwjP7ImLzXZjKHnCUChJThEtNJG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oG9dcGSSu13fjFp1Uly15ZXjRKV.jpg",
+    "releaseInfo": "1997",
+    "description": "Hércules, el hijo de Hera y el dios Zeus, es robado del Olimpo por los secuaces de Hades, que tienen la misión de despojarle de su inmortalidad. Hércules crecerá en un mundo de mortales hasta que le llegue la hora de regresar al Olimpo.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía",
+      "Aventura",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0119282",
+    "trailers": [
+      {
+        "source": "hFB9yctl6tk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hércules (ContenidoExtra)",
+        "description": "Como se hizo: Hércules (1997) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "mXRDoJqg5Oo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hercules - 1997 Theatrical Trailer #1 (35mm 4K)"
+      },
+      {
+        "source": "Oc3Knq2jXRQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hercules - Sneak Peek #3 (April 15, 1997)"
+      },
+      {
+        "source": "67gHAchsUW8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hercules - Sneak Peek #2 (February 4, 1997)"
+      },
+      {
+        "source": "pLLYA6KIjq0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hercules - 1998 VHS Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hFB9yctl6tk",
+        "title": "Making Of — Hércules (ContenidoExtra)",
+        "description": "Como se hizo: Hércules (1997) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "mXRDoJqg5Oo",
+        "title": "Hercules - 1997 Theatrical Trailer #1 (35mm 4K)"
+      },
+      {
+        "ytId": "Oc3Knq2jXRQ",
+        "title": "Hercules - Sneak Peek #3 (April 15, 1997)"
+      },
+      {
+        "ytId": "67gHAchsUW8",
+        "title": "Hercules - Sneak Peek #2 (February 4, 1997)"
+      },
+      {
+        "ytId": "pLLYA6KIjq0",
+        "title": "Hercules - 1998 VHS Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0037017",
+    "type": "movie",
+    "name": "Náufragos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9oeYBuG7Ev2NwuBmJcpxpY2PR2e.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/X5kdpMCowusOsub7jSHSnALysp.jpg",
+    "releaseInfo": "1944",
+    "description": "Durante la Segunda Guerra Mundial, ocho supervivientes de un barco que ha sido torpedeado comparten un bote salvavidas. También recogerán a un nazi que está a punto de ahogarse, lo que provocará diversas tensiones entre los tripulantes.",
+    "genres": [
+      "Bélica",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0037017",
+    "trailers": [
+      {
+        "source": "h0vArwP4KR8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Náufragos (BonusFeaturesDVD)",
+        "description": "Lifeboat (1944) | The “Making Of” Documentary (Bonus Features)"
+      },
+      {
+        "source": "O_SGsmN96hk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lifeboat (1944) BLU-RAY TRAILER [HD]"
+      },
+      {
+        "source": "t4yu80ZhI5Q",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Lifeboat"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "h0vArwP4KR8",
+        "title": "Making Of — Náufragos (BonusFeaturesDVD)",
+        "description": "Lifeboat (1944) | The “Making Of” Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "O_SGsmN96hk",
+        "title": "Lifeboat (1944) BLU-RAY TRAILER [HD]"
+      },
+      {
+        "ytId": "t4yu80ZhI5Q",
+        "title": "Lifeboat"
+      }
+    ]
+  }
+}

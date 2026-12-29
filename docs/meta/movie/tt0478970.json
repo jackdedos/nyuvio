@@ -17,6 +17,27 @@
     "imdb_id": "tt0478970",
     "trailers": [
       {
+        "source": "OpTrSf1hOtw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ant-Man (ContenidoExtra)",
+        "description": "Como se hizo: Ant-Man 1/3 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "NewA7zJJbfU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ant-Man (Efectos Visuales, ContenidoExtra)",
+        "description": "Como se hizo: Ant-Man 2/3 - Efectos Visuales (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "6zDLgGIVu7I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ant-Man (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Ant-Man 3/3 - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "source": "KM5vcKPXcdE",
         "type": "Making Of",
         "lang": "en",
@@ -49,6 +70,21 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "OpTrSf1hOtw",
+        "title": "Making Of — Ant-Man (ContenidoExtra)",
+        "description": "Como se hizo: Ant-Man 1/3 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "NewA7zJJbfU",
+        "title": "Making Of — Ant-Man (Efectos Visuales, ContenidoExtra)",
+        "description": "Como se hizo: Ant-Man 2/3 - Efectos Visuales (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "6zDLgGIVu7I",
+        "title": "Making Of — Ant-Man (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Ant-Man 3/3 - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
       {
         "ytId": "KM5vcKPXcdE",
         "title": "Making Of — Ant-Man (Reminisce90's)",

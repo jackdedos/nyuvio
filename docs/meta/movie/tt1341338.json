@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt1341338",
+    "type": "movie",
+    "name": "Buena suerte, pásalo bien, no mueras",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vzJkrTx01ol7FTIhzS50pms5xEG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+    "releaseInfo": "2026",
+    "description": "Un hombre que afirma venir del futuro llega a un pequeño restaurante en Los Ángeles. Su misión: reclutar a los humanos descontentos para que, en el transcurso de una noche, formen parte de una misión global: detener a una inteligencia artificial que se ha vuelto rebelde y amenaza la supervivencia del mundo.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt1341338",
+    "trailers": [
+      {
+        "source": "b5Ve9PaoSVw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Buena suerte, pásalo bien, no mueras (BonusFeaturesDVD)",
+        "description": "Good Luck, Have Fun, Don’t Die (2025) | Behind the Scenes featurette"
+      },
+      {
+        "source": "ZJKakjiBZR8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "BUENA SUERTE, PÁSALO BIEN, NO MUERAS | Tráiler Oficial en español | Gore Verbinski, Sam Rockwell"
+      },
+      {
+        "source": "Nm4WbapDzDQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "CaSxNAZUKsM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "NOomDWU1_Dw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Watch At Home Now"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "b5Ve9PaoSVw",
+        "title": "Making Of — Buena suerte, pásalo bien, no mueras (BonusFeaturesDVD)",
+        "description": "Good Luck, Have Fun, Don’t Die (2025) | Behind the Scenes featurette"
+      },
+      {
+        "ytId": "ZJKakjiBZR8",
+        "title": "BUENA SUERTE, PÁSALO BIEN, NO MUERAS | Tráiler Oficial en español | Gore Verbinski, Sam Rockwell"
+      },
+      {
+        "ytId": "Nm4WbapDzDQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "CaSxNAZUKsM",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "NOomDWU1_Dw",
+        "title": "Watch At Home Now"
+      }
+    ]
+  }
+}

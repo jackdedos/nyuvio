@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0079588",
+    "type": "movie",
+    "name": "La película de los Teleñecos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xNyMdlX8NRaDn3KalO2wu0EHV6s.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5Z9tVIEGi2YxoQoAnJFlcaujUxD.jpg",
+    "releaseInfo": "1979",
+    "description": "Después de un accidental encuentro con un cazatalentos, la Rana Gustavo (llamada René en Latinoamérica) se dirige a Hollywood para convertirse en una estrella del espectáculo. A lo largo del camino, se unen a él el fabuloso Fozzie, el gran Gonzo y la deslumbrante cerdita Peggy con la ilusión de convertirse también en grandes estrellas del cine. Pero sus esperanzas se desvanecen cuando Gustavo cae en las garras de un magnate de la comida rápida que pretende promocionar su negocio de ancas de ranas fritas...",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Aventura"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0079588",
+    "trailers": [
+      {
+        "source": "d113INHORP8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La película de los Teleñecos (BonusFeaturesDVD)",
+        "description": "The Muppet Movie (1979) | Camera Tests & Rare On-Set Footage (Bonus Features)"
+      },
+      {
+        "source": "PQj4fkTCnlM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "45th Anniversary Spot"
+      },
+      {
+        "source": "CS7UlNH1Xc8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Kermit at High Noon"
+      },
+      {
+        "source": "qDfXXaqfc2k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Muppet Movie (1979) Trailer HD 1080p"
+      },
+      {
+        "source": "CtAedgR3NTk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Muppet Movie (1979) Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d113INHORP8",
+        "title": "Making Of — La película de los Teleñecos (BonusFeaturesDVD)",
+        "description": "The Muppet Movie (1979) | Camera Tests & Rare On-Set Footage (Bonus Features)"
+      },
+      {
+        "ytId": "PQj4fkTCnlM",
+        "title": "45th Anniversary Spot"
+      },
+      {
+        "ytId": "CS7UlNH1Xc8",
+        "title": "Kermit at High Noon"
+      },
+      {
+        "ytId": "qDfXXaqfc2k",
+        "title": "The Muppet Movie (1979) Trailer HD 1080p"
+      },
+      {
+        "ytId": "CtAedgR3NTk",
+        "title": "The Muppet Movie (1979) Teaser"
+      }
+    ]
+  }
+}

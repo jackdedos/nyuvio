@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0118842",
+    "type": "movie",
+    "name": "Persiguiendo a Amy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aNZIpnpyrN9TO5PgSV3SQNWsNaX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9dsOweKYJ6XAJteBIKEGOI0T2bf.jpg",
+    "releaseInfo": "1997",
+    "description": "Holden McNell y su mejor amigo, Banky Edwards, disfrutan del éxito de su más reciente creación, el cómic de culto ”Bluntman and Chronic”. Cuando conocen a la también creadora de cómics Alyssa Jones, Holden se siente inmediatamente atraído por ella. Las inclinaciones sentimentales de Alyssa, no obstante, apuntan a otra dirección, por lo que prefiere que Holden y ella sean simplemente amigos. Este se plantea un dilema: sintiendo lo que siente por ella, ¿pueden ser tan sólo amigos? Banky, que la conoce, tiene la respuesta: de ninguna manera.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0118842",
+    "trailers": [
+      {
+        "source": "IHlUqO-4Uro",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Persiguiendo a Amy (BonusFeaturesDVD)",
+        "description": "Chasing Amy (1997) | Deleted Scenes and Bloopers from the Criterion Laserdisc (Bonus Features)"
+      },
+      {
+        "source": "2PwIAmcrr3E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "EiATQ04pH14",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Chasing Amy Official Trailer #1 - (1997) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IHlUqO-4Uro",
+        "title": "Making Of — Persiguiendo a Amy (BonusFeaturesDVD)",
+        "description": "Chasing Amy (1997) | Deleted Scenes and Bloopers from the Criterion Laserdisc (Bonus Features)"
+      },
+      {
+        "ytId": "2PwIAmcrr3E",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "EiATQ04pH14",
+        "title": "Chasing Amy Official Trailer #1 - (1997) HD"
+      }
+    ]
+  }
+}

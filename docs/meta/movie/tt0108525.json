@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0108525",
+    "type": "movie",
+    "name": "Wayne's World 2: ¡Qué desparrame 2!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4TnW6Cf2zjxwy2IZYLGqRRWkSUN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lehbmczbRb97gpufaAy6NFRSaUP.jpg",
+    "releaseInfo": "1993",
+    "description": "Tras el gran éxito de taquilla conseguida con su primera película como protagonista, Mike Myers sigue regalando su peculiar humor en esta segunda entrega que ofrece más de lo mismo. Para incondicionales.",
+    "genres": [
+      "Comedia",
+      "Música"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0108525",
+    "trailers": [
+      {
+        "source": "DP9xqOSxWGI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Wayne's World 2: ¡Qué desparrame 2! (BonusFeaturesDVD)",
+        "description": "Wayne’s World 2 (1993) Behind the Scenes - Mike Myers, Dana Carvey & Lorne Michaels Reveal All"
+      },
+      {
+        "source": "Im4g7MOb-G0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Wayne's World 2 - Official Trailer (HD)"
+      },
+      {
+        "source": "TWVBr6xhCxU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Wayne's World 2 (1993), 35mm film trailer teaser, scope 2.35:1 ratio"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DP9xqOSxWGI",
+        "title": "Making Of — Wayne's World 2: ¡Qué desparrame 2! (BonusFeaturesDVD)",
+        "description": "Wayne’s World 2 (1993) Behind the Scenes - Mike Myers, Dana Carvey & Lorne Michaels Reveal All"
+      },
+      {
+        "ytId": "Im4g7MOb-G0",
+        "title": "Wayne's World 2 - Official Trailer (HD)"
+      },
+      {
+        "ytId": "TWVBr6xhCxU",
+        "title": "Wayne's World 2 (1993), 35mm film trailer teaser, scope 2.35:1 ratio"
+      }
+    ]
+  }
+}

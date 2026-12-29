@@ -16,6 +16,13 @@
     "imdb_id": "tt0408236",
     "trailers": [
       {
+        "source": "LxUPEPn1XyM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sweeney Todd: El barbero diabólico de la calle Fleet (ContenidoExtra)",
+        "description": "Como se hizo: Sweeney Todd (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "source": "ZA85eWO6iRY",
         "type": "Making Of",
         "lang": "en",
@@ -42,6 +49,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "LxUPEPn1XyM",
+        "title": "Making Of — Sweeney Todd: El barbero diabólico de la calle Fleet (ContenidoExtra)",
+        "description": "Como se hizo: Sweeney Todd (SUBTITULOS EN ESPAÑOL)"
+      },
       {
         "ytId": "ZA85eWO6iRY",
         "title": "Making Of — Sweeney Todd (Reminisce90's)",

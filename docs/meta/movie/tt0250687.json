@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0250687",
+    "type": "movie",
+    "name": "Ratas a la carrera",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u2Xb3qdOIo8A7DLwFCrYbum8824.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fgWo85puZgjqiRzgdopLuta5eY1.jpg",
+    "releaseInfo": "2001",
+    "description": "El propietario de un hotel de Las Vegas ha organizado una curiosa apuesta para complacer a unos excéntricos millonarios. Se trata de una alocada carrera humana hasta Silver City, Nuevo México, cuyo premio para el ganador son dos millones de dólares guardados en la consigna de la estación del ferrocarril. Un grupo de personajes elegidos al azar reciben una moneda de oro que les permite participar en la carrera. La frenética competición les llevará a través del desierto hasta la meta, en una competición en la que sólo hay una regla: llegar el primero.",
+    "genres": [
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0250687",
+    "trailers": [
+      {
+        "source": "v99tPrycErY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratas a la carrera (A Conversation with Jerry Zucker and Andy Breckman, Special Features)",
+        "description": "Rat Race A Conversation with Jerry Zucker and Andy Breckman"
+      },
+      {
+        "source": "ECX4amxa3eI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratas a la carrera (Deleted Scenes, Special Features)",
+        "description": "Rat Race Deleted Scenes"
+      },
+      {
+        "source": "5SvrF5dvLaY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratas a la carrera (Gag Reel, Special Features)",
+        "description": "Rat Race Gag Reel"
+      },
+      {
+        "source": "sNPniGqZIV8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratas a la carrera (Jerry and Andy Call the Actors, Special Features)",
+        "description": "Rat Race Jerry and Andy Call the Actors"
+      },
+      {
+        "source": "6zcl2caLybU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratas a la carrera (Laughs and Giggles, Special Features)",
+        "description": "Rat Race Laughs and Giggles"
+      },
+      {
+        "source": "Fms94Bu3Mhw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratas a la carrera (The Making Of, Special Features)",
+        "description": "Rat Race The Making Of"
+      },
+      {
+        "source": "OY2S_kY2KWU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rat Race (2001) - Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "v99tPrycErY",
+        "title": "Making Of — Ratas a la carrera (A Conversation with Jerry Zucker and Andy Breckman, Special Features)",
+        "description": "Rat Race A Conversation with Jerry Zucker and Andy Breckman"
+      },
+      {
+        "ytId": "ECX4amxa3eI",
+        "title": "Making Of — Ratas a la carrera (Deleted Scenes, Special Features)",
+        "description": "Rat Race Deleted Scenes"
+      },
+      {
+        "ytId": "5SvrF5dvLaY",
+        "title": "Making Of — Ratas a la carrera (Gag Reel, Special Features)",
+        "description": "Rat Race Gag Reel"
+      },
+      {
+        "ytId": "sNPniGqZIV8",
+        "title": "Making Of — Ratas a la carrera (Jerry and Andy Call the Actors, Special Features)",
+        "description": "Rat Race Jerry and Andy Call the Actors"
+      },
+      {
+        "ytId": "6zcl2caLybU",
+        "title": "Making Of — Ratas a la carrera (Laughs and Giggles, Special Features)",
+        "description": "Rat Race Laughs and Giggles"
+      },
+      {
+        "ytId": "Fms94Bu3Mhw",
+        "title": "Making Of — Ratas a la carrera (The Making Of, Special Features)",
+        "description": "Rat Race The Making Of"
+      },
+      {
+        "ytId": "OY2S_kY2KWU",
+        "title": "Rat Race (2001) - Official Trailer"
+      }
+    ]
+  }
+}

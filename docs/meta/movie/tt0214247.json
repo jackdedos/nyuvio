@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0214247",
+    "type": "movie",
+    "name": "Terror universal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2Rz0s0OThL3xOUwDx1sDXbC4UiH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dSwE2cFTplPqEyu6s7ZYHyksDqK.jpg",
+    "releaseInfo": "1998",
+    "description": "Documental sobre el cine de terror de la Universal.",
+    "genres": [
+      "Documental",
+      "Película de TV"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0214247",
+    "trailers": [
+      {
+        "source": "aFtAvEGBi_4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Terror universal (BonusFeaturesDVD)",
+        "description": "Universal Horror (1998) | The Making of the Classic Monsters (Bonus Features)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aFtAvEGBi_4",
+        "title": "Making Of — Terror universal (BonusFeaturesDVD)",
+        "description": "Universal Horror (1998) | The Making of the Classic Monsters (Bonus Features)"
+      }
+    ]
+  }
+}

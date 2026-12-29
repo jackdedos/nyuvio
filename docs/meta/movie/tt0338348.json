@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "id": "tt0338348",
+    "type": "movie",
+    "name": "Polar Express",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "releaseInfo": "2004",
+    "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0338348",
+    "trailers": [
+      {
+        "source": "SUFJp_aQeMw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Polar Express (A Flurry of Effects, Special Features)",
+        "description": "Polar Express A Flurry of Effects"
+      },
+      {
+        "source": "GBW28NlNPV0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Polar Express (A Genuie Ticket to Ride, Special Features)",
+        "description": "Polar Express A Genuie Ticket to Ride"
+      },
+      {
+        "source": "tyLgnc4QAVc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Polar Express (You Look Familiar, Special Features)",
+        "description": "Polar Express You Look Familiar"
+      },
+      {
+        "source": "4XkHPphBN_Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "POLAR EXPRESS (El Expreso Polar) - Trailer español"
+      },
+      {
+        "source": "k9FnD5j7t_k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Expreso Polar - Trailer Subtitulado HD"
+      },
+      {
+        "source": "f0oyHtZiJJs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "eHvSH2EoLLc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SUFJp_aQeMw",
+        "title": "Making Of — Polar Express (A Flurry of Effects, Special Features)",
+        "description": "Polar Express A Flurry of Effects"
+      },
+      {
+        "ytId": "GBW28NlNPV0",
+        "title": "Making Of — Polar Express (A Genuie Ticket to Ride, Special Features)",
+        "description": "Polar Express A Genuie Ticket to Ride"
+      },
+      {
+        "ytId": "tyLgnc4QAVc",
+        "title": "Making Of — Polar Express (You Look Familiar, Special Features)",
+        "description": "Polar Express You Look Familiar"
+      },
+      {
+        "ytId": "4XkHPphBN_Q",
+        "title": "POLAR EXPRESS (El Expreso Polar) - Trailer español"
+      },
+      {
+        "ytId": "k9FnD5j7t_k",
+        "title": "El Expreso Polar - Trailer Subtitulado HD"
+      },
+      {
+        "ytId": "f0oyHtZiJJs",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "eHvSH2EoLLc",
+        "title": "Original Theatrical Trailer"
+      }
+    ]
+  }
+}

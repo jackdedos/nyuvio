@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt1772341",
+    "type": "movie",
+    "name": "¡Rompe Ralph!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lTpE4JQ2C09NicqvDhwi70IRz62.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3IFRjBDwtk0DlIsDfJ2zEzLjUBi.jpg",
+    "releaseInfo": "2012",
+    "description": "Durante décadas, Ralph ha vivido a la sombra de Repara-Félix Jr., el chico bueno de su videojuego. Cansado de ser el malo de la historia, Ralph decide tomar el asunto por sus propias y gigantes manos, y se lanza en un viaje a través de los distintos mundos y generaciones de videojuegos para demostrarle al mundo que él también puede ser un héroe.",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Comedia",
+      "Aventura"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1772341",
+    "trailers": [
+      {
+        "source": "le2PJ2ykg94",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Rompe Ralph! (Bit by Bit Creating the Worlds of Wreck It Ralph, Special Features)",
+        "description": "Wreck It Ralph Bit by Bit Creating the Worlds of Wreck It Ralph"
+      },
+      {
+        "source": "qd3xUroTBzM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Rompe Ralph! (Deleted Scenes, Special Features)",
+        "description": "Wreck It Ralph Deleted Scenes"
+      },
+      {
+        "source": "xZ6KAVCs4mo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Rompe Ralph! (Deleted Scenes with Director's Commmentary, Special Features)",
+        "description": "Wreck It Ralph Deleted Scenes with Director's Commmentary"
+      },
+      {
+        "source": "ldJdZMe99sw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Rompe Ralph! (Gamer's Guide, Special Features)",
+        "description": "Wreck It Ralph Gamer's Guide"
+      },
+      {
+        "source": "fvtLOZXMk7c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Rompe Ralph! (Video Game Commercials, Special Features)",
+        "description": "Wreck It Ralph Video Game Commercials"
+      },
+      {
+        "source": "_x0P00oaH3c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      },
+      {
+        "source": "87E6N7ToCxs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "JPSQOomMWro",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "le2PJ2ykg94",
+        "title": "Making Of — ¡Rompe Ralph! (Bit by Bit Creating the Worlds of Wreck It Ralph, Special Features)",
+        "description": "Wreck It Ralph Bit by Bit Creating the Worlds of Wreck It Ralph"
+      },
+      {
+        "ytId": "qd3xUroTBzM",
+        "title": "Making Of — ¡Rompe Ralph! (Deleted Scenes, Special Features)",
+        "description": "Wreck It Ralph Deleted Scenes"
+      },
+      {
+        "ytId": "xZ6KAVCs4mo",
+        "title": "Making Of — ¡Rompe Ralph! (Deleted Scenes with Director's Commmentary, Special Features)",
+        "description": "Wreck It Ralph Deleted Scenes with Director's Commmentary"
+      },
+      {
+        "ytId": "ldJdZMe99sw",
+        "title": "Making Of — ¡Rompe Ralph! (Gamer's Guide, Special Features)",
+        "description": "Wreck It Ralph Gamer's Guide"
+      },
+      {
+        "ytId": "fvtLOZXMk7c",
+        "title": "Making Of — ¡Rompe Ralph! (Video Game Commercials, Special Features)",
+        "description": "Wreck It Ralph Video Game Commercials"
+      },
+      {
+        "ytId": "_x0P00oaH3c",
+        "title": "Tráiler Oficial"
+      },
+      {
+        "ytId": "87E6N7ToCxs",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "JPSQOomMWro",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

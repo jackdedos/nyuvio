@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "id": "tt1335975",
+    "type": "movie",
+    "name": "La leyenda del samurái (47 Ronin)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8SR6ZXRh1gmuesCvcuuAiImnva5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nyt0jlofZyjhRqiQkEp0cdoKaS3.jpg",
+    "releaseInfo": "2013",
+    "description": "Basada en una leyenda japonesa. Siglo XVIII. Kai (Keanu Reeves) es un paria que se une a Oishi (Hiroyuki Sanada), el jefe de los 47 Ronin. Su objetivo es vengarse del traidor que mató a su señor y los condenó al destierro. Para recuperar el honor perdido, los guerreros emprenden una aventura que les obligará a superar duras pruebas.",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Fantasía"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1335975",
+    "trailers": [
+      {
+        "source": "EFBXtsWiQFo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La leyenda del samurái (47 Ronin) (Deleted Scenes, Special Features)",
+        "description": "47 Ronin Deleted Scenes"
+      },
+      {
+        "source": "eXzDnN6XIi0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La leyenda del samurái (47 Ronin) (Keanu and Kai, Special Features)",
+        "description": "47 Ronin Keanu and Kai"
+      },
+      {
+        "source": "UYeASFp9BRQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La leyenda del samurái (47 Ronin) (Myths, Magic, and Monsters The FX of 47 Ronin, Special Features)",
+        "description": "47 Ronin Myths, Magic, and Monsters The FX of 47 Ronin"
+      },
+      {
+        "source": "ki5C7x1TUd0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La leyenda del samurái (47 Ronin) (ReForging A Legend, Special Features)",
+        "description": "47 Ronin ReForging A Legend"
+      },
+      {
+        "source": "4dq_9p3vKj4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La leyenda del samurái (47 Ronin) (Steel Fury The Fights of 47 Ronin, Special Features)",
+        "description": "47 Ronin Steel Fury The Fights of 47 Ronin"
+      },
+      {
+        "source": "AD3BrPN4HkM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA LEYENDA DEL SAMURÁI-47 RONIN -Trailer HD"
+      },
+      {
+        "source": "DEoDulGTElE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "7Q5TDS2EPjI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Keanu Reeves as a Samurai - Extended Preview"
+      },
+      {
+        "source": "m1g2SBAnnTo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Keanu Reeves Duels the Tengu Master for Mystical Swords"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EFBXtsWiQFo",
+        "title": "Making Of — La leyenda del samurái (47 Ronin) (Deleted Scenes, Special Features)",
+        "description": "47 Ronin Deleted Scenes"
+      },
+      {
+        "ytId": "eXzDnN6XIi0",
+        "title": "Making Of — La leyenda del samurái (47 Ronin) (Keanu and Kai, Special Features)",
+        "description": "47 Ronin Keanu and Kai"
+      },
+      {
+        "ytId": "UYeASFp9BRQ",
+        "title": "Making Of — La leyenda del samurái (47 Ronin) (Myths, Magic, and Monsters The FX of 47 Ronin, Special Features)",
+        "description": "47 Ronin Myths, Magic, and Monsters The FX of 47 Ronin"
+      },
+      {
+        "ytId": "ki5C7x1TUd0",
+        "title": "Making Of — La leyenda del samurái (47 Ronin) (ReForging A Legend, Special Features)",
+        "description": "47 Ronin ReForging A Legend"
+      },
+      {
+        "ytId": "4dq_9p3vKj4",
+        "title": "Making Of — La leyenda del samurái (47 Ronin) (Steel Fury The Fights of 47 Ronin, Special Features)",
+        "description": "47 Ronin Steel Fury The Fights of 47 Ronin"
+      },
+      {
+        "ytId": "AD3BrPN4HkM",
+        "title": "LA LEYENDA DEL SAMURÁI-47 RONIN -Trailer HD"
+      },
+      {
+        "ytId": "DEoDulGTElE",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "7Q5TDS2EPjI",
+        "title": "Keanu Reeves as a Samurai - Extended Preview"
+      },
+      {
+        "ytId": "m1g2SBAnnTo",
+        "title": "Keanu Reeves Duels the Tengu Master for Mystical Swords"
+      }
+    ]
+  }
+}

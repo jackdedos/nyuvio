@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt27657135",
+    "type": "movie",
+    "name": "Saturday Night",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/86EtkVtsVgHUCxX6xDzXNNxJIeh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9ewYb0LIBJNds8ZMoobKYUd647g.jpg",
+    "releaseInfo": "2024",
+    "description": "El 11 de octubre de 1975, un grupo de jóvenes cómicos cambió la televisión para siempre. Narra la historia entre bastidores en los momentos previos a la primera emisión de Saturday Night Live (SNL).",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt27657135",
+    "trailers": [
+      {
+        "source": "4FK48gxF9i4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Saturday Night (BonusFeaturesDVD)",
+        "description": "Saturday Night (2024) | Behind the Scenes Documentary (Bonus Features)"
+      },
+      {
+        "source": "CV16GHIqtGE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer"
+      },
+      {
+        "source": "iZ9O_tl5Npk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "OWTdBYTgP8Q",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "And we're LIVE! Saturday Night is only in cinemas NOW!"
+      },
+      {
+        "source": "zGQOHticpVA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "We're having some technical difficulties..."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4FK48gxF9i4",
+        "title": "Making Of — Saturday Night (BonusFeaturesDVD)",
+        "description": "Saturday Night (2024) | Behind the Scenes Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "CV16GHIqtGE",
+        "title": "New Trailer"
+      },
+      {
+        "ytId": "iZ9O_tl5Npk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "OWTdBYTgP8Q",
+        "title": "And we're LIVE! Saturday Night is only in cinemas NOW!"
+      },
+      {
+        "ytId": "zGQOHticpVA",
+        "title": "We're having some technical difficulties..."
+      }
+    ]
+  }
+}

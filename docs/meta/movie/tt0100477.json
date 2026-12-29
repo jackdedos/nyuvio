@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0100477",
+    "type": "movie",
+    "name": "Los rescatadores en Cangurolandia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hyuP9jI0Q6bBDEvvsYD8ka27QD0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nOAmKHegzi3uXZ8tkYiiZWBdUl5.jpg",
+    "releaseInfo": "1990",
+    "description": "Esta vez, nuestros ratoncitos agentes secretos se encuentran en el corazón de la indomable selva australiana cuando tienen que acudir en ayuda de Cody, un jovencito que lucha por salvar un águila de un despiadado cazador furtivo.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Acción",
+      "Comedia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0100477",
+    "trailers": [
+      {
+        "source": "X56Q77NwG8U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los rescatadores en Cangurolandia (ContenidoExtra)",
+        "description": "Como se hizo: Los Rescatadores en Cangurolandia (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "O26Hr4nVR68",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Rescuers Down Under - Sneak Peek #1 (September 21, 1990)"
+      },
+      {
+        "source": "KeFPQ0DvFWU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Rescuers Down Under  - 1990 Theatrical Trailer 2 (35mm 4K)"
+      },
+      {
+        "source": "Ul_PhSSnyGk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Rescuers Down Under - 1990 Theatrical Trailer 1 (35mm 4K)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "X56Q77NwG8U",
+        "title": "Making Of — Los rescatadores en Cangurolandia (ContenidoExtra)",
+        "description": "Como se hizo: Los Rescatadores en Cangurolandia (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "O26Hr4nVR68",
+        "title": "The Rescuers Down Under - Sneak Peek #1 (September 21, 1990)"
+      },
+      {
+        "ytId": "KeFPQ0DvFWU",
+        "title": "The Rescuers Down Under  - 1990 Theatrical Trailer 2 (35mm 4K)"
+      },
+      {
+        "ytId": "Ul_PhSSnyGk",
+        "title": "The Rescuers Down Under - 1990 Theatrical Trailer 1 (35mm 4K)"
+      }
+    ]
+  }
+}

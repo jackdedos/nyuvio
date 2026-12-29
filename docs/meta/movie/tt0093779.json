@@ -18,11 +18,88 @@
     "imdb_id": "tt0093779",
     "trailers": [
       {
+        "source": "C0Y9ir90v_I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La princesa prometida (ContenidoExtra)",
+        "description": "Como se hizo: La Princesa Prometida (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "source": "FOG2r_hnZ6g",
         "type": "Making Of",
         "lang": "en",
         "name": "Making Of — La princesa prometida (Serious Feather)",
         "description": "Behind the Scenes: The Princess Bride (Reiner, 1987) with Cary Elwes and Mandy Patinkin"
+      },
+      {
+        "source": "yHsUQ6cJymc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (As You Wish   The Story of The Princess Bride, Special Features)",
+        "description": "The Princess Bride As You Wish   The Story of The Princess Bride"
+      },
+      {
+        "source": "pNBFjTtzAjg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (Car Elwes Video Diary, Special Features)",
+        "description": "The Princess Bride Car Elwes Video Diary"
+      },
+      {
+        "source": "pdXaOaKrohM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (Fairytales and Folklore, Special Features)",
+        "description": "The Princess Bride Fairytales and Folklore"
+      },
+      {
+        "source": "K0pN3g-BK7Y",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (Love is Like a Storybook, Special Features)",
+        "description": "The Princess Bride Love is Like a Storybook"
+      },
+      {
+        "source": "YIu_BcU7QLo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (Meet Professor Rawscey, Special Features)",
+        "description": "The Princess Bride Meet Professor Rawscey"
+      },
+      {
+        "source": "OSNy_fTO1aw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (Miraculous Makeup, Special Features)",
+        "description": "The Princess Bride Miraculous Makeup"
+      },
+      {
+        "source": "epQ7FKUZ96s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (The Art of Fencing, Special Features)",
+        "description": "The Princess Bride The Art of Fencing"
+      },
+      {
+        "source": "2BcX47xQh78",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (The Dread Pirate Roberts Greatest Pirate of the Seven Seas, Special Features)",
+        "description": "The Princess Bride The Dread Pirate Roberts Greatest Pirate of the Seven Seas"
+      },
+      {
+        "source": "ysLfhqXP5CU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (The Untold Tales, Special Features)",
+        "description": "The Princess Bride The Untold Tales"
+      },
+      {
+        "source": "GXECk04rdTM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La princesa prometida (True Love The Princess Bride Phenomenon, Special Features)",
+        "description": "The Princess Bride True Love The Princess Bride Phenomenon"
       },
       {
         "source": "HFv8r4CKwTM",
@@ -51,9 +128,64 @@
     ],
     "trailerStreams": [
       {
+        "ytId": "C0Y9ir90v_I",
+        "title": "Making Of — La princesa prometida (ContenidoExtra)",
+        "description": "Como se hizo: La Princesa Prometida (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "ytId": "FOG2r_hnZ6g",
         "title": "Making Of — La princesa prometida (Serious Feather)",
         "description": "Behind the Scenes: The Princess Bride (Reiner, 1987) with Cary Elwes and Mandy Patinkin"
+      },
+      {
+        "ytId": "yHsUQ6cJymc",
+        "title": "Making Of — La princesa prometida (As You Wish   The Story of The Princess Bride, Special Features)",
+        "description": "The Princess Bride As You Wish   The Story of The Princess Bride"
+      },
+      {
+        "ytId": "pNBFjTtzAjg",
+        "title": "Making Of — La princesa prometida (Car Elwes Video Diary, Special Features)",
+        "description": "The Princess Bride Car Elwes Video Diary"
+      },
+      {
+        "ytId": "pdXaOaKrohM",
+        "title": "Making Of — La princesa prometida (Fairytales and Folklore, Special Features)",
+        "description": "The Princess Bride Fairytales and Folklore"
+      },
+      {
+        "ytId": "K0pN3g-BK7Y",
+        "title": "Making Of — La princesa prometida (Love is Like a Storybook, Special Features)",
+        "description": "The Princess Bride Love is Like a Storybook"
+      },
+      {
+        "ytId": "YIu_BcU7QLo",
+        "title": "Making Of — La princesa prometida (Meet Professor Rawscey, Special Features)",
+        "description": "The Princess Bride Meet Professor Rawscey"
+      },
+      {
+        "ytId": "OSNy_fTO1aw",
+        "title": "Making Of — La princesa prometida (Miraculous Makeup, Special Features)",
+        "description": "The Princess Bride Miraculous Makeup"
+      },
+      {
+        "ytId": "epQ7FKUZ96s",
+        "title": "Making Of — La princesa prometida (The Art of Fencing, Special Features)",
+        "description": "The Princess Bride The Art of Fencing"
+      },
+      {
+        "ytId": "2BcX47xQh78",
+        "title": "Making Of — La princesa prometida (The Dread Pirate Roberts Greatest Pirate of the Seven Seas, Special Features)",
+        "description": "The Princess Bride The Dread Pirate Roberts Greatest Pirate of the Seven Seas"
+      },
+      {
+        "ytId": "ysLfhqXP5CU",
+        "title": "Making Of — La princesa prometida (The Untold Tales, Special Features)",
+        "description": "The Princess Bride The Untold Tales"
+      },
+      {
+        "ytId": "GXECk04rdTM",
+        "title": "Making Of — La princesa prometida (True Love The Princess Bride Phenomenon, Special Features)",
+        "description": "The Princess Bride True Love The Princess Bride Phenomenon"
       },
       {
         "ytId": "HFv8r4CKwTM",

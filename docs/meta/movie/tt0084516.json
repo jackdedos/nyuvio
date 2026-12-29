@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0084516",
+    "type": "movie",
+    "name": "Poltergeist. Fenómenos extraños",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b6JcwPnultjlXSVDGJhtPSAZSEY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bvkPno6U02lLyvPWCnmibq4eIaN.jpg",
+    "releaseInfo": "1982",
+    "description": "Una familia americana de clase media se traslada a vivir e una nueva casa en un aparentemente idílico barrio, pero dentro de la casa comienzan a suceder cosas extrañas, fenómenos paranormales para los que no hay explicación posible.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0084516",
+    "trailers": [
+      {
+        "source": "rtiPILxgP8c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Poltergeist. Fenómenos extraños (BonusFeaturesDVD)",
+        "description": "Poltergeist (1982) | The Making of Poltergeist (Bonus Features)"
+      },
+      {
+        "source": "RtKn4rHAMAg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K UHD Trailer"
+      },
+      {
+        "source": "jtQCdb0nn20",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "29iJ5nsm5iM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "HOVTbaoSFXo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM Big Screen Classics Fathom Event"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rtiPILxgP8c",
+        "title": "Making Of — Poltergeist. Fenómenos extraños (BonusFeaturesDVD)",
+        "description": "Poltergeist (1982) | The Making of Poltergeist (Bonus Features)"
+      },
+      {
+        "ytId": "RtKn4rHAMAg",
+        "title": "4K UHD Trailer"
+      },
+      {
+        "ytId": "jtQCdb0nn20",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "29iJ5nsm5iM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "HOVTbaoSFXo",
+        "title": "TCM Big Screen Classics Fathom Event"
+      }
+    ]
+  }
+}

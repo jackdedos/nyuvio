@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "id": "tt0960731",
+    "type": "movie",
+    "name": "Más allá de los sueños",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5iq64cFqv2CCevuxlVIJjdvIAa5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gu9SE1fuuc5cA8w8om21lc4at3h.jpg",
+    "releaseInfo": "2008",
+    "description": "La vida de Skeeter Bronson (Adam Sandler), un empleado de hotel, se complica cuando, de repente y misteriosamente, los cuentos que lee a sus sobrinos para que se duerman, se convierten en realidad.",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Familia",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0960731",
+    "trailers": [
+      {
+        "source": "gTY70byx230",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Más allá de los sueños (The Kids Control the Story', Special Features)",
+        "description": "Bedtime Stories 'The Kids Control the Story'"
+      },
+      {
+        "source": "_qpH1851rvA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Más allá de los sueños (Behind the Scenes Look at the Special Effects, Special Features)",
+        "description": "Bedtime Stories Behind the Scenes Look at the Special Effects"
+      },
+      {
+        "source": "-NeE3-DiMBw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Más allá de los sueños (Bloopers, Special Features)",
+        "description": "Bedtime Stories Bloopers"
+      },
+      {
+        "source": "oT0p_Ce9yxI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Más allá de los sueños (Deleted Scenes, Special Features)",
+        "description": "Bedtime Stories Deleted Scenes"
+      },
+      {
+        "source": "HQsycQioyuA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Más allá de los sueños (Getting to Know Bugsy the Big Eyed Guinea Pig, Special Features)",
+        "description": "Bedtime Stories Getting to Know Bugsy the Big Eyed Guinea Pig"
+      },
+      {
+        "source": "e-6N1NZrQAQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gTY70byx230",
+        "title": "Making Of — Más allá de los sueños (The Kids Control the Story', Special Features)",
+        "description": "Bedtime Stories 'The Kids Control the Story'"
+      },
+      {
+        "ytId": "_qpH1851rvA",
+        "title": "Making Of — Más allá de los sueños (Behind the Scenes Look at the Special Effects, Special Features)",
+        "description": "Bedtime Stories Behind the Scenes Look at the Special Effects"
+      },
+      {
+        "ytId": "-NeE3-DiMBw",
+        "title": "Making Of — Más allá de los sueños (Bloopers, Special Features)",
+        "description": "Bedtime Stories Bloopers"
+      },
+      {
+        "ytId": "oT0p_Ce9yxI",
+        "title": "Making Of — Más allá de los sueños (Deleted Scenes, Special Features)",
+        "description": "Bedtime Stories Deleted Scenes"
+      },
+      {
+        "ytId": "HQsycQioyuA",
+        "title": "Making Of — Más allá de los sueños (Getting to Know Bugsy the Big Eyed Guinea Pig, Special Features)",
+        "description": "Bedtime Stories Getting to Know Bugsy the Big Eyed Guinea Pig"
+      },
+      {
+        "ytId": "e-6N1NZrQAQ",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

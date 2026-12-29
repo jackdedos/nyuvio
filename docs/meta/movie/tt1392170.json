@@ -1,0 +1,700 @@
+{
+  "meta": {
+    "id": "tt1392170",
+    "type": "movie",
+    "name": "Los Juegos del Hambre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+    "releaseInfo": "2012",
+    "description": "Lo que en el pasado fueron los Estados Unidos, ahora es una nación llamada Panem; un imponente Capitolio ejerce un control riguroso sobre los 12 distritos que lo rodean y que están aislados entre sí. Cada distrito se ve obligado a enviar anualmente un chico y una chica entre los doce y los dieciocho años para que participen en los Hunger Games, unos juegos que son transmitidos en directo por la televisión. Se trata de una lucha a muerte, en la que sólo puede haber un superviviente. Katniss Everdeen, una joven de dieciséis años, decide sustituir a su hermana en los juegos; pero para ella, que ya ha visto la muerte de cerca, la lucha por la supervivencia es su segunda naturaleza.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt1392170",
+    "trailers": [
+      {
+        "source": "NOCTkt7VaIE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Juegos del Hambre (Diseño, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre 1/4 - Diseño (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "_KfSK1CNlGg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Juegos del Hambre (Efectos Visuales, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre 2/4 - Efectos Visuales (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "4p9plt533sw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Juegos del Hambre (Post-producción, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre 3/4 - Post-producción (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "3jDRpaWUcUE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Juegos del Hambre (Que la suerte este siempre de vuestra parte., ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre 4/4 - Que la suerte este siempre de vuestra parte. (ESP SUBS.)"
+      },
+      {
+        "source": "9B4jev27F5I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Juegos del Hambre (Ubicación de Panem, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre - Ubicación de Panem (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "XVg445Yzcrw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Juegos del Hambre (El Casting, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos del Hambre -  El Casting (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "gZE3P44Lp2k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Juegos del Hambre (Listos para la Arena, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos del Hambre - Listos para la Arena (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "QylQQJsZV5E",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 Picturing Panem, Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 Picturing Panem"
+      },
+      {
+        "source": "9aZ091t31fs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 Rubble and Ashes, Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 Rubble and Ashes"
+      },
+      {
+        "source": "vKqmDsLv1Uw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 Songs of Rebellion Lorde on Curating..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 Songs of Rebellion Lorde on Curating the Soundtrack"
+      },
+      {
+        "source": "IxRgJ5v8Ib0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 The Mockingjay Lives Part 3 Rebels an..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 The Mockingjay Lives Part 3 Rebels and Warriors The Cast"
+      },
+      {
+        "source": "91Rk5Ha2Syg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 The Mockingjay Lives Part 7 Perfectin..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 The Mockingjay Lives Part 7 Perfecting Panem"
+      },
+      {
+        "source": "ppw0AjhjI54",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 The Mockingjay Lives Part 8 Taking Ba..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 The Mockingjay Lives Part 8 Taking Back Our Future"
+      },
+      {
+        "source": "6kQAhSzU56k",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The World is Watching Part 1 Intro, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 1 Intro"
+      },
+      {
+        "source": "dWoyBPA07M4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Mockingjay Part 2 Cinna's Sketchbook Secrets of the Moc..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 2 Cinna's Sketchbook Secrets of the Mockingjay Armor"
+      },
+      {
+        "source": "4e5adQcJXD4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Mockingjay Part 2 Panem on Display The Hunger Games The..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 2 Panem on Display The Hunger Games The Exhibition"
+      },
+      {
+        "source": "kPLmFim5pLk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Mockingjay Part 2 Pawns No More Making The Hunger Games..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 2 Pawns No More Making The Hunger Games Mockingjay Part 2"
+      },
+      {
+        "source": "dFOhWcDy39A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The World is Watching Part 2 Countdown, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 2 Countdown"
+      },
+      {
+        "source": "pUGtGba_r6Q",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The World is Watching Part 3 Casting, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 3 Casting"
+      },
+      {
+        "source": "LD9KCsBuaXM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The World is Watching Part 4 Design, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 4 Design"
+      },
+      {
+        "source": "jxcfKG3jmLk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The World is Watching Part 5 Arena Ready, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 5 Arena Ready"
+      },
+      {
+        "source": "sAyfMHWEKT0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The World is Watching Part 6 On Location in Panem, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 6 On Location in Panem"
+      },
+      {
+        "source": "37egW6_B6zE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The World is Watching Part 7 Effects, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 7 Effects"
+      },
+      {
+        "source": "GcFPgXcfxIU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The World is Watching Part 8 Post Production, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 8 Post Production"
+      },
+      {
+        "source": "LMk5iQmMTtc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The World is Watching Part 9 May the Odds Be Ever in Yo..., Special Features)",
+        "description": "The Hunger Games The World is Watching Part 9 May the Odds Be Ever in Your Favor"
+      },
+      {
+        "source": "KV-fbWnYpo4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (A Conversation with Gary Ross and Elvis Mitchell, Special Features)",
+        "description": "The Hunger Games A Conversation with Gary Ross and Elvis Mitchell"
+      },
+      {
+        "source": "uvsumCTktsk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Capital Couture The Styles of Panem, Special Features)",
+        "description": "The Hunger Games Capital Couture The Styles of Panem"
+      },
+      {
+        "source": "Dif7I8MqOBw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Casting The Tributes, Special Features)",
+        "description": "The Hunger Games Casting The Tributes"
+      },
+      {
+        "source": "k1fOdSIt41M",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire Battling The Clock Arena, Special Features)",
+        "description": "The Hunger Games Catching Fire Battling The Clock Arena"
+      },
+      {
+        "source": "GpmpG0xNroY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire Bonus Deleted Scene, Special Features)",
+        "description": "The Hunger Games Catching Fire Bonus Deleted Scene"
+      },
+      {
+        "source": "wpsIZwnbSgA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire Brining Panem To Life, Special Features)",
+        "description": "The Hunger Games Catching Fire Brining Panem To Life"
+      },
+      {
+        "source": "OZsZNj4xihE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire Capitol Cuisine, Special Features)",
+        "description": "The Hunger Games Catching Fire Capitol Cuisine"
+      },
+      {
+        "source": "jOIKvzcUsMg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire Deleted Scenes, Special Features)",
+        "description": "The Hunger Games Catching Fire Deleted Scenes"
+      },
+      {
+        "source": "mxu8L-ArjRU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire Friend or Foe The New Cast, Special Features)",
+        "description": "The Hunger Games Catching Fire Friend or Foe The New Cast"
+      },
+      {
+        "source": "YO-NpGmS-FM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire Inside District 12 The Hob, Special Features)",
+        "description": "The Hunger Games Catching Fire Inside District 12 The Hob"
+      },
+      {
+        "source": "8J2nrkPpO0I",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire Music Video, Special Features)",
+        "description": "The Hunger Games Catching Fire Music Video"
+      },
+      {
+        "source": "CRFrCUNkWvY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire Taking Aim Stunts and Weapons, Special Features)",
+        "description": "The Hunger Games Catching Fire Taking Aim Stunts and Weapons"
+      },
+      {
+        "source": "H5P6T1b3mzM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire The Alliance The Returning Cast, Special Features)",
+        "description": "The Hunger Games Catching Fire The Alliance The Returning Cast"
+      },
+      {
+        "source": "M1eo7syrcnA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire The Look of The Hunger Games Catching Fire, Special Features)",
+        "description": "The Hunger Games Catching Fire The Look of The Hunger Games Catching Fire"
+      },
+      {
+        "source": "oQQ4VdiAp0Y",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire The Quarter Quell Cast, Special Features)",
+        "description": "The Hunger Games Catching Fire The Quarter Quell Cast"
+      },
+      {
+        "source": "yWguk5pKIWc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Catching Fire The Quell On Location in Hawaii, Special Features)",
+        "description": "The Hunger Games Catching Fire The Quell On Location in Hawaii"
+      },
+      {
+        "source": "bCYDSN-nHK4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Controlling The Games, Special Features)",
+        "description": "The Hunger Games Controlling The Games"
+      },
+      {
+        "source": "P3sQBy423wI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Deleted Scenes, Special Features)",
+        "description": "The Hunger Games Deleted Scenes"
+      },
+      {
+        "source": "gxLVYmT8cQo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (EFFECTED The Visual Artwork of The Hunger Games, Special Features)",
+        "description": "The Hunger Games EFFECTED The Visual Artwork of The Hunger Games"
+      },
+      {
+        "source": "e1eRXRhXdBo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Feast and Famine Creating The Food For The Hunger Games, Special Features)",
+        "description": "The Hunger Games Feast and Famine Creating The Food For The Hunger Games"
+      },
+      {
+        "source": "wYsC5khN7P4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Game Maker Suzanne Collins and The Hunger Games Phenomenon, Special Features)",
+        "description": "The Hunger Games Game Maker Suzanne Collins and The Hunger Games Phenomenon"
+      },
+      {
+        "source": "FhEHXVkb5w0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Letters From The Rose Garden, Special Features)",
+        "description": "The Hunger Games Letters From The Rose Garden"
+      },
+      {
+        "source": "WHe2Gt_N3zw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (On The Black Carpet The Hunger Games Premiere, Special Features)",
+        "description": "The Hunger Games On The Black Carpet The Hunger Games Premiere"
+      },
+      {
+        "source": "ZjNe0Ww0Y9s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Preparing For The Games A Director's Process, Special Features)",
+        "description": "The Hunger Games Preparing For The Games A Director's Process"
+      },
+      {
+        "source": "gXKDGO_iNp0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Stories From The Tributes, Special Features)",
+        "description": "The Hunger Games Stories From The Tributes"
+      },
+      {
+        "source": "sZXPHYyKGno",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Stunts of The Hunger Games, Special Features)",
+        "description": "The Hunger Games Stunts of The Hunger Games"
+      },
+      {
+        "source": "9JQrOk4ma14",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (The Tribute Video Diaries, Special Features)",
+        "description": "The Hunger Games The Tribute Video Diaries"
+      },
+      {
+        "source": "1zyB4UVGm9o",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Juegos del Hambre (Weapons of the Arena, Special Features)",
+        "description": "The Hunger Games Weapons of the Arena"
+      },
+      {
+        "source": "y0hE3fDJCFA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los Juegos del Hambre - Segundo Tráiler Oficial HD"
+      },
+      {
+        "source": "_8Ktfs2mBDY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los Juegos del Hambre - Tráiler Oficial HD"
+      },
+      {
+        "source": "wLGOaKY5STw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bonus Feature Trailer"
+      },
+      {
+        "source": "qoUT7q2iTbQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Offiical Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NOCTkt7VaIE",
+        "title": "Making Of — Los Juegos del Hambre (Diseño, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre 1/4 - Diseño (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "_KfSK1CNlGg",
+        "title": "Making Of — Los Juegos del Hambre (Efectos Visuales, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre 2/4 - Efectos Visuales (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "4p9plt533sw",
+        "title": "Making Of — Los Juegos del Hambre (Post-producción, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre 3/4 - Post-producción (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "3jDRpaWUcUE",
+        "title": "Making Of — Los Juegos del Hambre (Que la suerte este siempre de vuestra parte., ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre 4/4 - Que la suerte este siempre de vuestra parte. (ESP SUBS.)"
+      },
+      {
+        "ytId": "9B4jev27F5I",
+        "title": "Making Of — Los Juegos del Hambre (Ubicación de Panem, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos Del Hambre - Ubicación de Panem (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "XVg445Yzcrw",
+        "title": "Making Of — Los Juegos del Hambre (El Casting, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos del Hambre -  El Casting (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "gZE3P44Lp2k",
+        "title": "Making Of — Los Juegos del Hambre (Listos para la Arena, ContenidoExtra)",
+        "description": "Como se hizo: Los Juegos del Hambre - Listos para la Arena (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "QylQQJsZV5E",
+        "title": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 Picturing Panem, Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 Picturing Panem"
+      },
+      {
+        "ytId": "9aZ091t31fs",
+        "title": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 Rubble and Ashes, Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 Rubble and Ashes"
+      },
+      {
+        "ytId": "vKqmDsLv1Uw",
+        "title": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 Songs of Rebellion Lorde on Curating..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 Songs of Rebellion Lorde on Curating the Soundtrack"
+      },
+      {
+        "ytId": "IxRgJ5v8Ib0",
+        "title": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 The Mockingjay Lives Part 3 Rebels an..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 The Mockingjay Lives Part 3 Rebels and Warriors The Cast"
+      },
+      {
+        "ytId": "91Rk5Ha2Syg",
+        "title": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 The Mockingjay Lives Part 7 Perfectin..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 The Mockingjay Lives Part 7 Perfecting Panem"
+      },
+      {
+        "ytId": "ppw0AjhjI54",
+        "title": "Making Of — Los Juegos del Hambre (Mockingjay Part 1 The Mockingjay Lives Part 8 Taking Ba..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 1 The Mockingjay Lives Part 8 Taking Back Our Future"
+      },
+      {
+        "ytId": "6kQAhSzU56k",
+        "title": "Making Of — Los Juegos del Hambre (The World is Watching Part 1 Intro, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 1 Intro"
+      },
+      {
+        "ytId": "dWoyBPA07M4",
+        "title": "Making Of — Los Juegos del Hambre (Mockingjay Part 2 Cinna's Sketchbook Secrets of the Moc..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 2 Cinna's Sketchbook Secrets of the Mockingjay Armor"
+      },
+      {
+        "ytId": "4e5adQcJXD4",
+        "title": "Making Of — Los Juegos del Hambre (Mockingjay Part 2 Panem on Display The Hunger Games The..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 2 Panem on Display The Hunger Games The Exhibition"
+      },
+      {
+        "ytId": "kPLmFim5pLk",
+        "title": "Making Of — Los Juegos del Hambre (Mockingjay Part 2 Pawns No More Making The Hunger Games..., Special Features)",
+        "description": "The Hunger Games Mockingjay Part 2 Pawns No More Making The Hunger Games Mockingjay Part 2"
+      },
+      {
+        "ytId": "dFOhWcDy39A",
+        "title": "Making Of — Los Juegos del Hambre (The World is Watching Part 2 Countdown, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 2 Countdown"
+      },
+      {
+        "ytId": "pUGtGba_r6Q",
+        "title": "Making Of — Los Juegos del Hambre (The World is Watching Part 3 Casting, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 3 Casting"
+      },
+      {
+        "ytId": "LD9KCsBuaXM",
+        "title": "Making Of — Los Juegos del Hambre (The World is Watching Part 4 Design, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 4 Design"
+      },
+      {
+        "ytId": "jxcfKG3jmLk",
+        "title": "Making Of — Los Juegos del Hambre (The World is Watching Part 5 Arena Ready, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 5 Arena Ready"
+      },
+      {
+        "ytId": "sAyfMHWEKT0",
+        "title": "Making Of — Los Juegos del Hambre (The World is Watching Part 6 On Location in Panem, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 6 On Location in Panem"
+      },
+      {
+        "ytId": "37egW6_B6zE",
+        "title": "Making Of — Los Juegos del Hambre (The World is Watching Part 7 Effects, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 7 Effects"
+      },
+      {
+        "ytId": "GcFPgXcfxIU",
+        "title": "Making Of — Los Juegos del Hambre (The World is Watching Part 8 Post Production, Special Features)",
+        "description": "The Hunger Games The World is Watching Part 8 Post Production"
+      },
+      {
+        "ytId": "LMk5iQmMTtc",
+        "title": "Making Of — Los Juegos del Hambre (The World is Watching Part 9 May the Odds Be Ever in Yo..., Special Features)",
+        "description": "The Hunger Games The World is Watching Part 9 May the Odds Be Ever in Your Favor"
+      },
+      {
+        "ytId": "KV-fbWnYpo4",
+        "title": "Making Of — Los Juegos del Hambre (A Conversation with Gary Ross and Elvis Mitchell, Special Features)",
+        "description": "The Hunger Games A Conversation with Gary Ross and Elvis Mitchell"
+      },
+      {
+        "ytId": "uvsumCTktsk",
+        "title": "Making Of — Los Juegos del Hambre (Capital Couture The Styles of Panem, Special Features)",
+        "description": "The Hunger Games Capital Couture The Styles of Panem"
+      },
+      {
+        "ytId": "Dif7I8MqOBw",
+        "title": "Making Of — Los Juegos del Hambre (Casting The Tributes, Special Features)",
+        "description": "The Hunger Games Casting The Tributes"
+      },
+      {
+        "ytId": "k1fOdSIt41M",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire Battling The Clock Arena, Special Features)",
+        "description": "The Hunger Games Catching Fire Battling The Clock Arena"
+      },
+      {
+        "ytId": "GpmpG0xNroY",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire Bonus Deleted Scene, Special Features)",
+        "description": "The Hunger Games Catching Fire Bonus Deleted Scene"
+      },
+      {
+        "ytId": "wpsIZwnbSgA",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire Brining Panem To Life, Special Features)",
+        "description": "The Hunger Games Catching Fire Brining Panem To Life"
+      },
+      {
+        "ytId": "OZsZNj4xihE",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire Capitol Cuisine, Special Features)",
+        "description": "The Hunger Games Catching Fire Capitol Cuisine"
+      },
+      {
+        "ytId": "jOIKvzcUsMg",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire Deleted Scenes, Special Features)",
+        "description": "The Hunger Games Catching Fire Deleted Scenes"
+      },
+      {
+        "ytId": "mxu8L-ArjRU",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire Friend or Foe The New Cast, Special Features)",
+        "description": "The Hunger Games Catching Fire Friend or Foe The New Cast"
+      },
+      {
+        "ytId": "YO-NpGmS-FM",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire Inside District 12 The Hob, Special Features)",
+        "description": "The Hunger Games Catching Fire Inside District 12 The Hob"
+      },
+      {
+        "ytId": "8J2nrkPpO0I",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire Music Video, Special Features)",
+        "description": "The Hunger Games Catching Fire Music Video"
+      },
+      {
+        "ytId": "CRFrCUNkWvY",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire Taking Aim Stunts and Weapons, Special Features)",
+        "description": "The Hunger Games Catching Fire Taking Aim Stunts and Weapons"
+      },
+      {
+        "ytId": "H5P6T1b3mzM",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire The Alliance The Returning Cast, Special Features)",
+        "description": "The Hunger Games Catching Fire The Alliance The Returning Cast"
+      },
+      {
+        "ytId": "M1eo7syrcnA",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire The Look of The Hunger Games Catching Fire, Special Features)",
+        "description": "The Hunger Games Catching Fire The Look of The Hunger Games Catching Fire"
+      },
+      {
+        "ytId": "oQQ4VdiAp0Y",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire The Quarter Quell Cast, Special Features)",
+        "description": "The Hunger Games Catching Fire The Quarter Quell Cast"
+      },
+      {
+        "ytId": "yWguk5pKIWc",
+        "title": "Making Of — Los Juegos del Hambre (Catching Fire The Quell On Location in Hawaii, Special Features)",
+        "description": "The Hunger Games Catching Fire The Quell On Location in Hawaii"
+      },
+      {
+        "ytId": "bCYDSN-nHK4",
+        "title": "Making Of — Los Juegos del Hambre (Controlling The Games, Special Features)",
+        "description": "The Hunger Games Controlling The Games"
+      },
+      {
+        "ytId": "P3sQBy423wI",
+        "title": "Making Of — Los Juegos del Hambre (Deleted Scenes, Special Features)",
+        "description": "The Hunger Games Deleted Scenes"
+      },
+      {
+        "ytId": "gxLVYmT8cQo",
+        "title": "Making Of — Los Juegos del Hambre (EFFECTED The Visual Artwork of The Hunger Games, Special Features)",
+        "description": "The Hunger Games EFFECTED The Visual Artwork of The Hunger Games"
+      },
+      {
+        "ytId": "e1eRXRhXdBo",
+        "title": "Making Of — Los Juegos del Hambre (Feast and Famine Creating The Food For The Hunger Games, Special Features)",
+        "description": "The Hunger Games Feast and Famine Creating The Food For The Hunger Games"
+      },
+      {
+        "ytId": "wYsC5khN7P4",
+        "title": "Making Of — Los Juegos del Hambre (Game Maker Suzanne Collins and The Hunger Games Phenomenon, Special Features)",
+        "description": "The Hunger Games Game Maker Suzanne Collins and The Hunger Games Phenomenon"
+      },
+      {
+        "ytId": "FhEHXVkb5w0",
+        "title": "Making Of — Los Juegos del Hambre (Letters From The Rose Garden, Special Features)",
+        "description": "The Hunger Games Letters From The Rose Garden"
+      },
+      {
+        "ytId": "WHe2Gt_N3zw",
+        "title": "Making Of — Los Juegos del Hambre (On The Black Carpet The Hunger Games Premiere, Special Features)",
+        "description": "The Hunger Games On The Black Carpet The Hunger Games Premiere"
+      },
+      {
+        "ytId": "ZjNe0Ww0Y9s",
+        "title": "Making Of — Los Juegos del Hambre (Preparing For The Games A Director's Process, Special Features)",
+        "description": "The Hunger Games Preparing For The Games A Director's Process"
+      },
+      {
+        "ytId": "gXKDGO_iNp0",
+        "title": "Making Of — Los Juegos del Hambre (Stories From The Tributes, Special Features)",
+        "description": "The Hunger Games Stories From The Tributes"
+      },
+      {
+        "ytId": "sZXPHYyKGno",
+        "title": "Making Of — Los Juegos del Hambre (Stunts of The Hunger Games, Special Features)",
+        "description": "The Hunger Games Stunts of The Hunger Games"
+      },
+      {
+        "ytId": "9JQrOk4ma14",
+        "title": "Making Of — Los Juegos del Hambre (The Tribute Video Diaries, Special Features)",
+        "description": "The Hunger Games The Tribute Video Diaries"
+      },
+      {
+        "ytId": "1zyB4UVGm9o",
+        "title": "Making Of — Los Juegos del Hambre (Weapons of the Arena, Special Features)",
+        "description": "The Hunger Games Weapons of the Arena"
+      },
+      {
+        "ytId": "y0hE3fDJCFA",
+        "title": "Los Juegos del Hambre - Segundo Tráiler Oficial HD"
+      },
+      {
+        "ytId": "_8Ktfs2mBDY",
+        "title": "Los Juegos del Hambre - Tráiler Oficial HD"
+      },
+      {
+        "ytId": "wLGOaKY5STw",
+        "title": "Bonus Feature Trailer"
+      },
+      {
+        "ytId": "qoUT7q2iTbQ",
+        "title": "Offiical Trailer #2"
+      }
+    ]
+  }
+}

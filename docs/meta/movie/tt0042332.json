@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0042332",
+    "type": "movie",
+    "name": "La Cenicienta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vqzeSm5Agvio7DahhKXaySUbUUW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/puJKgNcWaGgMk5VHanSSomUTpmw.jpg",
+    "releaseInfo": "1950",
+    "description": "Cenicienta vive con su madrastra y las dos hijas de ésta. Las tres le hacen la vida imposible y la tienen trabajando sin parar en las labores del hogar. Pero ella establece amistad con los animales de la casa, que le ayudarán a asistir al baile Real al que su madre no le permite ir.",
+    "genres": [
+      "Familia",
+      "Fantasía",
+      "Animación",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0042332",
+    "trailers": [
+      {
+        "source": "9ht6EM9q0Z8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La Cenicienta (ContenidoExtra)",
+        "description": "Como se hizo: La Cenicienta (1950) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "niLYmZoEfA0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Cenicienta: Edición Especial (Tráiler en DVD)"
+      },
+      {
+        "source": "rPTMApBFfcI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cinderella - Trailer #11 - 1987 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "source": "yyDJWRMSeTw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cinderella - 2005 Platinum Edition DVD Trailer"
+      },
+      {
+        "source": "iutahZ2DnLQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cinderella - 2012 Diamond Edition Blu-ray/DVD Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9ht6EM9q0Z8",
+        "title": "Making Of — La Cenicienta (ContenidoExtra)",
+        "description": "Como se hizo: La Cenicienta (1950) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "niLYmZoEfA0",
+        "title": "La Cenicienta: Edición Especial (Tráiler en DVD)"
+      },
+      {
+        "ytId": "rPTMApBFfcI",
+        "title": "Cinderella - Trailer #11 - 1987 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "ytId": "yyDJWRMSeTw",
+        "title": "Cinderella - 2005 Platinum Edition DVD Trailer"
+      },
+      {
+        "ytId": "iutahZ2DnLQ",
+        "title": "Cinderella - 2012 Diamond Edition Blu-ray/DVD Trailer"
+      }
+    ]
+  }
+}

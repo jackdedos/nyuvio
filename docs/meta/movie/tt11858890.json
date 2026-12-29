@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt11858890",
+    "type": "movie",
+    "name": "The Creator",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kf8MQ2HfBHWFriUjKCmrFH8vSIa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kjQBrc00fB2RjHZB3PGR4w9ibpz.jpg",
+    "releaseInfo": "2023",
+    "description": "En medio de una guerra futura entre la raza humana y las fuerzas de la inteligencia artificial, Joshua, un duro ex-agente de las fuerzas especiales que llora la desaparición de su esposa, es reclutado para cazar y matar al Creador, el escurridizo arquitecto de la IA avanzada que ha desarrollado una misteriosa arma con el poder de acabar con la guerra... y con la propia humanidad.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt11858890",
+    "trailers": [
+      {
+        "source": "ra2IrlQqlLo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Creator (ContenidoExtra)",
+        "description": "Como se hizo: The Creator (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "Cws_5o2hN-Y",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "source": "1yI_pFPEcI4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial [VOSE]"
+      },
+      {
+        "source": "H1MRJrnREXE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "8qRFxRoy_Fs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teaser Tráiler Oficial [VOSE]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ra2IrlQqlLo",
+        "title": "Making Of — The Creator (ContenidoExtra)",
+        "description": "Como se hizo: The Creator (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "Cws_5o2hN-Y",
+        "title": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "ytId": "1yI_pFPEcI4",
+        "title": "Tráiler Oficial [VOSE]"
+      },
+      {
+        "ytId": "H1MRJrnREXE",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "8qRFxRoy_Fs",
+        "title": "Teaser Tráiler Oficial [VOSE]"
+      }
+    ]
+  }
+}

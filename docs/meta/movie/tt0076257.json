@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0076257",
+    "type": "movie",
+    "name": "Made in USA",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/a3vuRucoO6aT6QNk1yRpDJZZM8B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eluOzX6IozasDj6Uf0zwexU1zBw.jpg",
+    "releaseInfo": "1977",
+    "description": "Del director de “Desmadre a la Americana” y los creadores de “Agárralo como Puedas” llegó esta comedia que contiene parodias como la de la mítica serie “Kung–Fu”. Personajes tan respetables como Donald Sutherland ejerciendo un papel cómico son algunos de los rasgos más destacados de la cinta.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0076257",
+    "trailers": [
+      {
+        "source": "g-pxfM7Spcw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Made in USA (BonusFeaturesDVD)",
+        "description": "Kentucky Fried Movie (1977) | David Zucker & Jerry Zucker Before Airplane!"
+      },
+      {
+        "source": "wbhLuxJvr6o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "the Kentucky Fried Movie trailer 720p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g-pxfM7Spcw",
+        "title": "Making Of — Made in USA (BonusFeaturesDVD)",
+        "description": "Kentucky Fried Movie (1977) | David Zucker & Jerry Zucker Before Airplane!"
+      },
+      {
+        "ytId": "wbhLuxJvr6o",
+        "title": "the Kentucky Fried Movie trailer 720p"
+      }
+    ]
+  }
+}

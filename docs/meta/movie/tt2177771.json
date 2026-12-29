@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt2177771",
+    "type": "movie",
+    "name": "Monuments Men",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8DOnFBFJHuWoR74PuXPX0KSHit6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vsLrBh3MALRGRB1pMErDQQz3l3c.jpg",
+    "releaseInfo": "2014",
+    "description": "A finales de la II Guerra Mundial (1939-1945), a un selecto grupo de historiadores, directores de museos y expertos en arte, tanto británicos como norteamericanos, se les encomienda la importante y peligrosa misión de recuperar las obras de arte robadas por los nazis durante la guerra para devolvérselas a sus legítimos propietarios. Era una misión imposible: las obras estaban muy bien custodiadas y el ejército alemán tenía orden de destruirlas en cuanto el Reich cayera. Pero aquellos hombres, en una carrera contrarreloj, arriesgaron sus vidas para evitar la destrucción de miles de años de cultura de la humanidad.",
+    "genres": [
+      "Bélica",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt2177771",
+    "trailers": [
+      {
+        "source": "pwN2X_lQFpk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Monuments Men (A Woman Amongst the Monuments Men, Special Features)",
+        "description": "The Monuments Men A Woman Amongst the Monuments Men"
+      },
+      {
+        "source": "YwWQe8kVyUk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Monuments Men (Deleted Scenes, Special Features)",
+        "description": "The Monuments Men Deleted Scenes"
+      },
+      {
+        "source": "M7lVuDpBXDM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Monuments Men (George Clooney's Mission, Special Features)",
+        "description": "The Monuments Men George Clooney's Mission"
+      },
+      {
+        "source": "_IIDO3vIKzo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Monuments Men (In Their Own Words, Special Features)",
+        "description": "The Monuments Men In Their Own Words"
+      },
+      {
+        "source": "vHIkA2-FaPA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Monuments Men (Marshalling The Troops, Special Features)",
+        "description": "The Monuments Men Marshalling The Troops"
+      },
+      {
+        "source": "Ez8kvzWxQHQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Monuments Men | Tráiler español HD"
+      },
+      {
+        "source": "oBfMOmR4S9M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Monuments Men - Official Trailer #2 - In Theaters 2/7/14"
+      },
+      {
+        "source": "SziPDANik18",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Monuments Men - Official Trailer - In Theaters 2/7/14"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pwN2X_lQFpk",
+        "title": "Making Of — Monuments Men (A Woman Amongst the Monuments Men, Special Features)",
+        "description": "The Monuments Men A Woman Amongst the Monuments Men"
+      },
+      {
+        "ytId": "YwWQe8kVyUk",
+        "title": "Making Of — Monuments Men (Deleted Scenes, Special Features)",
+        "description": "The Monuments Men Deleted Scenes"
+      },
+      {
+        "ytId": "M7lVuDpBXDM",
+        "title": "Making Of — Monuments Men (George Clooney's Mission, Special Features)",
+        "description": "The Monuments Men George Clooney's Mission"
+      },
+      {
+        "ytId": "_IIDO3vIKzo",
+        "title": "Making Of — Monuments Men (In Their Own Words, Special Features)",
+        "description": "The Monuments Men In Their Own Words"
+      },
+      {
+        "ytId": "vHIkA2-FaPA",
+        "title": "Making Of — Monuments Men (Marshalling The Troops, Special Features)",
+        "description": "The Monuments Men Marshalling The Troops"
+      },
+      {
+        "ytId": "Ez8kvzWxQHQ",
+        "title": "Monuments Men | Tráiler español HD"
+      },
+      {
+        "ytId": "oBfMOmR4S9M",
+        "title": "Monuments Men - Official Trailer #2 - In Theaters 2/7/14"
+      },
+      {
+        "ytId": "SziPDANik18",
+        "title": "The Monuments Men - Official Trailer - In Theaters 2/7/14"
+      }
+    ]
+  }
+}

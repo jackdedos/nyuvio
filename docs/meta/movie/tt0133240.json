@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0133240",
+    "type": "movie",
+    "name": "El planeta del tesoro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cwwRIK1V1R6QQKromGi0OaJLD8l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
+    "releaseInfo": "2002",
+    "description": "Jim, un surfista solar, se enfrenta a una cacería intergaláctica de tesoros cuando cae en sus manos un legendario mapa que le llevará a buscar la fortuna más grande del Universo. A bordo de un espectacular 'galeón solar', Jim se convierte en el ayudante del cocinero del barco, John Silver -mitad hombre, mitad máquina-, que le enseña a ser un buen explorador del espacio.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0133240",
+    "trailers": [
+      {
+        "source": "YmQEcnPmuKA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El planeta del tesoro (ContenidoExtra)",
+        "description": "Como se hizo: El Planeta del Tesoro (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "G4uMQMMdFeg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Kitustrailers: EL PLANETA DEL TESORO (Trailer en español)"
+      },
+      {
+        "source": "DGd3rhMpZRk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Planeta del Tesoro Teaser Trailer"
+      },
+      {
+        "source": "ajhZRL1j7a0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Treasure Planet"
+      },
+      {
+        "source": "nYzW3jfoEUw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Treasure Planet (2002) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YmQEcnPmuKA",
+        "title": "Making Of — El planeta del tesoro (ContenidoExtra)",
+        "description": "Como se hizo: El Planeta del Tesoro (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "G4uMQMMdFeg",
+        "title": "Kitustrailers: EL PLANETA DEL TESORO (Trailer en español)"
+      },
+      {
+        "ytId": "DGd3rhMpZRk",
+        "title": "El Planeta del Tesoro Teaser Trailer"
+      },
+      {
+        "ytId": "ajhZRL1j7a0",
+        "title": "Treasure Planet"
+      },
+      {
+        "ytId": "nYzW3jfoEUw",
+        "title": "Treasure Planet (2002) Trailer"
+      }
+    ]
+  }
+}

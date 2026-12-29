@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt2245084",
+    "type": "movie",
+    "name": "Big Hero 6",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qVU0ag4i5BCmH5h4o04cdvUo0Zf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
+    "releaseInfo": "2014",
+    "description": "En la metrópolis de San Fransokio (cruce de San Francisco y Tokio), vive Hiro Hamada, quien aprende a sacar provecho de su capacidad gracias a su brillante hermano Tadashi y sus también brillantes amigos: la buscadora de adrenalina GoGo Tamago, el meticuloso de la limpieza Wasabi-No-Ginger, la genio de la química Honey Lemon y el fanático de los cómics Fred. Cuando tras un devastador giro de los acontecimientos, se ven envueltos en una peligrosa conspiración que tiene lugar en las calles de San Fransokio, Hiro recurre a su amigo más íntimo: un robot llamado Baymax, y transforma al grupo en una banda de héroes de última tecnología decididos a resolver el misterio.",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Animación",
+      "Acción",
+      "Comedia"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt2245084",
+    "trailers": [
+      {
+        "source": "aOTzUuXA2DY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Big Hero 6 (ContenidoExtra)",
+        "description": "Como se hizo: Big Hero 6 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "UC7KNAthiVQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney España | Big Hero 6 | Próximamente en Blu-ray, Blu-ray 3D, DVD y plataformas digitales"
+      },
+      {
+        "source": "boO2nQ3RJFs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney España | Big Hero 6 | Tráiler Oficial"
+      },
+      {
+        "source": "8IdMPpKMdcc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer 2"
+      },
+      {
+        "source": "etEkugzg8zA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aOTzUuXA2DY",
+        "title": "Making Of — Big Hero 6 (ContenidoExtra)",
+        "description": "Como se hizo: Big Hero 6 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "UC7KNAthiVQ",
+        "title": "Disney España | Big Hero 6 | Próximamente en Blu-ray, Blu-ray 3D, DVD y plataformas digitales"
+      },
+      {
+        "ytId": "boO2nQ3RJFs",
+        "title": "Disney España | Big Hero 6 | Tráiler Oficial"
+      },
+      {
+        "ytId": "8IdMPpKMdcc",
+        "title": "Official US Trailer 2"
+      },
+      {
+        "ytId": "etEkugzg8zA",
+        "title": "UK Trailer"
+      }
+    ]
+  }
+}

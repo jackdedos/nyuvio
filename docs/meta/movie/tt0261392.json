@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0261392",
+    "type": "movie",
+    "name": "Jay y Bob el Silencioso contraatacan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fg6GvFBoe8MBCUknjb0BNkw1bnG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2K4ZRi6bYrl9Ha53uRi4ZyoYuft.jpg",
+    "releaseInfo": "2001",
+    "description": "Cuando Jay y el Bob el Silencioso descubren que se está haciendo una película de Bluntman y Chronic, un cómic de superheroes basado en ellos, se enteran de que su amigo Banky Edwards les ha traicionado y no recibirán derechos de imagen por ella. Tras ver como en internet los acusan de vendidos sin haber visto un dólar, deciden viajar a Hollywood y sabotear la película.",
+    "genres": [
+      "Comedia",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0261392",
+    "trailers": [
+      {
+        "source": "HBspEvlSgCw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Jay y Bob el Silencioso contraatacan (BonusFeaturesDVD)",
+        "description": "Jay and Silent Bob Strike Back (2001) | \"Oh, What a Lovely Tea Party\" documentary (Bonus Features)"
+      },
+      {
+        "source": "HjDSFna_LXQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jay and Silent Bob Strike Back (2001) Official Trailer # 1 - Kevin Smith HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HBspEvlSgCw",
+        "title": "Making Of — Jay y Bob el Silencioso contraatacan (BonusFeaturesDVD)",
+        "description": "Jay and Silent Bob Strike Back (2001) | \"Oh, What a Lovely Tea Party\" documentary (Bonus Features)"
+      },
+      {
+        "ytId": "HjDSFna_LXQ",
+        "title": "Jay and Silent Bob Strike Back (2001) Official Trailer # 1 - Kevin Smith HD"
+      }
+    ]
+  }
+}

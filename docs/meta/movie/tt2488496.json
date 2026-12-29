@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2488496",
+    "type": "movie",
+    "name": "Star Wars: El despertar de la fuerza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vI86GLIkT5pP3ZfNs2EvmTrBLBm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8BTsTfln4jlQrLXUBquXJ0ASQy9.jpg",
+    "releaseInfo": "2015",
+    "description": "Treinta años después de la victoria de la Alianza Rebelde sobre la segunda Estrella de la Muerte, la galaxia está todavía en guerra. Una nueva República se ha constituido, pero una siniestra organización, la Primera Orden, ha resurgido de las cenizas del Imperio Galáctico. A los héroes de antaño, que luchan ahora en la Resistencia, se suman nuevos héroes: Poe Dameron, un piloto de caza, Finn, un desertor de la Primera Orden, Rey, una joven chatarrera, y BB-8, un androide rodante. Todos ellos luchan contra las fuerzas del Mal: el Capitán Phasma, de la Primera Orden, y Kylo Ren, un temible y misterioso personaje que empuña un sable de luz roja.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt2488496",
+    "trailers": [
+      {
+        "source": "RrYnFMcsQMs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Wars: El despertar de la fuerza (ContenidoExtra)",
+        "description": "Como se hizo: Star Wars: Episodio VII - El Despertar de la Fuerza (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "V8qlIZsutAQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Star Wars: El Despertar de la Fuerza - Tráiler España - Oficial HD"
+      },
+      {
+        "source": "0DD1zPUxIRc",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Star Wars: El Despertar de la Fuerza Teaser 2 España  | Oficial HD"
+      },
+      {
+        "source": "BmLta1x5ZeQ",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Star Wars: El Despertar de la Fuerza - Teaser Tráiler"
+      },
+      {
+        "source": "sGbxmsDFVnE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RrYnFMcsQMs",
+        "title": "Making Of — Star Wars: El despertar de la fuerza (ContenidoExtra)",
+        "description": "Como se hizo: Star Wars: Episodio VII - El Despertar de la Fuerza (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "V8qlIZsutAQ",
+        "title": "Star Wars: El Despertar de la Fuerza - Tráiler España - Oficial HD"
+      },
+      {
+        "ytId": "0DD1zPUxIRc",
+        "title": "Star Wars: El Despertar de la Fuerza Teaser 2 España  | Oficial HD"
+      },
+      {
+        "ytId": "BmLta1x5ZeQ",
+        "title": "Star Wars: El Despertar de la Fuerza - Teaser Tráiler"
+      },
+      {
+        "ytId": "sGbxmsDFVnE",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

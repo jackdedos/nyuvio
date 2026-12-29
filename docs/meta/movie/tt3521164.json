@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "id": "tt3521164",
+    "type": "movie",
+    "name": "Vaiana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/y6wkgEH1gTWAafH9Bc7cNNut0Kf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qLVNZFHYUR6Li64He67SWl6BHQe.jpg",
+    "releaseInfo": "2016",
+    "description": "Una gran aventura acerca de una enérgica adolescente que se embarca en una misión audaz para salvar a su pueblo de una antigua y misteriosa amenaza, en un viaje de autodescubrimiento. La acompañará el arrogante semidiós Maui, quien la guiará en su travesía por el océano en un viaje lleno de acción, plagado de temibles criaturas e imposibles desafíos para restaurar el orden perdido.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Familia",
+      "Animación"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt3521164",
+    "trailers": [
+      {
+        "source": "nY838m2ULt0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Vaiana (Los Elementos, ContenidoExtra)",
+        "description": "Como se hizo: Vaiana (Moana) - Los Elementos - (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "VP5ULSfkT5o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Vaiana (Voces de las Islas, ContenidoExtra)",
+        "description": "Como se hizo: Vaiana (Moana) - Voces de las Islas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "YcJIkeaYaCk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (Deleted Scenes, Special Features)",
+        "description": "Moana Deleted Scenes"
+      },
+      {
+        "source": "HVDhDHhDBek",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (Deleted Song ''Warrior Face'', Special Features)",
+        "description": "Moana Deleted Song ''Warrior Face''"
+      },
+      {
+        "source": "JKgtXwF1C6g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (Fishing for Easter Eggs, Special Features)",
+        "description": "Moana Fishing for Easter Eggs"
+      },
+      {
+        "source": "qKQLEFnA46c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (Island Fashion, Special Features)",
+        "description": "Moana Island Fashion"
+      },
+      {
+        "source": "2p0PPr6ywYc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (Maui Mini Movie Gone Fishing, Special Features)",
+        "description": "Moana Maui Mini Movie Gone Fishing"
+      },
+      {
+        "source": "HGai5ufkwEs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (The Elements of Hair, Special Features)",
+        "description": "Moana The Elements of Hair"
+      },
+      {
+        "source": "O8gRpDJ3ieY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (The Elements of Lava, Special Features)",
+        "description": "Moana The Elements of Lava"
+      },
+      {
+        "source": "QssPlW3xvZY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (The Elements of Mini Maui, Special Features)",
+        "description": "Moana The Elements of Mini Maui"
+      },
+      {
+        "source": "uOzUzKBFhVc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (The Elements of Water, Special Features)",
+        "description": "Moana The Elements of Water"
+      },
+      {
+        "source": "93ocEn2ZpH0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (They Know the Way Making the Music of Moana, Special Features)",
+        "description": "Moana They Know the Way Making the Music of Moana"
+      },
+      {
+        "source": "GW0hbYJzFls",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (Things You Didn't Know About, Special Features)",
+        "description": "Moana Things You Didn't Know About"
+      },
+      {
+        "source": "H_PZYUY8PyM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (Things You Didn't Know About the Actors and Directors, Special Features)",
+        "description": "Moana Things You Didn't Know About the Actors and Directors"
+      },
+      {
+        "source": "6C0RxfRKxvc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (Things You Didn't Know About the Composers, Special Features)",
+        "description": "Moana Things You Didn't Know About the Composers"
+      },
+      {
+        "source": "tGZRRyTH-08",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Vaiana (Voice of the Islands, Special Features)",
+        "description": "Moana Voice of the Islands"
+      },
+      {
+        "source": "tmpTGztGJ8E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Vaiana - Tráiler oficial  en español | Disney Oficial"
+      },
+      {
+        "source": "J4rPjCC6LRs",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Eduardo Bosch - Brillante (De \"Vaiana\")"
+      },
+      {
+        "source": "UqdLWAW_e_M",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Marc Ullod - De nada (De \"Vaiana\")"
+      },
+      {
+        "source": "32-GXfSBfsA",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Tony Menguiano, Opetaia Foa'i - Un nuevo hogar (De \"Vaiana\")"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nY838m2ULt0",
+        "title": "Making Of — Vaiana (Los Elementos, ContenidoExtra)",
+        "description": "Como se hizo: Vaiana (Moana) - Los Elementos - (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "VP5ULSfkT5o",
+        "title": "Making Of — Vaiana (Voces de las Islas, ContenidoExtra)",
+        "description": "Como se hizo: Vaiana (Moana) - Voces de las Islas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "YcJIkeaYaCk",
+        "title": "Making Of — Vaiana (Deleted Scenes, Special Features)",
+        "description": "Moana Deleted Scenes"
+      },
+      {
+        "ytId": "HVDhDHhDBek",
+        "title": "Making Of — Vaiana (Deleted Song ''Warrior Face'', Special Features)",
+        "description": "Moana Deleted Song ''Warrior Face''"
+      },
+      {
+        "ytId": "JKgtXwF1C6g",
+        "title": "Making Of — Vaiana (Fishing for Easter Eggs, Special Features)",
+        "description": "Moana Fishing for Easter Eggs"
+      },
+      {
+        "ytId": "qKQLEFnA46c",
+        "title": "Making Of — Vaiana (Island Fashion, Special Features)",
+        "description": "Moana Island Fashion"
+      },
+      {
+        "ytId": "2p0PPr6ywYc",
+        "title": "Making Of — Vaiana (Maui Mini Movie Gone Fishing, Special Features)",
+        "description": "Moana Maui Mini Movie Gone Fishing"
+      },
+      {
+        "ytId": "HGai5ufkwEs",
+        "title": "Making Of — Vaiana (The Elements of Hair, Special Features)",
+        "description": "Moana The Elements of Hair"
+      },
+      {
+        "ytId": "O8gRpDJ3ieY",
+        "title": "Making Of — Vaiana (The Elements of Lava, Special Features)",
+        "description": "Moana The Elements of Lava"
+      },
+      {
+        "ytId": "QssPlW3xvZY",
+        "title": "Making Of — Vaiana (The Elements of Mini Maui, Special Features)",
+        "description": "Moana The Elements of Mini Maui"
+      },
+      {
+        "ytId": "uOzUzKBFhVc",
+        "title": "Making Of — Vaiana (The Elements of Water, Special Features)",
+        "description": "Moana The Elements of Water"
+      },
+      {
+        "ytId": "93ocEn2ZpH0",
+        "title": "Making Of — Vaiana (They Know the Way Making the Music of Moana, Special Features)",
+        "description": "Moana They Know the Way Making the Music of Moana"
+      },
+      {
+        "ytId": "GW0hbYJzFls",
+        "title": "Making Of — Vaiana (Things You Didn't Know About, Special Features)",
+        "description": "Moana Things You Didn't Know About"
+      },
+      {
+        "ytId": "H_PZYUY8PyM",
+        "title": "Making Of — Vaiana (Things You Didn't Know About the Actors and Directors, Special Features)",
+        "description": "Moana Things You Didn't Know About the Actors and Directors"
+      },
+      {
+        "ytId": "6C0RxfRKxvc",
+        "title": "Making Of — Vaiana (Things You Didn't Know About the Composers, Special Features)",
+        "description": "Moana Things You Didn't Know About the Composers"
+      },
+      {
+        "ytId": "tGZRRyTH-08",
+        "title": "Making Of — Vaiana (Voice of the Islands, Special Features)",
+        "description": "Moana Voice of the Islands"
+      },
+      {
+        "ytId": "tmpTGztGJ8E",
+        "title": "Vaiana - Tráiler oficial  en español | Disney Oficial"
+      },
+      {
+        "ytId": "J4rPjCC6LRs",
+        "title": "Eduardo Bosch - Brillante (De \"Vaiana\")"
+      },
+      {
+        "ytId": "UqdLWAW_e_M",
+        "title": "Marc Ullod - De nada (De \"Vaiana\")"
+      },
+      {
+        "ytId": "32-GXfSBfsA",
+        "title": "Tony Menguiano, Opetaia Foa'i - Un nuevo hogar (De \"Vaiana\")"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0304669",
+    "type": "movie",
+    "name": "Santa Claus 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/guvfz4sLlMU3JS9gS5zhwjxrIpM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6FU976dI6iPooSvmrHoaI70SULc.jpg",
+    "releaseInfo": "2002",
+    "description": "Tim Allen vuelve en esta secuela navideña como Scott Calvin, que llevaba ocho años siendo un feliz Santa Claus. Ahora se enfrenta a un nuevo reto: si no se casa para Nochebuena, dejará de ser Santa Claus.",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0304669",
+    "trailers": [
+      {
+        "source": "9IbF2irQ1ss",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 2 (The Santa Clause 2 Blooper Reel, Special Features)",
+        "description": "The Santa Clause 2 Blooper Reel"
+      },
+      {
+        "source": "p9yKRNOdqqM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 2 (The Santa Clause 2 Deleted Scenes, Special Features)",
+        "description": "The Santa Clause 2 Deleted Scenes"
+      },
+      {
+        "source": "DuafrfXUPTM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 2 (The Santa Clause 2 Elf Villiage Tour, Special Features)",
+        "description": "The Santa Clause 2 Elf Villiage Tour"
+      },
+      {
+        "source": "vJwtgWioxJE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 2 (The Santa Clause 2 Inside the North Pole with Curtis, Special Features)",
+        "description": "The Santa Clause 2 Inside the North Pole with Curtis"
+      },
+      {
+        "source": "jZHREg_k8bY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 2 (The Santa Clause 2 True Confessions of the Legendary Fi..., Special Features)",
+        "description": "The Santa Clause 2 True Confessions of the Legendary Figures"
+      },
+      {
+        "source": "NML7Y1APyZs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Santa Clause 2 Official Trailer!"
+      },
+      {
+        "source": "pWKY8M4yWjo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Santa Clause 2 (2002) Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9IbF2irQ1ss",
+        "title": "Making Of — Santa Claus 2 (The Santa Clause 2 Blooper Reel, Special Features)",
+        "description": "The Santa Clause 2 Blooper Reel"
+      },
+      {
+        "ytId": "p9yKRNOdqqM",
+        "title": "Making Of — Santa Claus 2 (The Santa Clause 2 Deleted Scenes, Special Features)",
+        "description": "The Santa Clause 2 Deleted Scenes"
+      },
+      {
+        "ytId": "DuafrfXUPTM",
+        "title": "Making Of — Santa Claus 2 (The Santa Clause 2 Elf Villiage Tour, Special Features)",
+        "description": "The Santa Clause 2 Elf Villiage Tour"
+      },
+      {
+        "ytId": "vJwtgWioxJE",
+        "title": "Making Of — Santa Claus 2 (The Santa Clause 2 Inside the North Pole with Curtis, Special Features)",
+        "description": "The Santa Clause 2 Inside the North Pole with Curtis"
+      },
+      {
+        "ytId": "jZHREg_k8bY",
+        "title": "Making Of — Santa Claus 2 (The Santa Clause 2 True Confessions of the Legendary Fi..., Special Features)",
+        "description": "The Santa Clause 2 True Confessions of the Legendary Figures"
+      },
+      {
+        "ytId": "NML7Y1APyZs",
+        "title": "The Santa Clause 2 Official Trailer!"
+      },
+      {
+        "ytId": "pWKY8M4yWjo",
+        "title": "Santa Clause 2 (2002) Teaser"
+      }
+    ]
+  }
+}

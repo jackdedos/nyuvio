@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0093300",
+    "type": "movie",
+    "name": "Tiburón 4: La venganza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5Q5aTzYmFXcOfKEnMahqMhkdCe8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AhO8oeEkfwhWi6o9P29pJcVK31V.jpg",
+    "releaseInfo": "1987",
+    "description": "Ellen Brody aún vive en el pueblecito isleño de Amity, pero sus hijos Sean y Michael ya no trabajan en el Sea World y hace tiempo que su marido Martin falleció de un ataque al corazón debido a su miedo a los escualos. Sean es ahora policía del pueblo. Una noche de Navidad tiene que acudir a una llamada para desenredar un tronco de una boya y es devorado por un gran tiburón blanco. Su madre piensa que fue una venganza personal contra su familia, por lo que su hijo Michael decide llevársela con su mujer y su hija lejos de Amity.",
+    "genres": [
+      "Aventura",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "4.1",
+    "imdb_id": "tt0093300",
+    "trailers": [
+      {
+        "source": "KpflRl3pIZM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Tiburón 4: La venganza (BonusFeaturesDVD)",
+        "description": "Jaws: The Revenge (1987) | Rare Behind the Scenes TV Special (Bonus Features)"
+      },
+      {
+        "source": "PMXarjDD86E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "6TSo_ZB27C4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Great White Shark Attacks Kids On A Banana Boat"
+      },
+      {
+        "source": "kfPQpDv_44U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Finishing Off The Shark - Ending Scene"
+      },
+      {
+        "source": "70LMphpaCVM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "There's No Escape - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KpflRl3pIZM",
+        "title": "Making Of — Tiburón 4: La venganza (BonusFeaturesDVD)",
+        "description": "Jaws: The Revenge (1987) | Rare Behind the Scenes TV Special (Bonus Features)"
+      },
+      {
+        "ytId": "PMXarjDD86E",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "6TSo_ZB27C4",
+        "title": "Great White Shark Attacks Kids On A Banana Boat"
+      },
+      {
+        "ytId": "kfPQpDv_44U",
+        "title": "Finishing Off The Shark - Ending Scene"
+      },
+      {
+        "ytId": "70LMphpaCVM",
+        "title": "There's No Escape - Extended Preview"
+      }
+    ]
+  }
+}

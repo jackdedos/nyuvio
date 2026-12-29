@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt1623288",
+    "type": "movie",
+    "name": "El alucinante mundo de Norman",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bezAm2iDqShEumdYsGqAjT0CCXE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fRhpdmaA1wTAboeiKW2ZHvDezIm.jpg",
+    "releaseInfo": "2012",
+    "description": "Los aterrorizados habitantes de un pueblo asediado por zombis solo pueden pedir ayuda al incomprendido Norman, un joven que sabe hablar con los muertos. Además de plantar cara a los muertos vivientes, tendrá que enfrentarse a fantasmas, brujas y, lo que es peor, a adultos de lo más atontados para salvar a su pueblo de una maldición milenaria.",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt1623288",
+    "trailers": [
+      {
+        "source": "j4M1zgO8cT0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El alucinante mundo de Norman (ContenidoExtra)",
+        "description": "Como se hizo: ParaNorman (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "5ivARRy6CiY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL ALUCINANTE MUNDO DE NORMAN -Trailer 2 HD"
+      },
+      {
+        "source": "hN6PN-9cdek",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "EL ALUCINANTE MUNDO DE NORMAN -Trailer HD"
+      },
+      {
+        "source": "mI4L-H0TeNI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-Release Teaser Trailer"
+      },
+      {
+        "source": "C2ruKLygb0k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer: Season of the Witch"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "j4M1zgO8cT0",
+        "title": "Making Of — El alucinante mundo de Norman (ContenidoExtra)",
+        "description": "Como se hizo: ParaNorman (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "5ivARRy6CiY",
+        "title": "EL ALUCINANTE MUNDO DE NORMAN -Trailer 2 HD"
+      },
+      {
+        "ytId": "hN6PN-9cdek",
+        "title": "EL ALUCINANTE MUNDO DE NORMAN -Trailer HD"
+      },
+      {
+        "ytId": "mI4L-H0TeNI",
+        "title": "Re-Release Teaser Trailer"
+      },
+      {
+        "ytId": "C2ruKLygb0k",
+        "title": "Original Theatrical Trailer: Season of the Witch"
+      }
+    ]
+  }
+}

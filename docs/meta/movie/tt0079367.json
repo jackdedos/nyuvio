@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0079367",
+    "type": "movie",
+    "name": "Un loco anda suelto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/an6kcydnA2rQgVvmd4cXjPdzPxe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/64LLt5zPhoW7IXAQxRG7L1OnpOV.jpg",
+    "releaseInfo": "1979",
+    "description": "Navin Johnson es un chico ingenuo que, al cumplir 18 años, decide recorrer mundo y se instala en Saint Louis. Pero todo el mundo se aprovecha de él, hasta que un invento le hace ganar una fortuna",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0079367",
+    "trailers": [
+      {
+        "source": "8pcQDTuhfw0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un loco anda suelto (BonusFeaturesDVD)",
+        "description": "The Jerk (1979) | Steve Martin’s Hilarious “For Theater Owners Only” Trailer"
+      },
+      {
+        "source": "lduFFNqBFPs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Kr2TqZm1o8g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Gas Station - Full Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8pcQDTuhfw0",
+        "title": "Making Of — Un loco anda suelto (BonusFeaturesDVD)",
+        "description": "The Jerk (1979) | Steve Martin’s Hilarious “For Theater Owners Only” Trailer"
+      },
+      {
+        "ytId": "lduFFNqBFPs",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Kr2TqZm1o8g",
+        "title": "The Gas Station - Full Scene"
+      }
+    ]
+  }
+}

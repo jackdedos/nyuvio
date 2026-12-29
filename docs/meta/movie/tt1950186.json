@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1950186",
+    "type": "movie",
+    "name": "Le Mans '66",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kFkZFPBU7vnDDu4m9eOgk7w9W7O.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+    "releaseInfo": "2019",
+    "description": "Se centra en un excéntrico y decidido equipo americano de ingenieros y diseñadores liderados por el visionario automovilístico Carroll Shelby y su conductor británico Ken Miles. Henry Ford II y Lee Iacocca les dan la misión de construir desde cero un nuevo automóvil con el fin de derrocar el dominio de Ferrari en el Campeonato del Mundo de Le Mans de 1966.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Acción"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt1950186",
+    "trailers": [
+      {
+        "source": "qNdex_t7m2o",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Le Mans '66 (Special Features)",
+        "description": "Ford v Ferrari Bringing the Rivalry to Life"
+      },
+      {
+        "source": "e8zheK44LQE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "source": "vy2x-4a-_y8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "Q8WyjOV4QaE",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot Críticas"
+      },
+      {
+        "source": "g9g4isOOOAg",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Clip en español \"La vuelta perfecta\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qNdex_t7m2o",
+        "title": "Making Of — Le Mans '66 (Special Features)",
+        "description": "Ford v Ferrari Bringing the Rivalry to Life"
+      },
+      {
+        "ytId": "e8zheK44LQE",
+        "title": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "ytId": "vy2x-4a-_y8",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "Q8WyjOV4QaE",
+        "title": "Spot Críticas"
+      },
+      {
+        "ytId": "g9g4isOOOAg",
+        "title": "Clip en español \"La vuelta perfecta\""
+      }
+    ]
+  }
+}

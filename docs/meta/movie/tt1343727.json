@@ -16,11 +16,67 @@
     "imdb_id": "tt1343727",
     "trailers": [
       {
+        "source": "zNyb3dyvttw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dredd (ContenidoExtra)",
+        "description": "Como se hizo: Dredd (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "source": "oPbeK8ClcDs",
         "type": "Making Of",
         "lang": "en",
         "name": "Making Of — Dredd (Serious Feather)",
         "description": "Behind the Scenes: Dredd (Travis, 2012) with Karl Urban and Olivia Thirlby"
+      },
+      {
+        "source": "d0O7_SzOK6Y",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dredd (Special Features)",
+        "description": "Dredd Day of Chaos The Visual Effects of Dredd"
+      },
+      {
+        "source": "ZG-n9B4_oh8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dredd (Special Features) (2)",
+        "description": "Dredd Dredd's Gear"
+      },
+      {
+        "source": "6aCGnvpbAbg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dredd (Special Features) (3)",
+        "description": "Dredd Featurette"
+      },
+      {
+        "source": "-KXmadbBUT0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dredd (Special Features) (4)",
+        "description": "Dredd Mega City Masters 35 Years of Judge Dredd"
+      },
+      {
+        "source": "7Q8E_b3XMwc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dredd (Special Features) (5)",
+        "description": "Dredd Motion Comic Prequel"
+      },
+      {
+        "source": "7sb1hD8fD6g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dredd (Special Features) (6)",
+        "description": "Dredd The 3rd Dimension"
+      },
+      {
+        "source": "vPOwyoQJi-I",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dredd (Special Features) (7)",
+        "description": "Dredd Welcome to Peachtrees"
       },
       {
         "source": "EErKLJcnWPQ",
@@ -49,9 +105,49 @@
     ],
     "trailerStreams": [
       {
+        "ytId": "zNyb3dyvttw",
+        "title": "Making Of — Dredd (ContenidoExtra)",
+        "description": "Como se hizo: Dredd (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "ytId": "oPbeK8ClcDs",
         "title": "Making Of — Dredd (Serious Feather)",
         "description": "Behind the Scenes: Dredd (Travis, 2012) with Karl Urban and Olivia Thirlby"
+      },
+      {
+        "ytId": "d0O7_SzOK6Y",
+        "title": "Making Of — Dredd (Special Features)",
+        "description": "Dredd Day of Chaos The Visual Effects of Dredd"
+      },
+      {
+        "ytId": "ZG-n9B4_oh8",
+        "title": "Making Of — Dredd (Special Features) (2)",
+        "description": "Dredd Dredd's Gear"
+      },
+      {
+        "ytId": "6aCGnvpbAbg",
+        "title": "Making Of — Dredd (Special Features) (3)",
+        "description": "Dredd Featurette"
+      },
+      {
+        "ytId": "-KXmadbBUT0",
+        "title": "Making Of — Dredd (Special Features) (4)",
+        "description": "Dredd Mega City Masters 35 Years of Judge Dredd"
+      },
+      {
+        "ytId": "7Q8E_b3XMwc",
+        "title": "Making Of — Dredd (Special Features) (5)",
+        "description": "Dredd Motion Comic Prequel"
+      },
+      {
+        "ytId": "7sb1hD8fD6g",
+        "title": "Making Of — Dredd (Special Features) (6)",
+        "description": "Dredd The 3rd Dimension"
+      },
+      {
+        "ytId": "vPOwyoQJi-I",
+        "title": "Making Of — Dredd (Special Features) (7)",
+        "description": "Dredd Welcome to Peachtrees"
       },
       {
         "ytId": "EErKLJcnWPQ",

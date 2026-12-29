@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0116583",
+    "type": "movie",
+    "name": "El jorobado de Notre Dame",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/l01E2WNKOir8RRS0atzjkxt49oN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k4HIk81b03lLeNo7I0dHxD3VPKD.jpg",
+    "releaseInfo": "1996",
+    "description": "Oculto a las miradas de todos los ciudadanos de París, en lo alto del campanario de la catedral de Notre Dame, vive Quasimodo. Su tutor, el juez Frollo, no le permite bajar nunca del Campanario. En compañía de tres simpáticas gárgolas de piedra, Victor, Hugo y Laverne, Quasimodo pasa las horas observando el bullicioso ir y venir de la gente. Hasta que un día, decide bajar a escondidas y conoce a la bella Esmeralda, con la que vivirá su mayor aventura.",
+    "genres": [
+      "Drama",
+      "Animación",
+      "Familia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0116583",
+    "trailers": [
+      {
+        "source": "OLrmvF9tp2E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El jorobado de Notre Dame (ContenidoExtra)",
+        "description": "Como se hizo: El Jorobado de Notre Dame (1996) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "rJHkp8ZG_xA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Jorobado de Notre Dame - Trailer"
+      },
+      {
+        "source": "H4chVzr6RLg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Hunchback of Notre Dame"
+      },
+      {
+        "source": "HUGraD-rxjk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Hunchback of Notre Dame - 1996 Theatrical Trailer (35mm 4K)"
+      },
+      {
+        "source": "eA-i31Oblp8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Hunchback of Notre Dame - 2002 DVD/VHS Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OLrmvF9tp2E",
+        "title": "Making Of — El jorobado de Notre Dame (ContenidoExtra)",
+        "description": "Como se hizo: El Jorobado de Notre Dame (1996) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "rJHkp8ZG_xA",
+        "title": "El Jorobado de Notre Dame - Trailer"
+      },
+      {
+        "ytId": "H4chVzr6RLg",
+        "title": "The Hunchback of Notre Dame"
+      },
+      {
+        "ytId": "HUGraD-rxjk",
+        "title": "The Hunchback of Notre Dame - 1996 Theatrical Trailer (35mm 4K)"
+      },
+      {
+        "ytId": "eA-i31Oblp8",
+        "title": "The Hunchback of Notre Dame - 2002 DVD/VHS Trailer"
+      }
+    ]
+  }
+}

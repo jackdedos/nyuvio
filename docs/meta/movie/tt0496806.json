@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0496806",
+    "type": "movie",
+    "name": "Ocean's Thirteen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3iczTMycAI1YXKOKFsBdcV1Ys7U.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uS18gs16EXfFJhjA11cXj4WWPMb.jpg",
+    "releaseInfo": "2007",
+    "description": "Danny Ocean y su banda sólo tendrían una razón para realizar su golpe más ambicioso y arriesgado: defender a uno de los suyos. Willy Bank, el despiadado propietario de un casino, nunca hubiera imaginado que todo se iba a poner en su contra cuando traicionó a Reuben Tishkoff, amigo y mentor de Danny Ocean. Pero Bank se equivocó… para su desgracia. Quizás pudo derrotar a uno de los miembros originales de la banda, pero dejó a los demás en pie y les dio un propósito compartido: derrotar a Bank en la noche de la gran inauguración de su nuevo casino.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0496806",
+    "trailers": [
+      {
+        "source": "dcN-PQzaYuY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Thirteen (Ocean's Thirteen 'The Bank' Casino Set Tour with Jerry..., Special Features)",
+        "description": "Ocean's Thirteen 'The Bank' Casino Set Tour with Jerry Weintraub"
+      },
+      {
+        "source": "jGUqA60gBks",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Thirteen (Ocean's Thirteen Deleted Scenes, Special Features)",
+        "description": "Ocean's Thirteen Deleted Scenes"
+      },
+      {
+        "source": "MuYi8GGnBhw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Thirteen (Ocean's Thirteen Vegas An Opulent Illusion, Special Features)",
+        "description": "Ocean's Thirteen Vegas An Opulent Illusion"
+      },
+      {
+        "source": "AiKW2iLNBRY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Thirteen (Ocean's Trilogy Ahab With a Piggyback The Means & Machi..., Special Features)",
+        "description": "Ocean's Trilogy Ahab With a Piggyback The Means & Machines of Ocean's"
+      },
+      {
+        "source": "etCJcKjv0_c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Thirteen (Ocean's Trilogy Original Ocean's Original Cool, Special Features)",
+        "description": "Ocean's Trilogy Original Ocean's Original Cool"
+      },
+      {
+        "source": "qyDDNuR86dU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Thirteen (Ocean's Trilogy Third's a Charm The Making of Ocean's T..., Special Features)",
+        "description": "Ocean's Trilogy Third's a Charm The Making of Ocean's Thirteen"
+      },
+      {
+        "source": "sbzwtsMiVQY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dcN-PQzaYuY",
+        "title": "Making Of — Ocean's Thirteen (Ocean's Thirteen 'The Bank' Casino Set Tour with Jerry..., Special Features)",
+        "description": "Ocean's Thirteen 'The Bank' Casino Set Tour with Jerry Weintraub"
+      },
+      {
+        "ytId": "jGUqA60gBks",
+        "title": "Making Of — Ocean's Thirteen (Ocean's Thirteen Deleted Scenes, Special Features)",
+        "description": "Ocean's Thirteen Deleted Scenes"
+      },
+      {
+        "ytId": "MuYi8GGnBhw",
+        "title": "Making Of — Ocean's Thirteen (Ocean's Thirteen Vegas An Opulent Illusion, Special Features)",
+        "description": "Ocean's Thirteen Vegas An Opulent Illusion"
+      },
+      {
+        "ytId": "AiKW2iLNBRY",
+        "title": "Making Of — Ocean's Thirteen (Ocean's Trilogy Ahab With a Piggyback The Means & Machi..., Special Features)",
+        "description": "Ocean's Trilogy Ahab With a Piggyback The Means & Machines of Ocean's"
+      },
+      {
+        "ytId": "etCJcKjv0_c",
+        "title": "Making Of — Ocean's Thirteen (Ocean's Trilogy Original Ocean's Original Cool, Special Features)",
+        "description": "Ocean's Trilogy Original Ocean's Original Cool"
+      },
+      {
+        "ytId": "qyDDNuR86dU",
+        "title": "Making Of — Ocean's Thirteen (Ocean's Trilogy Third's a Charm The Making of Ocean's T..., Special Features)",
+        "description": "Ocean's Trilogy Third's a Charm The Making of Ocean's Thirteen"
+      },
+      {
+        "ytId": "sbzwtsMiVQY",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

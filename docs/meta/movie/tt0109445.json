@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0109445",
+    "type": "movie",
+    "name": "Clerks",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mY0PDi3ZiyExPzeW9rzYMe1fnDo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sjfbZVKRGh84lNxhqvuhdvovh18.jpg",
+    "releaseInfo": "1994",
+    "description": "Narra en clave de humor la vida, amores y excentricidades de dos jóvenes cajeros de New Jersey. Un joven se ve obligado a quedarse despachando en un supermercado en su día libre, ante la ausencia del jefe. Por la tienda pasan muchos personajes curiosos.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0109445",
+    "trailers": [
+      {
+        "source": "707wnRLyIgk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Clerks (BonusFeaturesDVD)",
+        "description": "Clerks (1994)  | The Snowball Effect - 10th Anniversary DVD Documentary - Clerks X (Bonus Features)"
+      },
+      {
+        "source": "f8yqQkABBjY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "707wnRLyIgk",
+        "title": "Making Of — Clerks (BonusFeaturesDVD)",
+        "description": "Clerks (1994)  | The Snowball Effect - 10th Anniversary DVD Documentary - Clerks X (Bonus Features)"
+      },
+      {
+        "ytId": "f8yqQkABBjY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

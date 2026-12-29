@@ -17,6 +17,13 @@
     "imdb_id": "tt1431045",
     "trailers": [
       {
+        "source": "DxjxYJy-kO8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Deadpool (ContenidoExtra)",
+        "description": "Como se hizo: Deadpool - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "source": "HVbwmt0JsNQ",
         "type": "Videoensayo",
         "lang": "en",
@@ -49,6 +56,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "DxjxYJy-kO8",
+        "title": "Making Of — Deadpool (ContenidoExtra)",
+        "description": "Como se hizo: Deadpool - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
       {
         "ytId": "HVbwmt0JsNQ",
         "title": "StudioBinder — Script Breakdown",

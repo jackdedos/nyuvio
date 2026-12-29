@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "id": "tt2980648",
+    "type": "movie",
+    "name": "Un viaje de diez metros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ceKbVajrMKUyeOCoaijxPKWRIEN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jUaZAbdpNl33VHprUl4qEohXn8q.jpg",
+    "releaseInfo": "2014",
+    "description": "Hassan Haji conoce el mundo de la restauración desde muy pequeño, cuando su abuelo regentaba el restaurante justo debajo de su casa en la ciudad de Bombay. Cada día el olor a curry y a especias subía para llenar toda la casa de ese aroma tan peculiar y agradable. Ahora es su nieto, Hassan, quien dirige el restaurante, pero una inesperada tragedia le empuja a él y a su familia a buscar un nuevo local para el negocio y una casa en un pueblo de los Alpes franceses.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt2980648",
+    "trailers": [
+      {
+        "source": "e9vnBGW-_aA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un viaje de diez metros (Hundred Foot Journey Coconut Curry with Chef Anil Sharma, Special Features)",
+        "description": "The Hundred Foot Journey Coconut Curry with Chef Anil Sharma"
+      },
+      {
+        "source": "HP2gxeUHoPg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un viaje de diez metros (Hundred Foot Journey On Set with Oprah Winfrey, Special Features)",
+        "description": "The Hundred Foot Journey On Set with Oprah Winfrey"
+      },
+      {
+        "source": "fZ7XRCnsThM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un viaje de diez metros (Hundred Foot Journey The Recipe, The Ingredients, The J..., Special Features)",
+        "description": "The Hundred Foot Journey The Recipe, The Ingredients, The Journey"
+      },
+      {
+        "source": "Ln_2oOX4rfw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un viaje de diez metros (Hundred Foot Journey With Steven Spielberg and Oprah Wi..., Special Features)",
+        "description": "The Hundred Foot Journey With Steven Spielberg and Oprah Winfrey"
+      },
+      {
+        "source": "_kgUXVQiJYs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "e9vnBGW-_aA",
+        "title": "Making Of — Un viaje de diez metros (Hundred Foot Journey Coconut Curry with Chef Anil Sharma, Special Features)",
+        "description": "The Hundred Foot Journey Coconut Curry with Chef Anil Sharma"
+      },
+      {
+        "ytId": "HP2gxeUHoPg",
+        "title": "Making Of — Un viaje de diez metros (Hundred Foot Journey On Set with Oprah Winfrey, Special Features)",
+        "description": "The Hundred Foot Journey On Set with Oprah Winfrey"
+      },
+      {
+        "ytId": "fZ7XRCnsThM",
+        "title": "Making Of — Un viaje de diez metros (Hundred Foot Journey The Recipe, The Ingredients, The J..., Special Features)",
+        "description": "The Hundred Foot Journey The Recipe, The Ingredients, The Journey"
+      },
+      {
+        "ytId": "Ln_2oOX4rfw",
+        "title": "Making Of — Un viaje de diez metros (Hundred Foot Journey With Steven Spielberg and Oprah Wi..., Special Features)",
+        "description": "The Hundred Foot Journey With Steven Spielberg and Oprah Winfrey"
+      },
+      {
+        "ytId": "_kgUXVQiJYs",
+        "title": "Official UK Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0046876",
+    "type": "movie",
+    "name": "La mujer y el monstruo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4lCMHzXiNyLV48e1hODegGguG9x.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/31P56eY3GQOA0wTwiW0gzkJyhSG.jpg",
+    "releaseInfo": "1954",
+    "description": "Una expedición científica en busca de fósiles en el río Amazonas es interrumpida por un sorprendente e inesperado hallazgo: Gill-Man el legendario monstruo de la laguna negra. Los exploradores capturan a la criatura con fines de investigación, pero el engendro logra escapar. Entre el miedo y el caos desatado por el desconocido paradero en el que puede hallarse Gill-Man, éste vuelve para secuestra a la preciosa Kay, prometida de uno de los investigadores de la expedición, de la cual el animal se ha enamorado.",
+    "genres": [
+      "Aventura",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0046876",
+    "trailers": [
+      {
+        "source": "BsA8Rq6IJWE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La mujer y el monstruo (BonusFeaturesDVD)",
+        "description": "Creature from the Black Lagoon (1954) | Behind the Scenes Featurette (Bonus Features)"
+      },
+      {
+        "source": "jwzCbXZZFlU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Swimming"
+      },
+      {
+        "source": "svyPswixryM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      },
+      {
+        "source": "_jFgF0gbIuk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #3"
+      },
+      {
+        "source": "Jd1QPUL_EWo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BsA8Rq6IJWE",
+        "title": "Making Of — La mujer y el monstruo (BonusFeaturesDVD)",
+        "description": "Creature from the Black Lagoon (1954) | Behind the Scenes Featurette (Bonus Features)"
+      },
+      {
+        "ytId": "jwzCbXZZFlU",
+        "title": "Swimming"
+      },
+      {
+        "ytId": "svyPswixryM",
+        "title": "Official Trailer #1"
+      },
+      {
+        "ytId": "_jFgF0gbIuk",
+        "title": "Official Trailer #3"
+      },
+      {
+        "ytId": "Jd1QPUL_EWo",
+        "title": "Official Trailer #2"
+      }
+    ]
+  }
+}

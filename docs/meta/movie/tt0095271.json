@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0095271",
+    "type": "movie",
+    "name": "Halloween 4: El regreso de Michael Myers",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dajbRAwMb2hLGrTQwOHeCc6ouPR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zE4I9YvrrMUfwDZ3zLiN10eRZxG.jpg",
+    "releaseInfo": "1988",
+    "description": "Michael Myers, un psicópata que mató a dieciséis personas, acabó siendo capturado por su propio médico, el doctor Loomis. Tras pasar diez años encarcelado en una prisión de máxima seguridad, Myers es trasladado, en estado catatónico, al Instituto Mental de Richmond. Pero inexplicablemente se vuelve a escapar con el fin de asesinar a su único familiar vivo, su sobrina Jamie Lloyd. De nuevo el doctor Loomis intentará atraparlo.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0095271",
+    "trailers": [
+      {
+        "source": "uZjsPWvrrVg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Halloween 4: El regreso de Michael Myers (BonusFeaturesDVD)",
+        "description": "Halloween 4: The Return of Michael Myers (1988) | “Back to Basics\"  DVD Documentary (Bonus Features)"
+      },
+      {
+        "source": "27PbiWvVyUA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "rpH4GkSsXg4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Halloween 4: The Return of Michael Myers (1988) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uZjsPWvrrVg",
+        "title": "Making Of — Halloween 4: El regreso de Michael Myers (BonusFeaturesDVD)",
+        "description": "Halloween 4: The Return of Michael Myers (1988) | “Back to Basics\"  DVD Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "27PbiWvVyUA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "rpH4GkSsXg4",
+        "title": "Halloween 4: The Return of Michael Myers (1988) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

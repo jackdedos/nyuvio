@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt6105098",
+    "type": "movie",
+    "name": "El rey león",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eGfq90BF8QGCMpncF2ag0lGTgKk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1TUg5pO1VZ4B0Q1amk3OlXvlpXV.jpg",
+    "releaseInfo": "2019",
+    "description": "Simba es el hijo del rey de los leones, Mufasa, y heredero de todo el reino. Pero cuando su padre es brutalmente asesinado por su tío Scar, decidirá huir, dejando vía libre para que su tío tome el puesto de su padre como líder de la manada. En su camino, Simba se encuentra con el suricato  Timón y el jabalí Pumba, que le enseñarán a vivir la vida sin preocupaciones. Pero el joven león se verá obligado a decidir entre su vida libre de problemas o su destino como rey .",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Familia",
+      "Animación"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt6105098",
+    "trailers": [
+      {
+        "source": "icS74WW9gso",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El rey león (ContenidoExtra)",
+        "description": "Como se hizo: El Rey León (2019) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "mb79ctR-E-c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Rey León (2019) | Tráiler Oficial en español | HD"
+      },
+      {
+        "source": "7rxwEfFMbaY",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "El Rey León (2019) | Tráiler oficial en español | HD"
+      },
+      {
+        "source": "7TavVZMewpY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "YobQzMKkQ3Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "icS74WW9gso",
+        "title": "Making Of — El rey león (ContenidoExtra)",
+        "description": "Como se hizo: El Rey León (2019) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "mb79ctR-E-c",
+        "title": "El Rey León (2019) | Tráiler Oficial en español | HD"
+      },
+      {
+        "ytId": "7rxwEfFMbaY",
+        "title": "El Rey León (2019) | Tráiler oficial en español | HD"
+      },
+      {
+        "ytId": "7TavVZMewpY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "YobQzMKkQ3Y",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

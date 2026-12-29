@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0398286",
+    "type": "movie",
+    "name": "Enredados",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z5kvXWek4smCyeWBDJQkT5sLc9T.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cWczNud8Y8i8ab0Z4bxos4myWYO.jpg",
+    "releaseInfo": "2010",
+    "description": "Flynn Rider, el más buscado -y encantador- bandido del reino, se esconde en una misteriosa torre y allí se encuentra con Rapunzel, una bella y avispada adolescente con una cabellera dorada de 21 metros de largo, que vive encerrada allí desde hace años. Ambos sellan un pacto y a partir de ese momento la pareja vivirá emocionantes aventuras en compañía de un caballo superpolicía, un camaleón sobreprotector y una ruda pandilla de matones",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0398286",
+    "trailers": [
+      {
+        "source": "D3_gezXn0-c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Enredados (ContenidoExtra)",
+        "description": "Como se hizo: Enredados (Tangled) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "ee3XOCH-pok",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney España | Trailer oficial español Enredados"
+      },
+      {
+        "source": "gsYKF8ecC8g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "2f516ZLyC6U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Ae7GbpftNvY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Opening Scene - Official Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "D3_gezXn0-c",
+        "title": "Making Of — Enredados (ContenidoExtra)",
+        "description": "Como se hizo: Enredados (Tangled) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "ee3XOCH-pok",
+        "title": "Disney España | Trailer oficial español Enredados"
+      },
+      {
+        "ytId": "gsYKF8ecC8g",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "2f516ZLyC6U",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Ae7GbpftNvY",
+        "title": "Opening Scene - Official Clip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "id": "tt1663662",
+    "type": "movie",
+    "name": "Pacific Rim",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hWwLXPtMKgeSbpQCtIaJHdTSytI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ig7qUy7drkEFZNCK7gi0hMn1WMN.jpg",
+    "releaseInfo": "2013",
+    "description": "Cuando legiones de monstruosas criaturas, denominadas Kaiju, comienzan a salir del mar, se inicia una guerra que acabará con millones de vidas y que consumirá los recursos de la humanidad durante interminables años. Para combatir a los Kaiju gigantes diseñan un tipo especial de arma: enormes robots, llamados Jaegers, que son controlados simultáneamente por dos pilotos cuyas mentes están bloqueadas en un puente neural. Pero incluso los Jaegers proporcionan poca defensa ante los incansables Kaiju. A punto de la derrota, las fuerzas que defienden a la humanidad no tienen otra elección que recurrir a dos insólitos héroes: un ex piloto acabado (Charlie Hunnam) y un aprendiz que todavía no se ha puesto a prueba (Rinko Kikuchi). Ambos se unen para traer a un legendario pero al parecer obsoleto Jaeger del pasado. Juntos, son la última esperanza de la humanidad frente al Apocalipsis que se avecina.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1663662",
+    "trailers": [
+      {
+        "source": "i9-k3XdANao",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (A Film by Guillermo Del Toro, Special Features)",
+        "description": "Pacific Rim A Film by Guillermo Del Toro"
+      },
+      {
+        "source": "CVnzj53sERI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (A Primer on Kaijus and Jaegers, Special Features)",
+        "description": "Pacific Rim A Primer on Kaijus and Jaegers"
+      },
+      {
+        "source": "GW6V4DdKZn8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (Baby Kaiju Set Visit, Special Features)",
+        "description": "Pacific Rim Baby Kaiju Set Visit"
+      },
+      {
+        "source": "zl7qpZoG48I",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (GothTech, Special Features)",
+        "description": "Pacific Rim GothTech"
+      },
+      {
+        "source": "tmIBztwNouA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (Honoring the Kaiju Tradition, Special Features)",
+        "description": "Pacific Rim Honoring the Kaiju Tradition"
+      },
+      {
+        "source": "-lUTP8YjwKc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (Inside the Drift, Special Features)",
+        "description": "Pacific Rim Inside the Drift"
+      },
+      {
+        "source": "-tGRsyreMVM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (Jaegers Echo Human Grace, Special Features)",
+        "description": "Pacific Rim Jaegers Echo Human Grace"
+      },
+      {
+        "source": "R9yz8kko_A4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (Mega Sized Sets, Special Features)",
+        "description": "Pacific Rim Mega Sized Sets"
+      },
+      {
+        "source": "kBtE3moW0hY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (Orchestral Sounds from the Anteverse, Special Features)",
+        "description": "Pacific Rim Orchestral Sounds from the Anteverse"
+      },
+      {
+        "source": "6oysXYIMGTg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (Shatterdome Ranger Roll Call, Special Features)",
+        "description": "Pacific Rim Shatterdome Ranger Roll Call"
+      },
+      {
+        "source": "5QD1X0bJTKo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (The Importance of Mass and Scale, Special Features)",
+        "description": "Pacific Rim The Importance of Mass and Scale"
+      },
+      {
+        "source": "7mu-wJ6eAG8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pacific Rim (Tokyo Alley Set Visit, Special Features)",
+        "description": "Pacific Rim Tokyo Alley Set Visit"
+      },
+      {
+        "source": "SiQBCqSxYIU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pacific Rim - Con Footage en español HD"
+      },
+      {
+        "source": "hQAQxQop6Io",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Resistance"
+      },
+      {
+        "source": "p8pru0Pc0go",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Second Chances\" Trailer"
+      },
+      {
+        "source": "_ssjFfDi6mc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "At the Edge"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "i9-k3XdANao",
+        "title": "Making Of — Pacific Rim (A Film by Guillermo Del Toro, Special Features)",
+        "description": "Pacific Rim A Film by Guillermo Del Toro"
+      },
+      {
+        "ytId": "CVnzj53sERI",
+        "title": "Making Of — Pacific Rim (A Primer on Kaijus and Jaegers, Special Features)",
+        "description": "Pacific Rim A Primer on Kaijus and Jaegers"
+      },
+      {
+        "ytId": "GW6V4DdKZn8",
+        "title": "Making Of — Pacific Rim (Baby Kaiju Set Visit, Special Features)",
+        "description": "Pacific Rim Baby Kaiju Set Visit"
+      },
+      {
+        "ytId": "zl7qpZoG48I",
+        "title": "Making Of — Pacific Rim (GothTech, Special Features)",
+        "description": "Pacific Rim GothTech"
+      },
+      {
+        "ytId": "tmIBztwNouA",
+        "title": "Making Of — Pacific Rim (Honoring the Kaiju Tradition, Special Features)",
+        "description": "Pacific Rim Honoring the Kaiju Tradition"
+      },
+      {
+        "ytId": "-lUTP8YjwKc",
+        "title": "Making Of — Pacific Rim (Inside the Drift, Special Features)",
+        "description": "Pacific Rim Inside the Drift"
+      },
+      {
+        "ytId": "-tGRsyreMVM",
+        "title": "Making Of — Pacific Rim (Jaegers Echo Human Grace, Special Features)",
+        "description": "Pacific Rim Jaegers Echo Human Grace"
+      },
+      {
+        "ytId": "R9yz8kko_A4",
+        "title": "Making Of — Pacific Rim (Mega Sized Sets, Special Features)",
+        "description": "Pacific Rim Mega Sized Sets"
+      },
+      {
+        "ytId": "kBtE3moW0hY",
+        "title": "Making Of — Pacific Rim (Orchestral Sounds from the Anteverse, Special Features)",
+        "description": "Pacific Rim Orchestral Sounds from the Anteverse"
+      },
+      {
+        "ytId": "6oysXYIMGTg",
+        "title": "Making Of — Pacific Rim (Shatterdome Ranger Roll Call, Special Features)",
+        "description": "Pacific Rim Shatterdome Ranger Roll Call"
+      },
+      {
+        "ytId": "5QD1X0bJTKo",
+        "title": "Making Of — Pacific Rim (The Importance of Mass and Scale, Special Features)",
+        "description": "Pacific Rim The Importance of Mass and Scale"
+      },
+      {
+        "ytId": "7mu-wJ6eAG8",
+        "title": "Making Of — Pacific Rim (Tokyo Alley Set Visit, Special Features)",
+        "description": "Pacific Rim Tokyo Alley Set Visit"
+      },
+      {
+        "ytId": "SiQBCqSxYIU",
+        "title": "Pacific Rim - Con Footage en español HD"
+      },
+      {
+        "ytId": "hQAQxQop6Io",
+        "title": "Resistance"
+      },
+      {
+        "ytId": "p8pru0Pc0go",
+        "title": "\"Second Chances\" Trailer"
+      },
+      {
+        "ytId": "_ssjFfDi6mc",
+        "title": "At the Edge"
+      }
+    ]
+  }
+}

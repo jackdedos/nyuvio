@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0088161",
+    "type": "movie",
+    "name": "1, 2, 3... Splash",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3hWTdbCsIega1LEsjiuO9Eu7eWm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wQGjjM7gbCAjh8ZvAoxBhwQ64zC.jpg",
+    "releaseInfo": "1984",
+    "description": "Allen Bauer es un neoyorquino que se salvó de morir ahogado cuando era un niño gracias a una joven sirena. 20 años después vuelve al mismo lugar y de nuevo cae al mar para ser rescatado otra vez por la misma sirena. Confuso sobre lo sucedido, Allen vuelve a Nueva York, pero la sirena decide buscarle. Ambos consiguen encontrarse y se enamoran, aunque él desconoce su secreto.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Fantasía"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0088161",
+    "trailers": [
+      {
+        "source": "IwkB2h2gtZs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — 1, 2, 3... Splash (BonusFeaturesDVD)",
+        "description": "Splash (1984) | Behind the Scenes Documentary with Tom Hanks, Daryl Hannah, John Candy & Ron Howard"
+      },
+      {
+        "source": "uv_77am0ec8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Splash Original Theatrical Trailer"
+      },
+      {
+        "source": "uMIsXdoj2vU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Splash (1984) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IwkB2h2gtZs",
+        "title": "Making Of — 1, 2, 3... Splash (BonusFeaturesDVD)",
+        "description": "Splash (1984) | Behind the Scenes Documentary with Tom Hanks, Daryl Hannah, John Candy & Ron Howard"
+      },
+      {
+        "ytId": "uv_77am0ec8",
+        "title": "Splash Original Theatrical Trailer"
+      },
+      {
+        "ytId": "uMIsXdoj2vU",
+        "title": "Splash (1984) - Trailer"
+      }
+    ]
+  }
+}

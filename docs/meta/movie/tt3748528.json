@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3748528",
+    "type": "movie",
+    "name": "Rogue One: Una historia de Star Wars",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mAqgFQxaBaLkcQBRQf9YnAz9sNQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
+    "releaseInfo": "2016",
+    "description": "El Imperio Galáctico ha terminado de construir el arma más poderosa de todas, la Estrella de la muerte, pero un grupo de rebeldes decide realizar una misión de muy alto riesgo: robar los planos de dicha estación antes de que entre en operaciones, mientras se enfrentan también al poderoso Lord Sith conocido como Darth Vader, discípulo del despiadado Emperador Palpatine.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt3748528",
+    "trailers": [
+      {
+        "source": "U3FTXRoqHZo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rogue One: Una historia de Star Wars (ContenidoExtra)",
+        "description": "Como se hizo: Rogue One - Una historia de Star Wars (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "Xcs4OpUJWrM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Rogue One: Una Historia de Star Wars | Tráiler Final en español HD"
+      },
+      {
+        "source": "MjXKp-mhKYA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Rogue One: Una Historia de Star Wars - Nuevo tráiler en español HD"
+      },
+      {
+        "source": "eZNEj1ca-w0",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Escena: 'La fuerza está conmigo'"
+      },
+      {
+        "source": "sC9abcLLQpI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2 (Official)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "U3FTXRoqHZo",
+        "title": "Making Of — Rogue One: Una historia de Star Wars (ContenidoExtra)",
+        "description": "Como se hizo: Rogue One - Una historia de Star Wars (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "Xcs4OpUJWrM",
+        "title": "Rogue One: Una Historia de Star Wars | Tráiler Final en español HD"
+      },
+      {
+        "ytId": "MjXKp-mhKYA",
+        "title": "Rogue One: Una Historia de Star Wars - Nuevo tráiler en español HD"
+      },
+      {
+        "ytId": "eZNEj1ca-w0",
+        "title": "Escena: 'La fuerza está conmigo'"
+      },
+      {
+        "ytId": "sC9abcLLQpI",
+        "title": "Trailer #2 (Official)"
+      }
+    ]
+  }
+}

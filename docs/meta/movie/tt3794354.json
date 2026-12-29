@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "id": "tt3794354",
+    "type": "movie",
+    "name": "Sonic: La película",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jYbANSoj6qGTbDkstq9J5Vy8fRF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
+    "releaseInfo": "2020",
+    "description": "Sonic, un veloz erizo azul procedente de otro mundo, llega a la Tierra buscando refugio y tratando de mantener sus poderes en secreto. Sin embargo, su tranquilidad se verá amenazada cuando el gobierno descubra su existencia y encargue al malvado Doctor Robotnik su captura. Con la ayuda de Tom Wachowski, un policía de un pequeño pueblo, Sonic deberá escapar de sus perseguidores y enfrentarse a los peligros que amenazan su libertad. Juntos vivirán una trepidante aventura llena de acción, humor y amistad, en la que el pequeño erizo descubrirá que no está tan solo como pensaba.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt3794354",
+    "trailers": [
+      {
+        "source": "8hGb99CWVP0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sonic: La película (Around the World in 80 Seconds, Special Features)",
+        "description": "Sonic The Hedgehog Around the World in 80 Seconds"
+      },
+      {
+        "source": "Ee9PsCpCReU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sonic: La película (Bloopers, Special Features)",
+        "description": "Sonic The Hedgehog Bloopers"
+      },
+      {
+        "source": "eW0GyJAi2N8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sonic: La película (Building Robotnik with Jim Carrey, Special Features)",
+        "description": "Sonic The Hedgehog Building Robotnik with Jim Carrey"
+      },
+      {
+        "source": "Ue9Qka8Yxec",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sonic: La película (For the Love of Sonic, Special Features)",
+        "description": "Sonic The Hedgehog For the Love of Sonic"
+      },
+      {
+        "source": "u-cAeT2zL7g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sonic: La película (Sonic on Set, Special Features)",
+        "description": "Sonic The Hedgehog Sonic on Set"
+      },
+      {
+        "source": "GRNfZEqduQM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sonic: La película (The Blue Blur Origins of Sonic, Special Features)",
+        "description": "Sonic The Hedgehog The Blue Blur Origins of Sonic"
+      },
+      {
+        "source": "XPqAai3WBag",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Sonic La Película | Tráiler Oficial Español | Paramount Pictures Spain"
+      },
+      {
+        "source": "KeGqOqRREi8",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Sonic La Película | Tráiler | Paramount Pictures Spain"
+      },
+      {
+        "source": "szby7ZHLnkA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Official Trailer"
+      },
+      {
+        "source": "hoRLCr5NG3Y",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Drive"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8hGb99CWVP0",
+        "title": "Making Of — Sonic: La película (Around the World in 80 Seconds, Special Features)",
+        "description": "Sonic The Hedgehog Around the World in 80 Seconds"
+      },
+      {
+        "ytId": "Ee9PsCpCReU",
+        "title": "Making Of — Sonic: La película (Bloopers, Special Features)",
+        "description": "Sonic The Hedgehog Bloopers"
+      },
+      {
+        "ytId": "eW0GyJAi2N8",
+        "title": "Making Of — Sonic: La película (Building Robotnik with Jim Carrey, Special Features)",
+        "description": "Sonic The Hedgehog Building Robotnik with Jim Carrey"
+      },
+      {
+        "ytId": "Ue9Qka8Yxec",
+        "title": "Making Of — Sonic: La película (For the Love of Sonic, Special Features)",
+        "description": "Sonic The Hedgehog For the Love of Sonic"
+      },
+      {
+        "ytId": "u-cAeT2zL7g",
+        "title": "Making Of — Sonic: La película (Sonic on Set, Special Features)",
+        "description": "Sonic The Hedgehog Sonic on Set"
+      },
+      {
+        "ytId": "GRNfZEqduQM",
+        "title": "Making Of — Sonic: La película (The Blue Blur Origins of Sonic, Special Features)",
+        "description": "Sonic The Hedgehog The Blue Blur Origins of Sonic"
+      },
+      {
+        "ytId": "XPqAai3WBag",
+        "title": "Sonic La Película | Tráiler Oficial Español | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "KeGqOqRREi8",
+        "title": "Sonic La Película | Tráiler | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "szby7ZHLnkA",
+        "title": "New Official Trailer"
+      },
+      {
+        "ytId": "hoRLCr5NG3Y",
+        "title": "Drive"
+      }
+    ]
+  }
+}

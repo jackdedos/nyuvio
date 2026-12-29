@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0395251",
+    "type": "movie",
+    "name": "Los productores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fpc0CdxcoM9ziyhHgkBcn55eLOw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8PU4tUGUdrKujKwkUkw3M9ZrAaw.jpg",
+    "releaseInfo": "2005",
+    "description": "Remake de una película de Mel Brooks, que adaptaba una obra musical de Broadway, en la que dos hombres intentan defraudar a unas viejecitas sacándoles dinero para montar una obra de teatro.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0395251",
+    "trailers": [
+      {
+        "source": "bTQYq7PpoRM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los productores (2005) Analysis of a Scene, Special Features)",
+        "description": "The Producers (2005) Analysis of a Scene"
+      },
+      {
+        "source": "qfuJ8fpAY70",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los productores (2005) Deleted Scenes, Special Features)",
+        "description": "The Producers (2005) Deleted Scenes"
+      },
+      {
+        "source": "u36iNj52rac",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Producers (2005) Official Trailer - Nathan Lane, Matthew Broderick Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bTQYq7PpoRM",
+        "title": "Making Of — Los productores (2005) Analysis of a Scene, Special Features)",
+        "description": "The Producers (2005) Analysis of a Scene"
+      },
+      {
+        "ytId": "qfuJ8fpAY70",
+        "title": "Making Of — Los productores (2005) Deleted Scenes, Special Features)",
+        "description": "The Producers (2005) Deleted Scenes"
+      },
+      {
+        "ytId": "u36iNj52rac",
+        "title": "The Producers (2005) Official Trailer - Nathan Lane, Matthew Broderick Movie HD"
+      }
+    ]
+  }
+}

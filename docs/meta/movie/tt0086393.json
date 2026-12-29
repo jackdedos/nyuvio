@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0086393",
+    "type": "movie",
+    "name": "Superman III",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d0s7bQpDXKVIeIj3HZZYTvJGCWv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ui3oiC5mdwxTPZSLBvqoBqckTQ4.jpg",
+    "releaseInfo": "1983",
+    "description": "Superman se tiene que enfrentar con una máquina creada por un genio de los ordenadores llamado Gus Gorman, contra un magnate megalómano que pretende transformar la Tierra y lo que es mucho peor contra un desdoblamiento de personalidad. Pero también habrá tiempo para que Clark Kent vuelva a Smallville, donde se encontrará con Lana Lang, su novia de la adolescencia.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0086393",
+    "trailers": [
+      {
+        "source": "JESmOJN-UEQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Superman III (BonusFeaturesDVD)",
+        "description": "Superman III (1983) | The Making of Superman III documentary (Bonus Features)"
+      },
+      {
+        "source": "nchUXJ6upXo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Superman III (VE) - Tráiler"
+      },
+      {
+        "source": "eUqQkTvTRAA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Superman III Missile Chase Re-Edited"
+      },
+      {
+        "source": "O6LHQrfGEW4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "-7qo4Iy0ULk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JESmOJN-UEQ",
+        "title": "Making Of — Superman III (BonusFeaturesDVD)",
+        "description": "Superman III (1983) | The Making of Superman III documentary (Bonus Features)"
+      },
+      {
+        "ytId": "nchUXJ6upXo",
+        "title": "Superman III (VE) - Tráiler"
+      },
+      {
+        "ytId": "eUqQkTvTRAA",
+        "title": "Superman III Missile Chase Re-Edited"
+      },
+      {
+        "ytId": "O6LHQrfGEW4",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "-7qo4Iy0ULk",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

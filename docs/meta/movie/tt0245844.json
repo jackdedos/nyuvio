@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "id": "tt0245844",
+    "type": "movie",
+    "name": "La venganza del conde de Montecristo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1Q5stQBuy1oFkEVjOwXYumpHFSB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/Htj4cXnhQNshE8Ce8sA6QVV3vf.jpg",
+    "releaseInfo": "2002",
+    "description": "El honrado e inocente Edmundo Dantes es traicionado por su mejor amigo y encerrado de por vida en las mazmorras del castillo de If. Con el paso de los años va cambiando y elabora los más despiadados planes de venganza. Tras una milagrosa fuga, Edmundo se convierte en el misterioso y acaudalado conde de Montecristo, y se introduce en los círculos de la nobleza francesa para llevar a cabo sus proyectos y conseguir vengarse de todos los que le traicionaron.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Historia",
+      "Acción"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0245844",
+    "trailers": [
+      {
+        "source": "kW7OQhapwDU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La venganza del conde de Montecristo (An Epic Reborn, Special Features)",
+        "description": "The Count of Monte Cristo An Epic Reborn"
+      },
+      {
+        "source": "vg-CD3LlAEc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La venganza del conde de Montecristo (Deleted & Alternate Scenes, Special Features)",
+        "description": "The Count of Monte Cristo Deleted & Alternate Scenes"
+      },
+      {
+        "source": "TURerCFPtsk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La venganza del conde de Montecristo (En Garde Multi Angle Dailies, Special Features)",
+        "description": "The Count of Monte Cristo En Garde Multi Angle Dailies"
+      },
+      {
+        "source": "2LPmyGsxR98",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Count of Monte Cristo 2002 Trailer"
+      },
+      {
+        "source": "TsQnK5_5VSk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Count Of Monte Cristo - Trailer"
+      },
+      {
+        "source": "gzRSVl8UewM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Count Of Monte Cristo - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kW7OQhapwDU",
+        "title": "Making Of — La venganza del conde de Montecristo (An Epic Reborn, Special Features)",
+        "description": "The Count of Monte Cristo An Epic Reborn"
+      },
+      {
+        "ytId": "vg-CD3LlAEc",
+        "title": "Making Of — La venganza del conde de Montecristo (Deleted & Alternate Scenes, Special Features)",
+        "description": "The Count of Monte Cristo Deleted & Alternate Scenes"
+      },
+      {
+        "ytId": "TURerCFPtsk",
+        "title": "Making Of — La venganza del conde de Montecristo (En Garde Multi Angle Dailies, Special Features)",
+        "description": "The Count of Monte Cristo En Garde Multi Angle Dailies"
+      },
+      {
+        "ytId": "2LPmyGsxR98",
+        "title": "The Count of Monte Cristo 2002 Trailer"
+      },
+      {
+        "ytId": "TsQnK5_5VSk",
+        "title": "The Count Of Monte Cristo - Trailer"
+      },
+      {
+        "ytId": "gzRSVl8UewM",
+        "title": "The Count Of Monte Cristo - Trailer"
+      }
+    ]
+  }
+}

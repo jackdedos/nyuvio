@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1386588",
+    "type": "movie",
+    "name": "Los otros dos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bICF08SgTCMqqyDcTXBlupnEKQL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9oaYjqam2ld22RSsoZ7GcMRLhmX.jpg",
+    "releaseInfo": "2010",
+    "description": "Allen Gamble y Terry Hoitz son un par de policías de Nueva York que viven a la sombra de los héroes del cuerpo, los superagentes Christopher Danson y P.K. Highsmith. Pero cuando las cosas se tuerzan en la gran manzana, esta peculiar pareja tendrá que levantar sus traseros del despacho de la comisaría y entrar en acción.",
+    "genres": [
+      "Comedia",
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt1386588",
+    "trailers": [
+      {
+        "source": "CECQ4r9ko5k",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los otros dos (Deleted Scenes, Special Features)",
+        "description": "The Other Guys Deleted Scenes"
+      },
+      {
+        "source": "D6WOoUG1eNo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Watch the Official THE OTHER GUYS Trailer in HD"
+      },
+      {
+        "source": "uTwmc1XKO0g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "THE OTHER GUYS – First 10 Minutes of the Movie!"
+      },
+      {
+        "source": "mfuMdqTfJuU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Other Guys clip 'If I Were a Lion'"
+      },
+      {
+        "source": "zJsF0AH1KlA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Other Guys clip 'Work Your Mouth'"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CECQ4r9ko5k",
+        "title": "Making Of — Los otros dos (Deleted Scenes, Special Features)",
+        "description": "The Other Guys Deleted Scenes"
+      },
+      {
+        "ytId": "D6WOoUG1eNo",
+        "title": "Watch the Official THE OTHER GUYS Trailer in HD"
+      },
+      {
+        "ytId": "uTwmc1XKO0g",
+        "title": "THE OTHER GUYS – First 10 Minutes of the Movie!"
+      },
+      {
+        "ytId": "mfuMdqTfJuU",
+        "title": "The Other Guys clip 'If I Were a Lion'"
+      },
+      {
+        "ytId": "zJsF0AH1KlA",
+        "title": "The Other Guys clip 'Work Your Mouth'"
+      }
+    ]
+  }
+}

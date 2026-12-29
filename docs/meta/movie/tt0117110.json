@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0117110",
+    "type": "movie",
+    "name": "Los teleñecos en la Isla del Tesoro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zPqY5uvKI78j4aXrCSXBIyyP9rQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/seOhwRXVDGJilTipevwsMNGbXTh.jpg",
+    "releaseInfo": "1996",
+    "description": "Cuando el joven Jim Hawkins recibe el mapa de un tesoro, se lanza a una divertida aventura junto a sus amigos Gonzo, Rizzo y el pirata patapalo Long John Silver (Tim Curry). Jim, junto al Capitán Smollet (la rana Gustavo) y su tripulación de Teleñecos, navegará hacia una remota isla. Allí Silver y sus secuaces capturan al joven Jim y le quitan el mapa del tesoro, lo que obliga a Smollet y sus amigos a preparar un plan de rescate con la ayuda de la Reina de los Jabalíes, Peggy.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0117110",
+    "trailers": [
+      {
+        "source": "bnJ5Ltu6gyw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los teleñecos en la Isla del Tesoro (BonusFeaturesDVD)",
+        "description": "Muppet Treasure Island (1996) | “The Tale of the Story Beyond the Tale” Documentary (Bonus Features)"
+      },
+      {
+        "source": "-37gsH0ideE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Muppet Treasure Island (1996) Theatrical Trailer [4K] [FTD-1028]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bnJ5Ltu6gyw",
+        "title": "Making Of — Los teleñecos en la Isla del Tesoro (BonusFeaturesDVD)",
+        "description": "Muppet Treasure Island (1996) | “The Tale of the Story Beyond the Tale” Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "-37gsH0ideE",
+        "title": "Muppet Treasure Island (1996) Theatrical Trailer [4K] [FTD-1028]"
+      }
+    ]
+  }
+}

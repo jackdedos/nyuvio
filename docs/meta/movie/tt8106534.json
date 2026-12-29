@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt8106534",
+    "type": "movie",
+    "name": "6 en la sombra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ug4XukdNLwD9Ygyw4V0L5DjoNAp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eFw5YSorHidsajLTayo1noueIxI.jpg",
+    "releaseInfo": "2019",
+    "description": "¿Cuál es la mejor parte de estar muerto? No se trata de escapar de tu jefe, de tu ex, de borrar tu historial criminal. La mejor parte de estar muerto es la libertad. Poder acabar con gente mala de verdad, sin tener que responder ante nadie. Liderados por el el enigmático Uno (Ryan Reynolds), seis individuos de distintas partes del mundo han sido elegidos no solo por su habilidad, sino por su deseo de eliminar su pasado para cambiar el futuro. Este equipo de justicieros, que han fingido su muerte, se dedican a desmantelar organizaciones criminales. Y es que, a pesar de estar muertos, harán historia.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt8106534",
+    "trailers": [
+      {
+        "source": "giwl9XdDuaY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — 6 en la sombra (Special Features)",
+        "description": "6 Underground Handbrake Turn"
+      },
+      {
+        "source": "XcIuFTrLS6g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer | 6 Underground | Netflix"
+      },
+      {
+        "source": "2elnByQVXbg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "6 Underground | Visit Italy | Netflix"
+      },
+      {
+        "source": "YLE85olJjp8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "6 Underground | Official Trailer | Netflix"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "giwl9XdDuaY",
+        "title": "Making Of — 6 en la sombra (Special Features)",
+        "description": "6 Underground Handbrake Turn"
+      },
+      {
+        "ytId": "XcIuFTrLS6g",
+        "title": "Final Trailer | 6 Underground | Netflix"
+      },
+      {
+        "ytId": "2elnByQVXbg",
+        "title": "6 Underground | Visit Italy | Netflix"
+      },
+      {
+        "ytId": "YLE85olJjp8",
+        "title": "6 Underground | Official Trailer | Netflix"
+      }
+    ]
+  }
+}

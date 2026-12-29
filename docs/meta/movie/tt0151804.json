@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0151804",
+    "type": "movie",
+    "name": "Trabajo basura",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nZaCSfRVCisOrW7hdW7MowzseP3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g7o5O6xRWkMiwHXiYMPC690YEL4.jpg",
+    "releaseInfo": "1999",
+    "description": "Harto de su trabajo como programador informático y de su jefe, Peter Gibbons se propone que le despidan para cobrar una buena indemnización y dedicarse a la buena vida junto a una joven camarera llamada Joanna, que es en realidad la que le anima a seguir por ese camino. Pero sus múltiples acciones para conseguir el despido, entre las que figuran llegar tarde o no presentarse al trabajo, son consideradas como una nueva y revolucionaria manera de trabajar, lo que, contra todo pronóstico, le suponen un aumento de sueldo y un ascenso.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0151804",
+    "trailers": [
+      {
+        "source": "YIEQPNwSaJs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Trabajo basura (BonusFeaturesDVD)",
+        "description": "Office Space (1999) | Behind the Scenes with Mike Judge, Ron Livingston & Cast (Edited)"
+      },
+      {
+        "source": "3_fG_zLbBeU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "#TBT Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YIEQPNwSaJs",
+        "title": "Making Of — Trabajo basura (BonusFeaturesDVD)",
+        "description": "Office Space (1999) | Behind the Scenes with Mike Judge, Ron Livingston & Cast (Edited)"
+      },
+      {
+        "ytId": "3_fG_zLbBeU",
+        "title": "#TBT Trailer"
+      }
+    ]
+  }
+}

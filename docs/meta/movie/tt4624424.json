@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "id": "tt4624424",
+    "type": "movie",
+    "name": "Cigüeñas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eEyLLrcUAvmAn6OoZwEvzCUG6Z6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3dhuShnYmB0UOQrn8v8gT9DBf0T.jpg",
+    "releaseInfo": "2016",
+    "description": "En Montaña Cigüeña, viven las cigüeñas que hace tiempo enviaban bebés a los padres de todo el mundo. Ahora distribuyen los paquetes de una compañía mundial de Internet. Junior, la mejor cigüeña repartidora de la compañía, está a punto de conseguir un ascenso, pero accidentalemete activa la Máquina de Producción de Bebés y el resultado es una adorable niña ilegal. Para evitar que su jefe se entere, Junior y su amiga Tulip, el único ser humano de Montaña Cigüeña, se apresuran a entregar el bebé en un viaje salvaje que podría afectar a la integridad de más de una familia y restablecer la verdadera misión de las cigüeñas en el mundo. Debut en el largometraje de Doug Sweetland, responsable del corto de Pixar \"Presto\" (2008).",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt4624424",
+    "trailers": [
+      {
+        "source": "LgvWR0S0jYI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cigüeñas (Kiss the Sky'' Jason Derulo, Special Features)",
+        "description": "Storks ''Kiss the Sky'' Jason Derulo"
+      },
+      {
+        "source": "PfkKJq1Eh0w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cigüeñas (Deleted Scenes, Special Features)",
+        "description": "Storks Deleted Scenes"
+      },
+      {
+        "source": "yVozKO819Kc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cigüeñas (Deleted Scenes with Commentary, Special Features)",
+        "description": "Storks Deleted Scenes with Commentary"
+      },
+      {
+        "source": "WNBP94W4p0A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cigüeñas (Gag Reel, Special Features)",
+        "description": "Storks Gag Reel"
+      },
+      {
+        "source": "3QgFv8S0nrE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cigüeñas (Pigeon Toady's Guide to baby's, Special Features)",
+        "description": "Storks Pigeon Toady's Guide to baby's"
+      },
+      {
+        "source": "_2DO65R2Kds",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Cigüeñas - Tráiler Oficial Castellano HD"
+      },
+      {
+        "source": "O3W90X_O3JE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Storks ['Outtakes' Featurette in HD (1080p)]"
+      },
+      {
+        "source": "-m0aIyOEe60",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "STORKS - Official Trailer 3"
+      },
+      {
+        "source": "3ubGgmaexv8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Storks - Official Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LgvWR0S0jYI",
+        "title": "Making Of — Cigüeñas (Kiss the Sky'' Jason Derulo, Special Features)",
+        "description": "Storks ''Kiss the Sky'' Jason Derulo"
+      },
+      {
+        "ytId": "PfkKJq1Eh0w",
+        "title": "Making Of — Cigüeñas (Deleted Scenes, Special Features)",
+        "description": "Storks Deleted Scenes"
+      },
+      {
+        "ytId": "yVozKO819Kc",
+        "title": "Making Of — Cigüeñas (Deleted Scenes with Commentary, Special Features)",
+        "description": "Storks Deleted Scenes with Commentary"
+      },
+      {
+        "ytId": "WNBP94W4p0A",
+        "title": "Making Of — Cigüeñas (Gag Reel, Special Features)",
+        "description": "Storks Gag Reel"
+      },
+      {
+        "ytId": "3QgFv8S0nrE",
+        "title": "Making Of — Cigüeñas (Pigeon Toady's Guide to baby's, Special Features)",
+        "description": "Storks Pigeon Toady's Guide to baby's"
+      },
+      {
+        "ytId": "_2DO65R2Kds",
+        "title": "Cigüeñas - Tráiler Oficial Castellano HD"
+      },
+      {
+        "ytId": "O3W90X_O3JE",
+        "title": "Storks ['Outtakes' Featurette in HD (1080p)]"
+      },
+      {
+        "ytId": "-m0aIyOEe60",
+        "title": "STORKS - Official Trailer 3"
+      },
+      {
+        "ytId": "3ubGgmaexv8",
+        "title": "Storks - Official Trailer 2"
+      }
+    ]
+  }
+}

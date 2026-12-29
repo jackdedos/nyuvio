@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "id": "tt0111070",
+    "type": "movie",
+    "name": "¡Vaya Santa Claus!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eXV8aqu3KWM0KbDUeTAdb4Ua4NX.jpg",
+    "releaseInfo": "1994",
+    "description": "Scott Calvin es el padre divorciado de Charlie. La relación entre ellos se ha vuelto insoportable, pero en Nochebuena Santa Claus muere al caer del techo de su casa. Con la ayuda de Charlie, Scott será capaz de reemplazarle temporalmente.",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0111070",
+    "trailers": [
+      {
+        "source": "XxjmUA920lk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Vaya Santa Claus! (BonusFeaturesDVD)",
+        "description": "The Santa Clause (1994) | DVD Extra: Bernard and Wolfgang Puck Train Santa’s Elves (Bonus Features)"
+      },
+      {
+        "source": "S5bybG9yRlE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Vaya Santa Claus! (The Santa Clause Santa Snacks with Wolfgang Cookies, Special Features)",
+        "description": "The Santa Clause Santa Snacks with Wolfgang Cookies"
+      },
+      {
+        "source": "r3GXMOWfndA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Vaya Santa Claus! (The Santa Clause Santa Snacks with Wolfgang Hot Cocoa, Special Features)",
+        "description": "The Santa Clause Santa Snacks with Wolfgang Hot Cocoa"
+      },
+      {
+        "source": "16fK8J-52Dw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Vaya Santa Claus! (The Santa Clause Santa Snacks with Wolfgang Pizza, Special Features)",
+        "description": "The Santa Clause Santa Snacks with Wolfgang Pizza"
+      },
+      {
+        "source": "H1ld-U5BngQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Vaya Santa Claus! (The Santa Clause So You Wanna Be An Elf Featurette, Special Features)",
+        "description": "The Santa Clause So You Wanna Be An Elf Featurette"
+      },
+      {
+        "source": "FXZin1g5WbQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — ¡Vaya Santa Claus! (The Santa Clause The Night Before Christmas Short, Special Features)",
+        "description": "The Santa Clause The Night Before Christmas Short"
+      },
+      {
+        "source": "9-d6L6u5594",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "¡VAYA SANTA CLAUS ! (Trailer español)"
+      },
+      {
+        "source": "TaMZ-aRxHk0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Scott Calvin's Christmas Dinner Goes Up in Flames!"
+      },
+      {
+        "source": "IBAnjkFGC_o",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tim Allen Finds Santa"
+      },
+      {
+        "source": "aCc7bTJ8FCM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Santa Clause (1994) Original Theatrical trailer [FTD-0591]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XxjmUA920lk",
+        "title": "Making Of — ¡Vaya Santa Claus! (BonusFeaturesDVD)",
+        "description": "The Santa Clause (1994) | DVD Extra: Bernard and Wolfgang Puck Train Santa’s Elves (Bonus Features)"
+      },
+      {
+        "ytId": "S5bybG9yRlE",
+        "title": "Making Of — ¡Vaya Santa Claus! (The Santa Clause Santa Snacks with Wolfgang Cookies, Special Features)",
+        "description": "The Santa Clause Santa Snacks with Wolfgang Cookies"
+      },
+      {
+        "ytId": "r3GXMOWfndA",
+        "title": "Making Of — ¡Vaya Santa Claus! (The Santa Clause Santa Snacks with Wolfgang Hot Cocoa, Special Features)",
+        "description": "The Santa Clause Santa Snacks with Wolfgang Hot Cocoa"
+      },
+      {
+        "ytId": "16fK8J-52Dw",
+        "title": "Making Of — ¡Vaya Santa Claus! (The Santa Clause Santa Snacks with Wolfgang Pizza, Special Features)",
+        "description": "The Santa Clause Santa Snacks with Wolfgang Pizza"
+      },
+      {
+        "ytId": "H1ld-U5BngQ",
+        "title": "Making Of — ¡Vaya Santa Claus! (The Santa Clause So You Wanna Be An Elf Featurette, Special Features)",
+        "description": "The Santa Clause So You Wanna Be An Elf Featurette"
+      },
+      {
+        "ytId": "FXZin1g5WbQ",
+        "title": "Making Of — ¡Vaya Santa Claus! (The Santa Clause The Night Before Christmas Short, Special Features)",
+        "description": "The Santa Clause The Night Before Christmas Short"
+      },
+      {
+        "ytId": "9-d6L6u5594",
+        "title": "¡VAYA SANTA CLAUS ! (Trailer español)"
+      },
+      {
+        "ytId": "TaMZ-aRxHk0",
+        "title": "Scott Calvin's Christmas Dinner Goes Up in Flames!"
+      },
+      {
+        "ytId": "IBAnjkFGC_o",
+        "title": "Tim Allen Finds Santa"
+      },
+      {
+        "ytId": "aCc7bTJ8FCM",
+        "title": "Santa Clause (1994) Original Theatrical trailer [FTD-0591]"
+      }
+    ]
+  }
+}

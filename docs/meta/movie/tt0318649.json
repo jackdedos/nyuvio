@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "id": "tt0318649",
+    "type": "movie",
+    "name": "Sahara",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/duM0qJVhgUImv2jlYxP4pdTwaCz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/CXQ9wYj4n9MBwy2TQ92YaRygWj.jpg",
+    "releaseInfo": "2005",
+    "description": "El gran explorador y aventurero Dirk Pitt (McConaughey), que trabaja para una agencia del gobierno que protege los fondos marinos, emprende la gran aventura de su vida recorriendo las regiones más peligrosas del oeste de África en busca de un tesoro llamado \"El barco de la muerte\". Cuando él y su ayudante (Steve Zahn) se dan cuenta de que el barco puede estar relacionado con unas misteriosas muertes, tendrán que usar toda su inteligencia y habilidades para ayudar a la Doctora Eva Rojas (Penélope Cruz), también involucrada en el caso. Ella está investigando la expansión de un virus que puede afectar no sólo al continente africano, sino a todo el mundo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0318649",
+    "trailers": [
+      {
+        "source": "QYRVJyAR_EU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sahara (Across the Sands of Sahara, Special Features)",
+        "description": "Sahara Across the Sands of Sahara"
+      },
+      {
+        "source": "iwFOzjxcjNo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sahara (Animatic #1, Special Features)",
+        "description": "Sahara Animatic #1"
+      },
+      {
+        "source": "L98LIvIgvLc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sahara (Animatic #2, Special Features)",
+        "description": "Sahara Animatic #2"
+      },
+      {
+        "source": "LyvUWuNUGYA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sahara (Behind the Scenes of the Camel Chase, Special Features)",
+        "description": "Sahara Behind the Scenes of the Camel Chase"
+      },
+      {
+        "source": "K8tOhVO4XKk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sahara (Cast and Crew Film Wrap, Special Features)",
+        "description": "Sahara Cast and Crew Film Wrap"
+      },
+      {
+        "source": "Xx4ifsne5fU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sahara (Deleted Scenes, Special Features)",
+        "description": "Sahara Deleted Scenes"
+      },
+      {
+        "source": "4RONzKK6pDQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sahara (Steve Zahn's Trailer Tour, Special Features)",
+        "description": "Sahara Steve Zahn's Trailer Tour"
+      },
+      {
+        "source": "tbV3_PNumX8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sahara (Visualizing Sahara, Special Features)",
+        "description": "Sahara Visualizing Sahara"
+      },
+      {
+        "source": "VvA4Tbjk8tk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QYRVJyAR_EU",
+        "title": "Making Of — Sahara (Across the Sands of Sahara, Special Features)",
+        "description": "Sahara Across the Sands of Sahara"
+      },
+      {
+        "ytId": "iwFOzjxcjNo",
+        "title": "Making Of — Sahara (Animatic #1, Special Features)",
+        "description": "Sahara Animatic #1"
+      },
+      {
+        "ytId": "L98LIvIgvLc",
+        "title": "Making Of — Sahara (Animatic #2, Special Features)",
+        "description": "Sahara Animatic #2"
+      },
+      {
+        "ytId": "LyvUWuNUGYA",
+        "title": "Making Of — Sahara (Behind the Scenes of the Camel Chase, Special Features)",
+        "description": "Sahara Behind the Scenes of the Camel Chase"
+      },
+      {
+        "ytId": "K8tOhVO4XKk",
+        "title": "Making Of — Sahara (Cast and Crew Film Wrap, Special Features)",
+        "description": "Sahara Cast and Crew Film Wrap"
+      },
+      {
+        "ytId": "Xx4ifsne5fU",
+        "title": "Making Of — Sahara (Deleted Scenes, Special Features)",
+        "description": "Sahara Deleted Scenes"
+      },
+      {
+        "ytId": "4RONzKK6pDQ",
+        "title": "Making Of — Sahara (Steve Zahn's Trailer Tour, Special Features)",
+        "description": "Sahara Steve Zahn's Trailer Tour"
+      },
+      {
+        "ytId": "tbV3_PNumX8",
+        "title": "Making Of — Sahara (Visualizing Sahara, Special Features)",
+        "description": "Sahara Visualizing Sahara"
+      },
+      {
+        "ytId": "VvA4Tbjk8tk",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

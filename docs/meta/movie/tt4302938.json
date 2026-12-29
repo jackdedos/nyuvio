@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt4302938",
+    "type": "movie",
+    "name": "Kubo y las dos cuerdas mágicas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b9L5BomkYAHwiRaVNp14WibZhHs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bhspYsRMHgMqzUlxiVpIY8OrqMt.jpg",
+    "releaseInfo": "2016",
+    "description": "Kubo es un joven desaliñado y bondadoso que se gana la vida humildemente y cuida de su madre en una apacible aldea costera. Tiene una tranquila existencia hasta que un espíritu del pasado vuelve para llevar a cabo una vieja venganza. De repente, rodeado por dioses y monstruos, Kubo verá que su supervivencia pasa por encontrar la armadura mágica de su caído padre, el más grande samurai que el mundo ha conocido. Llenándose de coraje, Kubo se embarca en una emocionante odisea enfrentándose a su historia familiar, navegando entre los elementos y luchando valientemente por la Tierra y las estrellas.",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Familia"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt4302938",
+    "trailers": [
+      {
+        "source": "4slkXKHiZso",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Kubo y las dos cuerdas mágicas (ContenidoExtra)",
+        "description": "Como se hizo: Kubo y las dos cuerdas mágicas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "V2PN5XfnhpI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Kubo y las Dos  Cuerdas Mágicas – Tráiler Mundial (Universal Pictures)"
+      },
+      {
+        "source": "Pz49Ml_rB34",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "clVblcweapQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "”We’ve Been Looking for You, Kubo” Clip"
+      },
+      {
+        "source": "y5TI1KVFisc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Kubo and Mother\" Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4slkXKHiZso",
+        "title": "Making Of — Kubo y las dos cuerdas mágicas (ContenidoExtra)",
+        "description": "Como se hizo: Kubo y las dos cuerdas mágicas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "V2PN5XfnhpI",
+        "title": "Kubo y las Dos  Cuerdas Mágicas – Tráiler Mundial (Universal Pictures)"
+      },
+      {
+        "ytId": "Pz49Ml_rB34",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "clVblcweapQ",
+        "title": "”We’ve Been Looking for You, Kubo” Clip"
+      },
+      {
+        "ytId": "y5TI1KVFisc",
+        "title": "\"Kubo and Mother\" Clip"
+      }
+    ]
+  }
+}

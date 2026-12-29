@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0101272",
+    "type": "movie",
+    "name": "La familia Addams",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ro7bdsSGp1jtvMxSWEfLLCK33PO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7OxGhxUYAdtuike29VMzEFxJx7y.jpg",
+    "releaseInfo": "1991",
+    "description": "El delirante y gótico estilo de vida de la peculiar familia Addams se ve amenazado peligrosamente cuando el codicioso dúo que forman madre e hijo, con la ayuda de un abogado sin ningún escrúpulos, conspiran para hacerse con la fortuna familiar...",
+    "genres": [
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0101272",
+    "trailers": [
+      {
+        "source": "_Y0zW1FTWvI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La familia Addams (BonusFeaturesDVD)",
+        "description": "The Addams Family (1991) | Making a Classic, Behind the Scenes Documentary (Bonus Features)"
+      },
+      {
+        "source": "UTXoiQ1kuFE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER la familia addams"
+      },
+      {
+        "source": "njG_y0m41eA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "A6X4VAHdDVg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "a_RRaXSsGlU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Wednesday Puts On a Bloody Good Show!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_Y0zW1FTWvI",
+        "title": "Making Of — La familia Addams (BonusFeaturesDVD)",
+        "description": "The Addams Family (1991) | Making a Classic, Behind the Scenes Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "UTXoiQ1kuFE",
+        "title": "TRAILER la familia addams"
+      },
+      {
+        "ytId": "njG_y0m41eA",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "A6X4VAHdDVg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "a_RRaXSsGlU",
+        "title": "Wednesday Puts On a Bloody Good Show!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0087755",
+    "type": "movie",
+    "name": "Los Teleñecos conquistan Manhattan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8Bj8gIKkdXOSOTfkY8230eTnXym.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t97xZTGkK1bBzIhjxoRdGnF9tcl.jpg",
+    "releaseInfo": "1984",
+    "description": "Los simpáticos teleñecos van a Manhattan a intentar vender su espectáculo a algún productor de Broadway, pero al principio las cosas no serán tan fáciles como pensaban.",
+    "genres": [
+      "Romance",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0087755",
+    "trailers": [
+      {
+        "source": "L2HprrJ8lvU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Teleñecos conquistan Manhattan (BonusFeaturesDVD)",
+        "description": "The Muppets Take Manhattan (1984) | Behind the Scenes EPK (Bonus Features)"
+      },
+      {
+        "source": "6-X5vRN1l3I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "xfyi7NDuUHU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Muppets Take Manhattan (1984) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "L2HprrJ8lvU",
+        "title": "Making Of — Los Teleñecos conquistan Manhattan (BonusFeaturesDVD)",
+        "description": "The Muppets Take Manhattan (1984) | Behind the Scenes EPK (Bonus Features)"
+      },
+      {
+        "ytId": "6-X5vRN1l3I",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "xfyi7NDuUHU",
+        "title": "The Muppets Take Manhattan (1984) Original Trailer [HD]"
+      }
+    ]
+  }
+}

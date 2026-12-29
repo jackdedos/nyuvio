@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "id": "tt0110478",
+    "type": "movie",
+    "name": "Maverick",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8NT1BRwKbm6qeG24SwRI1Em7ave.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1dKByweiQ3b8JeLpWXKxPy6pixO.jpg",
+    "releaseInfo": "1994",
+    "description": "Bret Maverick es un atractivo timador con una extraordinaria facilidad para escabullirse de los enredos que él mismo provoca. Sólo una persona es capaz de perturbarle: Annabelle, una habilidosa jugadora de póquer que se cruza en su camino.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0110478",
+    "trailers": [
+      {
+        "source": "dcQT7PGS-L4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Maverick (A Pictoraial History of the Makin' of the Movie, Special Features)",
+        "description": "Maverick A Pictoraial History of the Makin' of the Movie"
+      },
+      {
+        "source": "8tF1fDlDZTE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Maverick (Amazing Grace by the Maverick Choir, Special Features)",
+        "description": "Maverick Amazing Grace by the Maverick Choir"
+      },
+      {
+        "source": "mQ69CVbCiow",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Maverick - Trailer"
+      },
+      {
+        "source": "haFr5KiLp1I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Runaway Stagecoach"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dcQT7PGS-L4",
+        "title": "Making Of — Maverick (A Pictoraial History of the Makin' of the Movie, Special Features)",
+        "description": "Maverick A Pictoraial History of the Makin' of the Movie"
+      },
+      {
+        "ytId": "8tF1fDlDZTE",
+        "title": "Making Of — Maverick (Amazing Grace by the Maverick Choir, Special Features)",
+        "description": "Maverick Amazing Grace by the Maverick Choir"
+      },
+      {
+        "ytId": "mQ69CVbCiow",
+        "title": "Maverick - Trailer"
+      },
+      {
+        "ytId": "haFr5KiLp1I",
+        "title": "Runaway Stagecoach"
+      }
+    ]
+  }
+}

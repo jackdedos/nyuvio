@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0082495",
+    "type": "movie",
+    "name": "Halloween II: Sanguinario",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/apMPhXFMkqfBHx8ltZKMDB9JuAi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lDXQNRmQKzJGdEJSDxWrjIZb7gB.jpg",
+    "releaseInfo": "1981",
+    "description": "El psicópata Michael Myers sigue vivo y vuelve a ponerse en acción. Ahora se dirige a un pequeño hospital donde se encuentra Laurie Strode, la única víctima que logró sobrevivir a su primer ataque. Mientras tanto, el doctor Loomis sigue buscando a su sanguinario paciente.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0082495",
+    "trailers": [
+      {
+        "source": "Ca2HIc7MaYk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Halloween II: Sanguinario (BonusFeaturesDVD)",
+        "description": "Halloween II (1981) | \"The Nightmare Isn't Over\" Documentary (Bonus Features)"
+      },
+      {
+        "source": "W34hF0rsj94",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "c15qVd6pRKU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      },
+      {
+        "source": "TzUTuqWwvwI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot #2"
+      },
+      {
+        "source": "SKaOTpgG3K0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Fiery 'Death' of Michael Myers in 4K HDR"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ca2HIc7MaYk",
+        "title": "Making Of — Halloween II: Sanguinario (BonusFeaturesDVD)",
+        "description": "Halloween II (1981) | \"The Nightmare Isn't Over\" Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "W34hF0rsj94",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "c15qVd6pRKU",
+        "title": "TV Spot"
+      },
+      {
+        "ytId": "TzUTuqWwvwI",
+        "title": "TV Spot #2"
+      },
+      {
+        "ytId": "SKaOTpgG3K0",
+        "title": "The Fiery 'Death' of Michael Myers in 4K HDR"
+      }
+    ]
+  }
+}

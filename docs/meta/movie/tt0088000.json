@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0088000",
+    "type": "movie",
+    "name": "La revancha de los novatos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/syE4Eqa4yaWualMqkTOZK8b7tht.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4ZDaeCFyIfG4GTVnWhsdq6FCJtp.jpg",
+    "releaseInfo": "1984",
+    "description": "En  el Adams College, las reglas y la bromas, las ponen los deportistas de la fraternidad Alpha Beta. Por eso, cuando un grupo de inadaptados socialmente les desafia, inmediatamente son rechazados por todas las casas en el campus. Entonces toman la decisión de iniciar su propia fraternidad para proteger a sus hermanos marginados, los novatos del campus pronto se encuentran en una batalla real, cuando los Alpha Beta tratan de aplastar a sus nuevos rivales.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0088000",
+    "trailers": [
+      {
+        "source": "okMTYeW3yyI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La revancha de los novatos (BonusFeaturesDVD)",
+        "description": "Revenge of the Nerds (1984) | “I’m a Nerd and I’m Proud of It” Rare DVD Documentary (Edited)"
+      },
+      {
+        "source": "kIZH5TKnEeg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "#TBT Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "okMTYeW3yyI",
+        "title": "Making Of — La revancha de los novatos (BonusFeaturesDVD)",
+        "description": "Revenge of the Nerds (1984) | “I’m a Nerd and I’m Proud of It” Rare DVD Documentary (Edited)"
+      },
+      {
+        "ytId": "kIZH5TKnEeg",
+        "title": "#TBT Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0277371",
+    "type": "movie",
+    "name": "No es otra estúpida película americana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hSnvrM0rY4sBA2s8XygP76YBDJJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lyf1jjoMD1Pe7KD6KKEqL4Owgeb.jpg",
+    "releaseInfo": "2001",
+    "description": "En el instituto John Hughes los chicos son como cualquier adolescente en cualquier otra peli de adolescentes. El chico deportista y popular apuesta con Austin, el rubito guapo, a que es capaz de transformar a Janey, la fea del colegio, en la reina del baile de fin de curso. Pero dos maquiavélicas compañeras intentarán que Jake pierda la apuesta: su hermana Catherine y Priscilla, la jefa de las animadoras. El resto de la pandilla tampoco es muy distinta a la de cualquier otra película de adolescentes americana. Y claro; los alumnos del instituto viven un curso lleno de fiestas, diversión, alcohol y sexo.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0277371",
+    "trailers": [
+      {
+        "source": "ALj3xPDJWIQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — No es otra estúpida película americana (BonusFeaturesDVD)",
+        "description": "Not Another Teen Movie (2001) | DVD Bonus Features, Auditions and Behind-the-Scenes Footage"
+      },
+      {
+        "source": "f1sbQf58B50",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ALj3xPDJWIQ",
+        "title": "Making Of — No es otra estúpida película americana (BonusFeaturesDVD)",
+        "description": "Not Another Teen Movie (2001) | DVD Bonus Features, Auditions and Behind-the-Scenes Footage"
+      },
+      {
+        "ytId": "f1sbQf58B50",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

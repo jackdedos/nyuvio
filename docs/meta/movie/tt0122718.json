@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0122718",
+    "type": "movie",
+    "name": "Pequeños guerreros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kwIYYxrT9zZ5Uh67ugFX2IyklKg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gdQk5g4TC95957Xs4xGbcOBnG56.jpg",
+    "releaseInfo": "1998",
+    "description": "El Comando Elite está formado por una patrulla de muñecos militares muy arrogantes y agresivos que han cobrado vida y escapado de sus cajas para acabar con los gorgonitas, unos muñecos de aspecto extraño pero absolutamente pacíficos que sólo sueñan con encontrar la isla de Gorgon. El adolescente Alan Abernathy se verá envuelto en esta contienda y tomará posiciones a favor de los Gorgonitas, lo que le llevará a él y a toda su familia a convertirse en el nuevo objetivo del Comando Elite, capaces de crear el caos en toda la ciudad.",
+    "genres": [
+      "Comedia",
+      "Aventura",
+      "Fantasía",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0122718",
+    "trailers": [
+      {
+        "source": "e_FXWIWeopE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Pequeños guerreros (BonusFeaturesDVD)",
+        "description": "Small Soldiers (1998) | DVD \"Making of\" Featurette (Bonus Features)"
+      },
+      {
+        "source": "bS9f0L5J634",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PEQUEÑOS GUERREROS (Trailer español)"
+      },
+      {
+        "source": "l3EMhIo1fVo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "YwIt5wagRsg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Small Soldiers Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "e_FXWIWeopE",
+        "title": "Making Of — Pequeños guerreros (BonusFeaturesDVD)",
+        "description": "Small Soldiers (1998) | DVD \"Making of\" Featurette (Bonus Features)"
+      },
+      {
+        "ytId": "bS9f0L5J634",
+        "title": "PEQUEÑOS GUERREROS (Trailer español)"
+      },
+      {
+        "ytId": "l3EMhIo1fVo",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "YwIt5wagRsg",
+        "title": "Small Soldiers Trailer"
+      }
+    ]
+  }
+}

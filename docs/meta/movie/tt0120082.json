@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0120082",
+    "type": "movie",
+    "name": "Scream 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iCWp5oRMf7uGWqOCVfLOA5xLorZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lVmcX3hlJqsUGkEOEZkRFiOQdLv.jpg",
+    "releaseInfo": "1997",
+    "description": "La universidad de Windsor ofrece una variada opción de materias para sus estudiantes, justo lo que Sidney Prescott necesita. Es primavera, dos años después de los asesinatos en Woodsboro, California, y el año escolar está llegando a su fin. Sid tiene una compañera de habitación, un novio y es la elegida para encabezar el reparto de la obra que se representa en la universidad este curso. Randy, otro de los supervivientes de los asesinatos de Woodsboro, estudia cine en Windsor. También es feliz, como Sid. Pero el pasado nunca queda atrás. De hecho, vuelve y alguien es asesinado mientras ve la película \"Stab\" (Puñalada) en el cine del campus, el día del estreno nacional. Stab, basada en la novela superventas escrita por la periodista Gale Weathers, describe los asesinatos de Woodsboro. El libro no sólo se vendió como rosquillas, además ayudó a salir de la prisión a Cotton Weary, el hombre acusado por Sidney de la muerte de su madre.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0120082",
+    "trailers": [
+      {
+        "source": "n9vA7oW9XFU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Scream 2 (BonusFeaturesDVD)",
+        "description": "Scream Trilogy (1996–2000)  Behind the Scenes, Making Of Clips and Bloopers (Bonus Features)"
+      },
+      {
+        "source": "owI_iq20w9U",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SCREAM 2 Trailer español"
+      },
+      {
+        "source": "4TRG-z-w25Y",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "25th Anniversary Spot"
+      },
+      {
+        "source": "MzLr7S_Lopo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "‘Diane Sawyer’"
+      },
+      {
+        "source": "CLAZijxbISc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "‘I Think I Love You’"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n9vA7oW9XFU",
+        "title": "Making Of — Scream 2 (BonusFeaturesDVD)",
+        "description": "Scream Trilogy (1996–2000)  Behind the Scenes, Making Of Clips and Bloopers (Bonus Features)"
+      },
+      {
+        "ytId": "owI_iq20w9U",
+        "title": "SCREAM 2 Trailer español"
+      },
+      {
+        "ytId": "4TRG-z-w25Y",
+        "title": "25th Anniversary Spot"
+      },
+      {
+        "ytId": "MzLr7S_Lopo",
+        "title": "‘Diane Sawyer’"
+      },
+      {
+        "ytId": "CLAZijxbISc",
+        "title": "‘I Think I Love You’"
+      }
+    ]
+  }
+}

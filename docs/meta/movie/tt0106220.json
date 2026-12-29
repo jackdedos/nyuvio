@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0106220",
+    "type": "movie",
+    "name": "La familia Addams: La tradición continúa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3ZcXBJq9DRxEXHEtgZTiwBERqW4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sZhTfYouKM1iV3rVbgIVEQFQogA.jpg",
+    "releaseInfo": "1993",
+    "description": "Fue amor al primer susto cuando Gomez y Morticia acogieron a un nuevo miembro en el grupo familiar -Pubert, su delicado, blandito y bigotudo niño. Fue entonces cuando Fétido se enamoró de la voluptuosa niñera. Pero tras algunas investigaciones, Miércoles y Pugsley descubren que la inocente niñera es en realidad una viuda negra asesina que planea añadir a Fétido a su colección de maridos muertos.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0106220",
+    "trailers": [
+      {
+        "source": "-CrKz0zKHmk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La familia Addams: La tradición continúa (BonusFeaturesDVD)",
+        "description": "Addams Family Values (1993) | The Making Of, Behind the Scenes Documentary (Bonus Features)"
+      },
+      {
+        "source": "oaURSnE6qKc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER la familia addams 2"
+      },
+      {
+        "source": "Bb2FTulPpOA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "BDmIba_BPT4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "sVg4F99Fcq4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Wednesday Smiles?!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-CrKz0zKHmk",
+        "title": "Making Of — La familia Addams: La tradición continúa (BonusFeaturesDVD)",
+        "description": "Addams Family Values (1993) | The Making Of, Behind the Scenes Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "oaURSnE6qKc",
+        "title": "TRAILER la familia addams 2"
+      },
+      {
+        "ytId": "Bb2FTulPpOA",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "BDmIba_BPT4",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "sVg4F99Fcq4",
+        "title": "Wednesday Smiles?!"
+      }
+    ]
+  }
+}

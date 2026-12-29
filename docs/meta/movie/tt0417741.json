@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "id": "tt0417741",
+    "type": "movie",
+    "name": "Harry Potter y el misterio del príncipe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tO0UGkNuQoxyXve0mvwtXP49NAO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mITJS77BV4TSqdFB5FPGBc7JKXj.jpg",
+    "releaseInfo": "2009",
+    "description": "En medio de los desastres que azotan a Inglaterra, Harry y sus compañeros vuelven a Hogwarts para cursar su sexto año de estudios; y aunque las medidas de seguridad han convertido al colegio en una fortaleza, algunos estudiantes son víctimas de ataques inexplicables. Harry sospecha que Draco Malfoy es el responsable de los mismos y decide averiguar la razón. Mientras tanto, Albus Dumbledore y el protagonista exploran el pasado de Lord Voldemort mediante recuerdos que el director ha recolectado. Con esto, Dumbledore planea preparar al muchacho para el día de la batalla final.",
+    "genres": [
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0417741",
+    "trailers": [
+      {
+        "source": "VCCaadK8zKk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry Potter y el misterio del príncipe (Harry Potter and the Half Blood Prince Behind the Magic, Special Features)",
+        "description": "Harry Potter and the Half Blood Prince Behind the Magic"
+      },
+      {
+        "source": "5N6xDsGND8k",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry Potter y el misterio del príncipe (Harry Potter and the Half Blood Prince Interstitials, Special Features)",
+        "description": "Harry Potter and the Half Blood Prince Interstitials"
+      },
+      {
+        "source": "OJ8HfVxlXGc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry Potter y el misterio del príncipe (Harry Potter and the Half Blood Prince JK Rowling A Yea..., Special Features)",
+        "description": "Harry Potter and the Half Blood Prince JK Rowling A Year in the Life"
+      },
+      {
+        "source": "NaM7nKvX4Es",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Harry Potter y El Misterio del Principe Trailer Español HD"
+      },
+      {
+        "source": "tAiy66Xrsz4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "5ywxgP9OudI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "PruzWX8tx5Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VCCaadK8zKk",
+        "title": "Making Of — Harry Potter y el misterio del príncipe (Harry Potter and the Half Blood Prince Behind the Magic, Special Features)",
+        "description": "Harry Potter and the Half Blood Prince Behind the Magic"
+      },
+      {
+        "ytId": "5N6xDsGND8k",
+        "title": "Making Of — Harry Potter y el misterio del príncipe (Harry Potter and the Half Blood Prince Interstitials, Special Features)",
+        "description": "Harry Potter and the Half Blood Prince Interstitials"
+      },
+      {
+        "ytId": "OJ8HfVxlXGc",
+        "title": "Making Of — Harry Potter y el misterio del príncipe (Harry Potter and the Half Blood Prince JK Rowling A Yea..., Special Features)",
+        "description": "Harry Potter and the Half Blood Prince JK Rowling A Year in the Life"
+      },
+      {
+        "ytId": "NaM7nKvX4Es",
+        "title": "Harry Potter y El Misterio del Principe Trailer Español HD"
+      },
+      {
+        "ytId": "tAiy66Xrsz4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "5ywxgP9OudI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "PruzWX8tx5Y",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

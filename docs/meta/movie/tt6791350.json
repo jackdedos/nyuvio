@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt6791350",
+    "type": "movie",
+    "name": "Guardianes de la Galaxia: Volumen 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6GkKzdNosVAL7UGgwTtCHSxLQ67.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
+    "releaseInfo": "2023",
+    "description": "La querida banda de los Guardianes se instala en Knowhere. Pero sus vidas no tardan en verse alteradas por los ecos del turbulento pasado de Rocket. Peter Quill, aún conmocionado por la pérdida de Gamora, debe reunir a su equipo en una peligrosa misión para salvar la vida de Rocket, una misión que, si no se completa con éxito, podría muy posiblemente conducir al final de los Guardianes tal y como los conocemos.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt6791350",
+    "trailers": [
+      {
+        "source": "kUpIhYG3FLI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guardianes de la Galaxia: Volumen 3 (Creando a Rocket Raccoon, ContenidoExtra)",
+        "description": "Como se hizo: Guardianes de la Galaxia Vol.3 - Creando a Rocket Raccoon (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "_syYiwaYgDc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guardianes de la Galaxia: Volumen 3 (La Imperfecta Perfecta Familia, ContenidoExtra)",
+        "description": "Como se hizo: Guardianes de la Galaxia Vol.3 - La Imperfecta Perfecta Familia (SUB. EN ESPAÑOL)"
+      },
+      {
+        "source": "HHsQvL62oKA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guardianes de la Galaxia: Volumen 3 (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Guardianes de la Galaxia Vol.3 - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "FTGm7EexNmw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial [VOSE]"
+      },
+      {
+        "source": "9SfnkovRye8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial"
+      },
+      {
+        "source": "jKhjgtIePXM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teaser Tráiler Oficial [VOSE]"
+      },
+      {
+        "source": "56TaHRa5Ow0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teaser Tráiler Oficial"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kUpIhYG3FLI",
+        "title": "Making Of — Guardianes de la Galaxia: Volumen 3 (Creando a Rocket Raccoon, ContenidoExtra)",
+        "description": "Como se hizo: Guardianes de la Galaxia Vol.3 - Creando a Rocket Raccoon (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "_syYiwaYgDc",
+        "title": "Making Of — Guardianes de la Galaxia: Volumen 3 (La Imperfecta Perfecta Familia, ContenidoExtra)",
+        "description": "Como se hizo: Guardianes de la Galaxia Vol.3 - La Imperfecta Perfecta Familia (SUB. EN ESPAÑOL)"
+      },
+      {
+        "ytId": "HHsQvL62oKA",
+        "title": "Making Of — Guardianes de la Galaxia: Volumen 3 (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Guardianes de la Galaxia Vol.3 - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "FTGm7EexNmw",
+        "title": "Nuevo Tráiler Oficial [VOSE]"
+      },
+      {
+        "ytId": "9SfnkovRye8",
+        "title": "Nuevo Tráiler Oficial"
+      },
+      {
+        "ytId": "jKhjgtIePXM",
+        "title": "Teaser Tráiler Oficial [VOSE]"
+      },
+      {
+        "ytId": "56TaHRa5Ow0",
+        "title": "Teaser Tráiler Oficial"
+      }
+    ]
+  }
+}

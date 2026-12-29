@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "id": "tt0295297",
+    "type": "movie",
+    "name": "Harry Potter y la cámara secreta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3nvGqfZE3yrsqehpF107byUdUSq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
+    "releaseInfo": "2002",
+    "description": "Harry regresa a su segundo año a Hogwarts, pero descubre que cosas malas ocurren debido a que un sitio llamado la Cámara de los Secretos ha sido abierto por el heredero de Slytherin y hará que los hijos de muggles, los impuros, aparezcan petrificados misteriosamente por un animal monstruoso.",
+    "genres": [
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0295297",
+    "trailers": [
+      {
+        "source": "7tBtnYeusEE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Behind Hogwarts..., Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Behind Hogwarts Building a Scene"
+      },
+      {
+        "source": "12S2oM0IiVc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Deleted and Ext..., Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Deleted and Extended Scenes"
+      },
+      {
+        "source": "jAIMr5dc6Sg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Professors and..., Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Professors and More Interviews"
+      },
+      {
+        "source": "uFSoovmz3bE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Revealed, Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Revealed"
+      },
+      {
+        "source": "ydaBhYDMqsw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Student Interviews, Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Student Interviews"
+      },
+      {
+        "source": "uPxtUFKAtKY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Year One at Hog..., Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Year One at Hogwarts"
+      },
+      {
+        "source": "0BVdmRbey-o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Harry Potter y la Cámara Secreta (Trailer 2 español)"
+      },
+      {
+        "source": "C8CL5TbiFwY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Harry Potter y la Cámara Secreta (Trailer español)"
+      },
+      {
+        "source": "nE11U5iBnH0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "s4Fh2WQ2Xbk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original 2002 Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7tBtnYeusEE",
+        "title": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Behind Hogwarts..., Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Behind Hogwarts Building a Scene"
+      },
+      {
+        "ytId": "12S2oM0IiVc",
+        "title": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Deleted and Ext..., Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Deleted and Extended Scenes"
+      },
+      {
+        "ytId": "jAIMr5dc6Sg",
+        "title": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Professors and..., Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Professors and More Interviews"
+      },
+      {
+        "ytId": "uFSoovmz3bE",
+        "title": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Revealed, Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Revealed"
+      },
+      {
+        "ytId": "ydaBhYDMqsw",
+        "title": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Student Interviews, Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Student Interviews"
+      },
+      {
+        "ytId": "uPxtUFKAtKY",
+        "title": "Making Of — Harry Potter y la cámara secreta (Harry Potter and the Chamber of Secrets Year One at Hog..., Special Features)",
+        "description": "Harry Potter and the Chamber of Secrets Year One at Hogwarts"
+      },
+      {
+        "ytId": "0BVdmRbey-o",
+        "title": "Harry Potter y la Cámara Secreta (Trailer 2 español)"
+      },
+      {
+        "ytId": "C8CL5TbiFwY",
+        "title": "Harry Potter y la Cámara Secreta (Trailer español)"
+      },
+      {
+        "ytId": "nE11U5iBnH0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "s4Fh2WQ2Xbk",
+        "title": "Original 2002 Theatrical Trailer"
+      }
+    ]
+  }
+}

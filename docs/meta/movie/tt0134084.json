@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0134084",
+    "type": "movie",
+    "name": "Scream 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dEEvUjBFW1JOVoDnJ7LxZRw75Ik.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AbFWty0o5nKGo4iLJaGRgqFtC8W.jpg",
+    "releaseInfo": "2000",
+    "description": "Después de los terroríficos acontecimientos que tuvieron lugar en la localidad de Woodsboro, Sidney vive alejada del mundo en una casita de las montañas, intentando olvidar el pasado. Se dedica a proporcionar apoyo moral a mujeres con problemas a través del teléfono; pero, un día, alguien la llama para informarla de los asesinatos que se están produciendo durante el rodaje de \"Puñaladas 3\", película basada en los hechos de los que ella fue protagonista.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0134084",
+    "trailers": [
+      {
+        "source": "n9vA7oW9XFU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Scream 3 (BonusFeaturesDVD)",
+        "description": "Scream Trilogy (1996–2000)  Behind the Scenes, Making Of Clips and Bloopers (Bonus Features)"
+      },
+      {
+        "source": "uJmT7c7rbwQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SCREAM 3 Trailer español"
+      },
+      {
+        "source": "HYKjUDw8zwc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "‘Maureen Prescott’"
+      },
+      {
+        "source": "0Os7cKKPLEU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "‘Who Gets Killed Third?’"
+      },
+      {
+        "source": "ClfVzUwOHes",
+        "type": "Clip",
+        "lang": "en",
+        "name": "‘Don’t Kill the Movie’"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n9vA7oW9XFU",
+        "title": "Making Of — Scream 3 (BonusFeaturesDVD)",
+        "description": "Scream Trilogy (1996–2000)  Behind the Scenes, Making Of Clips and Bloopers (Bonus Features)"
+      },
+      {
+        "ytId": "uJmT7c7rbwQ",
+        "title": "SCREAM 3 Trailer español"
+      },
+      {
+        "ytId": "HYKjUDw8zwc",
+        "title": "‘Maureen Prescott’"
+      },
+      {
+        "ytId": "0Os7cKKPLEU",
+        "title": "‘Who Gets Killed Third?’"
+      },
+      {
+        "ytId": "ClfVzUwOHes",
+        "title": "‘Don’t Kill the Movie’"
+      }
+    ]
+  }
+}

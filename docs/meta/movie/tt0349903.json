@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "id": "tt0349903",
+    "type": "movie",
+    "name": "Ocean's Twelve",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/guLJDVIqumv9C4iEpuuzqZIhEi1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5b5HrewiViLWEdMR4dmbd7ajQ8Q.jpg",
+    "releaseInfo": "2004",
+    "description": "Han pasado tres años desde que Danny Ocean (George Clooney) y su equipo –liderado por el detallista Rusty Ryan (Brad Pitt), el prometedor carterista Linus Caldwell (Matt Damon), el experto en explosivos Basher Tarr (Don Cheadle) y el desvalijador de cajas fuertes Frank Catton (Bernie Mac)– llevaron a cabo uno de los más audaces y lucrativos atracos de la historia, robando al despiadado empresario Terry Benedict (Andy Garcia) hasta el último centavo que guardaba en su impenetrable cámara acorazada de Las Vegas. Después de repartir los 160 millones de dólares conseguidos, cada uno de los conocidos miembros del equipo de Ocean ha tratado de portarse bien, pasar desapercibido y llevar una vida legal... pero eso ha resultado ser difícil, para disgusto de Tess (Julia Roberts), la esposa de Danny.",
+    "genres": [
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0349903",
+    "trailers": [
+      {
+        "source": "AiKW2iLNBRY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Twelve (Ocean's Trilogy Ahab With a Piggyback The Means & Machi..., Special Features)",
+        "description": "Ocean's Trilogy Ahab With a Piggyback The Means & Machines of Ocean's"
+      },
+      {
+        "source": "etCJcKjv0_c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Twelve (Ocean's Trilogy Original Ocean's Original Cool, Special Features)",
+        "description": "Ocean's Trilogy Original Ocean's Original Cool"
+      },
+      {
+        "source": "-AWgZpxrvYE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Twelve (Ocean's Twelve Deleted Scenes 1, Special Features)",
+        "description": "Ocean's Twelve Deleted Scenes 1"
+      },
+      {
+        "source": "inyQPh7A0zs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Twelve (Ocean's Twelve Deleted Scenes 2, Special Features)",
+        "description": "Ocean's Twelve Deleted Scenes 2"
+      },
+      {
+        "source": "50G-RlYPW-k",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ocean's Twelve (Ocean's Twelve The Making Of, Special Features)",
+        "description": "Ocean's Twelve The Making Of"
+      },
+      {
+        "source": "YqcQv3dt_hY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "5iOh4tdxehg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Arrested At The Heist"
+      },
+      {
+        "source": "ATHwwFhB-UQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ocean's Twelve (2004) 35 mm film trailer 2, flat hard matte, 1344p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AiKW2iLNBRY",
+        "title": "Making Of — Ocean's Twelve (Ocean's Trilogy Ahab With a Piggyback The Means & Machi..., Special Features)",
+        "description": "Ocean's Trilogy Ahab With a Piggyback The Means & Machines of Ocean's"
+      },
+      {
+        "ytId": "etCJcKjv0_c",
+        "title": "Making Of — Ocean's Twelve (Ocean's Trilogy Original Ocean's Original Cool, Special Features)",
+        "description": "Ocean's Trilogy Original Ocean's Original Cool"
+      },
+      {
+        "ytId": "-AWgZpxrvYE",
+        "title": "Making Of — Ocean's Twelve (Ocean's Twelve Deleted Scenes 1, Special Features)",
+        "description": "Ocean's Twelve Deleted Scenes 1"
+      },
+      {
+        "ytId": "inyQPh7A0zs",
+        "title": "Making Of — Ocean's Twelve (Ocean's Twelve Deleted Scenes 2, Special Features)",
+        "description": "Ocean's Twelve Deleted Scenes 2"
+      },
+      {
+        "ytId": "50G-RlYPW-k",
+        "title": "Making Of — Ocean's Twelve (Ocean's Twelve The Making Of, Special Features)",
+        "description": "Ocean's Twelve The Making Of"
+      },
+      {
+        "ytId": "YqcQv3dt_hY",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "5iOh4tdxehg",
+        "title": "Arrested At The Heist"
+      },
+      {
+        "ytId": "ATHwwFhB-UQ",
+        "title": "Ocean's Twelve (2004) 35 mm film trailer 2, flat hard matte, 1344p"
+      }
+    ]
+  }
+}

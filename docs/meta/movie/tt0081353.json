@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0081353",
+    "type": "movie",
+    "name": "Popeye",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/49zvTHMe0ndDOnvch7neMI8DRx4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/Arb8ZOPXczej8DlMNSgELDFA2dP.jpg",
+    "releaseInfo": "1980",
+    "description": "Popeye es una película de acción estrenada en 1980, dirigida por Robert Altman y adaptada de las tiras cómicas Thimble Theatre de E. C. Segar. El guión de Jules Feiffer está basado en \"Thimble Theatre Starring Popeye the Sailor\", una reedición de 1971 en tapa dura de las tiras de Segar publicadas entre 1936 y 1937.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0081353",
+    "trailers": [
+      {
+        "source": "d2aLPru-7z0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Popeye (BonusFeaturesDVD)",
+        "description": "Popeye (1980) | DVD \"Making Of\" Documentary (Bonus Features)"
+      },
+      {
+        "source": "npUqfsI_L34",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Popeye - Trailer"
+      },
+      {
+        "source": "c7HhsOaftGo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "POPEYE | \"I'm Popeye the Sailor Man\" Clip | Paramount Movies"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d2aLPru-7z0",
+        "title": "Making Of — Popeye (BonusFeaturesDVD)",
+        "description": "Popeye (1980) | DVD \"Making Of\" Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "npUqfsI_L34",
+        "title": "Popeye - Trailer"
+      },
+      {
+        "ytId": "c7HhsOaftGo",
+        "title": "POPEYE | \"I'm Popeye the Sailor Man\" Clip | Paramount Movies"
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "id": "tt0829150",
+    "type": "movie",
+    "name": "Drácula. La leyenda jamás contada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gEJqywFJ6NC7udiUYoB1Z0we2LV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oa0bHsnrD96miW3Yx10HWb211Sj.jpg",
+    "releaseInfo": "2014",
+    "description": "Los orígenes del mito se revelan en esta película ambientada en los años de reinado de Vlad Tepes, príncipe de Rumania que inspiró la leyenda por sus peculiares métodos para provocar el miedo entre su población y sus enemigos. Una mezcla de mitología e historia para recoger cómo se transformó el sanguinario emperador en el primer vampiro de la historia. Uno de los más terribles y sádicos personajes de Europa que inspiró la clásica obra literaria de Bram Stoker mezclando el terror sobrenatural, las leyendas y pinceladas de amor, para cautivar por completo.",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Fantasía"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0829150",
+    "trailers": [
+      {
+        "source": "tFCscDJUNYU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Drácula. La leyenda jamás contada (A Day in the Life of Luke Evans, Special Features)",
+        "description": "Dracula Untold A Day in the Life of Luke Evans"
+      },
+      {
+        "source": "YKysTBy6McA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Drácula. La leyenda jamás contada (Deleted Scenes, Special Features)",
+        "description": "Dracula Untold Deleted Scenes"
+      },
+      {
+        "source": "X9eUpLUtoy0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Drácula. La leyenda jamás contada (Dracula Retold, Special Features)",
+        "description": "Dracula Untold Dracula Retold"
+      },
+      {
+        "source": "pPsnX7nl5ag",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Drácula. La leyenda jamás contada (Luke Evans Creating a Legend, Special Features)",
+        "description": "Dracula Untold Luke Evans Creating a Legend"
+      },
+      {
+        "source": "35HxzGjkT1o",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Drácula. La leyenda jamás contada (Slaying 1000, Special Features)",
+        "description": "Dracula Untold Slaying 1000"
+      },
+      {
+        "source": "AIykNDv88ww",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Drácula, la leyenda jamás contada ( Dracula untold ) - Trailer 2 castellano"
+      },
+      {
+        "source": "BRhjwiglXvQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Custom Trailer"
+      },
+      {
+        "source": "8YlAKXhL2u8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "_2aWqecTTuE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tFCscDJUNYU",
+        "title": "Making Of — Drácula. La leyenda jamás contada (A Day in the Life of Luke Evans, Special Features)",
+        "description": "Dracula Untold A Day in the Life of Luke Evans"
+      },
+      {
+        "ytId": "YKysTBy6McA",
+        "title": "Making Of — Drácula. La leyenda jamás contada (Deleted Scenes, Special Features)",
+        "description": "Dracula Untold Deleted Scenes"
+      },
+      {
+        "ytId": "X9eUpLUtoy0",
+        "title": "Making Of — Drácula. La leyenda jamás contada (Dracula Retold, Special Features)",
+        "description": "Dracula Untold Dracula Retold"
+      },
+      {
+        "ytId": "pPsnX7nl5ag",
+        "title": "Making Of — Drácula. La leyenda jamás contada (Luke Evans Creating a Legend, Special Features)",
+        "description": "Dracula Untold Luke Evans Creating a Legend"
+      },
+      {
+        "ytId": "35HxzGjkT1o",
+        "title": "Making Of — Drácula. La leyenda jamás contada (Slaying 1000, Special Features)",
+        "description": "Dracula Untold Slaying 1000"
+      },
+      {
+        "ytId": "AIykNDv88ww",
+        "title": "Drácula, la leyenda jamás contada ( Dracula untold ) - Trailer 2 castellano"
+      },
+      {
+        "ytId": "BRhjwiglXvQ",
+        "title": "Custom Trailer"
+      },
+      {
+        "ytId": "8YlAKXhL2u8",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "_2aWqecTTuE",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

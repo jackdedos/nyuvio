@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0401729",
+    "type": "movie",
+    "name": "John Carter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lRvQP1wLqyPJEgBjjn35bInO7it.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/689yJyzzy6yGj359HrsT9KWyeWA.jpg",
+    "releaseInfo": "2012",
+    "description": "Adaptación de ‘Una princesa de Marte’, la primera novela fantástica de Edgar Rice Burroughs. La película lleva a la gran pantalla una aventura épica que se desarrolla en el devastado planeta Marte, un mundo habitado por tribus guerreras y seres salvajes. John Carter es un veterano de la Guerra Civil norteamericana (1861-1865) que se halla en el planeta Marte, se ve inmerso en una nueva y misteriosa guerra con un extraño ejército de marcianos, entre los que se encuentran Tars Tarkas y la princesa Dejah Thoris.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0401729",
+    "trailers": [
+      {
+        "source": "8skHPEsGpPM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — John Carter (100 Years in the Making, Special Features)",
+        "description": "John Carter 100 Years in the Making"
+      },
+      {
+        "source": "6oCVljk3iIY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — John Carter (360 Degrees, Special Features)",
+        "description": "John Carter 360 Degrees"
+      },
+      {
+        "source": "-ulPmI3_dwA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — John Carter (Deleted Scenes, Special Features)",
+        "description": "John Carter Deleted Scenes"
+      },
+      {
+        "source": "12MKMj86078",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney España | Trailer oficial John Carter HD"
+      },
+      {
+        "source": "WR6HUkzxjR0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer introduced by Andrew Stanton"
+      },
+      {
+        "source": "nlvYKl1fjBI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "6Rf55GTEZ_E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8skHPEsGpPM",
+        "title": "Making Of — John Carter (100 Years in the Making, Special Features)",
+        "description": "John Carter 100 Years in the Making"
+      },
+      {
+        "ytId": "6oCVljk3iIY",
+        "title": "Making Of — John Carter (360 Degrees, Special Features)",
+        "description": "John Carter 360 Degrees"
+      },
+      {
+        "ytId": "-ulPmI3_dwA",
+        "title": "Making Of — John Carter (Deleted Scenes, Special Features)",
+        "description": "John Carter Deleted Scenes"
+      },
+      {
+        "ytId": "12MKMj86078",
+        "title": "Disney España | Trailer oficial John Carter HD"
+      },
+      {
+        "ytId": "WR6HUkzxjR0",
+        "title": "New Trailer introduced by Andrew Stanton"
+      },
+      {
+        "ytId": "nlvYKl1fjBI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "6Rf55GTEZ_E",
+        "title": "Official UK Trailer"
+      }
+    ]
+  }
+}

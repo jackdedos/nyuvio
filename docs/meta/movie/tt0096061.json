@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0096061",
+    "type": "movie",
+    "name": "Los fantasmas atacan al jefe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/imUdf26emrefm78nvVUs6FizUi3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6Cld2xtKYfWnWK3w3gfJRRA82vd.jpg",
+    "releaseInfo": "1988",
+    "description": "La desbordante alegría de las fiestas de Nochebuena va a hacer que Frank Cross sufra unas visiones fantasmagóricas en esta divertida sátira de “Un Cuento de Navidad” de Charles Dickens. Cross, que ha hecho una carrera meteórica desde lo más recóndito del departamento de envíos de una cadena de TV hasta la presidencia, es tacaño, desagradable, ingrato, implacable y con un cruel sentido del humor, cualidades idóneas para un miserable de hoy en día. Antes de que la noche termine, será visitado por un desconcertante taxista neoyorquino del pasado, un hada del presente un tanto estrafalaria y, finalmente, un sádico, enorme y descabezado mensajero del futuro.",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0096061",
+    "trailers": [
+      {
+        "source": "AoKQ8ToSrqc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los fantasmas atacan al jefe (BonusFeaturesDVD)",
+        "description": "Scrooged (1988) The Lost Special Features Collection - EDITED VERSION (Bonus Features)"
+      },
+      {
+        "source": "3YjrsSEEreY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "A0AttWRbZ40",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Rough holiday season for Frank Cross."
+      },
+      {
+        "source": "c28Srx-FuGI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ghost of Christmas Future Clip"
+      },
+      {
+        "source": "9XD_B5gRutg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cats & Dogs"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AoKQ8ToSrqc",
+        "title": "Making Of — Los fantasmas atacan al jefe (BonusFeaturesDVD)",
+        "description": "Scrooged (1988) The Lost Special Features Collection - EDITED VERSION (Bonus Features)"
+      },
+      {
+        "ytId": "3YjrsSEEreY",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "A0AttWRbZ40",
+        "title": "Rough holiday season for Frank Cross."
+      },
+      {
+        "ytId": "c28Srx-FuGI",
+        "title": "Ghost of Christmas Future Clip"
+      },
+      {
+        "ytId": "9XD_B5gRutg",
+        "title": "Cats & Dogs"
+      }
+    ]
+  }
+}

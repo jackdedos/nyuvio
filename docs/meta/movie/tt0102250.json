@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0102250",
+    "type": "movie",
+    "name": "Tres mujeres para un caradura (L.A. Story)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ihxSRIyj6UpAYG5xZEmd48qZENO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cgEyCFwQ1vZ2yagwZTrrR19EIKQ.jpg",
+    "releaseInfo": "1991",
+    "description": "Harry Telemacher (Steve Martin), un estrambótico hombre del tiempo de la televisión, cree que su vida es perfecta, excepto por la imprevisible relación que mantiene con una novia que es una fanática de la moda. Un día de sol radiante y contaminación espesa, el mensaje de una señal electrónica de autopista le cambia la vida, lanzándolo a un frívolo idilio con una joven y bella rubia.",
+    "genres": [
+      "Comedia",
+      "Fantasía",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0102250",
+    "trailers": [
+      {
+        "source": "OovikZgka04",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Tres mujeres para un caradura (L.A. Story) (BonusFeaturesDVD)",
+        "description": "L A  Story (1990) | \"Making of\" Documentary and Bonus Features"
+      },
+      {
+        "source": "tl9WCvUZVrE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original vintage trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OovikZgka04",
+        "title": "Making Of — Tres mujeres para un caradura (L.A. Story) (BonusFeaturesDVD)",
+        "description": "L A  Story (1990) | \"Making of\" Documentary and Bonus Features"
+      },
+      {
+        "ytId": "tl9WCvUZVrE",
+        "title": "Original vintage trailer"
+      }
+    ]
+  }
+}

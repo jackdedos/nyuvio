@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0085334",
+    "type": "movie",
+    "name": "Historias de Navidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/feCcRTZNGUop3LnWBLTToYhd03S.jpg",
+    "releaseInfo": "1983",
+    "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
+    "genres": [
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0085334",
+    "trailers": [
+      {
+        "source": "baRhaoo40fA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Historias de Navidad (BonusFeaturesDVD)",
+        "description": "A Christmas Story (1983) | Behind The Scenes Stories from the DVD Bonus Features"
+      },
+      {
+        "source": "ptbPSR9pAB8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "k85XdUXcOGw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "vsleUV_K7fk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ultimate Edition Trailer"
+      },
+      {
+        "source": "y0fQLykB7W0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "40th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "baRhaoo40fA",
+        "title": "Making Of — Historias de Navidad (BonusFeaturesDVD)",
+        "description": "A Christmas Story (1983) | Behind The Scenes Stories from the DVD Bonus Features"
+      },
+      {
+        "ytId": "ptbPSR9pAB8",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "k85XdUXcOGw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "vsleUV_K7fk",
+        "title": "Ultimate Edition Trailer"
+      },
+      {
+        "ytId": "y0fQLykB7W0",
+        "title": "40th Anniversary Spot"
+      }
+    ]
+  }
+}

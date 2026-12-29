@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0113497",
+    "type": "movie",
+    "name": "Jumanji",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/m67M2wXLKblJLuJlvF7qaGrGfCa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qSxeCfWUUyht9hZgaaYmtPtTkw2.jpg",
+    "releaseInfo": "1995",
+    "description": "Cuando el joven Alan Parrish descubre un misterioso juego de mesa, no se da cuenta de sus inimaginables poderes hasta que, por arte de magia, es transportado ante los ojos de su amiga Sarah a las salvajes junglas de Jumanji. Al cabo de 26 años, es liberado del juego por dos niños que no sospechan nada. Alan se reencuentra con Sarah y, junto a Judy y Peter, intentan burlar las poderosas fuerzas del juego antes de que sea demasiado tarde.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Familia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0113497",
+    "trailers": [
+      {
+        "source": "bS1KQbg78xU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jumanji (ContenidoExtra)",
+        "description": "Como se hizo: Jumanji (1995) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "1fk0eDFGZw8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Jumanji (BonusFeaturesDVD)",
+        "description": "Jumanji (1995) | DVD Documentaries: Making Jumanji & The Special Effects of Jumanji (Bonus Features)"
+      },
+      {
+        "source": "veszTagaXik",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "bFPN23BktYA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "aPkVamOQzVQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Alan Tricks Sarah Into Finishing the Game"
+      },
+      {
+        "source": "1xKR759ghEw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "First 10 Minutes"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bS1KQbg78xU",
+        "title": "Making Of — Jumanji (ContenidoExtra)",
+        "description": "Como se hizo: Jumanji (1995) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "1fk0eDFGZw8",
+        "title": "Making Of — Jumanji (BonusFeaturesDVD)",
+        "description": "Jumanji (1995) | DVD Documentaries: Making Jumanji & The Special Effects of Jumanji (Bonus Features)"
+      },
+      {
+        "ytId": "veszTagaXik",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "bFPN23BktYA",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "aPkVamOQzVQ",
+        "title": "Alan Tricks Sarah Into Finishing the Game"
+      },
+      {
+        "ytId": "1xKR759ghEw",
+        "title": "First 10 Minutes"
+      }
+    ]
+  }
+}

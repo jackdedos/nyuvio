@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "id": "tt0985699",
+    "type": "movie",
+    "name": "Valkiria",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vlmkZQNlzx3g1Gjanb4pvWzyLSh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1F7cnW3Tf8IDJO64MxtuPhHDcQp.jpg",
+    "releaseInfo": "2008",
+    "description": "Cruise interpreta al coronel alemán Claus von Stauffenberg, un aristocrático oficial alemán que lideró el heroico intento de derrocar al régimen nazi y acabar con la guerra colocando una bomba en el bunker de Hitler en 1944. Gravemente herido en combate, el Coronel Claus von Stauffenberg vuelve de África para unirse a la resistencia alemana y ayuda a organizar la Operación Valkiria, el complejo plan para que un gobierno en la sombra reemplazara al de Hitler una vez que éste hubiera muerto. Pero el destino y las circunstancias conspiran para proyectar a Stauffenberg de uno de los muchos implicados en el complot a un papel central de doble filo. No sólo debe liderar el golpe y tomar el control del gobierno de su país... también debe matar al propio Hitler.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0985699",
+    "trailers": [
+      {
+        "source": "Xo9fgVfTmZc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Valkiria (Taking to the Air, Special Features)",
+        "description": "Valkyrie Taking to the Air"
+      },
+      {
+        "source": "Mew6lS2585A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Valkiria (The African Front Sequence, Special Features)",
+        "description": "Valkyrie The African Front Sequence"
+      },
+      {
+        "source": "APcxucqTMis",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Valkiria (The Journey to Valkyrie, Special Features)",
+        "description": "Valkyrie The Journey to Valkyrie"
+      },
+      {
+        "source": "m1RHUfgslpg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Valkiria (The Road to Resistance A Visual Guide, Special Features)",
+        "description": "Valkyrie The Road to Resistance A Visual Guide"
+      },
+      {
+        "source": "9eQ49r4d0E0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "VALKIRIA - Trailer Español HD"
+      },
+      {
+        "source": "DlRCilnho1w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "o9c09zHGwA8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "gPB4PNd_DnE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Stauffenberg Meets The General"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Xo9fgVfTmZc",
+        "title": "Making Of — Valkiria (Taking to the Air, Special Features)",
+        "description": "Valkyrie Taking to the Air"
+      },
+      {
+        "ytId": "Mew6lS2585A",
+        "title": "Making Of — Valkiria (The African Front Sequence, Special Features)",
+        "description": "Valkyrie The African Front Sequence"
+      },
+      {
+        "ytId": "APcxucqTMis",
+        "title": "Making Of — Valkiria (The Journey to Valkyrie, Special Features)",
+        "description": "Valkyrie The Journey to Valkyrie"
+      },
+      {
+        "ytId": "m1RHUfgslpg",
+        "title": "Making Of — Valkiria (The Road to Resistance A Visual Guide, Special Features)",
+        "description": "Valkyrie The Road to Resistance A Visual Guide"
+      },
+      {
+        "ytId": "9eQ49r4d0E0",
+        "title": "VALKIRIA - Trailer Español HD"
+      },
+      {
+        "ytId": "DlRCilnho1w",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "o9c09zHGwA8",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "gPB4PNd_DnE",
+        "title": "Stauffenberg Meets The General"
+      }
+    ]
+  }
+}

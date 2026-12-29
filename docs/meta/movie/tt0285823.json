@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0285823",
+    "type": "movie",
+    "name": "El mexicano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jWofPn9h93Out6ePI1ip4EiyE7P.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ctDqJtlMwASOKoQi7sacSVae3EI.jpg",
+    "releaseInfo": "2003",
+    "description": "Sands (Johnny Depp), un peculiar agente de la CIA, ha sido destinado a México con la misión de mantener la estabilidad del país. Cuando se entera de que Barillo (Willem Dafoe) planea asesinar al presidente de México por medio del general Márquez (Gerardo Vigil), busca a \"El Mariachi\" (Antonio Banderas), un personaje legendario, que vive aislado y que tiene una cuenta pendiente con Márquez.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense",
+      "Western"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0285823",
+    "trailers": [
+      {
+        "source": "yKS2iRVwU1c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El mexicano (BonusFeaturesDVD)",
+        "description": "Robert Rodriguez’s 10 Minute Flick School | Once Upon a Time in Mexico (2003) DVD Special Feature"
+      },
+      {
+        "source": "6TgH67SCMW4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Once upon a time in Mexico trailer"
+      },
+      {
+        "source": "7JrCqCz6CBA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ONCE UPON A TIME IN MEXICO (2003) – Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yKS2iRVwU1c",
+        "title": "Making Of — El mexicano (BonusFeaturesDVD)",
+        "description": "Robert Rodriguez’s 10 Minute Flick School | Once Upon a Time in Mexico (2003) DVD Special Feature"
+      },
+      {
+        "ytId": "6TgH67SCMW4",
+        "title": "Once upon a time in Mexico trailer"
+      },
+      {
+        "ytId": "7JrCqCz6CBA",
+        "title": "ONCE UPON A TIME IN MEXICO (2003) – Official Trailer"
+      }
+    ]
+  }
+}

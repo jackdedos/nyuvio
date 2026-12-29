@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt1109624",
+    "type": "movie",
+    "name": "Paddington",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mJypxc7GFS98v4GvlS6Z8EcXc9F.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kfofK4GzJsJZhCShqZY438c8Y4Y.jpg",
+    "releaseInfo": "2014",
+    "description": "Paddington es un oso que ha crecido en las profundidades de la selva peruana junto a su tía Lucy quien, debido a un encuentro casual con un explorador inglés, ha inculcado en su sobrino el sueño de vivir en Londres. Cuando un terremoto destruye su hogar, la tía Lucy decide ocultar a su joven sobrino en un barco rumbo a Inglaterra en busca de una vida mejor. Cuando el pequeño llega solo a la estación londinense de Paddington, se da cuenta de que la vida de la ciudad no tiene nada que ver con lo que se había imaginado, hasta que conoce a los Brown, una bondadosa familia británica que se lo encuentra con una etiqueta alrededor del cuello en la que se puede leer: 'Por favor, cuidad de este oso. Gracias'. Los Brown le acogen en su casa mientras Paddington busca al famoso explorador que dejó marcada a su tía Lucy muchos años atrás. Sin embargo, poco después, una siniestra y atractiva taxidermista se fija en él, lo que supone una amenaza para su hogar y para su propia vida.",
+    "genres": [
+      "Comedia",
+      "Aventura",
+      "Familia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt1109624",
+    "trailers": [
+      {
+        "source": "O0yuD2MJi1M",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Paddington (Paddington From Page to Screen, Special Features)",
+        "description": "Paddington From Page to Screen"
+      },
+      {
+        "source": "tH97r4WBebE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Paddington (Paddington Meet the Characters, Special Features)",
+        "description": "Paddington Meet the Characters"
+      },
+      {
+        "source": "66lvF0hncGY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Paddington (Paddington When a Bear Comes to Stay, Special Features)",
+        "description": "Paddington When a Bear Comes to Stay"
+      },
+      {
+        "source": "Bt4J4MVuHXE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Paddington - Tráiler Oficial en español HD"
+      },
+      {
+        "source": "5HiJSERyg2w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "7bZFr2IA0Bo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "DtVGmQ3XLWQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Paddington Gets His Name"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "O0yuD2MJi1M",
+        "title": "Making Of — Paddington (Paddington From Page to Screen, Special Features)",
+        "description": "Paddington From Page to Screen"
+      },
+      {
+        "ytId": "tH97r4WBebE",
+        "title": "Making Of — Paddington (Paddington Meet the Characters, Special Features)",
+        "description": "Paddington Meet the Characters"
+      },
+      {
+        "ytId": "66lvF0hncGY",
+        "title": "Making Of — Paddington (Paddington When a Bear Comes to Stay, Special Features)",
+        "description": "Paddington When a Bear Comes to Stay"
+      },
+      {
+        "ytId": "Bt4J4MVuHXE",
+        "title": "Paddington - Tráiler Oficial en español HD"
+      },
+      {
+        "ytId": "5HiJSERyg2w",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "7bZFr2IA0Bo",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "DtVGmQ3XLWQ",
+        "title": "Paddington Gets His Name"
+      }
+    ]
+  }
+}

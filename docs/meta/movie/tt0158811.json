@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0158811",
+    "type": "movie",
+    "name": "Los Muppets en el Espacio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yA6HO4cF6ONwLCgkGrXhMgfDFCf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4n10DEpEsNOJj5Is1NjpGqrN7Lv.jpg",
+    "releaseInfo": "1999",
+    "description": "Con la ayuda de su amigo Rizzo, Gonzo busca a su verdadera familia y descubre que sus parientes son en realidad alienígenas de un lejano planeta. Tras anunciar en el programa de Piggy, \"Ovnimanía\", que es una prueba viviente de que no estamos solos en el universo, Gonzo es perseguido por K. Edgar Singer, un paranoico agente del gobierno; pero, además, debe decidir entre embarcarse en la nave nodriza y reunirse con su familia o quedarse en la Tierra con los amigos a quien conoce y quiere.",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0158811",
+    "trailers": [
+      {
+        "source": "YuGabeLjdP4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los Muppets en el Espacio (BonusFeaturesDVD)",
+        "description": "Muppets From Space (1999) | Hilarious Bloopers and Outtakes (Bonus Features)"
+      },
+      {
+        "source": "nmhvgIx4Fbo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los Teleñecos en el Espacio (Trailer español)"
+      },
+      {
+        "source": "R94eV8nxvrA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Muppets From Space Tralier"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YuGabeLjdP4",
+        "title": "Making Of — Los Muppets en el Espacio (BonusFeaturesDVD)",
+        "description": "Muppets From Space (1999) | Hilarious Bloopers and Outtakes (Bonus Features)"
+      },
+      {
+        "ytId": "nmhvgIx4Fbo",
+        "title": "Los Teleñecos en el Espacio (Trailer español)"
+      },
+      {
+        "ytId": "R94eV8nxvrA",
+        "title": "Muppets From Space Tralier"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0102690",
+    "type": "movie",
+    "name": "Popcorn",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4646mW19yyNwXMo6nA9GU82OoeB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pw83xdkoZdJoKWaNzRn2HQc8mNC.jpg",
+    "releaseInfo": "1991",
+    "genres": [
+      "Comedia",
+      "Terror"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0102690",
+    "trailers": [
+      {
+        "source": "ziYqaRwVXNU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Popcorn (BonusFeaturesDVD)",
+        "description": "Popcorn (1991) | The Making of a Cult Horror Classic (Bonus Features)"
+      },
+      {
+        "source": "jdzj8iKYEos",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "US Original Theatrical Trailer"
+      },
+      {
+        "source": "W0FbB0Y9NV8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Popcorn (1991) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ziYqaRwVXNU",
+        "title": "Making Of — Popcorn (BonusFeaturesDVD)",
+        "description": "Popcorn (1991) | The Making of a Cult Horror Classic (Bonus Features)"
+      },
+      {
+        "ytId": "jdzj8iKYEos",
+        "title": "US Original Theatrical Trailer"
+      },
+      {
+        "ytId": "W0FbB0Y9NV8",
+        "title": "Popcorn (1991) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

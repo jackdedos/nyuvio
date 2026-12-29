@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt2906216",
+    "type": "movie",
+    "name": "Dungeons & Dragons: Honor entre ladrones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6dW83oZuprt6mw1rIJrTJjuSVX3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AdBXP8e6K3FYdDrMx3Wr6WZqCYF.jpg",
+    "releaseInfo": "2023",
+    "description": "Un ladrón encantador y una banda de aventureros increíbles emprenden un atraco épico para recuperar una reliquia perdida, pero las cosas salen rematadamente mal cuando se topan con las personas equivocadas. Adaptación cinematográfica del primer juego de rol de la historia, publicado por primera vez en 1974.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Comedia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt2906216",
+    "trailers": [
+      {
+        "source": "k4wiyOU6Qc4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dungeons & Dragons: Honor entre ladrones (ContenidoExtra)",
+        "description": "Como se hizo: Dungeons and Dragons: Honor Entre Ladrones (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "nMPY8ndxBZs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dungeons & Dragons: Honor entre ladrones (Batallas, ContenidoExtra)",
+        "description": "Como se hizo: Dungeons and Dragons: Honor Entre Ladrones - Batallas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "u2HrRXCg2dg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dungeons & Dragons: Honor entre ladrones (Heroes, ContenidoExtra)",
+        "description": "Como se hizo: Dungeons and Dragons: Honor Entre Ladrones - Heroes (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "OZ68QXrkm44",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dungeons & Dragons: Honor entre ladrones (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Dungeons and Dragons: Honor Entre Ladrones - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "10N3NvbbYwM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dungeons & Dragons: Honor entre ladrones (Special Features)",
+        "description": "Dungeons and Dragons Honor Among Thieves Broadswords Battleaxes & Baddass Brawls"
+      },
+      {
+        "source": "iJ-Qpruw9gw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Dungeons & Dragons: Honor entre ladrones (Special Features) (2)",
+        "description": "Dungeons and Dragons Honor Among Thieves Gag Reel"
+      },
+      {
+        "source": "YgB324ne4Ek",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Internacional"
+      },
+      {
+        "source": "1PoK2WXQ-Wg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler"
+      },
+      {
+        "source": "zv-4ijjYv14",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler C Español"
+      },
+      {
+        "source": "Q6nCZDpvA9k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "k4wiyOU6Qc4",
+        "title": "Making Of — Dungeons & Dragons: Honor entre ladrones (ContenidoExtra)",
+        "description": "Como se hizo: Dungeons and Dragons: Honor Entre Ladrones (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "nMPY8ndxBZs",
+        "title": "Making Of — Dungeons & Dragons: Honor entre ladrones (Batallas, ContenidoExtra)",
+        "description": "Como se hizo: Dungeons and Dragons: Honor Entre Ladrones - Batallas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "u2HrRXCg2dg",
+        "title": "Making Of — Dungeons & Dragons: Honor entre ladrones (Heroes, ContenidoExtra)",
+        "description": "Como se hizo: Dungeons and Dragons: Honor Entre Ladrones - Heroes (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "OZ68QXrkm44",
+        "title": "Making Of — Dungeons & Dragons: Honor entre ladrones (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Dungeons and Dragons: Honor Entre Ladrones - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "10N3NvbbYwM",
+        "title": "Making Of — Dungeons & Dragons: Honor entre ladrones (Special Features)",
+        "description": "Dungeons and Dragons Honor Among Thieves Broadswords Battleaxes & Baddass Brawls"
+      },
+      {
+        "ytId": "iJ-Qpruw9gw",
+        "title": "Making Of — Dungeons & Dragons: Honor entre ladrones (Special Features) (2)",
+        "description": "Dungeons and Dragons Honor Among Thieves Gag Reel"
+      },
+      {
+        "ytId": "YgB324ne4Ek",
+        "title": "Tráiler Internacional"
+      },
+      {
+        "ytId": "1PoK2WXQ-Wg",
+        "title": "Nuevo Tráiler"
+      },
+      {
+        "ytId": "zv-4ijjYv14",
+        "title": "Tráiler C Español"
+      },
+      {
+        "ytId": "Q6nCZDpvA9k",
+        "title": "Tráiler Oficial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0106677",
+    "type": "movie",
+    "name": "Movida del 76",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6haIQ1XgVMMjWkRtI5NhT34s86t.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iNNm00fWqHnlEI1O0KCTivzcPEw.jpg",
+    "releaseInfo": "1993",
+    "description": "Al igual que hiciera George Lucas en \"American Graffiti\" veinte años antes, Linklater retrata el último día de clase de unos estudiantes de un instituto, en 1976. Una fiesta a base de cerveza, marihuana y novatadas en un día único tanto para los chicos que se van para siempre como para los novatos que acaban de llegar.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0106677",
+    "trailers": [
+      {
+        "source": "NZXt3HHq3jw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Movida del 76 (BonusFeaturesDVD)",
+        "description": "Dazed and Confused (1993) | Collection of Behind the Scenes Footage (Bonus Features)"
+      },
+      {
+        "source": "uzDPw5N8d_0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "FCeGOXkIO5I",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "AFS Presents: DAZED AND CONFUSED 4K Restoration"
+      },
+      {
+        "source": "Q0KAMZ4qydM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Bullies Threaten the Freshmen"
+      },
+      {
+        "source": "y3itbnT-bi0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Reflecting on Life in High School (Just Keep Livin Scene)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NZXt3HHq3jw",
+        "title": "Making Of — Movida del 76 (BonusFeaturesDVD)",
+        "description": "Dazed and Confused (1993) | Collection of Behind the Scenes Footage (Bonus Features)"
+      },
+      {
+        "ytId": "uzDPw5N8d_0",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "FCeGOXkIO5I",
+        "title": "AFS Presents: DAZED AND CONFUSED 4K Restoration"
+      },
+      {
+        "ytId": "Q0KAMZ4qydM",
+        "title": "The Bullies Threaten the Freshmen"
+      },
+      {
+        "ytId": "y3itbnT-bi0",
+        "title": "Reflecting on Life in High School (Just Keep Livin Scene)"
+      }
+    ]
+  }
+}

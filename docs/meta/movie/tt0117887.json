@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0117887",
+    "type": "movie",
+    "name": "The Wonders",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bYxLT2H80Tyq4VhdNfVM4CibmPS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vxhnRV7jGncAZmf0FFHMs6rFHWn.jpg",
+    "releaseInfo": "1996",
+    "description": "Guy Patterson trabaja en la tienda de electrodomésticos de su padre, pero su sueño es tocar la batería. Por casualidad se presenta a un concurso cuando un grupo de su barrio se queda sin batería. Guy imprime un nuevo ritmo a las canciones que les hace triunfar y subir a los primeros puestos de ventas con \"Los Wonders\".",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0117887",
+    "trailers": [
+      {
+        "source": "Hyhfde8Frmo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Wonders (BonusFeaturesDVD)",
+        "description": "That Thing You Do! (1996) | DVD Featurette with Tom Hanks & Cast (Bonus Features)"
+      },
+      {
+        "source": "fBSrLcksj8c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "WeZ-DD01tNc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Hyhfde8Frmo",
+        "title": "Making Of — The Wonders (BonusFeaturesDVD)",
+        "description": "That Thing You Do! (1996) | DVD Featurette with Tom Hanks & Cast (Bonus Features)"
+      },
+      {
+        "ytId": "fBSrLcksj8c",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "WeZ-DD01tNc",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

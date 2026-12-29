@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3450958",
+    "type": "movie",
+    "name": "La guerra del planeta de los simios",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iAm7IAqfK6VL2h1yh9QbpcctaT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ulMscezy9YX0bhknvJbZoUgQxO5.jpg",
+    "releaseInfo": "2017",
+    "description": "César y sus monos son forzados a encarar un conflicto mortal contra un ejército de humanos liderado por un brutal coronel. Después de sufrir pérdidas enormes, César lucha con sus instintos más oscuros en una búsqueda por vengar a su especie. Cuando finalmente se encuentren, Cesar y el Coronel protagonizarán una batalla que pondrá en juego el futuro de ambas especies y el del mismo planeta. Tercera película de la nueva saga de El Planeta de los Simios.",
+    "genres": [
+      "Drama",
+      "Ciencia ficción",
+      "Bélica"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt3450958",
+    "trailers": [
+      {
+        "source": "FTpBHOrSKeQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — La guerra del planeta de los simios (War for the Planet of the Apes Deleted Scenes, Special Features)",
+        "description": "War for the Planet of the Apes Deleted Scenes"
+      },
+      {
+        "source": "3d3rAJ8R0Fg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA GUERRA DEL PLANETA DE LOS SIMIOS | Nuevo Tráiler | 12 de julio en cines"
+      },
+      {
+        "source": "-NlblNKOOz0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA GUERRA DEL PLANETA DE LOS SIMIOS | Nuevo Tráiler | 12 de julio en cines 2017"
+      },
+      {
+        "source": "Cjlxn-t6614",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA GUERRA DEL PLANETA DE LOS SIMIOS | Tráiler | 12 de julio en cines"
+      },
+      {
+        "source": "1TxqmlIv1Iw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "War for the Planet of the Apes | Official HD Trailer #4 | 2017"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FTpBHOrSKeQ",
+        "title": "Making Of — La guerra del planeta de los simios (War for the Planet of the Apes Deleted Scenes, Special Features)",
+        "description": "War for the Planet of the Apes Deleted Scenes"
+      },
+      {
+        "ytId": "3d3rAJ8R0Fg",
+        "title": "LA GUERRA DEL PLANETA DE LOS SIMIOS | Nuevo Tráiler | 12 de julio en cines"
+      },
+      {
+        "ytId": "-NlblNKOOz0",
+        "title": "LA GUERRA DEL PLANETA DE LOS SIMIOS | Nuevo Tráiler | 12 de julio en cines 2017"
+      },
+      {
+        "ytId": "Cjlxn-t6614",
+        "title": "LA GUERRA DEL PLANETA DE LOS SIMIOS | Tráiler | 12 de julio en cines"
+      },
+      {
+        "ytId": "1TxqmlIv1Iw",
+        "title": "War for the Planet of the Apes | Official HD Trailer #4 | 2017"
+      }
+    ]
+  }
+}

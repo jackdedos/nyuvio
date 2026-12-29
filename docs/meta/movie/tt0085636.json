@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0085636",
+    "type": "movie",
+    "name": "Halloween III: El día de la bruja",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hbnLPuazrrUqHxbm2Tsd22tHdHQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eyOKqtgNeEEIp7zYMHnpISpsaS3.jpg",
+    "releaseInfo": "1982",
+    "description": "Las pesadillas se vuelven realidad cuando un maníaco y propietario de una tienda de juguetes, Conal Cochran, empieza a fabricar unas máscaras que convierten las almas y los cuerpos de los niños en seres diabólicos.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0085636",
+    "trailers": [
+      {
+        "source": "goHsVgLYD0w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Halloween III: El día de la bruja (BonusFeaturesDVD)",
+        "description": "Halloween III: Season of the Witch (1982) | \"Stand Alone\" Documentary (Bonus Features)"
+      },
+      {
+        "source": "kk8QJdD5ExE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "nIgm5WlO5mo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      },
+      {
+        "source": "RNUr30fugls",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Too Much TV Will Rot Your Brain"
+      },
+      {
+        "source": "SFmUtJv9Ku8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Creepy Robot Grandma Loses Her Head"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "goHsVgLYD0w",
+        "title": "Making Of — Halloween III: El día de la bruja (BonusFeaturesDVD)",
+        "description": "Halloween III: Season of the Witch (1982) | \"Stand Alone\" Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "kk8QJdD5ExE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "nIgm5WlO5mo",
+        "title": "TV Spot"
+      },
+      {
+        "ytId": "RNUr30fugls",
+        "title": "Too Much TV Will Rot Your Brain"
+      },
+      {
+        "ytId": "SFmUtJv9Ku8",
+        "title": "Creepy Robot Grandma Loses Her Head"
+      }
+    ]
+  }
+}

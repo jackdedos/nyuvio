@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0091129",
+    "type": "movie",
+    "name": "El chico de oro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/su5XS4TTnRJzRsElWmLjGEGYMU9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wCT10p7jpFF6V0RBt1Fsl5NEqA6.jpg",
+    "releaseInfo": "1986",
+    "description": "Chandler Jarrell es un detective especializado en buscar niños perdidos. Se le encomienda la misión de encontrar y proteger a un niño budista que posee poderes mágicos llamado el Chico de Oro, que ha sido raptado según sus tutores por un maligno hechicero. Jarrell es escéptico respecto a la magia y a los poderes sobrenaturales, pero a medida que avanza en el caso, descubre evidencias suficientes para empezar a dudar.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0091129",
+    "trailers": [
+      {
+        "source": "qw4Ac0C-I6A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El chico de oro (BonusFeaturesDVD)",
+        "description": "The Golden Child (1986) | Rare Theatrical Teaser starring Eddie Murphy"
+      },
+      {
+        "source": "S7d9PyMIFFY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "GlGaj32i8ls",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Ultra 4K UHD/BD Promo Trailer"
+      },
+      {
+        "source": "HhB-nZptDak",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Golden Child (1986) - Theatrical Teaser [4K] [5.1]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qw4Ac0C-I6A",
+        "title": "Making Of — El chico de oro (BonusFeaturesDVD)",
+        "description": "The Golden Child (1986) | Rare Theatrical Teaser starring Eddie Murphy"
+      },
+      {
+        "ytId": "S7d9PyMIFFY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "GlGaj32i8ls",
+        "title": "Ultra 4K UHD/BD Promo Trailer"
+      },
+      {
+        "ytId": "HhB-nZptDak",
+        "title": "The Golden Child (1986) - Theatrical Teaser [4K] [5.1]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "id": "tt0120913",
+    "type": "movie",
+    "name": "Titán A.E.",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cFtHKAqpxRmwyaJydZ7YyK1dzP0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t0VWB5Kc5o38w5YYgzReArrGiZ8.jpg",
+    "releaseInfo": "2000",
+    "description": "Año 3208. La Tierra está siendo atacada por los malvados alienígenas Drej, una raza altamente evolucionada hecha de energía pura. En medio del caos, miles de naves han de despegar de la superficie de la Tierra; el científico Sam Tucker llama a su hijo, Cale, un niño de cinco años, y le manda lejos de la Tierra en una nave espacial para que esté a salvo. Tucker se marcha en la nave espacial Titan -la astronave mejor dotada de la galaxia- porque es el único rayo de esperanza ante el desastre que se presagia. De repente, una ráfaga de la nave nodriza de los Drej envía a la Tierra fuera de control.",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Aventura",
+      "Familia",
+      "Acción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0120913",
+    "trailers": [
+      {
+        "source": "43KHLUn9aaw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Titán A.E. (ContenidoExtra)",
+        "description": "Como se hizo: Titan A.E (2000) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "-dxwqiMUpo4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Titán A.E. (Deleted Scene Akima's Rescue, Special Features)",
+        "description": "Titan A.E. Deleted Scene Akima's Rescue"
+      },
+      {
+        "source": "k-wLBqooRcM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Titán A.E. (Deleted Scene Green Drinks, Special Features)",
+        "description": "Titan A.E. Deleted Scene Green Drinks"
+      },
+      {
+        "source": "c04ryyskONk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Titán A.E. (Deleted Scene Ice Cystals, Special Features)",
+        "description": "Titan A.E. Deleted Scene Ice Cystals"
+      },
+      {
+        "source": "dYNSMyydD5c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Titán A.E. (Original Ending, Special Features)",
+        "description": "Titan A.E. Original Ending"
+      },
+      {
+        "source": "W0RZZ0blKm0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Titán A.E. (Over My Head Music, Special Features)",
+        "description": "Titan A.E. Over My Head Music"
+      },
+      {
+        "source": "fzMSFjHRDqI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Titán A.E. (The Quest for the Titan, Special Features)",
+        "description": "Titan A.E. The Quest for the Titan"
+      },
+      {
+        "source": "mK7huyUD3i8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Titan A.E. Trailer 4K (Animated 2000)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "43KHLUn9aaw",
+        "title": "Making Of — Titán A.E. (ContenidoExtra)",
+        "description": "Como se hizo: Titan A.E (2000) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "-dxwqiMUpo4",
+        "title": "Making Of — Titán A.E. (Deleted Scene Akima's Rescue, Special Features)",
+        "description": "Titan A.E. Deleted Scene Akima's Rescue"
+      },
+      {
+        "ytId": "k-wLBqooRcM",
+        "title": "Making Of — Titán A.E. (Deleted Scene Green Drinks, Special Features)",
+        "description": "Titan A.E. Deleted Scene Green Drinks"
+      },
+      {
+        "ytId": "c04ryyskONk",
+        "title": "Making Of — Titán A.E. (Deleted Scene Ice Cystals, Special Features)",
+        "description": "Titan A.E. Deleted Scene Ice Cystals"
+      },
+      {
+        "ytId": "dYNSMyydD5c",
+        "title": "Making Of — Titán A.E. (Original Ending, Special Features)",
+        "description": "Titan A.E. Original Ending"
+      },
+      {
+        "ytId": "W0RZZ0blKm0",
+        "title": "Making Of — Titán A.E. (Over My Head Music, Special Features)",
+        "description": "Titan A.E. Over My Head Music"
+      },
+      {
+        "ytId": "fzMSFjHRDqI",
+        "title": "Making Of — Titán A.E. (The Quest for the Titan, Special Features)",
+        "description": "Titan A.E. The Quest for the Titan"
+      },
+      {
+        "ytId": "mK7huyUD3i8",
+        "title": "Titan A.E. Trailer 4K (Animated 2000)"
+      }
+    ]
+  }
+}

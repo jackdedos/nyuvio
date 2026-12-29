@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "id": "tt1316037",
+    "type": "movie",
+    "name": "Birdemic: Shock and Terror",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gqmcAVNNUosB55RliecFYnkWT4M.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3JuaGXqLG5N963goSsxSawnSYBa.jpg",
+    "releaseInfo": "2010",
+    "description": "Una bandada de águilas y buitres atacan una residencia de una pequeña localidad, matando a varias personas. No se sabe la causa del ataque. Dos personas lograrán escapar de las aves e investigan la causa de dicho ataque... Película amateur cuya popularidad en Internet se ha ido incrementando con el paso del tiempo, principalmente por sus rudimentarios efectos especiales, su estética de videoaficionado, su nula intención siquiera de ocultar sus errores y su vocación de serie Z. (FILMAFFINITY)",
+    "genres": [
+      "Romance",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "2.2",
+    "imdb_id": "tt1316037",
+    "trailers": [
+      {
+        "source": "ojuYg0AIQM8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Birdemic: Shock and Terror (Special Features)",
+        "description": "Birdemic Shock and Terror Deleted Scene 'Cave'"
+      },
+      {
+        "source": "jhLq44Yhibc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Birdemic: Shock and Terror (Special Features) (2)",
+        "description": "Birdemic Shock and Terror Experience Tour Featurette"
+      },
+      {
+        "source": "vBQ1baIRNXI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Birdemic: Shock and Terror (Special Features) (3)",
+        "description": "Birdemic Shock and Terror James Nguyen on 'Movie Close Up'"
+      },
+      {
+        "source": "aZY8kBnRuUQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Birdemic: Shock and Terror (Special Features) (4)",
+        "description": "Birdemic Shock and Terror Press Kit"
+      },
+      {
+        "source": "jE5dJDgZ644",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Official BIRDEMIC: SHOCK AND TERROR Theatrical Trailer"
+      },
+      {
+        "source": "LrxZblVUkMU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Birdemic-The most epic scene ever filmed"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ojuYg0AIQM8",
+        "title": "Making Of — Birdemic: Shock and Terror (Special Features)",
+        "description": "Birdemic Shock and Terror Deleted Scene 'Cave'"
+      },
+      {
+        "ytId": "jhLq44Yhibc",
+        "title": "Making Of — Birdemic: Shock and Terror (Special Features) (2)",
+        "description": "Birdemic Shock and Terror Experience Tour Featurette"
+      },
+      {
+        "ytId": "vBQ1baIRNXI",
+        "title": "Making Of — Birdemic: Shock and Terror (Special Features) (3)",
+        "description": "Birdemic Shock and Terror James Nguyen on 'Movie Close Up'"
+      },
+      {
+        "ytId": "aZY8kBnRuUQ",
+        "title": "Making Of — Birdemic: Shock and Terror (Special Features) (4)",
+        "description": "Birdemic Shock and Terror Press Kit"
+      },
+      {
+        "ytId": "jE5dJDgZ644",
+        "title": "The Official BIRDEMIC: SHOCK AND TERROR Theatrical Trailer"
+      },
+      {
+        "ytId": "LrxZblVUkMU",
+        "title": "Birdemic-The most epic scene ever filmed"
+      }
+    ]
+  }
+}

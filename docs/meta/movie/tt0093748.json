@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0093748",
+    "type": "movie",
+    "name": "Mejor solo que mal acompañado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4Gpwo0Jqjvl5PIbvcEjRsmabBoX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4f8JBqvWyPObKTrjvJnp9BeOUyY.jpg",
+    "releaseInfo": "1987",
+    "description": "Un vendedor de cortinas de ducha y un estirado agente de publicidad tienen asientos contiguos en el vuelo que les lleva a casa para celebrar el Día de Acción de Gracias. Pero el avión, luego el tren y posteriormente el automóvil en el que viajan sufrirán muchos percances y los dos personajes, que mantienen una tensa relación, tendrán que colaborar juntos para poder llegar a casa a tiempo.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0093748",
+    "trailers": [
+      {
+        "source": "gUIiFsQrByg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Mejor solo que mal acompañado (BonusFeaturesDVD)",
+        "description": "Planes, Trains and Automobiles (1987)| Deleted and Extended Scenes from the Original 4 Hour Cut"
+      },
+      {
+        "source": "vHhG2MsGxGI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "9nOztVYxgNQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "35th Anniversary Spot"
+      },
+      {
+        "source": "Cmcbz4FVgWw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Airplane Food\" Clip"
+      },
+      {
+        "source": "rJUDVi91jlM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Life Advice with Planes, Trains and Automobiles"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gUIiFsQrByg",
+        "title": "Making Of — Mejor solo que mal acompañado (BonusFeaturesDVD)",
+        "description": "Planes, Trains and Automobiles (1987)| Deleted and Extended Scenes from the Original 4 Hour Cut"
+      },
+      {
+        "ytId": "vHhG2MsGxGI",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "9nOztVYxgNQ",
+        "title": "35th Anniversary Spot"
+      },
+      {
+        "ytId": "Cmcbz4FVgWw",
+        "title": "\"Airplane Food\" Clip"
+      },
+      {
+        "ytId": "rJUDVi91jlM",
+        "title": "Life Advice with Planes, Trains and Automobiles"
+      }
+    ]
+  }
+}

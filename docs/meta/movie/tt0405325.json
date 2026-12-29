@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "id": "tt0405325",
+    "type": "movie",
+    "name": "Sky High: Una escuela de altos vuelos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dXtT1o8bLUflTSh1e0XvDSzCFs4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4gsnFDp3bsfFuDFot38F7sCVvBE.jpg",
+    "releaseInfo": "2005",
+    "description": "En un mundo donde los superhéroes son comúnmente aceptados, los hijos de estos se educan en Sky High, una prestigiosa escuela que desafía las leyes de la gravedad. El joven Will, hijo del famoso Comandante Stronghold y la veloz Josie Jetstream, acaba de iniciar las clases y se encuentra con un terrible problema: no tiene superpoderes.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0405325",
+    "trailers": [
+      {
+        "source": "mZi6eLJUHoM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sky High: Una escuela de altos vuelos (Alternate Opening, Special Features)",
+        "description": "Sky High Alternate Opening"
+      },
+      {
+        "source": "LQzxASZ_VBo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sky High: Una escuela de altos vuelos (Breaking Down Walls The Stunts of Sky High, Special Features)",
+        "description": "Sky High Breaking Down Walls The Stunts of Sky High"
+      },
+      {
+        "source": "3UfCM2k1Z7o",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sky High: Una escuela de altos vuelos (Welcome to Sky High Behind the Scenes, Special Features)",
+        "description": "Sky High Welcome to Sky High Behind the Scenes"
+      },
+      {
+        "source": "ldffIJyrbms",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SKY HIGH: Una escuela de altos vuelos (Trailer español)"
+      },
+      {
+        "source": "G7aMWVN1ThM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sky High (2005) Official Trailer #1 - Kurt Russell Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mZi6eLJUHoM",
+        "title": "Making Of — Sky High: Una escuela de altos vuelos (Alternate Opening, Special Features)",
+        "description": "Sky High Alternate Opening"
+      },
+      {
+        "ytId": "LQzxASZ_VBo",
+        "title": "Making Of — Sky High: Una escuela de altos vuelos (Breaking Down Walls The Stunts of Sky High, Special Features)",
+        "description": "Sky High Breaking Down Walls The Stunts of Sky High"
+      },
+      {
+        "ytId": "3UfCM2k1Z7o",
+        "title": "Making Of — Sky High: Una escuela de altos vuelos (Welcome to Sky High Behind the Scenes, Special Features)",
+        "description": "Sky High Welcome to Sky High Behind the Scenes"
+      },
+      {
+        "ytId": "ldffIJyrbms",
+        "title": "SKY HIGH: Una escuela de altos vuelos (Trailer español)"
+      },
+      {
+        "ytId": "G7aMWVN1ThM",
+        "title": "Sky High (2005) Official Trailer #1 - Kurt Russell Movie HD"
+      }
+    ]
+  }
+}

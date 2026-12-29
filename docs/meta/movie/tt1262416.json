@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1262416",
+    "type": "movie",
+    "name": "Scream 4",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sr7WNBgjX1UH9yw4Qq4o6GLAyVf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c5EmNhLQsTTKAyUHULnKYQjlloz.jpg",
+    "releaseInfo": "2011",
+    "description": "Sidney Prescott ha logrado olvidar los asesinatos cometidos en Woodsboro. Diez años después, convertida en una escritora de éxito, vuelve a su pueblo natal con motivo de la gira de promoción de su nuevo libro. Pero su regreso irá acompañado de una nueva ola de crímenes perpetrados por un viejo conocido: Ghostface.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1262416",
+    "trailers": [
+      {
+        "source": "JALsPywXODQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Scream 4 (BonusFeaturesDVD)",
+        "description": "Scream 4 (2011) | Behind the Scenes Footage with Cast and Crew (Bonus Features)"
+      },
+      {
+        "source": "4kbeiU_T18Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Scream 4 Trailer español latino subtitulado FULL HD"
+      },
+      {
+        "source": "vvV1WDueIC0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "JKRtyVLWV-E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "HQUmkietlYc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JALsPywXODQ",
+        "title": "Making Of — Scream 4 (BonusFeaturesDVD)",
+        "description": "Scream 4 (2011) | Behind the Scenes Footage with Cast and Crew (Bonus Features)"
+      },
+      {
+        "ytId": "4kbeiU_T18Q",
+        "title": "Scream 4 Trailer español latino subtitulado FULL HD"
+      },
+      {
+        "ytId": "vvV1WDueIC0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "JKRtyVLWV-E",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "HQUmkietlYc",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

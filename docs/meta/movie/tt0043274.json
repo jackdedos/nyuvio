@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0043274",
+    "type": "movie",
+    "name": "Alicia en el país de las maravillas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zOJKtTdToc8FcjmmbavkjUxv2Ue.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tyj0QztA0PkYo6XauifWjkx7UVi.jpg",
+    "releaseInfo": "1951",
+    "description": "Historia de magia y fantasía en el que la joven Alicia se sumerge en el sorprendente País de las Maravillas y conoce a extraordinarios personajes como Tweedledee y Tweedledum, el Sombrerero Loco, La Reina de Corazones y el frenético Conejo Blanco.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía",
+      "Aventura"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0043274",
+    "trailers": [
+      {
+        "source": "ye5OS5fCpnE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alicia en el país de las maravillas (ContenidoExtra)",
+        "description": "Como se hizo: Alicia En El País De Las Maravillas (1951) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "O_PFsjkfuYg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tea Party - Official Clip"
+      },
+      {
+        "source": "JY2rHymtNvc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Alice in Wonderland - 2011 60th Anniversary Blu-ray Trailer"
+      },
+      {
+        "source": "vFJrFQBlELA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Alice in Wonderland - 1974 Reissue Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ye5OS5fCpnE",
+        "title": "Making Of — Alicia en el país de las maravillas (ContenidoExtra)",
+        "description": "Como se hizo: Alicia En El País De Las Maravillas (1951) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "O_PFsjkfuYg",
+        "title": "Tea Party - Official Clip"
+      },
+      {
+        "ytId": "JY2rHymtNvc",
+        "title": "Alice in Wonderland - 2011 60th Anniversary Blu-ray Trailer"
+      },
+      {
+        "ytId": "vFJrFQBlELA",
+        "title": "Alice in Wonderland - 1974 Reissue Trailer"
+      }
+    ]
+  }
+}

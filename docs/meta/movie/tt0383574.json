@@ -1,0 +1,555 @@
+{
+  "meta": {
+    "id": "tt0383574",
+    "type": "movie",
+    "name": "Piratas del Caribe: El cofre del hombre muerto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7L7H6sHAt48EfwsqFaa0dw2NJhz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vr6n6ZFUZvedvIlhfYcbCWcaKyW.jpg",
+    "releaseInfo": "2006",
+    "description": "Will Turner y Elizabeth Swann se van a casar, pero ambos son hechos prisioneros por Lord Cutler Beckett y acusados de haber liberado al capitán Jack Sparrow. Para salvar su vida, Will tendrá que encontrar a Jack y conseguir su misteriosa brújula. Esta esconde un gran poder, además de la clave de una deuda de sangre del pirata con un temible y siniestro Davy Jones, el legendario capitán del barco fantasma Holandés Errante.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0383574",
+    "trailers": [
+      {
+        "source": "hL4ZyX_xfas",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 01/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 01/18 -  Trazando el regreso."
+      },
+      {
+        "source": "F1nO-hR4rR4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 02/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 02/18 - Según lo previsto."
+      },
+      {
+        "source": "n23fwSjCz3w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 03/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 03/18 - El Capitán Jack Sparrow."
+      },
+      {
+        "source": "PdFyMDhaHxQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 04/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 04/18 - Conociendo a Davy Jones."
+      },
+      {
+        "source": "ZGKoeZ4GVw4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 05/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 05/18 - Creando al Kraken."
+      },
+      {
+        "source": "MNnGeD43JXA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 06/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 06/18 - La atracción."
+      },
+      {
+        "source": "0cvpnquYRu0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 07/18..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 07/18  - La Jaula de Huesos."
+      },
+      {
+        "source": "rlg2sCNCBjo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 08/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 08/18 - Diario Fotográfico"
+      },
+      {
+        "source": "aC8rv1KaE4Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 09/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 09/18 - Piratas en la Alfombra Roja."
+      },
+      {
+        "source": "voRihMGIN4w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 10/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 10/18 -  Tomas Falsas en el Caribe."
+      },
+      {
+        "source": "jdyjZOMnJDQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 11/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 11/18 - Dominando la espada: Orlado B."
+      },
+      {
+        "source": "ftDlg9OotBU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 12/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 12/18 - Dominando la espada: Keira K."
+      },
+      {
+        "source": "uThYOgus1lc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 13/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 13/18 - Dominando la espada: Jack D."
+      },
+      {
+        "source": "SGD5Yw1Q4L4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 14/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 14/18 - La Isla de los Caníbales."
+      },
+      {
+        "source": "j59jLwGvjXw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 15/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 15/18 - Tradiciones de los Piratas."
+      },
+      {
+        "source": "NAeG1dllmck",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 16/18..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 16/18  - Exteriores y plató."
+      },
+      {
+        "source": "hqumptq2bhg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 17/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 17/18 - Historia y Personajes."
+      },
+      {
+        "source": "FWql0veMq70",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 18/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 18/18 - La Pelea de la Taberna."
+      },
+      {
+        "source": "5NswH8Q1SFo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features)",
+        "description": "Pirates of the Caribbean Dead Man's Chest A.J. The Painter"
+      },
+      {
+        "source": "FRmWlCAYomU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (2)",
+        "description": "Pirates of the Caribbean Dead Man's Chest According to Plan"
+      },
+      {
+        "source": "YpO45I12vkc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (3)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Bloopers of the Caribbean"
+      },
+      {
+        "source": "V8fPTj7VtOw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (4)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Captain Jack From Head To Toe Secrets and Legends Revealed"
+      },
+      {
+        "source": "vyk_HSebr4w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (5)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Catering"
+      },
+      {
+        "source": "XLLz7FTKmPw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (6)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Charting the Return"
+      },
+      {
+        "source": "ojGV9q4CuIQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (7)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Chopper 'The Prison Dog'"
+      },
+      {
+        "source": "wKFceZ_JZN4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (8)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Creating The Kraken"
+      },
+      {
+        "source": "RSRSmuPfdf4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (9)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Dead Men Tell New Tales Re-Imagineering the Attraction"
+      },
+      {
+        "source": "m34iNcXUTXY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (10)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Fly on the Set The Bone Cage"
+      },
+      {
+        "source": "d6X7bHhIcWE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (11)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Jerry Bruckheimer A Producer's Photo Diary"
+      },
+      {
+        "source": "OvoQzUvP9AE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (12)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Location & Sets"
+      },
+      {
+        "source": "QmIczUrio3Q",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (13)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Mastering the Blade Jack Davenport"
+      },
+      {
+        "source": "58WczXIteaM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (14)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Mastering the Blade Keira Knightley"
+      },
+      {
+        "source": "s8ksPV7yD7k",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (15)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Mastering the Blade Orlando Bloom"
+      },
+      {
+        "source": "pqyhAnNfAz0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (16)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Meet Davy Jones Anatomy of a Legend"
+      },
+      {
+        "source": "xKDpjojMa7o",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (17)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Peter Nicholas 'The Coconut Man'"
+      },
+      {
+        "source": "KBMJAlwLtqY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (18)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Pirate Lore"
+      },
+      {
+        "source": "7sIbxb7Gtxs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (19)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Pirate on Main Street The Dead Man's Chest Premiere"
+      },
+      {
+        "source": "UHWFVcNQ6CU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (20)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Pirates on Location Cannibal Island"
+      },
+      {
+        "source": "87cOyOQ9vtE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (21)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Pirates on Location Tortuga Bar Brawl"
+      },
+      {
+        "source": "N7zzJ0b2U9U",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (22)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Story & Characters"
+      },
+      {
+        "source": "lyOczdzPdic",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (23)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Twin Pirates"
+      },
+      {
+        "source": "2GJh4ElbEjA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Piratas del Caribe 2: El Cofre del Hombre Muerto (Trailer español HD)"
+      },
+      {
+        "source": "elqO-GNfStM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pirates of the Caribbean: Dead Man's Chest"
+      },
+      {
+        "source": "ZLFmr9mjPuk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Will Turner Reunites with His Father"
+      },
+      {
+        "source": "bwguMk0dWTY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Kraken Attacks!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hL4ZyX_xfas",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 01/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 01/18 -  Trazando el regreso."
+      },
+      {
+        "ytId": "F1nO-hR4rR4",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 02/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 02/18 - Según lo previsto."
+      },
+      {
+        "ytId": "n23fwSjCz3w",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 03/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 03/18 - El Capitán Jack Sparrow."
+      },
+      {
+        "ytId": "PdFyMDhaHxQ",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 04/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 04/18 - Conociendo a Davy Jones."
+      },
+      {
+        "ytId": "ZGKoeZ4GVw4",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 05/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 05/18 - Creando al Kraken."
+      },
+      {
+        "ytId": "MNnGeD43JXA",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 06/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 06/18 - La atracción."
+      },
+      {
+        "ytId": "0cvpnquYRu0",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 07/18..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 07/18  - La Jaula de Huesos."
+      },
+      {
+        "ytId": "rlg2sCNCBjo",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 08/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 08/18 - Diario Fotográfico"
+      },
+      {
+        "ytId": "aC8rv1KaE4Y",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 09/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 09/18 - Piratas en la Alfombra Roja."
+      },
+      {
+        "ytId": "voRihMGIN4w",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 10/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 10/18 -  Tomas Falsas en el Caribe."
+      },
+      {
+        "ytId": "jdyjZOMnJDQ",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 11/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 11/18 - Dominando la espada: Orlado B."
+      },
+      {
+        "ytId": "ftDlg9OotBU",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 12/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 12/18 - Dominando la espada: Keira K."
+      },
+      {
+        "ytId": "uThYOgus1lc",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 13/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 13/18 - Dominando la espada: Jack D."
+      },
+      {
+        "ytId": "SGD5Yw1Q4L4",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 14/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 14/18 - La Isla de los Caníbales."
+      },
+      {
+        "ytId": "j59jLwGvjXw",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 15/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 15/18 - Tradiciones de los Piratas."
+      },
+      {
+        "ytId": "NAeG1dllmck",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 16/18..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 16/18  - Exteriores y plató."
+      },
+      {
+        "ytId": "hqumptq2bhg",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 17/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 17/18 - Historia y Personajes."
+      },
+      {
+        "ytId": "FWql0veMq70",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Piratas del Caribe - El Cofre del Hombre Muerto 18/18 -..., ContenidoExtra)",
+        "description": "Como se hizo: Piratas del Caribe - El Cofre del Hombre Muerto 18/18 - La Pelea de la Taberna."
+      },
+      {
+        "ytId": "5NswH8Q1SFo",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features)",
+        "description": "Pirates of the Caribbean Dead Man's Chest A.J. The Painter"
+      },
+      {
+        "ytId": "FRmWlCAYomU",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (2)",
+        "description": "Pirates of the Caribbean Dead Man's Chest According to Plan"
+      },
+      {
+        "ytId": "YpO45I12vkc",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (3)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Bloopers of the Caribbean"
+      },
+      {
+        "ytId": "V8fPTj7VtOw",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (4)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Captain Jack From Head To Toe Secrets and Legends Revealed"
+      },
+      {
+        "ytId": "vyk_HSebr4w",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (5)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Catering"
+      },
+      {
+        "ytId": "XLLz7FTKmPw",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (6)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Charting the Return"
+      },
+      {
+        "ytId": "ojGV9q4CuIQ",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (7)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Chopper 'The Prison Dog'"
+      },
+      {
+        "ytId": "wKFceZ_JZN4",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (8)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Creating The Kraken"
+      },
+      {
+        "ytId": "RSRSmuPfdf4",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (9)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Dead Men Tell New Tales Re-Imagineering the Attraction"
+      },
+      {
+        "ytId": "m34iNcXUTXY",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (10)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Fly on the Set The Bone Cage"
+      },
+      {
+        "ytId": "d6X7bHhIcWE",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (11)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Jerry Bruckheimer A Producer's Photo Diary"
+      },
+      {
+        "ytId": "OvoQzUvP9AE",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (12)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Location & Sets"
+      },
+      {
+        "ytId": "QmIczUrio3Q",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (13)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Mastering the Blade Jack Davenport"
+      },
+      {
+        "ytId": "58WczXIteaM",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (14)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Mastering the Blade Keira Knightley"
+      },
+      {
+        "ytId": "s8ksPV7yD7k",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (15)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Mastering the Blade Orlando Bloom"
+      },
+      {
+        "ytId": "pqyhAnNfAz0",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (16)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Meet Davy Jones Anatomy of a Legend"
+      },
+      {
+        "ytId": "xKDpjojMa7o",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (17)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Peter Nicholas 'The Coconut Man'"
+      },
+      {
+        "ytId": "KBMJAlwLtqY",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (18)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Pirate Lore"
+      },
+      {
+        "ytId": "7sIbxb7Gtxs",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (19)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Pirate on Main Street The Dead Man's Chest Premiere"
+      },
+      {
+        "ytId": "UHWFVcNQ6CU",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (20)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Pirates on Location Cannibal Island"
+      },
+      {
+        "ytId": "87cOyOQ9vtE",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (21)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Pirates on Location Tortuga Bar Brawl"
+      },
+      {
+        "ytId": "N7zzJ0b2U9U",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (22)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Story & Characters"
+      },
+      {
+        "ytId": "lyOczdzPdic",
+        "title": "Making Of — Piratas del Caribe: El cofre del hombre muerto (Special Features) (23)",
+        "description": "Pirates of the Caribbean Dead Man's Chest Twin Pirates"
+      },
+      {
+        "ytId": "2GJh4ElbEjA",
+        "title": "Piratas del Caribe 2: El Cofre del Hombre Muerto (Trailer español HD)"
+      },
+      {
+        "ytId": "elqO-GNfStM",
+        "title": "Pirates of the Caribbean: Dead Man's Chest"
+      },
+      {
+        "ytId": "ZLFmr9mjPuk",
+        "title": "Will Turner Reunites with His Father"
+      },
+      {
+        "ytId": "bwguMk0dWTY",
+        "title": "The Kraken Attacks!"
+      }
+    ]
+  }
+}

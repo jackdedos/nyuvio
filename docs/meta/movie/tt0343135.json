@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0343135",
+    "type": "movie",
+    "name": "Y entonces llegó ella",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9udqefooMB21cMAJ66hnX74DiQw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/d0oHN3xA6TxOvADW64OiyYFpLOf.jpg",
+    "releaseInfo": "2004",
+    "description": "Reuben Feffer le tiene aversión al riesgo, pero su ordenada y planificada vida se complica cuando, durante su luna de miel, su mujer se interesa por un musculoso instructor cubano de submarinismo. Al mismo tiempo, entra en escena Polly, una amiga suya de la infancia, que lo introduce en los deportes de riesgo, la comida picante y el baile de la salsa. En definitiva, le enseña a vivir despreocupadamente y a disfrutar de cada momento.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0343135",
+    "trailers": [
+      {
+        "source": "eUkOvbvW-Kk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Y entonces llegó ella (BonusFeaturesDVD)",
+        "description": "Along Came Polly (2004) | “Making Of” Documentary | Bonus Features"
+      },
+      {
+        "source": "0-w5U9O1134",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Reuben Talks to Sandy About Getting His Life Together and a Girl"
+      },
+      {
+        "source": "5gUussY3CNo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Salsa King"
+      },
+      {
+        "source": "BTXS-5D_U8k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Along Came Polly Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eUkOvbvW-Kk",
+        "title": "Making Of — Y entonces llegó ella (BonusFeaturesDVD)",
+        "description": "Along Came Polly (2004) | “Making Of” Documentary | Bonus Features"
+      },
+      {
+        "ytId": "0-w5U9O1134",
+        "title": "Reuben Talks to Sandy About Getting His Life Together and a Girl"
+      },
+      {
+        "ytId": "5gUussY3CNo",
+        "title": "The Salsa King"
+      },
+      {
+        "ytId": "BTXS-5D_U8k",
+        "title": "Along Came Polly Trailer"
+      }
+    ]
+  }
+}

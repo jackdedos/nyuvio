@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt9376612",
+    "type": "movie",
+    "name": "Shang-Chi y la leyenda de los Diez Anillos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lE8Pet7FMzOFUBMToH7l7g1XAny.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
+    "releaseInfo": "2021",
+    "description": "Adaptación cinematográfica del héroe creado por Steve Englehart y Jim Starlin en 1973, un personaje mitad chino, mitad americano, cuyo característico estilo de combate mezclaba kung-fu, nunchacos y armas de fuego.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt9376612",
+    "trailers": [
+      {
+        "source": "J5xJ2G0_Yb8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Shang-Chi y la leyenda de los Diez Anillos (ContenidoExtra)",
+        "description": "Como se hizo: Shang-Chi - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "MQRF_YezCgA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Shang-Chi y la Leyenda de los Diez Anillos | Tráiler oficial en español | HD"
+      },
+      {
+        "source": "JuE_axN7wXI",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Shang-Chi y la Leyenda de los Diez Anillos | Teaser Tráiler oficial en español | HD"
+      },
+      {
+        "source": "8YjFbMbfXaQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "az2sQoPocUQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "All"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "J5xJ2G0_Yb8",
+        "title": "Making Of — Shang-Chi y la leyenda de los Diez Anillos (ContenidoExtra)",
+        "description": "Como se hizo: Shang-Chi - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "MQRF_YezCgA",
+        "title": "Shang-Chi y la Leyenda de los Diez Anillos | Tráiler oficial en español | HD"
+      },
+      {
+        "ytId": "JuE_axN7wXI",
+        "title": "Shang-Chi y la Leyenda de los Diez Anillos | Teaser Tráiler oficial en español | HD"
+      },
+      {
+        "ytId": "8YjFbMbfXaQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "az2sQoPocUQ",
+        "title": "All"
+      }
+    ]
+  }
+}

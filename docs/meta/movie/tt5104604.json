@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "id": "tt5104604",
+    "type": "movie",
+    "name": "Isla de perros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qNsQyfCdgt7ojrf6bGOxXmYvCLN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jB5zHG1eHh0OC1S61itXNApZlLD.jpg",
+    "releaseInfo": "2018",
+    "description": "Un Japón distópico, dentro de 20 años. La saturación canina ha alcanzado proporciones de epidemia en Megasaki. Un brote de gripe canina se propaga, por eso, el Mayor Kabayashi dicta una orden de emergencia decretando la cuarentena. Isla Basura es el lugar donde se evacua a todos los perros. Allí, un grupo de aterradores perros alfa, encabezados por Chief, han perdido toda esperanza de volver con sus dueños. Hasta que un día aparece Atari, un niño de 12 años, sobrino del malvado Mayor, que llega hasta la isla pilotando un avión. Su objetivo es buscar a su perro Spots. Esté donde esté, el niño y la manada perruna lo encontrarán.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Animación"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt5104604",
+    "trailers": [
+      {
+        "source": "VoZaog4jPKU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Isla de perros (01/05 Creando Las Marionetas, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 01/05 Creando Las Marionetas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "pg2RTWoKw6c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Isla de perros (02/05 Creando Las Animaciones, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 02/05 Creando Las Animaciones (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "igUJaUhKWRE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Isla de perros (03/05 Creando Un Mundo: Ciudad de Megasaki y Isla Basura, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 03/05 Creando Un Mundo: Ciudad de Megasaki y Isla Basura (SUB)"
+      },
+      {
+        "source": "v-ckM3FTZgQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Isla de perros (04/05 Creando Un Mundo: Tiempo y Elementos, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 04/05 Creando Un Mundo: Tiempo y Elementos (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "gU3tG3S60Hg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Isla de perros (05/05 Una Oda a los Perros en el Set, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 05/05 Una Oda a los Perros en el Set (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "51fnOy8XEW4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "ISLA DE PERROS | Tráiler | 20 de abril en cines"
+      },
+      {
+        "source": "dt__kig8PVU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "9B0-ez_Exsk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"I Love Dogs\" TV Commercial"
+      },
+      {
+        "source": "WRkdauRoMQE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Life is Better with Dogs\" TV Commercial"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VoZaog4jPKU",
+        "title": "Making Of — Isla de perros (01/05 Creando Las Marionetas, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 01/05 Creando Las Marionetas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "pg2RTWoKw6c",
+        "title": "Making Of — Isla de perros (02/05 Creando Las Animaciones, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 02/05 Creando Las Animaciones (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "igUJaUhKWRE",
+        "title": "Making Of — Isla de perros (03/05 Creando Un Mundo: Ciudad de Megasaki y Isla Basura, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 03/05 Creando Un Mundo: Ciudad de Megasaki y Isla Basura (SUB)"
+      },
+      {
+        "ytId": "v-ckM3FTZgQ",
+        "title": "Making Of — Isla de perros (04/05 Creando Un Mundo: Tiempo y Elementos, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 04/05 Creando Un Mundo: Tiempo y Elementos (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "gU3tG3S60Hg",
+        "title": "Making Of — Isla de perros (05/05 Una Oda a los Perros en el Set, ContenidoExtra)",
+        "description": "Como se hizo: Isla de Perros - 05/05 Una Oda a los Perros en el Set (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "51fnOy8XEW4",
+        "title": "ISLA DE PERROS | Tráiler | 20 de abril en cines"
+      },
+      {
+        "ytId": "dt__kig8PVU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "9B0-ez_Exsk",
+        "title": "\"I Love Dogs\" TV Commercial"
+      },
+      {
+        "ytId": "WRkdauRoMQE",
+        "title": "\"Life is Better with Dogs\" TV Commercial"
+      }
+    ]
+  }
+}

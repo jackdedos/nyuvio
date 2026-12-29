@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "tt13521798",
+    "type": "movie",
+    "name": "John Hughes: Life Moves Pretty Fast",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/15KI95LbQBwOtQ4MMETkBuOWu3d.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5MYbmWcVVFkF85QrD1nPqU29d8a.jpg",
+    "releaseInfo": "2012",
+    "genres": [
+      "Documental"
+    ],
+    "imdb_id": "tt13521798",
+    "trailers": [
+      {
+        "source": "x98q-ymQQe4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — John Hughes: Life Moves Pretty Fast (BonusFeaturesDVD)",
+        "description": "John Hughes: Life Moves Pretty Fast (2012) | Documentary (Bonus Features)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "x98q-ymQQe4",
+        "title": "Making Of — John Hughes: Life Moves Pretty Fast (BonusFeaturesDVD)",
+        "description": "John Hughes: Life Moves Pretty Fast (2012) | Documentary (Bonus Features)"
+      }
+    ]
+  }
+}

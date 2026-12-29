@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "id": "tt2948372",
+    "type": "movie",
+    "name": "Soul",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xJ7MCAy4oCLerPo3JjnB8lKOhl4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
+    "releaseInfo": "2020",
+    "description": "¿Alguna vez te has preguntado de dónde provienen tu pasión, tus sueños y tus intereses? ¿Qué es lo que te hace ser... tú? Viaja desde las calles de Nueva York a los reinos cósmicos para descubrir las respuestas a las preguntas más importantes de la vida.",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Familia",
+      "Música",
+      "Fantasía"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt2948372",
+    "trailers": [
+      {
+        "source": "d4VkJsiVTGc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Soul (Ciudadano De a Pie, ContenidoExtra)",
+        "description": "Como se hizo: Soul - Ciudadano De a Pie (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "TV8UKsc-SDk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Soul (El Mundo Del Alma, ContenidoExtra)",
+        "description": "Como se hizo: Soul - El Mundo Del Alma (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "NloXY1WRSQw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Soul | Disponible en exclusiva el 25 de diciembre | Disney+"
+      },
+      {
+        "source": "TVyAnL_BBp4",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Ya en cines"
+      },
+      {
+        "source": "JApi-RvjV_g",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Disfrútala el 16 de febrero en cines"
+      },
+      {
+        "source": "fEdcsnVpJTU",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "16 de febrero en cines"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d4VkJsiVTGc",
+        "title": "Making Of — Soul (Ciudadano De a Pie, ContenidoExtra)",
+        "description": "Como se hizo: Soul - Ciudadano De a Pie (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "TV8UKsc-SDk",
+        "title": "Making Of — Soul (El Mundo Del Alma, ContenidoExtra)",
+        "description": "Como se hizo: Soul - El Mundo Del Alma (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "NloXY1WRSQw",
+        "title": "Soul | Disponible en exclusiva el 25 de diciembre | Disney+"
+      },
+      {
+        "ytId": "TVyAnL_BBp4",
+        "title": "Ya en cines"
+      },
+      {
+        "ytId": "JApi-RvjV_g",
+        "title": "Disfrútala el 16 de febrero en cines"
+      },
+      {
+        "ytId": "fEdcsnVpJTU",
+        "title": "16 de febrero en cines"
+      }
+    ]
+  }
+}

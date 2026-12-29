@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0104431",
+    "type": "movie",
+    "name": "Solo en casa 2: Perdido en Nueva York",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "releaseInfo": "1992",
+    "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0104431",
+    "trailers": [
+      {
+        "source": "pj7iJTLVgng",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Solo en casa 2: Perdido en Nueva York (BonusFeaturesDVD)",
+        "description": "Home Alone 2: Lost in New York (1992) | \"The Making of Home Alone 2\" Fox TV Special (Bonus Features)"
+      },
+      {
+        "source": "VfBCYaGu7Ts",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Solo en Casa 2:  Perdido en Nueva York (Trailer español)"
+      },
+      {
+        "source": "k0kJieJ1k6k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Home Alone 2: Lost In New York - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pj7iJTLVgng",
+        "title": "Making Of — Solo en casa 2: Perdido en Nueva York (BonusFeaturesDVD)",
+        "description": "Home Alone 2: Lost in New York (1992) | \"The Making of Home Alone 2\" Fox TV Special (Bonus Features)"
+      },
+      {
+        "ytId": "VfBCYaGu7Ts",
+        "title": "Solo en Casa 2:  Perdido en Nueva York (Trailer español)"
+      },
+      {
+        "ytId": "k0kJieJ1k6k",
+        "title": "Home Alone 2: Lost In New York - Trailer"
+      }
+    ]
+  }
+}

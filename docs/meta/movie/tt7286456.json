@@ -17,6 +17,13 @@
     "imdb_id": "tt7286456",
     "trailers": [
       {
+        "source": "amxb8AXF_Vs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Joker (ContenidoExtra)",
+        "description": "Como se hizo: Joker (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "source": "Xg2TUsTUvaM",
         "type": "Videoensayo",
         "lang": "en",
@@ -63,6 +70,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "amxb8AXF_Vs",
+        "title": "Making Of — Joker (ContenidoExtra)",
+        "description": "Como se hizo: Joker (SUBTITULOS EN ESPAÑOL)"
+      },
       {
         "ytId": "Xg2TUsTUvaM",
         "title": "StudioBinder — Murray Scene Breakdown",

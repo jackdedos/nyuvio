@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt21807222",
+    "type": "movie",
+    "name": "Saw X",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nzVkXj1IX0BNoYzpTVogtkcCStf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uUJp5I4IbzuhdUiEx4R9OAoFpbz.jpg",
+    "releaseInfo": "2023",
+    "description": "Entre los acontecimientos de \"Saw\" y \"Saw II\", un enfermo y desesperado John Kramer viaja a México para someterse a un tratamiento médico arriesgado y experimental con la esperanza de encontrar una cura para su cáncer, pero descubre que todo forma parte de una operación con el fin de estafar a  los más desesperados.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt21807222",
+    "trailers": [
+      {
+        "source": "nPdsbMhfEsM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Saw X (BonusFeaturesDVD)",
+        "description": "Saw X (2023) | “Reawakening” 2.5 Hour Behind-the-Scenes Documentary"
+      },
+      {
+        "source": "w0Aq7IoHxmo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Oficial"
+      },
+      {
+        "source": "t3PzUo4P21c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "UqcGdmJJVTY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip - 'Get it Together'"
+      },
+      {
+        "source": "fJPuTsKmA8A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip - 'Mateo’s Trap'"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nPdsbMhfEsM",
+        "title": "Making Of — Saw X (BonusFeaturesDVD)",
+        "description": "Saw X (2023) | “Reawakening” 2.5 Hour Behind-the-Scenes Documentary"
+      },
+      {
+        "ytId": "w0Aq7IoHxmo",
+        "title": "Trailer Oficial"
+      },
+      {
+        "ytId": "t3PzUo4P21c",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "UqcGdmJJVTY",
+        "title": "Official Clip - 'Get it Together'"
+      },
+      {
+        "ytId": "fJPuTsKmA8A",
+        "title": "Official Clip - 'Mateo’s Trap'"
+      }
+    ]
+  }
+}

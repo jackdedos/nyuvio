@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt1490017",
+    "type": "movie",
+    "name": "La LEGO película",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/faKcUazMUagPhx9N3kKNaUCrES4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
+    "releaseInfo": "2014",
+    "description": "Año 11\n\nPelícula basada en los clásicos juguetes LEGO. Emmet, el protagonista de la película, trabaja como constructor en la ciudad Lego, pero sus conocimientos de construcción no van más allá de colocar las fichas atendiendo pormenorizadamente las instrucciones de edificación. Sin embargo, sin saber cómo ni por qué, Emmet es confundido con un 'MasterBuilder' e introducido como cabecilla de una misión que tiene por objetivo evitar que un malvado acabe con la ciudad de bloques. Por suerte, los habitantes de tan atípico lugar no están solos. Los mismísimos Superman y Batman han tomado la forma de muñecos Lego para tomar parte de esta gran aventura.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1490017",
+    "trailers": [
+      {
+        "source": "1XdCw4oM_Ts",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La LEGO película (ContenidoExtra)",
+        "description": "Como se hizo: La Lego Película (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "5keczOhu0AU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La LEGO película - Tráiler Teaser Oficial en español HD"
+      },
+      {
+        "source": "fZ_JOBCLF-I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Main Trailer"
+      },
+      {
+        "source": "Yj4GeCk5SBk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "HD Trailer 2"
+      },
+      {
+        "source": "lPnY2NjSjrg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1XdCw4oM_Ts",
+        "title": "Making Of — La LEGO película (ContenidoExtra)",
+        "description": "Como se hizo: La Lego Película (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "5keczOhu0AU",
+        "title": "La LEGO película - Tráiler Teaser Oficial en español HD"
+      },
+      {
+        "ytId": "fZ_JOBCLF-I",
+        "title": "Official Main Trailer"
+      },
+      {
+        "ytId": "Yj4GeCk5SBk",
+        "title": "HD Trailer 2"
+      },
+      {
+        "ytId": "lPnY2NjSjrg",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

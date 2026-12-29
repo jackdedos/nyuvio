@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "id": "tt2180411",
+    "type": "movie",
+    "name": "Into the Woods",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nf27raN8XSqYWAaaRFnlfU8uTws.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qF938YRj7RoYkjwOsXFDNYf907J.jpg",
+    "releaseInfo": "2014",
+    "description": "Versión moderna de varios cuentos de los hermanos Grimm que entrelaza las tramas de algunas historias seleccionadas y explora las consecuencias de los deseos y las inquietudes de los personajes. Un musical que sigue los cuentos clásicos de Cenicienta, Caperucita Roja, Jack y las judías mágicas y Rapunzel. Todos ellos se combinan en una historia original que protagonizan un panadero y su esposa, su deseo de formar una familia y su interacción con la bruja que les ha echado una maldición.",
+    "genres": [
+      "Fantasía",
+      "Comedia"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt2180411",
+    "trailers": [
+      {
+        "source": "PgdtdSzWKWE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Into the Woods (Parte 1/6 — Hay algo acerca del bosque, ContenidoExtra)",
+        "description": "Como se hizo:  Into The Woods - Parte 1/6 - Hay algo acerca del bosque (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "w97LyDcU3OU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Into the Woods (Parte 2/6 — Un reparto que vale oro, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 2/6 - Un reparto que vale oro (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "PvOnoCftKGg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Into the Woods (Parte 3/6 — Del escenario a la pantalla, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 3/6 - Del escenario a la pantalla (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "fbo2sAxPTX8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Into the Woods (Parte 4/6 — La magia del bosque, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 4/6 -  La magia del bosque (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "TeeFWSXQLWc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Into the Woods (Parte 5/6 — Diseñando el bosque, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 5/6 - Diseñando el bosque  (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "fM78ALdBe4U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Into the Woods (Parte 6/6 — Los trajes del bosque, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 6/6 - Los trajes del bosque (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "fEPCeIVrCWM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney España | Into the Woods | Segundo tráiler"
+      },
+      {
+        "source": "dRgr7itwgak",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Full Trailer"
+      },
+      {
+        "source": "aasECsxrSzQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Meryl Streep - Last Midnight (From “Into the Woods”)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PgdtdSzWKWE",
+        "title": "Making Of — Into the Woods (Parte 1/6 — Hay algo acerca del bosque, ContenidoExtra)",
+        "description": "Como se hizo:  Into The Woods - Parte 1/6 - Hay algo acerca del bosque (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "w97LyDcU3OU",
+        "title": "Making Of — Into the Woods (Parte 2/6 — Un reparto que vale oro, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 2/6 - Un reparto que vale oro (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "PvOnoCftKGg",
+        "title": "Making Of — Into the Woods (Parte 3/6 — Del escenario a la pantalla, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 3/6 - Del escenario a la pantalla (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "fbo2sAxPTX8",
+        "title": "Making Of — Into the Woods (Parte 4/6 — La magia del bosque, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 4/6 -  La magia del bosque (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "TeeFWSXQLWc",
+        "title": "Making Of — Into the Woods (Parte 5/6 — Diseñando el bosque, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 5/6 - Diseñando el bosque  (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "fM78ALdBe4U",
+        "title": "Making Of — Into the Woods (Parte 6/6 — Los trajes del bosque, ContenidoExtra)",
+        "description": "Como se hizo: Into the Woods - Parte 6/6 - Los trajes del bosque (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "fEPCeIVrCWM",
+        "title": "Disney España | Into the Woods | Segundo tráiler"
+      },
+      {
+        "ytId": "dRgr7itwgak",
+        "title": "Official Full Trailer"
+      },
+      {
+        "ytId": "aasECsxrSzQ",
+        "title": "Meryl Streep - Last Midnight (From “Into the Woods”)"
+      }
+    ]
+  }
+}

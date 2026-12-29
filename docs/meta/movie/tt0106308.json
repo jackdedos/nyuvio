@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0106308",
+    "type": "movie",
+    "name": "El ejército de las tinieblas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aWko0iXOEbqvWZa8NVKrUbBMJYy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8WIufsaJgm7VWgAc5ALWdJ8v2kB.jpg",
+    "releaseInfo": "1992",
+    "description": "Inglaterra, siglo XIII. Las fuerzas del mal ejercen su reinado en la Edad Media. Valerosos caballeros se disponen a entrar en desigual batalla, mientras que los atemorizados campesinos se refugian tras los muros del castillo. Todo cambia con la inesperada llegada de un nuevo héroe, provisto de sofisticadas armas, que dice provenir del siglo XX.",
+    "genres": [
+      "Fantasía",
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0106308",
+    "trailers": [
+      {
+        "source": "vtutH2pK1kQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El ejército de las tinieblas (BonusFeaturesDVD)",
+        "description": "Army of Darkness (1992) | DVD Bonus Features (EDITED)"
+      },
+      {
+        "source": "UHZQEtG8xYo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "-aKekaoqcSM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ash Introduces the Boomstick to Medieval England"
+      },
+      {
+        "source": "dMwkNcdIO9Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip 1"
+      },
+      {
+        "source": "KGMiRkY8a3w",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vtutH2pK1kQ",
+        "title": "Making Of — El ejército de las tinieblas (BonusFeaturesDVD)",
+        "description": "Army of Darkness (1992) | DVD Bonus Features (EDITED)"
+      },
+      {
+        "ytId": "UHZQEtG8xYo",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "-aKekaoqcSM",
+        "title": "Ash Introduces the Boomstick to Medieval England"
+      },
+      {
+        "ytId": "dMwkNcdIO9Y",
+        "title": "Clip 1"
+      },
+      {
+        "ytId": "KGMiRkY8a3w",
+        "title": "Clip 2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "id": "tt1430132",
+    "type": "movie",
+    "name": "Lobezno inmortal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xsdBlh5Rg673dRmIblDZchuicWi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bEAQfLTykGg232kJogBlxRYaRqU.jpg",
+    "releaseInfo": "2013",
+    "description": "Lobezno investiga su pasado dentro del crimen organizado japonés haciendo frente a samuráis, yakuzas, ronins, ninjas y un gran robot llamado Silver Samurai.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt1430132",
+    "trailers": [
+      {
+        "source": "iyooUsi_UYA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lobezno inmortal (Alternate Ending, Special Features)",
+        "description": "The Wolverine Alternate Ending"
+      },
+      {
+        "source": "ppLpt9VN-kk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lobezno inmortal (Path of a Ronin, Special Features)",
+        "description": "The Wolverine Path of a Ronin"
+      },
+      {
+        "source": "mxp48LElPQs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lobezno inmortal (X Men Days of Future Past Set Tour, Special Features)",
+        "description": "The Wolverine X Men Days of Future Past Set Tour"
+      },
+      {
+        "source": "KcQqwEFjWkw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Lobezno inmortal - Trailer final en español (HD)"
+      },
+      {
+        "source": "DwG56k6VGOE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "u1VCP3O8wG0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iyooUsi_UYA",
+        "title": "Making Of — Lobezno inmortal (Alternate Ending, Special Features)",
+        "description": "The Wolverine Alternate Ending"
+      },
+      {
+        "ytId": "ppLpt9VN-kk",
+        "title": "Making Of — Lobezno inmortal (Path of a Ronin, Special Features)",
+        "description": "The Wolverine Path of a Ronin"
+      },
+      {
+        "ytId": "mxp48LElPQs",
+        "title": "Making Of — Lobezno inmortal (X Men Days of Future Past Set Tour, Special Features)",
+        "description": "The Wolverine X Men Days of Future Past Set Tour"
+      },
+      {
+        "ytId": "KcQqwEFjWkw",
+        "title": "Lobezno inmortal - Trailer final en español (HD)"
+      },
+      {
+        "ytId": "DwG56k6VGOE",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "u1VCP3O8wG0",
+        "title": "Official Trailer 1"
+      }
+    ]
+  }
+}

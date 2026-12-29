@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt2883512",
+    "type": "movie",
+    "name": "Chef",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2EX14VOyfMMlMMAFivRO78Ts81s.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/igVNCpS132rOqrnDsrVYW5HCIsM.jpg",
+    "releaseInfo": "2014",
+    "description": "Tras perder su trabajo en un restaurante, el chef Casper comienza desde cero abriendo un negocio de comida en un camión. De esta forma intenta recuperar su vena creativa y mejorar su situación profesional en un momento en el que ha perdido todo el prestigio que tenía. Sin embargo, las circunstancias no se lo ponen nada fácil. Al mismo tiempo, el protagonista también intenta volver a juntar a su familia, de la que se había distanciado.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt2883512",
+    "trailers": [
+      {
+        "source": "IUkqxbZeJfA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Chef (Deleted Scenes, Special Features)",
+        "description": "Chef Deleted Scenes"
+      },
+      {
+        "source": "vEgN0NAsYQ4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "#CHEF. Tráiler oficial. Ya en cines. Sony Pictures España"
+      },
+      {
+        "source": "GO4gFillQOc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "5xlHJAEaf-s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "c0F-dzCw4NI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Chef - Trailer - NOW on Blu-ray, DVD & Digital HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IUkqxbZeJfA",
+        "title": "Making Of — Chef (Deleted Scenes, Special Features)",
+        "description": "Chef Deleted Scenes"
+      },
+      {
+        "ytId": "vEgN0NAsYQ4",
+        "title": "#CHEF. Tráiler oficial. Ya en cines. Sony Pictures España"
+      },
+      {
+        "ytId": "GO4gFillQOc",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "5xlHJAEaf-s",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "c0F-dzCw4NI",
+        "title": "Chef - Trailer - NOW on Blu-ray, DVD & Digital HD"
+      }
+    ]
+  }
+}

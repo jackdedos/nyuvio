@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0155975",
+    "type": "movie",
+    "name": "Psycho (Psicosis)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7bC3tMBjAfwT0rOaRuxzgLSweFG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8mxJjrPymsCg4rJxmVNjXByQ2ee.jpg",
+    "releaseInfo": "1998",
+    "description": "Huyendo de la justicia, Marion Crane se refugia en el motel de Norman Bates, un hombre oscuro cuyas víctimas van cayendo en las misteriosas redes de su madre. Marion será la próxima. Su desaparición hará que su hermana y un detective privado emprendan su búsqueda. Remake del clásico de Hitchcock.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "5.1",
+    "imdb_id": "tt0155975",
+    "trailers": [
+      {
+        "source": "iD-G3t8pWno",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Psycho (Psicosis) (BonusFeaturesDVD)",
+        "description": "Psycho (1998 Remake) | Psycho Path, the Behind the Scenes documentary from the DVD (Bonus Features)"
+      },
+      {
+        "source": "p0QkvHCfg7w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "odnklImaWgk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip 1: She Needs Me"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iD-G3t8pWno",
+        "title": "Making Of — Psycho (Psicosis) (BonusFeaturesDVD)",
+        "description": "Psycho (1998 Remake) | Psycho Path, the Behind the Scenes documentary from the DVD (Bonus Features)"
+      },
+      {
+        "ytId": "p0QkvHCfg7w",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "odnklImaWgk",
+        "title": "Clip 1: She Needs Me"
+      }
+    ]
+  }
+}

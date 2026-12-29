@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "tt1583421",
+    "type": "movie",
+    "name": "G.I. Joe II. La venganza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/heX1PtYdzXgfYpEnuWtRqc4rH4x.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pEhXq18GVe1dg2ltplcxtGWfSje.jpg",
+    "releaseInfo": "2013",
+    "description": "En esta ocasión, los G.I Joes no solo tendrán que luchar contra su enemigo mortal, Cobra, sino que además se verán obligados a lidiar con las amenazas de dentro del gobierno que ponen en peligro su propia existencia.Dirigida por Jon M. Chu, y producida por Lorenzo di Bonaventura y Brian Goldner, con un guión de Rhett Reese y Paul Wernick. Basada en los personajes de G.I. Joe® de Hasbro.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt1583421",
+    "trailers": [
+      {
+        "source": "UhxSDhfc1II",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — G.I. Joe II. La venganza (G.I. Joe Retaliation Deleted Scenes, Special Features)",
+        "description": "G.I. Joe Retaliation Deleted Scenes"
+      },
+      {
+        "source": "beh6otDVewQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — G.I. Joe II. La venganza (G.I. Joe Retaliation G.I. Joe Declassified, Special Features)",
+        "description": "G.I. Joe Retaliation G.I. Joe Declassified"
+      },
+      {
+        "source": "YxIvZmt8lFs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "GI JOE 2 - La venganza | Trailer Español | Castellano"
+      },
+      {
+        "source": "2vAo4rJPqQ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UhxSDhfc1II",
+        "title": "Making Of — G.I. Joe II. La venganza (G.I. Joe Retaliation Deleted Scenes, Special Features)",
+        "description": "G.I. Joe Retaliation Deleted Scenes"
+      },
+      {
+        "ytId": "beh6otDVewQ",
+        "title": "Making Of — G.I. Joe II. La venganza (G.I. Joe Retaliation G.I. Joe Declassified, Special Features)",
+        "description": "G.I. Joe Retaliation G.I. Joe Declassified"
+      },
+      {
+        "ytId": "YxIvZmt8lFs",
+        "title": "GI JOE 2 - La venganza | Trailer Español | Castellano"
+      },
+      {
+        "ytId": "2vAo4rJPqQ4",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

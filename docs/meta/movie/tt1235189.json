@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt1235189",
+    "type": "movie",
+    "name": "Blanco escurridizo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6l5er67fDAheoj792TWjAgUdgL4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/TYtLt2X6ju8exHGddwKPuU8crW.jpg",
+    "releaseInfo": "2010",
+    "description": "Un veterano asesino a sueldo (Bill Nighy) espera retirarse después de su último trabajo, pero cuando se enamora de una joven y atractiva ladrona (Emily Blunt) olvidará sus planes de jubilación.",
+    "genres": [
+      "Acción",
+      "Comedia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1235189",
+    "trailers": [
+      {
+        "source": "pFFdk12uBuA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Blanco escurridizo (Special Features)",
+        "description": "Wild Target On Target with Emily Blunt"
+      },
+      {
+        "source": "PmS3ePcA6VU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pFFdk12uBuA",
+        "title": "Making Of — Blanco escurridizo (Special Features)",
+        "description": "Wild Target On Target with Emily Blunt"
+      },
+      {
+        "ytId": "PmS3ePcA6VU",
+        "title": "Official UK Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt2294629",
+    "type": "movie",
+    "name": "Frozen: El reino del hielo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sGNuWC4BwqOB4l0tkbKwLy70tXC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+    "releaseInfo": "2013",
+    "description": "Cuando una profecía condena a un reino a un invierno eterno, Anna, una joven optimista se une a un temerario montañero llamado Kristoff y a su compinche el reno Sven. Juntos emprenden un viaje épico en busca de Elsa, hermana de Anna y reina de Las Nieves para poner fin al gélido hechizo.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt2294629",
+    "trailers": [
+      {
+        "source": "5qGS-ieXFxc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Frozen: El reino del hielo (ContenidoExtra)",
+        "description": "Como se hizo: Frozen - Descongelado: El Viaje de Disney de Hans Christian Andersen a Frozen (SUB)"
+      },
+      {
+        "source": "QTvcYow0Z5U",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney España | Frozen, el reino del hielo | Nuevo tráiler"
+      },
+      {
+        "source": "XW6sBY4zMy0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Frozen: Una Aventura Congelada  - Trailer Oficial - Español Latino - 2013 - HD"
+      },
+      {
+        "source": "TbQm5doF_Uc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ssVnSg2jwUw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Snowball Fight"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5qGS-ieXFxc",
+        "title": "Making Of — Frozen: El reino del hielo (ContenidoExtra)",
+        "description": "Como se hizo: Frozen - Descongelado: El Viaje de Disney de Hans Christian Andersen a Frozen (SUB)"
+      },
+      {
+        "ytId": "QTvcYow0Z5U",
+        "title": "Disney España | Frozen, el reino del hielo | Nuevo tráiler"
+      },
+      {
+        "ytId": "XW6sBY4zMy0",
+        "title": "Frozen: Una Aventura Congelada  - Trailer Oficial - Español Latino - 2013 - HD"
+      },
+      {
+        "ytId": "TbQm5doF_Uc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ssVnSg2jwUw",
+        "title": "Snowball Fight"
+      }
+    ]
+  }
+}

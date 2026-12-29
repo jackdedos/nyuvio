@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt1211837",
+    "type": "movie",
+    "name": "Doctor Strange",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wJEZI3PWyMW7qcW6n9jyCh7Cclf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
+    "releaseInfo": "2016",
+    "description": "La vida del famoso neurocirujano Stephen Strange cambia radicalmente cuando un accidente le impide el uso de sus manos y se ve forzado a buscar una cura en un misterioso enclave. Inmediatamente aprende que no solo es un sanatorio... es también el frente de batalla contra oscuras fuerzas, y debe elegir entre volver a su antigua vida o defender al mundo como el más poderoso hechicero del momento. Algunas secuencias o formas con luces parpadeantes pueden afectar a los espectadores fotosensibles.",
+    "genres": [
+      "Fantasía",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1211837",
+    "trailers": [
+      {
+        "source": "S4WFmH_Wi3I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Doctor Strange (ContenidoExtra)",
+        "description": "Como se hizo: Doctor Strange (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "E9qpCyNjHMI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Doctor Strange (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Doctor Strange - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "PqTILYUNU3s",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Doctor Strange de Marvel | Segundo tráiler oficial en español | HD"
+      },
+      {
+        "source": "HSzx-zryEgM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "Lt-U_t2pUHI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "ZLJ-a1t0u70",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Legacy TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "S4WFmH_Wi3I",
+        "title": "Making Of — Doctor Strange (ContenidoExtra)",
+        "description": "Como se hizo: Doctor Strange (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "E9qpCyNjHMI",
+        "title": "Making Of — Doctor Strange (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Doctor Strange - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "PqTILYUNU3s",
+        "title": "Doctor Strange de Marvel | Segundo tráiler oficial en español | HD"
+      },
+      {
+        "ytId": "HSzx-zryEgM",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "Lt-U_t2pUHI",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "ZLJ-a1t0u70",
+        "title": "Legacy TV Spot"
+      }
+    ]
+  }
+}

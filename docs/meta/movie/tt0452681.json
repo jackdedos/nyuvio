@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0452681",
+    "type": "movie",
+    "name": "Santa Claus 3: Por una Navidad sin frío",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k52QsJelqWajXPFSnclMCxMaSTQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dKOAAR2DY2zS7rQY2Qo7QO4IN4r.jpg",
+    "releaseInfo": "2006",
+    "description": "Santa (Tim Allen), también el hombre corriente Scott Calvin, se enfrenta a una doble tarea: cómo mantener unida y feliz a su nueva familia, y cómo parar a Jack Frost (Martin Short) en su vil intento de destruir la Navidad. Aun a riesgo de revelar la ubicación secreta del Polo Norte, Scott invita a sus suegros (Ann-Margret y Alan Arkin) a compartir las vacaciones navideñas con él y su mujer Carol (Elizabeth Mitchell). A esta aventura se une la extensa familia de Scott: su hijo Charlie (Eric Lloyd), su ex mujer Laura Miller (Wendy Crewson), su marido, Neil Miller (Judge Reinhold) y su hija, Lucy (Liliana Mumy), que junto con el elfo Curtis (Spencer Breslin), tratarán de frustrar los planes de Jack Frost para hacerse con el control del Polo Norte...",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0452681",
+    "trailers": [
+      {
+        "source": "ajtGLSDkjqk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause Alternate Opening, Special Features)",
+        "description": "Santa Clause 3 The Escape Clause Alternate Opening"
+      },
+      {
+        "source": "FDYmcGRMHRg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause Blooper Reel, Special Features)",
+        "description": "Santa Clause 3 The Escape Clause Blooper Reel"
+      },
+      {
+        "source": "rphPbczUtSk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause Jack Frost & Mrs Claus..., Special Features)",
+        "description": "Santa Clause 3 The Escape Clause Jack Frost & Mrs Claus A Very Different Look"
+      },
+      {
+        "source": "-06LD8llX-A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause Movie Magic Visual Eff..., Special Features)",
+        "description": "Santa Clause 3 The Escape Clause Movie Magic Visual Effects Secrets"
+      },
+      {
+        "source": "gldYvmczxbE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause The New Comedians On t..., Special Features)",
+        "description": "Santa Clause 3 The Escape Clause The New Comedians On the Set with Tim & Marty"
+      },
+      {
+        "source": "HjVr7g9lLTQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Santa Clause 3: The Escape Clause"
+      },
+      {
+        "source": "jpyBrTSUO5k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Santa Clause 3: The Escape Clause (2006) Official Trailer"
+      },
+      {
+        "source": "-XxARMi9ep8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Santa Clause 3 - North Pole, North Pole"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ajtGLSDkjqk",
+        "title": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause Alternate Opening, Special Features)",
+        "description": "Santa Clause 3 The Escape Clause Alternate Opening"
+      },
+      {
+        "ytId": "FDYmcGRMHRg",
+        "title": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause Blooper Reel, Special Features)",
+        "description": "Santa Clause 3 The Escape Clause Blooper Reel"
+      },
+      {
+        "ytId": "rphPbczUtSk",
+        "title": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause Jack Frost & Mrs Claus..., Special Features)",
+        "description": "Santa Clause 3 The Escape Clause Jack Frost & Mrs Claus A Very Different Look"
+      },
+      {
+        "ytId": "-06LD8llX-A",
+        "title": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause Movie Magic Visual Eff..., Special Features)",
+        "description": "Santa Clause 3 The Escape Clause Movie Magic Visual Effects Secrets"
+      },
+      {
+        "ytId": "gldYvmczxbE",
+        "title": "Making Of — Santa Claus 3: Por una Navidad sin frío (Santa Clause 3 The Escape Clause The New Comedians On t..., Special Features)",
+        "description": "Santa Clause 3 The Escape Clause The New Comedians On the Set with Tim & Marty"
+      },
+      {
+        "ytId": "HjVr7g9lLTQ",
+        "title": "Santa Clause 3: The Escape Clause"
+      },
+      {
+        "ytId": "jpyBrTSUO5k",
+        "title": "The Santa Clause 3: The Escape Clause (2006) Official Trailer"
+      },
+      {
+        "ytId": "-XxARMi9ep8",
+        "title": "Santa Clause 3 - North Pole, North Pole"
+      }
+    ]
+  }
+}

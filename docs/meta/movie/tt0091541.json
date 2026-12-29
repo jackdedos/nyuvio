@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0091541",
+    "type": "movie",
+    "name": "Esta casa es una ruina",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1BdmGWfd2G7t54zYE4kixlmdhWj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2C2kUFxhs5u2G9xeg4KQ0FZvFFA.jpg",
+    "releaseInfo": "1986",
+    "description": "Anna es una joven y atractiva violinista que, con su novio Walter, vive provisionalmente en el apartamento de su ex-marido, un famoso director de orquesta. De repente, éste aparece en la casa y la pareja tiene que buscar otra residencia. Walter recurre a su amigo Jack, agente de la propiedad, que le proporciona una auténtica ganga en las afueras de la ciudad.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0091541",
+    "trailers": [
+      {
+        "source": "9w3MTveTyvE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Esta casa es una ruina (BonusFeaturesDVD)",
+        "description": "The Money Pit (1986) | Making Of Featurette with Tom Hanks &  Shelley Long (Bonus Features)"
+      },
+      {
+        "source": "ZO8svUiRDNE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "6PH3xFUsih8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Money Pit | Tom Hanks Moves Into the House from Hell"
+      },
+      {
+        "source": "y3tQsQ_Dpd0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Money Pit ≣ 1986 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9w3MTveTyvE",
+        "title": "Making Of — Esta casa es una ruina (BonusFeaturesDVD)",
+        "description": "The Money Pit (1986) | Making Of Featurette with Tom Hanks &  Shelley Long (Bonus Features)"
+      },
+      {
+        "ytId": "ZO8svUiRDNE",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "6PH3xFUsih8",
+        "title": "The Money Pit | Tom Hanks Moves Into the House from Hell"
+      },
+      {
+        "ytId": "y3tQsQ_Dpd0",
+        "title": "The Money Pit ≣ 1986 ≣ Trailer"
+      }
+    ]
+  }
+}

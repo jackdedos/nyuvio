@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "tt2281587",
+    "type": "movie",
+    "name": "El tour de los Muppets",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iMOk0PG1X4hJJdXbHq6nWnHgF2I.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/afH2HkgBAumobWx47ujESuRtLCr.jpg",
+    "releaseInfo": "2014",
+    "description": "Los Teleñecos regresan a la gran pantalla otra vez, para cautivar de nuevo a los más pequeños. En esta segunda entrega, el caos sigue a los Teleñecos a cualquier lugar donde vayan, hasta que sin quererlo, se ven envueltos en un gran enredo con un grupo de malhechores dirigido por Constantine, al que llaman el 'Delincuente número uno del mundo' quien tiene un gran parecido con Kermit y su miedoso y cobarde aliado Dominic, (al que llaman 'Número dos'), interpretado por Ricky Gervais",
+    "genres": [
+      "Comedia",
+      "Aventura",
+      "Crimen",
+      "Familia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt2281587",
+    "trailers": [
+      {
+        "source": "RTGTExQIXEg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El tour de los Muppets (Cast Q&A at Facebook HQ, BonusFeaturesDVD)",
+        "description": "Muppets Most Wanted (2014) | Cast Q&A at Facebook HQ (Bonus Features)"
+      },
+      {
+        "source": "tdvJi-qnlsY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El tour de los Muppets (The Longer Longest Blooper Reel in Muppets History!, BonusFeaturesDVD)",
+        "description": "Muppets Most Wanted (2014) | The Longer Longest Blooper Reel in Muppets History!"
+      },
+      {
+        "source": "IKqro-Uorxc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney España | El Tour de Los Muppets - Tráiler"
+      },
+      {
+        "source": "Vcw2Aje5KU0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RTGTExQIXEg",
+        "title": "Making Of — El tour de los Muppets (Cast Q&A at Facebook HQ, BonusFeaturesDVD)",
+        "description": "Muppets Most Wanted (2014) | Cast Q&A at Facebook HQ (Bonus Features)"
+      },
+      {
+        "ytId": "tdvJi-qnlsY",
+        "title": "Making Of — El tour de los Muppets (The Longer Longest Blooper Reel in Muppets History!, BonusFeaturesDVD)",
+        "description": "Muppets Most Wanted (2014) | The Longer Longest Blooper Reel in Muppets History!"
+      },
+      {
+        "ytId": "IKqro-Uorxc",
+        "title": "Disney España | El Tour de Los Muppets - Tráiler"
+      },
+      {
+        "ytId": "Vcw2Aje5KU0",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

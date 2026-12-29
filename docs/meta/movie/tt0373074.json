@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "id": "tt0373074",
+    "type": "movie",
+    "name": "Kung Fu Sion",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cMVfbypyu34ckTBgMsoRT92j2pN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qKNFMQ1BKFkwbnxqavPRMwonaHq.jpg",
+    "releaseInfo": "2004",
+    "description": "Ambientada en el caos de la China prerrevolucionaria, un ladrón de poca monta, Sing (Ste-phen Chow), aspira a ser uno de los crueles y sofisticados miembros de la Banda del Hacha cuyas actividades ilegales ensombrecen la ciudad. Sing intenta extorsionar a uno de los habitantes de un complejo de apartamentos llamado 'Pig Sty Alley', pero los vecinos no son lo que parecen. Sin pretenderlo, los cómicos intentos de intimidación de Sing atraen a la Banda del Hacha, desencadenando una serie de sucesos que enfrentan cara a cara los dos mundos tan diferentes. Mientras los habitantes de Pig Sty luchan por sus vidas, el choque de titanes de kung fu que sigue desentierra algunos maestros legendarios de artes marciales.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Crimen",
+      "Fantasía"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0373074",
+    "trailers": [
+      {
+        "source": "ZzKTeOZhzGs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Kung Fu Sion (Deleted Scenes, Special Features)",
+        "description": "Kung Fu Hustle Deleted Scenes"
+      },
+      {
+        "source": "riqU36xBZik",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Kung Fu Sion (Gag Reel, Special Features)",
+        "description": "Kung Fu Hustle Gag Reel"
+      },
+      {
+        "source": "YijCyDuLxPA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Kung Fu Sion (Interview with Steven Chow, Special Features)",
+        "description": "Kung Fu Hustle Interview with Steven Chow"
+      },
+      {
+        "source": "nGr6qPloKes",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Kung Fu Sion (The Making of, Special Features)",
+        "description": "Kung Fu Hustle The Making of"
+      },
+      {
+        "source": "zHq3Op49ZYI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Kung Fu Hustle Trailer"
+      },
+      {
+        "source": "bcmQtmWjIdg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Beginning of the Pigsty Alley Fight Sequence (Scene)"
+      },
+      {
+        "source": "dXwe50x2K00",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Landlady Chases Down Sing After Having Knives Throw at Him (Scene)"
+      },
+      {
+        "source": "-m3IB7N_PRk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Kung Fu Hustle - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZzKTeOZhzGs",
+        "title": "Making Of — Kung Fu Sion (Deleted Scenes, Special Features)",
+        "description": "Kung Fu Hustle Deleted Scenes"
+      },
+      {
+        "ytId": "riqU36xBZik",
+        "title": "Making Of — Kung Fu Sion (Gag Reel, Special Features)",
+        "description": "Kung Fu Hustle Gag Reel"
+      },
+      {
+        "ytId": "YijCyDuLxPA",
+        "title": "Making Of — Kung Fu Sion (Interview with Steven Chow, Special Features)",
+        "description": "Kung Fu Hustle Interview with Steven Chow"
+      },
+      {
+        "ytId": "nGr6qPloKes",
+        "title": "Making Of — Kung Fu Sion (The Making of, Special Features)",
+        "description": "Kung Fu Hustle The Making of"
+      },
+      {
+        "ytId": "zHq3Op49ZYI",
+        "title": "Kung Fu Hustle Trailer"
+      },
+      {
+        "ytId": "bcmQtmWjIdg",
+        "title": "Beginning of the Pigsty Alley Fight Sequence (Scene)"
+      },
+      {
+        "ytId": "dXwe50x2K00",
+        "title": "The Landlady Chases Down Sing After Having Knives Throw at Him (Scene)"
+      },
+      {
+        "ytId": "-m3IB7N_PRk",
+        "title": "Kung Fu Hustle - Trailer"
+      }
+    ]
+  }
+}

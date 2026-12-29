@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt4520988",
+    "type": "movie",
+    "name": "Frozen 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jnFCk7qGGWop2DgfnJXeKLZFuBq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AoSZyb37ljMAxw0RdeQEBHKtgcc.jpg",
+    "releaseInfo": "2019",
+    "description": "¿Por qué nació Elsa con poderes mágicos? La respuesta le está llamando y amenaza su reino. Junto con Anna, Kristoff, Olaf y Sven emprenderá un viaje peligroso e inolvidable. En 'Frozen: El Reino del Hielo', Elsa temía que sus poderes fueran demasiado para el mundo. En 'Frozen 2', deseará que sean suficientes.",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt4520988",
+    "trailers": [
+      {
+        "source": "22w7zYhF_sE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Frozen 2 (ContenidoExtra)",
+        "description": "Como se hizo: Frozen II - Los Espiritus (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "I-oJ5QjrX9M",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Frozen 2 de Disney | Nuevo Tráiler Oficial en español | HD"
+      },
+      {
+        "source": "lpEJVgysiWs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Frozen 2 de Disney | Tráiler Extendido Oficial en español | HD"
+      },
+      {
+        "source": "CjA5qh_5UHM",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Frozen 2 de Disney | Teaser Tráiler Oficial en español | HD"
+      },
+      {
+        "source": "vSKlICmmi98",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Into The Unknown\" Special Look"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "22w7zYhF_sE",
+        "title": "Making Of — Frozen 2 (ContenidoExtra)",
+        "description": "Como se hizo: Frozen II - Los Espiritus (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "I-oJ5QjrX9M",
+        "title": "Frozen 2 de Disney | Nuevo Tráiler Oficial en español | HD"
+      },
+      {
+        "ytId": "lpEJVgysiWs",
+        "title": "Frozen 2 de Disney | Tráiler Extendido Oficial en español | HD"
+      },
+      {
+        "ytId": "CjA5qh_5UHM",
+        "title": "Frozen 2 de Disney | Teaser Tráiler Oficial en español | HD"
+      },
+      {
+        "ytId": "vSKlICmmi98",
+        "title": "\"Into The Unknown\" Special Look"
+      }
+    ]
+  }
+}

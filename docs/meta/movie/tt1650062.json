@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1650062",
+    "type": "movie",
+    "name": "Super 8",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8UNEMZ2kMu8mX5FGj25AFkRvQl2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x6Dr9i6vhWICxs7hnX2BakcMtPd.jpg",
+    "releaseInfo": "2011",
+    "description": "Año 1979, en un pequeño pueblo de Ohio. Joe Lamb (Joel Courtney) es un muchacho que ha perdido a su madre en un accidente y que vive con su padre policía (Kyle Chandler). Comenzado el verano, y mientras rueda una película de zombis en Super 8 con sus amigos -y sobre todo con la bella Alice Dainard (Elle Fanning)-, Joe observa cómo una camioneta se estrella contra un tren de mercancías, provocando su descarrilamiento y un terrible accidente. A partir de ese momento cosas extrañas e inexplicables comienzan a suceder en el pueblo.",
+    "genres": [
+      "Suspense",
+      "Ciencia ficción",
+      "Misterio"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt1650062",
+    "trailers": [
+      {
+        "source": "oGH-0dZ9rzA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Super 8 (ContenidoExtra)",
+        "description": "Como se hizo: Super 8 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "89u6eSBSZmw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Super 8 | Tráiler Oficial Español | J.J. Abrams | Paramount Pictures Spain"
+      },
+      {
+        "source": "zydoT3c6pOQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SUPER 8 - Trailer 2 Subtitulado Español - FULL HD"
+      },
+      {
+        "source": "US1E9i6BpUw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "AQiid5Vffwk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oGH-0dZ9rzA",
+        "title": "Making Of — Super 8 (ContenidoExtra)",
+        "description": "Como se hizo: Super 8 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "89u6eSBSZmw",
+        "title": "Super 8 | Tráiler Oficial Español | J.J. Abrams | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "zydoT3c6pOQ",
+        "title": "SUPER 8 - Trailer 2 Subtitulado Español - FULL HD"
+      },
+      {
+        "ytId": "US1E9i6BpUw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "AQiid5Vffwk",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

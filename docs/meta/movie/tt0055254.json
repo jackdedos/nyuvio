@@ -18,6 +18,13 @@
     "imdb_id": "tt0055254",
     "trailers": [
       {
+        "source": "HadTjAaKr1E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 101 dálmatas (ContenidoExtra)",
+        "description": "Como se hizo: 101 Dálmatas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "source": "iIqI72SP4n4",
         "type": "Making Of",
         "lang": "en",
@@ -50,6 +57,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "HadTjAaKr1E",
+        "title": "Making Of — 101 dálmatas (ContenidoExtra)",
+        "description": "Como se hizo: 101 Dálmatas (SUBTITULOS EN ESPAÑOL)"
+      },
       {
         "ytId": "iIqI72SP4n4",
         "title": "Making Of — 101 dálmatas (Serious Feather)",

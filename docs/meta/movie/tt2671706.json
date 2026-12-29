@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "id": "tt2671706",
+    "type": "movie",
+    "name": "Fences",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6rkdzfCLUsxxT2DB8FM7Qnptz3c.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j2kgVOyp4dxlqohU5QJTrDHfbRD.jpg",
+    "releaseInfo": "2016",
+    "description": "En los años 50, un padre afroamericano lucha contra los prejuicios raciales mientras trata de sacar adelante a su familia en una serie de eventos fundamentales en su vida para él y para los suyos.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt2671706",
+    "trailers": [
+      {
+        "source": "eFIBLBlKmWg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Fences (August Wilson's Hill District, Special Features)",
+        "description": "Fences August Wilson's Hill District"
+      },
+      {
+        "source": "l5NuYJ8w8l0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Fences (Building Fences Denzel Washington, Special Features)",
+        "description": "Fences Building Fences Denzel Washington"
+      },
+      {
+        "source": "iWC66uht0u4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Fences (Expanding The Audience From Stage to Screen, Special Features)",
+        "description": "Fences Expanding The Audience From Stage to Screen"
+      },
+      {
+        "source": "ZBxLuEe7CIk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Fences (Playing The Part Rose Maxon, Special Features)",
+        "description": "Fences Playing The Part Rose Maxon"
+      },
+      {
+        "source": "6aMuY5kztKQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Fences (The Company of Fences, Special Features)",
+        "description": "Fences The Company of Fences"
+      },
+      {
+        "source": "F1DQvLyc5Uw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Fences - Trailer español (HD)"
+      },
+      {
+        "source": "spCxVd9ctFs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "a2m6Jvp0bUw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "ZrN5MAYB3kQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eFIBLBlKmWg",
+        "title": "Making Of — Fences (August Wilson's Hill District, Special Features)",
+        "description": "Fences August Wilson's Hill District"
+      },
+      {
+        "ytId": "l5NuYJ8w8l0",
+        "title": "Making Of — Fences (Building Fences Denzel Washington, Special Features)",
+        "description": "Fences Building Fences Denzel Washington"
+      },
+      {
+        "ytId": "iWC66uht0u4",
+        "title": "Making Of — Fences (Expanding The Audience From Stage to Screen, Special Features)",
+        "description": "Fences Expanding The Audience From Stage to Screen"
+      },
+      {
+        "ytId": "ZBxLuEe7CIk",
+        "title": "Making Of — Fences (Playing The Part Rose Maxon, Special Features)",
+        "description": "Fences Playing The Part Rose Maxon"
+      },
+      {
+        "ytId": "6aMuY5kztKQ",
+        "title": "Making Of — Fences (The Company of Fences, Special Features)",
+        "description": "Fences The Company of Fences"
+      },
+      {
+        "ytId": "F1DQvLyc5Uw",
+        "title": "Fences - Trailer español (HD)"
+      },
+      {
+        "ytId": "spCxVd9ctFs",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "a2m6Jvp0bUw",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "ZrN5MAYB3kQ",
+        "title": "UK Trailer 1"
+      }
+    ]
+  }
+}

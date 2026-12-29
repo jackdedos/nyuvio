@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0111477",
+    "type": "movie",
+    "name": "Cautivos en Paradise",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d7Osc2psnmuWnAxrMAyECaqSJN8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jNIqlHr5cYvYbtf5k5PlbsCG0mo.jpg",
+    "releaseInfo": "1994",
+    "description": "Dos hermanos recién salidos de la cárcel se reúnen con un colega y se dirigen a Paradise, en Pennsylvania, para atracar un banco. Allí se encuentran con las personas más amables y amigables que jamás hayan conocido, pero esto puede suponer un obstáculo para sus planes.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Aventura",
+      "Romance"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0111477",
+    "trailers": [
+      {
+        "source": "8K0PqvTVL10",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Cautivos en Paradise (BonusFeaturesDVD)",
+        "description": "Trapped in Paradise (1994) | Beyond the Screen Feature on Cinemax (Bonus Features)"
+      },
+      {
+        "source": "PGHRkervPL4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trapped in Paradise (1994) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8K0PqvTVL10",
+        "title": "Making Of — Cautivos en Paradise (BonusFeaturesDVD)",
+        "description": "Trapped in Paradise (1994) | Beyond the Screen Feature on Cinemax (Bonus Features)"
+      },
+      {
+        "ytId": "PGHRkervPL4",
+        "title": "Trapped in Paradise (1994) Trailer"
+      }
+    ]
+  }
+}

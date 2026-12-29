@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "id": "tt0382932",
+    "type": "movie",
+    "name": "Ratatouille",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nGUelOVetiRpY2wTBMHTbrTIGYC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+    "releaseInfo": "2007",
+    "description": "Remy es una simpática rata que sueña con convertirse en un gran chef francés a pesar de la oposición de su familia y del problema evidente que supone ser una rata en una profesión que detesta a los roedores. El destino lleva entonces a Remy a las alcantarillas de París, pero su situación no podría ser mejor, ya que se encuentra justo debajo de un restaurante que se ha hecho famoso gracias a Auguste Gusteau, una estrella de la cuisine. A pesar del peligro que representa ser un visitante poco común (y desde luego nada deseado) en los fogones de un exquisito restaurante francés, la pasión de Remy por la cocina pone patas arriba el mundo culinario parisino en una agitada y emocionante aventura.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0382932",
+    "trailers": [
+      {
+        "source": "mI1w4NFiUeY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ratatouille (Parte 1, ContenidoExtra)",
+        "description": "Como se hizo: Ratatouille - Parte 1 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "XZVlZjJZJJ0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ratatouille (Parte 2, ContenidoExtra)",
+        "description": "Como se hizo: Ratatouille - Parte 2 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "uIzbxQ9nGUI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Animation Briefings, Special Features)",
+        "description": "Ratatouille Animation Briefings"
+      },
+      {
+        "source": "k2s7yWz77E0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Behind the Swinging Doors, Special Features)",
+        "description": "Ratatouille Behind the Swinging Doors"
+      },
+      {
+        "source": "1izFQjLIwz8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Building Paris, Special Features)",
+        "description": "Ratatouille Building Paris"
+      },
+      {
+        "source": "Q8E25k73QTE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Care & Feeding of Your CG Rat, Special Features)",
+        "description": "Ratatouille Care & Feeding of Your CG Rat"
+      },
+      {
+        "source": "sqQhc0iBWQs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Deleted Scenes, Special Features)",
+        "description": "Ratatouille Deleted Scenes"
+      },
+      {
+        "source": "Uzh58pto98A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Deleted Shots R.I.P., Special Features)",
+        "description": "Ratatouille Deleted Shots R.I.P."
+      },
+      {
+        "source": "QLJW1IiokFo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Fine Food and Film, Special Features)",
+        "description": "Ratatouille Fine Food and Film"
+      },
+      {
+        "source": "glyye878cV4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Good Enough to Eat, Special Features)",
+        "description": "Ratatouille Good Enough to Eat"
+      },
+      {
+        "source": "AEjWcXV-E5A",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (My Dad the Composer a rat.u.ment.ary, Special Features)",
+        "description": "Ratatouille My Dad the Composer a rat.u.ment.ary"
+      },
+      {
+        "source": "jZFxJ7nZfKg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Ratatwodee Old Skool, Special Features)",
+        "description": "Ratatouille Ratatwodee Old Skool"
+      },
+      {
+        "source": "hwqB6KG8aGw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Tiny Rat Cameraman, Special Features)",
+        "description": "Ratatouille Tiny Rat Cameraman"
+      },
+      {
+        "source": "Yu8tp-Jpejg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Where the Color Isn't, Special Features)",
+        "description": "Ratatouille Where the Color Isn't"
+      },
+      {
+        "source": "65r2uv82ez8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ratatouille (Woman in a Man's World, Special Features)",
+        "description": "Ratatouille Woman in a Man's World"
+      },
+      {
+        "source": "b5ZNJoS2RtI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Ratatouille Trailer Español HD"
+      },
+      {
+        "source": "_etmPC2y-Tc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Remy & His Father - Official Clip"
+      },
+      {
+        "source": "xdCCI63WMV0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Perfect Dish - Official Clip"
+      },
+      {
+        "source": "blU9Yhn1kgU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Linguini & Remy’s Hilarious Kitchen Chaos!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mI1w4NFiUeY",
+        "title": "Making Of — Ratatouille (Parte 1, ContenidoExtra)",
+        "description": "Como se hizo: Ratatouille - Parte 1 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "XZVlZjJZJJ0",
+        "title": "Making Of — Ratatouille (Parte 2, ContenidoExtra)",
+        "description": "Como se hizo: Ratatouille - Parte 2 (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "uIzbxQ9nGUI",
+        "title": "Making Of — Ratatouille (Animation Briefings, Special Features)",
+        "description": "Ratatouille Animation Briefings"
+      },
+      {
+        "ytId": "k2s7yWz77E0",
+        "title": "Making Of — Ratatouille (Behind the Swinging Doors, Special Features)",
+        "description": "Ratatouille Behind the Swinging Doors"
+      },
+      {
+        "ytId": "1izFQjLIwz8",
+        "title": "Making Of — Ratatouille (Building Paris, Special Features)",
+        "description": "Ratatouille Building Paris"
+      },
+      {
+        "ytId": "Q8E25k73QTE",
+        "title": "Making Of — Ratatouille (Care & Feeding of Your CG Rat, Special Features)",
+        "description": "Ratatouille Care & Feeding of Your CG Rat"
+      },
+      {
+        "ytId": "sqQhc0iBWQs",
+        "title": "Making Of — Ratatouille (Deleted Scenes, Special Features)",
+        "description": "Ratatouille Deleted Scenes"
+      },
+      {
+        "ytId": "Uzh58pto98A",
+        "title": "Making Of — Ratatouille (Deleted Shots R.I.P., Special Features)",
+        "description": "Ratatouille Deleted Shots R.I.P."
+      },
+      {
+        "ytId": "QLJW1IiokFo",
+        "title": "Making Of — Ratatouille (Fine Food and Film, Special Features)",
+        "description": "Ratatouille Fine Food and Film"
+      },
+      {
+        "ytId": "glyye878cV4",
+        "title": "Making Of — Ratatouille (Good Enough to Eat, Special Features)",
+        "description": "Ratatouille Good Enough to Eat"
+      },
+      {
+        "ytId": "AEjWcXV-E5A",
+        "title": "Making Of — Ratatouille (My Dad the Composer a rat.u.ment.ary, Special Features)",
+        "description": "Ratatouille My Dad the Composer a rat.u.ment.ary"
+      },
+      {
+        "ytId": "jZFxJ7nZfKg",
+        "title": "Making Of — Ratatouille (Ratatwodee Old Skool, Special Features)",
+        "description": "Ratatouille Ratatwodee Old Skool"
+      },
+      {
+        "ytId": "hwqB6KG8aGw",
+        "title": "Making Of — Ratatouille (Tiny Rat Cameraman, Special Features)",
+        "description": "Ratatouille Tiny Rat Cameraman"
+      },
+      {
+        "ytId": "Yu8tp-Jpejg",
+        "title": "Making Of — Ratatouille (Where the Color Isn't, Special Features)",
+        "description": "Ratatouille Where the Color Isn't"
+      },
+      {
+        "ytId": "65r2uv82ez8",
+        "title": "Making Of — Ratatouille (Woman in a Man's World, Special Features)",
+        "description": "Ratatouille Woman in a Man's World"
+      },
+      {
+        "ytId": "b5ZNJoS2RtI",
+        "title": "Ratatouille Trailer Español HD"
+      },
+      {
+        "ytId": "_etmPC2y-Tc",
+        "title": "Remy & His Father - Official Clip"
+      },
+      {
+        "ytId": "xdCCI63WMV0",
+        "title": "The Perfect Dish - Official Clip"
+      },
+      {
+        "ytId": "blU9Yhn1kgU",
+        "title": "Linguini & Remy’s Hilarious Kitchen Chaos!"
+      }
+    ]
+  }
+}

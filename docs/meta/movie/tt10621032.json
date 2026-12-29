@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt10621032",
+    "type": "movie",
+    "name": "Lupin III: The First",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b4evt7gZoCZBl0VlQXhFVOYVDqd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sk5KCRdQ0GVP6fngh03PVkRMBb6.jpg",
+    "releaseInfo": "2019",
+    "description": "El carismático ladrón Arsene Lupin III hace equipo con una mujer llamada Letizia para intentar encontrar y robar el Diario Bresson, un tesoro que ni siquiera su legendario abuelo Arsene Lupin pudo obtener. Esta aventura llevará a Lupin y su pintoresco equipo a revelar una conspiración Nazi, tratar de escapar de la policía e intentar salvar al mundo... Adaptación en animación 3D por ordenador de \"Lupin III\", el aclamado manga creado por Monkey Punch, que se ha convertido en un icono en Japón.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt10621032",
+    "trailers": [
+      {
+        "source": "LNfSc_DIeuM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lupin III: The First (CG Model Gallery, Special Features)",
+        "description": "Lupin III The First CG Model Gallery"
+      },
+      {
+        "source": "H-y5OMaZThg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lupin III: The First (Director and Cast Interviews, Special Features)",
+        "description": "Lupin III The First Director and Cast Interviews"
+      },
+      {
+        "source": "SYcBF6u3-N8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lupin III: The First (English Cast Reunited, Special Features)",
+        "description": "Lupin III The First English Cast Reunited"
+      },
+      {
+        "source": "IFrlBDEisgM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Lupin III: The First (Yellow Carpet, Special Features)",
+        "description": "Lupin III The First Yellow Carpet"
+      },
+      {
+        "source": "Jmo5aMN6iO8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Lupin III The First Tráiler Oficial Español"
+      },
+      {
+        "source": "lOQ8_JOawHo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Lupin III: The First - Tráiler español"
+      },
+      {
+        "source": "SGEOkMTkTmA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lupin III: The First [Official Subtitled Trailer, GKIDS]"
+      },
+      {
+        "source": "6C2ZsWobs68",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lupin III: The First [Official English Trailer, GKIDS]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LNfSc_DIeuM",
+        "title": "Making Of — Lupin III: The First (CG Model Gallery, Special Features)",
+        "description": "Lupin III The First CG Model Gallery"
+      },
+      {
+        "ytId": "H-y5OMaZThg",
+        "title": "Making Of — Lupin III: The First (Director and Cast Interviews, Special Features)",
+        "description": "Lupin III The First Director and Cast Interviews"
+      },
+      {
+        "ytId": "SYcBF6u3-N8",
+        "title": "Making Of — Lupin III: The First (English Cast Reunited, Special Features)",
+        "description": "Lupin III The First English Cast Reunited"
+      },
+      {
+        "ytId": "IFrlBDEisgM",
+        "title": "Making Of — Lupin III: The First (Yellow Carpet, Special Features)",
+        "description": "Lupin III The First Yellow Carpet"
+      },
+      {
+        "ytId": "Jmo5aMN6iO8",
+        "title": "Lupin III The First Tráiler Oficial Español"
+      },
+      {
+        "ytId": "lOQ8_JOawHo",
+        "title": "Lupin III: The First - Tráiler español"
+      },
+      {
+        "ytId": "SGEOkMTkTmA",
+        "title": "Lupin III: The First [Official Subtitled Trailer, GKIDS]"
+      },
+      {
+        "ytId": "6C2ZsWobs68",
+        "title": "Lupin III: The First [Official English Trailer, GKIDS]"
+      }
+    ]
+  }
+}

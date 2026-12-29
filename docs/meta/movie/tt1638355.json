@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt1638355",
+    "type": "movie",
+    "name": "Operación U.N.C.L.E.",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pdkOcFgb2entKG6K3TqWhXVUnm2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lZ2MSmrhb3zanyvg0KTNNTzmK9B.jpg",
+    "releaseInfo": "2015",
+    "description": "Guerra fría, años 60. Narra las aventuras de dos agentes secretos que se parecen más de lo que creen: Napoleon Solo, de la CIA, e Illya Kuryakin, del KGB. Ambos se ven obligados a olvidar sus diferencias y formar un equipo cuya misión será poner fin a una misteriosa organización criminal internacional que pretende desestabilizar el frágil equilibrio de poder provocado por la proliferación de las armas nucleares. La hija de un científico alemán desaparecido es la clave para infiltrarse en la organización, encontrar al científico y evitar una catástrofe mundial.",
+    "genres": [
+      "Comedia",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt1638355",
+    "trailers": [
+      {
+        "source": "PgiQ0NXusGw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Operación U.N.C.L.E. (A Higher Class of Hero, Special Features)",
+        "description": "The Man from U.N.C.L.E. A Higher Class of Hero"
+      },
+      {
+        "source": "3u_HOCF9D08",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Operación U.N.C.L.E. (A Man of Extraoridinary Talents, Special Features)",
+        "description": "The Man from U.N.C.L.E. A Man of Extraoridinary Talents"
+      },
+      {
+        "source": "4yZcpMnc2h4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Operación U.N.C.L.E. (Métisse Motorcycles Proper And Very British, Special Features)",
+        "description": "The Man from U.N.C.L.E. Métisse Motorcycles Proper And Very British"
+      },
+      {
+        "source": "52A6_Ii6ndU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Operación U.N.C.L.E. (On Set Spy, Special Features)",
+        "description": "The Man from U.N.C.L.E. On Set Spy"
+      },
+      {
+        "source": "cZMUlnD_Dls",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Operación U.N.C.L.E. (Spy Vision   Recreating 60's Cool, Special Features)",
+        "description": "The Man from U.N.C.L.E. Spy Vision   Recreating 60's Cool"
+      },
+      {
+        "source": "Raq5RMqNhUg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Operación U.N.C.L.E. (The Guys from U.N.C.L.E., Special Features)",
+        "description": "The Man from U.N.C.L.E. The Guys from U.N.C.L.E."
+      },
+      {
+        "source": "w_Ky4KPzKwY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Comic-Con Trailer"
+      },
+      {
+        "source": "CzYRlISYE8Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "4K4Iv_N9Nno",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 1"
+      },
+      {
+        "source": "uNZKILPVci4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot - Now Playing"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PgiQ0NXusGw",
+        "title": "Making Of — Operación U.N.C.L.E. (A Higher Class of Hero, Special Features)",
+        "description": "The Man from U.N.C.L.E. A Higher Class of Hero"
+      },
+      {
+        "ytId": "3u_HOCF9D08",
+        "title": "Making Of — Operación U.N.C.L.E. (A Man of Extraoridinary Talents, Special Features)",
+        "description": "The Man from U.N.C.L.E. A Man of Extraoridinary Talents"
+      },
+      {
+        "ytId": "4yZcpMnc2h4",
+        "title": "Making Of — Operación U.N.C.L.E. (Métisse Motorcycles Proper And Very British, Special Features)",
+        "description": "The Man from U.N.C.L.E. Métisse Motorcycles Proper And Very British"
+      },
+      {
+        "ytId": "52A6_Ii6ndU",
+        "title": "Making Of — Operación U.N.C.L.E. (On Set Spy, Special Features)",
+        "description": "The Man from U.N.C.L.E. On Set Spy"
+      },
+      {
+        "ytId": "cZMUlnD_Dls",
+        "title": "Making Of — Operación U.N.C.L.E. (Spy Vision   Recreating 60's Cool, Special Features)",
+        "description": "The Man from U.N.C.L.E. Spy Vision   Recreating 60's Cool"
+      },
+      {
+        "ytId": "Raq5RMqNhUg",
+        "title": "Making Of — Operación U.N.C.L.E. (The Guys from U.N.C.L.E., Special Features)",
+        "description": "The Man from U.N.C.L.E. The Guys from U.N.C.L.E."
+      },
+      {
+        "ytId": "w_Ky4KPzKwY",
+        "title": "Comic-Con Trailer"
+      },
+      {
+        "ytId": "CzYRlISYE8Y",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "4K4Iv_N9Nno",
+        "title": "Official Trailer 1"
+      },
+      {
+        "ytId": "uNZKILPVci4",
+        "title": "TV Spot - Now Playing"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0119715",
+    "type": "movie",
+    "name": "Un ratoncito duro de roer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/drWDO5cXGwfcuASdFL8KVQxrMWB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3YV8gxpLA3WYkLaQcejI4uti1hf.jpg",
+    "releaseInfo": "1997",
+    "description": "Dos hermanos heredan de su padre una mansión en la cual vive un ratón que intentará evitar por mil y un medios que los nuevos propietarios se deshagan de la casa.",
+    "genres": [
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0119715",
+    "trailers": [
+      {
+        "source": "CFUa_9VewMg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Un ratoncito duro de roer (Deleted Scenes, Special Features)",
+        "description": "Mouse Hunt Deleted Scenes"
+      },
+      {
+        "source": "zgjUMHGjO0k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 1"
+      },
+      {
+        "source": "xvFeWRpeU1Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "MOUSEHUNT Preview Trailer"
+      },
+      {
+        "source": "JYDaOTHG_k8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Mousehunt (1997), 35mm film trailer, flat open matte, 1.17:1 ratio 2520x2160"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CFUa_9VewMg",
+        "title": "Making Of — Un ratoncito duro de roer (Deleted Scenes, Special Features)",
+        "description": "Mouse Hunt Deleted Scenes"
+      },
+      {
+        "ytId": "zgjUMHGjO0k",
+        "title": "Trailer 1"
+      },
+      {
+        "ytId": "xvFeWRpeU1Y",
+        "title": "MOUSEHUNT Preview Trailer"
+      },
+      {
+        "ytId": "JYDaOTHG_k8",
+        "title": "Mousehunt (1997), 35mm film trailer, flat open matte, 1.17:1 ratio 2520x2160"
+      }
+    ]
+  }
+}

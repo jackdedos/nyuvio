@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0097474",
+    "type": "movie",
+    "name": "Halloween 5: La venganza de Michael Myers",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aYW5YLdTQQ8taHCo8ezblLATCOB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cZGpp2cD3dh15rrnA1jrAppZHyt.jpg",
+    "releaseInfo": "1989",
+    "description": "Michael Myers, el psicópata asesino ha vuelto a sobrevivir a las heridas de bala después de la persecución policial y, obsesionado por la venganza, continua buscando a su pequeña sobrina para asesinarla. Jamie ha sido hospitalizada y debido a un shock traumático ha perdido la capacidad del habla. Sin embargo ha desarrollado un vínculo telepático con su tío Michael y sabe que sigue vivo y que la está buscando para vengarse.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0097474",
+    "trailers": [
+      {
+        "source": "6-qf4zY6FEk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Halloween 5: La venganza de Michael Myers (BonusFeaturesDVD)",
+        "description": "Halloween 5: The Revenge of Michael Myers (1989) | “Dead Man’s Party” Documentary (Bonus Features)"
+      },
+      {
+        "source": "ilHM_qpy-zM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "gvTjz_LXvPo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Halloween 5 The Revenge of Michael Myers (1989) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6-qf4zY6FEk",
+        "title": "Making Of — Halloween 5: La venganza de Michael Myers (BonusFeaturesDVD)",
+        "description": "Halloween 5: The Revenge of Michael Myers (1989) | “Dead Man’s Party” Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "ilHM_qpy-zM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "gvTjz_LXvPo",
+        "title": "Halloween 5 The Revenge of Michael Myers (1989) Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0425112",
+    "type": "movie",
+    "name": "Arma fatal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kO2Ez6xOf5CJiQywkMo27nHzBF4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9rMSCFH9zhv1vILpEZQlUJs9iUm.jpg",
+    "releaseInfo": "2007",
+    "description": "Nicholas Angel es, sin duda alguna, el mejor policía de Londres. Sus detenciones superan en un 400% al segundo mejor agente del Cuerpo. Es tan bueno que, comparado a él, cualquier poli es malo. Por eso sus superiores deciden trasladarle a un lugar en que su talento no ponga a nadie en evidencia, a Sandford, un aparentemente adormecido y pacífico pueblecito.",
+    "genres": [
+      "Crimen",
+      "Acción",
+      "Comedia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0425112",
+    "trailers": [
+      {
+        "source": "7wF4F-8hzFw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Arma fatal (BonusFeaturesDVD)",
+        "description": "Hot Fuzz (2007) | Behind the Scenes, Video Diaries, Blooper and Gag Reel (Bonus Features)"
+      },
+      {
+        "source": "274AoVIRoPA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Arma fatal (Castellano)"
+      },
+      {
+        "source": "L6PKkxn7pq0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "fsPJ1GsUTUs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Moment Sgt. Angel Discovers a Cult"
+      },
+      {
+        "source": "D2FFBM7sr-Q",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Montage of Connecting the Dots Leads to a Murder"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7wF4F-8hzFw",
+        "title": "Making Of — Arma fatal (BonusFeaturesDVD)",
+        "description": "Hot Fuzz (2007) | Behind the Scenes, Video Diaries, Blooper and Gag Reel (Bonus Features)"
+      },
+      {
+        "ytId": "274AoVIRoPA",
+        "title": "Trailer Arma fatal (Castellano)"
+      },
+      {
+        "ytId": "L6PKkxn7pq0",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "fsPJ1GsUTUs",
+        "title": "The Moment Sgt. Angel Discovers a Cult"
+      },
+      {
+        "ytId": "D2FFBM7sr-Q",
+        "title": "A Montage of Connecting the Dots Leads to a Murder"
+      }
+    ]
+  }
+}

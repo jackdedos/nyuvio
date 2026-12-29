@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0099892",
+    "type": "movie",
+    "name": "Joe contra el volcán",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dF4FGS5ZABivqYpLzamhRZV74Z9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qZ8t05qidOjhSSsaByxxpu6CKOH.jpg",
+    "releaseInfo": "1990",
+    "description": "Joe Banks es un hombre un tanto maniático que odia su trabajo: odia las luces fluorescentes porque cree que le enferman, y tiembla ante la presencia de su jefe Frank Watori; además, se siente atraído por su secretaria, pero no se atreve a hablar con ella. Inesperadamente, su vida cambia cuando, tras visitar al doctor Ellison, se entera de que tiene un tumor cerebral y de que, aunque se sienta bien, morirá en un plazo de cinco meses. Contra todo pronóstico, Joe experimentará un fuerte sentimiento de liberación y de pasión por la vida.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Aventura"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0099892",
+    "trailers": [
+      {
+        "source": "tuP1B0yjJYc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Joe contra el volcán (BonusFeaturesDVD)",
+        "description": "Joe vs. the Volcano (1990) | Making Of Featurette & Cast Interviews (Bonus Features)"
+      },
+      {
+        "source": "yNYFtQIMB2Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "gj1nGZ5sgI4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Joe has Brain Fog With 5 Months To Live"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tuP1B0yjJYc",
+        "title": "Making Of — Joe contra el volcán (BonusFeaturesDVD)",
+        "description": "Joe vs. the Volcano (1990) | Making Of Featurette & Cast Interviews (Bonus Features)"
+      },
+      {
+        "ytId": "yNYFtQIMB2Q",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "gj1nGZ5sgI4",
+        "title": "Joe has Brain Fog With 5 Months To Live"
+      }
+    ]
+  }
+}

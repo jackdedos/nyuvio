@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt9419884",
+    "type": "movie",
+    "name": "Doctor Strange en el multiverso de la locura",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1w3MlLZPqr2Pm5loQ9h2gJwenMr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
+    "releaseInfo": "2022",
+    "description": "Viaja a lo desconocido con el Doctor Strange, quien, con la ayuda de tanto antiguos como nuevos aliados místicos, recorre las complejas y peligrosas realidades alternativas del multiverso para enfrentarse a un nuevo y misterioso adversario.",
+    "genres": [
+      "Fantasía",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt9419884",
+    "trailers": [
+      {
+        "source": "iXT5ocLsZ40",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Doctor Strange en el multiverso de la locura (ContenidoExtra)",
+        "description": "Como se hizo: Doctor Extraño y El Universo De La Locura  - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "LZbQJVO1Dk8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "JDYdGnpmsgo",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Anuncio: 'Hola, España'"
+      },
+      {
+        "source": "DB8JVF12pew",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Anuncio: 'Este universo'"
+      },
+      {
+        "source": "gCN9_hQl8hU",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Anuncio: 'Nuestro mundo'"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iXT5ocLsZ40",
+        "title": "Making Of — Doctor Strange en el multiverso de la locura (ContenidoExtra)",
+        "description": "Como se hizo: Doctor Extraño y El Universo De La Locura  - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "LZbQJVO1Dk8",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "JDYdGnpmsgo",
+        "title": "Anuncio: 'Hola, España'"
+      },
+      {
+        "ytId": "DB8JVF12pew",
+        "title": "Anuncio: 'Este universo'"
+      },
+      {
+        "ytId": "gCN9_hQl8hU",
+        "title": "Anuncio: 'Nuestro mundo'"
+      }
+    ]
+  }
+}

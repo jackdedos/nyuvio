@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt0225434",
+    "type": "movie",
+    "name": "Coven",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z7AzUriysDApYoz6YGZmA6m1y26.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ndWxPThSoPdFjMMULCNIspzdQsA.jpg",
+    "releaseInfo": "1997",
+    "genres": [
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0225434",
+    "trailers": [
+      {
+        "source": "Ih6FwGqbedQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Coven (BonusFeaturesDVD)",
+        "description": "Coven (1997) - the short film written, produced and directed by Mark Borchardt from American Movie"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ih6FwGqbedQ",
+        "title": "Making Of — Coven (BonusFeaturesDVD)",
+        "description": "Coven (1997) - the short film written, produced and directed by Mark Borchardt from American Movie"
+      }
+    ]
+  }
+}

@@ -17,6 +17,34 @@
     "imdb_id": "tt0088763",
     "trailers": [
       {
+        "source": "y9kvMeLrLyI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Regreso al Futuro (Regreso al Futuro - Creando la Trilogía, Capítulo I, ContenidoExtra)",
+        "description": "Como se hizo: Regreso al Futuro - Creando la Trilogía, Capítulo I (SUBTITULADO)"
+      },
+      {
+        "source": "75_DnZAXHhs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Regreso al Futuro (Regreso al Futuro - Creando la Trilogía, Capítulo II, ContenidoExtra)",
+        "description": "Como se hizo: Regreso al Futuro - Creando la Trilogía, Capítulo II (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "wwIyzCmEWuU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Regreso al Futuro (Regreso al Futuro - Creando la Trilogía, Capítulo III, ContenidoExtra)",
+        "description": "Como se hizo: Regreso al Futuro - Creando la Trilogía, Capítulo III (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "lC561an0elw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Regreso al Futuro (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Regreso al Futuro I - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "source": "EqTn6lfRNow",
         "type": "Videoensayo",
         "lang": "en",
@@ -63,6 +91,26 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "y9kvMeLrLyI",
+        "title": "Making Of — Regreso al Futuro (Regreso al Futuro - Creando la Trilogía, Capítulo I, ContenidoExtra)",
+        "description": "Como se hizo: Regreso al Futuro - Creando la Trilogía, Capítulo I (SUBTITULADO)"
+      },
+      {
+        "ytId": "75_DnZAXHhs",
+        "title": "Making Of — Regreso al Futuro (Regreso al Futuro - Creando la Trilogía, Capítulo II, ContenidoExtra)",
+        "description": "Como se hizo: Regreso al Futuro - Creando la Trilogía, Capítulo II (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "wwIyzCmEWuU",
+        "title": "Making Of — Regreso al Futuro (Regreso al Futuro - Creando la Trilogía, Capítulo III, ContenidoExtra)",
+        "description": "Como se hizo: Regreso al Futuro - Creando la Trilogía, Capítulo III (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "lC561an0elw",
+        "title": "Making Of — Regreso al Futuro (Tomas Falsas, ContenidoExtra)",
+        "description": "Como se hizo: Regreso al Futuro I - Tomas Falsas (SUBTITULOS EN ESPAÑOL)"
+      },
       {
         "ytId": "EqTn6lfRNow",
         "title": "StudioBinder — Perfect Blocking",

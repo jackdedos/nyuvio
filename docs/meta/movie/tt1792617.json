@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt1792617",
+    "type": "movie",
+    "name": "Still Screaming: The Ultimate Scary Movie Retrospective",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v4ml3HQm7GPXNaInZ7U7mciB8Qn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yWcunWoN5mF8Heg1qZQPJgThPKR.jpg",
+    "releaseInfo": "2011",
+    "genres": [
+      "Documental",
+      "Terror"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt1792617",
+    "trailers": [
+      {
+        "source": "vPOARdjsklU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Still Screaming: The Ultimate Scary Movie Retrospective (BonusFeaturesDVD)",
+        "description": "Still Screaming: The Ultimate Scary Movie Retrospective (2011) | The Making of Scream 1-3"
+      },
+      {
+        "source": "exyYiNmnycc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Still Screaming: The Ultimate Scary Movie Retrospective - TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vPOARdjsklU",
+        "title": "Making Of — Still Screaming: The Ultimate Scary Movie Retrospective (BonusFeaturesDVD)",
+        "description": "Still Screaming: The Ultimate Scary Movie Retrospective (2011) | The Making of Scream 1-3"
+      },
+      {
+        "ytId": "exyYiNmnycc",
+        "title": "Still Screaming: The Ultimate Scary Movie Retrospective - TRAILER"
+      }
+    ]
+  }
+}

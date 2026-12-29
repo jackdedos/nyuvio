@@ -17,6 +17,13 @@
     "imdb_id": "tt0076759",
     "trailers": [
       {
+        "source": "_O8dX0IUaFs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La guerra de las galaxias (ContenidoExtra)",
+        "description": "Como se hizo: Star Wars - El Imperio Contraataca - Efectos Especiales (1980) (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
         "source": "jAtULl3ExUo",
         "type": "Videoensayo",
         "lang": "en",
@@ -70,6 +77,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "_O8dX0IUaFs",
+        "title": "Making Of — La guerra de las galaxias (ContenidoExtra)",
+        "description": "Como se hizo: Star Wars - El Imperio Contraataca - Efectos Especiales (1980) (SUBTITULOS EN ESPAÑOL)"
+      },
       {
         "ytId": "jAtULl3ExUo",
         "title": "StudioBinder — The Making of Star Wars (VFX & Sound)",

@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt2015381",
+    "type": "movie",
+    "name": "Guardianes de la galaxia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lGR9yjcPctrIxNrnGBiXlEbM6nT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
+    "releaseInfo": "2014",
+    "description": "El temerario aventurero Peter Quill es objeto de un implacable cazarrecompensas después de robar una misteriosa esfera codiciada por Ronan, un poderoso villano cuya ambición amenaza todo el universo. Para poder escapar del incansable Ronan, Quill se ve obligado a pactar una complicada tregua con un cuarteto de disparatados inadaptados: Rocket, un mapache armado con un rifle, Groot, un humanoide con forma de árbol, la letal y enigmática Gamora y el vengativo Drax the Destroyer. Pero cuando Quill descubre el verdadero poder de la esfera, deberá hacer todo lo posible para derrotar a sus extravagantes rivales en un intento desesperado de salvar el destino de la galaxia.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt2015381",
+    "trailers": [
+      {
+        "source": "o21metP41y4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guardianes de la galaxia (Los efectos visuales, ContenidoExtra)",
+        "description": "Como se hizo: Los Guardianes de la Galaxia 2/3 - Los efectos visuales (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "VOcfjIMWdQ0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guardianes de la galaxia (Tomas falsas, ContenidoExtra)",
+        "description": "Como se hizo: Los Guardianes de la Galaxia 3/3 - Tomas falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "source": "rZI3tZoLZ7A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guardianes de la galaxia (Guía de la Galaxia con James Gunn, ContenidoExtra)",
+        "description": "Como se hizo: Los Guardianes de la Galaxia  - Guía de la Galaxia con James Gunn (SUB. EN ESPAÑOL)"
+      },
+      {
+        "source": "F60FZKt_36s",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Marvel España | Guardianes de la Galaxia | Trailer Oficial Español | HD"
+      },
+      {
+        "source": "dzj4P11Yr6E",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Guardianes de la Galaxia de Marvel | Teaser Tráiler Oficial | HD"
+      },
+      {
+        "source": "3CqymRQ1uUU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "trailer 2 UK"
+      },
+      {
+        "source": "2LIQ2-PZBC8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "o21metP41y4",
+        "title": "Making Of — Guardianes de la galaxia (Los efectos visuales, ContenidoExtra)",
+        "description": "Como se hizo: Los Guardianes de la Galaxia 2/3 - Los efectos visuales (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "VOcfjIMWdQ0",
+        "title": "Making Of — Guardianes de la galaxia (Tomas falsas, ContenidoExtra)",
+        "description": "Como se hizo: Los Guardianes de la Galaxia 3/3 - Tomas falsas (SUBTITULOS EN ESPAÑOL)"
+      },
+      {
+        "ytId": "rZI3tZoLZ7A",
+        "title": "Making Of — Guardianes de la galaxia (Guía de la Galaxia con James Gunn, ContenidoExtra)",
+        "description": "Como se hizo: Los Guardianes de la Galaxia  - Guía de la Galaxia con James Gunn (SUB. EN ESPAÑOL)"
+      },
+      {
+        "ytId": "F60FZKt_36s",
+        "title": "Marvel España | Guardianes de la Galaxia | Trailer Oficial Español | HD"
+      },
+      {
+        "ytId": "dzj4P11Yr6E",
+        "title": "Guardianes de la Galaxia de Marvel | Teaser Tráiler Oficial | HD"
+      },
+      {
+        "ytId": "3CqymRQ1uUU",
+        "title": "trailer 2 UK"
+      },
+      {
+        "ytId": "2LIQ2-PZBC8",
+        "title": "Trailer 2"
+      }
+    ]
+  }
+}

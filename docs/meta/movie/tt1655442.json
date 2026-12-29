@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt1655442",
+    "type": "movie",
+    "name": "The Artist",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1Es8PPKkReOjf32SAFxlXoOJSwK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bYimqNnizPUCnL5HOdoCW02IGmH.jpg",
+    "releaseInfo": "2011",
+    "description": "Hollywood 1927. George Valentin es una gran estrella del cine mudo a quien la vida sonríe. Pero la llegada del cine sonoro le conducirá al olvido. Por su parte Peppy Miller, una joven actriz, verá impulsada su carrera a lo más alto, al firmamento de las estrellas.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1655442",
+    "trailers": [
+      {
+        "source": "w0NHn92ESag",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Artist (Blooper Reel, Special Features)",
+        "description": "The Artist Blooper Reel"
+      },
+      {
+        "source": "bAT0RL5EWyI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Artist (Composer Ludovic Bource, Special Features)",
+        "description": "The Artist Composer Ludovic Bource"
+      },
+      {
+        "source": "77hpANThDNM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Artist (Hollywood as a Character The Locations of The Artist, Special Features)",
+        "description": "The Artist Hollywood as a Character The Locations of The Artist"
+      },
+      {
+        "source": "DutOb4-tYXY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Artist (Q&A with The Filmmakers and Cast, Special Features)",
+        "description": "The Artist Q&A with The Filmmakers and Cast"
+      },
+      {
+        "source": "zKYxjjPDbjM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Artist (The Artisans Behind The Artist, Special Features)",
+        "description": "The Artist The Artisans Behind The Artist"
+      },
+      {
+        "source": "g6oWsl854pQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Artist (The Making of An American Romance, Special Features)",
+        "description": "The Artist The Making of An American Romance"
+      },
+      {
+        "source": "qjCQmpNkBI4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Artist - Trailer"
+      },
+      {
+        "source": "qRH92ow3b4A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "RuAP3l-pMHc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'George Valentin Loses Everything' Scene | The Artist (2011)"
+      },
+      {
+        "source": "01au1B2Lh8A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'George Dreams Of Sound' Scene | The Artist (2011)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "w0NHn92ESag",
+        "title": "Making Of — The Artist (Blooper Reel, Special Features)",
+        "description": "The Artist Blooper Reel"
+      },
+      {
+        "ytId": "bAT0RL5EWyI",
+        "title": "Making Of — The Artist (Composer Ludovic Bource, Special Features)",
+        "description": "The Artist Composer Ludovic Bource"
+      },
+      {
+        "ytId": "77hpANThDNM",
+        "title": "Making Of — The Artist (Hollywood as a Character The Locations of The Artist, Special Features)",
+        "description": "The Artist Hollywood as a Character The Locations of The Artist"
+      },
+      {
+        "ytId": "DutOb4-tYXY",
+        "title": "Making Of — The Artist (Q&A with The Filmmakers and Cast, Special Features)",
+        "description": "The Artist Q&A with The Filmmakers and Cast"
+      },
+      {
+        "ytId": "zKYxjjPDbjM",
+        "title": "Making Of — The Artist (The Artisans Behind The Artist, Special Features)",
+        "description": "The Artist The Artisans Behind The Artist"
+      },
+      {
+        "ytId": "g6oWsl854pQ",
+        "title": "Making Of — The Artist (The Making of An American Romance, Special Features)",
+        "description": "The Artist The Making of An American Romance"
+      },
+      {
+        "ytId": "qjCQmpNkBI4",
+        "title": "The Artist - Trailer"
+      },
+      {
+        "ytId": "qRH92ow3b4A",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "RuAP3l-pMHc",
+        "title": "'George Valentin Loses Everything' Scene | The Artist (2011)"
+      },
+      {
+        "ytId": "01au1B2Lh8A",
+        "title": "'George Dreams Of Sound' Scene | The Artist (2011)"
+      }
+    ]
+  }
+}

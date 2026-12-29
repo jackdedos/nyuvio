@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0085750",
+    "type": "movie",
+    "name": "Tiburón 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/QmB1j0RzqPGki8o8UfJsc6CE5t.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aJC36J0hKjKJwNjVhdDahhl8j7S.jpg",
+    "releaseInfo": "1983",
+    "description": "¿Te imaginas quedar atrapado en un parque acuático con un gigantesco tiburón blanco asesino? La tercera parte de la clásica saga de terror hará que pienses dos veces antes de ir a un parque acuático.",
+    "genres": [
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "4.5",
+    "imdb_id": "tt0085750",
+    "trailers": [
+      {
+        "source": "fezTbvC0Ibc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Tiburón 3 (BonusFeaturesDVD)",
+        "description": "Jaws 3-D (1983) | \"Sharks Don't Die\" Behind-The-Scenes TV Special/Documentary (Bonus Features)"
+      },
+      {
+        "source": "gb_UJE4c58M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shark Strikes When Nobody Expects - Extended Preview"
+      },
+      {
+        "source": "pXj-zP5Rz-0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shark Attack At The Opening Ceremony - Extended Preview"
+      },
+      {
+        "source": "qoMbgp79sTM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Welcome To Sea World! - Extended Preview"
+      },
+      {
+        "source": "MwTOTko5j84",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Jaws 3-D (1983) - Teaser Trailer HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fezTbvC0Ibc",
+        "title": "Making Of — Tiburón 3 (BonusFeaturesDVD)",
+        "description": "Jaws 3-D (1983) | \"Sharks Don't Die\" Behind-The-Scenes TV Special/Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "gb_UJE4c58M",
+        "title": "Shark Strikes When Nobody Expects - Extended Preview"
+      },
+      {
+        "ytId": "pXj-zP5Rz-0",
+        "title": "Shark Attack At The Opening Ceremony - Extended Preview"
+      },
+      {
+        "ytId": "qoMbgp79sTM",
+        "title": "Welcome To Sea World! - Extended Preview"
+      },
+      {
+        "ytId": "MwTOTko5j84",
+        "title": "Jaws 3-D (1983) - Teaser Trailer HD 1080p"
+      }
+    ]
+  }
+}

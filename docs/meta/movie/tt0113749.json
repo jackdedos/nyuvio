@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0113749",
+    "type": "movie",
+    "name": "Mallrats",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2ip0sGIMPN0XEN6q3lQIoaNI6tP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h8fMLx6zJ5qfp8uT2DXzbHCFoJC.jpg",
+    "releaseInfo": "1995",
+    "description": "A Brodie y T.S. los acaban de dejar sus respectivas novias. Para evadirse deciden visitar un centro comercial. Una vez allí, y con la ayuda de varios amigos, intentan reconquistarlas y de paso sabotear el concurso que prepara allí el padre de una de las chicas.",
+    "genres": [
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0113749",
+    "trailers": [
+      {
+        "source": "GTC2umkG5jA",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Mallrats (BonusFeaturesDVD)",
+        "description": "Mallrats (1995) | Behind the Scenes Documentary (Bonus Features)"
+      },
+      {
+        "source": "XpshU8YDYjw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "ayuXBHPU9bk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jay & Silent Bob Save The Day"
+      },
+      {
+        "source": "OdCk9f_ZNs4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Stan Lee Gives Dating Advice"
+      },
+      {
+        "source": "5zo_mTO0GJQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Brodie Introduces TS to Jay & Silent Bob"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GTC2umkG5jA",
+        "title": "Making Of — Mallrats (BonusFeaturesDVD)",
+        "description": "Mallrats (1995) | Behind the Scenes Documentary (Bonus Features)"
+      },
+      {
+        "ytId": "XpshU8YDYjw",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "ayuXBHPU9bk",
+        "title": "Jay & Silent Bob Save The Day"
+      },
+      {
+        "ytId": "OdCk9f_ZNs4",
+        "title": "Stan Lee Gives Dating Advice"
+      },
+      {
+        "ytId": "5zo_mTO0GJQ",
+        "title": "Brodie Introduces TS to Jay & Silent Bob"
+      }
+    ]
+  }
+}
