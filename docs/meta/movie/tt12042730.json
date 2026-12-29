@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt12042730",
+    "type": "movie",
+    "name": "Proyecto Salvación",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+    "releaseInfo": "2026",
+    "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "8.6",
+    "imdb_id": "tt12042730",
+    "trailers": [
+      {
+        "source": "B9l4Ew8a9w8",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Inside the Visual Wizardry",
+        "description": "Inside the Visual Wizardry of Project Hail Mary"
+      },
+      {
+        "source": "in-lUuKi0eE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler final en español"
+      },
+      {
+        "source": "VX5L24ozp3Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "source": "jz6JB0LCNRs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial en español"
+      },
+      {
+        "source": "Q2UjkMU_ZWQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Returning To Theaters"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "B9l4Ew8a9w8",
+        "title": "StudioBinder — Inside the Visual Wizardry",
+        "description": "Inside the Visual Wizardry of Project Hail Mary"
+      },
+      {
+        "ytId": "in-lUuKi0eE",
+        "title": "Tráiler final en español"
+      },
+      {
+        "ytId": "VX5L24ozp3Q",
+        "title": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "ytId": "jz6JB0LCNRs",
+        "title": "Tráiler oficial en español"
+      },
+      {
+        "ytId": "Q2UjkMU_ZWQ",
+        "title": "Returning To Theaters"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt10366206",
+    "type": "movie",
+    "name": "John Wick 4",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mj2Z9HnRSIEk3n7yVPoOY4Uzzfh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7I6VUdPj6tQECNHdviJkUHD2u89.jpg",
+    "releaseInfo": "2023",
+    "description": "John Wick descubre un camino para derrotar a la Alta Mesa. Pero para poder ganar su libertad, Wick deberá enfrentarse a un nuevo rival con poderosas alianzas en todo el mundo, capaz de convertir a viejos amigos en enemigos.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt10366206",
+    "trailers": [
+      {
+        "source": "mO3RFljysYo",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Stunts, Cinematography & VFX",
+        "description": "John Wick 4 Behind the Scenes — Stunts, Cinematography & VFX Explained"
+      },
+      {
+        "source": "L0anWmmd8TI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial en español"
+      },
+      {
+        "source": "yjRHZEUamCc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "qEVUtrk8_B4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "EiKXJ-ObtGk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Sneak Peek"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mO3RFljysYo",
+        "title": "StudioBinder — Stunts, Cinematography & VFX",
+        "description": "John Wick 4 Behind the Scenes — Stunts, Cinematography & VFX Explained"
+      },
+      {
+        "ytId": "L0anWmmd8TI",
+        "title": "Tráiler oficial en español"
+      },
+      {
+        "ytId": "yjRHZEUamCc",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "qEVUtrk8_B4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "EiKXJ-ObtGk",
+        "title": "Sneak Peek"
+      }
+    ]
+  }
+}

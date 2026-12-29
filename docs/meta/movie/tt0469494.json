@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0469494",
+    "type": "movie",
+    "name": "Pozos de ambición",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fho18jHViMUC2Ax8xdkkGwimbTe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9UAKA6ceZi6TgQwTAAMt7DWwYPI.jpg",
+    "releaseInfo": "2007",
+    "description": "Texas, principios del siglo XX. Una historia sobre la familia, la avaricia y la religión. Daniel Plainview (Daniel Day-Lewis) se traslada a una miserable ciudad con el propósito de hacer fortuna, pero, a medida que se va enriqueciendo, sus principios y valores desaparecen y acaba dominado por la ambición. Tras encontrar un rico yacimiento de petróleo en 1902, se convierte en un acaudalado magnate. Cuando, años después, intenta apoderarse de un nuevo yacimiento, tiene que enfrentarse al predicador Eli Sunday (Paul Dano). Adaptación de la novela de Upton Sinclair \"Petróleo\", escrita en 1927.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0469494",
+    "trailers": [
+      {
+        "source": "rvPj65RKYf4",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Dominance and Disgrace",
+        "description": "There Will Be Blood — How PT Anderson Directs Dominance and Disgrace"
+      },
+      {
+        "source": "wwlpxn5CF2g",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pozos de ambición - Tráiler español"
+      },
+      {
+        "source": "0FIm5ATyAY0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "d1VGlpshNqY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "First Five Minutes ft. Daniel Day-Lewis"
+      },
+      {
+        "source": "-bEwlq_7f4s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "There Will Be Blood (2007) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rvPj65RKYf4",
+        "title": "StudioBinder — Dominance and Disgrace",
+        "description": "There Will Be Blood — How PT Anderson Directs Dominance and Disgrace"
+      },
+      {
+        "ytId": "wwlpxn5CF2g",
+        "title": "Pozos de ambición - Tráiler español"
+      },
+      {
+        "ytId": "0FIm5ATyAY0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "d1VGlpshNqY",
+        "title": "First Five Minutes ft. Daniel Day-Lewis"
+      },
+      {
+        "ytId": "-bEwlq_7f4s",
+        "title": "There Will Be Blood (2007) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

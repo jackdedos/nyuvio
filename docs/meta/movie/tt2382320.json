@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2382320",
+    "type": "movie",
+    "name": "Sin tiempo para morir",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4yk2270JA6QpnN8xkuRsnPVXgdP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/18Eca3pEMrdk6GkmKWdf02jWpmo.jpg",
+    "releaseInfo": "2021",
+    "description": "James Bond se encuentra disfrutando de unas merecidas vacaciones en Jamaica. Sin embargo, su paz termina cuando su amigo de la CIA, Felix Leiter, lo busca para una nueva misión que implica rescatar a un importante científico que ha sido secuestrado.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Aventura"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt2382320",
+    "trailers": [
+      {
+        "source": "PRCNtE40gJ8",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Car Chase Breakdown",
+        "description": "No Time to Die Car Chase — DP Linus Sandgren on Location, Stunts & IMAX"
+      },
+      {
+        "source": "HsQDZAKTqF4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SIN TIEMPO PARA MORIR  - Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "source": "N_gD9-Oa0fg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final US Trailer"
+      },
+      {
+        "source": "FREBR6FH1rg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final International Trailer"
+      },
+      {
+        "source": "vw2FOYjCz38",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PRCNtE40gJ8",
+        "title": "StudioBinder — Car Chase Breakdown",
+        "description": "No Time to Die Car Chase — DP Linus Sandgren on Location, Stunts & IMAX"
+      },
+      {
+        "ytId": "HsQDZAKTqF4",
+        "title": "SIN TIEMPO PARA MORIR  - Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "N_gD9-Oa0fg",
+        "title": "Final US Trailer"
+      },
+      {
+        "ytId": "FREBR6FH1rg",
+        "title": "Final International Trailer"
+      },
+      {
+        "ytId": "vw2FOYjCz38",
+        "title": "Official Trailer 2"
+      }
+    ]
+  }
+}

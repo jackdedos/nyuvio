@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1630029",
+    "type": "movie",
+    "name": "Avatar: El sentido del agua",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ckeTumMS4G31UQ9NNkmtW2QhfMF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
+    "releaseInfo": "2022",
+    "description": "Más de una década después de los acontecimientos de 'Avatar', los Na'vi Jake Sully, Neytiri y sus hijos viven en paz en los bosques de Pandora hasta que regresan los hombres del cielo. Entonces comienzan los problemas que persiguen sin descanso a la familia Sully, que decide hacer un gran sacrificio para mantener a su pueblo a salvo y seguir ellos con vida.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt1630029",
+    "trailers": [
+      {
+        "source": "WrKL432F86Q",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Motion Capture in Avatar",
+        "description": "Avatar & Avatar 2 Behind the Scenes — How James Cameron Evolved Motion Capture in the Avatar Films"
+      },
+      {
+        "source": "inT3MvpxRqE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial [VOSE]"
+      },
+      {
+        "source": "uoga3wlZgaU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial"
+      },
+      {
+        "source": "-F34Iw_NoUw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial [VOSE]"
+      },
+      {
+        "source": "FSyWAxUg3Go",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WrKL432F86Q",
+        "title": "StudioBinder — Motion Capture in Avatar",
+        "description": "Avatar & Avatar 2 Behind the Scenes — How James Cameron Evolved Motion Capture in the Avatar Films"
+      },
+      {
+        "ytId": "inT3MvpxRqE",
+        "title": "Nuevo Tráiler Oficial [VOSE]"
+      },
+      {
+        "ytId": "uoga3wlZgaU",
+        "title": "Nuevo Tráiler Oficial"
+      },
+      {
+        "ytId": "-F34Iw_NoUw",
+        "title": "Tráiler Oficial [VOSE]"
+      },
+      {
+        "ytId": "FSyWAxUg3Go",
+        "title": "Tráiler Oficial"
+      }
+    ]
+  }
+}

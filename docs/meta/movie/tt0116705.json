@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0116705",
+    "type": "movie",
+    "name": "Un padre en apuros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
+    "releaseInfo": "1996",
+    "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
+    "genres": [
+      "Familia",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0116705",
+    "trailers": [
+      {
+        "source": "888mpiRYCjU",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Deconstructing Jingle All the Way",
+        "description": "Jingle All the Way — A Complete Deconstruction of the Capitalist Machine"
+      },
+      {
+        "source": "uPZVecXvbMo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Un padre en apuros (Jingle all the way, 1996) - Trailer en español"
+      },
+      {
+        "source": "56cvz0jKn50",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Howard Gets Jumped By Santas"
+      },
+      {
+        "source": "4IdRtRjFEDA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Fight For Turbo Man"
+      },
+      {
+        "source": "Q8l6E-A5Tcg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "888mpiRYCjU",
+        "title": "StudioBinder — Deconstructing Jingle All the Way",
+        "description": "Jingle All the Way — A Complete Deconstruction of the Capitalist Machine"
+      },
+      {
+        "ytId": "uPZVecXvbMo",
+        "title": "Un padre en apuros (Jingle all the way, 1996) - Trailer en español"
+      },
+      {
+        "ytId": "56cvz0jKn50",
+        "title": "Howard Gets Jumped By Santas"
+      },
+      {
+        "ytId": "4IdRtRjFEDA",
+        "title": "The Fight For Turbo Man"
+      },
+      {
+        "ytId": "Q8l6E-A5Tcg",
+        "title": "Clip"
+      }
+    ]
+  }
+}

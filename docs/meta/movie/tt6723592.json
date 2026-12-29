@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt6723592",
+    "type": "movie",
+    "name": "Tenet",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jFAi1Uv3JjNPEgjKuneG5mBlAvA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7BYtnXUfweV6EryNYDpZFeS31Ia.jpg",
+    "releaseInfo": "2020",
+    "description": "Armado solamente con una palabra, Tenet, el protagonista deberá luchar por la supervivencia del mundo entero y evitar la Tercera Guerra Mundial, en una historia de espionaje internacional. La misión se desplegará más allá del tiempo real. No son viajes en el tiempo, es inversión.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt6723592",
+    "trailers": [
+      {
+        "source": "3OYR2suViVY",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Fight Scene Explained",
+        "description": "Tenet Fight Scene Explained — How Christopher Nolan Directs Perspective"
+      },
+      {
+        "source": "QxhDXmb2O3k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TENET - Tráiler Final - Castellano"
+      },
+      {
+        "source": "elx3S6patss",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TENET - Nuevo tráiler"
+      },
+      {
+        "source": "9UfIRXjoO3I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TENET - Tráiler Oficial"
+      },
+      {
+        "source": "KJP5RunZUKk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-Release Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3OYR2suViVY",
+        "title": "StudioBinder — Fight Scene Explained",
+        "description": "Tenet Fight Scene Explained — How Christopher Nolan Directs Perspective"
+      },
+      {
+        "ytId": "QxhDXmb2O3k",
+        "title": "TENET - Tráiler Final - Castellano"
+      },
+      {
+        "ytId": "elx3S6patss",
+        "title": "TENET - Nuevo tráiler"
+      },
+      {
+        "ytId": "9UfIRXjoO3I",
+        "title": "TENET - Tráiler Oficial"
+      },
+      {
+        "ytId": "KJP5RunZUKk",
+        "title": "Re-Release Trailer"
+      }
+    ]
+  }
+}

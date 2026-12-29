@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt33764258",
+    "type": "movie",
+    "name": "La Odisea",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+    "releaseInfo": "2026",
+    "description": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Fantasía"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt33764258",
+    "trailers": [
+      {
+        "source": "CL_5ZXKwpsU",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Why Shooting The Odyssey Was Nearly Impossible",
+        "description": "Why Shooting The Odyssey Was Nearly Impossible"
+      },
+      {
+        "source": "X9nUrOnHlz0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      },
+      {
+        "source": "07DAunCV3Mw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA ODISEA Tráiler Oficial Español (2026) Christopher Nolan, Matt Damon, Tom Holland"
+      },
+      {
+        "source": "AyIZ9tiiN8I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Countdown Trailer"
+      },
+      {
+        "source": "f_bKjZeJBBI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official New Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CL_5ZXKwpsU",
+        "title": "StudioBinder — Why Shooting The Odyssey Was Nearly Impossible",
+        "description": "Why Shooting The Odyssey Was Nearly Impossible"
+      },
+      {
+        "ytId": "X9nUrOnHlz0",
+        "title": "Tráiler Oficial"
+      },
+      {
+        "ytId": "07DAunCV3Mw",
+        "title": "LA ODISEA Tráiler Oficial Español (2026) Christopher Nolan, Matt Damon, Tom Holland"
+      },
+      {
+        "ytId": "AyIZ9tiiN8I",
+        "title": "Official Countdown Trailer"
+      },
+      {
+        "ytId": "f_bKjZeJBBI",
+        "title": "Official New Trailer"
+      }
+    ]
+  }
+}

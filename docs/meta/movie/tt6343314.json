@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt6343314",
+    "type": "movie",
+    "name": "Creed II: La leyenda de Rocky",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i730Dyp3rsfBX8iD299Pansbp0z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9il7qNbeYnPMYlutsVYDsj4hRyb.jpg",
+    "releaseInfo": "2018",
+    "description": "Adonis Creed se enfrenta al mayor desafío de su carrera mientras intenta compaginar su vida personal con la exigente preparación para su próximo combate. Sin embargo, su rival está relacionado con el pasado de su familia, convirtiendo la pelea en algo mucho más personal. Con Rocky Balboa a su lado como entrenador y mentor, Adonis deberá enfrentarse no solo a un duro adversario, sino también al peso del legado de su padre. Juntos descubrirán el verdadero significado de la familia, el sacrificio y la superación, demostrando que algunas batallas van mucho más allá del cuadrilátero.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt6343314",
+    "trailers": [
+      {
+        "source": "IrNY_WcUtMU",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Training Montage (Creed 2 vs. Kill Bill)",
+        "description": "The Training Montage Explained — Creed 2 Training Scene vs. Kill Bill's Pai Mei Training"
+      },
+      {
+        "source": "oBAy0enZKGM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Creed II La Leyenda de Rocky - Tráiler Oficial II"
+      },
+      {
+        "source": "cPNVNqn4T9I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "CREED II | Official Trailer | MGM"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IrNY_WcUtMU",
+        "title": "StudioBinder — Training Montage (Creed 2 vs. Kill Bill)",
+        "description": "The Training Montage Explained — Creed 2 Training Scene vs. Kill Bill's Pai Mei Training"
+      },
+      {
+        "ytId": "oBAy0enZKGM",
+        "title": "Creed II La Leyenda de Rocky - Tráiler Oficial II"
+      },
+      {
+        "ytId": "cPNVNqn4T9I",
+        "title": "CREED II | Official Trailer | MGM"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt7286456",
+    "type": "movie",
+    "name": "Joker",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v0eQLbzT6sWelfApuYsEkYpzufl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+    "releaseInfo": "2019",
+    "description": "Arthur Fleck es un hombre ignorado por la sociedad, cuya motivación en la vida es hacer reír. Pero una serie de trágicos acontecimientos le llevarán a ver el mundo de otra forma. Película basada en Joker, el popular personaje de DC Comics y archivillano de Batman, pero que en este film toma un cariz más realista y oscuro.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt7286456",
+    "trailers": [
+      {
+        "source": "Xg2TUsTUvaM",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Murray Scene Breakdown",
+        "description": "Joker Murray Scene Breakdown — Tension and Release in a Mind-Blowing Climax"
+      },
+      {
+        "source": "7KjHsurAJpc",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Comparing the Jokers",
+        "description": "Joker Analysis — Comparing Heath Ledger, Nicholson and Phoenix's Villains"
+      },
+      {
+        "source": "ygUHhImN98w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "JOKER - Tráiler Final"
+      },
+      {
+        "source": "c5QLnApJX5o",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "JOKER - Teaser Tráiler"
+      },
+      {
+        "source": "-RFFRxcoKfA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"You Wouldn't Get It\""
+      },
+      {
+        "source": "zAGVQLHvwOY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Xg2TUsTUvaM",
+        "title": "StudioBinder — Murray Scene Breakdown",
+        "description": "Joker Murray Scene Breakdown — Tension and Release in a Mind-Blowing Climax"
+      },
+      {
+        "ytId": "7KjHsurAJpc",
+        "title": "StudioBinder — Comparing the Jokers",
+        "description": "Joker Analysis — Comparing Heath Ledger, Nicholson and Phoenix's Villains"
+      },
+      {
+        "ytId": "ygUHhImN98w",
+        "title": "JOKER - Tráiler Final"
+      },
+      {
+        "ytId": "c5QLnApJX5o",
+        "title": "JOKER - Teaser Tráiler"
+      },
+      {
+        "ytId": "-RFFRxcoKfA",
+        "title": "\"You Wouldn't Get It\""
+      },
+      {
+        "ytId": "zAGVQLHvwOY",
+        "title": "Final Trailer"
+      }
+    ]
+  }
+}

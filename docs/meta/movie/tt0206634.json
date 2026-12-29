@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0206634",
+    "type": "movie",
+    "name": "Hijos de los hombres",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jxVLES5eTLuJgeYs0ywCLZbbQW1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8Y1S9BtmTOh86irwFo7CJ01YPXF.jpg",
+    "releaseInfo": "2006",
+    "description": "Año 2027: el ser humano está al borde de la extinción: los hombres han perdido la capacidad de procrear y se ignora por qué razon todas las mujeres del planeta se han vuelto estériles. Al mismo tiempo, el mundo se estremece cuando muere un muchacho de 18 años, la persona más joven de la Tierra. Se vive, pues, una situación de caos galopante. En tales circunstancias, Theo (Clive Owen), un desilusionado ex-activista radical de Londres convertido en burócrata, es contratado por Julian (Julianne Moore) para que proteja a una mujer que puede tener el secreto de la salvación de la humanidad, la persona más valiosa de la Tierra...",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0206634",
+    "trailers": [
+      {
+        "source": "YIINChTTyhs",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Car Chase Long Take",
+        "description": "How Alfonso Cuaron Motivates Camera Movements — \"Car Chase\" Long Take  (Children of Men)"
+      },
+      {
+        "source": "jSJKgHLlRFQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer hijos de los hombres"
+      },
+      {
+        "source": "mhp4o8nIUFI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Children of Men - Trailer"
+      },
+      {
+        "source": "htXi5ty4_Yg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Iconic Ambush Scene Extended Preview"
+      },
+      {
+        "source": "2VT2apoX90o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Children of Men Official Trailer #1 - Julianne Moore, Clive Owen Movie (2006) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YIINChTTyhs",
+        "title": "StudioBinder — Car Chase Long Take",
+        "description": "How Alfonso Cuaron Motivates Camera Movements — \"Car Chase\" Long Take  (Children of Men)"
+      },
+      {
+        "ytId": "jSJKgHLlRFQ",
+        "title": "Trailer hijos de los hombres"
+      },
+      {
+        "ytId": "mhp4o8nIUFI",
+        "title": "Children of Men - Trailer"
+      },
+      {
+        "ytId": "htXi5ty4_Yg",
+        "title": "The Iconic Ambush Scene Extended Preview"
+      },
+      {
+        "ytId": "2VT2apoX90o",
+        "title": "Children of Men Official Trailer #1 - Julianne Moore, Clive Owen Movie (2006) HD"
+      }
+    ]
+  }
+}

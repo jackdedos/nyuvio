@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0083190",
+    "type": "movie",
+    "name": "Ladrón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mAzubZQtH4GWiAgVheKwwpDIQ8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3pYudqkEC8rkjqpBw8pqoLUtGHe.jpg",
+    "releaseInfo": "1981",
+    "description": "Frank es un ladrón de joyas experto en el negocio de diamantes. Sin embargo, tras haber pasado algunos años en la cárcel, llega a la conclusión de que lo que realmente desea es abandonar su profesión y tener una agradable vida familiar. Pero antes tendrá que resolver ciertos problemas. Para acelerar el proceso interviene en un gran negocio en el que participa un gángster muy poderoso.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0083190",
+    "trailers": [
+      {
+        "source": "C9GetclfPOg",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Michael Mann Directorial Debut",
+        "description": "Why Directors Still Study Michael Mann's Directorial Debut"
+      },
+      {
+        "source": "YDa_z0op7iU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "PQdgQs7ozdw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "aJIn7batAtc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The First Heist"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "C9GetclfPOg",
+        "title": "StudioBinder — Michael Mann Directorial Debut",
+        "description": "Why Directors Still Study Michael Mann's Directorial Debut"
+      },
+      {
+        "ytId": "YDa_z0op7iU",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "PQdgQs7ozdw",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "aJIn7batAtc",
+        "title": "The First Heist"
+      }
+    ]
+  }
+}

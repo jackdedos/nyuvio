@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0154506",
+    "type": "movie",
+    "name": "Following",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7EpzeTKziFdjMYMtcqtu9QYmSLu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yf5I5VHllK4h5VdbxHfQ40RBTe8.jpg",
+    "releaseInfo": "1999",
+    "description": "Bill, un aspirante a escritor ocioso y desempleado, deambula por las atestadas calles de Londres siguiendo a personas desconocidas elegidas al azar, un entretenimiento aparentemente inocente que se vuelve peligroso cuando su camino se cruza con el de un misterioso  individuo.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0154506",
+    "trailers": [
+      {
+        "source": "JsVVX7M11bk",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — How Nolan Made His First Film",
+        "description": "How Christopher Nolan Made His First Film"
+      },
+      {
+        "source": "62TTN6gD2So",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "yXOTD4y-SCc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "How It Began"
+      },
+      {
+        "source": "Xc1cMA4UryY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Following | Modern Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JsVVX7M11bk",
+        "title": "StudioBinder — How Nolan Made His First Film",
+        "description": "How Christopher Nolan Made His First Film"
+      },
+      {
+        "ytId": "62TTN6gD2So",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "yXOTD4y-SCc",
+        "title": "How It Began"
+      },
+      {
+        "ytId": "Xc1cMA4UryY",
+        "title": "Following | Modern Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1745960",
+    "type": "movie",
+    "name": "Top Gun: Maverick",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AlWpEpQq0RgZIXVHAHZtFhEvRgd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+    "releaseInfo": "2022",
+    "description": "Después de más de 30 años de servicio como uno de los mejores aviadores de la Armada, Pete \"Maverick\" Mitchell se encuentra dónde siempre quiso estar, empujando los límites como un valiente piloto de prueba y esquivando el alcance en su rango, que no le dejaría volar emplazándolo en tierra. Cuando se encuentra entrenando a un destacamento de graduados de Top Gun para una misión especializada, Maverick se encuentra allí con el teniente Bradley Bradshaw, el hijo de su difunto amigo \"Goose\".",
+    "genres": [
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt1745960",
+    "trailers": [
+      {
+        "source": "n-eorLZbBqE",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Aerial Cinematography",
+        "description": "Top Gun Maverick Behind the Scenes — Aerial Cinematography Explained"
+      },
+      {
+        "source": "zmFdhZ6gyUM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Top Gun Maverick | Tráiler Oficial Español 2022 | TOM CRUISE | Paramount Pictures Spain"
+      },
+      {
+        "source": "O2CIAKVTOrc",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Lady Gaga - Hold My Hand (From “Top Gun: Maverick”) [Official Music Video]"
+      },
+      {
+        "source": "Klc__shdj88",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "40th Anniversary Trailer"
+      },
+      {
+        "source": "ODZMo8HXqwA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official IMAX® Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n-eorLZbBqE",
+        "title": "StudioBinder — Aerial Cinematography",
+        "description": "Top Gun Maverick Behind the Scenes — Aerial Cinematography Explained"
+      },
+      {
+        "ytId": "zmFdhZ6gyUM",
+        "title": "Top Gun Maverick | Tráiler Oficial Español 2022 | TOM CRUISE | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "O2CIAKVTOrc",
+        "title": "Lady Gaga - Hold My Hand (From “Top Gun: Maverick”) [Official Music Video]"
+      },
+      {
+        "ytId": "Klc__shdj88",
+        "title": "40th Anniversary Trailer"
+      },
+      {
+        "ytId": "ODZMo8HXqwA",
+        "title": "Official IMAX® Trailer"
+      }
+    ]
+  }
+}

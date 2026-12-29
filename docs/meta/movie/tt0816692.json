@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0816692",
+    "type": "movie",
+    "name": "Interstellar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d1QKiYtceF3GDtxvTFXFAqwwah9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+    "releaseInfo": "2014",
+    "description": "Un grupo de exploradores hacen uso de un agujero de gusano recientemente descubierto para superar las limitaciones de los viajes espaciales tripulados y vencer las inmensas distancias que tiene un viaje interestelar.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt0816692",
+    "trailers": [
+      {
+        "source": "N_JxIzYfZGM",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Explained in 15 Beats",
+        "description": "Save the Cat Beat Sheet — Interstellar Explained in 15 Beats (Script Ending Explained)"
+      },
+      {
+        "source": "UoSSbmD9vqc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Interstellar - Tráiler final en español HD"
+      },
+      {
+        "source": "LY19rHKAaAg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 4"
+      },
+      {
+        "source": "R8teZZ-loaI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": ":60 International Trailer"
+      },
+      {
+        "source": "ePbKGoIGAXY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 3"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N_JxIzYfZGM",
+        "title": "StudioBinder — Explained in 15 Beats",
+        "description": "Save the Cat Beat Sheet — Interstellar Explained in 15 Beats (Script Ending Explained)"
+      },
+      {
+        "ytId": "UoSSbmD9vqc",
+        "title": "Interstellar - Tráiler final en español HD"
+      },
+      {
+        "ytId": "LY19rHKAaAg",
+        "title": "Trailer 4"
+      },
+      {
+        "ytId": "R8teZZ-loaI",
+        "title": ":60 International Trailer"
+      },
+      {
+        "ytId": "ePbKGoIGAXY",
+        "title": "Trailer 3"
+      }
+    ]
+  }
+}

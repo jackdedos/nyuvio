@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1099212",
+    "type": "movie",
+    "name": "Crepúsculo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/40ollvfwHaVF85lkkg522SIl3Qc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
+    "releaseInfo": "2008",
+    "description": "La joven Bella Swan siempre fue una chica muy diferente ya en sus años de niña en Phoenix. Cuando su madre se volvió a casar, la mandó a vivir con su padre, a la pequeña y lluviosa ciudad de Forks, Washington, una población sin ningún aliciente para Bella. Pero entonces conoce en el instituo al misterioso y atractivo Edward Cullen, un joven distinto a los demás que esconde un secreto...",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt1099212",
+    "trailers": [
+      {
+        "source": "7KqxXXEzCqU",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Catherine Hardwicke Fight Scene",
+        "description": "How to Shoot a Fight Scene with Twilight Director Catherine Hardwicke | In The Frame"
+      },
+      {
+        "source": "UBbpGSszXtU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Crepúsculo (Twilight) Trailer Español (OFICIAL) (HD)"
+      },
+      {
+        "source": "y9a-E5VR5Q8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "trailer oficial de crepusculo en español"
+      },
+      {
+        "source": "uxjNDE2fMjI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "7tQk8pKnnVY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7KqxXXEzCqU",
+        "title": "StudioBinder — Catherine Hardwicke Fight Scene",
+        "description": "How to Shoot a Fight Scene with Twilight Director Catherine Hardwicke | In The Frame"
+      },
+      {
+        "ytId": "UBbpGSszXtU",
+        "title": "Crepúsculo (Twilight) Trailer Español (OFICIAL) (HD)"
+      },
+      {
+        "ytId": "y9a-E5VR5Q8",
+        "title": "trailer oficial de crepusculo en español"
+      },
+      {
+        "ytId": "uxjNDE2fMjI",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "7tQk8pKnnVY",
+        "title": "Teaser Trailer 2"
+      }
+    ]
+  }
+}

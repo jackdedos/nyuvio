@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt1285016",
+    "type": "movie",
+    "name": "La red social",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2GtDmIdxkJ5NZG97yhJQtM8Wn1H.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+    "releaseInfo": "2010",
+    "description": "Año 25\n\nMark Zuckerberg, alumno de Harvard y genio de la programación, se sienta a su ordenador y con empeño y entusiasmo comienza a desarrollar una nueva idea. En un furor de blogging y programación, lo que comenzó en la habitación de su colegio mayor pronto se convirtió en una red social global y una revolución en la comunicación. Seis años y 500 millones de amigos después, Mark Zuckerberg es el billonario más joven de la historia. Pero para este emprendedor, el éxito ha supuesto complicaciones personales y legales...",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1285016",
+    "trailers": [
+      {
+        "source": "unNjjAbrsRc",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Fincher & Sorkin Fall Arc",
+        "description": "The Social Network Analysis — How David Fincher and Aaron Sorkin Craft a Perfect Fall Arc"
+      },
+      {
+        "source": "K1JWiaIY-Xg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Red Social - Estreno 15 Octubre 2010 - Trailer Oficial E"
+      },
+      {
+        "source": "rBCNU0XT9GY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "lB95KLmpLR4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "iJCSRxzPfXI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "unNjjAbrsRc",
+        "title": "StudioBinder — Fincher & Sorkin Fall Arc",
+        "description": "The Social Network Analysis — How David Fincher and Aaron Sorkin Craft a Perfect Fall Arc"
+      },
+      {
+        "ytId": "K1JWiaIY-Xg",
+        "title": "La Red Social - Estreno 15 Octubre 2010 - Trailer Oficial E"
+      },
+      {
+        "ytId": "rBCNU0XT9GY",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "lB95KLmpLR4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "iJCSRxzPfXI",
+        "title": "TV Spot"
+      }
+    ]
+  }
+}

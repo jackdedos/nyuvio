@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0993846",
+    "type": "movie",
+    "name": "El lobo de Wall Street",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uthRoUeTtiep5HCoySlOjQSPCbJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
+    "releaseInfo": "2013",
+    "description": "Película basada en hechos reales del corredor de bolsa neoyorquino Jordan Belfort. A mediados de los años 80, Belfort era un joven honrado que perseguía el sueño americano, pero pronto en la agencia de valores aprendió que lo más importante no era hacer ganar a sus clientes, sino ser ambicioso y ganar una buena comisión. Su enorme éxito y fortuna le valió el mote de \"El lobo de Wall Street\". Dinero. Poder. Mujeres. Drogas. Las tentaciones abundaban y el temor a la ley era irrelevante. Jordan y su manada de lobos consideraban que la discreción era una cualidad anticuada; nunca se conformaban con lo que tenían.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0993846",
+    "trailers": [
+      {
+        "source": "zLASrjAYjwg",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Film Blocking Techniques",
+        "description": "The Wolf of Wall Street Film Blocking Techniques | Director's Playbook"
+      },
+      {
+        "source": "DO_96Ee_qWw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL LOBO DE WALL STREET -Trailer HD"
+      },
+      {
+        "source": "Slj4-Sv-YNA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "iszwuX1AK6A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ryp0oKu31nE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "King Arthur"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zLASrjAYjwg",
+        "title": "StudioBinder — Film Blocking Techniques",
+        "description": "The Wolf of Wall Street Film Blocking Techniques | Director's Playbook"
+      },
+      {
+        "ytId": "DO_96Ee_qWw",
+        "title": "EL LOBO DE WALL STREET -Trailer HD"
+      },
+      {
+        "ytId": "Slj4-Sv-YNA",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "iszwuX1AK6A",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ryp0oKu31nE",
+        "title": "King Arthur"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt30144839",
+    "type": "movie",
+    "name": "Una batalla tras otra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
+    "releaseInfo": "2025",
+    "description": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Comedia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt30144839",
+    "trailers": [
+      {
+        "source": "vXaWqX-4V8I",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — How Paul Thomas Anderson Directs Action",
+        "description": "How Paul Thomas Anderson Directs Action — One Battle After Another"
+      },
+      {
+        "source": "U_wQ_20g8Jw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial 2 en español"
+      },
+      {
+        "source": "b2SSjY1cN7k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "CHAoaEgLEoM",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot \"Wink Nº1\""
+      },
+      {
+        "source": "6AstHCtgsvI",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot \"What Review\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vXaWqX-4V8I",
+        "title": "StudioBinder — How Paul Thomas Anderson Directs Action",
+        "description": "How Paul Thomas Anderson Directs Action — One Battle After Another"
+      },
+      {
+        "ytId": "U_wQ_20g8Jw",
+        "title": "Tráiler Oficial 2 en español"
+      },
+      {
+        "ytId": "b2SSjY1cN7k",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "CHAoaEgLEoM",
+        "title": "Spot \"Wink Nº1\""
+      },
+      {
+        "ytId": "6AstHCtgsvI",
+        "title": "Spot \"What Review\""
+      }
+    ]
+  }
+}

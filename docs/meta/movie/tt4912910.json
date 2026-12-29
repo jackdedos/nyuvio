@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt4912910",
+    "type": "movie",
+    "name": "Misión: Imposible - Fallout",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cUlWqDLEYMN3OWlOZ0U18WcIw5F.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5jnoAA74Qwb5w6B9FMvnc20n6Ie.jpg",
+    "releaseInfo": "2018",
+    "description": "En ocasiones, hasta las mejores intenciones pueden volverse en contra. Después de una misión fallida, Ethan Hunt y su equipo IMF, junto con algunos aliados conocidos, se enfrentarán a una nueva carrera contrarreloj.",
+    "genres": [
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt4912910",
+    "trailers": [
+      {
+        "source": "eDSlJZeWT5Q",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Fight Scene Shot List",
+        "description": "How to Film Fight Scenes: ‘Mission: Impossible Fallout’ Shot List"
+      },
+      {
+        "source": "pXsYxWccEps",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"Misión: Imposible - Fallout\" | Trailer E (Bumper)"
+      },
+      {
+        "source": "FSmjythvo5c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"Misión: Imposible - Fallout\" | Trailer E"
+      },
+      {
+        "source": "gPf-JzvmZ7k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"Misión: Imposible - Fallout\" | Trailer A"
+      },
+      {
+        "source": "6wt7BSY2ylI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"Misión: Imposible - Fallout\" | Trailer A (Bumper)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eDSlJZeWT5Q",
+        "title": "StudioBinder — Fight Scene Shot List",
+        "description": "How to Film Fight Scenes: ‘Mission: Impossible Fallout’ Shot List"
+      },
+      {
+        "ytId": "pXsYxWccEps",
+        "title": "\"Misión: Imposible - Fallout\" | Trailer E (Bumper)"
+      },
+      {
+        "ytId": "FSmjythvo5c",
+        "title": "\"Misión: Imposible - Fallout\" | Trailer E"
+      },
+      {
+        "ytId": "gPf-JzvmZ7k",
+        "title": "\"Misión: Imposible - Fallout\" | Trailer A"
+      },
+      {
+        "ytId": "6wt7BSY2ylI",
+        "title": "\"Misión: Imposible - Fallout\" | Trailer A (Bumper)"
+      }
+    ]
+  }
+}

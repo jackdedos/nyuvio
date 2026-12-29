@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt10954984",
+    "type": "movie",
+    "name": "¡Nop!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tfZPQAHZ3xKSdilLywRzHj8xH7p.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yRutvYkM3OP8N9oqqfjSK1VC7fs.jpg",
+    "releaseInfo": "2022",
+    "description": "Los habitantes de un remoto pueblo del interior de California, entre los que se encuentran los propietarios de un rancho, James y Jill Haywood, realizan un descubrimiento tan insólito como estremecedor.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt10954984",
+    "trailers": [
+      {
+        "source": "Kb4nnRoeD3s",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Analysis & Breakdown",
+        "description": "\"Nope\" Analysis & Breakdown — Gordy, Fake Clouds, and Night Scenes Explained"
+      },
+      {
+        "source": "PFFV33DKR6Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "NOP – Tráiler Oficial (Universal Pictures) HD"
+      },
+      {
+        "source": "fJKNxP-tjIQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "HUgmq_8PlRY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "In8fuzj3gck",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Kb4nnRoeD3s",
+        "title": "StudioBinder — Analysis & Breakdown",
+        "description": "\"Nope\" Analysis & Breakdown — Gordy, Fake Clouds, and Night Scenes Explained"
+      },
+      {
+        "ytId": "PFFV33DKR6Q",
+        "title": "NOP – Tráiler Oficial (Universal Pictures) HD"
+      },
+      {
+        "ytId": "fJKNxP-tjIQ",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "HUgmq_8PlRY",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "In8fuzj3gck",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

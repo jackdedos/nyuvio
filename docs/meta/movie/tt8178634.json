@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt8178634",
+    "type": "movie",
+    "name": "RRR",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ljHw5eIMnki3HekwkKwCCHsRSbH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
+    "releaseInfo": "2022",
+    "description": "Un cuento de ficción sobre dos revolucionarios indios legendarios y su viaje lejos de casa antes de que comenzaran a luchar por su país en la década de 1920.",
+    "genres": [
+      "Acción",
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt8178634",
+    "trailers": [
+      {
+        "source": "goT9nhISfd8",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Directing Action in RRR",
+        "description": "SS Rajamouli Directing Action — How to Ground Fight Scenes with Storytelling in RRR"
+      },
+      {
+        "source": "i4pjiLGUTtk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fan Trailer (2023 Fan CelebRRRation Re-release)"
+      },
+      {
+        "source": "AVVO3Yat_Bw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fan Trailer"
+      },
+      {
+        "source": "Xsgz7Q0iWzA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Glimpse"
+      },
+      {
+        "source": "7ApW3NUmUEo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Ajay Devgn Motion Poster"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "goT9nhISfd8",
+        "title": "StudioBinder — Directing Action in RRR",
+        "description": "SS Rajamouli Directing Action — How to Ground Fight Scenes with Storytelling in RRR"
+      },
+      {
+        "ytId": "i4pjiLGUTtk",
+        "title": "Fan Trailer (2023 Fan CelebRRRation Re-release)"
+      },
+      {
+        "ytId": "AVVO3Yat_Bw",
+        "title": "Fan Trailer"
+      },
+      {
+        "ytId": "Xsgz7Q0iWzA",
+        "title": "Glimpse"
+      },
+      {
+        "ytId": "7ApW3NUmUEo",
+        "title": "Ajay Devgn Motion Poster"
+      }
+    ]
+  }
+}

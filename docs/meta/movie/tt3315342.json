@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3315342",
+    "type": "movie",
+    "name": "Logan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d0ktjN9eKww26HhM8or8iUB1I68.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4DZxWNSAyksN6N3JkvpJ53Yq6zU.jpg",
+    "releaseInfo": "2017",
+    "description": "Sin sus poderes, por primera vez, Lobezno es verdaderamente vulnerable. Después de una vida de dolor y angustia, sin rumbo y perdido en el mundo donde los X-Men son leyenda, su mentor Charles Xavier lo convence de asumir una última misión: proteger a una joven que será la única esperanza para la raza mutante.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt3315342",
+    "trailers": [
+      {
+        "source": "UPy375ZEp-c",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Logan & the Neo-Western",
+        "description": "Logan and the Neo-Western Explained — The Evolution of Western Movies"
+      },
+      {
+        "source": "4AGCsEH7rzE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LOGAN | Nuevo Trailer | Ya en cines"
+      },
+      {
+        "source": "saM_jSnLdYk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LOGAN | Trailer | Ya en cines"
+      },
+      {
+        "source": "XaE_9pfybL4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer 2"
+      },
+      {
+        "source": "RH3OxVFvTeg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UPy375ZEp-c",
+        "title": "StudioBinder — Logan & the Neo-Western",
+        "description": "Logan and the Neo-Western Explained — The Evolution of Western Movies"
+      },
+      {
+        "ytId": "4AGCsEH7rzE",
+        "title": "LOGAN | Nuevo Trailer | Ya en cines"
+      },
+      {
+        "ytId": "saM_jSnLdYk",
+        "title": "LOGAN | Trailer | Ya en cines"
+      },
+      {
+        "ytId": "XaE_9pfybL4",
+        "title": "Official UK Trailer 2"
+      },
+      {
+        "ytId": "RH3OxVFvTeg",
+        "title": "Official Trailer 2"
+      }
+    ]
+  }
+}

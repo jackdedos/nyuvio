@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt6710474",
+    "type": "movie",
+    "name": "Todo a la vez en todas partes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9R1zEZJkIah6GuLwFZWsuygn552.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+    "releaseInfo": "2022",
+    "description": "Cuando una ruptura interdimensional altera la realidad, Evelyn, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que sólo ella puede salvar el mundo. Perdida en los mundos infinitos del multiverso, esta heroína inesperada debe canalizar sus nuevos poderes para luchar contra los extraños y desconcertantes peligros del multiverso mientras el destino del mundo pende de un hilo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt6710474",
+    "trailers": [
+      {
+        "source": "7aeeDM7P9mg",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Shooting on a Budget",
+        "description": "Everything Everywhere All at Once — How to Shoot a Sci-Fi Kung Fu Epic (on a Budget)"
+      },
+      {
+        "source": "UcTzHfkgkRI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Todo a la vez en todas partes | TRÁILER OFICIAL en ESPAÑOL | YouPlanet Pictures"
+      },
+      {
+        "source": "wxN1T1uxQ2g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Everything Everywhere All At Once | Official Trailer HD | A24"
+      },
+      {
+        "source": "uAMsKHaqRfQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Everything Everywhere All At Once | Back In Theaters | Official Promo HD | A24"
+      },
+      {
+        "source": "XoZq9Hza00k",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Everything Everywhere All At Once | #EverythingOnABagel | Official Clip HD | A24"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7aeeDM7P9mg",
+        "title": "StudioBinder — Shooting on a Budget",
+        "description": "Everything Everywhere All at Once — How to Shoot a Sci-Fi Kung Fu Epic (on a Budget)"
+      },
+      {
+        "ytId": "UcTzHfkgkRI",
+        "title": "Todo a la vez en todas partes | TRÁILER OFICIAL en ESPAÑOL | YouPlanet Pictures"
+      },
+      {
+        "ytId": "wxN1T1uxQ2g",
+        "title": "Everything Everywhere All At Once | Official Trailer HD | A24"
+      },
+      {
+        "ytId": "uAMsKHaqRfQ",
+        "title": "Everything Everywhere All At Once | Back In Theaters | Official Promo HD | A24"
+      },
+      {
+        "ytId": "XoZq9Hza00k",
+        "title": "Everything Everywhere All At Once | #EverythingOnABagel | Official Clip HD | A24"
+      }
+    ]
+  }
+}

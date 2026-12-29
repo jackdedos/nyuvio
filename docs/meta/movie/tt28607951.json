@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt28607951",
+    "type": "movie",
+    "name": "Anora",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/n5wEFSLkm2fCtN0FVAuphrCAjf8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
+    "releaseInfo": "2024",
+    "description": "Anora, una joven prostituta de Brooklyn, tiene la oportunidad de vivir una historia de Cenicienta cuando conoce e impulsivamente se casa con el hijo de un oligarca. Cuando la noticia llega a Rusia, su cuento de hadas se ve amenazado, ya que los padres parten hacia Nueva York para intentar conseguir la anulación del matrimonio.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt28607951",
+    "trailers": [
+      {
+        "source": "5i0G5B7NtxM",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Best Scene Breakdown",
+        "description": "The Best Scene in Anora — Scene Breakdown and Analysis"
+      },
+      {
+        "source": "xV7jnVhBD2E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial Internacional en español"
+      },
+      {
+        "source": "tbydgDltxNA",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Clip en español - Fiesta de Año Nuevo"
+      },
+      {
+        "source": "eeVZdKPDhhU",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Clip en español - Ani conoce a Ivan"
+      },
+      {
+        "source": "sSYHPmPOUCA",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Clip en español - La pandilla de Ivan llega a Las Vegas"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5i0G5B7NtxM",
+        "title": "StudioBinder — Best Scene Breakdown",
+        "description": "The Best Scene in Anora — Scene Breakdown and Analysis"
+      },
+      {
+        "ytId": "xV7jnVhBD2E",
+        "title": "Tráiler Oficial Internacional en español"
+      },
+      {
+        "ytId": "tbydgDltxNA",
+        "title": "Clip en español - Fiesta de Año Nuevo"
+      },
+      {
+        "ytId": "eeVZdKPDhhU",
+        "title": "Clip en español - Ani conoce a Ivan"
+      },
+      {
+        "ytId": "sSYHPmPOUCA",
+        "title": "Clip en español - La pandilla de Ivan llega a Las Vegas"
+      }
+    ]
+  }
+}

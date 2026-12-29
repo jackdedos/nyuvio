@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "id": "tt5360232",
+    "type": "movie",
+    "name": "The Cat and the Moon",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/toRg2UXOTjKp1YP8LdceknLNQKx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aueVSr5ozBEJsXSjCHx6NzAmqel.jpg",
+    "releaseInfo": "2019",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "4.5",
+    "imdb_id": "tt5360232",
+    "trailers": [
+      {
+        "source": "lr1LQFnGTVs",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Alex Wolff Breakdown",
+        "description": "Hereditary Actor Alex Wolff Breaks Down His Movie 'The Cat and the Moon' | In The Frame"
+      },
+      {
+        "source": "tl2MnKEOXok",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lr1LQFnGTVs",
+        "title": "StudioBinder — Alex Wolff Breakdown",
+        "description": "Hereditary Actor Alex Wolff Breaks Down His Movie 'The Cat and the Moon' | In The Frame"
+      },
+      {
+        "ytId": "tl2MnKEOXok",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

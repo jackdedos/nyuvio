@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt7131622",
+    "type": "movie",
+    "name": "Érase una vez en… Hollywood",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg",
+    "releaseInfo": "2019",
+    "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt7131622",
+    "trailers": [
+      {
+        "source": "f_YqbxqjBYM",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — How Tarantino Directs Suspense",
+        "description": "Once Upon a Time in Hollywood — How Tarantino Directs Suspense [Director's Playbook]"
+      },
+      {
+        "source": "_mUZobwljrc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teaser tráiler"
+      },
+      {
+        "source": "vKgITiP1UMg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "This Town"
+      },
+      {
+        "source": "ELeMaP8EPAA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Scf8nIJCvs4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f_YqbxqjBYM",
+        "title": "StudioBinder — How Tarantino Directs Suspense",
+        "description": "Once Upon a Time in Hollywood — How Tarantino Directs Suspense [Director's Playbook]"
+      },
+      {
+        "ytId": "_mUZobwljrc",
+        "title": "Teaser tráiler"
+      },
+      {
+        "ytId": "vKgITiP1UMg",
+        "title": "This Town"
+      },
+      {
+        "ytId": "ELeMaP8EPAA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Scf8nIJCvs4",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

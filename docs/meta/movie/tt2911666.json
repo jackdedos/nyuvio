@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2911666",
+    "type": "movie",
+    "name": "John Wick",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3sKWhzWiL9xPMOhDO7l6R3y5sNL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ff2ti5DkA9UYLzyqhQfI2kZqEuh.jpg",
+    "releaseInfo": "2014",
+    "description": "John Wick es un antiguo asesino a sueldo de Nueva York que se había retirado de la profesión después de perder a su esposa. Pero, al descubrir la oscura trama que la mafia había planeado para acabar con él, arrebatándole lo que más quería, volverá a introducirse en el negocio, esta vez por su cuenta, para vengarse.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt2911666",
+    "trailers": [
+      {
+        "source": "oWUJt_dYFNw",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Writing Fight Scenes",
+        "description": "How to Write Fight Scenes like John Wick #johnwick #screenwriting #filmmaking"
+      },
+      {
+        "source": "Fzp4CMlQE8M",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "UNIv8nzUryo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "JOHN WICK (OTRO DÍA PARA MATAR) - Tráiler español (subtítulos pegados)"
+      },
+      {
+        "source": "6r0s41Ju5XA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "10th Anniversary Official Trailer"
+      },
+      {
+        "source": "G1ahaiEni3E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer - “He’s Back”"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oWUJt_dYFNw",
+        "title": "StudioBinder — Writing Fight Scenes",
+        "description": "How to Write Fight Scenes like John Wick #johnwick #screenwriting #filmmaking"
+      },
+      {
+        "ytId": "Fzp4CMlQE8M",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "UNIv8nzUryo",
+        "title": "JOHN WICK (OTRO DÍA PARA MATAR) - Tráiler español (subtítulos pegados)"
+      },
+      {
+        "ytId": "6r0s41Ju5XA",
+        "title": "10th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "G1ahaiEni3E",
+        "title": "Final Trailer - “He’s Back”"
+      }
+    ]
+  }
+}

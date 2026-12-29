@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0144084",
+    "type": "movie",
+    "name": "American Psycho",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ySPCri7VfAjbLLkMKs7Zjn6Njco.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5oaMV2q0qzxkIW2ukU3lldLu5q2.jpg",
+    "releaseInfo": "2000",
+    "description": "En un mundo moralmente plano en el que la ropa tiene más sentido que la piel, Patrick Bateman es un espécimen soberbiamente elaborado que cumple todos los requisitos de Master del Universo, desde el diseño de su vestuario hasta el de sus productos químicos. Es prácticamente perfecto, como casi todos en su mundo e intenta desesperadamente encajar en él. Cuando más intenta ser como cualquier otro hombre adinerado de Wall Street, más anónimo se vuelve y menos control tiene sobre sus terribles instintos y su insaciable sed de sangre, que lo arrastra a una vorágine en la que los objetos valen más que el cuerpo y el alma de una persona.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0144084",
+    "trailers": [
+      {
+        "source": "2k53qWVxqBg",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Business Card Scene",
+        "description": "American Psycho Business Card Scene — What it Means [Directing Breakdown]"
+      },
+      {
+        "source": "81mibtQWWBg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "5YnGhW4UEhc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Y-4vDAKaMX8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Patrick Bateman Spares His Assistant' Scene"
+      },
+      {
+        "source": "rzobDWNVmkY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Patrick Bateman Gets Revenge' Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2k53qWVxqBg",
+        "title": "StudioBinder — Business Card Scene",
+        "description": "American Psycho Business Card Scene — What it Means [Directing Breakdown]"
+      },
+      {
+        "ytId": "81mibtQWWBg",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "5YnGhW4UEhc",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Y-4vDAKaMX8",
+        "title": "'Patrick Bateman Spares His Assistant' Scene"
+      },
+      {
+        "ytId": "rzobDWNVmkY",
+        "title": "'Patrick Bateman Gets Revenge' Scene"
+      }
+    ]
+  }
+}

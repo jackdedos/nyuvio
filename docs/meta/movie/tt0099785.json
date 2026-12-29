@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0099785",
+    "type": "movie",
+    "name": "Solo en casa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "releaseInfo": "1990",
+    "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
+    "genres": [
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0099785",
+    "trailers": [
+      {
+        "source": "L8eQt1chIKs",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Home Alone vs. Die Hard",
+        "description": "Home Alone is a Remake of Die Hard — All the Facts Explained"
+      },
+      {
+        "source": "X1yPUuZU-bc",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — How to Make the Best Christmas Movie",
+        "description": "How to Make the Best Christmas Movie: Home Alone"
+      },
+      {
+        "source": "dzdpqRGA1qc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Re-Release Trailer"
+      },
+      {
+        "source": "KsKosCOH7iY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Surprise, Ya Filthy Animals"
+      },
+      {
+        "source": "uKMOExOhdkA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Marv’s Spider Scream"
+      },
+      {
+        "source": "Aacz4pPqndk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Special Look"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "L8eQt1chIKs",
+        "title": "StudioBinder — Home Alone vs. Die Hard",
+        "description": "Home Alone is a Remake of Die Hard — All the Facts Explained"
+      },
+      {
+        "ytId": "X1yPUuZU-bc",
+        "title": "StudioBinder — How to Make the Best Christmas Movie",
+        "description": "How to Make the Best Christmas Movie: Home Alone"
+      },
+      {
+        "ytId": "dzdpqRGA1qc",
+        "title": "Official Re-Release Trailer"
+      },
+      {
+        "ytId": "KsKosCOH7iY",
+        "title": "Surprise, Ya Filthy Animals"
+      },
+      {
+        "ytId": "uKMOExOhdkA",
+        "title": "Marv’s Spider Scream"
+      },
+      {
+        "ytId": "Aacz4pPqndk",
+        "title": "Special Look"
+      }
+    ]
+  }
+}

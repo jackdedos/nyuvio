@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1598778",
+    "type": "movie",
+    "name": "Contagio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jNXIFpIiWfsIgOBUWQjxoYI276j.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/asDdBAvTneGs0k18Blt0oBQbsh8.jpg",
+    "releaseInfo": "2011",
+    "description": "De repente, sin saber cuál es su origen, aunque todo hace sospechar que comienza con el viaje de una norteamericana a un casino de Hong Kong, un virus mortal comienza a propagarse por todo el mundo. En pocos días, la enfermedad empieza a diezmar a la población. El contagio se produce por mero contacto entre los seres humanos. Un thriller realista y sin efectos especiales sobre los efectos de una epidemia.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1598778",
+    "trailers": [
+      {
+        "source": "YuZ8Xs64BEo",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Soderbergh Pandemic Analysis",
+        "description": "Contagion — What Soderbergh's Pandemic Got Right About the Coronavirus"
+      },
+      {
+        "source": "vRa_XGr8NWU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Contagio - Trailer en español"
+      },
+      {
+        "source": "gfdWdR7v-_Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Patient Zero"
+      },
+      {
+        "source": "DmWb0BJl7Yo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Robbing The Stores"
+      },
+      {
+        "source": "4sYSyuuLk5g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Contagion (2011) Official Exclusive 1080p HD Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YuZ8Xs64BEo",
+        "title": "StudioBinder — Soderbergh Pandemic Analysis",
+        "description": "Contagion — What Soderbergh's Pandemic Got Right About the Coronavirus"
+      },
+      {
+        "ytId": "vRa_XGr8NWU",
+        "title": "Contagio - Trailer en español"
+      },
+      {
+        "ytId": "gfdWdR7v-_Y",
+        "title": "Patient Zero"
+      },
+      {
+        "ytId": "DmWb0BJl7Yo",
+        "title": "Robbing The Stores"
+      },
+      {
+        "ytId": "4sYSyuuLk5g",
+        "title": "Contagion (2011) Official Exclusive 1080p HD Trailer"
+      }
+    ]
+  }
+}

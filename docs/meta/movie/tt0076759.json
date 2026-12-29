@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0076759",
+    "type": "movie",
+    "name": "La guerra de las galaxias",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4hOUzmButYUeON0prG3RpbqS7ag.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+    "releaseInfo": "1977",
+    "description": "La princesa Leia, líder del movimiento rebelde que desea reinstaurar la República en la galaxia en los tiempos ominosos del Imperio, es capturada por las malévolas Fuerzas Imperiales, capitaneadas por el implacable Darth Vader, el sirviente más fiel del emperador. El intrépido Luke Skywalker, ayudado por Han Solo, capitán de la nave espacial \"El Halcón Milenario\", y los androides, R2D2 y C3PO, serán los encargados de luchar contra el enemigo y rescatar a la princesa para volver a instaurar la justicia en el seno de la Galaxia.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0076759",
+    "trailers": [
+      {
+        "source": "jAtULl3ExUo",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — The Making of Star Wars (VFX & Sound)",
+        "description": "The Making of Star Wars — Pioneering Special Effects, VFX, and Sound Design"
+      },
+      {
+        "source": "238eypcdOzU",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Storyboard Breakdown",
+        "description": "How to Make a Storyboard (ft. Star Wars)"
+      },
+      {
+        "source": "wlz1QoZU70M",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — 3 Film Editing Techniques",
+        "description": "3 Proven Film Editing Techniques from Star Wars"
+      },
+      {
+        "source": "beAH5vea99k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Star Wars: Episodio IV - Una Nueva Esperanza-  Trailer HD disponible en formato digital"
+      },
+      {
+        "source": "i-vsILeJ8_8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "vZ734NWnAHA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "3RNjy0WUSVY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Luke Skywalker Enters the Mos Eisley Cantina - Official Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jAtULl3ExUo",
+        "title": "StudioBinder — The Making of Star Wars (VFX & Sound)",
+        "description": "The Making of Star Wars — Pioneering Special Effects, VFX, and Sound Design"
+      },
+      {
+        "ytId": "238eypcdOzU",
+        "title": "StudioBinder — Storyboard Breakdown",
+        "description": "How to Make a Storyboard (ft. Star Wars)"
+      },
+      {
+        "ytId": "wlz1QoZU70M",
+        "title": "StudioBinder — 3 Film Editing Techniques",
+        "description": "3 Proven Film Editing Techniques from Star Wars"
+      },
+      {
+        "ytId": "beAH5vea99k",
+        "title": "Star Wars: Episodio IV - Una Nueva Esperanza-  Trailer HD disponible en formato digital"
+      },
+      {
+        "ytId": "i-vsILeJ8_8",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "vZ734NWnAHA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "3RNjy0WUSVY",
+        "title": "Luke Skywalker Enters the Mos Eisley Cantina - Official Clip"
+      }
+    ]
+  }
+}

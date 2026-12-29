@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0088763",
+    "type": "movie",
+    "name": "Regreso al Futuro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+    "releaseInfo": "1985",
+    "description": "El adolescente Marty McFly es amigo de Doc, un científico al que todos toman por loco. Cuando Doc crea una máquina para viajar en el tiempo, un error fortuito hace que Marty llegue a 1955, año en el que sus futuros padres aún no se habían conocido. Después de impedir su primer encuentro, deberá conseguir que se conozcan y se casen; de lo contrario, su existencia no sería posible.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0088763",
+    "trailers": [
+      {
+        "source": "EqTn6lfRNow",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Perfect Blocking",
+        "description": "How Back to the Future Uses Perfect Blocking to Tell the Story"
+      },
+      {
+        "source": "0txdzPfC-Ow",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — The Flat Character Arc",
+        "description": "How to Write a Screenplay that's a Crowd-Pleaser — Back to the Future & the Flat Character Arc"
+      },
+      {
+        "source": "eKZNApR2DTM",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Script Breakdown",
+        "description": "Script Breakdown Example — Back to the Future!"
+      },
+      {
+        "source": "xxSo8ZEvzE8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Regreso al futuro vuelve a los cines por su 40º Aniversario"
+      },
+      {
+        "source": "WXVMpN3cTUU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Trilogia Regreso al Futuro"
+      },
+      {
+        "source": "WjcCFkUYTYo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Regreso al futuro"
+      },
+      {
+        "source": "PV2VhzxxPCs",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "TRAILER regreso al futuro de cine original"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EqTn6lfRNow",
+        "title": "StudioBinder — Perfect Blocking",
+        "description": "How Back to the Future Uses Perfect Blocking to Tell the Story"
+      },
+      {
+        "ytId": "0txdzPfC-Ow",
+        "title": "StudioBinder — The Flat Character Arc",
+        "description": "How to Write a Screenplay that's a Crowd-Pleaser — Back to the Future & the Flat Character Arc"
+      },
+      {
+        "ytId": "eKZNApR2DTM",
+        "title": "StudioBinder — Script Breakdown",
+        "description": "Script Breakdown Example — Back to the Future!"
+      },
+      {
+        "ytId": "xxSo8ZEvzE8",
+        "title": "Regreso al futuro vuelve a los cines por su 40º Aniversario"
+      },
+      {
+        "ytId": "WXVMpN3cTUU",
+        "title": "TRAILER Trilogia Regreso al Futuro"
+      },
+      {
+        "ytId": "WjcCFkUYTYo",
+        "title": "Regreso al futuro"
+      },
+      {
+        "ytId": "PV2VhzxxPCs",
+        "title": "TRAILER regreso al futuro de cine original"
+      }
+    ]
+  }
+}

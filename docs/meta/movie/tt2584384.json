@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2584384",
+    "type": "movie",
+    "name": "Jojo Rabbit",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5KRPe0XObWOVGVzDaGSAxG2w8bd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lTyikzfGgRX5ZqIfVeT26APYfRL.jpg",
+    "releaseInfo": "2019",
+    "description": "Jojo Rabbit es un niño viviendo en plena 2ª Guerra Mundial. Su única vía de escape es su amigo imaginario, una versión de Hitler étnicamente incorrecta que incita los ciegos ideales patrióticos del niño. Todo esto cambia cuando descubre que su madre Rosie está escondiendo a una joven judía en su ático.",
+    "genres": [
+      "Comedia",
+      "Bélica",
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt2584384",
+    "trailers": [
+      {
+        "source": "tPyceDUaG4M",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — How to Direct a Gut-Punch",
+        "description": "Jojo Rabbit – How to Direct a Gut-Punch [Director's Playbook]"
+      },
+      {
+        "source": "A6LxA7rG9sQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "JOJO RABBIT | Tráiler | 17 de enero en cines"
+      },
+      {
+        "source": "tL4McUzXfFI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "7Ov4IIdtAF0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "JOJO RABBIT | Consider | Searchlight Pictures"
+      },
+      {
+        "source": "yLHDdibtM68",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "JOJO RABBIT | Consider (Scarlett) | Searchlight Pictures"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tPyceDUaG4M",
+        "title": "StudioBinder — How to Direct a Gut-Punch",
+        "description": "Jojo Rabbit – How to Direct a Gut-Punch [Director's Playbook]"
+      },
+      {
+        "ytId": "A6LxA7rG9sQ",
+        "title": "JOJO RABBIT | Tráiler | 17 de enero en cines"
+      },
+      {
+        "ytId": "tL4McUzXfFI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "7Ov4IIdtAF0",
+        "title": "JOJO RABBIT | Consider | Searchlight Pictures"
+      },
+      {
+        "ytId": "yLHDdibtM68",
+        "title": "JOJO RABBIT | Consider (Scarlett) | Searchlight Pictures"
+      }
+    ]
+  }
+}

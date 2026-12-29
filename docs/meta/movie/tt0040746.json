@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0040746",
+    "type": "movie",
+    "name": "La soga",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/25ScofCCdU4XtkiGv8nhbZ7nIX5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/81LX4wktTXWEXjLNlkHTmJm7tRu.jpg",
+    "releaseInfo": "1948",
+    "description": "A casa de dos estudiantes van llegando los invitados a una especie de fiesta de fin de curso. El invitado que más temen es su tutor y profesor, un astuto criminólogo que sostiene que el crimen perfecto no existe, aunque ellos se han propuesto demostrar lo contrario. En efecto, con su llegada crece cada vez más la tensión y el nerviosismo de los jóvenes. Y no es para menos, porque tienen un cadáver encerrado en el arcón que sirve de mesa para la cena. Cuando, al final de la fiesta, profesor y alumnos se quedan solos, los errores y contradicciones en que éstos incurren son tales que el profesor empieza a comprender que han asesinado al joven invitado que han estado esperando en vano toda la noche.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0040746",
+    "trailers": [
+      {
+        "source": "WkEdRWv6mvk",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Hitchcock Long Takes",
+        "description": "Alfred Hitchcock’s Long Takes — Directing Techniques from 'Rope'"
+      },
+      {
+        "source": "mTmEraaEY20",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "8ggnZ-2Ns54",
+        "type": "Clip",
+        "lang": "en",
+        "name": "James Stewart Discovers the Body in 'Rope' (1948) | Hitchcock Presents"
+      },
+      {
+        "source": "AtdOgTiFxWY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Opening Scene from Rope (1948) | Hitchcock Presents"
+      },
+      {
+        "source": "8VgUhLsfuUE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "In Defence Of Murder \"Rope\" | Hitchcock Presents"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WkEdRWv6mvk",
+        "title": "StudioBinder — Hitchcock Long Takes",
+        "description": "Alfred Hitchcock’s Long Takes — Directing Techniques from 'Rope'"
+      },
+      {
+        "ytId": "mTmEraaEY20",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "8ggnZ-2Ns54",
+        "title": "James Stewart Discovers the Body in 'Rope' (1948) | Hitchcock Presents"
+      },
+      {
+        "ytId": "AtdOgTiFxWY",
+        "title": "The Opening Scene from Rope (1948) | Hitchcock Presents"
+      },
+      {
+        "ytId": "8VgUhLsfuUE",
+        "title": "In Defence Of Murder \"Rope\" | Hitchcock Presents"
+      }
+    ]
+  }
+}

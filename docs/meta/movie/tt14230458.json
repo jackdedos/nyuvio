@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt14230458",
+    "type": "movie",
+    "name": "Pobres criaturas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ht3TJvzIrL2vsNrLUnvGDTjRxQQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+    "releaseInfo": "2023",
+    "description": "Bella Baxter es una joven revivida por el brillante y poco ortodoxo científico Dr. Godwin Baxter. Bajo la protección de Baxter, Bella está ansiosa por aprender. Hambrienta de la mundanidad que le falta, Bella se escapa con Duncan Wedderburn, un sofisticado y perverso abogado, en una aventura vertiginosa a través de los continentes. Libre de los prejuicios de su época, Bella se vuelve firme en su propósito de defender la igualdad y la liberación.",
+    "genres": [
+      "Ciencia ficción",
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt14230458",
+    "trailers": [
+      {
+        "source": "U1_SkNjWJTE",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Behind the Scenes",
+        "description": "Poor Things Behind the Scenes — How Yorgos Lanthimos Made His Craziest Film Yet"
+      },
+      {
+        "source": "WNfF_WA5kWY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "source": "-Mmhn8tTK-o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Segundo Tráiler Oficial en español"
+      },
+      {
+        "source": "KRTp36su47w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial [VOSE]"
+      },
+      {
+        "source": "SsEojV8hZ9I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial en español"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "U1_SkNjWJTE",
+        "title": "StudioBinder — Behind the Scenes",
+        "description": "Poor Things Behind the Scenes — How Yorgos Lanthimos Made His Craziest Film Yet"
+      },
+      {
+        "ytId": "WNfF_WA5kWY",
+        "title": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "ytId": "-Mmhn8tTK-o",
+        "title": "Segundo Tráiler Oficial en español"
+      },
+      {
+        "ytId": "KRTp36su47w",
+        "title": "Tráiler oficial [VOSE]"
+      },
+      {
+        "ytId": "SsEojV8hZ9I",
+        "title": "Tráiler oficial en español"
+      }
+    ]
+  }
+}

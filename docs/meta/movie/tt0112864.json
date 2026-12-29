@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0112864",
+    "type": "movie",
+    "name": "Jungla de cristal: la venganza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uLVcPispwVVa5LMpAWwQngFcm8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fBvSfLetWlAMevQVHa0nBDV1Fon.jpg",
+    "releaseInfo": "1995",
+    "description": "Un hombre que se llama a sí mismo 'Simon' inicia una oleada de terror por las calles de Nueva York. Hará detonar una serie de bombas por la ciudad a menos que el agente John McClane acceda a jugar a un juego llamado 'Simón dice'. Con la ayuda de Zeus, un electricista del Harlem, comienza una trepidante carrera para averiguar las adivinanzas y las intenciones del terrorista.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0112864",
+    "trailers": [
+      {
+        "source": "1okRE4I_nOw",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Die Hard 3 vs. Die Hard",
+        "description": "Die Hard 3 is better than Die Hard (and here’s why)"
+      },
+      {
+        "source": "aRQetHOPpKA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Die Hard with a Vengeance (1993) - Trailer #2 HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1okRE4I_nOw",
+        "title": "StudioBinder — Die Hard 3 vs. Die Hard",
+        "description": "Die Hard 3 is better than Die Hard (and here’s why)"
+      },
+      {
+        "ytId": "aRQetHOPpKA",
+        "title": "Die Hard with a Vengeance (1993) - Trailer #2 HD 1080p"
+      }
+    ]
+  }
+}

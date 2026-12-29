@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1022603",
+    "type": "movie",
+    "name": "(500) días juntos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xziurNdvxWZkgonZ5ZaGRB9YdLt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1M2i4Mxd03elGOTmEkIvqrHfmyS.jpg",
+    "releaseInfo": "2009",
+    "description": "Tom aún sigue creyendo, incluso en este cínico mundo moderno, en la noción de un amor transformador, predestinado por el cosmos y que golpea como un rayo sólo una vez. Summer no cree lo mismo, para nada. La mecha se enciende desde el primer día, cuando Tom, un arquitecto en ciernes convertido en un sensiblero escritor de tarjetas de felicitación, se encuentra con Summer, la bella y fresca nueva secretaria de su jefe. Aunque aparentemente está fuera de su alcance, Tom pronto descubre que tienen un montón de cosas en común. La historia de Tom y Summer cubre desde el enamoramiento, las citas y el sexo hasta la separación, las recriminaciones y la redención, todo lo cual se suma al caleidoscópico retrato del por qué y el cómo seguimos esforzándonos de modo tan risible y rastrero para encontrar sentido al amor… y esperar convertirlo en realidad.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1022603",
+    "trailers": [
+      {
+        "source": "fp2YREixxLk",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Expectations vs. Reality Scene",
+        "description": "500 Days of Summer Expectations vs Reality — Directing the Same Scene in Two Ways"
+      },
+      {
+        "source": "PEdNyYpFprw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "500 dias juntos  - Trailer Oficial"
+      },
+      {
+        "source": "oBxR8cEt2xM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "(Not) A Love Story"
+      },
+      {
+        "source": "PsD0NpFSADM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ILCB_f0IIyI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fp2YREixxLk",
+        "title": "StudioBinder — Expectations vs. Reality Scene",
+        "description": "500 Days of Summer Expectations vs Reality — Directing the Same Scene in Two Ways"
+      },
+      {
+        "ytId": "PEdNyYpFprw",
+        "title": "500 dias juntos  - Trailer Oficial"
+      },
+      {
+        "ytId": "oBxR8cEt2xM",
+        "title": "(Not) A Love Story"
+      },
+      {
+        "ytId": "PsD0NpFSADM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ILCB_f0IIyI",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

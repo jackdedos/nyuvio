@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt15239678",
+    "type": "movie",
+    "name": "Dune: Parte dos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+    "releaseInfo": "2024",
+    "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt15239678",
+    "trailers": [
+      {
+        "source": "HVDVIFn7U3I",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Behind the Scenes",
+        "description": "Dune Part 2 Behind the Scenes — How Denis Villeneuve Made a Scifi Masterpiece"
+      },
+      {
+        "source": "nWzes49-2DA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial 3 en español"
+      },
+      {
+        "source": "6OmJF6VjKMA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial 2 en español"
+      },
+      {
+        "source": "Qv7I3wDfFzI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "4kI036MR_Rc",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot ''Name Review''"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HVDVIFn7U3I",
+        "title": "StudioBinder — Behind the Scenes",
+        "description": "Dune Part 2 Behind the Scenes — How Denis Villeneuve Made a Scifi Masterpiece"
+      },
+      {
+        "ytId": "nWzes49-2DA",
+        "title": "Tráiler oficial 3 en español"
+      },
+      {
+        "ytId": "6OmJF6VjKMA",
+        "title": "Tráiler oficial 2 en español"
+      },
+      {
+        "ytId": "Qv7I3wDfFzI",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "4kI036MR_Rc",
+        "title": "Spot ''Name Review''"
+      }
+    ]
+  }
+}

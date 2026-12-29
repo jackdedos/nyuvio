@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt26581740",
+    "type": "movie",
+    "name": "Weapons",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nYqEQ3ltw0hHc1kBaNWr7Rb8WNZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
+    "releaseInfo": "2025",
+    "description": "Cuando todos los alumnos de una misma clase, salvo uno, desaparecen misteriosamente la misma noche y exactamente a la misma hora, la pequeña ciudad donde viven se pregunta quién o qué está detrás de su desaparición.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt26581740",
+    "trailers": [
+      {
+        "source": "nrfRmUzR9ZQ",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Screenplay Explained",
+        "description": "Weapons — The Genius of Zach Cregger's Screenplay Explained"
+      },
+      {
+        "source": "lZyASo3yaTA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial 2 en español"
+      },
+      {
+        "source": "7slpWWzuE3s",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "CFdKsJRMoPc",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot \"Duérmete\""
+      },
+      {
+        "source": "czFns-EQTqI",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot \"Screamer Review\"."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nrfRmUzR9ZQ",
+        "title": "StudioBinder — Screenplay Explained",
+        "description": "Weapons — The Genius of Zach Cregger's Screenplay Explained"
+      },
+      {
+        "ytId": "lZyASo3yaTA",
+        "title": "Tráiler Oficial 2 en español"
+      },
+      {
+        "ytId": "7slpWWzuE3s",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "CFdKsJRMoPc",
+        "title": "Spot \"Duérmete\""
+      },
+      {
+        "ytId": "czFns-EQTqI",
+        "title": "Spot \"Screamer Review\"."
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt12037194",
+    "type": "movie",
+    "name": "Furiosa: De la saga Mad Max",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tGHUlykWn9V2IIQ4ZaATIAq9VLB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
+    "releaseInfo": "2024",
+    "description": "En un mundo postapocalíptico donde todo ha perdido su valor, los pocos supervivientes se guían por la ley del más fuerte. Sin aprecio por la vida, lo único que despierta un brutal interés es la gasolina, sinónimo de poder y objetivo de bandas armadas hasta los dientes y sin escrúpulos. En este contexto conoceremos la  historia de la arrebatadoramente despiadada, salvaje y joven Furiosa, quien cae en manos de una horda de motoristas y debe sobrevivir a muchas pruebas mientras reúne los medios para encontrar el camino de vuelta a casa. Precuela de 'Mad Max: Furia en la carretera' (2015).",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt12037194",
+    "trailers": [
+      {
+        "source": "r3Z4HCQK3lQ",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Furiosa vs. Fury Road",
+        "description": "Furiosa vs. Fury Road — What makes the two films so different?"
+      },
+      {
+        "source": "52dKmsFt6Ek",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial 2 en español"
+      },
+      {
+        "source": "S3Vx7TZ0yZw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "oySDsNfi9Zg",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot \"THE PROMISE\""
+      },
+      {
+        "source": "Xtus8lVy-YU",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot 'Destiny'"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "r3Z4HCQK3lQ",
+        "title": "StudioBinder — Furiosa vs. Fury Road",
+        "description": "Furiosa vs. Fury Road — What makes the two films so different?"
+      },
+      {
+        "ytId": "52dKmsFt6Ek",
+        "title": "Tráiler Oficial 2 en español"
+      },
+      {
+        "ytId": "S3Vx7TZ0yZw",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "oySDsNfi9Zg",
+        "title": "Spot \"THE PROMISE\""
+      },
+      {
+        "ytId": "Xtus8lVy-YU",
+        "title": "Spot 'Destiny'"
+      }
+    ]
+  }
+}

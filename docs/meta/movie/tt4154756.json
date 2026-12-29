@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt4154756",
+    "type": "movie",
+    "name": "Vengadores: Infinity War",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+    "releaseInfo": "2018",
+    "description": "Una nueva amenaza pone en peligro el universo con la llegada de Thanos, un poderoso tirano intergaláctico decidido a reunir las seis Gemas del Infinito para controlar toda la existencia. Ante semejante peligro, los Vengadores y sus aliados deberán unir sus fuerzas para impedir que consiga su objetivo. Sin embargo, esta vez se enfrentarán a un enemigo mucho más poderoso que cualquier otro al que hayan combatido. Mientras algunos héroes arriesgan sus vidas para proteger las gemas, Thanos avanza implacablemente con sus planes. Una batalla épica en la que el destino de la Tierra y del universo entero estará en juego.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt4154756",
+    "trailers": [
+      {
+        "source": "BDIayz-hyKk",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Story Structure & Thanos",
+        "description": "Story Structure Explained — Avengers Infinity War vs Save the Cat's Beat Sheet (Is Thanos the Hero?)"
+      },
+      {
+        "source": "-f5PwE_Q8Fs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Vengadores: Infinity War de Marvel | Nuevo  Tráiler Oficial en español | HD"
+      },
+      {
+        "source": "QwievZ1Tx-8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "6ZfuNTqbHE8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "LXPaDL_oILs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Legacy\" TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BDIayz-hyKk",
+        "title": "StudioBinder — Story Structure & Thanos",
+        "description": "Story Structure Explained — Avengers Infinity War vs Save the Cat's Beat Sheet (Is Thanos the Hero?)"
+      },
+      {
+        "ytId": "-f5PwE_Q8Fs",
+        "title": "Vengadores: Infinity War de Marvel | Nuevo  Tráiler Oficial en español | HD"
+      },
+      {
+        "ytId": "QwievZ1Tx-8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "6ZfuNTqbHE8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "LXPaDL_oILs",
+        "title": "\"Legacy\" TV Spot"
+      }
+    ]
+  }
+}

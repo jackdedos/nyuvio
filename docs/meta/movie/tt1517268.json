@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1517268",
+    "type": "movie",
+    "name": "Barbie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fNtqD4BTFj0Bgo9lyoAtmNFzxHN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+    "releaseInfo": "2023",
+    "description": "Barbie vive en Barbieland donde todo es ideal y lleno de música y color. Un buen día decide conocer el mundo real. Cuando el CEO de Mattel se entere, tratará de evitarlo a toda costa y devolver a Barbie a una caja.",
+    "genres": [
+      "Comedia",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1517268",
+    "trailers": [
+      {
+        "source": "rBleWc47MJA",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Making of Barbie",
+        "description": "Making of Barbie — Why Does Barbie Land Look So Good?"
+      },
+      {
+        "source": "EZzABx9RWoY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Ken y su exclusividad"
+      },
+      {
+        "source": "vsJgLu3PIno",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler principal"
+      },
+      {
+        "source": "qG5HOV_B35I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teaser tráiler 2"
+      },
+      {
+        "source": "KIssh5pZ42g",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Primer vistazo - amanecer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rBleWc47MJA",
+        "title": "StudioBinder — Making of Barbie",
+        "description": "Making of Barbie — Why Does Barbie Land Look So Good?"
+      },
+      {
+        "ytId": "EZzABx9RWoY",
+        "title": "Ken y su exclusividad"
+      },
+      {
+        "ytId": "vsJgLu3PIno",
+        "title": "Tráiler principal"
+      },
+      {
+        "ytId": "qG5HOV_B35I",
+        "title": "Teaser tráiler 2"
+      },
+      {
+        "ytId": "KIssh5pZ42g",
+        "title": "Primer vistazo - amanecer"
+      }
+    ]
+  }
+}

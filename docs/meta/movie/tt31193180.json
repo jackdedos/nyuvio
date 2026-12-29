@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt31193180",
+    "type": "movie",
+    "name": "Los pecadores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zdClwqpYQXBSCGGDMdtvsuggwec.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
+    "releaseInfo": "2025",
+    "description": "Tratando de dejar atrás sus problemáticas vidas, dos hermanos gemelos regresan a su pueblo natal para empezar de nuevo, solo para descubrir que un mal aún mayor les espera para darles la bienvenida.",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt31193180",
+    "trailers": [
+      {
+        "source": "VP1CTx-EES4",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — The Making of Sinners",
+        "description": "The Making of Sinners — What It Took to Make an Original Blockbuster"
+      },
+      {
+        "source": "XufPTI4PDLg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial 2 en español"
+      },
+      {
+        "source": "wAxwRnRvGXc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "WjiueAccLwc",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot \"Home\""
+      },
+      {
+        "source": "iIm7onGQ2E8",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot \"Brothers\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VP1CTx-EES4",
+        "title": "StudioBinder — The Making of Sinners",
+        "description": "The Making of Sinners — What It Took to Make an Original Blockbuster"
+      },
+      {
+        "ytId": "XufPTI4PDLg",
+        "title": "Tráiler Oficial 2 en español"
+      },
+      {
+        "ytId": "wAxwRnRvGXc",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "WjiueAccLwc",
+        "title": "Spot \"Home\""
+      },
+      {
+        "ytId": "iIm7onGQ2E8",
+        "title": "Spot \"Brothers\""
+      }
+    ]
+  }
+}

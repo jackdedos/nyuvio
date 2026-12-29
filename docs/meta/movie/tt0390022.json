@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0390022",
+    "type": "movie",
+    "name": "Friday Night Lights",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8HIqpOgqShRc3TAleabnYispDl1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dxXhdYuQyuMPX0lCEo6LhCv69Xq.jpg",
+    "releaseInfo": "2004",
+    "description": "Basada en la novela homónima ganadora del Pulitzer de H.G. Bissinger -según la revista \"Sports Illustrated\", una de las 5 mejores historias deportivas de todos los tiempos-, narra la historia de un equipo de fúbol americano, los Permian High Panthers de Odessa, Texas, una ciudad sacudida por la crisis. En el 2006 el propio Berg y Brian Grazer -que aquí ejerce de productor- hicieron una adaptación en forma de serie de televisión, \"Friday Night Lights\", aunque sin ninguno de los actores de la película.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0390022",
+    "trailers": [
+      {
+        "source": "qfFpX6WXZQ8",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Character of a Film Location",
+        "description": "The Character of a Film Location — How \"Friday Night Lights\" Created a World"
+      },
+      {
+        "source": "rQe44X2sd6c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Big Game - Extended Preview"
+      },
+      {
+        "source": "u5bvUukNfsY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Big Game"
+      },
+      {
+        "source": "5n3sQGzwyvY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Friday Night Lights | \"Tell Me Why You Can't Hold On To The Ball\""
+      },
+      {
+        "source": "6ET-ren3CH8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Friday Night Lights | Coach Gaines' Final Pep Talk"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qfFpX6WXZQ8",
+        "title": "StudioBinder — Character of a Film Location",
+        "description": "The Character of a Film Location — How \"Friday Night Lights\" Created a World"
+      },
+      {
+        "ytId": "rQe44X2sd6c",
+        "title": "The Big Game - Extended Preview"
+      },
+      {
+        "ytId": "u5bvUukNfsY",
+        "title": "The Big Game"
+      },
+      {
+        "ytId": "5n3sQGzwyvY",
+        "title": "Friday Night Lights | \"Tell Me Why You Can't Hold On To The Ball\""
+      },
+      {
+        "ytId": "6ET-ren3CH8",
+        "title": "Friday Night Lights | Coach Gaines' Final Pep Talk"
+      }
+    ]
+  }
+}

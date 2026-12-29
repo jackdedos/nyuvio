@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0086979",
+    "type": "movie",
+    "name": "Sangre fácil",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7dOgSVkyriDOyAhQiwMXm2i2XoO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rGPoNNk4fvgG2mvkNAxJJPlszOu.jpg",
+    "releaseInfo": "1985",
+    "description": "Texas. Una joven casada y muy seductora cae en brazos de Ray, uno de los empleados de su marido. Enterado por un detective privado de la infidelidad de su mujer y obsesionado por la traición, Julián se decide a preparar el asesinato de ambos.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0086979",
+    "trailers": [
+      {
+        "source": "IJ60MQLkwTQ",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Coen Brothers First Film",
+        "description": "The Coen Brothers Figured It Out on Their First Try"
+      },
+      {
+        "source": "CO54LvO26zs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer"
+      },
+      {
+        "source": "TFzPVLdGtAg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "B1IFJC4Y8kU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BLOOD SIMPLE Official Trailer [1984]  Remastered in 4K"
+      },
+      {
+        "source": "YArfyHgKuzE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blood Simple. Official Trailer #1 - M. Emmet Walsh Movie (1984) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IJ60MQLkwTQ",
+        "title": "StudioBinder — Coen Brothers First Film",
+        "description": "The Coen Brothers Figured It Out on Their First Try"
+      },
+      {
+        "ytId": "CO54LvO26zs",
+        "title": "New Trailer"
+      },
+      {
+        "ytId": "TFzPVLdGtAg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "B1IFJC4Y8kU",
+        "title": "BLOOD SIMPLE Official Trailer [1984]  Remastered in 4K"
+      },
+      {
+        "ytId": "YArfyHgKuzE",
+        "title": "Blood Simple. Official Trailer #1 - M. Emmet Walsh Movie (1984) HD"
+      }
+    ]
+  }
+}

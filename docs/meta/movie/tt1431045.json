@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1431045",
+    "type": "movie",
+    "name": "Deadpool",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3TUYy0XvhPQBhrXJwRIaOoYFOBO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+    "releaseInfo": "2016",
+    "description": "Basado en el anti-héroe menos convencional de Marvel, Deadpool narra el origen de un ex agente de las fuerzas especiales llamado Wade Wilson, reconvertido a mercenario, y que tras ser sometido a un cruel experimento para curar su cáncer adquiere poderes de curación rápida, adoptando entonces el alter ego de Deadpool. Armado con sus nuevas habilidades y un oscuro y retorcido sentido del humor, Deadpool intentará dar caza al hombre que casi destruye su vida.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt1431045",
+    "trailers": [
+      {
+        "source": "HVbwmt0JsNQ",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Script Breakdown",
+        "description": "How to Make a Script Breakdown (ft. Deadpool)"
+      },
+      {
+        "source": "yGkD9QAVSz4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "DEADPOOL | Nuevo Tráiler - Red Band | Ya en cines"
+      },
+      {
+        "source": "YdPkOipWi5s",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "DEADPOOL | Nuevo Tráiler - Green Band | Ya en cines"
+      },
+      {
+        "source": "QyU7glpHg-c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "DEADPOOL | Primer Tráiler | Ya en cines"
+      },
+      {
+        "source": "9vN6DHB6bJc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HVbwmt0JsNQ",
+        "title": "StudioBinder — Script Breakdown",
+        "description": "How to Make a Script Breakdown (ft. Deadpool)"
+      },
+      {
+        "ytId": "yGkD9QAVSz4",
+        "title": "DEADPOOL | Nuevo Tráiler - Red Band | Ya en cines"
+      },
+      {
+        "ytId": "YdPkOipWi5s",
+        "title": "DEADPOOL | Nuevo Tráiler - Green Band | Ya en cines"
+      },
+      {
+        "ytId": "QyU7glpHg-c",
+        "title": "DEADPOOL | Primer Tráiler | Ya en cines"
+      },
+      {
+        "ytId": "9vN6DHB6bJc",
+        "title": "Official Trailer 2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0107290",
+    "type": "movie",
+    "name": "Jurassic Park (Parque Jurásico)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/h831eszSFmEyr94WKcgscqPIRbh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg",
+    "releaseInfo": "1993",
+    "description": "El multimillonario John Hammond tiene una idea para un espectacular parque temático: una isla retirada donde los visitantes puedan observar dinosaurios reales. Con la última tecnología en el desarrollo de ADN, los científicos pueden clonar braquiosaurios, triceratops, velociraptors y un tiranosaurio rex, utilizando para ello la sangre fosilizada en ámbar contenida en insectos que los mordieron hace millones de años. Los paleontólogos Alan Grant, Ellie Sattler y Ian Malcolm visitan el parque y quedan muy sorprendidos con los resultados obtenidos. Pero cuando un problemático empleado manipula el sofisticado sistema de seguridad los dinosaurios escapan, obligando a los visitantes a luchar por su supervivencia.",
+    "genres": [
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0107290",
+    "trailers": [
+      {
+        "source": "xeKIsQV8x40",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — The Spielberg Oner",
+        "description": "Jurassic Park & the Spielberg Oner — How to Direct a Long Take like Steven Spielberg"
+      },
+      {
+        "source": "Rz_FvTXa_qY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Official Trailer"
+      },
+      {
+        "source": "_jKEqDKpJLw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Theatrical Trailer #2"
+      },
+      {
+        "source": "zjPFyINVxW0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Theatrical Teaser Trailer"
+      },
+      {
+        "source": "Wfv5jdW__N0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "3D Re-Release Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xeKIsQV8x40",
+        "title": "StudioBinder — The Spielberg Oner",
+        "description": "Jurassic Park & the Spielberg Oner — How to Direct a Long Take like Steven Spielberg"
+      },
+      {
+        "ytId": "Rz_FvTXa_qY",
+        "title": "30th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "_jKEqDKpJLw",
+        "title": "Official Theatrical Trailer #2"
+      },
+      {
+        "ytId": "zjPFyINVxW0",
+        "title": "Official Theatrical Teaser Trailer"
+      },
+      {
+        "ytId": "Wfv5jdW__N0",
+        "title": "3D Re-Release Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt5537002",
+    "type": "movie",
+    "name": "Los asesinos de la luna",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/731ydMfVJaIyR1bhFEeX7rubqGH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
+    "releaseInfo": "2023",
+    "description": "Miembros de la tribu Osage de los Estados Unidos, son asesinados bajo misteriosas circunstancias en la década de 1920 provocando una importante investigación por el FBI involucrando a J. Edgar Hoover.",
+    "genres": [
+      "Crimen",
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt5537002",
+    "trailers": [
+      {
+        "source": "95RMGwYpaYE",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Behind the Scenes",
+        "description": "How Martin Scorsese Made Another Masterpiece — Killers of the Flower Moon Behind the Scenes"
+      },
+      {
+        "source": "wyYsrrpZuD0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial [VOSE]"
+      },
+      {
+        "source": "HyyWd2XI1EE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Final en español"
+      },
+      {
+        "source": "2UEOCqw11Ko",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "xSL4pV9lJcE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teaser Tráiler [VOSE]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "95RMGwYpaYE",
+        "title": "StudioBinder — Behind the Scenes",
+        "description": "How Martin Scorsese Made Another Masterpiece — Killers of the Flower Moon Behind the Scenes"
+      },
+      {
+        "ytId": "wyYsrrpZuD0",
+        "title": "Nuevo Tráiler Oficial [VOSE]"
+      },
+      {
+        "ytId": "HyyWd2XI1EE",
+        "title": "Tráiler Final en español"
+      },
+      {
+        "ytId": "2UEOCqw11Ko",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "xSL4pV9lJcE",
+        "title": "Teaser Tráiler [VOSE]"
+      }
+    ]
+  }
+}

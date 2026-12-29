@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0118655",
+    "type": "movie",
+    "name": "Austin Powers. Misterioso agente internacional",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6vUjqYh8hDh7pVIcdQySw3SN3SH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wSm5McaHSAyOx4gGRYdlDHzj00y.jpg",
+    "releaseInfo": "1997",
+    "description": "Fotógrafo por el día y superagente británico por la noche, Austin Powers es el espía más irreverente de los años 60. ¿Podrá detener al megalómano Doctor Villano antes de que se congele a sí mismo para revivir en los 90? Con la ayuda de su atractiva compinche Vanessa Kensington, se supone que sí.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0118655",
+    "trailers": [
+      {
+        "source": "iEg3kVRvjBo",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Jay Roach Opening Breakdown",
+        "description": "How Jay Roach Directed That Insane Austin Powers Opening"
+      },
+      {
+        "source": "9HGy-c4_xFg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Re-Release Trailer"
+      },
+      {
+        "source": "JCSMpRHcNuM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original US Theatrical Trailer"
+      },
+      {
+        "source": "T1fARiMDmj0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iEg3kVRvjBo",
+        "title": "StudioBinder — Jay Roach Opening Breakdown",
+        "description": "How Jay Roach Directed That Insane Austin Powers Opening"
+      },
+      {
+        "ytId": "9HGy-c4_xFg",
+        "title": "UK Re-Release Trailer"
+      },
+      {
+        "ytId": "JCSMpRHcNuM",
+        "title": "Original US Theatrical Trailer"
+      },
+      {
+        "ytId": "T1fARiMDmj0",
+        "title": "International Trailer"
+      }
+    ]
+  }
+}

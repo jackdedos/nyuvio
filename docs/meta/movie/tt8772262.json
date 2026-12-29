@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt8772262",
+    "type": "movie",
+    "name": "Midsommar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/a4Uwb4vnep76r1HRNduFgT9MRez.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pYgj8e2Y6RufnSyOA6OnzmxFXxZ.jpg",
+    "releaseInfo": "2019",
+    "description": "Una pareja estadounidense que no está pasando por su mejor momento acude con unos amigos a un festival de verano que se celebra cada noventa años en una aldea remota de Suecia. Lo que comienza como unas vacaciones de ensueño en un lugar en el que el sol no se pone nunca, poco a poco se convierte en una oscura pesadilla cuando los misteriosos aldeanos les invitan a participar en sus perturbadoras actividades festivas.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt8772262",
+    "trailers": [
+      {
+        "source": "2jrXoBQbzzw",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Secrets Hidden in Plain Sight",
+        "description": "Midsommar Analysis: The Secrets Hidden in Plain Sight"
+      },
+      {
+        "source": "3LPZ4agE75Y",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Midsommar - Trailer final español (HD)"
+      },
+      {
+        "source": "1Vnghdsjmd0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "I0UWIya-O0s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "S3EZ-iTDqX0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "In IMAX for the first time from Friday"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2jrXoBQbzzw",
+        "title": "StudioBinder — Secrets Hidden in Plain Sight",
+        "description": "Midsommar Analysis: The Secrets Hidden in Plain Sight"
+      },
+      {
+        "ytId": "3LPZ4agE75Y",
+        "title": "Midsommar - Trailer final español (HD)"
+      },
+      {
+        "ytId": "1Vnghdsjmd0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "I0UWIya-O0s",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "S3EZ-iTDqX0",
+        "title": "In IMAX for the first time from Friday"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0115734",
+    "type": "movie",
+    "name": "Bottle Rocket (Ladrón que roba a ladrón)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hxXLmPHNu5vGop6LNLIX6us1P1q.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yTDwyUEYHZTK35z7Iyp4QHxvVj9.jpg",
+    "releaseInfo": "1996",
+    "description": "Dignan (Owen Wilson) y su compañero Anthony (Luke Wilson), recién salidos del manicomio donde ingresaron voluntariamente, deciden seguir por la senda del delito. Con la ayuda de su amigo Bob, que debe ayudarles a escapar, puesto que es el único que sabe conducir, intentarán cometer algunos atracos para llamar la atención de un jefe mafioso (James Caan).",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0115734",
+    "trailers": [
+      {
+        "source": "HljQMc5CzoM",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Wes Anderson First Film",
+        "description": "Bottle Rocket — How Wes Anderson Launched His Career with a Short Film"
+      },
+      {
+        "source": "JJPQ-NnjZR0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bottle Rocket (1996) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HljQMc5CzoM",
+        "title": "StudioBinder — Wes Anderson First Film",
+        "description": "Bottle Rocket — How Wes Anderson Launched His Career with a Short Film"
+      },
+      {
+        "ytId": "JJPQ-NnjZR0",
+        "title": "Bottle Rocket (1996) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

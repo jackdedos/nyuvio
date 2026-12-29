@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0499549",
+    "type": "movie",
+    "name": "Avatar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/t5T3LPbLLgP2OP6kloM9p2PXpJL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+    "releaseInfo": "2009",
+    "description": "Año 2154. Jake Sully, un exmarine en silla de ruedas, es enviado al planeta Pandora, donde se ha creado el programa Avatar, gracias al cual los seres humanos pueden controlar de forma remota un cuerpo biológico con apariencia y genética de la especie nativa. Pronto se encontrará con la encrucijada entre seguir las órdenes de sus superiores o defender al mundo que le ha acogido y siente como suyo.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0499549",
+    "trailers": [
+      {
+        "source": "WrKL432F86Q",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Motion Capture in Avatar",
+        "description": "Avatar & Avatar 2 Behind the Scenes — How James Cameron Evolved Motion Capture in the Avatar Films"
+      },
+      {
+        "source": "AZS_d_hS2dM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial [Español]"
+      },
+      {
+        "source": "UJMtUKfQf4g",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Anuncio: 'Nunca imaginé que acabaría visitándola'"
+      },
+      {
+        "source": "g58zn32FA5A",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Anuncio: 'Tienes corazón fuerte'"
+      },
+      {
+        "source": "vCsEYvQ6Xak",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Anuncio: 'Vuelve a los cines'"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WrKL432F86Q",
+        "title": "StudioBinder — Motion Capture in Avatar",
+        "description": "Avatar & Avatar 2 Behind the Scenes — How James Cameron Evolved Motion Capture in the Avatar Films"
+      },
+      {
+        "ytId": "AZS_d_hS2dM",
+        "title": "Tráiler Oficial [Español]"
+      },
+      {
+        "ytId": "UJMtUKfQf4g",
+        "title": "Anuncio: 'Nunca imaginé que acabaría visitándola'"
+      },
+      {
+        "ytId": "g58zn32FA5A",
+        "title": "Anuncio: 'Tienes corazón fuerte'"
+      },
+      {
+        "ytId": "vCsEYvQ6Xak",
+        "title": "Anuncio: 'Vuelve a los cines'"
+      }
+    ]
+  }
+}

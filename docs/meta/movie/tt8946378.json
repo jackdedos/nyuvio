@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt8946378",
+    "type": "movie",
+    "name": "Puñales por la espalda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7scJ3fVmwdSpGG87wvxH3kk0RPc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+    "releaseInfo": "2019",
+    "description": "Cuando el renombrado novelista de misterio Harlan Thrombey es encontrado muerto en su mansión justo después de su 85 cumpleaños, el inquisitivo y cortés detective Benoit Blanc es misteriosamente reclutado para investigar. Se moverá entre una red de pistas falsas y mentiras interesadas para tratar de descubrir la verdad tras la prematura muerte del escritor.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt8946378",
+    "trailers": [
+      {
+        "source": "zQ1Feczm93A",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Chekhov’s Gun in Knives Out",
+        "description": "What is Chekhov's Gun — How Knives Out Perfects the Setup and Payoff"
+      },
+      {
+        "source": "HA7DVsvOzw8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PUÑALES POR LA ESPALDA - Tráiler 1 - Estreno en cines 29 de noviembre"
+      },
+      {
+        "source": "qOg3AoRc4nI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "sL-9Khv7wa4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer"
+      },
+      {
+        "source": "qGqiHJTsRkQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zQ1Feczm93A",
+        "title": "StudioBinder — Chekhov’s Gun in Knives Out",
+        "description": "What is Chekhov's Gun — How Knives Out Perfects the Setup and Payoff"
+      },
+      {
+        "ytId": "HA7DVsvOzw8",
+        "title": "PUÑALES POR LA ESPALDA - Tráiler 1 - Estreno en cines 29 de noviembre"
+      },
+      {
+        "ytId": "qOg3AoRc4nI",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "sL-9Khv7wa4",
+        "title": "New Trailer"
+      },
+      {
+        "ytId": "qGqiHJTsRkQ",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

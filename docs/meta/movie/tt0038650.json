@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0038650",
+    "type": "movie",
+    "name": "¡Qué bello es vivir!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "releaseInfo": "1946",
+    "description": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
+    "genres": [
+      "Drama",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0038650",
+    "trailers": [
+      {
+        "source": "Lk7WyJ0RcLo",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — How They Shot It",
+        "description": "The Unbelievable Story Behind It’s a Wonderful Life — How They Shot It"
+      },
+      {
+        "source": "iLR3gZrU2Xo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "6jB4Vsi1UUM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Park Circus Official trailer"
+      },
+      {
+        "source": "kWumEBO97l4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "nXsu5XArEUw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Lk7WyJ0RcLo",
+        "title": "StudioBinder — How They Shot It",
+        "description": "The Unbelievable Story Behind It’s a Wonderful Life — How They Shot It"
+      },
+      {
+        "ytId": "iLR3gZrU2Xo",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "6jB4Vsi1UUM",
+        "title": "Park Circus Official trailer"
+      },
+      {
+        "ytId": "kWumEBO97l4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "nXsu5XArEUw",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

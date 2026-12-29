@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0083658",
+    "type": "movie",
+    "name": "Blade Runner",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+    "releaseInfo": "1982",
+    "description": "Año 71\n\nA principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
+    "genres": [
+      "Ciencia ficción",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0083658",
+    "trailers": [
+      {
+        "source": "d2iJZe5-_Uk",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Ridley Scott Secret Weapon",
+        "description": "Ridley Scott's Secret Weapon in Blade Runner"
+      },
+      {
+        "source": "4USFH9n8tNk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Blade Runner (1982) Trailer en español"
+      },
+      {
+        "source": "qoEyZoOTtss",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Final Cut Trailer"
+      },
+      {
+        "source": "W_9rhPDLHWk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Final Cut BFI Trailer"
+      },
+      {
+        "source": "6Ilbh612RUc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Director's Cut Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d2iJZe5-_Uk",
+        "title": "StudioBinder — Ridley Scott Secret Weapon",
+        "description": "Ridley Scott's Secret Weapon in Blade Runner"
+      },
+      {
+        "ytId": "4USFH9n8tNk",
+        "title": "Blade Runner (1982) Trailer en español"
+      },
+      {
+        "ytId": "qoEyZoOTtss",
+        "title": "The Final Cut Trailer"
+      },
+      {
+        "ytId": "W_9rhPDLHWk",
+        "title": "The Final Cut BFI Trailer"
+      },
+      {
+        "ytId": "6Ilbh612RUc",
+        "title": "Director's Cut Trailer"
+      }
+    ]
+  }
+}

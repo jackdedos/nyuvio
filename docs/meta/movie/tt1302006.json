@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1302006",
+    "type": "movie",
+    "name": "El irlandés",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sNilmIAwBbH0DmBOWBS6gWvNDex.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1RDto0tLo8Fhq7OcwgDaM7nECb7.jpg",
+    "releaseInfo": "2019",
+    "description": "Pennsylvania, 1956. Frank Sheeran, un veterano de guerra de origen irlandés que trabaja como camionero, conoce accidentalmente al mafioso Russell Bufalino. Una vez convertido en su hombre de confianza, Bufalino envía a Frank a Chicago con el encargo de ayudar a Jimmy Hoffa, un poderoso líder sindical relacionado con el crimen organizado, con quien Frank mantendrá una estrecha amistad durante casi veinte años.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt1302006",
+    "trailers": [
+      {
+        "source": "vunqE5xP_9c",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — How Scorsese Opens an Epic",
+        "description": "The Irishman — How Scorsese Opens an Epic [Director's Playbook]"
+      },
+      {
+        "source": "9KHpNjJERLs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Irlandés | Tráiler final VOS en ESPAÑOL | Netflix España"
+      },
+      {
+        "source": "RS3aHkkfuEI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "WHXxVmeGQUc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "1Expe7hf6MU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vunqE5xP_9c",
+        "title": "StudioBinder — How Scorsese Opens an Epic",
+        "description": "The Irishman — How Scorsese Opens an Epic [Director's Playbook]"
+      },
+      {
+        "ytId": "9KHpNjJERLs",
+        "title": "El Irlandés | Tráiler final VOS en ESPAÑOL | Netflix España"
+      },
+      {
+        "ytId": "RS3aHkkfuEI",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "WHXxVmeGQUc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "1Expe7hf6MU",
+        "title": "Official Teaser"
+      }
+    ]
+  }
+}

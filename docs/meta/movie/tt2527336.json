@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2527336",
+    "type": "movie",
+    "name": "Star Wars: Los últimos Jedi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7SNzh1fY3YJ8Y8MX93pZF5cJHaH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5Iw7zQTHVRBOYpA0V6z0yypOPZh.jpg",
+    "releaseInfo": "2017",
+    "description": "La malvada Primera Orden se ha vuelto más poderosa y tiene contra las cuerdas a la Resistencia, liderada por la General Leia Organa. El piloto Poe Dameron encabeza una misión para intentar destruir un acorazado de la Primera Orden. Mientras tanto, la joven Rey tendrá que definir su futuro y su vocación, y el viejo jedi Luke Skywalker revaluar el significado de su vida.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt2527336",
+    "trailers": [
+      {
+        "source": "pEVmojYnGFM",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Lightsaber Battle Staging",
+        "description": "Star Wars Lightsaber Staging — Camera Movement in 'The Last Jedi' Battle [Director's Playbook]"
+      },
+      {
+        "source": "anOJjqQb8x0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Star Wars: Los Últimos Jedi - Nuevo Tráiler Oficial en español HD"
+      },
+      {
+        "source": "yU9vpz4YCnU",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Star Wars: Los Últimos Jedi - Teaser tráiler oficial en español HD"
+      },
+      {
+        "source": "Q0CbN8sfihY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "zB4I68XVPzQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pEVmojYnGFM",
+        "title": "StudioBinder — Lightsaber Battle Staging",
+        "description": "Star Wars Lightsaber Staging — Camera Movement in 'The Last Jedi' Battle [Director's Playbook]"
+      },
+      {
+        "ytId": "anOJjqQb8x0",
+        "title": "Star Wars: Los Últimos Jedi - Nuevo Tráiler Oficial en español HD"
+      },
+      {
+        "ytId": "yU9vpz4YCnU",
+        "title": "Star Wars: Los Últimos Jedi - Teaser tráiler oficial en español HD"
+      },
+      {
+        "ytId": "Q0CbN8sfihY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "zB4I68XVPzQ",
+        "title": "Official Teaser"
+      }
+    ]
+  }
+}

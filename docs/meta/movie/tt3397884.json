@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3397884",
+    "type": "movie",
+    "name": "Sicario",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mpFhUy0aiDPIF0lN8Xpg0DeNQSD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/meeileDF37uB8ykIs4iFb713ABO.jpg",
+    "releaseInfo": "2015",
+    "description": "En la zona fronteriza que se extiende entre Estados Unidos y México la joven Kate Macer, una idealista agente del FBI, es reclutada por una fuerza de élite del Gobierno para luchar contra el narcotráfico. Bajo el mando de Matt Graver, un frío miembro de las fuerzas gubernamentales, y de Alejandro, un enigmático asesor, el equipo emprende una misión que lleva a la mujer a cuestionarse sus convicciones sobre la guerra contra los narcos y los límites de la ley.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt3397884",
+    "trailers": [
+      {
+        "source": "mwBfxLouo-4",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Border Scene Breakdown",
+        "description": "How to Direct a Tense Standoff like Denis Villeneuve — Sicario Border Scene Breakdown"
+      },
+      {
+        "source": "haAcKxozMdg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SICARIO - Trailer 2 HD - Estreno 13 Noviembre"
+      },
+      {
+        "source": "Yfhu5JIxnZc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer – \"Hitman\""
+      },
+      {
+        "source": "5PwwJ-18Y9g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer – \"Welcome to Juarez\""
+      },
+      {
+        "source": "7XLQ1bkSLDo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mwBfxLouo-4",
+        "title": "StudioBinder — Border Scene Breakdown",
+        "description": "How to Direct a Tense Standoff like Denis Villeneuve — Sicario Border Scene Breakdown"
+      },
+      {
+        "ytId": "haAcKxozMdg",
+        "title": "SICARIO - Trailer 2 HD - Estreno 13 Noviembre"
+      },
+      {
+        "ytId": "Yfhu5JIxnZc",
+        "title": "Official Trailer – \"Hitman\""
+      },
+      {
+        "ytId": "5PwwJ-18Y9g",
+        "title": "Official Trailer – \"Welcome to Juarez\""
+      },
+      {
+        "ytId": "7XLQ1bkSLDo",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

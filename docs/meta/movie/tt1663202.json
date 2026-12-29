@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1663202",
+    "type": "movie",
+    "name": "El renacido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k3Jh7J5GGMx1lmr7qmynRxOvOK5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hEQYZq2CDB2LSJVxxlazdBOKeyW.jpg",
+    "releaseInfo": "2015",
+    "description": "Durante una expedición en las tierras salvajes americanas, el legendario explorador Hugh Glass es brutalmente atacado por un oso y dado por muerto por los miembros de su propia partida de caza. En su cruzada por sobrevivir, Glass supera inimaginables tribulaciones, además de la traición de su confidente John Fitzgerald. Guiado por la pura determinación y el amor de su familia, Glass deberá superar un duro invierno mientras busca sin descanso un motivo para seguir adelante y encontrar la redención.",
+    "genres": [
+      "Western",
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt1663202",
+    "trailers": [
+      {
+        "source": "ePzVJg5JOnY",
+        "type": "Videoensayo",
+        "lang": "en",
+        "name": "StudioBinder — Production Nightmare",
+        "description": "The Revenant's Production Nightmare [Shooting Schedule Example]"
+      },
+      {
+        "source": "a8HRA49kaok",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL RENACIDO (The Revenant) | Tráiler #2 Oficial España"
+      },
+      {
+        "source": "EhffABvfAW0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "10th Anniversary Trailer"
+      },
+      {
+        "source": "LoebZZ8K5N0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "QRfj1VCg16Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ePzVJg5JOnY",
+        "title": "StudioBinder — Production Nightmare",
+        "description": "The Revenant's Production Nightmare [Shooting Schedule Example]"
+      },
+      {
+        "ytId": "a8HRA49kaok",
+        "title": "EL RENACIDO (The Revenant) | Tráiler #2 Oficial España"
+      },
+      {
+        "ytId": "EhffABvfAW0",
+        "title": "10th Anniversary Trailer"
+      },
+      {
+        "ytId": "LoebZZ8K5N0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "QRfj1VCg16Y",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}
