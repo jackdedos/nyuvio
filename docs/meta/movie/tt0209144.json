@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0209144",
+    "type": "movie",
+    "name": "Memento",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fKTPH2WvH8nHTXeBYBVhawtRqtR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
+    "releaseInfo": "2000",
+    "description": "Leonard Shelby sigue la pista del hombre que violó y asesinó a su mujer. Sin embargo, la dificultad de localizar al asesino de su esposa se ve agravada por el hecho de que padece una forma rara e intratable de pérdida de memoria a corto plazo. Aunque puede recordar detalles de la vida antes de su accidente, Leonard no puede recordar qué ha pasado hace quince minutos, adónde va o por qué.",
+    "genres": [
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0209144",
+    "trailers": [
+      {
+        "source": "UBbS6wXTQ14",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Memento",
+        "description": "Memento y la locura de su producción"
+      },
+      {
+        "source": "mV9l1enMqvk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Memento - Trailer Español HD"
+      },
+      {
+        "source": "Wyc9TpJxf4A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Restoration Trailer"
+      },
+      {
+        "source": "lTV-UJqqRRY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "-Dt_pjGQFbU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "10th Anniversary Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UBbS6wXTQ14",
+        "title": "No son como las demás — Memento",
+        "description": "Memento y la locura de su producción"
+      },
+      {
+        "ytId": "mV9l1enMqvk",
+        "title": "Memento - Trailer Español HD"
+      },
+      {
+        "ytId": "Wyc9TpJxf4A",
+        "title": "Official Restoration Trailer"
+      },
+      {
+        "ytId": "lTV-UJqqRRY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "-Dt_pjGQFbU",
+        "title": "10th Anniversary Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0446029",
+    "type": "movie",
+    "name": "Scott Pilgrim contra el mundo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fgrVbga0oZQNeljO6dyoWknjOzJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4jSTo5o597cURiEROqi9pVCCSbg.jpg",
+    "releaseInfo": "2010",
+    "description": "Scott Pilgrim deberá derrotar a los malévolos siete ex novios de su nueva novia para ganarse su corazón.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0446029",
+    "trailers": [
+      {
+        "source": "hilAJQY0sYI",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Scott Pilgrim contra el mundo",
+        "description": "Scott Pilgrim vs. the World y la locura de su adaptación"
+      },
+      {
+        "source": "2jYWFb7NVrI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Scott Pilgrim contra el mundo - Trailer en español"
+      },
+      {
+        "source": "j66qP9Larlg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "7wd5KEaOtm4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "BVRhlBpFewU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Own it 11/9"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hilAJQY0sYI",
+        "title": "No son como las demás — Scott Pilgrim contra el mundo",
+        "description": "Scott Pilgrim vs. the World y la locura de su adaptación"
+      },
+      {
+        "ytId": "2jYWFb7NVrI",
+        "title": "Scott Pilgrim contra el mundo - Trailer en español"
+      },
+      {
+        "ytId": "j66qP9Larlg",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "7wd5KEaOtm4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "BVRhlBpFewU",
+        "title": "Own it 11/9"
+      }
+    ]
+  }
+}

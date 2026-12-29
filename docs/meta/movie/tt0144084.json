@@ -17,6 +17,13 @@
     "imdb_id": "tt0144084",
     "trailers": [
       {
+        "source": "rseMEMshkOg",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — American Psycho",
+        "description": "American Psycho y la locura de su adaptación"
+      },
+      {
         "source": "2k53qWVxqBg",
         "type": "Videoensayo",
         "lang": "en",
@@ -56,6 +63,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "rseMEMshkOg",
+        "title": "No son como las demás — American Psycho",
+        "description": "American Psycho y la locura de su adaptación"
+      },
       {
         "ytId": "2k53qWVxqBg",
         "title": "StudioBinder — Business Card Scene",

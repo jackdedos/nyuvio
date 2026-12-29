@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0371746",
+    "type": "movie",
+    "name": "Iron Man",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bFj7XRg5avQDvuvWaag3IttjEAw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+    "releaseInfo": "2008",
+    "description": "El multimillonario fabricante de armas Tony Stark debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en 'El hombre de hierro' para combatir el mal a escala global.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0371746",
+    "trailers": [
+      {
+        "source": "1EyniZcQ4pU",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Iron Man",
+        "description": "IRON MAN y la locura de su producción"
+      },
+      {
+        "source": "Rxxfxhuob04",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Iron Man - Tráiler En Castellano"
+      },
+      {
+        "source": "fNj7ykvewGE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tony Stark and Nick Fury - The Avenger Initiative - Official Clip"
+      },
+      {
+        "source": "8ugaeA-nMTc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1EyniZcQ4pU",
+        "title": "No son como las demás — Iron Man",
+        "description": "IRON MAN y la locura de su producción"
+      },
+      {
+        "ytId": "Rxxfxhuob04",
+        "title": "Iron Man - Tráiler En Castellano"
+      },
+      {
+        "ytId": "fNj7ykvewGE",
+        "title": "Tony Stark and Nick Fury - The Avenger Initiative - Official Clip"
+      },
+      {
+        "ytId": "8ugaeA-nMTc",
+        "title": "Trailer #1"
+      }
+    ]
+  }
+}

@@ -17,6 +17,13 @@
     "imdb_id": "tt3315342",
     "trailers": [
       {
+        "source": "vjq8IDar4AU",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Logan",
+        "description": "LOGAN: La paradoja de Lobezno y el western de super héroes"
+      },
+      {
         "source": "UPy375ZEp-c",
         "type": "Videoensayo",
         "lang": "en",
@@ -49,6 +56,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "vjq8IDar4AU",
+        "title": "No son como las demás — Logan",
+        "description": "LOGAN: La paradoja de Lobezno y el western de super héroes"
+      },
       {
         "ytId": "UPy375ZEp-c",
         "title": "StudioBinder — Logan & the Neo-Western",

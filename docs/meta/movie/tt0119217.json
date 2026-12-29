@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0119217",
+    "type": "movie",
+    "name": "El indomable Will Hunting",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+    "releaseInfo": "1997",
+    "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0119217",
+    "trailers": [
+      {
+        "source": "FcVZD6NrcVk",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — El indomable Will Hunting",
+        "description": "El indomable Will Hunting: una película irrepetible"
+      },
+      {
+        "source": "ReIJ1lbL-Q8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "gxmF_lNKuys",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sean Gives Will Dating Advice"
+      },
+      {
+        "source": "9Z8pQds_GwQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"How Do You Like Them Apples\""
+      },
+      {
+        "source": "8GY3sO47YYo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Robin Williams' Speech"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FcVZD6NrcVk",
+        "title": "No son como las demás — El indomable Will Hunting",
+        "description": "El indomable Will Hunting: una película irrepetible"
+      },
+      {
+        "ytId": "ReIJ1lbL-Q8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "gxmF_lNKuys",
+        "title": "Sean Gives Will Dating Advice"
+      },
+      {
+        "ytId": "9Z8pQds_GwQ",
+        "title": "\"How Do You Like Them Apples\""
+      },
+      {
+        "ytId": "8GY3sO47YYo",
+        "title": "Robin Williams' Speech"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0414387",
+    "type": "movie",
+    "name": "Orgullo y prejuicio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oixzLjpyaLagLa8UREts1NiHr6F.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+    "releaseInfo": "2005",
+    "description": "Las cinco hermanas Bennet han sido criadas por una madre obsesionada por encontrarles marido. Pero una de ellas, Lizzie, inteligente y con carácter, desea una vida con perspectivas más abiertas, un anhelo respaldado por su padre. Cuando el señor Bingley, un soltero rico, y su círculo de sofisticados amigos se instalan en una mansión vecina para pasar el verano, las Bennett se entusiasman con la posibilidad de encontrar pretendientes. En el baile de bienvenida, Lizzie conoce al apuesto y elegante señor Darcy, pero, a primera vista, le parece demasiado orgulloso y arrogante.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0414387",
+    "trailers": [
+      {
+        "source": "IHFTnJZfG94",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Orgullo y prejuicio",
+        "description": "Orgullo y prejuicio y la locura de su adaptación"
+      },
+      {
+        "source": "HnTST2gKv08",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Orgullo y prejuicio - Tráiler(VE)"
+      },
+      {
+        "source": "tbW-pmLT5UU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary Release Official Trailer"
+      },
+      {
+        "source": "Ur_DIHs92NM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "9fdo9VjADck",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Moment Elizabeth Agrees to Marry Mr. Darcy"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IHFTnJZfG94",
+        "title": "No son como las demás — Orgullo y prejuicio",
+        "description": "Orgullo y prejuicio y la locura de su adaptación"
+      },
+      {
+        "ytId": "HnTST2gKv08",
+        "title": "Orgullo y prejuicio - Tráiler(VE)"
+      },
+      {
+        "ytId": "tbW-pmLT5UU",
+        "title": "20th Anniversary Release Official Trailer"
+      },
+      {
+        "ytId": "Ur_DIHs92NM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "9fdo9VjADck",
+        "title": "The Moment Elizabeth Agrees to Marry Mr. Darcy"
+      }
+    ]
+  }
+}

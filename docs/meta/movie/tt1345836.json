@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1345836",
+    "type": "movie",
+    "name": "El caballero oscuro: La leyenda renace",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rrS7K8tXVFUBliIKWaRuSq65nWr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c3OHQncTAnKFhdOTX7D3LTW6son.jpg",
+    "releaseInfo": "2012",
+    "description": "Hace ocho años que Batman desapareció, dejando de ser un héroe para convertirse en un fugitivo. Al asumir la culpa por la muerte del fiscal del distrito Harvey Dent, el Caballero Oscuro decidió sacrificarlo todo por lo que consideraba, al igual que el Comisario Gordon, un bien mayor. La mentira funciona durante un tiempo, ya que la actividad criminal de la ciudad de Gotham se ve aplacada gracias a la dura Ley Dent. Pero todo cambia con la llegada de una astuta gata ladrona que pretende llevar a cabo un misterioso plan. Sin embargo, mucho más peligrosa es la aparición en escena de Bane, un terrorista enmascarado cuyos despiadados planes obligan a Bruce a regresar de su voluntario exilio.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt1345836",
+    "trailers": [
+      {
+        "source": "_4HHMlvR_zE",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — El caballero oscuro: La leyenda renace (Trilogía de Nolan)",
+        "description": "El Batman de Christopher Nolan: La trilogía que lo cambió todo"
+      },
+      {
+        "source": "e0qwi-4iOpE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Caballero Oscuro. La Leyenda Renace - Tercer Tráiler Oficial HD"
+      },
+      {
+        "source": "K0FypXP6ev8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Caballero Oscuro: La Leyenda Renace - Segundo Tráiler Oficial HD"
+      },
+      {
+        "source": "x4A1ggc5fkU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Caballero Oscuro. La Leyenda Renace Tráiler Oficial"
+      },
+      {
+        "source": "GAjBzu8ggi0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_4HHMlvR_zE",
+        "title": "No son como las demás — El caballero oscuro: La leyenda renace (Trilogía de Nolan)",
+        "description": "El Batman de Christopher Nolan: La trilogía que lo cambió todo"
+      },
+      {
+        "ytId": "e0qwi-4iOpE",
+        "title": "El Caballero Oscuro. La Leyenda Renace - Tercer Tráiler Oficial HD"
+      },
+      {
+        "ytId": "K0FypXP6ev8",
+        "title": "El Caballero Oscuro: La Leyenda Renace - Segundo Tráiler Oficial HD"
+      },
+      {
+        "ytId": "x4A1ggc5fkU",
+        "title": "El Caballero Oscuro. La Leyenda Renace Tráiler Oficial"
+      },
+      {
+        "ytId": "GAjBzu8ggi0",
+        "title": "Official 4K Trailer"
+      }
+    ]
+  }
+}

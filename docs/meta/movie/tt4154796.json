@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt4154796",
+    "type": "movie",
+    "name": "Vengadores: Endgame",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+    "releaseInfo": "2019",
+    "description": "Tras la devastadora victoria de Thanos, el universo ha quedado sumido en el caos y los Vengadores deben afrontar las consecuencias de su derrota. Mientras Iron Man permanece perdido en el espacio, los héroes que aún quedan en la Tierra buscan la manera de revertir la catástrofe y recuperar todo lo que han perdido. Para lograrlo, deberán reunirse una vez más y contar con la ayuda de antiguos aliados, como Ojo de Halcón, Ant-Man y Capitana Marvel. Unidos por un último objetivo, los Vengadores se prepararán para librar la batalla definitiva contra Thanos, en una misión en la que estarán dispuestos a sacrificarlo todo para devolver la esperanza al universo.",
+    "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt4154796",
+    "trailers": [
+      {
+        "source": "JJCBm1aB2Nw",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Vengadores: Endgame",
+        "description": "Vengadores: Endgame - Los secretos del fin de una era"
+      },
+      {
+        "source": "Ib847Q7C9AU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Vengadores Endgame: Encore Tráiler Oficial V.O.S.E."
+      },
+      {
+        "source": "kJeJTYHUtW0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Vengadores Endgame: Encore Tráiler Oficial en español"
+      },
+      {
+        "source": "UQ3bqYKnyhM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "source": "L2NAh3CIdig",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Encore Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JJCBm1aB2Nw",
+        "title": "No son como las demás — Vengadores: Endgame",
+        "description": "Vengadores: Endgame - Los secretos del fin de una era"
+      },
+      {
+        "ytId": "Ib847Q7C9AU",
+        "title": "Vengadores Endgame: Encore Tráiler Oficial V.O.S.E."
+      },
+      {
+        "ytId": "kJeJTYHUtW0",
+        "title": "Vengadores Endgame: Encore Tráiler Oficial en español"
+      },
+      {
+        "ytId": "UQ3bqYKnyhM",
+        "title": "Nuevo Tráiler Oficial en español"
+      },
+      {
+        "ytId": "L2NAh3CIdig",
+        "title": "Encore Official Trailer"
+      }
+    ]
+  }
+}

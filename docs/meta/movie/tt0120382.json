@@ -16,6 +16,13 @@
     "imdb_id": "tt0120382",
     "trailers": [
       {
+        "source": "1dELCSsWJlo",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — El show de Truman",
+        "description": "Por qué El Show de Truman es en realidad una película de terror"
+      },
+      {
         "source": "rDl-MtIZ01A",
         "type": "Making Of",
         "lang": "en",
@@ -48,6 +55,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "1dELCSsWJlo",
+        "title": "No son como las demás — El show de Truman",
+        "description": "Por qué El Show de Truman es en realidad una película de terror"
+      },
       {
         "ytId": "rDl-MtIZ01A",
         "title": "Making Of — El show de Truman (Serious Feather)",

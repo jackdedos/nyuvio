@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0332280",
+    "type": "movie",
+    "name": "El diario de Noa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gFCnDKfsZWzyv9sweizVC4EWn06.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zdXnJqBaGFVtLoPNuMeKfEYUViZ.jpg",
+    "releaseInfo": "2004",
+    "description": "En una residencia de ancianos, un hombre mayor lee a una mujer una historia de amor escrita en su viejo libro de notas. El libro cuenta la vida en los años 40 de Noah Calhoun y Allie Nelson, dos jóvenes adolescentes de Carolina del Norte que, a pesar de vivir en dos ambientes sociales muy diferentes, pasaron un verano idílico juntos y profundamente enamorados, antes de ser separados, primero por sus padres, y más tarde por la Segunda Guerra Mundial.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0332280",
+    "trailers": [
+      {
+        "source": "YuKcLBNG9UU",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — El diario de Noa",
+        "description": "El Diario de Noa (The Notebook) y la locura de su adaptación"
+      },
+      {
+        "source": "FC6biTjEyZw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "LzhZPtQEWuQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Allie and Noah: “It Still Isn’t Over”"
+      },
+      {
+        "source": "UJ4K2xwY1k4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Allie & Noah: \"A White House With Blue Shutters\""
+      },
+      {
+        "source": "uIg8V7nwB4s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Noah & Allie Reunite After 7 Years"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YuKcLBNG9UU",
+        "title": "No son como las demás — El diario de Noa",
+        "description": "El Diario de Noa (The Notebook) y la locura de su adaptación"
+      },
+      {
+        "ytId": "FC6biTjEyZw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "LzhZPtQEWuQ",
+        "title": "Allie and Noah: “It Still Isn’t Over”"
+      },
+      {
+        "ytId": "UJ4K2xwY1k4",
+        "title": "Allie & Noah: \"A White House With Blue Shutters\""
+      },
+      {
+        "ytId": "uIg8V7nwB4s",
+        "title": "Noah & Allie Reunite After 7 Years"
+      }
+    ]
+  }
+}

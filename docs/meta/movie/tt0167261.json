@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0167261",
+    "type": "movie",
+    "name": "El señor de los anillos: Las dos torres",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/up6gIHZlfEQZkHIfQwcOOaGOzOt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+    "releaseInfo": "2002",
+    "description": "La Compañía del Anillo se ha disuelto. El portador del anillo Frodo y su fiel amigo Sam se dirigen hacia Mordor para destruir el Anillo Único y acabar con el poder de Sauron. Mientras, y tras la dura batalla contra los orcos donde cayó Boromir, el hombre Aragorn, el elfo Legolas y el enano Gimli intentan rescatar a los medianos Merry y Pipin, secuestrados por los ogros de Mordor. Por su parte, Saurón y el traidor Sarumán continúan con sus planes en Mordor, en espera de la guerra contra las razas libres de la Tierra Media.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt0167261",
+    "trailers": [
+      {
+        "source": "seBrzBxncoY",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — El señor de los anillos: Las dos torres",
+        "description": "El señor de los anillos: Las dos torres y la locura de su producción"
+      },
+      {
+        "source": "h-9RYiqyqjk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Señor De Los Anillos: El Retorno Del Rey. Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "nuTU5XcZTLA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Ultra HD"
+      },
+      {
+        "source": "Y4neBR0h39c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "lgEfUC8md88",
+        "type": "Clip",
+        "lang": "en",
+        "name": "10 Minute Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "seBrzBxncoY",
+        "title": "No son como las demás — El señor de los anillos: Las dos torres",
+        "description": "El señor de los anillos: Las dos torres y la locura de su producción"
+      },
+      {
+        "ytId": "h-9RYiqyqjk",
+        "title": "El Señor De Los Anillos: El Retorno Del Rey. Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "nuTU5XcZTLA",
+        "title": "4K Ultra HD"
+      },
+      {
+        "ytId": "Y4neBR0h39c",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "lgEfUC8md88",
+        "title": "10 Minute Preview"
+      }
+    ]
+  }
+}

@@ -17,6 +17,13 @@
     "imdb_id": "tt0078346",
     "trailers": [
       {
+        "source": "DaRdGMKweXg",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Superman",
+        "description": "Superman: la película que cambió el cine de superhéroes"
+      },
+      {
         "source": "8ObtzLnOnPw",
         "type": "Making Of",
         "lang": "en",
@@ -49,6 +56,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "DaRdGMKweXg",
+        "title": "No son como las demás — Superman",
+        "description": "Superman: la película que cambió el cine de superhéroes"
+      },
       {
         "ytId": "8ObtzLnOnPw",
         "title": "Making Of — Superman (Serious Feather)",

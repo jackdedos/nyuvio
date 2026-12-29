@@ -17,6 +17,13 @@
     "imdb_id": "tt0167404",
     "trailers": [
       {
+        "source": "d8PFZ159TqM",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — El sexto sentido",
+        "description": "El Sexto Sentido y la locura de su producción"
+      },
+      {
         "source": "9MJ6ml9iW_s",
         "type": "Making Of",
         "lang": "en",
@@ -43,6 +50,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "d8PFZ159TqM",
+        "title": "No son como las demás — El sexto sentido",
+        "description": "El Sexto Sentido y la locura de su producción"
+      },
       {
         "ytId": "9MJ6ml9iW_s",
         "title": "Making Of — El sexto sentido (Serious Feather)",

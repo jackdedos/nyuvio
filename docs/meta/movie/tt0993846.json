@@ -17,6 +17,13 @@
     "imdb_id": "tt0993846",
     "trailers": [
       {
+        "source": "3c7qGrF9CLY",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — El lobo de Wall Street",
+        "description": "El Lobo de Wall Street y la locura de su producción"
+      },
+      {
         "source": "zLASrjAYjwg",
         "type": "Videoensayo",
         "lang": "en",
@@ -49,6 +56,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "3c7qGrF9CLY",
+        "title": "No son como las demás — El lobo de Wall Street",
+        "description": "El Lobo de Wall Street y la locura de su producción"
+      },
       {
         "ytId": "zLASrjAYjwg",
         "title": "StudioBinder — Film Blocking Techniques",

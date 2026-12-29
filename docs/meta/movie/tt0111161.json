@@ -16,6 +16,13 @@
     "imdb_id": "tt0111161",
     "trailers": [
       {
+        "source": "P5WDKbX8054",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Cadena perpetua",
+        "description": "The Shawshank Redemption (Cadena Perpetua) y la locura de su adaptación"
+      },
+      {
         "source": "k4PYoamgJ3E",
         "type": "Making Of",
         "lang": "en",
@@ -48,6 +55,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "P5WDKbX8054",
+        "title": "No son como las demás — Cadena perpetua",
+        "description": "The Shawshank Redemption (Cadena Perpetua) y la locura de su adaptación"
+      },
       {
         "ytId": "k4PYoamgJ3E",
         "title": "Making Of — Cadena perpetua (Serious Feather)",

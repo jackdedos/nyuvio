@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1201607",
+    "type": "movie",
+    "name": "Harry Potter y las Reliquias de la Muerte - Parte 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wjKy2wSlDiLLLIkM7tHnxsXG8Tp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
+    "releaseInfo": "2011",
+    "description": "La segunda parte de la batalla final entre las fuerzas del bien y el mal. El juego nunca ha sido tan peligroso y nadie está a salvo. Se acerca el momento de la confrontación final entre Harry Potter y Lord Voldemort. Todo termina aquí…",
+    "genres": [
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt1201607",
+    "trailers": [
+      {
+        "source": "qX9OJGN-c8s",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Harry Potter y las Reliquias de la Muerte - Parte 2",
+        "description": "Harry Potter y las Reliquias de la Muerte: Parte 2 y la locura de su adaptación"
+      },
+      {
+        "source": "M1me0fEgYxY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Segundo Tráiler Oficial"
+      },
+      {
+        "source": "HguSMW8XveQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      },
+      {
+        "source": "kwM3kN8PNOc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "5NYt1qirBWg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qX9OJGN-c8s",
+        "title": "No son como las demás — Harry Potter y las Reliquias de la Muerte - Parte 2",
+        "description": "Harry Potter y las Reliquias de la Muerte: Parte 2 y la locura de su adaptación"
+      },
+      {
+        "ytId": "M1me0fEgYxY",
+        "title": "Segundo Tráiler Oficial"
+      },
+      {
+        "ytId": "HguSMW8XveQ",
+        "title": "Tráiler Oficial"
+      },
+      {
+        "ytId": "kwM3kN8PNOc",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "5NYt1qirBWg",
+        "title": "Trailer 2"
+      }
+    ]
+  }
+}

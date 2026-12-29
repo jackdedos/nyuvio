@@ -16,6 +16,13 @@
     "imdb_id": "tt0087538",
     "trailers": [
       {
+        "source": "63Pe9UBBet8",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Karate Kid",
+        "description": "Karate Kid (1984): la película humilde que se convirtió en un fenómeno"
+      },
+      {
         "source": "u6vX4t9o5xA",
         "type": "Making Of",
         "lang": "en",
@@ -48,6 +55,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "63Pe9UBBet8",
+        "title": "No son como las demás — Karate Kid",
+        "description": "Karate Kid (1984): la película humilde que se convirtió en un fenómeno"
+      },
       {
         "ytId": "u6vX4t9o5xA",
         "title": "Making Of — Karate Kid, el momento de la verdad (Serious Feather)",

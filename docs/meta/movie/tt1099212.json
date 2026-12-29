@@ -17,6 +17,13 @@
     "imdb_id": "tt1099212",
     "trailers": [
       {
+        "source": "g-zdrxA1c0g",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Crepúsculo",
+        "description": "Crepúsculo y la locura de su adaptación"
+      },
+      {
         "source": "7KqxXXEzCqU",
         "type": "Videoensayo",
         "lang": "en",
@@ -49,6 +56,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "g-zdrxA1c0g",
+        "title": "No son como las demás — Crepúsculo",
+        "description": "Crepúsculo y la locura de su adaptación"
+      },
       {
         "ytId": "7KqxXXEzCqU",
         "title": "StudioBinder — Catherine Hardwicke Fight Scene",

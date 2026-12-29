@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1262426",
+    "type": "movie",
+    "name": "Wicked",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hDQXqvmmikekQ15uxhisBDwEA63.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/w22GVYotTIVC1dUd58mRhwPqiS.jpg",
+    "releaseInfo": "2024",
+    "description": "Ambientada en la Tierra de Oz, mucho antes de la llegada de Dorothy Gale desde Kansas. Elphaba es una joven incomprendida por su inusual color verde que aún no ha descubierto su verdadero poder. Glinda es una popular joven marcada por sus privilegios y su ambición que aún no ha descubierto su verdadera pasión. Las dos se conocen como estudiantes de la Universidad Shiz, en la fantástica Tierra de Oz, y forjan una insólita pero profunda amistad. La trama abarca los acontecimientos del primer acto del musical de Broadway.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Fantasía"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1262426",
+    "trailers": [
+      {
+        "source": "kUo1e8l9t8U",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Wicked",
+        "description": "Wicked y la locura de su producción"
+      },
+      {
+        "source": "UNHQgy3jawI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial 2 en español"
+      },
+      {
+        "source": "JDSRDbFqc_E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "SlULEGQ3a0A",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Primer Adelanto en español"
+      },
+      {
+        "source": "qJMeWit4P7k",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Clip - ¿Qué es lo que siento?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kUo1e8l9t8U",
+        "title": "No son como las demás — Wicked",
+        "description": "Wicked y la locura de su producción"
+      },
+      {
+        "ytId": "UNHQgy3jawI",
+        "title": "Tráiler Oficial 2 en español"
+      },
+      {
+        "ytId": "JDSRDbFqc_E",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "SlULEGQ3a0A",
+        "title": "Primer Adelanto en español"
+      },
+      {
+        "ytId": "qJMeWit4P7k",
+        "title": "Clip - ¿Qué es lo que siento?"
+      }
+    ]
+  }
+}

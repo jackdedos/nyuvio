@@ -16,6 +16,13 @@
     "imdb_id": "tt0099785",
     "trailers": [
       {
+        "source": "SJGdfL2PfO4",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Solo en casa",
+        "description": "Por qué 'Solo en casa' cambia por completo al crecer"
+      },
+      {
         "source": "L8eQt1chIKs",
         "type": "Videoensayo",
         "lang": "en",
@@ -62,6 +69,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "SJGdfL2PfO4",
+        "title": "No son como las demás — Solo en casa",
+        "description": "Por qué 'Solo en casa' cambia por completo al crecer"
+      },
       {
         "ytId": "L8eQt1chIKs",
         "title": "StudioBinder — Home Alone vs. Die Hard",

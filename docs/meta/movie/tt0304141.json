@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0304141",
+    "type": "movie",
+    "name": "Harry Potter y el prisionero de Azkaban",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oabaGVDN9pqLzMT6w5qMGdFawH5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
+    "releaseInfo": "2004",
+    "description": "Harry está deseando que termine el verano para comenzar un nuevo curso en Hogwarts, y abandonar lo antes posible la casa de sus despreciables tíos, los Dursley. Lo que desconoce Harry es que va a tener que abandonar Privet Drive antes de tiempo e inesperadamente después de convertir a su tía Marge en un globo gigante. Un autobús noctámbulo, y encantado por supuesto, le llevará a la taberna El Caldero Chorreante, donde le espera nada menos que Cornelius Fudge, el Ministro de Magia.",
+    "genres": [
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0304141",
+    "trailers": [
+      {
+        "source": "YAB5D9EWdoI",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Harry Potter y el prisionero de Azkaban",
+        "description": "Harry Potter y el Prisionero de Azkaban y la locura de su adaptación"
+      },
+      {
+        "source": "Z1rhsNYESF0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Harry Potter y el Prisionero de Azkaban (Trailer español)"
+      },
+      {
+        "source": "VwErvYgoH70",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Harry Potter and the Prisoner of Azkaban - Warner Bros. UK"
+      },
+      {
+        "source": "ESspqpksoNQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Time-Turner - Full Scene"
+      },
+      {
+        "source": "mSrG964LHpI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Professor Lupin Protects Harry From The Boggart"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YAB5D9EWdoI",
+        "title": "No son como las demás — Harry Potter y el prisionero de Azkaban",
+        "description": "Harry Potter y el Prisionero de Azkaban y la locura de su adaptación"
+      },
+      {
+        "ytId": "Z1rhsNYESF0",
+        "title": "Harry Potter y el Prisionero de Azkaban (Trailer español)"
+      },
+      {
+        "ytId": "VwErvYgoH70",
+        "title": "Harry Potter and the Prisoner of Azkaban - Warner Bros. UK"
+      },
+      {
+        "ytId": "ESspqpksoNQ",
+        "title": "The Time-Turner - Full Scene"
+      },
+      {
+        "ytId": "mSrG964LHpI",
+        "title": "Professor Lupin Protects Harry From The Boggart"
+      }
+    ]
+  }
+}

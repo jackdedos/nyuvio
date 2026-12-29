@@ -16,6 +16,13 @@
     "imdb_id": "tt2911666",
     "trailers": [
       {
+        "source": "h0g9upw5rLQ",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — John Wick",
+        "description": "John Wick y la locura de su producción"
+      },
+      {
         "source": "oWUJt_dYFNw",
         "type": "Videoensayo",
         "lang": "en",
@@ -48,6 +55,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "h0g9upw5rLQ",
+        "title": "No son como las demás — John Wick",
+        "description": "John Wick y la locura de su producción"
+      },
       {
         "ytId": "oWUJt_dYFNw",
         "title": "StudioBinder — Writing Fight Scenes",

@@ -17,6 +17,13 @@
     "imdb_id": "tt0083658",
     "trailers": [
       {
+        "source": "5d-rs0w4vdE",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Blade Runner",
+        "description": "Blade Runner y la locura de su producción"
+      },
+      {
         "source": "d2iJZe5-_Uk",
         "type": "Videoensayo",
         "lang": "en",
@@ -56,6 +63,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "5d-rs0w4vdE",
+        "title": "No son como las demás — Blade Runner",
+        "description": "Blade Runner y la locura de su producción"
+      },
       {
         "ytId": "d2iJZe5-_Uk",
         "title": "StudioBinder — Ridley Scott Secret Weapon",

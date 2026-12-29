@@ -17,6 +17,13 @@
     "imdb_id": "tt0816692",
     "trailers": [
       {
+        "source": "Zqb-pu8Rh5U",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Interstellar",
+        "description": "Interstellar y la locura de su producción"
+      },
+      {
         "source": "N_JxIzYfZGM",
         "type": "Videoensayo",
         "lang": "en",
@@ -49,6 +56,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "Zqb-pu8Rh5U",
+        "title": "No son como las demás — Interstellar",
+        "description": "Interstellar y la locura de su producción"
+      },
       {
         "ytId": "N_JxIzYfZGM",
         "title": "StudioBinder — Explained in 15 Beats",

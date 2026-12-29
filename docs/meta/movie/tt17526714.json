@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt17526714",
+    "type": "movie",
+    "name": "La sustancia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4cJyrYA7I29QabrQ0S89N1iWUV2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+    "releaseInfo": "2024",
+    "description": "'Tú, pero mejor en todos los sentidos'. Esa es la promesa de la sustancia, un producto revolucionario basado en la división celular, que crea un alter ego más joven, más bello, más perfecto.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt17526714",
+    "trailers": [
+      {
+        "source": "bvJ2x5yL3SA",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — La sustancia",
+        "description": "The Substance y la locura de su producción"
+      },
+      {
+        "source": "2M03oTyJdHc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial (VOSE)"
+      },
+      {
+        "source": "H7TLBH2eYbo",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Teaser tráiler oficial (VOSE)"
+      },
+      {
+        "source": "QuwvHRaIFQg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA SUSTANCIA (2024) - Tráiler #1 Español [HD][Castellano 2.0] 🎞️🇪🇸"
+      },
+      {
+        "source": "lR5nlovVgvQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bvJ2x5yL3SA",
+        "title": "No son como las demás — La sustancia",
+        "description": "The Substance y la locura de su producción"
+      },
+      {
+        "ytId": "2M03oTyJdHc",
+        "title": "Tráiler oficial (VOSE)"
+      },
+      {
+        "ytId": "H7TLBH2eYbo",
+        "title": "Teaser tráiler oficial (VOSE)"
+      },
+      {
+        "ytId": "QuwvHRaIFQg",
+        "title": "LA SUSTANCIA (2024) - Tráiler #1 Español [HD][Castellano 2.0] 🎞️🇪🇸"
+      },
+      {
+        "ytId": "lR5nlovVgvQ",
+        "title": "Official Trailer #2"
+      }
+    ]
+  }
+}

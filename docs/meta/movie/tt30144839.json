@@ -17,6 +17,13 @@
     "imdb_id": "tt30144839",
     "trailers": [
       {
+        "source": "soBrtrD2Z9c",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Una batalla tras otra",
+        "description": "Una Batalla Tras Otra y la locura de su producción (One Battle After Another)"
+      },
+      {
         "source": "vXaWqX-4V8I",
         "type": "Videoensayo",
         "lang": "en",
@@ -49,6 +56,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "soBrtrD2Z9c",
+        "title": "No son como las demás — Una batalla tras otra",
+        "description": "Una Batalla Tras Otra y la locura de su producción (One Battle After Another)"
+      },
       {
         "ytId": "vXaWqX-4V8I",
         "title": "StudioBinder — How Paul Thomas Anderson Directs Action",

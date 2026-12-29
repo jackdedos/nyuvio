@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0241527",
+    "type": "movie",
+    "name": "Harry Potter y la piedra filosofal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+    "releaseInfo": "2001",
+    "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+    "genres": [
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0241527",
+    "trailers": [
+      {
+        "source": "7K2_8LgrXLA",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Harry Potter y la piedra filosofal",
+        "description": "Harry Potter y la Piedra Filosofal y la locura de su adaptación"
+      },
+      {
+        "source": "WE4AJuIvG1Y",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Harry Potter y la Piedra Filosofal (Trailer español)"
+      },
+      {
+        "source": "l91Km49W9qI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "PbdM1db3JbY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "AmpLgN_dLIs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Harry's First Christmas at Hogwarts - Movie Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7K2_8LgrXLA",
+        "title": "No son como las demás — Harry Potter y la piedra filosofal",
+        "description": "Harry Potter y la Piedra Filosofal y la locura de su adaptación"
+      },
+      {
+        "ytId": "WE4AJuIvG1Y",
+        "title": "Harry Potter y la Piedra Filosofal (Trailer español)"
+      },
+      {
+        "ytId": "l91Km49W9qI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "PbdM1db3JbY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "AmpLgN_dLIs",
+        "title": "Harry's First Christmas at Hogwarts - Movie Clip"
+      }
+    ]
+  }
+}

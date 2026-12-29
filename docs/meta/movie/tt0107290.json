@@ -16,6 +16,13 @@
     "imdb_id": "tt0107290",
     "trailers": [
       {
+        "source": "L6SOPl6GeoQ",
+        "type": "No son como las demás",
+        "lang": "es",
+        "name": "No son como las demás — Parque Jurásico",
+        "description": "Jurassic Park: la película milagro de Steven Spielberg"
+      },
+      {
         "source": "xeKIsQV8x40",
         "type": "Videoensayo",
         "lang": "en",
@@ -48,6 +55,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "L6SOPl6GeoQ",
+        "title": "No son como las demás — Parque Jurásico",
+        "description": "Jurassic Park: la película milagro de Steven Spielberg"
+      },
       {
         "ytId": "xeKIsQV8x40",
         "title": "StudioBinder — The Spielberg Oner",
