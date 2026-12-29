@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0074483",
+    "type": "movie",
+    "name": "Harry el ejecutor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nuUJqsXm18CxUn1NesGp4lxx1Q4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bAMxzr52aGwNOQrrxqYyIrvx9zk.jpg",
+    "releaseInfo": "1976",
+    "description": "Tercera entrega de las andanzas del controvertido y duro policía de San Francisco, Harry Callahan, de nuevo interpretado por Clint Eastwood. Esta vez, se enfrenta a un grupo de sádicos terroristas que se hacen llamar 'Acción Revolucionaria del Pueblo' y que tratan de dominar la ciudad. Callahan y su nueva ayudante, Kate Moore, deberán rescatar al alcalde, a quien los terroristas han secuestrado.",
+    "genres": [
+      "Crimen",
+      "Acción",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0074483",
+    "trailers": [
+      {
+        "source": "mhLwJ3kQlBY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Harry el ejecutor",
+        "description": "Asi se hizo HARRY EL EJECUTOR (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ocz7A2B9H-c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "vyUjIa9CIU8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dirty Harry Takes Alcatraz"
+      },
+      {
+        "source": "lPzw2NH25gg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dirty Harry the Hostage"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mhLwJ3kQlBY",
+        "title": "Making Of — Harry el ejecutor",
+        "description": "Asi se hizo HARRY EL EJECUTOR (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ocz7A2B9H-c",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "vyUjIa9CIU8",
+        "title": "Dirty Harry Takes Alcatraz"
+      },
+      {
+        "ytId": "lPzw2NH25gg",
+        "title": "Dirty Harry the Hostage"
+      }
+    ]
+  }
+}

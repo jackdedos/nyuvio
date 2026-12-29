@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0266697",
+    "type": "movie",
+    "name": "Kill Bill: Volumen 1",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lfj709InbmljVqAXgUk2qjnujNN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
+    "releaseInfo": "2003",
+    "description": "Uma Thurman es una asesina que, el día de su boda, es atacada por los miembros de la banda de su jefe, Bill (David Carradine). Logra sobrevivir al ataque, aunque queda en coma. Cinco años después despierta con un trozo de metal en la cabeza y un gran deseo de venganza en su corazón.",
+    "genres": [
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0266697",
+    "trailers": [
+      {
+        "source": "BF5lKEFUPNo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Kill Bill: Volumen 1",
+        "description": "Asi se hizo KILL BILL VOL.1 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wskEQT7sOxo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Kill Bill Vol 1 Trailer en español"
+      },
+      {
+        "source": "sXwXk3jcrfU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BF5lKEFUPNo",
+        "title": "Making Of — Kill Bill: Volumen 1",
+        "description": "Asi se hizo KILL BILL VOL.1 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wskEQT7sOxo",
+        "title": "TRAILER Kill Bill Vol 1 Trailer en español"
+      },
+      {
+        "ytId": "sXwXk3jcrfU",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

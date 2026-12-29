@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt1592525",
+    "type": "movie",
+    "name": "MS1: Máxima seguridad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q5TsJWh87UHYyb5AIxAwQOsSwxF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iN68wpJYwZ6NwQwYMlrPNtJUBxM.jpg",
+    "releaseInfo": "2012",
+    "description": "La MS1 es una prisión experimental en el espacio, que orbita a 50 millas de la Tierra, donde los 500 criminales más peligrosos del planeta se encuentran retenidos en un estado de “letargo” inducido. A la cabeza de una misión humanitaria, la hija del presidente de los Estados Unidos, Emilie Warnock (Maggie Grace) llega a bordo de la prisión justo antes del estallido de un motín. Emilie y los trabajadores de la MS1 son tomados como rehenes por los violentos internos. El presidente Warnock decide enviar al agente Snow (Guy Pierce) a la MS1 con la única misión de salvar a Emilie a toda costa. Snow es un convicto encerrado por conspiración y espionaje contra los Estados Unidos.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt1592525",
+    "trailers": [
+      {
+        "source": "Wpkn7B1Rpdw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — MS1: Máxima seguridad",
+        "description": "Asi se hizo MS1 MAXIMA SEGURIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1Z0NlcfxIa8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MS1: MÁXIMA SEGURIDAD. Trailer HD. Estreno 15 de Junio"
+      },
+      {
+        "source": "BYoJwD1lIfU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MS1: Máxima seguridad - Trailer en español HD"
+      },
+      {
+        "source": "BQ4hZqrIM9w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lock-Out Official Trailer #1 - Guy Pearce, Sci-FI Movie (2012) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Wpkn7B1Rpdw",
+        "title": "Making Of — MS1: Máxima seguridad",
+        "description": "Asi se hizo MS1 MAXIMA SEGURIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1Z0NlcfxIa8",
+        "title": "MS1: MÁXIMA SEGURIDAD. Trailer HD. Estreno 15 de Junio"
+      },
+      {
+        "ytId": "BYoJwD1lIfU",
+        "title": "MS1: Máxima seguridad - Trailer en español HD"
+      },
+      {
+        "ytId": "BQ4hZqrIM9w",
+        "title": "Lock-Out Official Trailer #1 - Guy Pearce, Sci-FI Movie (2012) HD"
+      }
+    ]
+  }
+}

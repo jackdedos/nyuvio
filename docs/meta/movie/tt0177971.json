@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0177971",
+    "type": "movie",
+    "name": "La tormenta perfecta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/75aRoXgG74D5wbSqEQAYFpFFJ0V.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rI93O7kcRPq4JE7AdBWU9VeVzKj.jpg",
+    "releaseInfo": "2000",
+    "description": "Gloucester (Massachussetts), octubre de 1991. El Andrea Gail es un barco de pesca capitaneado por Billy Tyne, un veterano pescador cuyas últimas salidas se han saldado con paupérrimas capturas. Buscando un golpe de suerte que haga cambiar esta mala racha, se interna en el Flemish Cap, un lugar más allá de las zonas frecuentadas por los pescadores. Lo que ignora es que, a la zona donde faena, se está aproximando la tormenta más aterradora, violenta y destructiva que se pueda concebir.",
+    "genres": [
+      "Drama",
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0177971",
+    "trailers": [
+      {
+        "source": "XGmNFnPVgZU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La tormenta perfecta",
+        "description": "Asi se hizo LA TORMENTA PERFECTA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "g2gtajq4K_Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "6_TvG_glC1I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shark Attacks During Storm"
+      },
+      {
+        "source": "sK5ejT_V9to",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Perfect Storm (2000) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XGmNFnPVgZU",
+        "title": "Making Of — La tormenta perfecta",
+        "description": "Asi se hizo LA TORMENTA PERFECTA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "g2gtajq4K_Q",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "6_TvG_glC1I",
+        "title": "Shark Attacks During Storm"
+      },
+      {
+        "ytId": "sK5ejT_V9to",
+        "title": "The Perfect Storm (2000) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

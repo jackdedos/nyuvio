@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0445965",
+    "type": "movie",
+    "name": "Feed",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/h0AtlijZmcg3q5KSquuOX5FC2eL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8V8GyULImlunYQUgpuh77l68ehx.jpg",
+    "releaseInfo": "2005",
+    "description": "Un investigador de delitos cibernéticos rastrea a un hombre sospechoso de alimentar a la fuerza a mujeres hasta la muerte.",
+    "genres": [
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0445965",
+    "trailers": [
+      {
+        "source": "NgmFsBjl3l8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Feed",
+        "description": "Asi se hizo FEED (2005) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "QHT1tZb8f7Q",
+        "type": "Clip",
+        "lang": "en",
+        "name": "NUTRIMI (Scena iniziale di FEED)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NgmFsBjl3l8",
+        "title": "Making Of — Feed",
+        "description": "Asi se hizo FEED (2005) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "QHT1tZb8f7Q",
+        "title": "NUTRIMI (Scena iniziale di FEED)"
+      }
+    ]
+  }
+}

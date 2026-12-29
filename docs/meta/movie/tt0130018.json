@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0130018",
+    "type": "movie",
+    "name": "Aún sé lo que hicisteis el último verano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xVoXb1JH5KBLvNPl5MDy3BD081x.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gF1BbDac7ONryE5jezRzXVe31Ud.jpg",
+    "releaseInfo": "1998",
+    "description": "Un año después de ser acosada por Ben Willis, la víctima mortal de un accidente en el que ella estuvo implicada junto a sus amigos, Julie ha dejado su ciudad natal para ir a la Universidad. Una extraña llamada le anuncia que es la ganadora de un fin de semana en una isla paradisíaca, lugar en el que la pesadilla vuelve a repetirse.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0130018",
+    "trailers": [
+      {
+        "source": "PNnJDTAazmI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Aún sé lo que hicisteis el último verano (Featurette)",
+        "description": "Featurette AUN SE LO QUE HICISTEIS EL ULTIMO VERANO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "yqHdx9XzTsU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "They Think They're Safe (Final Scene)"
+      },
+      {
+        "source": "e-2Z5VEsqfk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Will Reveals His Identity"
+      },
+      {
+        "source": "v3UOw6qJdjw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Finding The Bodies"
+      },
+      {
+        "source": "zCOU1mVcAZk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Fisherman Kills Tyrell"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PNnJDTAazmI",
+        "title": "Making Of — Aún sé lo que hicisteis el último verano (Featurette)",
+        "description": "Featurette AUN SE LO QUE HICISTEIS EL ULTIMO VERANO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "yqHdx9XzTsU",
+        "title": "They Think They're Safe (Final Scene)"
+      },
+      {
+        "ytId": "e-2Z5VEsqfk",
+        "title": "Will Reveals His Identity"
+      },
+      {
+        "ytId": "v3UOw6qJdjw",
+        "title": "Finding The Bodies"
+      },
+      {
+        "ytId": "zCOU1mVcAZk",
+        "title": "Fisherman Kills Tyrell"
+      }
+    ]
+  }
+}

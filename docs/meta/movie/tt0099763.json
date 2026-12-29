@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0099763",
+    "type": "movie",
+    "name": "Henry: Retrato de un asesino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hXJiwFs8za8OgC8wfcXUgI6PY1N.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sqCK5B9Az846lXCcSvJQLkj5Zpu.jpg",
+    "releaseInfo": "1986",
+    "description": "Henry Lee Lucas tuvo una infancia muy desgraciada y acabó en la cárcel por acuchillar a su madre. Una vez en libertad, se convierte en un asesino que escoge a sus víctimas al azar y cada vez utiliza un método distinto con el fin de no ser descubierto. Otis, un tipo que conoció en prisión, es su cómplice. Un día llega Becky, la hermana de Otis, y se queda a vivir con ellos. Pronto entre ella y Henry surge un sentimiento mutuo de atracción. Una noche, Otis y Henry salen de juerga y matan a dos prostitutas en un callejón. Desde entonces, la sed de sangre que se apodera de ellos no conoce límites.",
+    "genres": [
+      "Crimen",
+      "Terror",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0099763",
+    "trailers": [
+      {
+        "source": "-BF3yqWrO_I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Henry: Retrato de un asesino (Entrevistas)",
+        "description": "Asi se hizo HENRY : RETRATO DE UN ASESINO (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "qxxZ8yspQyw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Henry: Portrait of a Serial Killer Trailer (John McNaughton, 1986)"
+      },
+      {
+        "source": "HeM8ZUkZaTQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "YFGPKShiOX4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Movie Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-BF3yqWrO_I",
+        "title": "Making Of — Henry: Retrato de un asesino (Entrevistas)",
+        "description": "Asi se hizo HENRY : RETRATO DE UN ASESINO (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "qxxZ8yspQyw",
+        "title": "Henry: Portrait of a Serial Killer Trailer (John McNaughton, 1986)"
+      },
+      {
+        "ytId": "HeM8ZUkZaTQ",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "YFGPKShiOX4",
+        "title": "Official Movie Trailer"
+      }
+    ]
+  }
+}

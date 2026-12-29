@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0269347",
+    "type": "movie",
+    "name": "The Hunted (La presa)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kzyygafdiKmg81ryXVnGcaY5aU7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2T3k09YnrM03CQd1yK3ZQLEHEZH.jpg",
+    "releaseInfo": "2003",
+    "description": "El FBI investiga una serie de asesinatos cometidos en un bosque. Un agente especializado en rastreos (Jones) captura al asesino (Del Toro), que resulta ser un soldado que había estado a sus órdenes en misiones peligrosas, pero que, tras una experiencia traumática en Kosovo, se dedica a la caza de seres humanos. Cuando el detenido escapa, empieza una nueva partida de caza.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0269347",
+    "trailers": [
+      {
+        "source": "VoQM1eGrCTw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Hunted (La presa)",
+        "description": "Asi se hizo THE HUNTED (LA PRESA) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "53AH-k3go7U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Hunted - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VoQM1eGrCTw",
+        "title": "Making Of — The Hunted (La presa)",
+        "description": "Asi se hizo THE HUNTED (LA PRESA) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "53AH-k3go7U",
+        "title": "The Hunted - Trailer"
+      }
+    ]
+  }
+}

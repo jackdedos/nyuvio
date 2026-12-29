@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0282209",
+    "type": "movie",
+    "name": "En la oscuridad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/y8fm5UlsOVq8nzlf624KzwuUWly.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ap5DOvqzyIld9VBZZ5Yuc251RJo.jpg",
+    "releaseInfo": "2003",
+    "description": "Kyle Walsh debe regresar a pueblo natal a enfrentarse a su problemático pasado para salvar a su amor de la infancia, Caitilin, y a su hermano menor, Michael, de un implacable mal que le provoca las mismas horribles alucinaciones que él sufrió de niño. Michael sufre la persecución del fantasma de una mujer, linchada cinto cincuenta años atrás por la muchedumbre en la ciudad de Darkness Falls, que ahora vuelve en busca de venganza.",
+    "genres": [
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0282209",
+    "trailers": [
+      {
+        "source": "DeGJWO7hMyE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — En la oscuridad",
+        "description": "Asi se hizo EN LA OSCURIDAD (DARKNESS FALLS) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "0nmrD1nwjpA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "En La Oscuridad (Darkness Falls) - Trailer español"
+      },
+      {
+        "source": "ofpBwmIPX7Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Darkness Falls (2003) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DeGJWO7hMyE",
+        "title": "Making Of — En la oscuridad",
+        "description": "Asi se hizo EN LA OSCURIDAD (DARKNESS FALLS) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "0nmrD1nwjpA",
+        "title": "En La Oscuridad (Darkness Falls) - Trailer español"
+      },
+      {
+        "ytId": "ofpBwmIPX7Y",
+        "title": "Darkness Falls (2003) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

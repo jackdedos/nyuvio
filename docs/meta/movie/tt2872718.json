@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2872718",
+    "type": "movie",
+    "name": "Nightcrawler",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/prNsmrvXbLaFDq8p5XHBMowhd9A.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
+    "releaseInfo": "2014",
+    "description": "Tras ser testigo de un accidente, Lou Bloom (Jake Gyllenhaal), un apasionado joven que no consigue encontrar empleo, descubre como forma de ganar dinero el mundo del periodismo criminalista en la peligrosa ciudad de Los Ángeles. Su trabajo es llegar al escenario de crímenes o accidentes y fotografiar lo sucedido para venderlos al mejor postor.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt2872718",
+    "trailers": [
+      {
+        "source": "2S2EVL-PyRw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Nightcrawler",
+        "description": "Asi se hizo NIGHTCRAWLER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "OGP02DvsqXc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "NIGHTCRAWLER - Tráiler Oficial Español"
+      },
+      {
+        "source": "7uaYhPpV7G4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Red Band Trailer"
+      },
+      {
+        "source": "VPDErRzsl-0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "XkpyF1xfptM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Own it on Blu-ray 2/10"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2S2EVL-PyRw",
+        "title": "Making Of — Nightcrawler",
+        "description": "Asi se hizo NIGHTCRAWLER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "OGP02DvsqXc",
+        "title": "NIGHTCRAWLER - Tráiler Oficial Español"
+      },
+      {
+        "ytId": "7uaYhPpV7G4",
+        "title": "Red Band Trailer"
+      },
+      {
+        "ytId": "VPDErRzsl-0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "XkpyF1xfptM",
+        "title": "Own it on Blu-ray 2/10"
+      }
+    ]
+  }
+}

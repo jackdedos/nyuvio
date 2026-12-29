@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0313542",
+    "type": "movie",
+    "name": "El jurado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u1mlYsEU9jnmvQkOyFdhZDm5dp8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zIckqbwhqxiMQKcpfdPuOCXfp5c.jpg",
+    "releaseInfo": "2003",
+    "description": "Cuando una joven viuda interpone en Nueva Orleáns una demanda contra una poderosa empresa de fabricación de armas a la que responsabiliza de la muerte de su marido, comienza un juicio en el que están en juego millones de dólares. Pero se trata de un juicio que casi está ganado de antemano debido a la selección, manipulación e intento de comprar al jurado. Los intereses de la viuda los defiende Wendall Rohr (Dustin Hoffman), un abogado sureño con sólidos principios y un sincero interés por el caso. El abogado que representa a la empresa es, en realidad, el hombre de paja de Rankin Fitch (Gene Hackman), un brillante y despiadado especialista en jurados. En un sofisticado centro de mando situado en un viejo almacén del barrio francés, Fitch y su equipo valoran a los potenciales miembros del jurado. Se trata de conseguir el jurado perfecto para los intereses de la empresa.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0313542",
+    "trailers": [
+      {
+        "source": "wJZmcWEDhws",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El jurado",
+        "description": "Asi se hizo EL JURADO de John Grisham (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Qo9nqKzRL4s",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer de EL JURADO"
+      },
+      {
+        "source": "c80vGyzA0LI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Runaway Jury Official Trailer #1 - Gene Hackman, Dustin Hoffman Movie (2003)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wJZmcWEDhws",
+        "title": "Making Of — El jurado",
+        "description": "Asi se hizo EL JURADO de John Grisham (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Qo9nqKzRL4s",
+        "title": "Trailer de EL JURADO"
+      },
+      {
+        "ytId": "c80vGyzA0LI",
+        "title": "Runaway Jury Official Trailer #1 - Gene Hackman, Dustin Hoffman Movie (2003)"
+      }
+    ]
+  }
+}

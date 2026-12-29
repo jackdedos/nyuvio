@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0377752",
+    "type": "movie",
+    "name": "Querido Frankie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yCbFzP2vMmQVcNWgeLLpcTbF1VV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1eFyO5JIDTZxrQuVZ3NfHl0M0xU.jpg",
+    "releaseInfo": "2004",
+    "description": "Historia de un niño de nueve años llamado Frankie (Jack Mcelhone) y de su madre, Lizzie (Emily Mortimer), que siempre están moviéndose de un lugar para otro. Como no quiere contarle a su hijo la verdad, Lizzie se ha inventado una historia para satisfacer la curiosidad del pequeño Frankie. Cada cierto tiempo manda una carta a Frankie de su supuesto padre, que está embarcado en un navío viajando a tierras lejanas.",
+    "genres": [
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0377752",
+    "trailers": [
+      {
+        "source": "G0Q9_taj3d0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Querido Frankie",
+        "description": "Asi se hizo MI QUERIDO FRANKIE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "NJ9Fqzj0psI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dear Frankie | Official Trailer (HD) – Gerard Butler, Emily Mortimer | MIRAMAX"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "G0Q9_taj3d0",
+        "title": "Making Of — Querido Frankie",
+        "description": "Asi se hizo MI QUERIDO FRANKIE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "NJ9Fqzj0psI",
+        "title": "Dear Frankie | Official Trailer (HD) – Gerard Butler, Emily Mortimer | MIRAMAX"
+      }
+    ]
+  }
+}

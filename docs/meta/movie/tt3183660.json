@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt3183660",
+    "type": "movie",
+    "name": "Animales fantásticos y dónde encontrarlos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wduJFXlHQTIw1TBf6kTO3bHf2VN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8Qsr8pvDL3s1jNZQ4HK1d1Xlvnh.jpg",
+    "releaseInfo": "2016",
+    "description": "Las aventuras del escritor Newt Scamander en la comunidad secreta de brujas y magos de Nueva York setenta años antes de lo acontecido en \"Harry Potter y la Piedra Filosofal\".",
+    "genres": [
+      "Fantasía",
+      "Aventura"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt3183660",
+    "trailers": [
+      {
+        "source": "h8oFGS6bGg0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Animales fantásticos y dónde encontrarlos",
+        "description": "Asi se hizo ANIMALES FANTASTICOS Y DONDE ENCONTRARLOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "US2LnWrrCq4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Final Castellano"
+      },
+      {
+        "source": "W45vhTxKeQE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Comic-Con Castellano"
+      },
+      {
+        "source": "Vso5o11LuGU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "YdgQj7xcDJo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Comic-Con Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "h8oFGS6bGg0",
+        "title": "Making Of — Animales fantásticos y dónde encontrarlos",
+        "description": "Asi se hizo ANIMALES FANTASTICOS Y DONDE ENCONTRARLOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "US2LnWrrCq4",
+        "title": "Tráiler Final Castellano"
+      },
+      {
+        "ytId": "W45vhTxKeQE",
+        "title": "Tráiler Comic-Con Castellano"
+      },
+      {
+        "ytId": "Vso5o11LuGU",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "YdgQj7xcDJo",
+        "title": "Comic-Con Trailer"
+      }
+    ]
+  }
+}

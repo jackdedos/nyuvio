@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "id": "tt0075860",
+    "type": "movie",
+    "name": "Encuentros en la tercera fase",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/btE3LrMhuFa8sfPGxHRC4hGyEjr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yBCekmb7vK70xUhtsRQBcTu65sB.jpg",
+    "releaseInfo": "1977",
+    "description": "Una noche, cerca de su casa, en Indiana, Roy Neary (Richard Dreyfuss) observa en el cielo unos misteriosos objetos voladores. Obsesionado por comprender lo que ha visto, se distancia de su esposa (Teri Garr). Neary encuentra apoyo en Jillian Guiler (Melinda Dillon), que también fue testigo de esas visiones nocturnas. Juntos buscan una respuesta a ese misterio que ha alterado sus vidas. Al mismo tiempo, un nutrido grupo de científicos internacionales, bajo la dirección de Claude Lacombe (François Truffaut), empieza a investigar las apariciones de OVNIS y otros extraños fenómenos.",
+    "genres": [
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0075860",
+    "trailers": [
+      {
+        "source": "KRmIb8DwTeY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Encuentros en la tercera fase (Parte 1/3)",
+        "description": "Asi se hizo ENCUENTROS EN LA TERCERA FASE - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "hkeVt362K64",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Encuentros en la tercera fase (Parte 2/3)",
+        "description": "Asi se hizo ENCUENTROS EN LA TERCERA FASE - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "FtvEr6Zbdmg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Encuentros en la tercera fase (Parte 3/3)",
+        "description": "Asi se hizo ENCUENTROS EN LA TERCERA FASE - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "V4Tl3Iwojtw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Encuentros en la tercera fase (Subtitulado)",
+        "description": "ENCUENTROS EN LA TERCERA FASE - 30 AÑOS DESPUÉS (Subtitulado al español)"
+      },
+      {
+        "source": "bn-YNAU10Gk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Encuentros en la tercera fase (Subtitulado) (2)",
+        "description": "ENCUENTROS EN LA TERCERA FASE : LA OBSERVACION DEL CIELO (Subtitulado al español)"
+      },
+      {
+        "source": "dSpQ3G08k48",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "hAK0-veDhq4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      },
+      {
+        "source": "Fcnh3pkLH7g",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM Big Screen Classics Spot"
+      },
+      {
+        "source": "Yvb3geyPC14",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Close Encounters of the Third Kind (1977) - Trailer HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KRmIb8DwTeY",
+        "title": "Making Of — Encuentros en la tercera fase (Parte 1/3)",
+        "description": "Asi se hizo ENCUENTROS EN LA TERCERA FASE - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "hkeVt362K64",
+        "title": "Making Of — Encuentros en la tercera fase (Parte 2/3)",
+        "description": "Asi se hizo ENCUENTROS EN LA TERCERA FASE - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "FtvEr6Zbdmg",
+        "title": "Making Of — Encuentros en la tercera fase (Parte 3/3)",
+        "description": "Asi se hizo ENCUENTROS EN LA TERCERA FASE - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "V4Tl3Iwojtw",
+        "title": "Making Of — Encuentros en la tercera fase (Subtitulado)",
+        "description": "ENCUENTROS EN LA TERCERA FASE - 30 AÑOS DESPUÉS (Subtitulado al español)"
+      },
+      {
+        "ytId": "bn-YNAU10Gk",
+        "title": "Making Of — Encuentros en la tercera fase (Subtitulado) (2)",
+        "description": "ENCUENTROS EN LA TERCERA FASE : LA OBSERVACION DEL CIELO (Subtitulado al español)"
+      },
+      {
+        "ytId": "dSpQ3G08k48",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "hAK0-veDhq4",
+        "title": "Fathom Events Spot"
+      },
+      {
+        "ytId": "Fcnh3pkLH7g",
+        "title": "TCM Big Screen Classics Spot"
+      },
+      {
+        "ytId": "Yvb3geyPC14",
+        "title": "Close Encounters of the Third Kind (1977) - Trailer HD 1080p"
+      }
+    ]
+  }
+}

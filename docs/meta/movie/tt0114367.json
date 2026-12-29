@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0114367",
+    "type": "movie",
+    "name": "Asesinos cibernéticos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fn9ze2ggUVYb5KnMcvpXLJI7pXU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7LMy4tZggDRa31ycv5ccnPtLspV.jpg",
+    "releaseInfo": "1995",
+    "description": "Thriller futurista ambientado en el año 2078. En un lejano planeta minero devastado por una década de guerras, un grupo de militares pretende aniquilar a unos androides que solamente se distinguen de los humanos por sus particulares chillidos",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Bélica"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0114367",
+    "trailers": [
+      {
+        "source": "LiE_kkXjFvw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Asesinos cibernéticos",
+        "description": "Asi se hizo ASESINOS CIBERNETICOS 2 (SCREAMERS) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "qrgAvr0TIr4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Screamers (1995) - Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LiE_kkXjFvw",
+        "title": "Making Of — Asesinos cibernéticos",
+        "description": "Asi se hizo ASESINOS CIBERNETICOS 2 (SCREAMERS) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "qrgAvr0TIr4",
+        "title": "Screamers (1995) - Official Trailer"
+      }
+    ]
+  }
+}

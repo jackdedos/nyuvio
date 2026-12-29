@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0121164",
+    "type": "movie",
+    "name": "La novia cadáver",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3ALM0VeZjGUryAqWo6pqohzbLDh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/v23fWgJUEt8EMmvn19btIacxP8E.jpg",
+    "releaseInfo": "2005",
+    "description": "Ambientada en un pueblecito europeo en el siglo XIX, esta película de animación fotograma a fotograma cuenta la historia de Victor, un joven que es llevado de repente al infierno, donde se casa con una misteriosa Novia Cadáver, mientras que su verdadera novia, Victoria espera en el mundo de los vivos. A pesar de que la tierra de los muertos resulta ser más colorista que su estricta educación victoriana, Victor aprende que no hay nada en este mundo, ni en el siguiente, que pueda separarle de su único y verdadero amor.",
+    "genres": [
+      "Romance",
+      "Fantasía",
+      "Animación"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0121164",
+    "trailers": [
+      {
+        "source": "B_W8jD9Lmxw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La novia cadáver",
+        "description": "Asi se hizo LA NOVIA CADAVER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6wcj_aJ15gI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Novia Cadáver (Trailer español)"
+      },
+      {
+        "source": "BgwJEpmPKk8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary - Official Re-Release Trailer"
+      },
+      {
+        "source": "EcrreL7Z98M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "OJW2lg2Ymoc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "B_W8jD9Lmxw",
+        "title": "Making Of — La novia cadáver",
+        "description": "Asi se hizo LA NOVIA CADAVER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6wcj_aJ15gI",
+        "title": "La Novia Cadáver (Trailer español)"
+      },
+      {
+        "ytId": "BgwJEpmPKk8",
+        "title": "20th Anniversary - Official Re-Release Trailer"
+      },
+      {
+        "ytId": "EcrreL7Z98M",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "OJW2lg2Ymoc",
+        "title": "Original Theatrical Trailer"
+      }
+    ]
+  }
+}

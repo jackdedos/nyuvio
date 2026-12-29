@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0086383",
+    "type": "movie",
+    "name": "Impacto súbito",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qPRvHiB4y6eZ42khOYn0l7zxLrP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vjA6MbA8aI4A3GSN1wWSsi9OGNl.jpg",
+    "releaseInfo": "1983",
+    "description": "Callahan es un experimentado detective de policía del departamento de homicidios de San Francisco, famoso por sus drásticos métodos, que provocan fuertes enfrentamientos con sus superiores. Tiene que desplazarse a San Paulo, pequeño pueblo situado al norte de California, donde sigue la pista del autor de la muerte de unos hombres, a los que han encontrado con unos disparos en la frente y en los genitales. Allí conoce a una solitaria artista llamada Jennifer Spencer.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0086383",
+    "trailers": [
+      {
+        "source": "LmJO3AstZrA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Impacto súbito",
+        "description": "Asi se hizo IMPACTO SUBITO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "8AnAgwxJk0Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "tzuLmCy8hBs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Famous Harry Callahan"
+      },
+      {
+        "source": "H9RollqgtLA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Go Ahead, Make My Day"
+      },
+      {
+        "source": "DvpDP5HEZXM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Sudden Impact 1983 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LmJO3AstZrA",
+        "title": "Making Of — Impacto súbito",
+        "description": "Asi se hizo IMPACTO SUBITO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "8AnAgwxJk0Y",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "tzuLmCy8hBs",
+        "title": "The Famous Harry Callahan"
+      },
+      {
+        "ytId": "H9RollqgtLA",
+        "title": "Go Ahead, Make My Day"
+      },
+      {
+        "ytId": "DvpDP5HEZXM",
+        "title": "Sudden Impact 1983 TV trailer"
+      }
+    ]
+  }
+}

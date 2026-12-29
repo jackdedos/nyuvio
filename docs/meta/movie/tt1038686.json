@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt1038686",
+    "type": "movie",
+    "name": "Legión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/39vqW5mUZtX0artpqeY4CoIJ4sl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7HzdWt7Rz3VeoHk5QEBEZaa0m1S.jpg",
+    "releaseInfo": "2010",
+    "description": "Dios ha perdido la fe en el ser humano, así que ha decidido enviar a su legión de ángeles a la Tierra para exterminar a la raza humana por segunda vez en la Historia. La única esperanza para salvar a la humanidad recae sobre un grupo de rebeldes escondidos en mitad del desierto, que recibirán la ayuda del mismísimo arcángel Miguel.",
+    "genres": [
+      "Acción",
+      "Fantasía",
+      "Terror"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt1038686",
+    "trailers": [
+      {
+        "source": "IyG32td9iKE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Legión",
+        "description": "Asi se hizo LEGION (Making Of subtitulado en español)"
+      },
+      {
+        "source": "P6p01-in6-k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Watch The New LEGION Trailer - In Theaters 1/22/10"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IyG32td9iKE",
+        "title": "Making Of — Legión",
+        "description": "Asi se hizo LEGION (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "P6p01-in6-k",
+        "title": "Watch The New LEGION Trailer - In Theaters 1/22/10"
+      }
+    ]
+  }
+}

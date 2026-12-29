@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0338337",
+    "type": "movie",
+    "name": "Paycheck",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jXmEyQhfFmerGoMmILEX5v5b0Hk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rdlXnumaarKFHQ4rB8YBWINEeuE.jpg",
+    "releaseInfo": "2003",
+    "description": "Michael Jennings es un brillante ingeniero que trabaja en proyectos especializados para una compañía de alta tecnología. Cada vez que completa un trabajo, éste es borrado de su memoria para que no pueda divulgar ningún secreto de la corporación. Muy bien pagado, Jennings espera ganar 90 millones de dólares por su último proyecto, en él ha estado trabajando tres años. Pero una vez finalizado, en vez del cheque, se le dice que él mismo accedió a perder el derecho a su pago. Con la memoria borrada como en los trabajos anteriores, Jennings, con la ayuda de su compañera y amante Rachel, tratará de averiguar qué sucedió en todo ese tiempo, del que no recuerda nada.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0338337",
+    "trailers": [
+      {
+        "source": "8JRT3OMuYQ8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Paycheck",
+        "description": "Asi se hizo PAYCHECK (Making Of subtitulado al español)"
+      },
+      {
+        "source": "CeakTMS_J9w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer en castellano de Paycheck"
+      },
+      {
+        "source": "DsN52jTlxzk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "284kahCx42s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paycheck Trailer HQ (2003)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8JRT3OMuYQ8",
+        "title": "Making Of — Paycheck",
+        "description": "Asi se hizo PAYCHECK (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "CeakTMS_J9w",
+        "title": "Trailer en castellano de Paycheck"
+      },
+      {
+        "ytId": "DsN52jTlxzk",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "284kahCx42s",
+        "title": "Paycheck Trailer HQ (2003)"
+      }
+    ]
+  }
+}

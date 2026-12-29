@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0393635",
+    "type": "movie",
+    "name": "Reeker",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p2AN9icvfwBiDHm2nhrDBPT9Lvq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iY3QBjMz4hlPj6WXMBp8Iq6euKu.jpg",
+    "releaseInfo": "2005",
+    "description": "Cuando, inexplicablemente, cierran una solitaria autopista, cinco estudiantes que comparten viaje hacia una fiesta en el desierto se encuentran atrapados en una cafetería recientemente abandonada. Negándose a que las nuevas circunstancias interfieran en su diversión, se preparan para pasar la noche; pero son interrumpidos por extrañas y fascinantes visiones de viajeros brutalmente mutilados. Esas horribles visiones quizás expliquen el abandono repentino del motel y del café, pero la aparición de un extraño hombre, cuya mujer ha desaparecido, confirma sus peores miedos. Él también ha visto a las personas moribundas: víctimas de un asesino, el que probablemente se ha llevado a su esposa; un asesino que arrastra una oscura fuerza de decadencia y putrefacción...",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0393635",
+    "trailers": [
+      {
+        "source": "dXc_xG9LflM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Reeker",
+        "description": "Asi se hizo REEKER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "D9RwpcNXXiU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Reeker (2005) ORIGINAL TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dXc_xG9LflM",
+        "title": "Making Of — Reeker",
+        "description": "Asi se hizo REEKER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "D9RwpcNXXiU",
+        "title": "Reeker (2005) ORIGINAL TRAILER [HD]"
+      }
+    ]
+  }
+}

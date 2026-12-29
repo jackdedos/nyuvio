@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0114660",
+    "type": "movie",
+    "name": "Cosas que hacer en Denver cuando estás muerto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ljbhKyyEreleOVqMBJ3QZTlPvg0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/J4l8AvrK8ByAjnoKposMLh3ubL.jpg",
+    "releaseInfo": "1995",
+    "description": "Jimmy es un gángster retirado apodado \"El Santo\" porque nunca mató a un hombre; las palabras y la elegancia eran sus armas. Jimmy vive una existencia tranquila en la ciudad de Denver, hasta que un buen día recibe la visita de su antiguo jefe. Éste, apodado \"El hombre con un plan\", le propone un último trabajo: dar un susto a un chico que mantiene relaciones con la ex-novia de su hijo. Para llevar a cabo su tarea, Jimmy reúne a sus viejos compinches. Pero uno de ellos, pierde los nervios y la cosa acaba mal.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0114660",
+    "trailers": [
+      {
+        "source": "eU9vdgs8XtA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cosas que hacer en Denver cuando estás muerto (Featurette)",
+        "description": "Asi se hizo COSAS QUE HACER EN DENVER CUANDO ESTAS MUERTO (Featurette subtitulado al español)"
+      },
+      {
+        "source": "i1o_PO3ridY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eU9vdgs8XtA",
+        "title": "Making Of — Cosas que hacer en Denver cuando estás muerto (Featurette)",
+        "description": "Asi se hizo COSAS QUE HACER EN DENVER CUANDO ESTAS MUERTO (Featurette subtitulado al español)"
+      },
+      {
+        "ytId": "i1o_PO3ridY",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

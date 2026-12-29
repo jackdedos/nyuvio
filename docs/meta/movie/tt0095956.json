@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0095956",
+    "type": "movie",
+    "name": "Rambo III",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dx1F5O8K3KaZnkfSmGMEQ6K8iGG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nEuPSz6LhmrtYp7K56dbsmomuqA.jpg",
+    "releaseInfo": "1988",
+    "description": "Cuando descubre que el coronel Trautman ha caído en manos soviéticas en Afganistán, Rambo regresa al servicio para intentar liberar a su amigo. Después de contactar a la resistencia afgana, entra en la zona sitiada por las tropas enemigas.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0095956",
+    "trailers": [
+      {
+        "source": "5K7zi0e9A0I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rambo III",
+        "description": "Asi se hizo RAMBO 3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "6NsyftiMwO4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Rambo 3"
+      },
+      {
+        "source": "ibjXAnj1T-k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Final Fight"
+      },
+      {
+        "source": "HJuKeyBEGuc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Rambo + Rocket Launcher"
+      },
+      {
+        "source": "wKuQ0-p3akg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Rambo's Gun & Grenade Onslaught"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5K7zi0e9A0I",
+        "title": "Making Of — Rambo III",
+        "description": "Asi se hizo RAMBO 3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "6NsyftiMwO4",
+        "title": "Rambo 3"
+      },
+      {
+        "ytId": "ibjXAnj1T-k",
+        "title": "The Final Fight"
+      },
+      {
+        "ytId": "HJuKeyBEGuc",
+        "title": "Rambo + Rocket Launcher"
+      },
+      {
+        "ytId": "wKuQ0-p3akg",
+        "title": "Rambo's Gun & Grenade Onslaught"
+      }
+    ]
+  }
+}

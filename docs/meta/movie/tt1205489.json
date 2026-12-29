@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt1205489",
+    "type": "movie",
+    "name": "Gran Torino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7w54KRHdRokgXqxL59GKVau8e6l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6jfs6scixoYyPdbTZfzkDI7yc02.jpg",
+    "releaseInfo": "2008",
+    "description": "Walt Kowalski, un veterano de la guerra de Corea, es un obrero jubilado del sector del automóvil. Su máxima pasión es cuidar de su más preciado tesoro: un coche Gran Torino de 1972. Es un hombre inflexible y con una voluntad de hierro, al que le cuesta trabajo asimilar los cambios que se producen a su alrededor. Sin embargo, las circustancias harán que se vea obligado a replantearse sus ideas.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt1205489",
+    "trailers": [
+      {
+        "source": "bjKDImJJbcI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gran Torino",
+        "description": "Lo que no sabías de EL GRAN TORINO (Subtitulado al español)"
+      },
+      {
+        "source": "U_bZWFLTp-c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Gran Torino 1080p (español-españa)"
+      },
+      {
+        "source": "F8zue_BzNsw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "35mm Theatrical Trailer [5.1] [4K] [FTD-1276]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bjKDImJJbcI",
+        "title": "Making Of — Gran Torino",
+        "description": "Lo que no sabías de EL GRAN TORINO (Subtitulado al español)"
+      },
+      {
+        "ytId": "U_bZWFLTp-c",
+        "title": "Trailer Gran Torino 1080p (español-españa)"
+      },
+      {
+        "ytId": "F8zue_BzNsw",
+        "title": "35mm Theatrical Trailer [5.1] [4K] [FTD-1276]"
+      }
+    ]
+  }
+}

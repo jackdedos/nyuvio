@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0230600",
+    "type": "movie",
+    "name": "Los otros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u03kblxsv3zar3Uqt6sRfICU9L6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/FY0NvzWMeCZeF3xdHIu0GtFHj7.jpg",
+    "releaseInfo": "2001",
+    "description": "Grace educa sola a sus hijos en un aislado caserón victoriano bajo estrictas normas religiosas. Los tres nuevos sirvientes deben aprender una regla vital, la casa estará siempre en penumbra y nunca se abrirá una puerta si no se ha cerrado la anterior  porque los niños sufren una extraña alergia a la luz del día.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0230600",
+    "trailers": [
+      {
+        "source": "8qBzQ-LiYh4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los otros",
+        "description": "Asi se hizo LOS OTROS de Alejandro Amenábar (Making Of subtitulado al español)"
+      },
+      {
+        "source": "8upnnx2onik",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary 4K Restoration | Official Trailer"
+      },
+      {
+        "source": "GekkoBitLvM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Restoration Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8qBzQ-LiYh4",
+        "title": "Making Of — Los otros",
+        "description": "Asi se hizo LOS OTROS de Alejandro Amenábar (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "8upnnx2onik",
+        "title": "25th Anniversary 4K Restoration | Official Trailer"
+      },
+      {
+        "ytId": "GekkoBitLvM",
+        "title": "Official 4K Restoration Trailer"
+      }
+    ]
+  }
+}

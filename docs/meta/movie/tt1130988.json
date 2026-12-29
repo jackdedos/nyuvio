@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt1130988",
+    "type": "movie",
+    "name": "JCVD",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/g65MZXhaDrLVPo0uwxhgG6R0so6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dFWN4kqaEm0hONzigZ0obY08m72.jpg",
+    "releaseInfo": "2008",
+    "description": "Relato de semificción sobre Jean-Claude Van Damme, en el que el actor ironiza sobre su vida y su carrera cinematográfica, convirtiéndose en un personaje real que se encuentra en una situación ficticia, con unas consecuencias ficticias. El gran astro del cine de acción, JCVD, se encuentra disfrutando de un merecido descanso en Bruselas cuando sufre una repentina crisis existencial. De repente la gran estrella de cine que todos conocemos se convierte en un tipo corriente, aquejado de miedos, contradicciones y esperanzas. ¿Cómo puede mantener la leyenda que ha ayudado a construir a su alrededor? ¿Qué hace un hombre de acción cuando la pistola que te está apuntando a la sien está cargada con balas de fogueo? Jean-Claude se encuentra a sí mismo en la encrucijada del fin de su vida como héroe.",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1130988",
+    "trailers": [
+      {
+        "source": "ZM6q00GIfr0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — JCVD",
+        "description": "Asi se hizo JCVD (Making Of subtitulado en español)"
+      },
+      {
+        "source": "_T_Whr4tQOs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "JCVD Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZM6q00GIfr0",
+        "title": "Making Of — JCVD",
+        "description": "Asi se hizo JCVD (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "_T_Whr4tQOs",
+        "title": "JCVD Trailer HD"
+      }
+    ]
+  }
+}

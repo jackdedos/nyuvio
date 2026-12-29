@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1670345",
+    "type": "movie",
+    "name": "Ahora me ves…",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iN3fPrPLozgPDrHO1IILh1Cx0C3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/574x1IR4TwHPOmMEol5tGe2aEfh.jpg",
+    "releaseInfo": "2013",
+    "description": "Un equipo del FBI debe enfrentarse a una banda de criminales expertos en magia. Ellos son 'los cuatro jinetes', un grupo formado por los mejores ilusionistas del mundo, dedicado a realizar grandes robos contra hombres de negocios corruptos. Su gran golpe es pasar desapercibidos para hacer llover el dinero robado a su público. En un mundo de magia y espectáculo, nada es lo que parece.",
+    "genres": [
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1670345",
+    "trailers": [
+      {
+        "source": "I_xuMlAbTiQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ahora me ves…",
+        "description": "La Magia detrás de AHORA ME VES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "K1lguoJMFBI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Ahora me ves.. - Trailer final en español HD"
+      },
+      {
+        "source": "EUWAvl9lUjQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los Ilusionistas: Nada Es Lo Que Parece - Trailer Subtitulado Latino [FULL HD]"
+      },
+      {
+        "source": "DaavRAV8a0A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      },
+      {
+        "source": "p-pVxwaFuBs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "I_xuMlAbTiQ",
+        "title": "Making Of — Ahora me ves…",
+        "description": "La Magia detrás de AHORA ME VES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "K1lguoJMFBI",
+        "title": "Ahora me ves.. - Trailer final en español HD"
+      },
+      {
+        "ytId": "EUWAvl9lUjQ",
+        "title": "Los Ilusionistas: Nada Es Lo Que Parece - Trailer Subtitulado Latino [FULL HD]"
+      },
+      {
+        "ytId": "DaavRAV8a0A",
+        "title": "Trailer #2"
+      },
+      {
+        "ytId": "p-pVxwaFuBs",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

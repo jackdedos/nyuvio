@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0079470",
+    "type": "movie",
+    "name": "La vida de Brian",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b4JaQ2ZjPxblj3E3S9ga5ykTita.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lOrM3OQhHlzEkpF7Ih3GghecrA8.jpg",
+    "releaseInfo": "1979",
+    "description": "Año 99\n\nDelirante y divertidísima comedia que relata, a golpe de carcajada, la vida de un desastre de hombre, contemporáneo de Jesucristo, que es confundido por el pueblo con un mesías. Que nadie se confunda: \"Life of Brian\" no es una amalgama de escenas absurdas que hacen reír, es una brillante sátira que desborda con un humor maravillosamente inteligente. Obra capital de los geniales Monty Python, su gozosa visión está llena de memorables gags que la encumbran como una de las mejores parodias de la historia del cine.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0079470",
+    "trailers": [
+      {
+        "source": "2aR9u0PW728",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La vida de Brian (Parte 1/3)",
+        "description": "Asi se hizo LA VIDA DE BRIAN (Making Of subtitulado al español) PARTE 1/3"
+      },
+      {
+        "source": "1m7Si-3MAJ0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La vida de Brian (Parte 2/3)",
+        "description": "Asi se hizo LA VIDA DE BRIAN (Making Of subtitulado al español) PARTE 2/3"
+      },
+      {
+        "source": "lndES-rC-rU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La vida de Brian (Parte 3/3)",
+        "description": "Asi se hizo LA VIDA DE BRIAN (Making Of subtitulado al español) PARTE 3/3"
+      },
+      {
+        "source": "1NPlL1zLn00",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer La vida de Brian (español) - CINE y HUMOR - NOVIEMBRE 2011"
+      },
+      {
+        "source": "tK4Qb51ftd4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Monty Python's Life of Brian (1979) - Trailer"
+      },
+      {
+        "source": "7FIZGHax55c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Life of Brian ≣ 1979 ≣ Trailer ≣ Remastered"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2aR9u0PW728",
+        "title": "Making Of — La vida de Brian (Parte 1/3)",
+        "description": "Asi se hizo LA VIDA DE BRIAN (Making Of subtitulado al español) PARTE 1/3"
+      },
+      {
+        "ytId": "1m7Si-3MAJ0",
+        "title": "Making Of — La vida de Brian (Parte 2/3)",
+        "description": "Asi se hizo LA VIDA DE BRIAN (Making Of subtitulado al español) PARTE 2/3"
+      },
+      {
+        "ytId": "lndES-rC-rU",
+        "title": "Making Of — La vida de Brian (Parte 3/3)",
+        "description": "Asi se hizo LA VIDA DE BRIAN (Making Of subtitulado al español) PARTE 3/3"
+      },
+      {
+        "ytId": "1NPlL1zLn00",
+        "title": "Trailer La vida de Brian (español) - CINE y HUMOR - NOVIEMBRE 2011"
+      },
+      {
+        "ytId": "tK4Qb51ftd4",
+        "title": "Monty Python's Life of Brian (1979) - Trailer"
+      },
+      {
+        "ytId": "7FIZGHax55c",
+        "title": "Life of Brian ≣ 1979 ≣ Trailer ≣ Remastered"
+      }
+    ]
+  }
+}

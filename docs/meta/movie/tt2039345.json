@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt2039345",
+    "type": "movie",
+    "name": "Grand Piano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nQn7fSrtGGFgvP4SF0YOQTNU4C8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m9dqpTKaWNtMY8yKqAS8WyoNV6.jpg",
+    "releaseInfo": "2013",
+    "description": "Tom, un famoso pianista con miedo escénico, se ve al fin preparado para combatir su mayor fobia y dejar atrás sus miedos. Se enfrentará así a un multitudinario público después de 5 años retirado, en lo que será el concierto más complicado y largo de su vida. Y es que, si ya estaba nervioso antes de sentarse en la banqueta, la situación se pone aún más tensa cuando Tom, preparado para tocar y con la atención de un abarrotado teatro, observa que además de las notas de una melodía en la partitura hay un mensaje escrito, una amenaza de muerte. Su futuro y el de su mujer quedará a partir de este momento en sus manos. Tom debe de averiguar porque este agresor anónimo quiere matarle, necesita conseguir ayuda rápida sin que nadie se de cuenta, pero lo más difícil de todo es que tiene que hacerlo mientras continua tocando.",
+    "genres": [
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt2039345",
+    "trailers": [
+      {
+        "source": "dL0lOD4rzIk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Grand Piano",
+        "description": "Asi se hizo GRAND PIANO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "nEoM7bM7KVw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Grand Piano Official Trailer #1 (2013) - Elijah Wood Thriller HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dL0lOD4rzIk",
+        "title": "Making Of — Grand Piano",
+        "description": "Asi se hizo GRAND PIANO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "nEoM7bM7KVw",
+        "title": "Grand Piano Official Trailer #1 (2013) - Elijah Wood Thriller HD"
+      }
+    ]
+  }
+}

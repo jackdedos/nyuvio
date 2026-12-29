@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "tt0117326",
+    "type": "movie",
+    "name": "Pesadilla para un rico",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5AGSIjvyeLcrBVk4EW0uuirM8U8.jpg",
+    "releaseInfo": "1996",
+    "description": "Un maduro y afortunado hombre de negocios lleva una plácida existencia con su familia y su amante. Sin embargo, su vida se complicará enormemente cuando aparece muerta en la cama una chica con la que había pasado la noche anterior. Lo primero que se le ocurre para resolver el problema es hacer desaparecer el cadáver, pero eso no es tarea fácil. Aún así, el caso se agrava mucho más cuando alguien, que parece saber lo que ha ocurrido, empieza a chantajearlo",
+    "imdbRating": "4.5",
+    "imdb_id": "tt0117326",
+    "trailers": [
+      {
+        "source": "hfaG6olETqY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla para un rico (Entrevistas)",
+        "description": "Entrevista a Fernando Fernan Gomez para PESADILLA PARA UN RICO en el programa VERSION ESPAÑOLA"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hfaG6olETqY",
+        "title": "Making Of — Pesadilla para un rico (Entrevistas)",
+        "description": "Entrevista a Fernando Fernan Gomez para PESADILLA PARA UN RICO en el programa VERSION ESPAÑOLA"
+      }
+    ]
+  }
+}

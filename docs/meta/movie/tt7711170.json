@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt7711170",
+    "type": "movie",
+    "name": "Alone (Sola)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xhjJAI7WGM2adVwc7T5e8TqeyDX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iJiyR6hhMpgsx8nPppHjnbugh9f.jpg",
+    "releaseInfo": "2020",
+    "description": "Una mujer viuda que viaja sola es secuestrada por un asesino a sangre fría. Cuando logra escapar de su captor no tendrá solo que evitar que éste la descubra, sino también que luchar contra los elementos de la naturaleza.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt7711170",
+    "trailers": [
+      {
+        "source": "Z_YO7Vq-3R0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alone (Sola)",
+        "description": "Asi se hizo ALONE (2020) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "F2aNOZ1o-R4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "ALONE - TRAILER EN ESPAÑOL (HD)"
+      },
+      {
+        "source": "NoP2mJiCzWQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Z_YO7Vq-3R0",
+        "title": "Making Of — Alone (Sola)",
+        "description": "Asi se hizo ALONE (2020) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "F2aNOZ1o-R4",
+        "title": "ALONE - TRAILER EN ESPAÑOL (HD)"
+      },
+      {
+        "ytId": "NoP2mJiCzWQ",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

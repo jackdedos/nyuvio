@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt6977338",
+    "type": "movie",
+    "name": "Chicos buenos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8zqptFnq7GhpVEXzfOnNxWbN0U2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lZbpGWA1P8k7P6MJXdMDDDS01z9.jpg",
+    "releaseInfo": "2019",
+    "description": "Después de ser invitados a su primera \"fiesta del beso\", tres buenos amigos destrozan por casualidad un dron que tenían prohibido tocar. Para reemplazarlo, se ausentan de clase y toman una serie de decisiones erróneas, involucrándose en un caso relacionado con droga, policía y, sobre todo, con muchas lágrimas.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt6977338",
+    "trailers": [
+      {
+        "source": "J75G9ac0dF0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Chicos buenos",
+        "description": "Asi se hizo CHICOS BUENOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "u9cHh0OxCXA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "CHICOS BUENOS  - Tráiler Sin Censura (Universal Pictures) - HD"
+      },
+      {
+        "source": "zPXqwAGmX04",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "rF1F9dIbNqM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Red Band Trailer"
+      },
+      {
+        "source": "CHD9GoAo59s",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Own It Now Promo"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "J75G9ac0dF0",
+        "title": "Making Of — Chicos buenos",
+        "description": "Asi se hizo CHICOS BUENOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "u9cHh0OxCXA",
+        "title": "CHICOS BUENOS  - Tráiler Sin Censura (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "zPXqwAGmX04",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "rF1F9dIbNqM",
+        "title": "Official Red Band Trailer"
+      },
+      {
+        "ytId": "CHD9GoAo59s",
+        "title": "Own It Now Promo"
+      }
+    ]
+  }
+}

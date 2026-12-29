@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0362478",
+    "type": "movie",
+    "name": "The Box",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7wrytNNkMVNvnm8AHUudQd40oP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kjVhc1Ba9dFhgsdzQLGKrUbfe1q.jpg",
+    "releaseInfo": "2009",
+    "description": "¿Qué pasaría si alguien te diera una caja con un botón que, si lo aprietas, haría aparecer un millón de dólares pero, simultáneamente, se llevaría la vida de alguien que no conoces? Estamos en el año 1976. Norma Lewis es profesora en un instituto privado y su marido, Arthur, es ingeniero de la NASA. Son, en todos los aspectos, una pareja normal que lleva una vida normal en las afueras de la ciudad con su hijo joven… hasta que un hombre misterioso con un rostro horrible y desfigurado aparece en su puerta y presenta a Norma su propuesta de vida alternativa: la caja. Norma y Arthur, que sólo tienen 24 horas para decidirse, se enfrentan a un dilema moral imposible. Lo que no saben es que, decidan lo que decidan, ya han empezado a desencadenarse terribles consecuencias. Pronto descubren que no pueden controlar las ramificaciones de su decisión y que éstas se extienden mucho más allá de su destino.",
+    "genres": [
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0362478",
+    "trailers": [
+      {
+        "source": "QgQSv_tTeAA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Box (Entrevistas)",
+        "description": "Asi se hizo THE BOX : LA CAJA (2009) con Cameron Diaz (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "4R4ggPKLwRg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Box - Trailer Español - HD"
+      },
+      {
+        "source": "Xen8G1kw9f4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Spot 5"
+      },
+      {
+        "source": "v0y1ZyW9RWI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Spot 4"
+      },
+      {
+        "source": "dmOc5ayaB5A",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Spot 3"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QgQSv_tTeAA",
+        "title": "Making Of — The Box (Entrevistas)",
+        "description": "Asi se hizo THE BOX : LA CAJA (2009) con Cameron Diaz (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "4R4ggPKLwRg",
+        "title": "The Box - Trailer Español - HD"
+      },
+      {
+        "ytId": "Xen8G1kw9f4",
+        "title": "Spot 5"
+      },
+      {
+        "ytId": "v0y1ZyW9RWI",
+        "title": "Spot 4"
+      },
+      {
+        "ytId": "dmOc5ayaB5A",
+        "title": "Spot 3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0206117",
+    "type": "movie",
+    "name": "Manolito Gafotas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/13vPWBJa085mAeVK8uyMAkBk30c.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lzZ4irPngEyitq3DEJ4rcogGx2A.jpg",
+    "releaseInfo": "1999",
+    "description": "El verano se presenta francamente mal para Manolito Gafotas. Está condenado, un año más, a pasar las vacaciones en su pequeño piso de Carabanchel Alto, con su madre, su abuelo y su hermano pequeño. Y encima ha suspendido las matemáticas, para disgusto de su madre. Manolito espera con ilusión la llegada del padre, camionero de profesión, para que se lleve la familia a la playa.",
+    "genres": [
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0206117",
+    "trailers": [
+      {
+        "source": "DMFqK-oF8NQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Manolito Gafotas",
+        "description": "Asi se hizo MANOLITO GAFOTAS (Making Of en castellano)"
+      },
+      {
+        "source": "9lA_EEk5voQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "tv trailer : Manolito gafotas"
+      },
+      {
+        "source": "pH7NocxK324",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "manolito gafotas"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DMFqK-oF8NQ",
+        "title": "Making Of — Manolito Gafotas",
+        "description": "Asi se hizo MANOLITO GAFOTAS (Making Of en castellano)"
+      },
+      {
+        "ytId": "9lA_EEk5voQ",
+        "title": "tv trailer : Manolito gafotas"
+      },
+      {
+        "ytId": "pH7NocxK324",
+        "title": "manolito gafotas"
+      }
+    ]
+  }
+}

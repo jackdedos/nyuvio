@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0188863",
+    "type": "movie",
+    "name": "El amor apesta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/srHcbkCyQFfdmqt5rPQMshxp1Yt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uTbIAuQYrJDIJDWSTsSy3mPBWrA.jpg",
+    "releaseInfo": "1999",
+    "description": "El exitoso guionista de comedias televisivas Seth Winnick conoce a la hermosa Chelsea Turner y está seguro de que ha encontrado a la mujer perfecta. El sexo es increíble. Hay magia en el aire. Estalla el amor entre ellos. Chelsea cree que Seth es el hombre de sus sueños y no le va a dejar escapar. Con la ayuda de su mejor amiga, Holly, diseña un plan para atrapar a Seth en el matrimonio. El Día de los Enamorados, Seth le da a Chelsea una cajita de una joyería. Emocionada, Chelsea la abre y encuentra... unos pendientes de brillantes. No hay anillo de compromiso. Como un volcán, Chelsea entra en erupción y arroja los pendientes al océano, dejando al asombrado Seth plantado en la orilla. Ahora no es simplemente una separación... ¡es la guerra!",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0188863",
+    "trailers": [
+      {
+        "source": "GpUT8FbG_j8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El amor apesta",
+        "description": "Asi se hizo EL AMOR APESTA (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "e-WBWtNm_i0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Love stinks trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GpUT8FbG_j8",
+        "title": "Making Of — El amor apesta",
+        "description": "Asi se hizo EL AMOR APESTA (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "e-WBWtNm_i0",
+        "title": "Love stinks trailer"
+      }
+    ]
+  }
+}

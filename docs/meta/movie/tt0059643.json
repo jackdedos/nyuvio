@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0059643",
+    "type": "movie",
+    "name": "El manuscrito encontrado en Zaragoza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7FbveRzxtdn7zbZyjjZnT0FsxKI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rtWQw7yZEbFZrjfuHdUGZ6f7KkP.jpg",
+    "releaseInfo": "1966",
+    "description": "Durante el asedio a Zaragoza, un general francés descubre un extraño manuscrito que, al ser leído, le transporta a una España surrealista en la que los espíritus de unos bandidos ahorcados, bajo la apariencia de hermosas huríes, se dedican a seducir y atrapar en los laberintos del tiempo a todo viajero extraviado que ose adentrarse en sus dominios.",
+    "genres": [
+      "Fantasía",
+      "Misterio",
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0059643",
+    "trailers": [
+      {
+        "source": "869hew1qcfk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El manuscrito encontrado en Zaragoza",
+        "description": "Jesus Palacios habla de EL MANUSCRITO ENCONTRADO EN ZARAGOZA"
+      },
+      {
+        "source": "knA_-a-bhKg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE SARAGOSSA MANUSCRIPT TRAILER (1965)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "869hew1qcfk",
+        "title": "Making Of — El manuscrito encontrado en Zaragoza",
+        "description": "Jesus Palacios habla de EL MANUSCRITO ENCONTRADO EN ZARAGOZA"
+      },
+      {
+        "ytId": "knA_-a-bhKg",
+        "title": "THE SARAGOSSA MANUSCRIPT TRAILER (1965)"
+      }
+    ]
+  }
+}

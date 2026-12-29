@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0066817",
+    "type": "movie",
+    "name": "La bruja novata",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9hcab3uFL8u3C2852lr5DvJdfCh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zylJOaiIp0M4xeE6ox3giDjBTFx.jpg",
+    "releaseInfo": "1971",
+    "description": "La estricta y severa Eglantine Price (Angela Lansbury) es una bruja aficionada que tiene que hacerse cargo, muy a su pesar, de 3 niños que han sido evacuados al pequeño pueblo costero donde ella vive. Juntos deberán luchar contra el invasor alemán, empleando para ello todos los trucos de Eglantine.",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Fantasía"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0066817",
+    "trailers": [
+      {
+        "source": "E2WH54kucnU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La bruja novata",
+        "description": "Asi se hizo LA BRUJA NOVATA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "MFwMAo06kt4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA BRUJA NOVATA (Trailer español)"
+      },
+      {
+        "source": "hcVBUZM_pM4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cinemoments: Bedknobs and Broomsticks"
+      },
+      {
+        "source": "yo9vrPpWI7k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bedknobs and Broomsticks - 1979 Reissue Trailer"
+      },
+      {
+        "source": "pUWG58ezkuY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bedknobs and Broomsticks - 1971 Theatrical Trailer #3"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "E2WH54kucnU",
+        "title": "Making Of — La bruja novata",
+        "description": "Asi se hizo LA BRUJA NOVATA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "MFwMAo06kt4",
+        "title": "LA BRUJA NOVATA (Trailer español)"
+      },
+      {
+        "ytId": "hcVBUZM_pM4",
+        "title": "Cinemoments: Bedknobs and Broomsticks"
+      },
+      {
+        "ytId": "yo9vrPpWI7k",
+        "title": "Bedknobs and Broomsticks - 1979 Reissue Trailer"
+      },
+      {
+        "ytId": "pUWG58ezkuY",
+        "title": "Bedknobs and Broomsticks - 1971 Theatrical Trailer #3"
+      }
+    ]
+  }
+}

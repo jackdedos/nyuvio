@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0808276",
+    "type": "movie",
+    "name": "Cold Prey",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/23shvOigIevklgsvd4zT4NEdgNS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1cYcF3LaYqt2dKQGv1cZyNLXbaJ.jpg",
+    "releaseInfo": "2006",
+    "description": "Jotunheimen, Noruega. Ese es el espectacular paraje nevado elegido por un grupo de cinco amigos para practicar snowboard. Al poco de iniciar el descenso, uno de ellos sufre una fractura múltiple en una pierna. La noche cae sobre el grupo, no hay nadie cerca que les pueda ayudar, el coche está lejos y sus móviles no tienen cobertura. Por suerte, hay un refugio para esquiadores en las cercanías. Al entrar en él quedan sorprendidos por su aspecto confortable. Quizás demasiado confortable considerando que el último registro data de 1975. Casi se diría que hay alguien viviendo en el sitio. Y, casualmente, el hacha del equipamiento de emergencia ha desaparecido. Pronto descubren que no están solos...",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0808276",
+    "trailers": [
+      {
+        "source": "7H_9jCmDUbQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cold Prey",
+        "description": "Asi se hizo COLD PREY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wmbQXrnPpxo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7H_9jCmDUbQ",
+        "title": "Making Of — Cold Prey",
+        "description": "Asi se hizo COLD PREY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wmbQXrnPpxo",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt13320622",
+    "type": "movie",
+    "name": "La ciudad perdida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2qZurhERKxv2YOkZGDaSxsNN89a.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1Ds7xy7ILo8u2WWxdnkJth1jQVT.jpg",
+    "releaseInfo": "2022",
+    "description": "Una solitaria novelista romántica de gira con el modelo de la portada de su último libro se ve envuelta en un intento de secuestro que llevará a ambos a una feroz aventura en la jungla.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt13320622",
+    "trailers": [
+      {
+        "source": "6g2MNsfsmz4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La ciudad perdida",
+        "description": "Asi se hizo LA CIUDAD PERDIDA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "EIvwajM1ooE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Ciudad Perdida | Tráiler oficial | Paramount Pictures Spain"
+      },
+      {
+        "source": "5f9VcZqxFO4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "awHyqJv3WKE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "tbfv3w6kpIg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Daniel Radcliffe Kidnaps Sandra Bullock"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6g2MNsfsmz4",
+        "title": "Making Of — La ciudad perdida",
+        "description": "Asi se hizo LA CIUDAD PERDIDA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "EIvwajM1ooE",
+        "title": "La Ciudad Perdida | Tráiler oficial | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "5f9VcZqxFO4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "awHyqJv3WKE",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "tbfv3w6kpIg",
+        "title": "Daniel Radcliffe Kidnaps Sandra Bullock"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt6644200",
+    "type": "movie",
+    "name": "Un lugar tranquilo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5pairI20KJs1SEa4Z8yAsPR779m.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
+    "releaseInfo": "2018",
+    "description": "Evelyn y Lee Abbott son una pareja con tres hijos que vive en una granja aislada de toda civilización al norte de Nueva York. Esta familia ha sobrevivido durante meses en un mundo invadido y amenazado por mortales criaturas extraterrestres que se guían por el sonido para cazar. En este contexto en el que una palabra puede significar la muerte, la familia Abbott vive silenciosamente, andan descalzos y se comunican por medio del lenguaje de señas.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt6644200",
+    "trailers": [
+      {
+        "source": "ENMxT_YKPd4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un lugar tranquilo",
+        "description": "Asi se hizo UN LUGAR TRANQUILO (A QUIET PLACE) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "nvPdDhmLMAI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Un Lugar Tranquilo | Tráiler A"
+      },
+      {
+        "source": "rqEnM25BsNQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "WR7cc5t7tv8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "p9wE8dyzEJE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ENMxT_YKPd4",
+        "title": "Making Of — Un lugar tranquilo",
+        "description": "Asi se hizo UN LUGAR TRANQUILO (A QUIET PLACE) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "nvPdDhmLMAI",
+        "title": "Un Lugar Tranquilo | Tráiler A"
+      },
+      {
+        "ytId": "rqEnM25BsNQ",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "WR7cc5t7tv8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "p9wE8dyzEJE",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

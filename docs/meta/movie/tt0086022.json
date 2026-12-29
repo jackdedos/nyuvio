@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0086022",
+    "type": "movie",
+    "name": "Nostalgia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ugY7HONTKfVOJ2WfGLpfJgY4BO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/z0ZAEC2aZuflzua3HOSygVzE6Jq.jpg",
+    "releaseInfo": "1983",
+    "description": "Andrei Gorèakov, un poeta ruso, recorre Italia en compañía de Eugenia con la intención de investigar la vida de un compositor del siglo XVI. En su viaje se encontrarán con el apocalíptico Domenico.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0086022",
+    "trailers": [
+      {
+        "source": "CSG7547Y62E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Nostalgia",
+        "description": "Asi se hizo NOSTALGIA de Andrei Tarkovsky (Making Of subtitulado en español)"
+      },
+      {
+        "source": "vMy-T5GI7Z0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Re-Release Trailer"
+      },
+      {
+        "source": "QDax5tf2aqo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer [Subtitled]"
+      },
+      {
+        "source": "uqi4XvkVMs0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K Restoration | UK & IRE Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CSG7547Y62E",
+        "title": "Making Of — Nostalgia",
+        "description": "Asi se hizo NOSTALGIA de Andrei Tarkovsky (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "vMy-T5GI7Z0",
+        "title": "4K Re-Release Trailer"
+      },
+      {
+        "ytId": "QDax5tf2aqo",
+        "title": "Official Trailer [Subtitled]"
+      },
+      {
+        "ytId": "uqi4XvkVMs0",
+        "title": "4K Restoration | UK & IRE Trailer"
+      }
+    ]
+  }
+}

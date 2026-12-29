@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0099329",
+    "type": "movie",
+    "name": "Cry Baby (El lágrima)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d3t6ym1n5JHfwMyoBuMJWDK0OYo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h4PssxRuDQsrWde1yJfE5aweLDp.jpg",
+    "releaseInfo": "1990",
+    "description": "Años cincuenta. Eisenhower es el Presidente de los Estados Unidos. En el ambiente musical domina el Rock. Wade \"El lágrima\" Walker, el chico más malo del instituto, es un joven irresistible cuya habilidad para llorar una sola lágrima vuelve locas a las chicas. Especialmente a Allison Vernon-Williams, una rica y bella jovencita que se siente irracionalmente atraída por este delincuente juvenil y su mundo de rock, coches rápidos y mujeres aún más rápidas.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0099329",
+    "trailers": [
+      {
+        "source": "8hCegeemxv8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cry Baby (El lágrima)",
+        "description": "Asi se hizo CRY BABY (EL LAGRIMA) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "6iXSLRag4EY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cry Baby Duet"
+      },
+      {
+        "source": "wkk5_7OH0kE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8hCegeemxv8",
+        "title": "Making Of — Cry Baby (El lágrima)",
+        "description": "Asi se hizo CRY BABY (EL LAGRIMA) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "6iXSLRag4EY",
+        "title": "Cry Baby Duet"
+      },
+      {
+        "ytId": "wkk5_7OH0kE",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

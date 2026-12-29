@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0118799",
+    "type": "movie",
+    "name": "La vida es bella",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aZ7MFlKPfB02Lr9NwZQ4vsYRgcy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+    "releaseInfo": "1997",
+    "description": "En 1939, a punto de estallar la Segunda Guerra Mundial (1939-1945), el extravagante Guido llega a Arezzo, en la Toscana, con la intención de abrir una librería. Allí conoce a la encantadora Dora y, a pesar de que es la prometida del fascista Rodolfo, se casa con ella y tiene un hijo. Al estallar la guerra, los tres son internados en un campo de exterminio, donde Guido hará lo imposible para hacer creer a su hijo que la terrible situación que están padeciendo es tan sólo un juego.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt0118799",
+    "trailers": [
+      {
+        "source": "A-D866_DnS0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La vida es bella (Subtitulado)",
+        "description": "Asi se hizo LA VIDA ES BELLA (Making of subtitulado al español)"
+      },
+      {
+        "source": "L5aBDV1E4wE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La vida es bella (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA VIDA ES BELLA (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "source": "pAYEQP8gx3w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Life is Beautiful (1998) Official Trailer - Robert Benigni Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "A-D866_DnS0",
+        "title": "Making Of — La vida es bella (Subtitulado)",
+        "description": "Asi se hizo LA VIDA ES BELLA (Making of subtitulado al español)"
+      },
+      {
+        "ytId": "L5aBDV1E4wE",
+        "title": "Making Of — La vida es bella (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA VIDA ES BELLA (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "pAYEQP8gx3w",
+        "title": "Life is Beautiful (1998) Official Trailer - Robert Benigni Movie HD"
+      }
+    ]
+  }
+}

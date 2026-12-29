@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0251127",
+    "type": "movie",
+    "name": "Cómo perder a un chico en 10 días",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1KUOI02BeSZXeSPEhUMV5aRI94L.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cdYj6HFpKp5NTmLiHHbNEGSmDT4.jpg",
+    "releaseInfo": "2003",
+    "description": "Andie Anderson es una periodista que debe terminar un reportaje poco usual y dispone tan sólo de diez días. Se trata de escribir, basándose en experiencias de primera mano, sobre las cosas que las mujeres hacen sin querer y que provocan el alejamiento de los hombres. Para ello tiene que conseguir que un chico se enamore de ella y luego cometer todos los errores posibles para que la deje. El hombre elegido es el cotizado soltero Benjamin Barry, que precisamente acaba de apostar con el director de la agencia de publicidad en la que trabaja que es capaz de hacer que una mujer se enamore de él en diez días.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0251127",
+    "trailers": [
+      {
+        "source": "KPoXf5sSZ-E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cómo perder a un chico en 10 días",
+        "description": "Asi se hizo COMO PERDER A UN CHICO EN 10 DIAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "lxDQW1fkkxc",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Cine Cosmo: Como perder a un chico en 10 días"
+      },
+      {
+        "source": "b2boccgqM2w",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Andie Anderson was always the moment."
+      },
+      {
+        "source": "ioQWjPWp7us",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Poker Night"
+      },
+      {
+        "source": "HW9o2zP_CAU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Couples Therapy"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KPoXf5sSZ-E",
+        "title": "Making Of — Cómo perder a un chico en 10 días",
+        "description": "Asi se hizo COMO PERDER A UN CHICO EN 10 DIAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "lxDQW1fkkxc",
+        "title": "Cine Cosmo: Como perder a un chico en 10 días"
+      },
+      {
+        "ytId": "b2boccgqM2w",
+        "title": "Andie Anderson was always the moment."
+      },
+      {
+        "ytId": "ioQWjPWp7us",
+        "title": "Poker Night"
+      },
+      {
+        "ytId": "HW9o2zP_CAU",
+        "title": "Couples Therapy"
+      }
+    ]
+  }
+}

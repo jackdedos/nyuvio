@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0096101",
+    "type": "movie",
+    "name": "Cortocircuito 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/w9GNBKn3FNLbhl8CmNOq5El0Ekf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yHiu96qz7EFf4O7YcnLHdxQp1jD.jpg",
+    "releaseInfo": "1988",
+    "description": "El robot Número Cinco, más conocido como Johnny Cinco, sale muy animado en busca de un poco de \"input urbano\", pero unos pandilleros, un banquero codicioso y una banda de rateros ven en su ingenuidad un billete de alta tecnología hacia una vida resuelta.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0096101",
+    "trailers": [
+      {
+        "source": "74gZOOEi8R0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cortocircuito 2",
+        "description": "Asi se hizo CORTO CIRCUITO 2 (featturette subtitulada al español)"
+      },
+      {
+        "source": "RaKYwiYUrXI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Short Circuit 2 ≣ 1988 ≣ Trailer"
+      },
+      {
+        "source": "z6VVELKyhOg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Short Circuit 2 trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "74gZOOEi8R0",
+        "title": "Making Of — Cortocircuito 2",
+        "description": "Asi se hizo CORTO CIRCUITO 2 (featturette subtitulada al español)"
+      },
+      {
+        "ytId": "RaKYwiYUrXI",
+        "title": "Short Circuit 2 ≣ 1988 ≣ Trailer"
+      },
+      {
+        "ytId": "z6VVELKyhOg",
+        "title": "Short Circuit 2 trailer"
+      }
+    ]
+  }
+}

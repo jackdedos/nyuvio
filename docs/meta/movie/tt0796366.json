@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0796366",
+    "type": "movie",
+    "name": "Star Trek",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/axuw64XX2mWG0okoNCzjlGc4yVp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cqXEwYFcwyKPZCKl1jAPaG3cMsl.jpg",
+    "releaseInfo": "2009",
+    "description": "Todo está preparado para el viaje inaugural de la nave más moderna que jamás se haya creado: la USS Enterprise. Su joven tripulación tiene una importante misión: encontrar una manera de detener al malvado Nero que, movido por la venganza, amenaza a toda la humanidad. Pero el destino de la galaxia está en manos de dos jóvenes rivales, que nacieron en mundos diferentes. Uno de ellos, Tiberius James Kirk, humano, busca emociones y es un líder nato. El otro, Spock, medio humano y medio vulcaniano, es menospreciado por los vulcanianos, por sus emociones humanas.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0796366",
+    "trailers": [
+      {
+        "source": "8eZQ6Rzp_f0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek",
+        "description": "Asi se hizo STAR TREK (2009) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "xftdFugdA70",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Star Trek 11 - Segundo trailer español - ¡NUEVO!"
+      },
+      {
+        "source": "iGAHnZ555nI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "nRbI7X_-cGY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Buckle Up\" IMAX® Trailer"
+      },
+      {
+        "source": "p-mseejalgE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Kirk and Sulu Drill Fight"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8eZQ6Rzp_f0",
+        "title": "Making Of — Star Trek",
+        "description": "Asi se hizo STAR TREK (2009) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "xftdFugdA70",
+        "title": "Star Trek 11 - Segundo trailer español - ¡NUEVO!"
+      },
+      {
+        "ytId": "iGAHnZ555nI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "nRbI7X_-cGY",
+        "title": "\"Buckle Up\" IMAX® Trailer"
+      },
+      {
+        "ytId": "p-mseejalgE",
+        "title": "Kirk and Sulu Drill Fight"
+      }
+    ]
+  }
+}

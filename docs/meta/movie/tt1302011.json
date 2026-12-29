@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt1302011",
+    "type": "movie",
+    "name": "Kung Fu Panda 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aNji9U9SPTecmoqGippQUBEyouy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iBUIS2duNa9aDfLgRr8thsUPRs0.jpg",
+    "releaseInfo": "2011",
+    "description": "Po está ahora viviendo su sueño como el Guerrero del Dragón, protegiendo el Valle de la Paz junto a sus amigos y sus compañeros maestros del kung fu. Los Cinco Furiosos. Pero su nueva e impresionante vida se encuentra amenazada por la aparición de un villano formidable, que planea usar un arma secreta imparable para conquistar China y destruir el kung fu. Po debe volver la vista a su pasado para descubrir los secretos de su misterioso origen; solo entonces podrá adquirir la fuerza que necesita para vencer.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Acción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt1302011",
+    "trailers": [
+      {
+        "source": "ZFd5kinrJEw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Kung Fu Panda 2",
+        "description": "Asi se hizo KUNG FU PANDA 2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "kJVdvDhhWrg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Kung Fu Panda 2 - Trailer en español"
+      },
+      {
+        "source": "FQ63rqSRrEI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "TIA6KNfpRqs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      },
+      {
+        "source": "knzuc-Iq7W4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Po Senses Danger"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZFd5kinrJEw",
+        "title": "Making Of — Kung Fu Panda 2",
+        "description": "Asi se hizo KUNG FU PANDA 2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "kJVdvDhhWrg",
+        "title": "Kung Fu Panda 2 - Trailer en español"
+      },
+      {
+        "ytId": "FQ63rqSRrEI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "TIA6KNfpRqs",
+        "title": "Official Teaser Trailer"
+      },
+      {
+        "ytId": "knzuc-Iq7W4",
+        "title": "Po Senses Danger"
+      }
+    ]
+  }
+}

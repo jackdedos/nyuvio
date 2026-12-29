@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0237534",
+    "type": "movie",
+    "name": "El pacto de los lobos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uQbLoLKahFHMbvOTvacyi9HYwTO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wxijmbo9Oy5L9M9e4K1QhXVBRgm.jpg",
+    "releaseInfo": "2001",
+    "description": "Gévaudan, en la Francia del siglo XVIII. Una monstruosa criatura devora salvajemente a los habitantes del lugar. Recién llegado de América, Grégoire de Fronsac recibe el encargo del rey Luis XV de identificar y encontrar a la fiera. Sin embargo Grégorie y su misterioso hermano de sangre, un indio llamado Mani, intentarán descubrir qué hay detrás de estos sucesos...",
+    "genres": [
+      "Aventura",
+      "Terror",
+      "Historia"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0237534",
+    "trailers": [
+      {
+        "source": "b44fCLtHglE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El pacto de los lobos",
+        "description": "Asi se hizo EL PACTO DE LOS LOBOS (Making Of en castellano)"
+      },
+      {
+        "source": "xGINKIKO0nc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer"
+      },
+      {
+        "source": "RAGfNjIzldM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "b44fCLtHglE",
+        "title": "Making Of — El pacto de los lobos",
+        "description": "Asi se hizo EL PACTO DE LOS LOBOS (Making Of en castellano)"
+      },
+      {
+        "ytId": "xGINKIKO0nc",
+        "title": "4K Restoration Trailer"
+      },
+      {
+        "ytId": "RAGfNjIzldM",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

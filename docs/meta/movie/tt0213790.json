@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0213790",
+    "type": "movie",
+    "name": "El terror de las chicas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nwwrFR5oolY18KHpPMlME1lspJG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lzWnfs5cR7JYjP7zrvNdD4hxrCz.jpg",
+    "releaseInfo": "2000",
+    "description": "Leon Phelps es un popular locutor de radio, un dulce e irresistible experto en temas del corazón que se esfuerza en solucionar los problemas amorosos de los demás. Cuando Leon y su encantadora productora son despedidos de la emisora, debido a ciertos comentarios subidos de tono de León, piensan que las cosas no pueden ir peor. Sin embargo, después de recibir una carta en la que les prometen dinero y felicidad, la situación cambia de rumbo.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0213790",
+    "trailers": [
+      {
+        "source": "rv77CJkgH54",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El terror de las chicas",
+        "description": "Asi se hizo THE LADIES MAN (EL TERROR DE LAS CHICAS) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "dYzAFvkOyDg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ladies Man (2000) - Trailer"
+      },
+      {
+        "source": "by5n8coSofU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ladies Man (2000) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rv77CJkgH54",
+        "title": "Making Of — El terror de las chicas",
+        "description": "Asi se hizo THE LADIES MAN (EL TERROR DE LAS CHICAS) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "dYzAFvkOyDg",
+        "title": "The Ladies Man (2000) - Trailer"
+      },
+      {
+        "ytId": "by5n8coSofU",
+        "title": "The Ladies Man (2000) Original Trailer [HD]"
+      }
+    ]
+  }
+}

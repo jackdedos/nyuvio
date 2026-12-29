@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0142063",
+    "type": "movie",
+    "name": "A los que aman",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/klPdZNwFLoeXsnZKv2MQlrInitn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/Akq701BzW9EAb7bQ0NAJK0uWtdG.jpg",
+    "releaseInfo": "1998",
+    "description": "Siglo XVIII. Una noche, un anciano le cuenta a un joven la historia de una gran pasión: su propia historia Es un relato de la época en que era médico y se había enamorado apasionadamente y en silencio de Matilde. Esa pasión empezó en la infancia, precisamente cuando la caza desapareció misteriosamente de la región y aparecieron dos personajes extraños: el preceptor de esgrima y su solitaria y ausente hija Valeria.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "5.1",
+    "imdb_id": "tt0142063",
+    "trailers": [
+      {
+        "source": "pF_0Exk9u08",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — A los que aman",
+        "description": "Asi se hizo A LOS QUE AMAN. Con Albert Pla y Monica Bellucci (Making Of)"
+      },
+      {
+        "source": "PP8bhUUtiTQ",
+        "type": "Clip",
+        "lang": "es",
+        "name": "A los que aman - Extracto - Isabel Coixet"
+      },
+      {
+        "source": "CzSt9rC-ziE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A los que aman Isabel Coixet"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pF_0Exk9u08",
+        "title": "Making Of — A los que aman",
+        "description": "Asi se hizo A LOS QUE AMAN. Con Albert Pla y Monica Bellucci (Making Of)"
+      },
+      {
+        "ytId": "PP8bhUUtiTQ",
+        "title": "A los que aman - Extracto - Isabel Coixet"
+      },
+      {
+        "ytId": "CzSt9rC-ziE",
+        "title": "A los que aman Isabel Coixet"
+      }
+    ]
+  }
+}

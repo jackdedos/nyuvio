@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0048393",
+    "type": "movie",
+    "name": "Mister Arkadin",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8vOGOAbeddnqulXLEwqFSUumCej.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dSBvYxsJnfIVqpkVu1xDSVSsMvv.jpg",
+    "releaseInfo": "1955",
+    "description": "Un marinero encuentra a un hombre moribundo que antes de expirar dice un nombre: Mister Arkadin. Después de una serie de pesquisas, el marinero da con él misterioso personaje: un millonario, dueño de un imperio industrial y financiero, que vive encerrado con su hija en una mansión de la Costa Azul. Una vez localizado, el propio Arkadin, que padece amnesia, pide que se haga una investigación sobre su pasado.",
+    "genres": [
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0048393",
+    "trailers": [
+      {
+        "source": "-DVS_87HQRE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mister Arkadin (Entrevistas)",
+        "description": "Asi se hizo MR ARKADIN (Entrevista en español)"
+      },
+      {
+        "source": "5PxVfC1dYWg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Mr Arkadin 1955 Clip"
+      },
+      {
+        "source": "qhlOflIHWHU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Herr Satan persönlich alias Mr. Arkadin (Trailer, englisch)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-DVS_87HQRE",
+        "title": "Making Of — Mister Arkadin (Entrevistas)",
+        "description": "Asi se hizo MR ARKADIN (Entrevista en español)"
+      },
+      {
+        "ytId": "5PxVfC1dYWg",
+        "title": "Mr Arkadin 1955 Clip"
+      },
+      {
+        "ytId": "qhlOflIHWHU",
+        "title": "Herr Satan persönlich alias Mr. Arkadin (Trailer, englisch)"
+      }
+    ]
+  }
+}

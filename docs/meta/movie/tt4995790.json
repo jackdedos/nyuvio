@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "id": "tt4995790",
+    "type": "movie",
+    "name": "The Square",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5yhKFeJmIsRB8HRtzLCJSGQKCvp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bYZM4DoHrmzY3oq2qrcXAYQmLNp.jpg",
+    "releaseInfo": "2017",
+    "description": "Christian, mánager de un museo de arte contemporáneo, se encarga de una exhibición titulada \"The Square\" en la que hay una instalación que fomenta valores humanos y altruistas. Cuando contrata a una agencia de relaciones públicas para difundir el evento, la publicidad produce malestar en el público.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt4995790",
+    "trailers": [
+      {
+        "source": "rXj7xnONdwQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Square (Diario de rodaje)",
+        "description": "Diario de rodaje de THE SQUARE (Subtitulado al español)"
+      },
+      {
+        "source": "Z68jaK1upSs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Square (Entrevistas)",
+        "description": "Asi se hizo THE SQUARE (Casting + Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "l5LraFmW-uY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The square - Trailer español (HD)"
+      },
+      {
+        "source": "EUzRjRv0Ib0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Square - Official Trailer"
+      },
+      {
+        "source": "7T_KUIf40oE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Square, winner of the 2017 Palme d'Or - in cinemas and on demand March 16"
+      },
+      {
+        "source": "xKu6JIvV9yQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Square, the Oscar nominated film from Ruben Östlund - in cinemas and on demand March 16"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rXj7xnONdwQ",
+        "title": "Making Of — The Square (Diario de rodaje)",
+        "description": "Diario de rodaje de THE SQUARE (Subtitulado al español)"
+      },
+      {
+        "ytId": "Z68jaK1upSs",
+        "title": "Making Of — The Square (Entrevistas)",
+        "description": "Asi se hizo THE SQUARE (Casting + Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "l5LraFmW-uY",
+        "title": "The square - Trailer español (HD)"
+      },
+      {
+        "ytId": "EUzRjRv0Ib0",
+        "title": "The Square - Official Trailer"
+      },
+      {
+        "ytId": "7T_KUIf40oE",
+        "title": "The Square, winner of the 2017 Palme d'Or - in cinemas and on demand March 16"
+      },
+      {
+        "ytId": "xKu6JIvV9yQ",
+        "title": "The Square, the Oscar nominated film from Ruben Östlund - in cinemas and on demand March 16"
+      }
+    ]
+  }
+}

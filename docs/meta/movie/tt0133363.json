@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0133363",
+    "type": "movie",
+    "name": "Los amantes del Círculo Polar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/c2MSWUxtRxGyJhAzAkaDADYJT5h.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yGcfhstNqWEv31kRvwSVFw2JsBX.jpg",
+    "releaseInfo": "1998",
+    "description": "Ana y Otto cuentan su apasionada y secreta historia de amor que se extiende desde los ocho años hasta los veinticinco. Todo empieza en 1980, cuando dos niños, a la salida de un colegio, echan a correr por distintos motivos. Desde ese día, las vidas de Ana y Otto formarán un círculo que se cerrará en Finlandia, al borde del Círculo Polar.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0133363",
+    "trailers": [
+      {
+        "source": "E9vR8IELw-s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los amantes del Círculo Polar",
+        "description": "Asi se hizo LOS AMANTES DEL CIRCULO POLAR (Making Of)"
+      },
+      {
+        "source": "kkbBoTitGpc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Los amantes del Círculo Polar (1998) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "E9vR8IELw-s",
+        "title": "Making Of — Los amantes del Círculo Polar",
+        "description": "Asi se hizo LOS AMANTES DEL CIRCULO POLAR (Making Of)"
+      },
+      {
+        "ytId": "kkbBoTitGpc",
+        "title": "Los amantes del Círculo Polar (1998) Original Trailer [HD]"
+      }
+    ]
+  }
+}

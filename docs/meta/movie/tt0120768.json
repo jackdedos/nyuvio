@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0120768",
+    "type": "movie",
+    "name": "Negociador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xW1Q1hm4yTViK8ogiVQ32tq9sbi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y4TbQOC9DCzZop9HwKuX73rKbYO.jpg",
+    "releaseInfo": "1998",
+    "description": "Víctima de una compleja conspiración, Danny Roman, un experto negociador de la policía especializado en secuestros, se ve obligado a tomar rehenes con el fin de probar su inocencia. Además, con la ayuda de un prestigioso colega, intentará descubrir quién está detrás de la trampa que le han tendido.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0120768",
+    "trailers": [
+      {
+        "source": "34Ewt1z3NDs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Negociador",
+        "description": "Asi se hizo NEGOCIADOR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6YfNLyBaP8E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Negociador (Trailer castellano)"
+      },
+      {
+        "source": "LJ1pS1W0XXg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Negotiator (1998) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "34Ewt1z3NDs",
+        "title": "Making Of — Negociador",
+        "description": "Asi se hizo NEGOCIADOR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6YfNLyBaP8E",
+        "title": "Negociador (Trailer castellano)"
+      },
+      {
+        "ytId": "LJ1pS1W0XXg",
+        "title": "The Negotiator (1998) Trailer"
+      }
+    ]
+  }
+}

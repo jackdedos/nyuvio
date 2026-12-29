@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0182295",
+    "type": "movie",
+    "name": "Trabajos de amor perdidos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nOrluIOMbDywvGV6HPjYMJwCMVn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/abMkYf4kcuIb8q6lD2GhkwfKQ4F.jpg",
+    "releaseInfo": "2000",
+    "description": "El Rey de Navarra y sus tres camaradas hacen el solemne y público juramento de estudiar juntos y de renunciar a las mujeres durante tres años. Su honor es inmediatamente puesto a prueba con la llegada de la Princesa de Francia y de sus tres adorables acompañantes. Los cuatro se quedan prendados de las damas francesas, y los esfuerzos que harán para salvaguardar su honor y ocultar sus sentimientos resultarán inútiles.",
+    "genres": [
+      "Comedia",
+      "Música",
+      "Romance"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0182295",
+    "trailers": [
+      {
+        "source": "ozuZEsRQDgo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Trabajos de amor perdidos",
+        "description": "Asi se hizo TRABAJOS DE AMOR PERDIDOS (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "iOXzJL1roS8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Re-Release Trailer"
+      },
+      {
+        "source": "v0KjvMr2P9s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Love's Labour's Lost - Kenneth Branagh - Nathan Lane - Alicia Silverstone - 2000 - Trailer - 4K"
+      },
+      {
+        "source": "0LcMlCv30pg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "PATRICK DOYLE ● SUITE ● Love's Labour's Lost"
+      },
+      {
+        "source": "_SmbBbmTwFY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Let's Face the Music and Dance [from LOVE'S LABOUR'S LOST]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ozuZEsRQDgo",
+        "title": "Making Of — Trabajos de amor perdidos",
+        "description": "Asi se hizo TRABAJOS DE AMOR PERDIDOS (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "iOXzJL1roS8",
+        "title": "UK Re-Release Trailer"
+      },
+      {
+        "ytId": "v0KjvMr2P9s",
+        "title": "Love's Labour's Lost - Kenneth Branagh - Nathan Lane - Alicia Silverstone - 2000 - Trailer - 4K"
+      },
+      {
+        "ytId": "0LcMlCv30pg",
+        "title": "PATRICK DOYLE ● SUITE ● Love's Labour's Lost"
+      },
+      {
+        "ytId": "_SmbBbmTwFY",
+        "title": "Let's Face the Music and Dance [from LOVE'S LABOUR'S LOST]"
+      }
+    ]
+  }
+}

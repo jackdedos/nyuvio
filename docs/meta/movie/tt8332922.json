@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt8332922",
+    "type": "movie",
+    "name": "Un lugar tranquilo 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6uRb5axnwAd17h4ak4ENHcJqHVr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uuBYYlbfiYD7ny5VNj46NG14ykR.jpg",
+    "releaseInfo": "2021",
+    "description": "Tras los fatales acontecimientos sucedidos en la primera parte, la familia Abbot debe enfrentarse a los peligros del mundo exterior mientras luchan en silencio por sobrevivir. Forzados a aventurarse en lo desconocido, pronto se dan cuenta de que las criaturas que cazan orientadas por el sonido no son la única amenaza que acecha más allá del camino de arena. Secuela de la exitosa producción \"Un lugar tranquilo\" (A Quiet Place, 2018).",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt8332922",
+    "trailers": [
+      {
+        "source": "70q_PEi4ON0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un lugar tranquilo 2",
+        "description": "Asi se hizo UN LUGAR TRANQUILO 2 (A QUIET PLACE 2) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "TG1v7NGWV4w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Un Lugar Tranquilo II | Tráiler final"
+      },
+      {
+        "source": "hdNBjCwXIUs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Un Lugar Tranquilo 2 | Tráiler Oficial Español | Paramount Pictures Spain"
+      },
+      {
+        "source": "BpdDN9d9Jio",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "XEMwSdne6UE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "70q_PEi4ON0",
+        "title": "Making Of — Un lugar tranquilo 2",
+        "description": "Asi se hizo UN LUGAR TRANQUILO 2 (A QUIET PLACE 2) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "TG1v7NGWV4w",
+        "title": "Un Lugar Tranquilo II | Tráiler final"
+      },
+      {
+        "ytId": "hdNBjCwXIUs",
+        "title": "Un Lugar Tranquilo 2 | Tráiler Oficial Español | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "BpdDN9d9Jio",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "XEMwSdne6UE",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0377109",
+    "type": "movie",
+    "name": "The Ring 2 (La señal 2)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/atARS3tVYd8rQMxKS7POErIZGCK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nn241EDx0IWNVt1BQo20BZXdSPk.jpg",
+    "releaseInfo": "2005",
+    "description": "Seis meses después de los incidentes relacionados con una cinta de vídeo donde se aprecia la muerte de una joven a manos de sus padres, Rachel Keller decide mudarse con su hijo de Seattle a un lugar donde puedan sentirse más seguros y empezar una nueva vida. La cinta de vídeo un tanto siniestra que acabó misteriosamente con la vida de un niño no deja de preocupar a Rachel, que decide emprender una investigación sobre todos aquellos que desaparecieron y saber qué tipo de maldición esconde la cinta.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0377109",
+    "trailers": [
+      {
+        "source": "5_aBJW4kplQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Ring 2 (La señal 2)",
+        "description": "Asi se hizo THE RING 2 (LA SEÑAL 2) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "apyfeNwsTu4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ring 2 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5_aBJW4kplQ",
+        "title": "Making Of — The Ring 2 (La señal 2)",
+        "description": "Asi se hizo THE RING 2 (LA SEÑAL 2) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "apyfeNwsTu4",
+        "title": "The Ring 2 Trailer"
+      }
+    ]
+  }
+}

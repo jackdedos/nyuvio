@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt8093700",
+    "type": "movie",
+    "name": "La mujer rey",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rLEeiar1YUW4EB6By4tSKWA4whZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dOtH7s8gIP6lt3WfeK4ws8udI3E.jpg",
+    "releaseInfo": "2022",
+    "description": "Una epopeya histórica inspirada en los hechos reales que sucedieron en el Reino de Dahomey, uno de los estados más poderosos de África en los siglos XVIII y XIX. La historia sigue a Nanisca (Davis), general de la unidad militar exclusivamente femenina y a Nawi (Mbedu), una recluta ambiciosa. Juntas lucharon contra enemigos que violaron su honor, esclavizaron a su gente y amenazaron con destruir todo por lo que habían vivido.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt8093700",
+    "trailers": [
+      {
+        "source": "ZnvZmS_3H6k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La mujer rey",
+        "description": "Asi se hizo LA MUJER REY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "HhGa--oFFkQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial"
+      },
+      {
+        "source": "3RDaPV_rJ1Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "OKZZbVM9SSk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Courage\" TV Spot | 20\""
+      },
+      {
+        "source": "eiQAn6hMKQ8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Legend\" TV Spot | 20\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZnvZmS_3H6k",
+        "title": "Making Of — La mujer rey",
+        "description": "Asi se hizo LA MUJER REY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "HhGa--oFFkQ",
+        "title": "Tráiler oficial"
+      },
+      {
+        "ytId": "3RDaPV_rJ1Y",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "OKZZbVM9SSk",
+        "title": "\"Courage\" TV Spot | 20\""
+      },
+      {
+        "ytId": "eiQAn6hMKQ8",
+        "title": "\"Legend\" TV Spot | 20\""
+      }
+    ]
+  }
+}

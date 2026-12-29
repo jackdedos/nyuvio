@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0286106",
+    "type": "movie",
+    "name": "Señales",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r4q93grfe8xO28bY6MFMOZdffoo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rsPjEr7o02mo8ex6wD2PbRwasUe.jpg",
+    "releaseInfo": "2002",
+    "description": "Graham Hess es un pastor protestante que vive con sus dos hijos y con su hermano, Merrill, una antigua estrella del béisbol que trabaja en una gasolinera. Tras la muerte de su esposa en un accidente de tráfico, Graham pierde la fe y, en consecuencia, abandona a sus feligreses. Una mañana, al despertarse, se encuentra con que sus hijos han hecho un descubrimiento escalofriante en los campos de maíz que rodean su granja.",
+    "genres": [
+      "Suspense",
+      "Ciencia ficción",
+      "Terror"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0286106",
+    "trailers": [
+      {
+        "source": "zMIkxF-0RLQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Señales",
+        "description": "Asi se hizo SEÑALES (2002) de M. Night Shyamalan (Making Of subtitulado al español)"
+      },
+      {
+        "source": "T-wgoJv9UAI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zMIkxF-0RLQ",
+        "title": "Making Of — Señales",
+        "description": "Asi se hizo SEÑALES (2002) de M. Night Shyamalan (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "T-wgoJv9UAI",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

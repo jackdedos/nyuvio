@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt0386064",
+    "type": "movie",
+    "name": "Lazos de guerra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tPR5ecnXLypzOdEV5TLxQ8CkczF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oqaKsofz49zjNhi48sxQIq8U73X.jpg",
+    "releaseInfo": "2004",
+    "description": "Jin-tae es un zapatero que lleva años trabajando sin descanso para que su hermano menor, Jin-seok, pueda ir a la universidad. Pero todos sus sueños y esperanzas se desvanecen cuando los dos son obligados a incorporarse al ejército en contra de su voluntad. Separado de su casa y de su familia, Jin-tae promete proteger a Jin-sok. Pero la guerra pondrá a prueba sus lazos de fe, amor y confianza.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0386064",
+    "trailers": [
+      {
+        "source": "mhcb0-JkiMk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lazos de guerra",
+        "description": "Asi se hizo LAZOS DE GUERRA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Nnx2CjhHADM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Taegukgi (Brotherhood of War) (KOREA 2004) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mhcb0-JkiMk",
+        "title": "Making Of — Lazos de guerra",
+        "description": "Asi se hizo LAZOS DE GUERRA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Nnx2CjhHADM",
+        "title": "Taegukgi (Brotherhood of War) (KOREA 2004) - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt2709692",
+    "type": "movie",
+    "name": "El Grinch",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+    "releaseInfo": "2018",
+    "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt2709692",
+    "trailers": [
+      {
+        "source": "LxEjSBKQZ9k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El Grinch",
+        "description": "Asi se hizo EL GRINCH (2018) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "_UOh0UX3alI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #3"
+      },
+      {
+        "source": "L8LWUyUy7jM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "vjnqABgxfO0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "kE1YmBRMzec",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer - Now on Digital, Blu-Ray, & DVD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LxEjSBKQZ9k",
+        "title": "Making Of — El Grinch",
+        "description": "Asi se hizo EL GRINCH (2018) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "_UOh0UX3alI",
+        "title": "Official Trailer #3"
+      },
+      {
+        "ytId": "L8LWUyUy7jM",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "vjnqABgxfO0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "kE1YmBRMzec",
+        "title": "Trailer - Now on Digital, Blu-Ray, & DVD"
+      }
+    ]
+  }
+}

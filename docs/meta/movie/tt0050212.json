@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "id": "tt0050212",
+    "type": "movie",
+    "name": "El puente sobre el río Kwai",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z5uKyonXIGiVub5RtJKaPgGevlI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cGi9obHiooPoNR4JX72L9RooeOY.jpg",
+    "releaseInfo": "1957",
+    "description": "Durante la Segunda Guerra Mundial (1939-1945), un grupo de prisioneros británicos son obligados por los japoneses a construir un puente. Los oficiales, capitaneados por su flemático coronel, se opondrán a toda orden que viole la Convención de Ginebra sobre los derechos y las condiciones de vida de los prisioneros de guerra.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0050212",
+    "trailers": [
+      {
+        "source": "pyrudexHuxk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El puente sobre el río Kwai (Parte 1/3)",
+        "description": "Asi se hizo EL PUENTE SOBRE EL RIO KWAI - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "9diR0FnpO0E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El puente sobre el río Kwai (Parte 2/3)",
+        "description": "Asi se hizo EL PUENTE SOBRE EL RIO KWAI - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "HgtuVqhhlgA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El puente sobre el río Kwai (Parte 3/3)",
+        "description": "Asi se hizo EL PUENTE SOBRE EL RIO KWAI - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "k17_5rt8dIQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Puente Sobre El Rio Kwai (Versión Original Subtitulada) - Tráiler"
+      },
+      {
+        "source": "RlC7XBayj0s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "B0FkqP8ipNY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Bridge on the River Kwai (1957) Re-Release Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pyrudexHuxk",
+        "title": "Making Of — El puente sobre el río Kwai (Parte 1/3)",
+        "description": "Asi se hizo EL PUENTE SOBRE EL RIO KWAI - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "9diR0FnpO0E",
+        "title": "Making Of — El puente sobre el río Kwai (Parte 2/3)",
+        "description": "Asi se hizo EL PUENTE SOBRE EL RIO KWAI - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "HgtuVqhhlgA",
+        "title": "Making Of — El puente sobre el río Kwai (Parte 3/3)",
+        "description": "Asi se hizo EL PUENTE SOBRE EL RIO KWAI - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "k17_5rt8dIQ",
+        "title": "El Puente Sobre El Rio Kwai (Versión Original Subtitulada) - Tráiler"
+      },
+      {
+        "ytId": "RlC7XBayj0s",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "B0FkqP8ipNY",
+        "title": "The Bridge on the River Kwai (1957) Re-Release Trailer"
+      }
+    ]
+  }
+}

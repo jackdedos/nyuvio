@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0025316",
+    "type": "movie",
+    "name": "Sucedió una noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yFpfjnVzKhUhw29OW3iF5d0ANN1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hmiC0MsI0PDd1TJXC62xyw0tX0s.jpg",
+    "releaseInfo": "1934",
+    "description": "Peter Warren, es un periodista desempleado que se topa con Ellie, la hija de un millonario que huyó del barco de Alexander Andrews, su padre, porque no acepta al hombre con el que ella se quiere casar. Peter ve la oportunidad de conseguir una buena historia, pero varios hechos acaban por crear un vínculo entre ellos.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0025316",
+    "trailers": [
+      {
+        "source": "5BVYwCKIZnE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sucedió una noche",
+        "description": "Asi se hizo SUCEDIO UNA NOCHE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "FUAxNS_31So",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Restoration Trailer"
+      },
+      {
+        "source": "tIyCulcsrDg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "It Happened One Night ≣ 1934 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5BVYwCKIZnE",
+        "title": "Making Of — Sucedió una noche",
+        "description": "Asi se hizo SUCEDIO UNA NOCHE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "FUAxNS_31So",
+        "title": "Official 4K Restoration Trailer"
+      },
+      {
+        "ytId": "tIyCulcsrDg",
+        "title": "It Happened One Night ≣ 1934 ≣ Trailer"
+      }
+    ]
+  }
+}

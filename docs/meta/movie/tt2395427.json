@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2395427",
+    "type": "movie",
+    "name": "Vengadores: La era de Ultrón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/71wSx6MQm8EbMNDi3vVaD8nD9SL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+    "releaseInfo": "2015",
+    "description": "Cuando Tony Stark intenta reactivar un programa destinado a proteger la paz mundial, un inesperado fallo da vida a Ultrón, una inteligencia artificial que considera a la humanidad una amenaza para el planeta. Ante el peligro de una destrucción global, Iron Man, Capitán América, Thor, Hulk, la Viuda Negra y Ojo de Halcón deberán unir sus fuerzas para detener sus planes. Sin embargo, las diferencias entre los héroes y la aparición de inesperadas alianzas pondrán a prueba la unión del equipo. Los Vengadores tendrán que enfrentarse a uno de sus mayores desafíos en una batalla decisiva por el futuro de la humanidad.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt2395427",
+    "trailers": [
+      {
+        "source": "23nUdZXiORY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Vengadores: La era de Ultrón (Featurette)",
+        "description": "Featurette LOS VENGADORES - LA ERA DE ULTRON (Subtitulado al español)"
+      },
+      {
+        "source": "JQWGle-bKmE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Marvel España | Vengadores: La Era de Ultrón | Tercer Tráiler Oficial | HD"
+      },
+      {
+        "source": "kS94gCsbtzs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Marvel España | Vengadores: La Era de Ultrón | Tráiler Oficial Español | HD"
+      },
+      {
+        "source": "K7Wx1xZjx98",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Vengadores: La Era de Ultrón de Marvel | Teaser Trailer Oficial Español Versión Extendida | HD"
+      },
+      {
+        "source": "JAUoeqvedMo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 3"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "23nUdZXiORY",
+        "title": "Making Of — Vengadores: La era de Ultrón (Featurette)",
+        "description": "Featurette LOS VENGADORES - LA ERA DE ULTRON (Subtitulado al español)"
+      },
+      {
+        "ytId": "JQWGle-bKmE",
+        "title": "Marvel España | Vengadores: La Era de Ultrón | Tercer Tráiler Oficial | HD"
+      },
+      {
+        "ytId": "kS94gCsbtzs",
+        "title": "Marvel España | Vengadores: La Era de Ultrón | Tráiler Oficial Español | HD"
+      },
+      {
+        "ytId": "K7Wx1xZjx98",
+        "title": "Vengadores: La Era de Ultrón de Marvel | Teaser Trailer Oficial Español Versión Extendida | HD"
+      },
+      {
+        "ytId": "JAUoeqvedMo",
+        "title": "Trailer 3"
+      }
+    ]
+  }
+}

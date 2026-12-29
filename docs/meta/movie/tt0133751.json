@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0133751",
+    "type": "movie",
+    "name": "The Faculty",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/60Jge3rxgiqzpehuGcuITJveO44.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oJRlYxfG10h4sxk2A7fpeOZnaFi.jpg",
+    "releaseInfo": "1998",
+    "description": "El instituto Herrington es un sitio de mugrientas paredes, anticuados libros de texto y profesores quemados. No hay dinero para excursiones ni para ordenadores nuevos ni para el departamento de Música. Los alumnos son de lo más heterogéneo: solitarios, líderes, pandilleros y cerebritos. Como todos los adolescentes del mundo, han de vérselas con unos padres que no los entienden, con unos profesores que los subestiman y, además, con sus activas hormonas. Lo que ignoran es que están a punto de enfrentarse con algo que nunca podrían haber imaginado.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0133751",
+    "trailers": [
+      {
+        "source": "dDqK4t_5tac",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Faculty (Entrevistas)",
+        "description": "Entrevistas + Imagenes de Rodaje THE FACULTY (Subtitulado al español)"
+      },
+      {
+        "source": "coWVuhk0K-Y",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Faculty Trailer"
+      },
+      {
+        "source": "praQkvivkUE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "p6orTYaW0Uo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Fairy Dust"
+      },
+      {
+        "source": "bcL7tirJvN0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Let Me Be a D"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dDqK4t_5tac",
+        "title": "Making Of — The Faculty (Entrevistas)",
+        "description": "Entrevistas + Imagenes de Rodaje THE FACULTY (Subtitulado al español)"
+      },
+      {
+        "ytId": "coWVuhk0K-Y",
+        "title": "The Faculty Trailer"
+      },
+      {
+        "ytId": "praQkvivkUE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "p6orTYaW0Uo",
+        "title": "Fairy Dust"
+      },
+      {
+        "ytId": "bcL7tirJvN0",
+        "title": "Let Me Be a D"
+      }
+    ]
+  }
+}

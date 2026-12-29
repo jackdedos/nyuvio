@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt1185616",
+    "type": "movie",
+    "name": "Vals con Bashir",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tdr54JxHqP01QmgSW53nBvHrxPe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cMoiIk3tD6qshxccYRjjym7l5YV.jpg",
+    "releaseInfo": "2008",
+    "description": "Una noche en un bar, un viejo amigo cuenta al director Ari Folman que tiene una pesadilla recurrente en la que le persiguen 26 perros. Cada noche, el mismo número de animales. Los dos hombres llegan a la conclusión de que hay una conexión entre su sueño y una misión del ejército israelí durante la primera Guerra del Líbano de los años ochenta. Ari se sorprende de no poder recordar nada más de ese periodo de su vida.",
+    "genres": [
+      "Animación",
+      "Documental",
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt1185616",
+    "trailers": [
+      {
+        "source": "hLAP51-nvPw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Vals con Bashir",
+        "description": "Haciendo la Rotoscopia de VALS CON BASHIR (Making of subtitulado al español)"
+      },
+      {
+        "source": "XN0K1PBq9NU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Vals con Bashir"
+      },
+      {
+        "source": "XbXdwBNkCmk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Waltz with Bashir (2008) Theatrical Trailer HD 720p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hLAP51-nvPw",
+        "title": "Making Of — Vals con Bashir",
+        "description": "Haciendo la Rotoscopia de VALS CON BASHIR (Making of subtitulado al español)"
+      },
+      {
+        "ytId": "XN0K1PBq9NU",
+        "title": "Trailer Vals con Bashir"
+      },
+      {
+        "ytId": "XbXdwBNkCmk",
+        "title": "Waltz with Bashir (2008) Theatrical Trailer HD 720p"
+      }
+    ]
+  }
+}

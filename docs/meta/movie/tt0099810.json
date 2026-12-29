@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0099810",
+    "type": "movie",
+    "name": "La caza del Octubre Rojo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6EGFvgiOaQB7HHV0gD581SKlPM9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5jCpCFrku6wmCZOYZWhHOC2j8IU.jpg",
+    "releaseInfo": "1990",
+    "description": "Un submarino nuclear, bajo el mando de un prestigioso general de la Unión soviética, se interna en el Océano Atlántico con rumbo a los Estados Unidos. La CIA, que ignora si pretende atacarles o desertar de su país, encarga al agente Jack Ryan que se ponga en contacto con él para saber sus verdaderas intenciones. Entretenida cinta de suspense y acción. Fue la primera entrega de una saga sobre las aventuras de Jack Ryan, el brillante analista y agente de la inteligencia americana creado por Tom Clancy.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0099810",
+    "trailers": [
+      {
+        "source": "0raO7jTuhZw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La caza del Octubre Rojo",
+        "description": "Asi se hizo LA CAZA DEL OCTUBRE ROJO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "kxL8uBmdulY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Hunt for Red October - Trailer"
+      },
+      {
+        "source": "NSiAsQMBSRA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Hunt for Red October (1990) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0raO7jTuhZw",
+        "title": "Making Of — La caza del Octubre Rojo",
+        "description": "Asi se hizo LA CAZA DEL OCTUBRE ROJO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "kxL8uBmdulY",
+        "title": "The Hunt for Red October - Trailer"
+      },
+      {
+        "ytId": "NSiAsQMBSRA",
+        "title": "The Hunt for Red October (1990) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

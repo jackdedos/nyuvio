@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0098382",
+    "type": "movie",
+    "name": "Star Trek V. La última frontera",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6AFpvYk8uxXoRkg6r47AWuLqJxo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y0klN15XPVyYtd4P7HYecgJXSsZ.jpg",
+    "releaseInfo": "1989",
+    "description": "La nave Enterprise se dirige al planeta Nimbus III, para negociar la liberación de unos embajadores secuestrados. Allí descubrirán que el jefe de la banda es un pariente de Spock, obsesionado por encontrar el planeta que es considerado la fuente de la vida.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0098382",
+    "trailers": [
+      {
+        "source": "0dozbnYSzVE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek V. La última frontera",
+        "description": "Asi se hizo STAR TREK 5 : LA ULTIMA FRONTERA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "XE7_pOy_jZk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek V: The Final Frontier - Trailer"
+      },
+      {
+        "source": "6dxp_4bB2sA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek V: The Final Frontier (1989) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0dozbnYSzVE",
+        "title": "Making Of — Star Trek V. La última frontera",
+        "description": "Asi se hizo STAR TREK 5 : LA ULTIMA FRONTERA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "XE7_pOy_jZk",
+        "title": "Star Trek V: The Final Frontier - Trailer"
+      },
+      {
+        "ytId": "6dxp_4bB2sA",
+        "title": "Star Trek V: The Final Frontier (1989) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

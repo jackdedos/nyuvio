@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0084726",
+    "type": "movie",
+    "name": "Star Trek II. La ira de Khan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8k93s37Z87eKboyU4n3k32HCH65.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
+    "releaseInfo": "1982",
+    "description": "El Enterprise transporta a un grupo de científicos que se disponen a poner a prueba el mayor experimento jamás imaginado por el hombre: la formación de vida en un planeta inerte.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0084726",
+    "trailers": [
+      {
+        "source": "NN8TWZDtVec",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek II. La ira de Khan",
+        "description": "Asi se hizo STAR TREK 2 : LA IRA DE KHAN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "JjjPwogbT9o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Star Trek II. La ira de Khan (1982) de Nicholas Meyer (El Despotricador Cinéfilo)"
+      },
+      {
+        "source": "vOIYaRb6XpQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek II: The Wrath of Khan - Trailer"
+      },
+      {
+        "source": "MH7KtPI10Xc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "40th Anniversary Fathom Event"
+      },
+      {
+        "source": "F3DTwSHn1jM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek II: The Wrath of Khan (1982) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NN8TWZDtVec",
+        "title": "Making Of — Star Trek II. La ira de Khan",
+        "description": "Asi se hizo STAR TREK 2 : LA IRA DE KHAN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "JjjPwogbT9o",
+        "title": "Star Trek II. La ira de Khan (1982) de Nicholas Meyer (El Despotricador Cinéfilo)"
+      },
+      {
+        "ytId": "vOIYaRb6XpQ",
+        "title": "Star Trek II: The Wrath of Khan - Trailer"
+      },
+      {
+        "ytId": "MH7KtPI10Xc",
+        "title": "40th Anniversary Fathom Event"
+      },
+      {
+        "ytId": "F3DTwSHn1jM",
+        "title": "Star Trek II: The Wrath of Khan (1982) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

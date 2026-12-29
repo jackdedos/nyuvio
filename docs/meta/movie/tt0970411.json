@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0970411",
+    "type": "movie",
+    "name": "City of Ember: En busca de la luz",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/94okXstf8XPYLBwEZwwxNfR2mkX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/n8KxhAnfoAFoOrYLQcHi7nhp1zB.jpg",
+    "releaseInfo": "2008",
+    "description": "Bienvenidos a la ciudad de Ember, donde siempre es de noche. La ciudad ha sido construida bajo tierra y las únicas luces que la iluminan, doce horas al día, provienen de las farolas. Más allá de la ciudad se encuentran las Regiones Desconocidas, que nadie ha explorado todavía. Los habitantes de Ember han vivido confortablemente durante doscientos cincuenta años, mientras sus comercios han estado bien abastecidos. Pero llega un día en que las luces de las farolas y de los focos empiezan a parpadear. Todos se preguntan qué pasará cuando el generador central, que funciona gracias a un río subterráneo, se estropee del todo. Lina, una niña de trece años, tratará de descubrir junto a su amigo Doon cuál es la clave para solucionar la grave situación en que se encuentra Ember. Algo que les llevará a correr grandes aventuras y descubrir los misterios que se esconden más allá de la ciudad.",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0970411",
+    "trailers": [
+      {
+        "source": "jmtymZMuNbI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — City of Ember: En busca de la luz",
+        "description": "Asi se hizo CITY OF EMBER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "U4qNrdYmsj0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "City of Ember Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jmtymZMuNbI",
+        "title": "Making Of — City of Ember: En busca de la luz",
+        "description": "Asi se hizo CITY OF EMBER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "U4qNrdYmsj0",
+        "title": "City of Ember Trailer [HD]"
+      }
+    ]
+  }
+}

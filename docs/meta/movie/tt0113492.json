@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0113492",
+    "type": "movie",
+    "name": "Juez Dredd",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/s7eCmdLxYnMCEa9Au2N78CRSbkC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/baJHUXBcoaHnMf2sjwegbuhIjEV.jpg",
+    "releaseInfo": "1995",
+    "description": "En el año 2139, la humanidad vive envuelta en una permanente violencia. Sin embargo, en MegaCity Uno, una de las tres megaciudades que existen en Estados Unidos, hay un hombre dispuesto a luchar contra el crimen: el impacable Juez Dredd.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0113492",
+    "trailers": [
+      {
+        "source": "qiHhvY-N1zM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Juez Dredd",
+        "description": "Asi se hizo JUEZ DREDD (Making Of con DOBLAJE en castellano)"
+      },
+      {
+        "source": "jde0V2Ehmok",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Juez Dredd"
+      },
+      {
+        "source": "43-BefmjMFg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Judge Dredd (trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qiHhvY-N1zM",
+        "title": "Making Of — Juez Dredd",
+        "description": "Asi se hizo JUEZ DREDD (Making Of con DOBLAJE en castellano)"
+      },
+      {
+        "ytId": "jde0V2Ehmok",
+        "title": "TRAILER Juez Dredd"
+      },
+      {
+        "ytId": "43-BefmjMFg",
+        "title": "Judge Dredd (trailer)"
+      }
+    ]
+  }
+}

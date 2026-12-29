@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0117958",
+    "type": "movie",
+    "name": "Trees Lounge - Una última copa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/swOo6PSYDVgwSce9faxPBS9V4ss.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4aXe78YsL7TWtoVZXO5DTnn9AAR.jpg",
+    "releaseInfo": "1996",
+    "description": "Tommy Basilio es un hombre verdaderamente acabado que acaba de perder a su novia Theresa embarazada, a manos de su mejor amigo y jefe, Rob, perdiendo de rebote su propio empleo como mecánico de coches. Tommy encuentra consuelo temporal conduciendo la camioneta de helados de su difunto tío Al, pero pronto se enamora de Debbie, su joven ayudante de apenas 17 años, hermana además de su ex-novia. La única salida que le queda a Tommy es acudir a su bar favorito, el Trees Lounge y beber sin parar.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0117958",
+    "trailers": [
+      {
+        "source": "p6E8D3hOIkc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Trees Lounge - Una última copa",
+        "description": "Asi se hizo TREES LOUNGE (UNA ULTIMA COPA) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "xZutAd7RQKU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "TREES LOUNGE - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "p6E8D3hOIkc",
+        "title": "Making Of — Trees Lounge - Una última copa",
+        "description": "Asi se hizo TREES LOUNGE (UNA ULTIMA COPA) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "xZutAd7RQKU",
+        "title": "TREES LOUNGE - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0298148",
+    "type": "movie",
+    "name": "Shrek 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jiSR2MpwC0cSR12D27iXlRVqxbD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/b33E34IywGC4NWYY3G1ck7uehNF.jpg",
+    "releaseInfo": "2004",
+    "description": "Cuando Shrek y la princesa Fiona regresan de su luna de miel, los padres de ella los invitan a visitar el reino de Muy Muy Lejano para celebrar la boda. Para Shrek, al que nunca abandona su fiel amigo Asno, esto constituye un gran problema. Los padres de Fiona, por su parte, no esperaban que su yerno tuviera un aspecto semejante y, mucho menos, que su hija hubiera cambiado tanto. Todo esto trastoca los planes del rey respecto al futuro del reino. Pero entonces entran en escena la maquiavélica Hada Madrina, su arrogante hijo el Príncipe Encantador y un minino muy especial: el Gato con Botas, experto cazador de ogros.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0298148",
+    "trailers": [
+      {
+        "source": "w_-u2tvmRvQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Shrek 2",
+        "description": "Asi se hizo SHREK 2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "xBxVgh-kgAI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SHREK 2 (Trailer español)"
+      },
+      {
+        "source": "iuNghO1XsHI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "zcc_mM7V0-4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"They Locked You In A Tower\" - Extended Preview"
+      },
+      {
+        "source": "VDbRxNdPcW0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Heist in Fairy Godmother’s Factory"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "w_-u2tvmRvQ",
+        "title": "Making Of — Shrek 2",
+        "description": "Asi se hizo SHREK 2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "xBxVgh-kgAI",
+        "title": "SHREK 2 (Trailer español)"
+      },
+      {
+        "ytId": "iuNghO1XsHI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "zcc_mM7V0-4",
+        "title": "\"They Locked You In A Tower\" - Extended Preview"
+      },
+      {
+        "ytId": "VDbRxNdPcW0",
+        "title": "Heist in Fairy Godmother’s Factory"
+      }
+    ]
+  }
+}

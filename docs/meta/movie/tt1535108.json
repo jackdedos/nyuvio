@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt1535108",
+    "type": "movie",
+    "name": "Elysium",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/obYIydCqGNLIvNyMvy4EUfLbejx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oo9GyiNKvR4CU1etuYl081UJ1LE.jpg",
+    "releaseInfo": "2013",
+    "description": "En el año 2159 existen dos clases de personas, los ricos que viven en una estación espacial llamada Elysium, y el resto, que viven en un superpoblada y en ruinas Tierra. La secretaria Rhodes, una dura gobernante oficial, no parará ante nada para reforzar la ley anti-migración y preservar así el lujoso estilo de vida de los ciudadanos de Elysium. Pero eso no detendrá a las personas de la Tierra de intentar entrar, por cualquier medio posible. Max acepta una misión casi utópica, pero que, si tuviera éxito, significaría la conquista de la igualdad entre las personas de esos dos mundos tan opuestos.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1535108",
+    "trailers": [
+      {
+        "source": "SnefzfxuwYw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Elysium",
+        "description": "Asi se hizo ELYSIUM (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1XbXKEEonbE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Elysium - Trailer en español HD"
+      },
+      {
+        "source": "oIBtePb-dGY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SnefzfxuwYw",
+        "title": "Making Of — Elysium",
+        "description": "Asi se hizo ELYSIUM (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1XbXKEEonbE",
+        "title": "Elysium - Trailer en español HD"
+      },
+      {
+        "ytId": "oIBtePb-dGY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

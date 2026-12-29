@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0093629",
+    "type": "movie",
+    "name": "Pesadilla en Elm Street 3: Los guerreros del sueño",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ekWAcoQLZuXKh96tDJTQe5SFBsd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/euXJlfeYSyrdkOoFQ9gtUG8OOhH.jpg",
+    "releaseInfo": "1987",
+    "description": "Años después de los incidentes, Nancy se ha convertido en una psiquiatra especializado en terapia del sueño, pero Freddy también sigue en activo, y comienza a parecerse en los sueños de varios de los pacientes. Nancy los reúne a todos en busca de una forma de parar al monstruo.",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Fantasía"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0093629",
+    "trailers": [
+      {
+        "source": "jGlruSMgGVQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla en Elm Street 3: Los guerreros del sueño (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 3 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "source": "kIEPOuvRFpE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla en Elm Street 3: Los guerreros del sueño (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 3 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "POfLbCv-co8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pesadilla en Elm Street 3 Los Guerreros del Sueño"
+      },
+      {
+        "source": "CcFh3eGgNts",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Freddy Krueger on tv...prime time just turned deadly."
+      },
+      {
+        "source": "ELsOMscS1KI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Freddy On Primetime"
+      },
+      {
+        "source": "Xb61cuzndf4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Freddy’s Real - Movie Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jGlruSMgGVQ",
+        "title": "Making Of — Pesadilla en Elm Street 3: Los guerreros del sueño (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 3 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "ytId": "kIEPOuvRFpE",
+        "title": "Making Of — Pesadilla en Elm Street 3: Los guerreros del sueño (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 3 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "POfLbCv-co8",
+        "title": "Pesadilla en Elm Street 3 Los Guerreros del Sueño"
+      },
+      {
+        "ytId": "CcFh3eGgNts",
+        "title": "Freddy Krueger on tv...prime time just turned deadly."
+      },
+      {
+        "ytId": "ELsOMscS1KI",
+        "title": "Freddy On Primetime"
+      },
+      {
+        "ytId": "Xb61cuzndf4",
+        "title": "Freddy’s Real - Movie Clip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0095243",
+    "type": "movie",
+    "name": "Gorilas en la niebla",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/obrJkMogBFZttglk4t9rAax7QA7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/emsVRCzClwdu30KP2lQkMaFMAxI.jpg",
+    "releaseInfo": "1988",
+    "description": "La historia de Dian Fossey, una científica que llegó a África para estudiar una especie en extinción: los gorilas de montaña. Dian quedó fascinada con estos animales y dedicó el resto de su vida a protegerlos de los cazadores furtivos y las propias autoridades.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0095243",
+    "trailers": [
+      {
+        "source": "GopRgL-_a6E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gorilas en la niebla",
+        "description": "Asi se hizo GORILAS EN LA NIEBLA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "teHNaI8houQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Gorillas In The Mist Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GopRgL-_a6E",
+        "title": "Making Of — Gorilas en la niebla",
+        "description": "Asi se hizo GORILAS EN LA NIEBLA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "teHNaI8houQ",
+        "title": "Gorillas In The Mist Trailer HD"
+      }
+    ]
+  }
+}

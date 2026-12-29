@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0265086",
+    "type": "movie",
+    "name": "Black Hawk derribado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5chWdaHyaHWd5KaVxK94lbTDCdC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7jaNOECZG8uS1tlq69HsY5xY8P9.jpg",
+    "releaseInfo": "2001",
+    "description": "Octubre de 1993. Soldados americanos de élite son enviados a Mogadiscio (Somalia) en una misión de paz de las Naciones Unidas. El fin se supone que es salvar vidas, no segarlas. Pero resulta que el principal objetivo de la misión es capturar al caudillo Aidid y acabar de raíz con la guerra. Al principio, todo parece ir bien, hasta que dos helicópteros Black Hawk, aparentemente invencibles, son derribados. Entonces la misión se convierte en una desesperada carrera para rescatar a la tripulación y a los soldados de tierra que han quedado atrapados o han resultado heridos en el accidente.",
+    "genres": [
+      "Acción",
+      "Bélica",
+      "Historia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0265086",
+    "trailers": [
+      {
+        "source": "JbA5FGIrOjU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Black Hawk derribado",
+        "description": "Asi se hizo BLACK HAWK DERRIBADO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_vJltamBoy8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Black Hawk Derribado - Trailer Español HD"
+      },
+      {
+        "source": "V1UV3Vj4z0w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer: Black Hawk Down (2001)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JbA5FGIrOjU",
+        "title": "Making Of — Black Hawk derribado",
+        "description": "Asi se hizo BLACK HAWK DERRIBADO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_vJltamBoy8",
+        "title": "Black Hawk Derribado - Trailer Español HD"
+      },
+      {
+        "ytId": "V1UV3Vj4z0w",
+        "title": "Official Trailer: Black Hawk Down (2001)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0116502",
+    "type": "movie",
+    "name": "Solamente se vive una vez",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d7OXFiISDfpS5iuha0cjabFHpGN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xAbmXGRLMtrzO5lYbEoPCED6KGj.jpg",
+    "releaseInfo": "1996",
+    "description": "George, un importante juez, y Nathalie, su bella y joven esposa, pasan las vacaciones en una remota isla de la costa de Maine. En la casita de los invitados se aloja Lance, un escultor amigo de Nathalie.",
+    "genres": [
+      "Comedia",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0116502",
+    "trailers": [
+      {
+        "source": "XEkeMaIRAbQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Solamente se vive una vez",
+        "description": "Asi se hizo SOLAMENTE SE VIVE UNA VEZ (Making Of con doblaje en castellano)"
+      },
+      {
+        "source": "eMNKYXlSjeE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Head Above Water (1996)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XEkeMaIRAbQ",
+        "title": "Making Of — Solamente se vive una vez",
+        "description": "Asi se hizo SOLAMENTE SE VIVE UNA VEZ (Making Of con doblaje en castellano)"
+      },
+      {
+        "ytId": "eMNKYXlSjeE",
+        "title": "Head Above Water (1996)"
+      }
+    ]
+  }
+}

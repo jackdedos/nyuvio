@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0114746",
+    "type": "movie",
+    "name": "12 monos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bXLwKCCMS2NCNlxAhSwn9HCymRl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mKIkGoyuR71qz6FdiEiOjxvBQcS.jpg",
+    "releaseInfo": "1995",
+    "description": "En el año 2035, un virus mortal ha arrasado la humanidad y los supervivientes viven bajo tierra. Un convicto llamado James Cole se ofrece como voluntario para viajar al pasado y averiguar el origen de la plaga. Su misión es encontrar al 'Ejército de los Doce Monos', una organización terrorista que se cree que liberó el virus. Sin embargo, su viaje se complica por los errores temporales, las visiones recurrentes y la duda sobre su propia cordura. Con la ayuda de una psiquiatra llamada Kathryn Railly y un loco llamado Jeffrey Goines, Cole intenta salvar el futuro antes de que sea demasiado tarde.",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0114746",
+    "trailers": [
+      {
+        "source": "o4_UpyRKViA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 12 monos",
+        "description": "Asi se hizo 12 MONOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "tSQonjDo9Jk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "12 Monos - Tráiler Español"
+      },
+      {
+        "source": "Xwh1xBzsc1Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "SY68eHME9jE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cole and Jeffrey’s Wild Meeting"
+      },
+      {
+        "source": "wuggl3cZD8A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "12 Monkeys Official Trailer #1 - Bruce Willis, Brad Pitt Movie (1995) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "o4_UpyRKViA",
+        "title": "Making Of — 12 monos",
+        "description": "Asi se hizo 12 MONOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "tSQonjDo9Jk",
+        "title": "12 Monos - Tráiler Español"
+      },
+      {
+        "ytId": "Xwh1xBzsc1Q",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "SY68eHME9jE",
+        "title": "Cole and Jeffrey’s Wild Meeting"
+      },
+      {
+        "ytId": "wuggl3cZD8A",
+        "title": "12 Monkeys Official Trailer #1 - Bruce Willis, Brad Pitt Movie (1995) HD"
+      }
+    ]
+  }
+}

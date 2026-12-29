@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0021814",
+    "type": "movie",
+    "name": "Drácula",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zf7eGmr4l9whGIKzEpLvaoNtn9I.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cemjdP7HrUyJAry85vRT19Hidbi.jpg",
+    "releaseInfo": "1931",
+    "description": "El conde Drácula abandona los Cárpatos y se traslada a Londres, llevándose como sirviente a un contable. Una vez instalado, se enamora de una joven que ya está prometida. Empieza a a visitarla por las noches y va bebiendo su sangre poco a poco para convertirla así en su esposa. Pero el malestar que sufre la joven alerta a su familia, que busca la ayuda del doctor Van Helsing.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0021814",
+    "trailers": [
+      {
+        "source": "R3fMzOaYf1s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Drácula",
+        "description": "Asi se hizo DRACULA (1931) con Bela Lugosi (Making Of subtitulado al español)"
+      },
+      {
+        "source": "M5zL-jCgvUA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Fn_H7WXZDeI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Moment Van Helsing Meets Dracula"
+      },
+      {
+        "source": "Dlys7jt1V_c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dracula vs Van Helsing"
+      },
+      {
+        "source": "W6scSjkEnqE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Welcome, My Name is Dracula - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "R3fMzOaYf1s",
+        "title": "Making Of — Drácula",
+        "description": "Asi se hizo DRACULA (1931) con Bela Lugosi (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "M5zL-jCgvUA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Fn_H7WXZDeI",
+        "title": "The Moment Van Helsing Meets Dracula"
+      },
+      {
+        "ytId": "Dlys7jt1V_c",
+        "title": "Dracula vs Van Helsing"
+      },
+      {
+        "ytId": "W6scSjkEnqE",
+        "title": "Welcome, My Name is Dracula - Extended Preview"
+      }
+    ]
+  }
+}

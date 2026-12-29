@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt5041296",
+    "type": "movie",
+    "name": "Musa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kKjinCoWFHkztF64Vx1L2lwcJI3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sImtWvw0KTzzlVLASnNQNb3qhTJ.jpg",
+    "releaseInfo": "2017",
+    "description": "Samuel Salomon, profesor de literatura, no pisa la universidad desde la trágica e inesperada muerte de su novia. Samuel sufre una recurrente pesadilla donde una mujer es brutalmente asesinada a través de un extraño ritual. De repente, la misma mujer que aparece todas las noches en su mente es hallada muerta en idénticas circunstancias a las de su sueño. Samuel se cuela decidido en la escena del crimen para averiguar la verdad, y conoce a Rachel, una joven que asegura haber soñado con el asesinato. Juntos, harán todo lo posible para descubrir la identidad de la misteriosa mujer, sumergiéndose en un oscuro mundo gobernado por las musas que han inspirado a los poetas de todos los tiempos.",
+    "genres": [
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt5041296",
+    "trailers": [
+      {
+        "source": "YUJe9xGaCd4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Musa",
+        "description": "Asi se hizo MUSA de Jaume Balaguero (Making Of subtitulado en español)"
+      },
+      {
+        "source": "BZVn-lIxrhk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Musa - Trailer español (HD)"
+      },
+      {
+        "source": "glwOsHFHz5I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "MUSE (2017) Official Spain Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YUJe9xGaCd4",
+        "title": "Making Of — Musa",
+        "description": "Asi se hizo MUSA de Jaume Balaguero (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "BZVn-lIxrhk",
+        "title": "Musa - Trailer español (HD)"
+      },
+      {
+        "ytId": "glwOsHFHz5I",
+        "title": "MUSE (2017) Official Spain Trailer HD"
+      }
+    ]
+  }
+}

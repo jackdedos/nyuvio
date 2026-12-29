@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0107468",
+    "type": "movie",
+    "name": "M. Butterfly",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8NzP5uDtTS8u3LjtKeBVnHr4SNF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7cqxSTOUe0olgvjXxRs8XedFjOr.jpg",
+    "releaseInfo": "1993",
+    "description": "Basada en hechos reales. Historia de amor entre René Gallimard, un diplomático francés destinado en China en los años 60, y Song Liling, una fascinante y misteriosa diva de la ópera que consigue ocultarle durante muchos años un oscuro secreto.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0107468",
+    "trailers": [
+      {
+        "source": "EmMfztm9Xn8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — M. Butterfly",
+        "description": "Asi se hizo M BUTTERFLY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "fgANS15AN4I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "M. Butterfly (1993) Official Trailer - Jeremy Irons, John Lone Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EmMfztm9Xn8",
+        "title": "Making Of — M. Butterfly",
+        "description": "Asi se hizo M BUTTERFLY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "fgANS15AN4I",
+        "title": "M. Butterfly (1993) Official Trailer - Jeremy Irons, John Lone Movie HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt4726636",
+    "type": "movie",
+    "name": "La alta sociedad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9Foi0qjOtCN2vlezYtNag687KeH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1pPTG1UeVeoLNGNUfYshiSoyoen.jpg",
+    "releaseInfo": "2016",
+    "description": "Verano de 1910. Varios turistas han desaparecido mientras descansaban en las hermosas playas de la costa. Los inspectores Machin y Malfon pronto deducen que el centro de las misteriosas desapariciones debe ser la bahía Slack, un lugar donde el río Slack y el mar se unen cuando hay marea alta. En ese lugar vive una pequeña comunidad de pescadores y granjeros de ostras.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt4726636",
+    "trailers": [
+      {
+        "source": "CjTk6QJAuBc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La alta sociedad (Entrevistas)",
+        "description": "Asi se hizo LA ALTA SOCIEDAD (Entrevista con el director subtitulada al español)"
+      },
+      {
+        "source": "VjR02NU9rsg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      },
+      {
+        "source": "rhNZMXJF3Gg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Slack Bay – Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CjTk6QJAuBc",
+        "title": "Making Of — La alta sociedad (Entrevistas)",
+        "description": "Asi se hizo LA ALTA SOCIEDAD (Entrevista con el director subtitulada al español)"
+      },
+      {
+        "ytId": "VjR02NU9rsg",
+        "title": "Official UK Trailer"
+      },
+      {
+        "ytId": "rhNZMXJF3Gg",
+        "title": "Slack Bay – Official Trailer"
+      }
+    ]
+  }
+}

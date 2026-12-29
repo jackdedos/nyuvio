@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt1410051",
+    "type": "movie",
+    "name": "Retreat (Aislados)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/w72RsZwfFGjpOKGUXrNMEmWStdO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/e2lvtGkiLHR92pM4ZFMSHlLvWki.jpg",
+    "releaseInfo": "2011",
+    "description": "La historia se centra en una pareja: Kate (Thandie Newton) y Martin (Cillian Murphy), que intentan reconstruir su relación tomándose un descanso en una isla remota. Todo va bien hasta que aparece un militar, Jack (Jamie Bell) y les cuenta que un virus mortal está matando a millones de personas en el continente.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt1410051",
+    "trailers": [
+      {
+        "source": "-mXZ_yLb6ng",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Retreat (Aislados)",
+        "description": "Asi se hizo RETREAT (AISLADOS) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "E7zNPE57IHw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Retreat (2011) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-mXZ_yLb6ng",
+        "title": "Making Of — Retreat (Aislados)",
+        "description": "Asi se hizo RETREAT (AISLADOS) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "E7zNPE57IHw",
+        "title": "Retreat (2011) - Trailer"
+      }
+    ]
+  }
+}

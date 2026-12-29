@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0079672",
+    "type": "movie",
+    "name": "Noche de estreno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5i1331f4Q2sNHUp9X3BOwWPS2Gg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gp7rYRo09ir7NEnrQURymsD95RG.jpg",
+    "releaseInfo": "1977",
+    "description": "Myrtle Gordon, actriz de Broadway, ensaya su último obra sobre una mujer incapaz de admitir que envejece. Cuando es testigo de la trágica muerte de una de sus fieles seguidoras, comienza a enfrentarse al torbellino en la que su propia vida personal y profesional se ha adentrado. \"Opening Night\", con escenas rodadas con la presencia de público que reaccionan con libertad a las actuaciones que ven sobre el escenario, expone el drama de una actriz que, con gran desgaste personal consigue hacer suyos los papeles que interpreta.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0079672",
+    "trailers": [
+      {
+        "source": "wkLTEvtolo0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Noche de estreno (Entrevistas)",
+        "description": "Asi se hizo OPENING NIGHT de John Cassavetes (Entrevista a AL RUBAN. Subtitulada)"
+      },
+      {
+        "source": "V38MlqhqkqQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Noche de estreno (Entrevistas) (2)",
+        "description": "Asi se hizo OPENING NIGHT de John Cassavetes (Entrevista a GENA ROWLANDS y BEN GAZZARA. Subtitulada)"
+      },
+      {
+        "source": "eRZZAvWIBAo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Opening Night (1977) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wkLTEvtolo0",
+        "title": "Making Of — Noche de estreno (Entrevistas)",
+        "description": "Asi se hizo OPENING NIGHT de John Cassavetes (Entrevista a AL RUBAN. Subtitulada)"
+      },
+      {
+        "ytId": "V38MlqhqkqQ",
+        "title": "Making Of — Noche de estreno (Entrevistas) (2)",
+        "description": "Asi se hizo OPENING NIGHT de John Cassavetes (Entrevista a GENA ROWLANDS y BEN GAZZARA. Subtitulada)"
+      },
+      {
+        "ytId": "eRZZAvWIBAo",
+        "title": "Opening Night (1977) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

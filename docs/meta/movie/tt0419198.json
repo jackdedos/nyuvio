@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0419198",
+    "type": "movie",
+    "name": "El tigre y la nieve",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5eAZtRedkBFFy0lNJWBQWCdXzaI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eoYqlqSKE381giHHxVafHa5eUDi.jpg",
+    "releaseInfo": "2005",
+    "description": "Attilio es poeta y profesor de literatura en la Universidad para Extranjeros de Roma. Estamos en 2003; la guerra de Irak está a punto de estallar, pero Attilio parece vivir completamente encerrado en su torre de marfil, donde sólo se oyen las sublimes voces de sus poetas preferidos. Goza de cierta reputación literaria; ha publicado recientemente su último libro de poemas, \"El tigre y la nieve\", que ha tenido una buena acogida tanto por parte de la crítica como por parte del público. De noche sólo sueña con Vittoria, una mujer con la que desea casarse. Lo malo es que ella no quiere saber nada de él.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0419198",
+    "trailers": [
+      {
+        "source": "zre4ca1ZlB0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El tigre y la nieve (Entrevistas)",
+        "description": "Asi se hizo EL TIGRE Y LA NIEVE (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "Z50NSjFyFiA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "El Tigre y la Nieve-The Tiger And The Snow (Trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zre4ca1ZlB0",
+        "title": "Making Of — El tigre y la nieve (Entrevistas)",
+        "description": "Asi se hizo EL TIGRE Y LA NIEVE (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "Z50NSjFyFiA",
+        "title": "El Tigre y la Nieve-The Tiger And The Snow (Trailer)"
+      }
+    ]
+  }
+}

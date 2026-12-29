@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "id": "tt0424345",
+    "type": "movie",
+    "name": "Clerks II",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lFkhUm2gJNM77m8wtO8uQCTzTHA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9qaTlXgurqg85Ya5AW4Ab8RixqD.jpg",
+    "releaseInfo": "2006",
+    "description": "Dante Hicks y Randal Graves, dependientes de una tienda de barrio de Nueva Jersey y mejores amigos, se ven forzados a buscarse un nuevo empleo en el universo de la comida rápida, siempre acompañados de sus actitudes desafiantes, sus escandalosas vulgaridades y su desenfrenada pasión por tocar las narices a los clientes.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0424345",
+    "trailers": [
+      {
+        "source": "JECQq_cMna0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Clerks II (Parte 1/2)",
+        "description": "Asi se hizo CLERKS 2 - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "5OaaDX4dFCc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Clerks II (Parte 2/2)",
+        "description": "Asi se hizo CLERKS 2 - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "9w9TcRvthEA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Clerks II (Diario de rodaje)",
+        "description": "Diario de rodaje de CLERKS 2 (Subtitulado al español)"
+      },
+      {
+        "source": "qb1aTek0NRE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "CLERKS II (Trailer español)"
+      },
+      {
+        "source": "lNXMB5FwSUc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Official Trailer: Clerks II (2006)"
+      },
+      {
+        "source": "Z7kPfMIKknA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "JeAgPiCi94o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Clerks 2 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JECQq_cMna0",
+        "title": "Making Of — Clerks II (Parte 1/2)",
+        "description": "Asi se hizo CLERKS 2 - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "5OaaDX4dFCc",
+        "title": "Making Of — Clerks II (Parte 2/2)",
+        "description": "Asi se hizo CLERKS 2 - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "9w9TcRvthEA",
+        "title": "Making Of — Clerks II (Diario de rodaje)",
+        "description": "Diario de rodaje de CLERKS 2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "qb1aTek0NRE",
+        "title": "CLERKS II (Trailer español)"
+      },
+      {
+        "ytId": "lNXMB5FwSUc",
+        "title": "Official Trailer: Clerks II (2006)"
+      },
+      {
+        "ytId": "Z7kPfMIKknA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "JeAgPiCi94o",
+        "title": "Clerks 2 Trailer"
+      }
+    ]
+  }
+}

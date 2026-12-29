@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "id": "tt0430164",
+    "type": "movie",
+    "name": "La habitación del niño",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oj9dQ9BLYQFRiJpyd14M5fXfOxc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nm5nC0vKRHSZZoQuhdmVuEML5kO.jpg",
+    "releaseInfo": "2006",
+    "description": "Juan y Sonia llegan a una gran casa antigua, un lugar ideal para criar a su hijo recién nacido. Cuando, una noche antes de acostarse, comprueban el funcionamiento del dispositivo de vigilancia instalado en la habitación del bebé, descubren que hay alguien sentado junto a la cuna.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense",
+      "Película de TV"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0430164",
+    "trailers": [
+      {
+        "source": "9NIMnVh_ugU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La habitación del niño",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - LA HABITACION DEL NIÑO (Making Of en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9NIMnVh_ugU",
+        "title": "Making Of — La habitación del niño",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - LA HABITACION DEL NIÑO (Making Of en español)"
+      }
+    ]
+  }
+}

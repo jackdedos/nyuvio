@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0021815",
+    "type": "movie",
+    "name": "Drácula",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/goLWA36jUdpxhFOMMbYyt3Zh0ii.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7z9swUmSsfMjmgSds1TUoELWqHr.jpg",
+    "releaseInfo": "1931",
+    "description": "El conde Drácula cambia su residencia desde los Cárpatos a occidente. Para ello se procura la ayuda del abogado Renfield que le visita para acompañarle en su mudanza como servidor. Una vez instalado, conoce a una joven, ya prometida, de quién se enamora. Comenzará a visitarla por las noches, para ir bebiendo su sangre poco a poco, y convertirla así en su esposa. Pero el malestar que sufre la joven alerta a su familia, que contacta con el doctor Van Helsing... Versión alternativa al Drácula de Tod Browning interpretado por Bela Lugosi, que se grabó simultáneamente a la versión de habla inglesa, usando de noche los mismos estudios cuando el equipo de Browning terminaba su jornada diaria de rodaje. Fue el primer y último intento de la Universal de intentar abarcar el mercado hispano.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0021815",
+    "trailers": [
+      {
+        "source": "myEe5XJYJEg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Drácula (Entrevistas)",
+        "description": "Asi se hizo LA VERSIÓN ESPAÑOLA DE DRACULA (Entrevista subtitulada al español)"
+      },
+      {
+        "source": "BtCdueqUjzE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Dracula (1931) [Spanish version] with recreated titles (HD)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "myEe5XJYJEg",
+        "title": "Making Of — Drácula (Entrevistas)",
+        "description": "Asi se hizo LA VERSIÓN ESPAÑOLA DE DRACULA (Entrevista subtitulada al español)"
+      },
+      {
+        "ytId": "BtCdueqUjzE",
+        "title": "Dracula (1931) [Spanish version] with recreated titles (HD)"
+      }
+    ]
+  }
+}

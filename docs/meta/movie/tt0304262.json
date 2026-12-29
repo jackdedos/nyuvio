@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0304262",
+    "type": "movie",
+    "name": "La felicidad de los Katakuri",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/g0tvVSyx9pJT8izJTxCmz79qk7Y.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8kFu3NmbwMmi8iRXWy09awhMFLC.jpg",
+    "releaseInfo": "2002",
+    "description": "La familia Katakuri acaba de abrir una casa de huéspedes en las montañas, pero con la mala fortuna que su primer cliente se les suicida. Para evitar problemas deciden enterrarlo en el jardín. Las cosas no mejoran con su segundo cliente: un famoso luchador de sumo que muere teniendo sexo con una menor....",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0304262",
+    "trailers": [
+      {
+        "source": "kgrugIfxtOA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La felicidad de los Katakuri",
+        "description": "Asi se hizo LA FELICIDAD DE LOS KATAKURI (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Z4Pe4aSw71I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer for Blu-ray [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kgrugIfxtOA",
+        "title": "Making Of — La felicidad de los Katakuri",
+        "description": "Asi se hizo LA FELICIDAD DE LOS KATAKURI (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Z4Pe4aSw71I",
+        "title": "Trailer for Blu-ray [Subtitled]"
+      }
+    ]
+  }
+}

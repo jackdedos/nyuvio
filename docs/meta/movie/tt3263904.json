@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt3263904",
+    "type": "movie",
+    "name": "Sully",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dT3AMK35Uq8FUFjCXJwZJKtfaJp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8TqBYPUscAWzSVtOZv8dAp6UKXI.jpg",
+    "releaseInfo": "2016",
+    "description": "Chesley 'Sully' Sullenberger es un piloto comercial que en 2009 se convirtió en un héroe cuando, al poco de despegar, su avión se averió y el comandante logró realizar un aterrizaje forzoso del aparato en pleno río Hudson, en Nueva York, con 155 pasajeros a bordo.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt3263904",
+    "trailers": [
+      {
+        "source": "RLcsbLA3ohQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sully",
+        "description": "Asi se hizo SULLY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "w9bSO1hPq7w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Sully - Tráiler Oficial Castellano HD"
+      },
+      {
+        "source": "6Tbkbx4Hz8Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sully - Official IMAX Trailer [HD]"
+      },
+      {
+        "source": "mjKEXxO2KNE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sully - Official Trailer [HD]"
+      },
+      {
+        "source": "cOUAdipswZo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Sully - TV Spot 6 [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RLcsbLA3ohQ",
+        "title": "Making Of — Sully",
+        "description": "Asi se hizo SULLY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "w9bSO1hPq7w",
+        "title": "Sully - Tráiler Oficial Castellano HD"
+      },
+      {
+        "ytId": "6Tbkbx4Hz8Q",
+        "title": "Sully - Official IMAX Trailer [HD]"
+      },
+      {
+        "ytId": "mjKEXxO2KNE",
+        "title": "Sully - Official Trailer [HD]"
+      },
+      {
+        "ytId": "cOUAdipswZo",
+        "title": "Sully - TV Spot 6 [HD]"
+      }
+    ]
+  }
+}

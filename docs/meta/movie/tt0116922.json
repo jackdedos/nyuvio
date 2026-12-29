@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0116922",
+    "type": "movie",
+    "name": "Carretera perdida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vFIhGJuUfCSGTFj5fgLCbBAtxt2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hGnJhGSeyWlerHcLNnD06sbX5wU.jpg",
+    "releaseInfo": "1997",
+    "description": "Fred Madison, un músico de Jazz, recibe una serie de misteriosas cintas de video en las que aparece con su mujer Renée dentro de su propia casa. En la última, que Fred ve a solas, junto a él aparece su esposa muerta.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0116922",
+    "trailers": [
+      {
+        "source": "xqFuEejp5II",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Carretera perdida",
+        "description": "Asi se hizo CARRETERA PERDIDA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "TJGd5CUfar8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "U.S. Re-Release Trailer"
+      },
+      {
+        "source": "UUnQqsNp74g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "х/ф Шосе в нікуди (1997) | 1+1, 30.04.1999 (фрагмент)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xqFuEejp5II",
+        "title": "Making Of — Carretera perdida",
+        "description": "Asi se hizo CARRETERA PERDIDA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "TJGd5CUfar8",
+        "title": "U.S. Re-Release Trailer"
+      },
+      {
+        "ytId": "UUnQqsNp74g",
+        "title": "х/ф Шосе в нікуди (1997) | 1+1, 30.04.1999 (фрагмент)"
+      }
+    ]
+  }
+}

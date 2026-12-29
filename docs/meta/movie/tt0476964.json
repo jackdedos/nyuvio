@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0476964",
+    "type": "movie",
+    "name": "La extraña que hay en ti",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ynDEXCJbFeaMc0opJQDuzJCV3vF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/42peqRwvHPIvl4gZWBa2X9xZ67T.jpg",
+    "releaseInfo": "2007",
+    "description": "Erica es una locutora de radio de Nueva York cuya vida da un giro dramático cuando una noche ella y su prometido reciben una brutal paliza en plena calle, y él fallece como consecuencia de las heridas. Incapaz de superar la tragedia, Erica sigue rondando la zona en la que la atacaron, buscando pistas que la lleven a los responsables. Sin embargo, un agente de policía intuye poco a poco sus intenciones y trata de evitar que se tome la justicia por su mano...",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0476964",
+    "trailers": [
+      {
+        "source": "6G-BkAOCDjc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La extraña que hay en ti",
+        "description": "Asi se hizo LA EXTRAÑA QUE HAY EN TI (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ypveUYwYEA8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Brave One - Official® Trailer 2 [HD]"
+      },
+      {
+        "source": "Y9Bpr_AhoO0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Brave One - Official® Trailer 1 [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6G-BkAOCDjc",
+        "title": "Making Of — La extraña que hay en ti",
+        "description": "Asi se hizo LA EXTRAÑA QUE HAY EN TI (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ypveUYwYEA8",
+        "title": "The Brave One - Official® Trailer 2 [HD]"
+      },
+      {
+        "ytId": "Y9Bpr_AhoO0",
+        "title": "The Brave One - Official® Trailer 1 [HD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0452637",
+    "type": "movie",
+    "name": "La joven del agua",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/j3kjDNFhhGheHQ8uMCvFTy5ziSp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lQgsnfkTGA8RXaoBEQ4oMtbJhIB.jpg",
+    "releaseInfo": "2006",
+    "description": "Cleveland Heep es el conserje de un edificio de apartamentos que un día rescata del peligro a una misteriosa joven. La chica resulta ser una narf, una ninfa marina que lleva un mensaje de suma importancia para alguien de nuestro mundo. Cleveland intentará ayudarla a encontrar a quien busca y a volver a su mundo antes de que los malvados scrunts la encuentren a ella.",
+    "genres": [
+      "Drama",
+      "Fantasía",
+      "Misterio"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0452637",
+    "trailers": [
+      {
+        "source": "K5L_ru2QkUY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La joven del agua",
+        "description": "Asi se hizo LA JOVEN DEL AGUA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "j_EfR05ku4Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lady in the Water (2006) Trailer"
+      },
+      {
+        "source": "cT8qbVVU4HI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lady In The Water Trailer [HD]"
+      },
+      {
+        "source": "_X89TW3rUVg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Lady in the Water (2006) Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "K5L_ru2QkUY",
+        "title": "Making Of — La joven del agua",
+        "description": "Asi se hizo LA JOVEN DEL AGUA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "j_EfR05ku4Q",
+        "title": "Lady in the Water (2006) Trailer"
+      },
+      {
+        "ytId": "cT8qbVVU4HI",
+        "title": "Lady In The Water Trailer [HD]"
+      },
+      {
+        "ytId": "_X89TW3rUVg",
+        "title": "Lady in the Water (2006) Teaser"
+      }
+    ]
+  }
+}

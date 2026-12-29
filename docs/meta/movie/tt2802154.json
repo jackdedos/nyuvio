@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt2802154",
+    "type": "movie",
+    "name": "Leviatán",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yDFHS1iXHd0bpoHJB70Z4mQkEMJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ycOp8gMtlfW7pDPL1YiejU1DVn4.jpg",
+    "releaseInfo": "2014",
+    "description": "Kolia vive en un pueblito a orillas del mar de Barents, al norte de Rusia. Tiene un taller de mecánica al lado de su casa, en donde vive con su joven esposa, Lylia, y su hijo Romka, fruto de una relación anterior. El alcalde del pueblo, Vadim Sergeyich, desea apropiarse del terreno de Kolia, de su casa y su taller para realizar sus proyectos. Primero intenta comprar el terreno, pero Kolia no soporta la idea de perder todo lo que posee; no solamente el terreno, sino la belleza que le rodea desde que nació.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt2802154",
+    "trailers": [
+      {
+        "source": "I8s0MB3xfeY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Leviatán",
+        "description": "Asi se hizo LEVIATAN (2014) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1uywipZrLf0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LEVIATÁN Trailer subtitulado"
+      },
+      {
+        "source": "2oo7H25kirk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "kJTZmcDLT3I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Leviathan (ЛЕВИАФАН) | Official Trailer | Streaming on Klassiki"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "I8s0MB3xfeY",
+        "title": "Making Of — Leviatán",
+        "description": "Asi se hizo LEVIATAN (2014) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1uywipZrLf0",
+        "title": "LEVIATÁN Trailer subtitulado"
+      },
+      {
+        "ytId": "2oo7H25kirk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "kJTZmcDLT3I",
+        "title": "Leviathan (ЛЕВИАФАН) | Official Trailer | Streaming on Klassiki"
+      }
+    ]
+  }
+}

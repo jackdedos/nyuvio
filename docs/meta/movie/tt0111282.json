@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0111282",
+    "type": "movie",
+    "name": "Stargate. Puerta a las estrellas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3mKvXGYCjoSv3FJN85iislnlD1d.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/s2bqHApZlliCuwgyHod0qucrYqZ.jpg",
+    "releaseInfo": "1994",
+    "description": "Un coronel y un científico, movidos por distintos intereses, investigan el misterioso hallazgo en unas excavaciones de un extraño artefacto al que llaman \"Puerta de las Estrellas\". Acompañados de un equipo de reconocimiento, atraviesan la Puerta y son transportados a un lejano planeta.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0111282",
+    "trailers": [
+      {
+        "source": "X4hYa8AX3DY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Stargate. Puerta a las estrellas",
+        "description": "Asi se hizo STARGATE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "c3sgzrgpn8s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "qxSkOeZvhq0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ambushed!"
+      },
+      {
+        "source": "fWPITE2s58A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Taken Before Ra"
+      },
+      {
+        "source": "xBW1LdDzjWk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Going Through The Stargate"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "X4hYa8AX3DY",
+        "title": "Making Of — Stargate. Puerta a las estrellas",
+        "description": "Asi se hizo STARGATE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "c3sgzrgpn8s",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "qxSkOeZvhq0",
+        "title": "Ambushed!"
+      },
+      {
+        "ytId": "fWPITE2s58A",
+        "title": "Taken Before Ra"
+      },
+      {
+        "ytId": "xBW1LdDzjWk",
+        "title": "Going Through The Stargate"
+      }
+    ]
+  }
+}

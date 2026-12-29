@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt7204348",
+    "type": "movie",
+    "name": "El Ángel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oX0CwV677gyZFApZxTkAWcBcyOE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gRxlzFYDKdzNnhu8OFIKm3i9b6f.jpg",
+    "releaseInfo": "2018",
+    "description": "Carlitos es un joven de diecisiete años con fama de estrella de cine, rizos rubios y cara de bebé. Ya en su primera adolescencia manifestó su verdadera vocación: ser un ladrón. Cuando conoce a Ramón en su nueva escuela, Carlitos se siente inmediatamente atraído por él y quiere llamar su atención. Juntos se embarcarán en un viaje de descubrimientos, amor y crimen. Debido a su apariencia angelical, la prensa llama a Carlitos \"El ángel de la muerte\". Llama la atención por su belleza, y se convierte en una celebridad de la noche a la mañana. En total se cree que cometió más de cuarenta robos y once asesinatos. Hoy, después de más de cuarenta y cinco años en la cárcel, Carlos Robledo Puch es el preso que más tiempo lleva en prisión en la historia de Argentina.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt7204348",
+    "trailers": [
+      {
+        "source": "n7RV5vZviy4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El Ángel",
+        "description": "Asi se hizo EL ANGEL de Luis Ortega (Making Of)"
+      },
+      {
+        "source": "bpd7pEEhHr0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El ANGEL | TRAILER OFICIAL | 9 DE AGOSOTO - SOLO EN CINES"
+      },
+      {
+        "source": "nJ9hnMPQKwY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "US Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n7RV5vZviy4",
+        "title": "Making Of — El Ángel",
+        "description": "Asi se hizo EL ANGEL de Luis Ortega (Making Of)"
+      },
+      {
+        "ytId": "bpd7pEEhHr0",
+        "title": "El ANGEL | TRAILER OFICIAL | 9 DE AGOSOTO - SOLO EN CINES"
+      },
+      {
+        "ytId": "nJ9hnMPQKwY",
+        "title": "US Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0115536",
+    "type": "movie",
+    "name": "El amor perjudica seriamente la salud",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ytw0cAAowy6JxHfzKrKmqPTfTeK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gYF5RQCdLiG7fSwID6ZG46F5Pe2.jpg",
+    "releaseInfo": "1997",
+    "description": "Madrid, 1965. Cuando los Beatles llegan a la ciudad, Diana hace lo imposible con tal de conocerlos.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0115536",
+    "trailers": [
+      {
+        "source": "igVwS37vXz0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El amor perjudica seriamente la salud",
+        "description": "Asi se hizo EL AMOR PERJUDICA SERIAMENTE LA SALUD (Making Of subtitulado al español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "igVwS37vXz0",
+        "title": "Making Of — El amor perjudica seriamente la salud",
+        "description": "Asi se hizo EL AMOR PERJUDICA SERIAMENTE LA SALUD (Making Of subtitulado al español)"
+      }
+    ]
+  }
+}

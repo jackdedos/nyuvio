@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0976051",
+    "type": "movie",
+    "name": "The Reader (El lector)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yTBpNKiogOofKxTSmNorKK7sjYm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/waMGsUEoHfYj3A1uRMUUgpBa71d.jpg",
+    "releaseInfo": "2008",
+    "description": "Alemania después de la II Guerra Mundial. Michael Berg (David Kross), un chico de 15 años, pierde el conocimiento mientras regresa del colegio. Hanna Schmitz (Kate Winslet), una mujer seria y reservada que le dobla la edad, lo recoge y lo lleva a su casa. Entre ambos surge un apasionado y secreto idilio que se ve interrumpido por la misteriosa desaparición de Hanna. Ocho años más tarde, siendo estudiante de Derecho, Michael vuelve a verla, pero en una situación que nunca hubiera podido imaginar.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0976051",
+    "trailers": [
+      {
+        "source": "L_GlB7NeaB0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Reader (El lector) (Entrevistas)",
+        "description": "Asi se hizo THE READER (EL LECTOR) (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "msJRhjI7UGU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER EL LECTOR (THE READER) ESPAÑOL"
+      },
+      {
+        "source": "JA1J2WmFGUw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Reader (2008) official trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "L_GlB7NeaB0",
+        "title": "Making Of — The Reader (El lector) (Entrevistas)",
+        "description": "Asi se hizo THE READER (EL LECTOR) (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "msJRhjI7UGU",
+        "title": "TRAILER EL LECTOR (THE READER) ESPAÑOL"
+      },
+      {
+        "ytId": "JA1J2WmFGUw",
+        "title": "The Reader (2008) official trailer HD"
+      }
+    ]
+  }
+}

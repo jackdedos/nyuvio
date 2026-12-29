@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0242252",
+    "type": "movie",
+    "name": "El misterio del collar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qfnSgyvwJu17b7nIWEo2nzj3SEI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/woxo93Jbp2B5wfd4zfS6B2phJNW.jpg",
+    "releaseInfo": "2001",
+    "description": "Drama romántico de época basado en la historia real de Jeanne De La Motte Valois. Una historia de seducción, poder y venganza ambientada en el siglo XVIII. El padre de Jeanne de Valois fue asesinado por orden de Luis XVI en 1767; su madre murió al año siguiente y su familia desposeída de todos sus títulos. Ahora, veinte años después, reaparece en París, casada con el mujeriego Conde de la Motte. Su venganza contra la familia Real se urdirá en torno a sus dos mejores armas: su extraordinaria inteligencia y una belleza sin par en toda la corte",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Romance"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0242252",
+    "trailers": [
+      {
+        "source": "nrNP2qdXnLY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El misterio del collar (Parte 1/2, Doblado)",
+        "description": "Asi se hizo EL MISTERIO DEL COLLAR - Parte 1/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "RKvSJTpGTHA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El misterio del collar (Parte 2/2, Doblado)",
+        "description": "Asi se hizo EL MISTERIO DEL COLLAR - Parte 2/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "g45P9vNp5Mc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Affair of the Necklace - Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nrNP2qdXnLY",
+        "title": "Making Of — El misterio del collar (Parte 1/2, Doblado)",
+        "description": "Asi se hizo EL MISTERIO DEL COLLAR - Parte 1/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "RKvSJTpGTHA",
+        "title": "Making Of — El misterio del collar (Parte 2/2, Doblado)",
+        "description": "Asi se hizo EL MISTERIO DEL COLLAR - Parte 2/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "g45P9vNp5Mc",
+        "title": "Affair of the Necklace - Original Theatrical Trailer"
+      }
+    ]
+  }
+}

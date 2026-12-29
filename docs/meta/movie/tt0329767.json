@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0329767",
+    "type": "movie",
+    "name": "Wilbur se quiere suicidar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4l8P4TBbW3KoFCHWz1EmZm42LhH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2bCcbNyB1g5F8CXqABo0JsNig73.jpg",
+    "releaseInfo": "2002",
+    "description": "Una extraña comedia acerca de dos hermanos. Uno, Wilbur, se quiere suicidar, y el otro, Harbour, trata de evitarlo. Cuando su padre muere, les deja su librería, y conocen una mujer que les hará la vida un poco mejor pero que también les traerá nuevos problemas.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0329767",
+    "trailers": [
+      {
+        "source": "rI0l69kghn4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Wilbur se quiere suicidar (Entrevistas + Rodaje)",
+        "description": "Asi se hizo WILBUR SE QUIERE SUICIDAR (Entrevistas + Detrás de las Cámaras subtituladas en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rI0l69kghn4",
+        "title": "Making Of — Wilbur se quiere suicidar (Entrevistas + Rodaje)",
+        "description": "Asi se hizo WILBUR SE QUIERE SUICIDAR (Entrevistas + Detrás de las Cámaras subtituladas en español)"
+      }
+    ]
+  }
+}

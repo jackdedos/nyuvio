@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0112642",
+    "type": "movie",
+    "name": "Casper",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2ah8fNJFZVU3vcXhU5xfAYi2eym.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sQPckU0TfSeYIlUneHfIXwzQC2f.jpg",
+    "releaseInfo": "1995",
+    "description": "La señora Crittenden contrata al doctor Harvey, para que libere la mansión de Whipstaff de los cuatro fantasmas que la habitan. Látigo, Tufo y Gordy no toleran a los mortales dentro de la casa y tienen un sentido del humor tan negro que ahuyenta a los más atrevidos. Su sobrino Casper, en cambio, es un joven amistoso que está harto de sus tíos. Harvey se presenta en la mansión con su hija Kat, una soñadora adolescente. Ella y Casper simpatizan inmediatamente, a pesar de que ambos tienen problemas para relacionarse. De Casper huye todo el mundo porque es un fantasma, y de Kat, en cuanto se enteran de la profesión de su padre. El fantasma y la joven son dos almas gemelas que entran en continuo conflicto con sus respectivos parientes por cualquier cosa.",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0112642",
+    "trailers": [
+      {
+        "source": "ZaC38tAjVTo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Casper",
+        "description": "Asi se hizo CASPER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "kRX7PPqbKaQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Trailer"
+      },
+      {
+        "source": "2YMCaQmQsyI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Casper's Breakfast Gets Derailed! - Extended Preview"
+      },
+      {
+        "source": "33Ioa89EfNk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Can I Keep You?\""
+      },
+      {
+        "source": "1RM2TV4vDUY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZaC38tAjVTo",
+        "title": "Making Of — Casper",
+        "description": "Asi se hizo CASPER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "kRX7PPqbKaQ",
+        "title": "30th Anniversary Trailer"
+      },
+      {
+        "ytId": "2YMCaQmQsyI",
+        "title": "Casper's Breakfast Gets Derailed! - Extended Preview"
+      },
+      {
+        "ytId": "33Ioa89EfNk",
+        "title": "\"Can I Keep You?\""
+      },
+      {
+        "ytId": "1RM2TV4vDUY",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

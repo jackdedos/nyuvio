@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0374180",
+    "type": "movie",
+    "name": "Romasanta: la caza de la bestia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pAmHnv1ofZ8N5RrqHZrdhN3YBIR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cyVJTvrWYEmTNJRV0Fc1iGcUArD.jpg",
+    "releaseInfo": "2004",
+    "description": "Galicia, 1850. La aparición de numerosos cadáveres hace surgir la leyenda del hombre lobo. Bárbara vive con su hermana Josefa en las afueras del pueblo. Manuel, un vendedor ambulante y amor secreto de Josefa, protege a las mujeres. Un día Manuel lleva a Josefa a la ciudad; cuando vuelve en busca de Bárbara, ésta empieza a sospechar de él. ¿Por qué Manuel no tiene ningún miedo a cruzar el bosque? ¿Qué esconde en su viejo carromato?",
+    "genres": [
+      "Acción",
+      "Terror"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0374180",
+    "trailers": [
+      {
+        "source": "oqLqR0QW5Os",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Romasanta: la caza de la bestia",
+        "description": "Asi se hizo ROMASANTA (Making Of en castellano)"
+      },
+      {
+        "source": "YE29iH-LEQ8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Romasanta - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oqLqR0QW5Os",
+        "title": "Making Of — Romasanta: la caza de la bestia",
+        "description": "Asi se hizo ROMASANTA (Making Of en castellano)"
+      },
+      {
+        "ytId": "YE29iH-LEQ8",
+        "title": "Romasanta - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0080455",
+    "type": "movie",
+    "name": "Granujas a todo ritmo (The Blues Brothers)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rAeF8BlfaWnOBBI52x4hYztiDxY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bk2fTuIhQIvdAA3RbnrnvLvuaTc.jpg",
+    "releaseInfo": "1980",
+    "description": "Tras pasar años en la cárcel por robo a mano armada, Jake Blues es puesto en libertad por buen comportamiento. Sale de prisión vestido de la misma forma en la que entró: traje y sombrero negro y gafas oscuras. En la puerta le espera su hermano Elwood vestido de idéntica manera. Ahora, el único hogar que conocieron está en peligro. El orfelinato de Santa Elena necesita una gran cantidad de dinero. Los hermanos se ponen manos a la obra.",
+    "genres": [
+      "Música",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0080455",
+    "trailers": [
+      {
+        "source": "JxV-kUMOtUc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Granujas a todo ritmo (The Blues Brothers) (Parte 1/2)",
+        "description": "Asi se hizo THE BLUES BROTHERS (GRANUJAS A TODO RITMO) Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ioMkB5yxedI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Granujas a todo ritmo (The Blues Brothers) (Parte 2/2)",
+        "description": "Asi se hizo THE BLUES BROTHERS (GRANUJAS A TODO RITMO) Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "qFjB1qCxtfU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Gimme Some Lovin’ Gets Rejected at the Country Bar in 4K HDR"
+      },
+      {
+        "source": "RTXszRHc0qs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Aretha Franklin Sings \"Think\" in 4K HDR"
+      },
+      {
+        "source": "zaCGMiFRJEA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Teaser Trailer"
+      },
+      {
+        "source": "asM2-YAMWxg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JxV-kUMOtUc",
+        "title": "Making Of — Granujas a todo ritmo (The Blues Brothers) (Parte 1/2)",
+        "description": "Asi se hizo THE BLUES BROTHERS (GRANUJAS A TODO RITMO) Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ioMkB5yxedI",
+        "title": "Making Of — Granujas a todo ritmo (The Blues Brothers) (Parte 2/2)",
+        "description": "Asi se hizo THE BLUES BROTHERS (GRANUJAS A TODO RITMO) Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "qFjB1qCxtfU",
+        "title": "Gimme Some Lovin’ Gets Rejected at the Country Bar in 4K HDR"
+      },
+      {
+        "ytId": "RTXszRHc0qs",
+        "title": "Aretha Franklin Sings \"Think\" in 4K HDR"
+      },
+      {
+        "ytId": "zaCGMiFRJEA",
+        "title": "Original Theatrical Teaser Trailer"
+      },
+      {
+        "ytId": "asM2-YAMWxg",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

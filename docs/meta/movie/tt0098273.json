@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0098273",
+    "type": "movie",
+    "name": "Melodía de seducción",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p9FecqQhylTZEgzl1nRkoD7LV5O.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/v3QgrH9y2qB9Qk4tBIywd2zpxTx.jpg",
+    "releaseInfo": "1989",
+    "description": "Un hombre aparece muerto en la cama de un tiro en la nuca. Frank (Al Pacino), el policía encargado del caso, sospecha que lo ha asesinado una mujer. Un compañero (John Goodman) que se ocupa de un caso idéntico coincide con su teoría. Las dos víctimas habían puesto sendos anuncios en verso en una revista de contactos. Poco después, otro hombre, que también publicó un anuncio similar en la misma revista, muere del mismo modo que los otros dos. Obviamente sólo hay un camino para llegar hasta el criminal: anunciarse en verso en la misma revista.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0098273",
+    "trailers": [
+      {
+        "source": "6Us3rtn862Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Melodía de seducción",
+        "description": "Asi se hizo MELODIA DE SEDUCCION (Making Of subtitulado en español)"
+      },
+      {
+        "source": "RQNyQ_MdP74",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "PQOabUusW_I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Al Pacino Throws the Killer Out the Window"
+      },
+      {
+        "source": "a1ovghcj8v4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sea of Love (1989) Original Trailer [FHD]"
+      },
+      {
+        "source": "iePm8aBrRbY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Sea of Love 1989 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6Us3rtn862Q",
+        "title": "Making Of — Melodía de seducción",
+        "description": "Asi se hizo MELODIA DE SEDUCCION (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "RQNyQ_MdP74",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "PQOabUusW_I",
+        "title": "Al Pacino Throws the Killer Out the Window"
+      },
+      {
+        "ytId": "a1ovghcj8v4",
+        "title": "Sea of Love (1989) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "iePm8aBrRbY",
+        "title": "Sea of Love 1989 TV trailer"
+      }
+    ]
+  }
+}

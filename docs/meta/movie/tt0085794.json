@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0085794",
+    "type": "movie",
+    "name": "El rey de la comedia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7z5ni7necxkhE2xEodbYB5IyrIP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7Mh1DM4kCMbN93C2MlUavYbH5YM.jpg",
+    "releaseInfo": "1982",
+    "description": "Amarga comedia que narra la historia de Rupert Pupkin, un cómico obsesionado con convertirse en el mejor en su campo. Un día Rupert conoce a su ídolo, Jerry Langford, y le suplica la oportunidad de aparecer en su show, pero éste se la niega. Sin embargo no cejará en su empeño, acechando a Jerry hasta que consiga lo que quiere. Finalmente y con la ayuda de su amiga Masha secuestrarán a Langford para poder conseguir sus propósitos.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0085794",
+    "trailers": [
+      {
+        "source": "HZXIzV8ASAU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El rey de la comedia",
+        "description": "Asi se hizo EL REY DE LA COMEDIA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "0wVhCCo02P4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE KING OF COMEDY -  Trailer ( 1982 )"
+      },
+      {
+        "source": "2iqsuF1PAT0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"The King of Comedy\" (1982 - Martin Scorsese)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HZXIzV8ASAU",
+        "title": "Making Of — El rey de la comedia",
+        "description": "Asi se hizo EL REY DE LA COMEDIA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "0wVhCCo02P4",
+        "title": "THE KING OF COMEDY -  Trailer ( 1982 )"
+      },
+      {
+        "ytId": "2iqsuF1PAT0",
+        "title": "\"The King of Comedy\" (1982 - Martin Scorsese)"
+      }
+    ]
+  }
+}

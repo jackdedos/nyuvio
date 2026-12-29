@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0144214",
+    "type": "movie",
+    "name": "La hija del general",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/imuM9xxClNHYd41EnL6h99Xw4TS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ppXYWZdv0qkr9aIRMLjtJPXDDon.jpg",
+    "releaseInfo": "1999",
+    "description": "Un tenaz y astuto oficial de élite de la división de Investigación Criminal del ejército estadounidense recibe una nueva misión: encontrar, junto con una colega, al asesino de la hija de un famoso general, que tenía cargo de capitán. Podrá arrestar a cualquier miembro del Ejército sobre el que recaigan sus sospechas, pero el asunto se complica cuando van descubriendo que la vida privada de la muerta hace sospechosos a todos los residentes de Fort MacCullam: desde el propio padre, pasando por su fiel ayudante y amigo, hasta el oficial de mando.",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0144214",
+    "trailers": [
+      {
+        "source": "QhUZ-Xd6cmY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La hija del general",
+        "description": "Asi se hizo LA HIJA DEL GENERAL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "k1MQqkCA484",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The General's Daughter - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QhUZ-Xd6cmY",
+        "title": "Making Of — La hija del general",
+        "description": "Asi se hizo LA HIJA DEL GENERAL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "k1MQqkCA484",
+        "title": "The General's Daughter - Trailer"
+      }
+    ]
+  }
+}

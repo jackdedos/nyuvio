@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0079641",
+    "type": "movie",
+    "name": "Nosferatu. Vampiro de la noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ej8BnlGwoiWmugLLsNrRUdjCm4t.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uHudMff1vp2GDXqHD8QOA78QpNW.jpg",
+    "releaseInfo": "1979",
+    "description": "Jonathan Harker viaja desde Wismar a Transilvania, al castillo del legendario conde Drácula, con el fin de venderle una mansión en su ciudad. Atraído por una fotografía de Lucy, la mujer de Harker, Nosferatu parte inmediatamente hacia Wismar, llevando con él muerte y el horror.",
+    "genres": [
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0079641",
+    "trailers": [
+      {
+        "source": "PzkkgGLjZTg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Nosferatu. Vampiro de la noche",
+        "description": "Asi se hizo NOSFERATU de WERNER HERZOG (Making Of subtitulado al español)"
+      },
+      {
+        "source": "fnJqLNGBAPc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "S1Rachk7ipI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "LGq5n42UzQM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "jweLDWGtRXs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Oldest Remedy"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PzkkgGLjZTg",
+        "title": "Making Of — Nosferatu. Vampiro de la noche",
+        "description": "Asi se hizo NOSFERATU de WERNER HERZOG (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "fnJqLNGBAPc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "S1Rachk7ipI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "LGq5n42UzQM",
+        "title": "Clip"
+      },
+      {
+        "ytId": "jweLDWGtRXs",
+        "title": "The Oldest Remedy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0309820",
+    "type": "movie",
+    "name": "Lutero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v2GbI4Suk9u6gvOSFZTL9svusjY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5tsQ6QrKa7to3S2DCosSOYrJ6OE.jpg",
+    "releaseInfo": "2003",
+    "description": "Alemania, principios del XVI. Martín Lutero fue un monje agustino que provocó un cisma dentro de la Cristiandad. En el monasterio, una detenida y reflexiva lectura de la Biblia, lo lleva replantearse algunas cuestiones. En 1517, cuelga en la puerta de la iglesia de Wittenberg sus 95 tesis, que, además de negar algunos dogmas, condenaban las bulas de indulgencia que la Iglesia vendía para recaudar fondos para la construcción de la Basílica de San Pedro del Vaticano. Llevado ante la Dieta Imperial de Wörms, Lutero se niega a retractarse, a menos que puedan probar, basándose en la Biblia, que sus tesis son falsas. A continuación es acusado de herejía y excomulgado por el Papa León X. En esta situación se ve obligado a escapar y vive como un proscrito mientras traduce el Nuevo Testamento del latín al alemán. La postura desafiante de Lutero anima a los campesinos a rebelarse contra los señores y a quemar iglesias. (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0309820",
+    "trailers": [
+      {
+        "source": "uaG4rFm_mDc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lutero",
+        "description": "Asi se hizo LUTERO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "9W-ZtYIg62E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Lutero [Trailer subtitulado]"
+      },
+      {
+        "source": "Oe84Aolmmcg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Luther Official Trailer #1 - Alfred Molina Movie (2003) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uaG4rFm_mDc",
+        "title": "Making Of — Lutero",
+        "description": "Asi se hizo LUTERO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "9W-ZtYIg62E",
+        "title": "Lutero [Trailer subtitulado]"
+      },
+      {
+        "ytId": "Oe84Aolmmcg",
+        "title": "Luther Official Trailer #1 - Alfred Molina Movie (2003) HD"
+      }
+    ]
+  }
+}

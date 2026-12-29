@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0087469",
+    "type": "movie",
+    "name": "Indiana Jones y el templo maldito",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tLEaz41vKyKY7AgCTGgijLGWzbk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f133nWlU6yUkZqqwcCXCbTEJWHr.jpg",
+    "releaseInfo": "1984",
+    "description": "1935. Shanghai. El intrépido arqueólogo Indiana Jones, tras meterse en jaleos en un local nocturno, consigue escapar junto a una bella cantante y su joven acompañante. Tras un accidentado vuelo, los tres acaban en la India, donde intentarán ayudar a los habitantes de un pequeño poblado, cuyos niños han sido raptados.",
+    "genres": [
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0087469",
+    "trailers": [
+      {
+        "source": "OwyTaJBVkNA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Indiana Jones y el templo maldito",
+        "description": "Asi se hizo INDIANA JONES Y EL TEMPLO MALDITO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "EdRx5HPYnlQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer en castellano de Indiana Jones y el templo maldito 1984"
+      },
+      {
+        "source": "WBdyLyijZhU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "0siM-NbQAKM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Indiana Jones and the Temple of Doom (1984) Original Trailer [FHD]"
+      },
+      {
+        "source": "_g-LYqYL3OY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Indiana Jones and the Temple of Doom ≣ 1984 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OwyTaJBVkNA",
+        "title": "Making Of — Indiana Jones y el templo maldito",
+        "description": "Asi se hizo INDIANA JONES Y EL TEMPLO MALDITO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "EdRx5HPYnlQ",
+        "title": "Trailer en castellano de Indiana Jones y el templo maldito 1984"
+      },
+      {
+        "ytId": "WBdyLyijZhU",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "0siM-NbQAKM",
+        "title": "Indiana Jones and the Temple of Doom (1984) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "_g-LYqYL3OY",
+        "title": "Indiana Jones and the Temple of Doom ≣ 1984 ≣ Trailer"
+      }
+    ]
+  }
+}

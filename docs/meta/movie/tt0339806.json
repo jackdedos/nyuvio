@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0339806",
+    "type": "movie",
+    "name": "Torremolinos 73",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6lyeXgjOHYG81LxIebSJ9byrEMi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eiLMrtjnMO4IDnYrXkfVQzOqp7r.jpg",
+    "releaseInfo": "2003",
+    "description": "España, años 70. Alfredo López está casado con Carmen, peluquera y esposa fiel. Cuando empieza a irle mal su trabajo de vendedor de enciclopedias a domicilio, se les presenta la oportunidad de ganar dinero haciendo películas eróticas en Super-8, que se exportarán a los países escandinavos bajo la forma de una falsa enciclopedia sobre la reproducción en el mundo.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0339806",
+    "trailers": [
+      {
+        "source": "f_HFAboTpO4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Torremolinos 73",
+        "description": "Asi se hizo TORREMOLINOS 73 (Making Of en castellano)"
+      },
+      {
+        "source": "u0T1lUZwNoE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Torremolinos 73"
+      },
+      {
+        "source": "EOMdJmeKCTo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Torremolinos 73 (2003) - Trailer HQ - English Subtitles"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f_HFAboTpO4",
+        "title": "Making Of — Torremolinos 73",
+        "description": "Asi se hizo TORREMOLINOS 73 (Making Of en castellano)"
+      },
+      {
+        "ytId": "u0T1lUZwNoE",
+        "title": "Trailer Torremolinos 73"
+      },
+      {
+        "ytId": "EOMdJmeKCTo",
+        "title": "Torremolinos 73 (2003) - Trailer HQ - English Subtitles"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0386117",
+    "type": "movie",
+    "name": "Donde viven los monstruos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4TYxogMbzDSkzL4t49IAIwoHJ58.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7Z7OjSKXalRXbxRKo38RiepHWNI.jpg",
+    "releaseInfo": "2009",
+    "description": "Una adaptación del cuento clásico infantil de Maurice Sendak, donde Max, un niño desobediente enviado a la cama sin cenar, crea su propio mundo - un bosque habitado por feroces criaturas salvajes que corona a Max como su gobernante.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0386117",
+    "trailers": [
+      {
+        "source": "e1PjjCsS-f8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Donde viven los monstruos",
+        "description": "Asi se hizo DONDE VIVEN LOS MONSTRUOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "gPkeNzWT6Yo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Donde viven los monstruos (2009) - Trailer Oficial Español"
+      },
+      {
+        "source": "G6DD3K86X8k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      },
+      {
+        "source": "hcBPzqxBnRU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer # 1"
+      },
+      {
+        "source": "LMqziGZmg8I",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot 15"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "e1PjjCsS-f8",
+        "title": "Making Of — Donde viven los monstruos",
+        "description": "Asi se hizo DONDE VIVEN LOS MONSTRUOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "gPkeNzWT6Yo",
+        "title": "Donde viven los monstruos (2009) - Trailer Oficial Español"
+      },
+      {
+        "ytId": "G6DD3K86X8k",
+        "title": "Trailer #2"
+      },
+      {
+        "ytId": "hcBPzqxBnRU",
+        "title": "Trailer # 1"
+      },
+      {
+        "ytId": "LMqziGZmg8I",
+        "title": "TV Spot 15"
+      }
+    ]
+  }
+}

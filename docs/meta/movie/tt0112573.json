@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0112573",
+    "type": "movie",
+    "name": "Braveheart",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cDMYybBU4COJfTwcPgnihwY5EiP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vXhTr0cN54R0TbSD9iG5cuAEWcT.jpg",
+    "releaseInfo": "1995",
+    "description": "¿Qué clase de hombre desafiaría a un rey? 'Braveheart' es una historia épica medieval sobre la independencia de Escocia en el siglo XIII, basada en la leyenda de William Wallace, un montañés escocés que arrastra a su clan a luchar contra la tiranía del rey Eduardo I de Inglaterra. Después del brutal asesinato de su joven esposa por los ingleses, Wallace sólo busca venganza. Hambrientos y en inferior número, Wallace lidera a los patriotas escoceses y consigue organizar un ejército de guerreros sedientos de libertad logrando recuperar con ello el espíritu que haría a Escocia libre para siempre.",
+    "genres": [
+      "Historia",
+      "Drama",
+      "Bélica",
+      "Acción"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0112573",
+    "trailers": [
+      {
+        "source": "iI2_ENo_ihg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Braveheart",
+        "description": "Asi se hizo BRAVEHEART (Making Of subtitulado al español)"
+      },
+      {
+        "source": "GCwxOPpM8Xw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nunca podran quitarnos nuestra libertad HD (Audio latino) Corazon Valiente - Braveheart"
+      },
+      {
+        "source": "nMft5QDOHek",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Pw93KtPCqdA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "They Will Never Take Our Freedom"
+      },
+      {
+        "source": "WtO3CsleMDg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer: Braveheart (1995)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iI2_ENo_ihg",
+        "title": "Making Of — Braveheart",
+        "description": "Asi se hizo BRAVEHEART (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "GCwxOPpM8Xw",
+        "title": "Nunca podran quitarnos nuestra libertad HD (Audio latino) Corazon Valiente - Braveheart"
+      },
+      {
+        "ytId": "nMft5QDOHek",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Pw93KtPCqdA",
+        "title": "They Will Never Take Our Freedom"
+      },
+      {
+        "ytId": "WtO3CsleMDg",
+        "title": "Official Trailer: Braveheart (1995)"
+      }
+    ]
+  }
+}

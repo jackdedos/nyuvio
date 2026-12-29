@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0089885",
+    "type": "movie",
+    "name": "Re-Animator",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zUwzx9mKVugyjYyTNzKhBscscT3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xxBV7ZyywpBBEdQbuen7Rp3RIIp.jpg",
+    "releaseInfo": "1985",
+    "description": "Herbert West estudia en Europa métodos regenerativos junto a un conocido científico, que muere en extrañas circunstancias. Herbert viaja a EEUU, donde se matricula en la Miskatonic University. Allí continúa con sus experimentos, que tienen la intención de alcanzar la fórmula que permita reanimar los muertos. Su compañero de piso Dan y la novia de éste, Megan, se verán envueltos en el macabro proyecto.",
+    "genres": [
+      "Ciencia ficción",
+      "Comedia",
+      "Terror"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0089885",
+    "trailers": [
+      {
+        "source": "IQWJjvQoKf0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Re-Animator (Entrevistas)",
+        "description": "Asi se hizo RE-ANIMATOR (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "wLJ8Z3PDEGU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IQWJjvQoKf0",
+        "title": "Making Of — Re-Animator (Entrevistas)",
+        "description": "Asi se hizo RE-ANIMATOR (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "wLJ8Z3PDEGU",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

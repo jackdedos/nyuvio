@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt9173002",
+    "type": "movie",
+    "name": "El asesino de los caprichos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pouCFm3zKwwoBY3FwZIqGXCGhXQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cmrYrJwDifbyzNwYymQidNMbnFm.jpg",
+    "releaseInfo": "2019",
+    "description": "Madrid, España. Un misterioso asesino en serie asesina a coleccionistas de arte y utiliza sus cuerpos para reproducir escenas de «Los caprichos», una famosa serie de dibujos obra del pintor español Francisco de Goya.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "5.0",
+    "imdb_id": "tt9173002",
+    "trailers": [
+      {
+        "source": "6lNx4VSvW3M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El asesino de los caprichos",
+        "description": "Asi se hizo EL ASESINO DE LOS CAPRICHOS (Making Of en español)"
+      },
+      {
+        "source": "fraThrpRgTc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6lNx4VSvW3M",
+        "title": "Making Of — El asesino de los caprichos",
+        "description": "Asi se hizo EL ASESINO DE LOS CAPRICHOS (Making Of en español)"
+      },
+      {
+        "ytId": "fraThrpRgTc",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

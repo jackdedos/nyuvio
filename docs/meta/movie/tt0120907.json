@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0120907",
+    "type": "movie",
+    "name": "eXistenZ",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lSSeDs0egzkWMDO47gUywtJiC0d.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vgPBS3To8IuQ1sY1l9G97dqcsq2.jpg",
+    "releaseInfo": "1999",
+    "description": "Refleja una sociedad en la que los diseñadores de juegos son venerados como ídolos y los jugadores pueden entrar orgánicamente en los juegos. Alegra Geller es la autora eXistenZ, el juego más original, que impide a los usuarios distinguir los límites entre la realidad y la fantasía.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0120907",
+    "trailers": [
+      {
+        "source": "y_fBnIgQ3Xc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — eXistenZ",
+        "description": "Asi se hizo EXISTENZ (Making Of subtitulado al español)"
+      },
+      {
+        "source": "DZZJrQc-wtw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Vinegar Syndrome 4K Ultra HD + Blu-ray Promo Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "y_fBnIgQ3Xc",
+        "title": "Making Of — eXistenZ",
+        "description": "Asi se hizo EXISTENZ (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "DZZJrQc-wtw",
+        "title": "Vinegar Syndrome 4K Ultra HD + Blu-ray Promo Trailer"
+      }
+    ]
+  }
+}

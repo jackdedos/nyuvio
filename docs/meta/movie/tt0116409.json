@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0116409",
+    "type": "movie",
+    "name": "Los demonios de la noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sSA0bmScT6gOjYp18IS5EEFijhv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kM2RkLCt3ElQ2NfHgw1CzZXRGfZ.jpg",
+    "releaseInfo": "1996",
+    "description": "Hacia finales de 1890, la llegada del ingeniero John Patterson (Val Kilmer) a tierras africanas acelera la construcción del ferrocaril. Además, los trabajadores africanos le consideran un héroe, desde que Patterson cazara a un león de un solo disparo, algo que sólo es capaz de hacer el legendario cazador Charles Remington (Michael Douglas). Cuando parece que las obras van viento en popa, se presentan Fantasma y Oscuridad, dos leones devoradores de hombres. Entonces Patterson y Remington deberán unirse para poder acabar con ellos.",
+    "genres": [
+      "Aventura",
+      "Suspense",
+      "Historia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0116409",
+    "trailers": [
+      {
+        "source": "yfAlu86AKRU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los demonios de la noche (Detrás de las cámaras)",
+        "description": "Detrás de las cámaras de LOS DEMONIOS DE LA NOCHE"
+      },
+      {
+        "source": "jGsiY-2CkPU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ghost and the Darkness 1996 Trailer | Michael Douglas | Val Kilmer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yfAlu86AKRU",
+        "title": "Making Of — Los demonios de la noche (Detrás de las cámaras)",
+        "description": "Detrás de las cámaras de LOS DEMONIOS DE LA NOCHE"
+      },
+      {
+        "ytId": "jGsiY-2CkPU",
+        "title": "The Ghost and the Darkness 1996 Trailer | Michael Douglas | Val Kilmer"
+      }
+    ]
+  }
+}

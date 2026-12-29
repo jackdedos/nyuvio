@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0448011",
+    "type": "movie",
+    "name": "Señales del futuro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fnxcYzU6EPzTNNKefEp0mEqTAlF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oZqounvawm4hDxpDGDHLmVBGJBr.jpg",
+    "releaseInfo": "2009",
+    "description": "Durante la inauguración de un nuevo colegio, los estudiantes guardan en una cápsula del tiempo varios objetos. Lucinda, una de las niñas, guarda un papel en el que ha escrito extraños números. Cincuenta años después, la cápsula del tiempo es desenterrada, el hijo de un profesor de astronomía viudo, recibe la misteriosa nota de Lucinda. John descubrirá enseguida que esos números esconden predicciones escalofriantes, algunas de las cuales ya han sucedido mientras que otras aún no.",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0448011",
+    "trailers": [
+      {
+        "source": "kDZKXB1Q-Rg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Señales del futuro",
+        "description": "Asi se hizo SEÑALES DEL FUTURO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "A2oDiEVXuDo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Knowing - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kDZKXB1Q-Rg",
+        "title": "Making Of — Señales del futuro",
+        "description": "Asi se hizo SEÑALES DEL FUTURO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "A2oDiEVXuDo",
+        "title": "Knowing - Trailer"
+      }
+    ]
+  }
+}

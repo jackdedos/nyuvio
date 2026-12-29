@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0482925",
+    "type": "movie",
+    "name": "De Profundis",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oVhNggoY6AIiMeqwN8zhLEiLzAn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2KXRhMUGxQaGf2PqcHBuoBXxOUk.jpg",
+    "releaseInfo": "2007",
+    "description": "Había una vez una casa en el medio del mar, donde una mujer esperaba tocando un violonchelo melancólico. Aguardaba a su amado, un pintor que siempre quiso ser marinero para navegar entre las medusas, las estrellas de mar y los peces de mil colores que soñaba en sus cuadros. Su fascinación le llevó a emprender un viaje en el que descubrir la emocionante belleza y los misterios de las profundidades, pero tras el que ninguno de los dos sabía si algún día podrían volver a encontrarse. Un viaje al fondo del mar. Un sueño en imágenes. Una historia de amor. Un poema animado.",
+    "genres": [
+      "Animación",
+      "Música"
+    ],
+    "imdbRating": "4.7",
+    "imdb_id": "tt0482925",
+    "trailers": [
+      {
+        "source": "6gY57WbsoCk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — De Profundis",
+        "description": "Asi se hizo DE PROFUNDIS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "vyhakiu4ftE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "De profundis, de Miguelanxo Prado (nuevo)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6gY57WbsoCk",
+        "title": "Making Of — De Profundis",
+        "description": "Asi se hizo DE PROFUNDIS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "vyhakiu4ftE",
+        "title": "De profundis, de Miguelanxo Prado (nuevo)"
+      }
+    ]
+  }
+}

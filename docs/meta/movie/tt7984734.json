@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt7984734",
+    "type": "movie",
+    "name": "El faro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/atwJGO4Ks8k9aUcGN968YFvnwbB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sYLzRuEcwSz0L1Z92wQNrETHU9O.jpg",
+    "releaseInfo": "2019",
+    "description": "Ambientada a finales del siglo XIX, cuenta la historia de dos fareros que trabajan juntos en una misteriosa isla perdida de Nueva Inglaterra.",
+    "genres": [
+      "Drama",
+      "Fantasía",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt7984734",
+    "trailers": [
+      {
+        "source": "osyb521uPhE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El faro (Parte 1/2)",
+        "description": "Asi se hizo EL FARO (2019) de Robert Eggers - PARTE 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "sq--sKvMEHs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El faro (Parte 2/2)",
+        "description": "Asi se hizo EL FARO (2019) de Robert Eggers - PARTE 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "mD00S3sejtU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL FARO - Tráiler 1 (Universal Pictures) - HD"
+      },
+      {
+        "source": "42_UHhpq530",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "Hyag7lR8CPA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ehggjQE4SUE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Sledgehammer\" UK Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "osyb521uPhE",
+        "title": "Making Of — El faro (Parte 1/2)",
+        "description": "Asi se hizo EL FARO (2019) de Robert Eggers - PARTE 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "sq--sKvMEHs",
+        "title": "Making Of — El faro (Parte 2/2)",
+        "description": "Asi se hizo EL FARO (2019) de Robert Eggers - PARTE 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "mD00S3sejtU",
+        "title": "EL FARO - Tráiler 1 (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "42_UHhpq530",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "Hyag7lR8CPA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ehggjQE4SUE",
+        "title": "\"Sledgehammer\" UK Spot"
+      }
+    ]
+  }
+}

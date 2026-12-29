@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0436697",
+    "type": "movie",
+    "name": "The Queen (La Reina)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tdEg7HDTCzdAesfbWT8I8nrh2GV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rGtA5izCGzWHXt3l7sfzv5Vr6xA.jpg",
+    "releaseInfo": "2006",
+    "description": "Relato de los sucesos políticos acaecidos tras la muerte de la princesa Diana. Se centra sobre todo en las conversaciones que mantuvieron la Reina Isabel y el Primer Ministro Tony Blair para llegar a un acuerdo sobre la petición popular de que se celebrara un duelo nacional.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0436697",
+    "trailers": [
+      {
+        "source": "VJ3Ngribd34",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Queen (La Reina)",
+        "description": "HELEN MIRREN y JAMES CROMWELL explican sus técnicas interpretativas en THE QUEEN (V.O.S.E.)"
+      },
+      {
+        "source": "BIvESE9A_gc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Queen - Trailer"
+      },
+      {
+        "source": "DihG44FPuvA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Queen | 'The News Cycle' (HD) - Helen Mirren, James Cromwell | MIRAMAX"
+      },
+      {
+        "source": "mqL42sjb96I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Queen (2006) Official Trailer - Helen Mirren Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VJ3Ngribd34",
+        "title": "Making Of — The Queen (La Reina)",
+        "description": "HELEN MIRREN y JAMES CROMWELL explican sus técnicas interpretativas en THE QUEEN (V.O.S.E.)"
+      },
+      {
+        "ytId": "BIvESE9A_gc",
+        "title": "The Queen - Trailer"
+      },
+      {
+        "ytId": "DihG44FPuvA",
+        "title": "The Queen | 'The News Cycle' (HD) - Helen Mirren, James Cromwell | MIRAMAX"
+      },
+      {
+        "ytId": "mqL42sjb96I",
+        "title": "The Queen (2006) Official Trailer - Helen Mirren Movie HD"
+      }
+    ]
+  }
+}

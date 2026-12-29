@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0137363",
+    "type": "movie",
+    "name": "Arlington Road, temerás a tu vecino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fK732heuPYWMzW5vlYrC2oUR5vH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fejBH0x6Tn5UE7phdOMz2drp3jB.jpg",
+    "releaseInfo": "1999",
+    "description": "Atormentados por la muerte de su esposa, Michael y su hijo Grant entablan una gran amistad con sus nuevos vecinos, los Hunts. Pero, a medida que las dos familias se encuentran más unidas, Michael empieza a sospechar que sus vecinos no son quienes dicen ser, que algo tienen que esconder, e incluso llegará a pensar que ellos tienen algo que ver con la muerte de su esposa...",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0137363",
+    "trailers": [
+      {
+        "source": "3f-9qzEm9gM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Arlington Road, temerás a tu vecino (Entrevistas)",
+        "description": "Asi se hizo ARLINGTON ROAD (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "tzzT_Iaw0t8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Arlington Road Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3f-9qzEm9gM",
+        "title": "Making Of — Arlington Road, temerás a tu vecino (Entrevistas)",
+        "description": "Asi se hizo ARLINGTON ROAD (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "tzzT_Iaw0t8",
+        "title": "Arlington Road Trailer"
+      }
+    ]
+  }
+}

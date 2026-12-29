@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "id": "tt0228786",
+    "type": "movie",
+    "name": "Los ríos de color púrpura",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bqZYshYcNIrYA8cQCaST2zZZNn2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1Kzrk49o1oX15yqjWVuGPAEnjgd.jpg",
+    "releaseInfo": "2000",
+    "description": "El mismo día, en dos lugares separados por 300 kilómetros de distancia, a dos policías les asignan investigaciones muy particulares. Pierre Niemans (Jean Reno), un hombre con experiencia y un instinto infalible para los casos criminales, viaja a Guernon, una ciudad universitaria de los Alpes, donde se ha cometido un violento asesinato. Mientras tanto, el joven y solitario Max Kerkerian (Vincent Cassel), un antiguo ladrón de coches cuyo amor al peligro lo llevó a ingresar en la policía, está investigando en Sarzac la profanación de un cementerio, especialmente la tumba de una niña que murió hace veinte años. Inesperadamente, se establece una conexión entre ambos casos.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0228786",
+    "trailers": [
+      {
+        "source": "eEIUNnyftr4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los ríos de color púrpura (Parte 1/3)",
+        "description": "Asi se hizo LOS RIOS DE COLOR PURPURA - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "r0Xlc58rcNQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los ríos de color púrpura (Parte 2/3)",
+        "description": "Asi se hizo LOS RIOS DE COLOR PURPURA - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "OcpnAIiduUo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los ríos de color púrpura (Parte 3/3)",
+        "description": "Asi se hizo LOS RIOS DE COLOR PURPURA - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "dzSrbX8u9q0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Crimson Rivers / Les Rivières pourpres (2000) - Trailer (English subtitles)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eEIUNnyftr4",
+        "title": "Making Of — Los ríos de color púrpura (Parte 1/3)",
+        "description": "Asi se hizo LOS RIOS DE COLOR PURPURA - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "r0Xlc58rcNQ",
+        "title": "Making Of — Los ríos de color púrpura (Parte 2/3)",
+        "description": "Asi se hizo LOS RIOS DE COLOR PURPURA - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "OcpnAIiduUo",
+        "title": "Making Of — Los ríos de color púrpura (Parte 3/3)",
+        "description": "Asi se hizo LOS RIOS DE COLOR PURPURA - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "dzSrbX8u9q0",
+        "title": "The Crimson Rivers / Les Rivières pourpres (2000) - Trailer (English subtitles)"
+      }
+    ]
+  }
+}

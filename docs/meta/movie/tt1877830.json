@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1877830",
+    "type": "movie",
+    "name": "The Batman",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kOD0qxiUmSg7M5LeHNWT6KffsNQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+    "releaseInfo": "2022",
+    "description": "Cuando un asesino se dirige a la élite de Gotham con una serie de maquinaciones sádicas, un rastro de pistas crípticas envía Batman a una investigación en los bajos fondos. A medida que las pruebas comienzan a acercarse a su casa y se hace evidente la magnitud de los planes del autor, Batman debe forjar nuevas relaciones, desenmascarar al culpable y hacer justicia al abuso de poder y la corrupción que durante mucho tiempo han asolado Gotham City.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt1877830",
+    "trailers": [
+      {
+        "source": "_XadFYX23qA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Batman",
+        "description": "Asi se hizo THE BATMAN (2022) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "L6DEcPaNdLs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Batman y Catwoman"
+      },
+      {
+        "source": "IqRRLA6pZvo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      },
+      {
+        "source": "UXGaMIJPg40",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Teaser DC FanDome"
+      },
+      {
+        "source": "vc7_mH2PWHs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official HBO Max Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_XadFYX23qA",
+        "title": "Making Of — The Batman",
+        "description": "Asi se hizo THE BATMAN (2022) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "L6DEcPaNdLs",
+        "title": "Tráiler Batman y Catwoman"
+      },
+      {
+        "ytId": "IqRRLA6pZvo",
+        "title": "Tráiler Oficial"
+      },
+      {
+        "ytId": "UXGaMIJPg40",
+        "title": "Teaser DC FanDome"
+      },
+      {
+        "ytId": "vc7_mH2PWHs",
+        "title": "Official HBO Max Trailer"
+      }
+    ]
+  }
+}

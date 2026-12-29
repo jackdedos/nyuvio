@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt6398184",
+    "type": "movie",
+    "name": "Downton Abbey",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cSZ3S6mCN4gsTQoJztBdHEbDSuD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lgQQ6n1vPw40buW7QGc1DxDzQS9.jpg",
+    "releaseInfo": "2019",
+    "description": "Año 1927. La familia Crawley y su carismática servidumbre se preparan para el momento más crucial de sus vidas. Una visita del rey y la reina de Inglaterra desatará una situación de escándalo, romance e intriga que pondrá en peligro el futuro de Downton... Continuación de la aclamada serie televisiva, 'Downton Abbey'.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Historia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt6398184",
+    "trailers": [
+      {
+        "source": "-vH_svxiiEA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Downton Abbey",
+        "description": "Asi se hizo DOWNTON ABBEY : LA PELICULA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "YPrNs8E-t8E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "DOWNTON ABBEY - Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "source": "tu3mP0c51hE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "fMkiSqBraD0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "TYnITeDfaA4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-vH_svxiiEA",
+        "title": "Making Of — Downton Abbey",
+        "description": "Asi se hizo DOWNTON ABBEY : LA PELICULA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "YPrNs8E-t8E",
+        "title": "DOWNTON ABBEY - Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "tu3mP0c51hE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "fMkiSqBraD0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "TYnITeDfaA4",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

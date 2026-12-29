@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt1861375",
+    "type": "movie",
+    "name": "La guerra de los botones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aIrflAHfv1BTnrS8k1QSoCUKVEK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5li8dEJE67Ahe5j3gZPEY0ZRsgm.jpg",
+    "releaseInfo": "2011",
+    "description": "Los niños de dos aldeas vecinas francesas mantienen una rivalidad eterna que les enfrenta en batallas donde los botones son el precio de la derrota.",
+    "genres": [
+      "Familia",
+      "Aventura"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt1861375",
+    "trailers": [
+      {
+        "source": "yr9uj2Z6M38",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La guerra de los botones",
+        "description": "Asi se hizo LA GUERRA DE LOS BOTONES (2011) (Making Of subtitulado al español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yr9uj2Z6M38",
+        "title": "Making Of — La guerra de los botones",
+        "description": "Asi se hizo LA GUERRA DE LOS BOTONES (2011) (Making Of subtitulado al español)"
+      }
+    ]
+  }
+}

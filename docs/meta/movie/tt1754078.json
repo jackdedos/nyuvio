@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt1754078",
+    "type": "movie",
+    "name": "Las acacias",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/18Or1npceKFzayR2Np6HWM9Dabc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nmAZEPceLBRHoiUYRwS4tr4aebu.jpg",
+    "releaseInfo": "2011",
+    "description": "Las acacias de Pablo Giorgelli cuenta el viaje que emprenden, entre la ciudad paraguaya de Asunción y Buenos Aires, la capital de Argentina, un camionero y una mujer que carga con un bebé. Un film que habla del dolor de la pérdida, de la soledad y de los infinitos caminos que ofrece la vida cuando parece que se ha convertido en un callejón sin salida.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1754078",
+    "trailers": [
+      {
+        "source": "nFuLn91Mj04",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las acacias (Entrevistas)",
+        "description": "Asi se hizo LAS ACACIAS (Entrevistas)"
+      },
+      {
+        "source": "HVxRf8kblpw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nFuLn91Mj04",
+        "title": "Making Of — Las acacias (Entrevistas)",
+        "description": "Asi se hizo LAS ACACIAS (Entrevistas)"
+      },
+      {
+        "ytId": "HVxRf8kblpw",
+        "title": "Official UK trailer"
+      }
+    ]
+  }
+}

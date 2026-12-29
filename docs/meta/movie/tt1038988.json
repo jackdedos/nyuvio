@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1038988",
+    "type": "movie",
+    "name": "[•REC]",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vIoBgFBJuqcIzudkFyagJuCxHZ7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xfrguTH6maYiGsC8FXiQ9N3lZXw.jpg",
+    "releaseInfo": "2007",
+    "description": "Cada noche, Ángela, una joven reportera de una televisión local, sigue con su cámara a un grupo profesional distinto. Esta noche le toca entrevistar a los bomberos y tiene la secreta esperanza de poder asistir en directo a un impactante incendio. Pero la noche transcurre tranquilamente. Y cuando, por fin, reciben la llamada de una anciana que se ha quedado encerrada en su casa, no le queda otro remedio que seguirlos durante la misión de rescate. En el edificio donde vive la anciana, los vecinos están muy asustados. La mujer, encerrada en su piso, lanza unos gritos desgarradores. Los bomberos derriban la puerta y, seguidos por Ángela y el cámara, encuentran a la anciana semiinconsciente, rodeada por decenas de gatos. De pronto, la mujer se lanza sobre un bombero y le muerde salvajemente. Es sólo el comienzo de una larga pesadilla y de un dramático reportaje único.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt1038988",
+    "trailers": [
+      {
+        "source": "9hNpQW4Ryvw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — [•REC]",
+        "description": "Pruebas de casting de [•REC] (2007) (Castellano)"
+      },
+      {
+        "source": "ib5ZSj6ST0U",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "[REC] trailer"
+      },
+      {
+        "source": "oPvHTzqY2fM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "OeaUokzE9fI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "Am9AsytJCU0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip: Ay Conchita"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9hNpQW4Ryvw",
+        "title": "Making Of — [•REC]",
+        "description": "Pruebas de casting de [•REC] (2007) (Castellano)"
+      },
+      {
+        "ytId": "ib5ZSj6ST0U",
+        "title": "[REC] trailer"
+      },
+      {
+        "ytId": "oPvHTzqY2fM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "OeaUokzE9fI",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "Am9AsytJCU0",
+        "title": "Clip: Ay Conchita"
+      }
+    ]
+  }
+}

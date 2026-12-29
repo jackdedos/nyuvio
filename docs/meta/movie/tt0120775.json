@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0120775",
+    "type": "movie",
+    "name": "Héroes sin patria",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xWAs2K9nl1mscwAZGlxRLUx2ZwF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mxA7pexWSgMbtLDn15zijxckuus.jpg",
+    "releaseInfo": "1999",
+    "description": "Año 1846. John Riley es un oficial de origen irlandés en el ejército norteamericano, al mando de un pelotón formado por inmigrantes. Despreciados por su nacionalidad y por su condición de católicos, él y sus subordinados están arrestados a causa de algunas pequeñas infracciones. El estallido de la guerra entre México y los Estados Unidos es inminente, y con la ayuda de otros soldados irlandeses. Riley encabeza una revuelta. Los desertores cruzan la frontera, internándose en las imponentes y desérticas montañas mexicanas, camino del puerto de Veracruz y de su ansiado pasaje hacia la libertad.",
+    "genres": [
+      "Western",
+      "Acción",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt0120775",
+    "trailers": [
+      {
+        "source": "QUmI1r9nS2w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Héroes sin patria (Entrevistas)",
+        "description": "Asi se hizo HEROES SIN PATRIA (Entrevistas con DOBLAJE en español)"
+      },
+      {
+        "source": "jVC19M6pUGY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Héroes Sin Patria"
+      },
+      {
+        "source": "qehkxCTfuMc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Resumen \"Héroes Sin Patria\""
+      },
+      {
+        "source": "HCBxnTsNCKY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer y entrevista de Heroes sin patria"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QUmI1r9nS2w",
+        "title": "Making Of — Héroes sin patria (Entrevistas)",
+        "description": "Asi se hizo HEROES SIN PATRIA (Entrevistas con DOBLAJE en español)"
+      },
+      {
+        "ytId": "jVC19M6pUGY",
+        "title": "Trailer Héroes Sin Patria"
+      },
+      {
+        "ytId": "qehkxCTfuMc",
+        "title": "Resumen \"Héroes Sin Patria\""
+      },
+      {
+        "ytId": "HCBxnTsNCKY",
+        "title": "Trailer y entrevista de Heroes sin patria"
+      }
+    ]
+  }
+}

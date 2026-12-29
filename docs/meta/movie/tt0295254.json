@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0295254",
+    "type": "movie",
+    "name": "Miedo punto com",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wXOgEmfYde8AR2m6ct0wL77VWzo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jLqVS8uY1ryVXUvw90piviUxhDF.jpg",
+    "releaseInfo": "2002",
+    "description": "Un policía y una investigadora quieren resolver las misteriosas muertes de cuatro personas que fallecieron 48 horas después de haberse conectado con un portal de Internet.",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "3.9",
+    "imdb_id": "tt0295254",
+    "trailers": [
+      {
+        "source": "g3Raqt_6asI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Miedo punto com",
+        "description": "Asi se hizo MIEDO PUNTO COM (Making Of subtitulado al español)"
+      },
+      {
+        "source": "gZDIWcAV93k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fear Dot Com - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g3Raqt_6asI",
+        "title": "Making Of — Miedo punto com",
+        "description": "Asi se hizo MIEDO PUNTO COM (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "gZDIWcAV93k",
+        "title": "Fear Dot Com - Trailer"
+      }
+    ]
+  }
+}

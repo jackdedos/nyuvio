@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0116378",
+    "type": "movie",
+    "name": "El funeral",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5dFWn35y2kd23LcXZOa7xsGiH9o.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3ON157Dt5FfwOl9LF3tCxVEdKSJ.jpg",
+    "releaseInfo": "1996",
+    "description": "Nueva York, años 30. La familia Tempio se reune en el funeral de uno de los tres hermanos, Johnny, que acaba de ser asesinado. Allí están los otros dos: Ray, el jefe de la familia, y Chez, que padece una enfermedad mental. Todos juntos se acuerdan de Johnny, el hermano pequeño, pero lo único importante es planear la venganza.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0116378",
+    "trailers": [
+      {
+        "source": "82N_FD_UuLc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El funeral",
+        "description": "Asi se hizo EL FUNERAL de Abel Ferrara (Making Of DOBLADO al español)"
+      },
+      {
+        "source": "uRgBedsCOWk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Funeral 1996"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "82N_FD_UuLc",
+        "title": "Making Of — El funeral",
+        "description": "Asi se hizo EL FUNERAL de Abel Ferrara (Making Of DOBLADO al español)"
+      },
+      {
+        "ytId": "uRgBedsCOWk",
+        "title": "The Funeral 1996"
+      }
+    ]
+  }
+}

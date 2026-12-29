@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt3183630",
+    "type": "movie",
+    "name": "El niño y el mundo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9tPMnS6DvQvRXZ1jk6gbtevnvxr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zmIFeh3xutkIFZBKYatzWF1XDu0.jpg",
+    "releaseInfo": "2014",
+    "description": "Un niño que sufre por la falta de un padre deja su aldea y descubre un mundo fantástico, dominado por animales-máquina y seres extraños. Película de animación extraordinaria, con muchas técnicas distintas, que aborda los problemas del mundo moderno a través de los ojos de un niño.",
+    "genres": [
+      "Animación",
+      "Fantasía",
+      "Aventura",
+      "Familia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt3183630",
+    "trailers": [
+      {
+        "source": "B68_Zldcm6E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El niño y el mundo",
+        "description": "Asi se hizo EL NIÑO Y EL MUNDO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "7aSi6YQoQE4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL niño y el mundo - Trailer Oficial - encarteleraonline.es"
+      },
+      {
+        "source": "rn9sBt0TWEk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Boy & The World - Trailer - Own it 7/5 on Blu-ray"
+      },
+      {
+        "source": "eqdrwu0NvY8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Boy and the World [Oscar Nominee, Official US Trailer] - ON DVD/BLU/HD JULY 5!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "B68_Zldcm6E",
+        "title": "Making Of — El niño y el mundo",
+        "description": "Asi se hizo EL NIÑO Y EL MUNDO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "7aSi6YQoQE4",
+        "title": "EL niño y el mundo - Trailer Oficial - encarteleraonline.es"
+      },
+      {
+        "ytId": "rn9sBt0TWEk",
+        "title": "Boy & The World - Trailer - Own it 7/5 on Blu-ray"
+      },
+      {
+        "ytId": "eqdrwu0NvY8",
+        "title": "Boy and the World [Oscar Nominee, Official US Trailer] - ON DVD/BLU/HD JULY 5!"
+      }
+    ]
+  }
+}

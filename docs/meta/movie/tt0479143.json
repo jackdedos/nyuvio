@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0479143",
+    "type": "movie",
+    "name": "Rocky Balboa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8oN30JAimKk2LcLOusSYpGvMPgG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fsJn2mPXMhauXsEpNTtFqDdjSQt.jpg",
+    "releaseInfo": "2006",
+    "description": "Años después de abandonar el boxeo, Rocky Balboa lleva una vida solitaria al frente de su restaurante, marcado por la pérdida de su esposa y la distancia con su hijo. Mientras tanto, Mason Dixon, el actual campeón mundial, es criticado por su falta de grandes rivales. Una inesperada oportunidad de enfrentarse a Rocky despierta el interés de todo el mundo, poniendo frente a frente a dos generaciones del boxeo. Para Rocky, este combate representa mucho más que una pelea: es la oportunidad de recuperar la pasión que siempre ha llevado dentro, demostrar que aún conserva el espíritu de un campeón y cerrar un capítulo de su vida sobre el ring.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0479143",
+    "trailers": [
+      {
+        "source": "F2czTx-CGoI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rocky Balboa (Subtitulado)",
+        "description": "Asi se hizo ROCKY BALBOA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1bZKJnP2qO8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rocky Balboa (Featurette)",
+        "description": "Asi se hizo ROCKY BALBOA (Featurette subtitulado al español)"
+      },
+      {
+        "source": "uJ6O6jMeOho",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Rocky Rocky VI ROCKY BALBOA"
+      },
+      {
+        "source": "K_z4bNupt1A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rocky Balboa (2006) Trailer"
+      },
+      {
+        "source": "8tab8fK2_3w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rocky Balboa Official Trailer #1 - Sylvester Stallone, Burt Young Movie (2006) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "F2czTx-CGoI",
+        "title": "Making Of — Rocky Balboa (Subtitulado)",
+        "description": "Asi se hizo ROCKY BALBOA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1bZKJnP2qO8",
+        "title": "Making Of — Rocky Balboa (Featurette)",
+        "description": "Asi se hizo ROCKY BALBOA (Featurette subtitulado al español)"
+      },
+      {
+        "ytId": "uJ6O6jMeOho",
+        "title": "TRAILER Rocky Rocky VI ROCKY BALBOA"
+      },
+      {
+        "ytId": "K_z4bNupt1A",
+        "title": "Rocky Balboa (2006) Trailer"
+      },
+      {
+        "ytId": "8tab8fK2_3w",
+        "title": "Rocky Balboa Official Trailer #1 - Sylvester Stallone, Burt Young Movie (2006) HD"
+      }
+    ]
+  }
+}

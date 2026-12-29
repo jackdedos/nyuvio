@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0331632",
+    "type": "movie",
+    "name": "Scooby-Doo 2: Desatado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5anMa9cWwDL6JSvmkdbCpUsFIdu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m8y7OjvCBLmJfG6CIb5gpXFSLec.jpg",
+    "releaseInfo": "2004",
+    "description": "Continuación de las aventuras de Scooby y su pandilla de amigos, que en esta ocasión se enfrentan a un anónimo enmascarado con malvados planes para aterrorizar a la ciudad de Coolsville.",
+    "genres": [
+      "Misterio",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0331632",
+    "trailers": [
+      {
+        "source": "ifKPCMYF0UY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scooby-Doo 2: Desatado",
+        "description": "Asi se hizo SCOOBY-DOO 2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "jF3PfPD8t50",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Scooby-Doo 2: Desatado (Trailer)"
+      },
+      {
+        "source": "mwsDWv26sVM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Jmq6SxuuID8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Shapeshifting Potion"
+      },
+      {
+        "source": "geGIwMWjuDs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Velma Gets A Makeover"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ifKPCMYF0UY",
+        "title": "Making Of — Scooby-Doo 2: Desatado",
+        "description": "Asi se hizo SCOOBY-DOO 2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "jF3PfPD8t50",
+        "title": "Scooby-Doo 2: Desatado (Trailer)"
+      },
+      {
+        "ytId": "mwsDWv26sVM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Jmq6SxuuID8",
+        "title": "The Shapeshifting Potion"
+      },
+      {
+        "ytId": "geGIwMWjuDs",
+        "title": "Velma Gets A Makeover"
+      }
+    ]
+  }
+}

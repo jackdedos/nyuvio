@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0061418",
+    "type": "movie",
+    "name": "Bonnie y Clyde",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jtDgrTlHkGlO3ZRWQfzErafv8ei.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vmMC9rC2Z3iptDj2K5AiK0wlVAF.jpg",
+    "releaseInfo": "1967",
+    "description": "Durante la década de 1930, en plena Gran Depresión estadounidense, Bonnie Parker y Clyde Burrows, una joven pareja de bandidos, recorren Estados Unidos desafiando a las autoridades y atracando bancos.  La historia de las andanzas de dos de los más famosos atracadores de bancos de Estados Unidos de los años 30. Bonnie y Clyde fueron dos personajes muy peligrosos, tremendamente aficionados a apretar el gatillo y responsables de numerosas muertes entre los agentes de la ley. Sin embargo, la película da una visión mucho más amable de ellos.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0061418",
+    "trailers": [
+      {
+        "source": "f5sNh-P75qk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bonnie y Clyde",
+        "description": "Asi se hizo BONNIE & CLYDE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "dJsnF6Of2G4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "hoZIb7dfivA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "50th Anniversary Presented by TCM"
+      },
+      {
+        "source": "6j4yKL3ydgk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bounty Hunters, Bank Robberies and Getaways"
+      },
+      {
+        "source": "1aF73iwH-lU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"We Rob Banks\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f5sNh-P75qk",
+        "title": "Making Of — Bonnie y Clyde",
+        "description": "Asi se hizo BONNIE & CLYDE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "dJsnF6Of2G4",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "hoZIb7dfivA",
+        "title": "50th Anniversary Presented by TCM"
+      },
+      {
+        "ytId": "6j4yKL3ydgk",
+        "title": "Bounty Hunters, Bank Robberies and Getaways"
+      },
+      {
+        "ytId": "1aF73iwH-lU",
+        "title": "\"We Rob Banks\""
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt1053424",
+    "type": "movie",
+    "name": "Repo Men",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/NmnBJ462hVhEAFaGj1U2ALYbDV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wQLcXBc0b4yNT542qxcZfb0KM40.jpg",
+    "releaseInfo": "2010",
+    "description": "Los hombres han ampliado y mejorado su esperanza de vida gracias a unos órganos mecánicos muy sofisticados y caros fabricados por la empresa The Union.  Pero este gran avance tecnológico tiene un lado oscuro: si alguien no puede pagar la factura. The Union manda a sus especialistas, los Repo Men, para que recuperen el órgano en cuestión, sin preocuparse del dolor o de la supervivencia del cliente.  Jude Law es Remy, uno de los mejores Repo Men de la empresa. Durante su horario laboral sufre un infarto, pero se despierta con el mejor corazón mecánico del mercado… y de paso, con una deuda sustancial.  Curiosamente, un efecto secundario del trasplante es que ha dejado de interesarle su trabajo. Cuando no puede hacer frente a los pagos, The Union manda a Jake (Forest Whitaker), el durísimo ex compañero de Remy, a por él. El cazador se ha convertido en presa.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt1053424",
+    "trailers": [
+      {
+        "source": "jFIrSOBzdBc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Repo Men",
+        "description": "Asi se hizo REPO MEN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "pQ8BIqCbw3k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Repo Men"
+      },
+      {
+        "source": "P0LkMrPMMhw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Repo Men - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jFIrSOBzdBc",
+        "title": "Making Of — Repo Men",
+        "description": "Asi se hizo REPO MEN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "pQ8BIqCbw3k",
+        "title": "Repo Men"
+      },
+      {
+        "ytId": "P0LkMrPMMhw",
+        "title": "Repo Men - Trailer"
+      }
+    ]
+  }
+}

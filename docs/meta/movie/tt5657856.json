@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt5657856",
+    "type": "movie",
+    "name": "Brawl in Cell Block 99",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/w1pGYNa8w9UAlb6gVfW1qWx9jvq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ct2r3CqnA0KtMfib4AvfBU1W9M2.jpg",
+    "releaseInfo": "2017",
+    "description": "Bradley es un exboxeador con un matrimonio a punto de romperse que pierde su empleo como mecánico de coches. Debido a esta sensación pesimista, acaba decidiendo que su mejor opción es trabajar para un viejo amigo como traficante de drogas. Esta decisión mejorará su vida hasta que se ve envuelto en un tiroteo entre la policía y sus aliados; situación que le acaba llevando a la cárcel...",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt5657856",
+    "trailers": [
+      {
+        "source": "3XVjJE2iMiA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Brawl in Cell Block 99 (Featurette)",
+        "description": "Asi se hizo BRAWL IN CELL BLOCK 99 (Featurette subtitulada en español)"
+      },
+      {
+        "source": "jkXyM4Nd3ZA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Brawl in Cell Block 99 (2017) Primer Tráiler Oficial Subtitulado"
+      },
+      {
+        "source": "4XnCP5ggpbI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "OFFICIAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3XVjJE2iMiA",
+        "title": "Making Of — Brawl in Cell Block 99 (Featurette)",
+        "description": "Asi se hizo BRAWL IN CELL BLOCK 99 (Featurette subtitulada en español)"
+      },
+      {
+        "ytId": "jkXyM4Nd3ZA",
+        "title": "Brawl in Cell Block 99 (2017) Primer Tráiler Oficial Subtitulado"
+      },
+      {
+        "ytId": "4XnCP5ggpbI",
+        "title": "OFFICIAL TRAILER"
+      }
+    ]
+  }
+}

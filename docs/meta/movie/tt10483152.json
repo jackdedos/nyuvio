@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "id": "tt10483152",
+    "type": "movie",
+    "name": "Unicorn Wars",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/joOEYpfltqoqkaiQio24TUTntGM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bT0huFZvZ0X8Kch0eaXGyfW0lMA.jpg",
+    "releaseInfo": "2022",
+    "description": "El ejército osito adoctrina a jóvenes reclutas para la guerra que libran contra los unicornios y amenaza la seguridad del pueblo osito. Los hermanos Azulín y Gordi, junto a un inexperto grupo de reclutas, serán enviados a una peligrosa misión para salvar el Bosque Mágico. ¿Estarán los ositos preparados para ello?",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Fantasía",
+      "Terror",
+      "Bélica"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt10483152",
+    "trailers": [
+      {
+        "source": "SopRTL8opd8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Unicorn Wars (Subtitulado)",
+        "description": "Asi se hizo UNICORN WARS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "HPTjx4GNqjo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Unicorn Wars (Entrevistas)",
+        "description": "Asi se hizo PSICONAUTAS (Entrevistas en castellano)"
+      },
+      {
+        "source": "tMBH3V7i4HU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Unicorn Wars - Tráiler español"
+      },
+      {
+        "source": "G_I23TmiHMc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer UNICORN WARS english sub"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SopRTL8opd8",
+        "title": "Making Of — Unicorn Wars (Subtitulado)",
+        "description": "Asi se hizo UNICORN WARS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "HPTjx4GNqjo",
+        "title": "Making Of — Unicorn Wars (Entrevistas)",
+        "description": "Asi se hizo PSICONAUTAS (Entrevistas en castellano)"
+      },
+      {
+        "ytId": "tMBH3V7i4HU",
+        "title": "Unicorn Wars - Tráiler español"
+      },
+      {
+        "ytId": "G_I23TmiHMc",
+        "title": "Trailer UNICORN WARS english sub"
+      }
+    ]
+  }
+}

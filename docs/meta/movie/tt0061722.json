@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0061722",
+    "type": "movie",
+    "name": "El graduado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z8QQ9T38rNEoCHlqHMgcJfwbZRd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lIY8ZTp6OJTAMfiorDGsPsJ5LT.jpg",
+    "releaseInfo": "1967",
+    "description": "Benjamin Braddock (Dustin Hoffman) vuelve a casa después de terminar sus estudios universitarios. Es un joven que alberga un gran rencor contra la hipocresía y la corrupción de la sociedad que lo rodea. La señora Robinson (Anne Bancroft), una amiga de la familia, se encapricha de él y lo hace su amante. Pero cuando Benjamin conoce a Elaine (Katharine Ross), la hija de la señora Robinson, todo se complica...",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0061722",
+    "trailers": [
+      {
+        "source": "iCC8i4MEDqM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El graduado",
+        "description": "Asi se hizo EL GRADUADO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "KVNFaxJspMQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer restored in 4K"
+      },
+      {
+        "source": "6cKafIqhEvk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Re-release Trailer"
+      },
+      {
+        "source": "LgLtC9IZMCI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "UK Re-release TV Spot"
+      },
+      {
+        "source": "dYXICgWdcCI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM Big Screen Classics Presents: 50th Anniversary"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iCC8i4MEDqM",
+        "title": "Making Of — El graduado",
+        "description": "Asi se hizo EL GRADUADO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "KVNFaxJspMQ",
+        "title": "Official Trailer restored in 4K"
+      },
+      {
+        "ytId": "6cKafIqhEvk",
+        "title": "Official UK Re-release Trailer"
+      },
+      {
+        "ytId": "LgLtC9IZMCI",
+        "title": "UK Re-release TV Spot"
+      },
+      {
+        "ytId": "dYXICgWdcCI",
+        "title": "TCM Big Screen Classics Presents: 50th Anniversary"
+      }
+    ]
+  }
+}

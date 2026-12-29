@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0350193",
+    "type": "movie",
+    "name": "Te doy mis ojos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7i0WHzf7GxUhfnrj1vOQRrKwrqK.jpg",
+    "releaseInfo": "2003",
+    "description": "Una noche de invierno, Pilar sale huyendo de su casa. Se lleva con ella apenas cuatro cosas y a su hijo, Juan. Antonio pronto se dispone a buscarla. Dice que Pilar es su sol, y lo que es más, \"Ella me dio sus ojos\" ...",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0350193",
+    "trailers": [
+      {
+        "source": "FN27IxNcWkc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Te doy mis ojos",
+        "description": "Asi se hizo TE DOY MIS OJOS"
+      },
+      {
+        "source": "y9HeWNczZbo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Te doy mis ojos (Trailer español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FN27IxNcWkc",
+        "title": "Making Of — Te doy mis ojos",
+        "description": "Asi se hizo TE DOY MIS OJOS"
+      },
+      {
+        "ytId": "y9HeWNczZbo",
+        "title": "Te doy mis ojos (Trailer español)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0795421",
+    "type": "movie",
+    "name": "Mamma Mia! La película",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4QthG4HsSQ30Uit2CpOz6YRikX1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/90sDsHugeRU5dtTG3zEVIOXXl4L.jpg",
+    "releaseInfo": "2008",
+    "description": "Versión cinematográfica del popular musical de ABBA. Una joven que ha crecido en una pequeña isla griega, ha sido educada por una madre rebelde y poco convencional, que siempre se ha negado a revelarle la identidad de su padre. Cuando, por fin, parece que la joven está a punto de saberlo, aparecen tres posibles candidatos.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0795421",
+    "trailers": [
+      {
+        "source": "7O2mTkNdLVc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mamma Mia! La película",
+        "description": "Asi se hizo MAMMA MIA 2 : UNA Y OTRA VEZ (Making Of subtitulado en español)"
+      },
+      {
+        "source": "R9gH9VJMyIU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mamma Mia!: Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "8RBNHdG35WY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "UMjLG_lPbdw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"The Winner Takes It All\" (Meryl Streep)"
+      },
+      {
+        "source": "-L_QYli9hKw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Donna is Unexpectedly Greeted by ALL 3 of Her Ex-Lovers Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7O2mTkNdLVc",
+        "title": "Making Of — Mamma Mia! La película",
+        "description": "Asi se hizo MAMMA MIA 2 : UNA Y OTRA VEZ (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "R9gH9VJMyIU",
+        "title": "Mamma Mia!: Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "8RBNHdG35WY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "UMjLG_lPbdw",
+        "title": "\"The Winner Takes It All\" (Meryl Streep)"
+      },
+      {
+        "ytId": "-L_QYli9hKw",
+        "title": "Donna is Unexpectedly Greeted by ALL 3 of Her Ex-Lovers Extended Preview"
+      }
+    ]
+  }
+}

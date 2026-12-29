@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0482606",
+    "type": "movie",
+    "name": "Los extraños",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/n14pclgMhk1ZnuioVgN64Nralfb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y27M2hIwZRRvMAVEadFPP5hCPg1.jpg",
+    "releaseInfo": "2008",
+    "description": "Kristen McKay y James Hoyt habían decidido pasar una noche especial en la aislada segunda residencia de la familia Hoyt. Al regresar a casa después de asistir a la boda de una amiga, el mundo de la pareja se derrumba cuando alguien llama a la puerta a las 4 de la mañana y pregunta: \"¿Está Tamara?\"",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0482606",
+    "trailers": [
+      {
+        "source": "f0WriiZmzbI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los extraños",
+        "description": "Asi se hizo LOS EXTRAÑOS (2008) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "jKGiF5m-FNY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Scream Factory Official Trailer"
+      },
+      {
+        "source": "AhjhWlA-hVw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Masked Intruders Attack From Inside the Home"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f0WriiZmzbI",
+        "title": "Making Of — Los extraños",
+        "description": "Asi se hizo LOS EXTRAÑOS (2008) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "jKGiF5m-FNY",
+        "title": "Scream Factory Official Trailer"
+      },
+      {
+        "ytId": "AhjhWlA-hVw",
+        "title": "Masked Intruders Attack From Inside the Home"
+      }
+    ]
+  }
+}

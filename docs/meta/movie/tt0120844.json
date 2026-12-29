@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0120844",
+    "type": "movie",
+    "name": "Star Trek IX Insurreccion",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mvBhWl93Cktgo5Xec31hQVKqMD1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vsjuHP9RQZJgYUvvSlO3mjJpXkq.jpg",
+    "releaseInfo": "1998",
+    "description": "Jean-Luc Picard, capitán del USS Enterprise, recibe un mensaje de la flota. Al parecer, el comandante Data, que se encontraba estudiando una sociedad primitiva, ha sufrido un cortocircuito y ha revelado la existencia del equipo de investigación a los habitantes del planeta Ba'Ku. Pronto descubrirá que intentaba defender a ésta sociedad inocente de las aspiraciones de los Son'a.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0120844",
+    "trailers": [
+      {
+        "source": "PVNbtNTbId0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek IX Insurreccion",
+        "description": "Asi se hizo STAR TREK 9 - INSURRECION (Making Of subtitulado al español)"
+      },
+      {
+        "source": "gm2M8oUrEyg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PVNbtNTbId0",
+        "title": "Making Of — Star Trek IX Insurreccion",
+        "description": "Asi se hizo STAR TREK 9 - INSURRECION (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "gm2M8oUrEyg",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

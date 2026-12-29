@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0109444",
+    "type": "movie",
+    "name": "Peligro inminente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/12iBmLbwRT7xUxdomQhphsVh3GK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aodd9Yc17u9ZKVoMTWEqabrGi1F.jpg",
+    "releaseInfo": "1994",
+    "description": "Cuando el Almirante James Greer cae gravemente enfermo, Ryan es nombrado subdirector de inteligencia de la CIA. Su primera misión: investigar el asesinato de uno de los amigos personales del presidente, un importante hombre de negocios secretamente conectado con el tráfico de drogas colombiano. Pero sin que Ryan lo sepa, la CIA ha enviado una fuerza paramilitar, dirigida por el temible Mr. Clark, contra el cartel de la droga colombiana. Atrapado entre dos fuegos, Ryan decide arriesgar su carrera y su vida por la única causa en la que aún cree: la verdad.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0109444",
+    "trailers": [
+      {
+        "source": "a1U32HrLDlE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Peligro inminente",
+        "description": "Asi se hizo PELIGRO INMINENTE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "3sG1tGbpT7c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "JjsN_yJJ3vw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Clear and Present Danger (1994) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "a1U32HrLDlE",
+        "title": "Making Of — Peligro inminente",
+        "description": "Asi se hizo PELIGRO INMINENTE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "3sG1tGbpT7c",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "JjsN_yJJ3vw",
+        "title": "Clear and Present Danger (1994) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

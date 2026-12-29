@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt1234719",
+    "type": "movie",
+    "name": "Amanecer rojo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qY2yhcZ9KmpnPsluMLd6f309Nwa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jFh87Hj9Yp8QQPYmcNBAZNaa4Y.jpg",
+    "releaseInfo": "2012",
+    "description": "Remake de la película de 1984 de John Milius que narraba cómo ocho adolescentes huían a las montañas cuando su ciudad es invadida por un grupo de nacionalistas extranjeros. Bajo el nombre del equipo de fútbol del instituto, los Wolverines, estos adolescentes libran una incesante batalla con el fin de defender a sus padres, amigos y a su propio país.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt1234719",
+    "trailers": [
+      {
+        "source": "yML9XQ8ejO4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Amanecer rojo (Parte 1/2)",
+        "description": "Asi se hizo AMANECER ROJO - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "2gNsKLjC6UE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Amanecer rojo (Parte 2/2)",
+        "description": "Asi se hizo AMANECER ROJO - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "lXVQ8rWo8wc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Amenaza Roja (Red Dawn) - Trailer Subtitulado al Español [HD]"
+      },
+      {
+        "source": "qtzL95vq3xQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "K_1KQ4GT0wg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "RED DAWN (2012) | Wolverines Combat Training Scene | MGM"
+      },
+      {
+        "source": "z6_7M5cZ6O4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "RED DAWN (2012) | Paratrooper Invasion Scene| MGM"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yML9XQ8ejO4",
+        "title": "Making Of — Amanecer rojo (Parte 1/2)",
+        "description": "Asi se hizo AMANECER ROJO - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "2gNsKLjC6UE",
+        "title": "Making Of — Amanecer rojo (Parte 2/2)",
+        "description": "Asi se hizo AMANECER ROJO - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "lXVQ8rWo8wc",
+        "title": "Amenaza Roja (Red Dawn) - Trailer Subtitulado al Español [HD]"
+      },
+      {
+        "ytId": "qtzL95vq3xQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "K_1KQ4GT0wg",
+        "title": "RED DAWN (2012) | Wolverines Combat Training Scene | MGM"
+      },
+      {
+        "ytId": "z6_7M5cZ6O4",
+        "title": "RED DAWN (2012) | Paratrooper Invasion Scene| MGM"
+      }
+    ]
+  }
+}

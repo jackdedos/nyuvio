@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "id": "tt0351283",
+    "type": "movie",
+    "name": "Madagascar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zrV5GnfCcLWzyjrFgYTpjQPRMfl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tPaurpIUskVji5vwV0dhy9pq4Vs.jpg",
+    "releaseInfo": "2005",
+    "description": "Cuenta la historia de cuatro divertidos animales del zoo de Central Park, Nueva York, (Alex el león, Marty la cebra, Gloria la hipopótamo y Melman la jirafa). Llevan toda su vida encerrados en cautividad sin poder experiemtnar el sabor de la libertad y se han propuesto idear un plan para salir de allí juntos. Un día, una serie de casualidades les llevan a lograr lo que tanto ansiaban y huyen de aquel lugar. Terminan en plena naturaleza, concretamente en la idílica isla de Madagascar. Allí descubrirán, a base de apasionantes aventuras, que la vida salvaje es muy diferente a lo que ellos pensaban y que vivir en libertad no es tan fácil como imaginaban.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0351283",
+    "trailers": [
+      {
+        "source": "cOvlsPvrpdI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Madagascar (Subtitulado)",
+        "description": "Asi se hizo MADAGASCAR 3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "QSmbjUNMpZA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Madagascar (Featurette)",
+        "description": "Asi se hizo MADAGASCAR (Featurette subtitulada en español)"
+      },
+      {
+        "source": "RZFaaamXo8A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Madagascar Trailer"
+      },
+      {
+        "source": "fq5zU9T_Hl4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "NI6visYQWpA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Lost In The Jungle - Extended Preview"
+      },
+      {
+        "source": "GQmFDiG__I4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Swimming Back to New York Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cOvlsPvrpdI",
+        "title": "Making Of — Madagascar (Subtitulado)",
+        "description": "Asi se hizo MADAGASCAR 3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "QSmbjUNMpZA",
+        "title": "Making Of — Madagascar (Featurette)",
+        "description": "Asi se hizo MADAGASCAR (Featurette subtitulada en español)"
+      },
+      {
+        "ytId": "RZFaaamXo8A",
+        "title": "Madagascar Trailer"
+      },
+      {
+        "ytId": "fq5zU9T_Hl4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "NI6visYQWpA",
+        "title": "Lost In The Jungle - Extended Preview"
+      },
+      {
+        "ytId": "GQmFDiG__I4",
+        "title": "Swimming Back to New York Extended Preview"
+      }
+    ]
+  }
+}

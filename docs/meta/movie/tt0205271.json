@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0205271",
+    "type": "movie",
+    "name": "El Dr. T y las mujeres",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7rA2lbPqw9HYtkOKSGx15EkMIRo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zf2eFbIgNvg4qRa8bUsHkw2JkSE.jpg",
+    "releaseInfo": "2000",
+    "description": "Un ginecólogo de Dallas vive rodeado de mujeres: su mujer, su cuñada , sus dos hijas, su criada mexicana, sus enfermeras de la consulta y todas sus pacientes. Todas ellas sin excepción le adoran, porque entiende a las mujeres y las mima y las trata bien. Un buen día todo se empieza a complicar. Es seducido por su instructora de golf , su mujer le pide el divorcio, su enfermera jefe le desea, en su consulta reina el caos, se descubre explorando a la amante de su hija. Todo parece derrumbarse.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0205271",
+    "trailers": [
+      {
+        "source": "DLicv9YPPmI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El Dr. T y las mujeres",
+        "description": "Asi se hizo EL DOCTOR T Y LAS MUJERES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "024wr51PRuM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dr T and the Women (2000) Official Trailer #1 - Richard Gere Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DLicv9YPPmI",
+        "title": "Making Of — El Dr. T y las mujeres",
+        "description": "Asi se hizo EL DOCTOR T Y LAS MUJERES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "024wr51PRuM",
+        "title": "Dr T and the Women (2000) Official Trailer #1 - Richard Gere Movie HD"
+      }
+    ]
+  }
+}

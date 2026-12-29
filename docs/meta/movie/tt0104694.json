@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0104694",
+    "type": "movie",
+    "name": "Ellas dan el golpe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qHVHUVhE7RqjtecoSAnqYukiIos.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kb2FuXGruaPA6ErjOpcifpCyPyY.jpg",
+    "releaseInfo": "1992",
+    "description": "En 1943, mientras los hombres estaban en la guerra, el béisbol estuvo a punto de desaparecer. Se formó entonces una liga femenina que intentaba captar la atención del público. Dottie y Mae formaban parte de uno de esos equipos femeninos que debían demostrar que eran capaces de competir y luchar como hombres. Lo peor era que tenían que soportar a Jimmy, un sarcástico y alcohólico entrenador.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0104694",
+    "trailers": [
+      {
+        "source": "3a3NcEfFQ8Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ellas dan el golpe",
+        "description": "Asi se hizo ELLAS DAN EL GOLPE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "0A-O1MJAl9E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Reissue Trailer"
+      },
+      {
+        "source": "XrXvN2FWqvE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "kZihpHXsGLE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "6M8szlSa-8o",
+        "type": "Clip",
+        "lang": "en",
+        "name": "There's No Crying in Baseball - A League of Their Own (5/8) Movie CLIP (1992) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3a3NcEfFQ8Y",
+        "title": "Making Of — Ellas dan el golpe",
+        "description": "Asi se hizo ELLAS DAN EL GOLPE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "0A-O1MJAl9E",
+        "title": "Official Reissue Trailer"
+      },
+      {
+        "ytId": "XrXvN2FWqvE",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "kZihpHXsGLE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "6M8szlSa-8o",
+        "title": "There's No Crying in Baseball - A League of Their Own (5/8) Movie CLIP (1992) HD"
+      }
+    ]
+  }
+}

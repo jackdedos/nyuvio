@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0085933",
+    "type": "movie",
+    "name": "Feliz Navidad, Mr. Lawrence",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/99OxMmEG1P1k3Jajbuwk53JuXPh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6NaWU3u3OwHMcEyNOLrXhFYr7Th.jpg",
+    "releaseInfo": "1983",
+    "description": "Isla de Java, 1942, durante la Segunda Guerra Mundial. El mayor británico Jack Celliers llega a un campo de prisioneros japonés, dirigido por el estricto capitán Yonoi. El coronel John Lawrence, que posee un profundo conocimiento de la cultura japonesa, y el sargento Hara, brutal y simplón, serán testigos de la lucha de voluntades entre dos hombres de orígenes muy diferentes que están trágicamente destinados a enfrentarse…",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0085933",
+    "trailers": [
+      {
+        "source": "nUbwIQNUwvc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Feliz Navidad, Mr. Lawrence (Entrevistas)",
+        "description": "Asi se hizo FELIZ NAVIDAD MR LAWRENCE (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "NQqmDAste_E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "6GxiqbFG_Dw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "uzLFybe86tU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Merry Christmas Mr. Lawrence (1983) Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nUbwIQNUwvc",
+        "title": "Making Of — Feliz Navidad, Mr. Lawrence (Entrevistas)",
+        "description": "Asi se hizo FELIZ NAVIDAD MR LAWRENCE (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "NQqmDAste_E",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "6GxiqbFG_Dw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "uzLFybe86tU",
+        "title": "Merry Christmas Mr. Lawrence (1983) Original Trailer"
+      }
+    ]
+  }
+}

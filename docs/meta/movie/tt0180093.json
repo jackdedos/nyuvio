@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0180093",
+    "type": "movie",
+    "name": "Réquiem por un sueño",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2B5brHMhaHN1d9KmdeZI6RlU3aE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7tZt3PA948fvSTFx0699YF44Tdt.jpg",
+    "releaseInfo": "2000",
+    "description": "Harry (Jared Leto) vive con su atormentada madre Sara (Ellen Burstyn), y mientras él sueña con una vida mejor, ella está permanentemente a dieta para el día que pueda cumplir su mayor ilusión; aparecer en su concurso televisivo preferido. La ambición de Harry y su novia Marion (Jennifer Connelly) es hacerse ricos vendiendo droga con su amigo Tyrone (Marlon Wayans), y utilizar las ganancias para abrir un negocio propio, pero nunca llega el dinero suficiente para iniciar su plan. A pesas de todo, Harry y Marion no se resignan a vivir una existencia que consideran despreciable, por lo que harán lo impensable para conseguir la vida que anhelan.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0180093",
+    "trailers": [
+      {
+        "source": "WgpBhsOQp70",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Réquiem por un sueño",
+        "description": "Asi se hizo REQUIEM POR UN SUEÑO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "NEKjZSTo0Uk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary - 4K Lenticular Gift Box - Official Trailer"
+      },
+      {
+        "source": "oB-rUXKa7F0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "9viX5P6JKlc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Sara Starts Her Diet' Scene"
+      },
+      {
+        "source": "-RB9uXaUNTs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Harry and Marion Spend the Day Together' Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WgpBhsOQp70",
+        "title": "Making Of — Réquiem por un sueño",
+        "description": "Asi se hizo REQUIEM POR UN SUEÑO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "NEKjZSTo0Uk",
+        "title": "25th Anniversary - 4K Lenticular Gift Box - Official Trailer"
+      },
+      {
+        "ytId": "oB-rUXKa7F0",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "9viX5P6JKlc",
+        "title": "'Sara Starts Her Diet' Scene"
+      },
+      {
+        "ytId": "-RB9uXaUNTs",
+        "title": "'Harry and Marion Spend the Day Together' Scene"
+      }
+    ]
+  }
+}

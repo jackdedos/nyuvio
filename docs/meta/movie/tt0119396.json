@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0119396",
+    "type": "movie",
+    "name": "Jackie Brown",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vNrJ3ODvu2dvqIdHHbzgsVjgp4X.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gvaeY5kz3wHrMU6xLdnybziwYXw.jpg",
+    "releaseInfo": "1997",
+    "description": "Jackie Brown es una azafata de vuelo que necesita dinero y hace de correo para Robbie, un mafioso buscado por la policía. Todo parece ir bien hasta que un día es sorprendida en la aduana y acusada de tráfico de drogas y evasión de capital. Sólo podrá evitar su ingreso en prisión, si acepta una propuesta de la policía: ayudarles a llegar hasta Robbie.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0119396",
+    "trailers": [
+      {
+        "source": "nS1BFoSdW7M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jackie Brown",
+        "description": "Asi se hizo JACKIE BROWN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "3rBm88bsRIc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER jackie brown"
+      },
+      {
+        "source": "pH4HX76YHi0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Imprint 4K UHD Trailer"
+      },
+      {
+        "source": "Mr5aO3Ltrdg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary Official Trailer"
+      },
+      {
+        "source": "n8puSe41crQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Limited Edition 4K UHD +Steelbook Blu-ray Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nS1BFoSdW7M",
+        "title": "Making Of — Jackie Brown",
+        "description": "Asi se hizo JACKIE BROWN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "3rBm88bsRIc",
+        "title": "TRAILER jackie brown"
+      },
+      {
+        "ytId": "pH4HX76YHi0",
+        "title": "Imprint 4K UHD Trailer"
+      },
+      {
+        "ytId": "Mr5aO3Ltrdg",
+        "title": "25th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "n8puSe41crQ",
+        "title": "Limited Edition 4K UHD +Steelbook Blu-ray Trailer"
+      }
+    ]
+  }
+}

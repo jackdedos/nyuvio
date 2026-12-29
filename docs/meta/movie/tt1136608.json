@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt1136608",
+    "type": "movie",
+    "name": "District 9",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eROypi6RFeXFsfqeUMtTTXmdyOY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jhM3wgWUrrOkz9r4xwV5cV5RhI4.jpg",
+    "releaseInfo": "2009",
+    "description": "Tras la llegada de una enorme nave espacial extraterrestre a Johannesburgo (Sudáfrica), a los alienígenas recién llegados a la Tierra se les obligó a vivir en condiciones penosas como \"refugiados\", en una especie de campo de concentración construido en las afueras la ciudad. Todo empezó unos veinte años atrás, cuando los extraterrestres tomaron el primer contacto con nuestro planeta. Los humanos esperaban un ataque hostil, o un gran avance tecnológico de la raza alienígena. Pero nada de ello sucedió. Los propios extraterrestres eran refugiados de su propio mundo. Sin saber bien que hacer, se confinó a los alienígenas en un campo de refugiados, el \"Distrito 9\", hasta que las naciones del mundo decidieran qué hacer ante la nueva y extraña situación. Pero el tiempo pasó...",
+    "genres": [
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt1136608",
+    "trailers": [
+      {
+        "source": "GWZaNpyrEMY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — District 9",
+        "description": "Asi se hizo DISTRICT 9 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Xlh4vQoS2jM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "District 9 - Tráiler En Castellano"
+      },
+      {
+        "source": "_BjWEn5yvmw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      },
+      {
+        "source": "DyLUwOcR5pk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ohCNd5HmeTI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Smash"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GWZaNpyrEMY",
+        "title": "Making Of — District 9",
+        "description": "Asi se hizo DISTRICT 9 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Xlh4vQoS2jM",
+        "title": "District 9 - Tráiler En Castellano"
+      },
+      {
+        "ytId": "_BjWEn5yvmw",
+        "title": "Trailer #2"
+      },
+      {
+        "ytId": "DyLUwOcR5pk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ohCNd5HmeTI",
+        "title": "Smash"
+      }
+    ]
+  }
+}

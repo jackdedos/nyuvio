@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0286788",
+    "type": "movie",
+    "name": "Un sueño para ella",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pSwg5LnbVoAtalbKkYFfx2Wo6fQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bZwUUgz0pgl1cEjcvpDSsBfYvzK.jpg",
+    "releaseInfo": "2003",
+    "description": "Daphne Reynolds es una adolescente que viaja de Nueva York a Londres para ver a su padre, un político que pertenece a la aristocracia y que proyecta casarse con una mujer detestable. Lo que Daphne se propone es conseguir que sus padres vuelvan a estar juntos de nuevo.",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0286788",
+    "trailers": [
+      {
+        "source": "TfyUJh8eutI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un sueño para ella",
+        "description": "Asi se hizo UN SUEÑO PARA ELLA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "rayI38YhpEc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "What a Girl Wants - Theatrical Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TfyUJh8eutI",
+        "title": "Making Of — Un sueño para ella",
+        "description": "Asi se hizo UN SUEÑO PARA ELLA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "rayI38YhpEc",
+        "title": "What a Girl Wants - Theatrical Trailer #2"
+      }
+    ]
+  }
+}

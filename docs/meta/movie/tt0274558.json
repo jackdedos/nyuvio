@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0274558",
+    "type": "movie",
+    "name": "Las horas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jq5fYgl8C0IEaMaagH6ct7heJrU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3oHFSEr4TRnsyTxWGrmY8Xi2FrR.jpg",
+    "releaseInfo": "2002",
+    "description": "Las Horas es una tragedia melancólica, basada en el libro de Virginia Woolf \"Mrs. Dalloway\", sobre tres mujeres condenadas a la depresión. Stephaen Daldry, el director, presenta  la vida y los cambios psicóticos de la excepcional autora inglesa interpretada por Nicole Kidman, que ganó el Oscar a la mejor actriz.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0274558",
+    "trailers": [
+      {
+        "source": "H2b8AKRiftA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las horas",
+        "description": "Asi se hizo LAS HORAS (2002) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "CkPWXUxIiXs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "gu805Wq_-AI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Friendship Turns Intimate Full Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "H2b8AKRiftA",
+        "title": "Making Of — Las horas",
+        "description": "Asi se hizo LAS HORAS (2002) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "CkPWXUxIiXs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "gu805Wq_-AI",
+        "title": "Friendship Turns Intimate Full Scene"
+      }
+    ]
+  }
+}

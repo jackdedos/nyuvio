@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1706620",
+    "type": "movie",
+    "name": "Rompenieves",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bjOZwED8BWum5KZsW6vntdsWp1o.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/55vkNtb83bSwbdWrQTVZTGLBcLx.jpg",
+    "releaseInfo": "2013",
+    "description": "Un experimento para solucionar el calentamiento global acabó con la mayoría de vida existente en el planeta. El último tren llamado Snowpiercer (Rompenieves) se mueve en círculos por el mundo, a través de un desierto de hielo y nieve. Los últimos supervivientes de la Tierra se amontonan en sus vagones. El joven Curtis (Chris Evans) iniciará una revolución desde los vagones de cola.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1706620",
+    "trailers": [
+      {
+        "source": "0PD9x4wQg3o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rompenieves",
+        "description": "Asi se hizo SNOWPIERCER (ROMPENIEVES) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6C827NwDMro",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Snowpiercer (Rompenieves) - Trailer en español (HD)"
+      },
+      {
+        "source": "3Np3v7xnNJk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "WadYQdqUFpo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ieCQ6wePGfM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0PD9x4wQg3o",
+        "title": "Making Of — Rompenieves",
+        "description": "Asi se hizo SNOWPIERCER (ROMPENIEVES) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6C827NwDMro",
+        "title": "Snowpiercer (Rompenieves) - Trailer en español (HD)"
+      },
+      {
+        "ytId": "3Np3v7xnNJk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "WadYQdqUFpo",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ieCQ6wePGfM",
+        "title": "Official International Trailer"
+      }
+    ]
+  }
+}

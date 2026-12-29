@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0107688",
+    "type": "movie",
+    "name": "Pesadilla antes de Navidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
+    "releaseInfo": "1993",
+    "description": "Cuando Jack Skellington, el Señor de Halloween, descubre la Navidad, se queda fascinado y decide mejorarla. Sin embargo, su visión de la festividad es totalmente contraria al espíritu navideño. Sus planes incluyen el secuestro de Santa Claus y la introducción de cambios bastante macabros. Sólo su novia Sally es consciente del error que está cometiendo.",
+    "genres": [
+      "Fantasía",
+      "Animación",
+      "Familia"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0107688",
+    "trailers": [
+      {
+        "source": "3De4VNQCw-0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla antes de Navidad",
+        "description": "Asi se hizo PESADILLA ANTES DE NAVIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "source": "IoYahD_xNR0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1994 International Trailer"
+      },
+      {
+        "source": "lVtetOjX_vk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1993 Theatrical Trailer"
+      },
+      {
+        "source": "U2BbPck-P3A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1993 Sneak Peek Trailer"
+      },
+      {
+        "source": "jv8lGa_ZXao",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3De4VNQCw-0",
+        "title": "Making Of — Pesadilla antes de Navidad",
+        "description": "Asi se hizo PESADILLA ANTES DE NAVIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "IoYahD_xNR0",
+        "title": "1994 International Trailer"
+      },
+      {
+        "ytId": "lVtetOjX_vk",
+        "title": "1993 Theatrical Trailer"
+      },
+      {
+        "ytId": "U2BbPck-P3A",
+        "title": "1993 Sneak Peek Trailer"
+      },
+      {
+        "ytId": "jv8lGa_ZXao",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

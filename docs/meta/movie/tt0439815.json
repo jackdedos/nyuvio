@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0439815",
+    "type": "movie",
+    "name": "Slither: La plaga",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e2opohPEyRwLyzbBJRoZ03neSKU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wd0bjZUmaa4doKwDnKn3ldXDha9.jpg",
+    "releaseInfo": "2006",
+    "description": "Wheelsy es un pueblo soñoliento de Estados Unidos, pintoresco y tranquilo. Sus simpáticos habitantes no meten las narices donde no les llaman. Pero por debajo de este bonito barniz se esconde algo sin nombre, malévolo, y ese algo crece. Nadie parece darse cuenta de que cada vez hay más avisos de animales de compañía perdidos ni que Grant Grant , uno de los ciudadanos más prósperos del pueblo, empieza a comportarse de un modo muy raro. Pero cuando el ganado aparece horriblemente mutilado y una joven desaparece, el sheriff Bill Pardy y sus hombres, con la ayuda de la esposa de Grant, Starla descubren la existencia de una fuerza oscura que asedia el pueblo.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Comedia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0439815",
+    "trailers": [
+      {
+        "source": "eNWbXcVGxdY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Slither: La plaga",
+        "description": "Asi se hizo SLITHER (LA PLAGA) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ETn_HSKRXV4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Slither: Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "2IBFP82BJ3I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary | Official Trailer"
+      },
+      {
+        "source": "SI0BcgVdSWg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "wIfvjNANCJM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"It's Just A Bee Sting\" - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eNWbXcVGxdY",
+        "title": "Making Of — Slither: La plaga",
+        "description": "Asi se hizo SLITHER (LA PLAGA) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ETn_HSKRXV4",
+        "title": "Slither: Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "2IBFP82BJ3I",
+        "title": "20th Anniversary | Official Trailer"
+      },
+      {
+        "ytId": "SI0BcgVdSWg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "wIfvjNANCJM",
+        "title": "\"It's Just A Bee Sting\" - Extended Preview"
+      }
+    ]
+  }
+}

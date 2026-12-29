@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0409459",
+    "type": "movie",
+    "name": "Watchmen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bQ1fT5xjhFesHqKe1NgY088yOT8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dH7ia3vtkYCa3CBvDnvVjqm9uiQ.jpg",
+    "releaseInfo": "2009",
+    "description": "Estados Unidos, años 80. La Guerra Fría está en su apogeo, y los superhéroes, que antes habían sido admirados, ahora son perseguidos por la ley. Un día aparece muerto uno de ellos, \"El Comediante\", que trabajaba para la CIA. Su amigo Rorschach, el único héroe enmascarado en activo, emprenderá la investigación de su muerte, tras la que se oculta algo muy importante. Esperadísima adaptación del cómic de Alan Moore y Dave Gibbons (1986).",
+    "genres": [
+      "Misterio",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0409459",
+    "trailers": [
+      {
+        "source": "tGWAdOl846M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Watchmen",
+        "description": "Asi se hizo WATCHMEN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "bKxWdMTv0FY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Watchmen | Tráiler Oficial Español | Paramount Pictures Spain"
+      },
+      {
+        "source": "89xoXmHgG00",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "wdiHDzT6YbQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tGWAdOl846M",
+        "title": "Making Of — Watchmen",
+        "description": "Asi se hizo WATCHMEN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "bKxWdMTv0FY",
+        "title": "Watchmen | Tráiler Oficial Español | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "89xoXmHgG00",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "wdiHDzT6YbQ",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

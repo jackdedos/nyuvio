@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "id": "tt0077766",
+    "type": "movie",
+    "name": "Tiburón 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gQgHcjBWzjCvdfFNY6PGMEzMN93.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2odmY1lHt6nJfO1yAsNYCPHpFip.jpg",
+    "releaseInfo": "1978",
+    "description": "Han pasado cuatro años desde que aquel gran tiburón blanco aterrorizara al pequeño pueblo costero de Amity. El jefe de policía Brody sigue preocupado, a pesar de que hay en marcha varios proyectos para reavivar el interés turístico de las playas. El alcalde Larry Vaughn da la bienvenida al inversor Len Peterson y su equipo al pueblo. Dos submarinistas exploran la zona donde apareció el peligroso escualo en el pasado, y son devorados por otro enorme tiburón no sin antes obtener uno de ellos una foto del ojo del monstruo. La desaparición de los dos buceadores alerta a Brody, ya que es verano y los turistas llegan por centenares hasta Amity. Mientras tanto, un grupo de adolescentes entre los que se encuentra Mike y Sean, los hijos del policía, hacen una excursión hasta una península cercana...",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0077766",
+    "trailers": [
+      {
+        "source": "gdHC-8lVwEg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tiburón 2 (Parte 1/3)",
+        "description": "Asi se hizo TIBURON 2 - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "43m27vNU7Wc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tiburón 2 (Parte 2/3)",
+        "description": "Asi se hizo TIBURON 2 - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "9yJlNEKUzlg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tiburón 2 (Parte 3/3)",
+        "description": "Asi se hizo TIBURON 2 - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6lJSyALGeR4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Terrifying Sail Boat Attack"
+      },
+      {
+        "source": "oCDEgvKlXsw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jaws 2 | Just When You Think It's Safe Again! | Extended Preview"
+      },
+      {
+        "source": "2-KIByGsyaI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jaws 2 (1978) - Trailer HD 1080p"
+      },
+      {
+        "source": "Wpr-X20Rrwo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jaws 2 Official Trailer #1 - Roy Scheider Movie (1978) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gdHC-8lVwEg",
+        "title": "Making Of — Tiburón 2 (Parte 1/3)",
+        "description": "Asi se hizo TIBURON 2 - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "43m27vNU7Wc",
+        "title": "Making Of — Tiburón 2 (Parte 2/3)",
+        "description": "Asi se hizo TIBURON 2 - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "9yJlNEKUzlg",
+        "title": "Making Of — Tiburón 2 (Parte 3/3)",
+        "description": "Asi se hizo TIBURON 2 - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6lJSyALGeR4",
+        "title": "The Terrifying Sail Boat Attack"
+      },
+      {
+        "ytId": "oCDEgvKlXsw",
+        "title": "Jaws 2 | Just When You Think It's Safe Again! | Extended Preview"
+      },
+      {
+        "ytId": "2-KIByGsyaI",
+        "title": "Jaws 2 (1978) - Trailer HD 1080p"
+      },
+      {
+        "ytId": "Wpr-X20Rrwo",
+        "title": "Jaws 2 Official Trailer #1 - Roy Scheider Movie (1978) HD"
+      }
+    ]
+  }
+}

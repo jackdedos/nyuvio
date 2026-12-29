@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0056111",
+    "type": "movie",
+    "name": "La infancia de Iván",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vClgmSRnROyHfzqokPrIM3GRCi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vC7RVvliGGxuiZKbcHSmGZHxNsF.jpg",
+    "releaseInfo": "1962",
+    "description": "Segunda Guerra Mundial (1939-1945) Frente Oriental. Iván, un niño ruso de 12 años, cuyos padres murieron durante la invasión nazi, trabaja espiando a los alemanes.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0056111",
+    "trailers": [
+      {
+        "source": "fPDm4T2eHko",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La infancia de Iván (Entrevistas)",
+        "description": "Asi se hizo LA INFANCIA DE IVAN de Andrei Tarkovsky (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "1plWZqqVbr0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ivan's Childhood - The Kiss"
+      },
+      {
+        "source": "pBj_yleyrLE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ivan's Childhood (Modern Trailer)"
+      },
+      {
+        "source": "00BWObZx5FI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ivan's Childhood Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fPDm4T2eHko",
+        "title": "Making Of — La infancia de Iván (Entrevistas)",
+        "description": "Asi se hizo LA INFANCIA DE IVAN de Andrei Tarkovsky (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "1plWZqqVbr0",
+        "title": "Ivan's Childhood - The Kiss"
+      },
+      {
+        "ytId": "pBj_yleyrLE",
+        "title": "Ivan's Childhood (Modern Trailer)"
+      },
+      {
+        "ytId": "00BWObZx5FI",
+        "title": "Ivan's Childhood Trailer"
+      }
+    ]
+  }
+}

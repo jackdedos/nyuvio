@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0070510",
+    "type": "movie",
+    "name": "Luna de papel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qWHm1lnvICCUs0PpsoqGCDrfYI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2Cf8V0iQx0c52IxeLdxOvjI2bBf.jpg",
+    "releaseInfo": "1973",
+    "description": "Estados Unidos, años 30. Durante la época de la Gran Depresión y la Ley Seca, un estafador de poca monta que intenta vender biblias a las viudas, se hace cargo a regañadientes del cuidado de la hija de una antigua amante. La niña no sólo aprende rápidamente todos los trucos del oficio de su protector, sino que incluso le ayuda, en algunas ocasiones, a salir de apuros. Una comedia dramática con excelentes críticas, especialmente en Estados Unidos.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0070510",
+    "trailers": [
+      {
+        "source": "hbf5YHyEQks",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Luna de papel",
+        "description": "Asi se hizo LUNA DE PAPEL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "d9Wy-8AA6uE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Luna de papel, trailer"
+      },
+      {
+        "source": "QDVQOaphlHU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hbf5YHyEQks",
+        "title": "Making Of — Luna de papel",
+        "description": "Asi se hizo LUNA DE PAPEL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "d9Wy-8AA6uE",
+        "title": "Luna de papel, trailer"
+      },
+      {
+        "ytId": "QDVQOaphlHU",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

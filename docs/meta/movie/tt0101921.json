@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0101921",
+    "type": "movie",
+    "name": "Tomates verdes fritos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zVWUSjYmmg4PQudX6NGPj0gbnV5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dSWpzj2ar076se4rcE6ZczgZR0N.jpg",
+    "releaseInfo": "1991",
+    "description": "Evelyn, una mujer madura que vive frustrada por su gordura y por la incomprensión de su marido, conoce en un asilo a Ninny, una anciana que le va contando poco a poco una dramática historia ocurrida en su pueblo, en Alabama. La trama gira en torno a la gran amistad entre dos mujeres y al misterioso asesinato del marido de una de ellas.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0101921",
+    "trailers": [
+      {
+        "source": "dkd3Jh01mys",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tomates verdes fritos",
+        "description": "Asi se hizo TOMATES VERDES FRITOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "vxDDX2V9LrQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ViaVision Blu-ray Trailer"
+      },
+      {
+        "source": "dCc9Bj3jAFI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      },
+      {
+        "source": "mH6Ri5RFfLI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "30th Anniversary"
+      },
+      {
+        "source": "eD0qceGyzYY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Idgie Saves Ruth From Her Abusive Husband | 30th Anniversary Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dkd3Jh01mys",
+        "title": "Making Of — Tomates verdes fritos",
+        "description": "Asi se hizo TOMATES VERDES FRITOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "vxDDX2V9LrQ",
+        "title": "ViaVision Blu-ray Trailer"
+      },
+      {
+        "ytId": "dCc9Bj3jAFI",
+        "title": "Fathom Events Spot"
+      },
+      {
+        "ytId": "mH6Ri5RFfLI",
+        "title": "30th Anniversary"
+      },
+      {
+        "ytId": "eD0qceGyzYY",
+        "title": "Idgie Saves Ruth From Her Abusive Husband | 30th Anniversary Extended Preview"
+      }
+    ]
+  }
+}

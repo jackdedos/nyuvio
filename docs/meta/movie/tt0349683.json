@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt0349683",
+    "type": "movie",
+    "name": "El rey Arturo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/izq63rhv6XDY1Yw8ms4ckug9Qay.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pzxTnjc3IyVEjISyu3WyyHM0QI6.jpg",
+    "releaseInfo": "2004",
+    "description": "Arturo está deseando abandonar Bretaña para regresar a la paz y estabilidad de Roma. Pero antes, una última misión le hace comprender tanto a él como a los caballeros de la Mesa Redonda (Lancelot, Galahad, Bors,Tristán y Gawain) que, tras la caída de Roma (476 d.C.), lo que Bretaña necesita es un rey que la defienda de la amenaza de la invasión sajona en un tiempo nuevo. Guiado por Merlín y por la valiente y hermosa Ginebra, Arturo tendrá que encontrar en sí mismo la fuerza necesaria para cambiar el curso de la historia.",
+    "genres": [
+      "Aventura",
+      "Bélica",
+      "Historia",
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0349683",
+    "trailers": [
+      {
+        "source": "NfAga_mQeXY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El rey Arturo",
+        "description": "Asi se hizo EL REY ARTURO (Making Of subtitulado en castellano)"
+      },
+      {
+        "source": "8Fw_1TwxTRU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "King Arthur (2004) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NfAga_mQeXY",
+        "title": "Making Of — El rey Arturo",
+        "description": "Asi se hizo EL REY ARTURO (Making Of subtitulado en castellano)"
+      },
+      {
+        "ytId": "8Fw_1TwxTRU",
+        "title": "King Arthur (2004) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

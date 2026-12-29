@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0116209",
+    "type": "movie",
+    "name": "El paciente inglés",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rFrE4iRB9Cdj2T3H1JeeV6DOuL8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gUFLTHhqOms6RmJajNvHgl8Gjus.jpg",
+    "releaseInfo": "1996",
+    "description": "Finales de la Segunda Guerra Mundial. Un hombre herido viaja en una caravana por una carretera de Italia, pero su estado es tan grave que se tiene que quedar en un monasterio deshabitado y semiderruido, donde se encarga de cuidarlo Hana, una enfermera canadiense. Su cuerpo está totalmente quemado a consecuencia de un accidente sufrido en África, pero todavía tiene tiempo para contarle la trágica historia de su vida.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Bélica"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0116209",
+    "trailers": [
+      {
+        "source": "vDCoEVFxjpM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El paciente inglés",
+        "description": "Asi se hizo EL PACIENTE INGLES (Making Of en español)"
+      },
+      {
+        "source": "Xk_LRcOFT0c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The English Patient | Official Trailer (HD) - Ralph Fiennes, Juliette Binoche  | MIRAMAX"
+      },
+      {
+        "source": "N1OopmufwUo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The English Patient - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vDCoEVFxjpM",
+        "title": "Making Of — El paciente inglés",
+        "description": "Asi se hizo EL PACIENTE INGLES (Making Of en español)"
+      },
+      {
+        "ytId": "Xk_LRcOFT0c",
+        "title": "The English Patient | Official Trailer (HD) - Ralph Fiennes, Juliette Binoche  | MIRAMAX"
+      },
+      {
+        "ytId": "N1OopmufwUo",
+        "title": "The English Patient - Trailer"
+      }
+    ]
+  }
+}

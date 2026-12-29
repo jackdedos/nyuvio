@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1981115",
+    "type": "movie",
+    "name": "Thor: el mundo oscuro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gPAmH41VpK5UPaNhAiNJePzrL8z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5QEOy0QEpad9QsXeMxuGHPXMale.jpg",
+    "releaseInfo": "2013",
+    "description": "Thor lucha por restablecer el orden en el cosmos, pero una antigua raza liderada por el vengativo Malekith regresa con el propósito de volver a sumir el universo en la oscuridad. Se trata de un villano con el que ni siquiera Odín y Asgard se atreven a enfrentarse; por esa razón, Thor tendrá que emprender un viaje muy peligroso, durante el cual se reunirá con Jane Foster y la obligará a sacrificarlo todo para salvar el mundo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1981115",
+    "trailers": [
+      {
+        "source": "We_lYUI-AyE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Thor: el mundo oscuro",
+        "description": "Asi se hizo THOR : EL MUNDO OSCURO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Dos2w0C3LP0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Marvel España | Thor: El Mundo Oscuro | Trailer Oficial | HD"
+      },
+      {
+        "source": "Ymawf94_LFM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Marvel España | Thor: El Mundo Oscuro | Teaser Trailer Oficial | HD"
+      },
+      {
+        "source": "npvJ9FTgZbM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "U4Dh4-nlVFM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot 10"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "We_lYUI-AyE",
+        "title": "Making Of — Thor: el mundo oscuro",
+        "description": "Asi se hizo THOR : EL MUNDO OSCURO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Dos2w0C3LP0",
+        "title": "Marvel España | Thor: El Mundo Oscuro | Trailer Oficial | HD"
+      },
+      {
+        "ytId": "Ymawf94_LFM",
+        "title": "Marvel España | Thor: El Mundo Oscuro | Teaser Trailer Oficial | HD"
+      },
+      {
+        "ytId": "npvJ9FTgZbM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "U4Dh4-nlVFM",
+        "title": "TV Spot 10"
+      }
+    ]
+  }
+}

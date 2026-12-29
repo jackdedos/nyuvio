@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0233142",
+    "type": "movie",
+    "name": "Los reyes del crimen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qG2AB6mjdvvwnbWxPkauw6kv9oc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aSRfU8CIRXVhd7fPeuG0DbpAViI.jpg",
+    "releaseInfo": "2001",
+    "description": "Como cada año, en el Casino Riviera de Las Vegas se dan cita centenares de imitadores de Elvis, llegados desde todos los rincones del mundo, para celebrar la semana internacional del rey del rock. Pero en esta ocasión, entre los asistentes a la convención se encuentra una banda que pretende atracar el casino.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0233142",
+    "trailers": [
+      {
+        "source": "xwNma9NqnpY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los reyes del crimen (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LOS REYES DEL CRIMEN (Entrevistas + Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "source": "wBaaWX1tONs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "KURT RUSSELL - KEVIN COSTNER - COURTENEY COX - LOS REYES DEL CRIMEN - TRAILER CASTELLANO (+18)"
+      },
+      {
+        "source": "C86-XGyVGns",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "UGCh6fOUMhw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "3000 Miles to Graceland (2001) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xwNma9NqnpY",
+        "title": "Making Of — Los reyes del crimen (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LOS REYES DEL CRIMEN (Entrevistas + Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "ytId": "wBaaWX1tONs",
+        "title": "KURT RUSSELL - KEVIN COSTNER - COURTENEY COX - LOS REYES DEL CRIMEN - TRAILER CASTELLANO (+18)"
+      },
+      {
+        "ytId": "C86-XGyVGns",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "UGCh6fOUMhw",
+        "title": "3000 Miles to Graceland (2001) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

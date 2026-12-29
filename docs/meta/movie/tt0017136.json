@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "id": "tt0017136",
+    "type": "movie",
+    "name": "Metrópolis",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fCWd45ybxghuvaeSMcBsLFKY6PG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+    "releaseInfo": "1927",
+    "description": "En una megalópolis del año 2000, los obreros están condenados a vivir recluidos en un gueto subterráneo, donde se encuentra el corazón industrial de la ciudad. Sin embargo, incitados por un robot, se rebelan contra la clase dominante y amenazan con destruir la ciudad exterior. Freder (Gustav Frölich), el hijo del soberano de Metrópolis, y María, una muchacha de origen humilde, intentarán evitar la destrucción apelando a los sentimientos y al amor.",
+    "genres": [
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0017136",
+    "trailers": [
+      {
+        "source": "nV-BF_3sru0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Metrópolis (Parte 1/2)",
+        "description": "Asi se hizo METROPOLIS (1927) - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "q9mn3PFRUMo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Metrópolis (Parte 2/2)",
+        "description": "Asi se hizo METROPOLIS (1927) - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "J1v2QOiPDN8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Metrópolis",
+        "description": "Asi se hizo METROPOLIS (1984) - El Montaje de Giorgio Moroder (Making Of sub. al español)"
+      },
+      {
+        "source": "YEotzg8Q9DA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "METROPOLIS 1927 - Dirigido por Fritz Lang.Trailer oficial"
+      },
+      {
+        "source": "ZAvzaOxDt2c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nV-BF_3sru0",
+        "title": "Making Of — Metrópolis (Parte 1/2)",
+        "description": "Asi se hizo METROPOLIS (1927) - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "q9mn3PFRUMo",
+        "title": "Making Of — Metrópolis (Parte 2/2)",
+        "description": "Asi se hizo METROPOLIS (1927) - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "J1v2QOiPDN8",
+        "title": "Making Of — Metrópolis",
+        "description": "Asi se hizo METROPOLIS (1984) - El Montaje de Giorgio Moroder (Making Of sub. al español)"
+      },
+      {
+        "ytId": "YEotzg8Q9DA",
+        "title": "METROPOLIS 1927 - Dirigido por Fritz Lang.Trailer oficial"
+      },
+      {
+        "ytId": "ZAvzaOxDt2c",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

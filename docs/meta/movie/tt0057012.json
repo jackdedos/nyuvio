@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0057012",
+    "type": "movie",
+    "name": "¿Teléfono rojo? Volamos hacia Moscú",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/snsOoRb1d4WD6q62PRfBuGLJ8xr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7i0L2ee4Iy0aXV6vR5u1ZmblOrx.jpg",
+    "releaseInfo": "1964",
+    "description": "Convencido de que los comunistas están contaminando los Estados Unidos, un general ordena, en un acceso de locura, un ataque aéreo nuclear sorpresa contra la Unión Soviética. Su ayudante, el capitán Mandrake, trata de encontrar la fórmula para impedir el bombardeo. Por su parte, el presidente de los EE.UU. se pone en contacto con Moscú para convencer al gobierno soviético de que el ataque no es más que un estúpido error. Mientras tanto, el asesor estadounidense, un antiguo científico nazi, el doctor Strangelove, confirma la existencia de la «Máquina del Juicio Final», un dispositivo de represalia soviético capaz de acabar con la humanidad para siempre.",
+    "genres": [
+      "Comedia",
+      "Bélica"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0057012",
+    "trailers": [
+      {
+        "source": "Oq9G1-gjc1E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — ¿Teléfono rojo? Volamos hacia Moscú",
+        "description": "Asi se hizo TELEFONO ROJO VOLAMOS HACIA MOSCU (Making Of subtitulado al español)"
+      },
+      {
+        "source": "IE9CmX15PYA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Dr Strangelove - Official Trailer [1964] HD Remaster"
+      },
+      {
+        "source": "XjLsIWZdWmc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "0rF5XftjRGM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-Release Trailer"
+      },
+      {
+        "source": "98NaJ8ss4sY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Oq9G1-gjc1E",
+        "title": "Making Of — ¿Teléfono rojo? Volamos hacia Moscú",
+        "description": "Asi se hizo TELEFONO ROJO VOLAMOS HACIA MOSCU (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "IE9CmX15PYA",
+        "title": "Dr Strangelove - Official Trailer [1964] HD Remaster"
+      },
+      {
+        "ytId": "XjLsIWZdWmc",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "0rF5XftjRGM",
+        "title": "Re-Release Trailer"
+      },
+      {
+        "ytId": "98NaJ8ss4sY",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

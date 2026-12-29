@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt14668630",
+    "type": "movie",
+    "name": "Lilo, mi amigo el cocodrilo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sF6VVT4VhyjEzXiDOKvj5n4u64X.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zE97tcQOx7Ax6g1xKdKeCjTgpNl.jpg",
+    "releaseInfo": "2022",
+    "description": "La familia Primm se muda a Nueva York y su hijo descubre a Lilo, un cocodrilo cantante, a quien le gusta darse baños, el caviar y la buena música.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Música"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt14668630",
+    "trailers": [
+      {
+        "source": "9UQXPyYfLtM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lilo, mi amigo el cocodrilo",
+        "description": "Asi se hizo LILO MI AMIGO EL COCODRILO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "g_6gADc4W9Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teaser Tráiler"
+      },
+      {
+        "source": "s0W6O7mSlaU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "kSHecHtkXAc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      },
+      {
+        "source": "Sbal-Z9x1RU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "LYLE, LYLE, CROCODILE – “Rip Up The Recipe” Sing Along"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9UQXPyYfLtM",
+        "title": "Making Of — Lilo, mi amigo el cocodrilo",
+        "description": "Asi se hizo LILO MI AMIGO EL COCODRILO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "g_6gADc4W9Q",
+        "title": "Teaser Tráiler"
+      },
+      {
+        "ytId": "s0W6O7mSlaU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "kSHecHtkXAc",
+        "title": "Official Teaser Trailer"
+      },
+      {
+        "ytId": "Sbal-Z9x1RU",
+        "title": "LYLE, LYLE, CROCODILE – “Rip Up The Recipe” Sing Along"
+      }
+    ]
+  }
+}

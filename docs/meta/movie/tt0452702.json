@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0452702",
+    "type": "movie",
+    "name": "Habitación sin salida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zbgRabcy4RxOsailkswoU7Er2b5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7rTIZCubYsgITs7gZ0ysANb6kOn.jpg",
+    "releaseInfo": "2007",
+    "description": "David (Wilson) y Amy Fox (Beckinsale), una pareja con problemas tras haber sufrido una tragedia en su matrimono. Se ven obligados a pasar la noche en un aislado hotel tras una avería en su coche. En su habitación descubren unas cámaras de video ocultas, y se dan cuenta de que, a menos que escapen de allá, serán los siguientes en protagonizar una snuff movie...",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0452702",
+    "trailers": [
+      {
+        "source": "PJriYRUwZRM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Habitación sin salida",
+        "description": "Asi se hizo HABITACION SIN SALIDA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1IYFZYx5u1w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Vacancy (HOTEL SIN SALIDA) - Trailer Subtitulado"
+      },
+      {
+        "source": "SEjg3mnDA_Q",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Opens 4/20"
+      },
+      {
+        "source": "dYPQ-GMMimQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Amy's Final Escape Attempt (final scene)"
+      },
+      {
+        "source": "5TYfBSDrg3w",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hiding In The Loft (David's Death)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PJriYRUwZRM",
+        "title": "Making Of — Habitación sin salida",
+        "description": "Asi se hizo HABITACION SIN SALIDA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1IYFZYx5u1w",
+        "title": "Vacancy (HOTEL SIN SALIDA) - Trailer Subtitulado"
+      },
+      {
+        "ytId": "SEjg3mnDA_Q",
+        "title": "Opens 4/20"
+      },
+      {
+        "ytId": "dYPQ-GMMimQ",
+        "title": "Amy's Final Escape Attempt (final scene)"
+      },
+      {
+        "ytId": "5TYfBSDrg3w",
+        "title": "Hiding In The Loft (David's Death)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0257106",
+    "type": "movie",
+    "name": "Scary Movie 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r4qTydYjntbb5TfZKV229NpSaCt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cjSB3ZjaMpaa9oHFyeYha3KG0mp.jpg",
+    "releaseInfo": "2001",
+    "description": "En esta ocasión los hermanos Wayans empiezan la historia con una satírica parodia de El Exorcista, mostrando a James Woods en el papel de un cura poco convencional, el padre McFelly, ocupado en salvar a una Natasha Lyonne de un espíritu de otro mundo. Entonces, retomando la historia donde la dejaron, los hermanos Wayans se vuelven a reunir de forma cómica con la heroína Cindy Campbell, convertida ahora en una buena estudiante universitaria. Un profesor loco la recluta a ella y a su grupo de compañeros deseosos de vivir aventuras y nuevas experiencias, para una salida de fin de semana bajo el pretexto de realizar un experimento científico. Mientras se desarollan las actividades del fin de semana, las continuas sorpresas mantienen la diversión siempre en marcha.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0257106",
+    "trailers": [
+      {
+        "source": "PMpk47xgZYA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scary Movie 2",
+        "description": "Asi se hizo SCARY MOVIE 2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "NdnacU5sbcE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Scary Movie 2 (Trailer español)"
+      },
+      {
+        "source": "mx5UrRByZwQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "you just got knocked tf out."
+      },
+      {
+        "source": "Q2nk9eNJcrQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Too Dirty?"
+      },
+      {
+        "source": "5QGnFfB1Syo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shorty teaches Cindy how to sit “Cooool” 😎 name your favorite scene from this movie in the comments"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PMpk47xgZYA",
+        "title": "Making Of — Scary Movie 2",
+        "description": "Asi se hizo SCARY MOVIE 2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "NdnacU5sbcE",
+        "title": "Scary Movie 2 (Trailer español)"
+      },
+      {
+        "ytId": "mx5UrRByZwQ",
+        "title": "you just got knocked tf out."
+      },
+      {
+        "ytId": "Q2nk9eNJcrQ",
+        "title": "Too Dirty?"
+      },
+      {
+        "ytId": "5QGnFfB1Syo",
+        "title": "Shorty teaches Cindy how to sit “Cooool” 😎 name your favorite scene from this movie in the comments"
+      }
+    ]
+  }
+}

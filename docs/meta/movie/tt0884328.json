@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "id": "tt0884328",
+    "type": "movie",
+    "name": "La niebla",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8gG0GP0TPnn91zIsNkwnQgBK8mh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/76J14zgwVWyOciri7X7F3DGP3TA.jpg",
+    "releaseInfo": "2007",
+    "description": "En un pequeño pueblo de Maine, estalla de repente una violenta tormenta que termina tan bruscamente como comenzó. Entonces surge una espesa niebla que va entrando en casas y supermercados, atrapando y matando a todos los que se ven envueltos por la oscuridad.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0884328",
+    "trailers": [
+      {
+        "source": "7ODaRnpkp9g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La niebla (Parte 1/2)",
+        "description": "Asi se hizo Asi se hizo LA NIEBLA DE STEPHEN KING - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "xLPWfmb2maM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La niebla (Parte 2/2)",
+        "description": "Asi se hizo Asi se hizo LA NIEBLA DE STEPHEN KING - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "COswSCdiTP4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La niebla (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA NIEBLA DE STEPHEN KING (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "gaDQR6svjuk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Niebla - Tráiler VE"
+      },
+      {
+        "source": "E-NF55EZ5tw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "LhCKXJNGzN8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Mist (2007) - HD Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7ODaRnpkp9g",
+        "title": "Making Of — La niebla (Parte 1/2)",
+        "description": "Asi se hizo Asi se hizo LA NIEBLA DE STEPHEN KING - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "xLPWfmb2maM",
+        "title": "Making Of — La niebla (Parte 2/2)",
+        "description": "Asi se hizo Asi se hizo LA NIEBLA DE STEPHEN KING - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "COswSCdiTP4",
+        "title": "Making Of — La niebla (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA NIEBLA DE STEPHEN KING (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "gaDQR6svjuk",
+        "title": "La Niebla - Tráiler VE"
+      },
+      {
+        "ytId": "E-NF55EZ5tw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "LhCKXJNGzN8",
+        "title": "The Mist (2007) - HD Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0368008",
+    "type": "movie",
+    "name": "El mensajero del miedo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xE8UfJEbcvibdKWYISofffpdiTe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/266RMJ7qurwYgnKmy8zuWN81e2D.jpg",
+    "releaseInfo": "2004",
+    "description": "En sus conferencias, el comandante norteamericano Bennett Marco habla constantemente de la emboscada que sufrió su pelotón en el desierto kuwaití y del heroísmo del sargento Raymond Shaw, que recibió la Medalla de Honor por salvar a sus compañeros. Sin embargo, una serie de pesadillas recurrentes le hacen dudar del heroísmo del sargento. Cuando Shaw, empujado por su madre, la polémica senadora Eleanor Prentiss, se presenta como candidato a la vicepresidencia de los EE.UU., las sospechas de Marco se acrecientan y, a pesar de todos los obstáculos que se le presentan, se lanza a investigar los hechos para encontrar la verdad antes de que Shaw y su equipo lleguen a la Casa Blanca.",
+    "genres": [
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0368008",
+    "trailers": [
+      {
+        "source": "yO91-mL-90w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El mensajero del miedo",
+        "description": "Asi se hizo EL MENSAJERO DEL MIEDO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "H36rR1tT97M",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"El mensajero del miedo\" 🎬 CINE en COSMO"
+      },
+      {
+        "source": "rJ-CKZnqyqs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "ZarXIqXsAEs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Soldiers Reunited ft. Denzel Washington & Jeffrey Wright"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yO91-mL-90w",
+        "title": "Making Of — El mensajero del miedo",
+        "description": "Asi se hizo EL MENSAJERO DEL MIEDO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "H36rR1tT97M",
+        "title": "\"El mensajero del miedo\" 🎬 CINE en COSMO"
+      },
+      {
+        "ytId": "rJ-CKZnqyqs",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "ZarXIqXsAEs",
+        "title": "Soldiers Reunited ft. Denzel Washington & Jeffrey Wright"
+      }
+    ]
+  }
+}

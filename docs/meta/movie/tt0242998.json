@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0242998",
+    "type": "movie",
+    "name": "Un San Valentín de muerte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/o71SDvs20j7u9LwaP0Xy8XPDs8K.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ntsJFh4DMY3u2YUqanr5pYiJvFN.jpg",
+    "releaseInfo": "2001",
+    "description": "Cinco amigas veinteañeras, Kate, Page, Shelly, Lily y Dorothy, al acercarse el día de San Valentín, intentan arreglar sus vidas amorosas. Sin embargo, una extraña cita acaba con el asesinato de una de ellas a manos de un psicópata enmascarado que, previamente, le había enviado una morbosa tarjeta de San Valentín. Después del funeral, las demás empiezan a recibir amenazas a través de tarjetas y mensajes.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0242998",
+    "trailers": [
+      {
+        "source": "r3d0g0QwSHU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un San Valentín de muerte",
+        "description": "Asi se hizo UN SAN VALENTIN DE MUERTE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ax6kqQQ7qAk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Un San Valentín de muerte (Trailer español)"
+      },
+      {
+        "source": "9KYtyaXIXZQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "GMN9Gc5YLAg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      },
+      {
+        "source": "vZGCn_rM3TY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Baby Face Killer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "r3d0g0QwSHU",
+        "title": "Making Of — Un San Valentín de muerte",
+        "description": "Asi se hizo UN SAN VALENTIN DE MUERTE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ax6kqQQ7qAk",
+        "title": "Un San Valentín de muerte (Trailer español)"
+      },
+      {
+        "ytId": "9KYtyaXIXZQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "GMN9Gc5YLAg",
+        "title": "TV Spot"
+      },
+      {
+        "ytId": "vZGCn_rM3TY",
+        "title": "Baby Face Killer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0278823",
+    "type": "movie",
+    "name": "Un final made in Hollywood",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/f7eRvJaoABglcmZFHEDWc4fk73d.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8U2VFMzc4OpXXt9rXea0aYnBxEq.jpg",
+    "releaseInfo": "2002",
+    "description": "Val Waxman es un director de cine que fue famoso en los años 70 y 80, pero ahora se dedica a dirigir anuncios de televisión. Finalmente recibe una oferta para hacer una gran película. Sin embargo, ocurre un desastre: Val se vuelve ciego temporalmente, debido a los nervios. Él y algunos amigos tratan de encubrir su incapacidad para evitar que los ejecutivos del estudio y los productores se enteren de que está dirigiendo la película a ciegas.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0278823",
+    "trailers": [
+      {
+        "source": "enW0ITn7I7A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un final made in Hollywood (Entrevistas)",
+        "description": "Asi se hizo UN FINAL MADE IN HOLLYWOOD (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "QKo30S3T6vI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hollywood Ending - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "enW0ITn7I7A",
+        "title": "Making Of — Un final made in Hollywood (Entrevistas)",
+        "description": "Asi se hizo UN FINAL MADE IN HOLLYWOOD (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "QKo30S3T6vI",
+        "title": "Hollywood Ending - Trailer"
+      }
+    ]
+  }
+}

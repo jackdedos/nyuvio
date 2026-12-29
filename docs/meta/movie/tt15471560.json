@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt15471560",
+    "type": "movie",
+    "name": "Fumar provoca tos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ktmVoWbbG90Bqh4pmNIeb7nDv0T.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/89Kubf8TqJqdJBeePY0vmHzXJFB.jpg",
+    "releaseInfo": "2022",
+    "description": "Después de una batalla devastadora contra una tortuga diabólica, un equipo de cinco vengadores, conocido como la \"Fuerza del Tabaco\", es enviado a una retirada obligatoria para fortalecer la cohesión de su grupo en descomposición. Su estancia transcurre maravillosamente bien hasta que Lézardin, Emperador del Mal, decide aniquilar el planeta Tierra.",
+    "genres": [
+      "Comedia",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt15471560",
+    "trailers": [
+      {
+        "source": "T5xoGTlqJW8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fumar provoca tos",
+        "description": "Asi se hizo FUMAR PROVOCA TOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "h5LMnPv0DKw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Fumar provoca tos - Tráiler español"
+      },
+      {
+        "source": "Q0X8LXlE9pA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer [Subtitled]"
+      },
+      {
+        "source": "fxc6TyTdW50",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer [Subtitled]"
+      },
+      {
+        "source": "u80Bh3sMrzU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "UK Trailer #2 [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "T5xoGTlqJW8",
+        "title": "Making Of — Fumar provoca tos",
+        "description": "Asi se hizo FUMAR PROVOCA TOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "h5LMnPv0DKw",
+        "title": "Fumar provoca tos - Tráiler español"
+      },
+      {
+        "ytId": "Q0X8LXlE9pA",
+        "title": "UK Trailer [Subtitled]"
+      },
+      {
+        "ytId": "fxc6TyTdW50",
+        "title": "Official Trailer [Subtitled]"
+      },
+      {
+        "ytId": "u80Bh3sMrzU",
+        "title": "UK Trailer #2 [Subtitled]"
+      }
+    ]
+  }
+}

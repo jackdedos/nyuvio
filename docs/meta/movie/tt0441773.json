@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0441773",
+    "type": "movie",
+    "name": "Kung Fu Panda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zcORJ8s9zsBjvKxP0k4FASQSjpf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+    "releaseInfo": "2008",
+    "description": "El protagonista es un oso panda llamado Po, el más vago de todas las criaturas del Valle de la Paz. Con poderosos enemigos acercándose, la esperanza es depositada en una antigua profecía que dice que un héroe se alzará para salvarles. Voces originales de Jack Black, Angelina Jolie, Dustin Hoffman, Lucy Liu & Jackie Chan.",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0441773",
+    "trailers": [
+      {
+        "source": "bYU8vO9CrKQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Kung Fu Panda",
+        "description": "Asi se hizo KUNG FU PANDA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "vRhMIpFu-Zw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Kung Fu Panda - Trailer Español HD"
+      },
+      {
+        "source": "NRc-ze7Wrxw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Kung Fu Panda | Official Trailer"
+      },
+      {
+        "source": "X4vcsdp7pfw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Po's Life Changed Forever - 4K Extended Preview"
+      },
+      {
+        "source": "tzkNcGLzU-I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Po's Biggest Challenge Yet - 4K Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bYU8vO9CrKQ",
+        "title": "Making Of — Kung Fu Panda",
+        "description": "Asi se hizo KUNG FU PANDA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "vRhMIpFu-Zw",
+        "title": "Kung Fu Panda - Trailer Español HD"
+      },
+      {
+        "ytId": "NRc-ze7Wrxw",
+        "title": "Kung Fu Panda | Official Trailer"
+      },
+      {
+        "ytId": "X4vcsdp7pfw",
+        "title": "Po's Life Changed Forever - 4K Extended Preview"
+      },
+      {
+        "ytId": "tzkNcGLzU-I",
+        "title": "Po's Biggest Challenge Yet - 4K Extended Preview"
+      }
+    ]
+  }
+}

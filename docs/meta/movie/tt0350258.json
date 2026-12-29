@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0350258",
+    "type": "movie",
+    "name": "Ray",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tSPC7sO2XYNL9QcMmK88tuUALL5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f2Bht7P7KgGg7GfTJK2OVMtRw4H.jpg",
+    "releaseInfo": "2004",
+    "description": "La vida de Ray Charles es una alternancia de triunfos y fracasos personales que se suceden a lo largo de una dilatada y galardonada carrera en el mundo del espectáculo. Pero estamos hablando de un hombre que sintetizó sus luchas, su dolor y su oscuridad personal con la misma efectividad con la que supo fundir en su arte una miríada de estilos musicales: el jazz, el rhythm &amp; blues, el rock &amp; roll, el gospel y el country. Su historia tiene entonces un sentido muy distinto: la cadena de logros se transforma en el vibrante y conmovedor trayecto de un genio único con una visión propia que enseñó al mundo a escuchar música de una forma nueva. RAY es la biografía, nunca contada antes, de esa leyenda de la música americana que es Ray Charles. Se centra en el período más explosivo de la carrera de Charles, que comienza cuando este joven negro ciego se sube solo a un autobús en Florida y cruza el país para refinar su arte en la floreciente escena jazzística de Seattle.",
+    "genres": [
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0350258",
+    "trailers": [
+      {
+        "source": "P6Zx8Os_hVM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ray",
+        "description": "Asi se hizo RAY (2004) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "37eC56K6HIE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Mess Around - Full Scene"
+      },
+      {
+        "source": "4-dwjiIm0LQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ray Charles' First Piano Lesson"
+      },
+      {
+        "source": "KMIMYJnNg8A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ray Charles Rejects Jim Crow Segregation"
+      },
+      {
+        "source": "kWxPsUVBvII",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Every Great Musical Performance—\"Hit the Road Jack,\" \"Mess Around,\" \"What'd I Say\" and more!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "P6Zx8Os_hVM",
+        "title": "Making Of — Ray",
+        "description": "Asi se hizo RAY (2004) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "37eC56K6HIE",
+        "title": "The Mess Around - Full Scene"
+      },
+      {
+        "ytId": "4-dwjiIm0LQ",
+        "title": "Ray Charles' First Piano Lesson"
+      },
+      {
+        "ytId": "KMIMYJnNg8A",
+        "title": "Ray Charles Rejects Jim Crow Segregation"
+      },
+      {
+        "ytId": "kWxPsUVBvII",
+        "title": "Every Great Musical Performance—\"Hit the Road Jack,\" \"Mess Around,\" \"What'd I Say\" and more!"
+      }
+    ]
+  }
+}

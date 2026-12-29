@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0080391",
+    "type": "movie",
+    "name": "El ataque de los tomates asesinos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/trbJ7xnbM66ive5qNEVTbfJQjZo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/n8jSLMc8zT2p1rELAUyRCc3VN7B.jpg",
+    "releaseInfo": "1978",
+    "description": "Los tomates, hartos de tantos años de acabar como sofrito o bloody mary, están cobrando vida y están asesinando a los humanos. Se sospecha que este hecho está provocado por un pesticida creado por un loco que quiere el control del mundo. Sólo un agente especial y su osado comando lucharán para detener la invasión de tomates que se avecina y que amenaza a la humanidad con el exterminio.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.1",
+    "imdb_id": "tt0080391",
+    "trailers": [
+      {
+        "source": "YGVIXexyC_U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El ataque de los tomates asesinos",
+        "description": "Asi se hizo EL ATAQUE DE LOS TOMATES ASESINOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "zvYKOX5XMpI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "nWu6uOBSCVc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Attack of the Killer tomatoes! extended version"
+      },
+      {
+        "source": "kj2uvp-rNyo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "First Attack and Opening Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YGVIXexyC_U",
+        "title": "Making Of — El ataque de los tomates asesinos",
+        "description": "Asi se hizo EL ATAQUE DE LOS TOMATES ASESINOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "zvYKOX5XMpI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "nWu6uOBSCVc",
+        "title": "Attack of the Killer tomatoes! extended version"
+      },
+      {
+        "ytId": "kj2uvp-rNyo",
+        "title": "First Attack and Opening Scene"
+      }
+    ]
+  }
+}

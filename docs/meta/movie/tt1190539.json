@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt1190539",
+    "type": "movie",
+    "name": "The Chaser",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z4ZcIsL8BxLgvuoe9juuKke71l3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/urBBFQrrVxy7T8uytrn7dOoHqZn.jpg",
+    "releaseInfo": "2008",
+    "description": "Joong-ho, un antiguo detective convertido en proxeneta, tiene problemas financieros, ya que algunas de sus chicas han desaparecido. Al intentar encontrarlas, averigua que han sido reclutadas por un cliente que padece una oscura obsesión. Thriller coreano que se colocó en el Top de las películas más taquilleras de la historia del país. (FILMAFFINITY)",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt1190539",
+    "trailers": [
+      {
+        "source": "s1pyRTzdTrQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Chaser",
+        "description": "Asi se hizo THE CHASER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "akiHkFxV24w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "s1pyRTzdTrQ",
+        "title": "Making Of — The Chaser",
+        "description": "Asi se hizo THE CHASER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "akiHkFxV24w",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

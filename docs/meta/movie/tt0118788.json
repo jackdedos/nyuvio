@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0118788",
+    "type": "movie",
+    "name": "La buena estrella",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tX90wXNHJYvlHYjK67CnftdzkWJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ojf5ZwmVz5DaHS9x53falPtvfSu.jpg",
+    "releaseInfo": "1997",
+    "description": "Rafael es un carnicero que lleva una vida triste y solitaria. Un día auxilia a Marina, una muchacha tuerta a la que su novio estaba apaleando. Además, la aloja en su casa, aun sabiendo que está embarazada. Muy pronto, ambos se plantean cumplir un sueño que hasta entonces les parecía imposible: formar una familia.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0118788",
+    "trailers": [
+      {
+        "source": "yL33tqnuBIQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La buena estrella (Entrevistas)",
+        "description": "Asi se hizo LA BUENA ESTRELLA - Entrevista a Antonio Resines"
+      },
+      {
+        "source": "4oMpiTRhUmM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "La buena estrella (Maribel Verdú) 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yL33tqnuBIQ",
+        "title": "Making Of — La buena estrella (Entrevistas)",
+        "description": "Asi se hizo LA BUENA ESTRELLA - Entrevista a Antonio Resines"
+      },
+      {
+        "ytId": "4oMpiTRhUmM",
+        "title": "La buena estrella (Maribel Verdú) 1"
+      }
+    ]
+  }
+}

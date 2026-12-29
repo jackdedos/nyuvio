@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2184339",
+    "type": "movie",
+    "name": "La purga. La noche de las bestias",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1smw9aHuPiHga2Of5TOJs0Ps1rZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/anFRs7Xi7u2nqqBpmhqvXINAPix.jpg",
+    "releaseInfo": "2013",
+    "description": "Año 2022. En una futura sociedad distópica, el régimen político, llamado Nueva Fundación de los padres de América, ha implantado una medida catárquica ante la violencia campante y las cárceles saturadas: la \"purga anual\", según la cual una noche al año se puede cometer cualquier clase de crimen, incluso el asesinato, sin tener que responder ante la justicia. La violencia se desata durante esas 12 horas, y los individuos se desfogan, imperando la calma el resto del año. Horas antes de que comience la purga anual, el vendedor de sistemas de seguridad James Sandin regresa a su casa en un lujoso suburbio de Los Angeles junto a su esposa María y sus dos hijos, Zoey y Charlie. Lo que no contaba esa famillia es que poco tiempo después de comenzar la noche un extraño llame a la puerta.",
+    "genres": [
+      "Ciencia ficción",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt2184339",
+    "trailers": [
+      {
+        "source": "r4BEOQFBDOU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La purga. La noche de las bestias",
+        "description": "Asi se hizo LA PRIMERA PURGA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "0gsWs5v5OvQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "THE PURGE. LA NOCHE DE LAS BESTIAS -Trailer HD"
+      },
+      {
+        "source": "_YtOsiXm_Es",
+        "type": "Clip",
+        "lang": "es",
+        "name": "THE PURGE. LA NOCHE DE LAS BESTIAS -Clip 2"
+      },
+      {
+        "source": "-xDyN_B3GTI",
+        "type": "Clip",
+        "lang": "es",
+        "name": "THE PURGE. LA NOCHE DE LAS BESTIAS -Clip 1"
+      },
+      {
+        "source": "CXOAMe7qLpY",
+        "type": "Clip",
+        "lang": "es",
+        "name": "THE PURGE. LA NOCHE DE LAS BESTIAS -Spot 3"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "r4BEOQFBDOU",
+        "title": "Making Of — La purga. La noche de las bestias",
+        "description": "Asi se hizo LA PRIMERA PURGA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "0gsWs5v5OvQ",
+        "title": "THE PURGE. LA NOCHE DE LAS BESTIAS -Trailer HD"
+      },
+      {
+        "ytId": "_YtOsiXm_Es",
+        "title": "THE PURGE. LA NOCHE DE LAS BESTIAS -Clip 2"
+      },
+      {
+        "ytId": "-xDyN_B3GTI",
+        "title": "THE PURGE. LA NOCHE DE LAS BESTIAS -Clip 1"
+      },
+      {
+        "ytId": "CXOAMe7qLpY",
+        "title": "THE PURGE. LA NOCHE DE LAS BESTIAS -Spot 3"
+      }
+    ]
+  }
+}

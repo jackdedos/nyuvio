@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0094862",
+    "type": "movie",
+    "name": "Muñeco diabólico",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7GfrMFZuxqq1FdSZRtKflPOwoAv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/edghRD7vw1XgWEpMLpGt1VSGB5w.jpg",
+    "releaseInfo": "1988",
+    "description": "El vudú y el terror se apoderan de un muñeco de aspecto inocente habitado por el alma de un asesino en serie. Cuando Andy Barclay, un niño de seis años de edad, asegura que “Chucky”, su nuevo muñeco, ha arrojado violentamente por la ventana a su niñera, nadie le cree. Pero una larga serie de horribles asesinatos conduce al detective que se ocupa del caso hasta el muñeco y, entonces, descubre que el auténtico terror no ha hecho más que empezar. El malvado muñeco pretende transferir su diabólico espíritu a un ser humano, y el pequeño Andy parece ser el candidato perfecto.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0094862",
+    "trailers": [
+      {
+        "source": "jNtNl6pE7DU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Muñeco diabólico",
+        "description": "Asi se hizo EL MUÑECO DIABOLICO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "6YYCNn3tyMQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Chucky: El Muñeco Diabólico (1988) - Chucky es quemado [Español Latino]"
+      },
+      {
+        "source": "sjiyV8mtXiU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "_nASgjFpVbA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      },
+      {
+        "source": "K5KK2XrX4iM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Chucky in the Elevator"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jNtNl6pE7DU",
+        "title": "Making Of — Muñeco diabólico",
+        "description": "Asi se hizo EL MUÑECO DIABOLICO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "6YYCNn3tyMQ",
+        "title": "Chucky: El Muñeco Diabólico (1988) - Chucky es quemado [Español Latino]"
+      },
+      {
+        "ytId": "sjiyV8mtXiU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "_nASgjFpVbA",
+        "title": "TV Spot"
+      },
+      {
+        "ytId": "K5KK2XrX4iM",
+        "title": "Chucky in the Elevator"
+      }
+    ]
+  }
+}

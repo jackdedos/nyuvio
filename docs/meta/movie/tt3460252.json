@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3460252",
+    "type": "movie",
+    "name": "Los odiosos ocho",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7DYGdFT4gtiD5BI6xyOU6v0XXvi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dqQIgYgP65tAOcgzXzjbqOQ2BV9.jpg",
+    "releaseInfo": "2015",
+    "description": "Año 47\n\nSeis, ocho o doce años después de la Guerra de Secesión, una diligencia avanza a toda velocidad por el invernal paisaje de Wyoming. Los pasajeros, el cazarrecompensas John Ruth y su fugitiva Daisy Domergue, intentan llegar rápidamente al pueblo de Red Rock, donde Ruth, conocido en estos lares como 'el Verdugo', entregará a Domergue a la justicia. Por el camino, se encuentran con dos desconocidos: el mayor Marquis Warren, un antiguo soldado negro de la Unión convertido en cazarrecompensas de mala reputación, y Chris Mannix, un renegado sureño que afirma ser el nuevo sheriff del pueblo. Como una ventisca está a punto de alcanzarlos, Ruth, Domergue, Warren y Mannix se refugian en la Mercería de Minnie, una parada para diligencias de un puerto de montaña. Cuando llegan al local de Minnie, en lugar de recibirlos su dueña, se topan con cuatro rostros desconocidos.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Western"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt3460252",
+    "trailers": [
+      {
+        "source": "OHIZukI0ekE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los odiosos ocho",
+        "description": "Asi se hizo LOS ODIOSOS OCHO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "KmQji_BVwuk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LOS ODIOSOS OCHO - Tráiler - Estreno 15 Enero"
+      },
+      {
+        "source": "JxVRgBOL8jc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los odiosos ocho - Trailer español (HD)"
+      },
+      {
+        "source": "GRG7fAPksbg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "IMGwqSA9rww",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OHIZukI0ekE",
+        "title": "Making Of — Los odiosos ocho",
+        "description": "Asi se hizo LOS ODIOSOS OCHO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "KmQji_BVwuk",
+        "title": "LOS ODIOSOS OCHO - Tráiler - Estreno 15 Enero"
+      },
+      {
+        "ytId": "JxVRgBOL8jc",
+        "title": "Los odiosos ocho - Trailer español (HD)"
+      },
+      {
+        "ytId": "GRG7fAPksbg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "IMGwqSA9rww",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

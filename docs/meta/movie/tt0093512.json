@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0093512",
+    "type": "movie",
+    "name": "Maurice",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8HhCyxxzoUqEBmVGK25Jq69LhVo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rN1OKiEp8gNQ9RB6GeZeqOqVsjk.jpg",
+    "releaseInfo": "1987",
+    "description": "Gran Bretaña, principios del siglo XX. Cuando el joven Maurice (James Willby) va a la universidad, se enamora de Clive (Hugh Grant), uno de sus compañeros de clase. Juntos vivirán un romance que mantendrán en secreto. Sin embargo, Clive, para evitar habladurías y normalizar su vida, decide casarse con una joven. Maurice, por su parte, seguirá manteniendo relaciones secretas con otros hombres, aunque no será lo mismo.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0093512",
+    "trailers": [
+      {
+        "source": "JYtuwNJzYUI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Maurice",
+        "description": "Asi se hizo MAURICE de James Ivory (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Mzj8v3J-Fxo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JYtuwNJzYUI",
+        "title": "Making Of — Maurice",
+        "description": "Asi se hizo MAURICE de James Ivory (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Mzj8v3J-Fxo",
+        "title": "Official US Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0105112",
+    "type": "movie",
+    "name": "Juego de patriotas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9W0499Pyhhl6bLaO2qjxIU8xt79.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/26Ftg4S0uORiachoSFR59biJC9c.jpg",
+    "releaseInfo": "1992",
+    "description": "Jack Ryan es un ex agente de la CIA. Salir de aquel mundillo, tan peculiar, donde el peligro y la acción forman parte del día a día, no ha sido una decisión fácil. Pero no se arrepiente porque ahora, por primera vez, tiene una vida familiar. Durante unas vacaciones en Londres, por casualidad, mientras pasean por la ciudad, son testigos de un atentado contra Lord Holmes, un distinguido miembro de la Familia Real Británica. En medio de la confusión, los gritos y las llamas, su entrenamiento en la CIA hace reaccionar a Ryan automáticamente. Sale a defender a Lord Holmes y al hacerlo, le salva la vida, aunque para ello tiene que matar a uno de los terroristas. El atentado es atribuido al I.R.A.",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0105112",
+    "trailers": [
+      {
+        "source": "W-2_D0zgYdE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Juego de patriotas",
+        "description": "Asi se hizo JUEGO DE PATRIOTAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "lctC_4kQwtw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Patriot Games - Trailer"
+      },
+      {
+        "source": "bq26pM6Om-A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Patriot Games (1992) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "W-2_D0zgYdE",
+        "title": "Making Of — Juego de patriotas",
+        "description": "Asi se hizo JUEGO DE PATRIOTAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "lctC_4kQwtw",
+        "title": "Patriot Games - Trailer"
+      },
+      {
+        "ytId": "bq26pM6Om-A",
+        "title": "Patriot Games (1992) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

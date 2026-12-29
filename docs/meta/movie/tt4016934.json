@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt4016934",
+    "type": "movie",
+    "name": "La doncella",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1CJWo3mJwNEi0RsSZyxbgVFOj8B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eUKJrORgXWAMFoBwTqJgwqSFprs.jpg",
+    "releaseInfo": "2016",
+    "description": "Corea, década de 1930, durante la colonización japonesa. Una joven llamada Sookee es contratada como doncella de una rica mujer japonesa, Hideko, que vive recluida en una gran mansión bajo la influencia de un tirano. Sookee guarda un secreto y con la ayuda de un estafador que se hace pasar por un conde japonés, planea algo para Hideko.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt4016934",
+    "trailers": [
+      {
+        "source": "A1NkSwisj7c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La doncella",
+        "description": "Asi se hizo LA DONCELLA de Park Chan-wook (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wYsdzNIcJNc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      },
+      {
+        "source": "whldChqCsYk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "NoyWKl0e8FI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "6sVYumzrKvs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Int'l Special Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "A1NkSwisj7c",
+        "title": "Making Of — La doncella",
+        "description": "Asi se hizo LA DONCELLA de Park Chan-wook (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wYsdzNIcJNc",
+        "title": "UK Trailer"
+      },
+      {
+        "ytId": "whldChqCsYk",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "NoyWKl0e8FI",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "6sVYumzrKvs",
+        "title": "Official Int'l Special Trailer"
+      }
+    ]
+  }
+}

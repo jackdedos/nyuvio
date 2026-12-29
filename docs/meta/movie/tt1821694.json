@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "id": "tt1821694",
+    "type": "movie",
+    "name": "Red II",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gXEj0UG7DBLXinlZrw83XdlolKP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gd2vQT8uMf1FAsiC0OdewL7XUFR.jpg",
+    "releaseInfo": "2013",
+    "description": "El agente retirado de operaciones encubiertas la CIA, Frank Moses, vuelve a reunir a su peculiar equipo de élite para emprender la búsqueda a nivel global de un dispositivo nuclear portátil desaparecido. Por el camino tendrán que enfrentarse a un ejército de implacables asesinos, despiadados terroristas y oficiales del Gobierno enloquecidos por el poder; todos ansiosos por hacerse con un arma devastadora… y todos muy poco conscientes de lo que puede suponer enfrentarse al equipo de Retirados Extremadamente Peligrosos y sus tácticas de la vieja escuela.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1821694",
+    "trailers": [
+      {
+        "source": "OUuS_Z4iJCI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Red II (Parte 1/2)",
+        "description": "Asi se hizo RED 2 - Con Bruce Willis - PARTE 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Qnp9zLA_EOo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Red II (Parte 2/2)",
+        "description": "Asi se hizo RED 2 - Con Bruce Willis - PARTE 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ORvnTGEz9fI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Red 2 - Trailer final en español (HD)"
+      },
+      {
+        "source": "56vPzBENK9Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RED 2 (2013) Trailer"
+      },
+      {
+        "source": "KGQHeW5tUC8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Red 2 Official Trailer #2 (2013) - Bruce Willis, Catherine Zeta-Jones, Action Movie HD"
+      },
+      {
+        "source": "ZfB8QwYBPxY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Red 2 Official Trailer #2 (2013) - Bruce Willis, Helen Mirren Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OUuS_Z4iJCI",
+        "title": "Making Of — Red II (Parte 1/2)",
+        "description": "Asi se hizo RED 2 - Con Bruce Willis - PARTE 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Qnp9zLA_EOo",
+        "title": "Making Of — Red II (Parte 2/2)",
+        "description": "Asi se hizo RED 2 - Con Bruce Willis - PARTE 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ORvnTGEz9fI",
+        "title": "Red 2 - Trailer final en español (HD)"
+      },
+      {
+        "ytId": "56vPzBENK9Y",
+        "title": "RED 2 (2013) Trailer"
+      },
+      {
+        "ytId": "KGQHeW5tUC8",
+        "title": "Red 2 Official Trailer #2 (2013) - Bruce Willis, Catherine Zeta-Jones, Action Movie HD"
+      },
+      {
+        "ytId": "ZfB8QwYBPxY",
+        "title": "Red 2 Official Trailer #2 (2013) - Bruce Willis, Helen Mirren Movie HD"
+      }
+    ]
+  }
+}

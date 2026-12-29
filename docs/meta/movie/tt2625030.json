@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt2625030",
+    "type": "movie",
+    "name": "New World",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r64c4hDBq3MQRL82GbGpZIp1jvR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6UnVwCA6F29erZK29PKqRyHqFA.jpg",
+    "releaseInfo": "2013",
+    "description": "En New World, Lee interpreta a un detective infiltrado en la mayor banda criminal del país, Choi Min-sik es su mentor, el detective Kang, y Hwang es el segundo al mando de la banda criminal. Cuando el jefe de la banda muera, su segundo tomará el mando y una lucha interna por el poder y el acoso de la policía hará que el detective infiltrado tenga que tomar una decisión final sobre donde está su lealtad y a quien traicionará.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt2625030",
+    "trailers": [
+      {
+        "source": "WTPnT8i8JXQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — New World (Entrevistas)",
+        "description": "Asi se hizo NEW WORLD (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "YL5nlbIx84A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New World (Sinsegye) (2013) Trailer"
+      },
+      {
+        "source": "rln9Hx_wPFw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New World Official Trailer #1 (2013) - Min-sik Choi Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WTPnT8i8JXQ",
+        "title": "Making Of — New World (Entrevistas)",
+        "description": "Asi se hizo NEW WORLD (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "YL5nlbIx84A",
+        "title": "New World (Sinsegye) (2013) Trailer"
+      },
+      {
+        "ytId": "rln9Hx_wPFw",
+        "title": "New World Official Trailer #1 (2013) - Min-sik Choi Movie HD"
+      }
+    ]
+  }
+}

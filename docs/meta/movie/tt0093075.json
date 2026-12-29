@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "id": "tt0093075",
+    "type": "movie",
+    "name": "La puerta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mJWe2V468yEDdAPUjSNBxnbV9TW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vxRUX12ZXoTwffLcqS7RAZqcknj.jpg",
+    "releaseInfo": "1987",
+    "description": "La puerta por la que el Señor de los Demonios hace su entrada, en su afán de conquistar, resulta ser un agujero en el propio patio de la casa de Glen, situada en las afueras, donde está celebrando una fiesta con sus amigos. Movidos por una fuerza de la que son ignorantes, Terry y Glen abren este pasadizo, y si no quieren que la infernal pesadilla que les acosa se convierta en una realidad eterna, deberán encontrar la manera de volver a cerrar la puerta.",
+    "genres": [
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0093075",
+    "trailers": [
+      {
+        "source": "9ffJ5vf0D9Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La puerta (Parte 1/4)",
+        "description": "Asi se hizo LA PUERTA (THE GATE) (1987) - PARTE 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "6i_6tMPpwC4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La puerta (Parte 2/4)",
+        "description": "Asi se hizo LA PUERTA (THE GATE) (1987) - PARTE 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "yRvx9jgDCic",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La puerta (Parte 3/4)",
+        "description": "Asi se hizo LA PUERTA (THE GATE) (1987) - PARTE 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "pTcSvFko40o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La puerta (Parte 4/4)",
+        "description": "Asi se hizo LA PUERTA (THE GATE) (1987) - PARTE 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "2EtfZocT0Fo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Gate - Trailer"
+      },
+      {
+        "source": "l4mDMM_uFsE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Gate (1987) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9ffJ5vf0D9Q",
+        "title": "Making Of — La puerta (Parte 1/4)",
+        "description": "Asi se hizo LA PUERTA (THE GATE) (1987) - PARTE 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "6i_6tMPpwC4",
+        "title": "Making Of — La puerta (Parte 2/4)",
+        "description": "Asi se hizo LA PUERTA (THE GATE) (1987) - PARTE 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "yRvx9jgDCic",
+        "title": "Making Of — La puerta (Parte 3/4)",
+        "description": "Asi se hizo LA PUERTA (THE GATE) (1987) - PARTE 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "pTcSvFko40o",
+        "title": "Making Of — La puerta (Parte 4/4)",
+        "description": "Asi se hizo LA PUERTA (THE GATE) (1987) - PARTE 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "2EtfZocT0Fo",
+        "title": "The Gate - Trailer"
+      },
+      {
+        "ytId": "l4mDMM_uFsE",
+        "title": "The Gate (1987) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1674782",
+    "type": "movie",
+    "name": "Karate Kid: Legends",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jP1OIX4KI7eFjxNpHyJff9VcBcP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7Q2CmqIVJuDAESPPp76rWIiA0AD.jpg",
+    "releaseInfo": "2025",
+    "description": "Tras una tragedia familiar, el prodigio del kung fu Li Fong se ve obligado a abandonar su hogar en Pekín y trasladarse a Nueva York con su madre. Li lucha por dejar atrás su pasado mientras intenta encajar con sus nuevos compañeros de clase y, aunque no quiere pelear, los problemas parecen encontrarle en todas partes. Cuando un nuevo amigo necesita su ayuda, Li se presenta a una competición de kárate, pero sus habilidades no son suficientes. El profesor de kung fu de Li, el Sr. Han, pide ayuda al Karate Kid original, Daniel LaRusso, y Li aprende una nueva forma de luchar, fusionando sus dos estilos en uno solo para el enfrentamiento definitivo de artes marciales. Nueva película de la saga \"Karate Kid\", conectada al universo de \"Cobra Kai\".",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1674782",
+    "trailers": [
+      {
+        "source": "pffXodSSMVY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Karate Kid: Legends",
+        "description": "Asi se hizo KARATE KID LEGENDS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "rL0Ec_v4zVw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial en español"
+      },
+      {
+        "source": "-dlsbbO6XmE",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "\"Mantiene el espítiru de Karate Kids original\""
+      },
+      {
+        "source": "CHtsuqsh440",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Cueste lo que cueste debes confiar en tu instinto."
+      },
+      {
+        "source": "t12dd6wSU9g",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "\"Divertida y fiel a la saga\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pffXodSSMVY",
+        "title": "Making Of — Karate Kid: Legends",
+        "description": "Asi se hizo KARATE KID LEGENDS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "rL0Ec_v4zVw",
+        "title": "Tráiler oficial en español"
+      },
+      {
+        "ytId": "-dlsbbO6XmE",
+        "title": "\"Mantiene el espítiru de Karate Kids original\""
+      },
+      {
+        "ytId": "CHtsuqsh440",
+        "title": "Cueste lo que cueste debes confiar en tu instinto."
+      },
+      {
+        "ytId": "t12dd6wSU9g",
+        "title": "\"Divertida y fiel a la saga\""
+      }
+    ]
+  }
+}

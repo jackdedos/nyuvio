@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0100150",
+    "type": "movie",
+    "name": "Muerte entre las flores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6ja0oa1pj7o9StfmaRAJVhTqcsi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/p5rzxEZmzKc20ofvKbiMoerq8wc.jpg",
+    "releaseInfo": "1990",
+    "description": "Año 1929. Entre dos amigos surge una gran rivalidad a causa del amor de una mujer. Leo, un gángster que domina la ciudad, y Tom, su lugarteniente, se enfrentan en una guerra abierta que desencadenará traiciones, conflictos políticos, corruptelas y escisiones internas.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0100150",
+    "trailers": [
+      {
+        "source": "DqPjVdlh6oY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Muerte entre las flores",
+        "description": "Asi se hizo MUERTE ENTRE LAS FLORES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "R1kRUyVeEOg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Miller's Crossing - Trailer"
+      },
+      {
+        "source": "qYQNlJ5zrWA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Miller's Crossing (1990) Original Theatrical trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DqPjVdlh6oY",
+        "title": "Making Of — Muerte entre las flores",
+        "description": "Asi se hizo MUERTE ENTRE LAS FLORES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "R1kRUyVeEOg",
+        "title": "Miller's Crossing - Trailer"
+      },
+      {
+        "ytId": "qYQNlJ5zrWA",
+        "title": "Miller's Crossing (1990) Original Theatrical trailer HD"
+      }
+    ]
+  }
+}

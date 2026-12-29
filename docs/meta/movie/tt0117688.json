@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "id": "tt0117688",
+    "type": "movie",
+    "name": "Solo, el destructor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7mp5TkxC15jRhaD5Hj1jYABRuts.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vuYYs28DH51wM9UAdJNcnvy14LS.jpg",
+    "releaseInfo": "1996",
+    "description": "Mitad máquina, mitad hombre, fue creado especialmente para matar, pero se escapó de su control. El ejército de los Estados Unidos diseña un sofisticado androide al que han bautizado con el nombre de Solo. Aunque está controlado por un complejo sistema informático, ha sido dotado de la capacidad de pensar y aprender. Es enviado a Sudamérica, en una misión secreta para combatir a las tropas rebeldes (compuestas por indígenas que tan sólo reclaman su libertad). En contra de lo previsto, Solo desarrolla una afinidad espontánea con los nativos y decide luchar a su lado. Sus creadores deben recuperarlo cuanto antes, pero no resultará una tarea sencilla. Filme de acción a la estela de \"Robocop\" cuya carátula lo explica todo: \"Fue diseñado para atacar sin contemplaciones, pero un fallo le hizo entender la crueldad y lo enfrentó a sus creadores.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "5.0",
+    "imdb_id": "tt0117688",
+    "trailers": [
+      {
+        "source": "Y6PDOtvpQTY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Solo, el destructor",
+        "description": "Asi se hizo SOLO EL DESTRUCTOR (Making Of subtitulado al español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Y6PDOtvpQTY",
+        "title": "Making Of — Solo, el destructor",
+        "description": "Asi se hizo SOLO EL DESTRUCTOR (Making Of subtitulado al español)"
+      }
+    ]
+  }
+}

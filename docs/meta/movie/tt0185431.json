@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0185431",
+    "type": "movie",
+    "name": "Little Nicky",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/VrtCheJd4ybuPopMZK5tjrfvpK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fYKfPWArkWeMcril9JxhVRP9bYk.jpg",
+    "releaseInfo": "2000",
+    "description": "Tras diez mil años de duro trabajo, Satanás está deseando retirarse, pero ninguno de sus hijos es lo bastante malvado para sustituirlo. Los mayores, Cassius y Adrian, cansados de la tiranía de su padre, deciden marcharse a Nueva York para instaurar su propio reino infernal. Nicky, el más pequeño y tonto, conseguirá evitar la sucesión encarnándose en un hombre.",
+    "genres": [
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0185431",
+    "trailers": [
+      {
+        "source": "mpEI0dN6TgA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Little Nicky",
+        "description": "Asi se hizo LITTLE NICKY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "yQhuDfZMSgA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Little Nicky"
+      },
+      {
+        "source": "_e3FajuSgs0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "0RmDzsBe3bs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Nicky Joins The Party"
+      },
+      {
+        "source": "jnAm6YLiCm8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Nicky’s Fiery Dunkfest"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mpEI0dN6TgA",
+        "title": "Making Of — Little Nicky",
+        "description": "Asi se hizo LITTLE NICKY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "yQhuDfZMSgA",
+        "title": "TRAILER Little Nicky"
+      },
+      {
+        "ytId": "_e3FajuSgs0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "0RmDzsBe3bs",
+        "title": "Nicky Joins The Party"
+      },
+      {
+        "ytId": "jnAm6YLiCm8",
+        "title": "Nicky’s Fiery Dunkfest"
+      }
+    ]
+  }
+}

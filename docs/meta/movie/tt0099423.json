@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "id": "tt0099423",
+    "type": "movie",
+    "name": "La jungla 2: Alerta roja",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/19PBdteqhLAgN6rZUDIU0Ka6qLH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cDtefl7KGnKrDziEUXetMnztvqr.jpg",
+    "releaseInfo": "1990",
+    "description": "Es Navidad. El teniente John McLane, de la policía de Los Ángeles, espera en el aeropuerto de Dulles, Washington, la llegada de su esposa. Pronto observa que algo raro sucede en la terminal, viéndose obligado a luchar contra unos mercenarios terroristas que toman por la fuerza la torre de control del aeropuerto y amenazan con hacer que se estrellen numerosos aviones por falta de combustible si no se atienden sus exigencias.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0099423",
+    "trailers": [
+      {
+        "source": "kRvzyz_-OJ0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La jungla 2: Alerta roja (Parte 1/3)",
+        "description": "Asi se hizo LA JUNGLA DE CRISTAL 2 - ALERTA ROJA - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "dQvQ-jVsVrI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La jungla 2: Alerta roja (Parte 2/3)",
+        "description": "Asi se hizo LA JUNGLA DE CRISTAL 2 - ALERTA ROJA - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "T88Ntis0-UY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La jungla 2: Alerta roja (Parte 3/3)",
+        "description": "Asi se hizo LA JUNGLA DE CRISTAL 2 - ALERTA ROJA - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "YKJ5UyLcnp4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La jungla 2: Alerta roja (Escenas eliminadas)",
+        "description": "Escenas eliminadas de LA JUNGLA DE CRISTAL 2 - ALERTA ROJA (Subtituladas al español)"
+      },
+      {
+        "source": "lBNPy3AOJrs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Jungla 2   Alerta Roja"
+      },
+      {
+        "source": "IoZCfS5290M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Die Hard 2: Die Harder (1990) - Trailer HD 1080p"
+      },
+      {
+        "source": "NEYeFZkgJGc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Die Hard 2: Die Harder (1990) - Trailer #2 HD 1080p"
+      },
+      {
+        "source": "1iH7S5NHSnI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Die Hard 2 (1990)\" Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kRvzyz_-OJ0",
+        "title": "Making Of — La jungla 2: Alerta roja (Parte 1/3)",
+        "description": "Asi se hizo LA JUNGLA DE CRISTAL 2 - ALERTA ROJA - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "dQvQ-jVsVrI",
+        "title": "Making Of — La jungla 2: Alerta roja (Parte 2/3)",
+        "description": "Asi se hizo LA JUNGLA DE CRISTAL 2 - ALERTA ROJA - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "T88Ntis0-UY",
+        "title": "Making Of — La jungla 2: Alerta roja (Parte 3/3)",
+        "description": "Asi se hizo LA JUNGLA DE CRISTAL 2 - ALERTA ROJA - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "YKJ5UyLcnp4",
+        "title": "Making Of — La jungla 2: Alerta roja (Escenas eliminadas)",
+        "description": "Escenas eliminadas de LA JUNGLA DE CRISTAL 2 - ALERTA ROJA (Subtituladas al español)"
+      },
+      {
+        "ytId": "lBNPy3AOJrs",
+        "title": "La Jungla 2   Alerta Roja"
+      },
+      {
+        "ytId": "IoZCfS5290M",
+        "title": "Die Hard 2: Die Harder (1990) - Trailer HD 1080p"
+      },
+      {
+        "ytId": "NEYeFZkgJGc",
+        "title": "Die Hard 2: Die Harder (1990) - Trailer #2 HD 1080p"
+      },
+      {
+        "ytId": "1iH7S5NHSnI",
+        "title": "\"Die Hard 2 (1990)\" Teaser Trailer"
+      }
+    ]
+  }
+}

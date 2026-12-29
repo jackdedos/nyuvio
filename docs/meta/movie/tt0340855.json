@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0340855",
+    "type": "movie",
+    "name": "Monster",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gaHEndERUUn3ZwdeeKYy0WBhgET.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nUJk4UjWS9YvBJUepCWziQ1QYSf.jpg",
+    "releaseInfo": "2003",
+    "description": "Basada en hechos reales. Aileen Wuornos es una prostituta que fue ejecutada en 2002 en el estado de Florida, tras confesarse autora de seis asesinatos, incluido un policía. Aileen declaró que había matado en defensa propia, como reacción a los violentos ataques que sufria mientras ejercía su oficio. Al borde de la desesperación y del suicidio, conoce un día en un bar a Selby Wall, una joven lesbiana, que ha sido enviada por sus padres a vivir con su tía para \"curar su homosexualidad\". Wuornos, víctima de una trágica infancia llena de abusos, rápidamente se enamora de Selby, encontrando en ella una razón para vivir. Incapaz de encontrar un trabajo digno, Wuornos sigue ejerciendo la prostitución. Cuando uno de sus clientes la maltrata, ella lo mata en defensa propia, comenzando así una trágica cadena de asesinatos. Esta es la historia de una asesina, pero también una historia de amor entre dos inadaptadas.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0340855",
+    "trailers": [
+      {
+        "source": "y6oeKePVJL0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Monster",
+        "description": "Asi se hizo MONSTER (Con Charlize Theron) (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "vq70brIQP40",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "MONSTER -  Trailer ( 2003 )"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "y6oeKePVJL0",
+        "title": "Making Of — Monster",
+        "description": "Asi se hizo MONSTER (Con Charlize Theron) (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "vq70brIQP40",
+        "title": "MONSTER -  Trailer ( 2003 )"
+      }
+    ]
+  }
+}

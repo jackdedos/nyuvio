@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0165854",
+    "type": "movie",
+    "name": "El halcón inglés",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rqiIezKIjUyELsJGSYcdw3mxURQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mKm56aTBr34ciZTpTWX6WoPubUY.jpg",
+    "releaseInfo": "1999",
+    "description": "Wilson, un duro ex-presidiario inglés, viaja a Los Ángeles para vengar la muerte de su hija. En cuanto llega, se enfrenta a Valentine y a un ejército de criminales de Los Ángeles, con la esperanza de hallar pistas y armar el rompecabezas. Tras sobrevivir a una brutal paliza, después de ser lanzado desde lo alto de un edificio y perseguido en el descenso de una peligrosa carretera de montaña, Wilson decide reaccionar y, muy pronto, en Los Ángeles todos sabrán que el \"Inglés\" está en la ciudad.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0165854",
+    "trailers": [
+      {
+        "source": "8Z079XQF-sU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El halcón inglés (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL HALCON INGLÉS (Entrevistas + Detrás de las cámaras subtituladas al español)"
+      },
+      {
+        "source": "l-Ks8nV8Adg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer"
+      },
+      {
+        "source": "vfWPKR21jV8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Limey (1999) ORIGINAL TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8Z079XQF-sU",
+        "title": "Making Of — El halcón inglés (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL HALCON INGLÉS (Entrevistas + Detrás de las cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "l-Ks8nV8Adg",
+        "title": "4K Restoration Trailer"
+      },
+      {
+        "ytId": "vfWPKR21jV8",
+        "title": "The Limey (1999) ORIGINAL TRAILER [HD]"
+      }
+    ]
+  }
+}

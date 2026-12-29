@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0330373",
+    "type": "movie",
+    "name": "Harry Potter y el cáliz de fuego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5hrrncgY7GfRHz6JmnhPlvJUONe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg",
+    "releaseInfo": "2005",
+    "description": "En el cuarto año en Hogwarts, Harry se enfrenta al mayor de los desafíos y peligros de la saga. Cuando es elegido bajo misteriosas circunstancias como el competidor que representará a Hogwarts en el Torneo de los Tres Magos, Harry deberá competir contra los mejores jóvenes magos de toda Europa. Pero mientras se prepara, aparecen pruebas que manifiestan que Lord Voldemort ha regresado. Antes de darse cuenta, Harry no solo estará luchando por el campeonato sino también por su vida",
+    "genres": [
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0330373",
+    "trailers": [
+      {
+        "source": "cT2lKAgRBUM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Harry Potter y el cáliz de fuego",
+        "description": "Asi se hizo HARRY POTTER Y EL CALIZ DE FUEGO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "CKt0PQFECfs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Harry Potter y el Cáliz de Fuego (Trailer español)"
+      },
+      {
+        "source": "4xkFJgcCQRE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      },
+      {
+        "source": "7lJ6Suyp1ok",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "PFWAOnvMd1Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cT2lKAgRBUM",
+        "title": "Making Of — Harry Potter y el cáliz de fuego",
+        "description": "Asi se hizo HARRY POTTER Y EL CALIZ DE FUEGO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "CKt0PQFECfs",
+        "title": "Harry Potter y el Cáliz de Fuego (Trailer español)"
+      },
+      {
+        "ytId": "4xkFJgcCQRE",
+        "title": "UK Trailer"
+      },
+      {
+        "ytId": "7lJ6Suyp1ok",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "PFWAOnvMd1Q",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

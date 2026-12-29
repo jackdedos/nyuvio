@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0328327",
+    "type": "movie",
+    "name": "El rey de la granja",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qXVHDmG3nXguKvdPiQEEHpx2kr0.jpg",
+    "releaseInfo": "2002",
+    "description": "Película que mezcla animación con imágenes reales, y que narra la historia de Kirk, que llega a la tierra huyendo del tirano Ramakor tras haberle robado una esfera que le otorga poder absoluto.",
+    "genres": [
+      "Familia",
+      "Fantasía",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0328327",
+    "trailers": [
+      {
+        "source": "q9bUxt3Xlj8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El rey de la granja",
+        "description": "Asi se hizo EL REY DE LA GRANJA (Making Of en castellano)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "q9bUxt3Xlj8",
+        "title": "Making Of — El rey de la granja",
+        "description": "Asi se hizo EL REY DE LA GRANJA (Making Of en castellano)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0102975",
+    "type": "movie",
+    "name": "Star Trek VI. Aquel país desconocido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1zK7IbDR4PE9lZBL8js2RHqhUzF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nGJTamFPZ9V4JX5YpiOS0UDuwmx.jpg",
+    "releaseInfo": "1991",
+    "description": "Tras años de guerra, la Federación y el Imperio Klingon se disponen a celebrar una conferencia de paz. Pero el panorama de una negociación intergaláctica, con implacables enemigos, preocupa al Almirante Kirk. Cuando una nave Klingon es atacada y responsabilizan al Enterprise, ambos mundos se preparan para el que puede ser su encuentro definitivo.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0102975",
+    "trailers": [
+      {
+        "source": "Ycg-jE2rohM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek VI. Aquel país desconocido",
+        "description": "Asi se hizo STAR TREK VI : AQUEL PAIS DESCONOCIDO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "tUQtoL6LpMU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek VI: The Undiscovered Country (1991) Original Trailer [FHD]"
+      },
+      {
+        "source": "PmJcVaOtJAw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Star Trek VI: The Undiscovered Country (1991) Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ycg-jE2rohM",
+        "title": "Making Of — Star Trek VI. Aquel país desconocido",
+        "description": "Asi se hizo STAR TREK VI : AQUEL PAIS DESCONOCIDO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "tUQtoL6LpMU",
+        "title": "Star Trek VI: The Undiscovered Country (1991) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "PmJcVaOtJAw",
+        "title": "Star Trek VI: The Undiscovered Country (1991) Teaser"
+      }
+    ]
+  }
+}

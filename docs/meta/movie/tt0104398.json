@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt0104398",
+    "type": "movie",
+    "name": "Havanera 1820",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9joCnYyaOivdyhJ0UDHCbzXB9UJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4NoSoebJtuB8QueQYVGtl0K2IA2.jpg",
+    "releaseInfo": "1993",
+    "description": "Una mujer española descubre que su marido, dueño de un plantío cubano, participa en actividades ilegales de esclavos",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "4.7",
+    "imdb_id": "tt0104398",
+    "trailers": [
+      {
+        "source": "fqJRNokn3eU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Havanera 1820",
+        "description": "Asi se hizo HAVANERA 1820 (Making Of)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fqJRNokn3eU",
+        "title": "Making Of — Havanera 1820",
+        "description": "Asi se hizo HAVANERA 1820 (Making Of)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0145503",
+    "type": "movie",
+    "name": "Sunshine",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qcHDFrjClW35u0dSuLjsQEi8gDk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vlG25qaVew5s3uqSvaNCANd7qBS.jpg",
+    "releaseInfo": "1999",
+    "description": "Recorrido por la historia política y social de Hungría a lo largo del siglo XX. Dividida en tres partes, la película está protagonizada por Ralph Fiennes, que interpreta a tres personajes de una misma familia pertenecientes a distintas épocas: un abogado judío de principios de siglo, un esgrimista olímpico cuya vida coincide con el nacimiento del fascismo, en 1930, y un activista político que asiste a la implantación del comunismo, en 1950.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Romance",
+      "Bélica"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0145503",
+    "trailers": [
+      {
+        "source": "nC212EgAdek",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sunshine",
+        "description": "Asi se hizo SUNSHINE (1999) (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "fdJXlNgnQTk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sunshine (1999) Trailer - Ralph Fiennes"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nC212EgAdek",
+        "title": "Making Of — Sunshine",
+        "description": "Asi se hizo SUNSHINE (1999) (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "fdJXlNgnQTk",
+        "title": "Sunshine (1999) Trailer - Ralph Fiennes"
+      }
+    ]
+  }
+}

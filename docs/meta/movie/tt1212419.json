@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1212419",
+    "type": "movie",
+    "name": "Más allá de la vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9mAjLXeRcdis9u5zN7tHg7KnguK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f2z00VIPyrrfFabw0RnoY5M8uYt.jpg",
+    "releaseInfo": "2010",
+    "description": "Narra paralelamente la historia de tres personajes que han tenido algún tipo de contacto con la muerte: una periodista francesa, que estuvo a punto de morir durante el tsunami que asoló el Sudeste asiático en las Navidades de 2004; un niño inglés que pierde a su hermano gemelo en un terrible accidente y que busca respuestas, y un norteamericano que tiene el don de comunicarse con los muertos.",
+    "genres": [
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1212419",
+    "trailers": [
+      {
+        "source": "A_dI3U5huh0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Más allá de la vida",
+        "description": "Asi se hizo MAS ALLA DE LA VIDA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wrmY77ENiEQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Más allá de la vida - Trailer en español"
+      },
+      {
+        "source": "toJPUHh3EKI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hereafter Official Trailer #1 - (2010) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "A_dI3U5huh0",
+        "title": "Making Of — Más allá de la vida",
+        "description": "Asi se hizo MAS ALLA DE LA VIDA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wrmY77ENiEQ",
+        "title": "Más allá de la vida - Trailer en español"
+      },
+      {
+        "ytId": "toJPUHh3EKI",
+        "title": "Hereafter Official Trailer #1 - (2010) HD"
+      }
+    ]
+  }
+}

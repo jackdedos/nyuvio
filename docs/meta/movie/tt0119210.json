@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0119210",
+    "type": "movie",
+    "name": "Secuestro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cRGA3Z8VxW6aJiYQSNjqg9R3eqb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yWhwrzGTsGo98fT1xC3GFI5u7WQ.jpg",
+    "releaseInfo": "1997",
+    "description": "El agente del FBI LaCrosse está investigando a un peligroso criminal sospechoso de múltiples asesinatos y que tiene secuestrado a su propio hijo. Pero el FBI lo aparta del servicio activo hasta que concluya su investigación. LaCrosse tendrá que afrontar muchos riesgos a la hora de perseguir a los dos principales sospechosos, incluso la actitud hostil del sheriff local, más preocupado de su reelección.",
+    "genres": [
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0119210",
+    "trailers": [
+      {
+        "source": "L5olscWTA3M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Secuestro (Entrevistas + Rodaje)",
+        "description": "Asi se hizo SECUESTRO (SWITCHBACK) (Entrevista + Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "source": "0a1UleNvoCs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Car Crash"
+      },
+      {
+        "source": "8mfhtbEDDoU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Switchback (1997) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "L5olscWTA3M",
+        "title": "Making Of — Secuestro (Entrevistas + Rodaje)",
+        "description": "Asi se hizo SECUESTRO (SWITCHBACK) (Entrevista + Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "ytId": "0a1UleNvoCs",
+        "title": "Car Crash"
+      },
+      {
+        "ytId": "8mfhtbEDDoU",
+        "title": "Switchback (1997) Original Trailer [HD]"
+      }
+    ]
+  }
+}

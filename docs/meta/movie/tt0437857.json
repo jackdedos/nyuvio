@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0437857",
+    "type": "movie",
+    "name": "Detrás de la máscara: El encumbramiento de Leslie Vernon",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cQfleXtuuufgXjiL5IhnGxj1q6E.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xJStAb7MXXJRK5JzMVQ6eBmtsWL.jpg",
+    "releaseInfo": "2006",
+    "description": "Con un inicio narrado en clave de documental, Behind the mask narra la historia de Leslie Vernon (Nathan Baesel), un chico que se 'entrena' para ser un serial killer a la altura de los grandes psicópatas del cine de terror, tomando como modelos a Jason de Viernes 13 o Freddy Krueger de Pesadilla en Elm Street. Taylor Gentry (Angela Goethals) registra con su cámara todo cuanto Leslie le explica, los intríngulis de su 'plan' para sembrar el terror en la pequeña comunidad de Glen Echo.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0437857",
+    "trailers": [
+      {
+        "source": "4n4Hzn8vqk0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Detrás de la máscara: El encumbramiento de Leslie Vernon",
+        "description": "Asi se hizo DETRAS DE LA MASCARA - EL ENCUMBRAMIENTO DE LESLIE VERNON (Making Of subt. al español)"
+      },
+      {
+        "source": "7RiJDEZywlw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4n4Hzn8vqk0",
+        "title": "Making Of — Detrás de la máscara: El encumbramiento de Leslie Vernon",
+        "description": "Asi se hizo DETRAS DE LA MASCARA - EL ENCUMBRAMIENTO DE LESLIE VERNON (Making Of subt. al español)"
+      },
+      {
+        "ytId": "7RiJDEZywlw",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

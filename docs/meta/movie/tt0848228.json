@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0848228",
+    "type": "movie",
+    "name": "Los Vengadores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sO6jI49iJSaZOCsAV0Ta7QApTVZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+    "releaseInfo": "2012",
+    "description": "Cuando una poderosa amenaza pone en peligro la seguridad del planeta, Nick Fury, director de SHIELD, decide reunir a los superhéroes más extraordinarios para formar un equipo capaz de salvar a la humanidad. El Capitán América, Iron Man, Thor, Hulk, Ojo de Halcón y la Viuda Negra deberán dejar a un lado sus diferencias y aprender a trabajar juntos para enfrentarse a un enemigo cuya fuerza supera todo lo conocido. Sin embargo, unir a personalidades tan distintas no será tarea fácil. Entre conflictos, desafíos y grandes batallas, los héroes descubrirán que solo unidos podrán evitar el caos y proteger el futuro de la Tierra.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0848228",
+    "trailers": [
+      {
+        "source": "ClsEudtmnnE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Vengadores (Featurette)",
+        "description": "Featurette LOS VENGADORES (2012) (Subtitulado al español)"
+      },
+      {
+        "source": "HQIiYqOVTWo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los Vengadores de Marvel | Tráiler Oficial en Español | HD"
+      },
+      {
+        "source": "hIR8Ar-Z4hw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "eOrNdBpGMv8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "FZ-M3_aW2DA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot 12"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ClsEudtmnnE",
+        "title": "Making Of — Los Vengadores (Featurette)",
+        "description": "Featurette LOS VENGADORES (2012) (Subtitulado al español)"
+      },
+      {
+        "ytId": "HQIiYqOVTWo",
+        "title": "Los Vengadores de Marvel | Tráiler Oficial en Español | HD"
+      },
+      {
+        "ytId": "hIR8Ar-Z4hw",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "eOrNdBpGMv8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "FZ-M3_aW2DA",
+        "title": "TV Spot 12"
+      }
+    ]
+  }
+}

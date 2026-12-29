@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0080491",
+    "type": "movie",
+    "name": "Calígula",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wXYEV52lYhTzlrO2XCDmXpNjkjb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cT6xO3YjzfZKYGhZ8S7plNlA27F.jpg",
+    "releaseInfo": "1979",
+    "description": "Tras la muerte del paranoico emperador Tiberio, Calígula, su heredero, toma el poder y sume al imperio en una sangrienta espiral de locura y depravación.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0080491",
+    "trailers": [
+      {
+        "source": "7Df4G4uRqEM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Calígula (Parte 1/2)",
+        "description": "Asi se hizo CALIGULA - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "jTunQvGMvuc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Calígula (Parte 2/2)",
+        "description": "Asi se hizo CALIGULA - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Nn8cKrkQ9cs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ultimate Cut Official Trailer"
+      },
+      {
+        "source": "pCw_uur6nAU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ultimate Cut Official Trailer"
+      },
+      {
+        "source": "eKsuOWcT12c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "WACkBTh0W6w",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7Df4G4uRqEM",
+        "title": "Making Of — Calígula (Parte 1/2)",
+        "description": "Asi se hizo CALIGULA - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "jTunQvGMvuc",
+        "title": "Making Of — Calígula (Parte 2/2)",
+        "description": "Asi se hizo CALIGULA - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Nn8cKrkQ9cs",
+        "title": "The Ultimate Cut Official Trailer"
+      },
+      {
+        "ytId": "pCw_uur6nAU",
+        "title": "The Ultimate Cut Official Trailer"
+      },
+      {
+        "ytId": "eKsuOWcT12c",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "WACkBTh0W6w",
+        "title": "Teaser"
+      }
+    ]
+  }
+}

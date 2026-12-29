@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0045554",
+    "type": "movie",
+    "name": "¡Bienvenido, Mister Marshall!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wmtax8L6Fe95m23Phc8hEpPeSPj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ccW55iIsh8gTN8fRkv0rIkuu46B.jpg",
+    "releaseInfo": "1953",
+    "description": "Años 50. Villar del Río es un pequeño y tranquilo pueblo en el que nunca pasa nada. Sin embargo, el mismo día en que llegan la cantante folclórica Carmen Vargas y su representante, se recibe la noticia de la inminente visita de un comité del Plan Marshall (proyecto económico americano para la reconstrucción de Europa). La novedad provoca un gran revuelo entre la gente, y el bonachón alcalde del pueblo (Pepe Isbert) propone a los vecinos que se disfracen al más puro estilo andaluz para causar buena impresión a los americanos que vienen a repartir dinero.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0045554",
+    "trailers": [
+      {
+        "source": "8kzWad9g898",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — ¡Bienvenido, Mister Marshall! (Entrevistas)",
+        "description": "Asi se hizo BIENVENIDO MR MARSHALL (Entrevista a Luis Garcia Berlanga)"
+      },
+      {
+        "source": "A79ips5IPZc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bienvenido Mr Marshall"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8kzWad9g898",
+        "title": "Making Of — ¡Bienvenido, Mister Marshall! (Entrevistas)",
+        "description": "Asi se hizo BIENVENIDO MR MARSHALL (Entrevista a Luis Garcia Berlanga)"
+      },
+      {
+        "ytId": "A79ips5IPZc",
+        "title": "Bienvenido Mr Marshall"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0112288",
+    "type": "movie",
+    "name": "The Addiction",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1Yy8H2tKQ16mffLFRfxcBHKBdyF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1ndAmeEZWX3xTAZVEphdKC3uLTc.jpg",
+    "releaseInfo": "1995",
+    "description": "La estudiante de filosofía Kathleen Conklin (Lily Taylor) es mordida por una mujer vampiro (Annabella Sciorra), lo que provoca cambios decisivos en su persona, convirtiéndose en una yonkie ávida de sangre para calmar la insaciable sed que la atenaza. Incapaz de rebelarse ante su nueva condición vital que la domina por completo, la desconcertada joven buscará comprender el auténtico alcance del fenómeno, al mismo tiempo que intervendrá en brutales masacres vampíricas de inadvertidos amigos y conocidos.",
+    "genres": [
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0112288",
+    "trailers": [
+      {
+        "source": "UFTuD_bC2pQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Addiction",
+        "description": "Asi se hizo THE ADDICTION de Abel Ferrara (Making Of subtitulado al español)"
+      },
+      {
+        "source": "pgydfbvmwr0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "7nyyYwqpwQQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UFTuD_bC2pQ",
+        "title": "Making Of — The Addiction",
+        "description": "Asi se hizo THE ADDICTION de Abel Ferrara (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "pgydfbvmwr0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "7nyyYwqpwQQ",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0288477",
+    "type": "movie",
+    "name": "Ghost Ship (Barco fantasma)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nEZutJiSDuzvvPlCTJ3HtuTJJFc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/byYyzopycPpzU3WPavhZWwEQSh4.jpg",
+    "releaseInfo": "2002",
+    "description": "Construido en 1954, el trasatlántico Antonia Graza era el orgullo de la línea Italiana marítima. Un barco moderno que contaba con todo clase de lujos. Pero cuando el Antonia Graza partió hacia América, los pasajeros no eran conscientes del innombrable horror que durante el viaje se se cerniría sobre ellos, y el barco desapareció sin dejar rastro. Casi 50 años después, un grupo de rescate martítimo comandado por el Capitán Sean Murphy (Gabriel Byrne) lo descubre en medio del estrecho de Bering...",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0288477",
+    "trailers": [
+      {
+        "source": "lSRt1jZ-Rck",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ghost Ship (Barco fantasma)",
+        "description": "Asi se hizo GHOST SHIP : BARCO FANTASMA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "EUiCQV_WSBA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Barco Fantasma: Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "_RlzNBlMQpY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "VmRn_D4omXA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ghosts Blow Up Ship"
+      },
+      {
+        "source": "geKOoq8pN-Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Burning Down The Ghost Ship"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lSRt1jZ-Rck",
+        "title": "Making Of — Ghost Ship (Barco fantasma)",
+        "description": "Asi se hizo GHOST SHIP : BARCO FANTASMA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "EUiCQV_WSBA",
+        "title": "Barco Fantasma: Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "_RlzNBlMQpY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "VmRn_D4omXA",
+        "title": "Ghosts Blow Up Ship"
+      },
+      {
+        "ytId": "geKOoq8pN-Y",
+        "title": "Burning Down The Ghost Ship"
+      }
+    ]
+  }
+}

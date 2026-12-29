@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0260866",
+    "type": "movie",
+    "name": "Ni una palabra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tqje0P5tCWmbtTruf8ypEdfPgHe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/biDpaYDBNDk94wzbbw3Tt3Zm6EP.jpg",
+    "releaseInfo": "2001",
+    "description": "Tres ejes narrativos independientes uno del otro, que con el correr de los minutos empiezan a conectarse, forman la base a través de la cual se desarrolla la trama de la película. El principal de ellos tiene como centro de acción a Nathan Conrad (Michael Douglas), un brillante psiquiatra de New York que, tras atender a una joven y misteriosa paciente, ve como su vida cambia abruptamente una mañana, cuando su pequeña hija es secuestrada sin motivo aparente. El segundo eje muestra al líder (Sean Bean) de una banda de ladrones de joyas en busca de venganza a cualquier costo luego de haber sido traicionado por unos de sus socios. Y el tercero cierra el triángulo con la investigación que la policía interpretada por Jennifer Esposito inicia a raíz de dos violentos asesinatos.",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0260866",
+    "trailers": [
+      {
+        "source": "4Zdz1iZ__Ng",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ni una palabra",
+        "description": "Asi se hizo NI UNA PALABRA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "aHASWXlET04",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Don't Say a Word 2001 Trailer | Michael Douglas | Brittany Murphy"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4Zdz1iZ__Ng",
+        "title": "Making Of — Ni una palabra",
+        "description": "Asi se hizo NI UNA PALABRA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "aHASWXlET04",
+        "title": "Don't Say a Word 2001 Trailer | Michael Douglas | Brittany Murphy"
+      }
+    ]
+  }
+}

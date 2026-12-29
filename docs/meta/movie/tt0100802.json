@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0100802",
+    "type": "movie",
+    "name": "Desafío total",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v7DoneFNYIrCGeNFiPrqGiQlimN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x2wOlXuK4NzPDQ0OBZiJjNNOp6Y.jpg",
+    "releaseInfo": "1990",
+    "description": "Tierra, año 2084. Doug Quaid, un hombre normal con una vida tranquila, está atormentado por una pesadilla que le lleva todas las noches hasta Marte. Decide entonces recurrir al laboratorio Memory-call, una empresa de vacaciones virtuales que le ofrece la oportunidad de materializar su sueño gracias a un fuerte alucinógeno. Sin embargo, su intento resulta en fracaso. La droga resucita de su memoria una estancia verdadera en Marte cuando era el más temido agente del cruel Coohagen.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0100802",
+    "trailers": [
+      {
+        "source": "NAFTaKi2DrY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Desafío total (Subtitulado)",
+        "description": "Asi se hizo DESAFIO TOTAL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "G869Ujyq2e0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Desafío total (Subtitulado) (2)",
+        "description": "Asi se hizo DESAFIO TOTAL : VERSIÓN EXTENDIDA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "KfY3vF_HMBU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Desafío total"
+      },
+      {
+        "source": "IRaRhZE-1b4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 2020 Trailer"
+      },
+      {
+        "source": "2xbodk7S2KA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 2012 Theatrical Trailer"
+      },
+      {
+        "source": "8GAVdggoIrs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Husband and Wife Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NAFTaKi2DrY",
+        "title": "Making Of — Desafío total (Subtitulado)",
+        "description": "Asi se hizo DESAFIO TOTAL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "G869Ujyq2e0",
+        "title": "Making Of — Desafío total (Subtitulado) (2)",
+        "description": "Asi se hizo DESAFIO TOTAL : VERSIÓN EXTENDIDA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "KfY3vF_HMBU",
+        "title": "Desafío total"
+      },
+      {
+        "ytId": "IRaRhZE-1b4",
+        "title": "Official 2020 Trailer"
+      },
+      {
+        "ytId": "2xbodk7S2KA",
+        "title": "Official 2012 Theatrical Trailer"
+      },
+      {
+        "ytId": "8GAVdggoIrs",
+        "title": "Husband and Wife Clip"
+      }
+    ]
+  }
+}

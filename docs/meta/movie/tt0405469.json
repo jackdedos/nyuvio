@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0405469",
+    "type": "movie",
+    "name": "Salvaje (The Wild)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/muDdhFdx4qZvqmO3DjIPaBR3qRW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mT3nr5RtXV50vxh6b8L8VgNAcp3.jpg",
+    "releaseInfo": "2006",
+    "description": "Salvaje cuenta la historia de un joven león del Zoo de Nueva York que es embarcado accidentalmente en un barco con destino a África, separándole de los suyos. Varios de sus intrépidos compañeros intentarán rescatarle.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0405469",
+    "trailers": [
+      {
+        "source": "8Pw83w65qOg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Salvaje (The Wild)",
+        "description": "Asi se hizo el doblaje de SALVAJE (THE WILD) (2006) (Subtitulado al español)"
+      },
+      {
+        "source": "2Ud851VoYzU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Wild (2006) Trailer"
+      },
+      {
+        "source": "ozDvKdhYR0w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE WILD Movie Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8Pw83w65qOg",
+        "title": "Making Of — Salvaje (The Wild)",
+        "description": "Asi se hizo el doblaje de SALVAJE (THE WILD) (2006) (Subtitulado al español)"
+      },
+      {
+        "ytId": "2Ud851VoYzU",
+        "title": "The Wild (2006) Trailer"
+      },
+      {
+        "ytId": "ozDvKdhYR0w",
+        "title": "THE WILD Movie Trailer"
+      }
+    ]
+  }
+}

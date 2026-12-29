@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0245429",
+    "type": "movie",
+    "name": "El viaje de Chihiro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2RcxjDykOssx4SfqshewyI9vfSl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+    "releaseInfo": "2001",
+    "description": "Año 8\n\nDurante el traslado de su familia a los suburbios, una niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía",
+      "Aventura"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt0245429",
+    "trailers": [
+      {
+        "source": "8Qs276Nv34U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El viaje de Chihiro",
+        "description": "Asi se hizo el doblaje de EL VIAJE DE CHIHIRO (Castellano)"
+      },
+      {
+        "source": "5Fgq4Osh6XQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Español"
+      },
+      {
+        "source": "GAp2_0JJskk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer [Subtitled]"
+      },
+      {
+        "source": "F-X_81GZ2Uo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ghibli Fest 2023 Trailer"
+      },
+      {
+        "source": "ByXuk9QqQkk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8Qs276Nv34U",
+        "title": "Making Of — El viaje de Chihiro",
+        "description": "Asi se hizo el doblaje de EL VIAJE DE CHIHIRO (Castellano)"
+      },
+      {
+        "ytId": "5Fgq4Osh6XQ",
+        "title": "Tráiler Español"
+      },
+      {
+        "ytId": "GAp2_0JJskk",
+        "title": "Official Trailer [Subtitled]"
+      },
+      {
+        "ytId": "F-X_81GZ2Uo",
+        "title": "Ghibli Fest 2023 Trailer"
+      },
+      {
+        "ytId": "ByXuk9QqQkk",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

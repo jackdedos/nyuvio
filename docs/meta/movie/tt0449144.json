@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "id": "tt0449144",
+    "type": "movie",
+    "name": "La culpa - Películas para no dormir",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v8l1Tbudvw20lDzVZZ0vPf0iREX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vdxXQLrG3Rf0J5TuhFnfi6Ix2AQ.jpg",
+    "releaseInfo": "2006",
+    "description": "La historia cuenta el trance de la ayudante de una doctora que practica abortos, clandestinamente, en la España de los años 60. Cuando es la propia ayudante la que tiene que abortar empezarán a ocurrir extraños sucesos, algo que añadirá tensión a la tremenda culpa que siente la joven por haber interrumpido la vida de su pequeño...",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Misterio",
+      "Película de TV"
+    ],
+    "imdbRating": "4.9",
+    "imdb_id": "tt0449144",
+    "trailers": [
+      {
+        "source": "bsPZIl_B6i8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La culpa - Películas para no dormir",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - LA CULPA (Making Of en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bsPZIl_B6i8",
+        "title": "Making Of — La culpa - Películas para no dormir",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - LA CULPA (Making Of en español)"
+      }
+    ]
+  }
+}

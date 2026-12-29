@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt6857112",
+    "type": "movie",
+    "name": "Nosotros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kUEbVMrs80nWXtTA8tKd8jRwnIn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sC0b8iPUHfZdD8kseLiHw3N8gkp.jpg",
+    "releaseInfo": "2019",
+    "description": "Adelaide Wilson es una mujer que vuelve al hogar de su infancia en la costa junto a su marido, Gabe, y sus dos hijos, para una idílica escapada veraniega. Después de un tenso día en la playa con sus amigos, Adelaide y su familia vuelven a la casa donde están pasando las vacaciones. Cuando cae la noche, los Wilson descubren la silueta de cuatro figuras cogidas de la mano y en pie delante de la vivienda. \"Nosotros\" enfrenta a una entrañable familia estadounidense a un enemigo tan insólito como aterrador.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt6857112",
+    "trailers": [
+      {
+        "source": "VuwG-zZLRiU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Nosotros",
+        "description": "Asi se hizo NOSOTROS (US) de Jordan Peele (Making Of subtitulado al español)"
+      },
+      {
+        "source": "nzCyY_fTowA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nosotros  - Tráiler 1 (Universal Pictures) - HD"
+      },
+      {
+        "source": "hNCmb-4oXJA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "81M2mgITETY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Own it Now on 4K, Blu-ray, DVD & Digital"
+      },
+      {
+        "source": "lKuvOrCmFTY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Nightmare"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VuwG-zZLRiU",
+        "title": "Making Of — Nosotros",
+        "description": "Asi se hizo NOSOTROS (US) de Jordan Peele (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "nzCyY_fTowA",
+        "title": "Nosotros  - Tráiler 1 (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "hNCmb-4oXJA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "81M2mgITETY",
+        "title": "Own it Now on 4K, Blu-ray, DVD & Digital"
+      },
+      {
+        "ytId": "lKuvOrCmFTY",
+        "title": "Nightmare"
+      }
+    ]
+  }
+}

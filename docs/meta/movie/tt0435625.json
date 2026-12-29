@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0435625",
+    "type": "movie",
+    "name": "The Descent",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tlLgfxXeCkwO5F4kDUsa0keK3r6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9T5D5RGuCsC6CeqYZJTv4rT4RPy.jpg",
+    "releaseInfo": "2005",
+    "description": "Seis amigas se reúnen en una remota montaña para emprender una expedición espeleológica. Juno, que dirige al grupo es dura, persuasiva y peligrosa. Las demás son las hermanastras Rebecca y Sam, Holly y Beth, una profesora de inglés que va a regañadientes para cuidar de Sarah. Ésta se está recuperando de un colapso mental causado por la muerte de su marido y su hijo un año antes. El grupo queda atrapado en una cueva cuando una roca se desprende y bloquea la salida. Mientras buscan otra salida en medio de un laberinto de túneles, son perseguidas por una raza de hambrientos depredadores.",
+    "genres": [
+      "Aventura",
+      "Terror"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0435625",
+    "trailers": [
+      {
+        "source": "xP1aclnyOjo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Descent (Entrevistas)",
+        "description": "Asi se hizo THE DESCENT (Making Of + Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "2S0ImYzRxKE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The descent - Tráiler"
+      },
+      {
+        "source": "_onLUDusszw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Descent - New Official Trailer HD - 20th Anniversary & 4K Restoration"
+      },
+      {
+        "source": "vJ0Kg8UyHK0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Descent: 20th Anniversary 4K Restoration | Official Trailer | Park Circus"
+      },
+      {
+        "source": "6_AMOs3r4Yo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xP1aclnyOjo",
+        "title": "Making Of — The Descent (Entrevistas)",
+        "description": "Asi se hizo THE DESCENT (Making Of + Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "2S0ImYzRxKE",
+        "title": "The descent - Tráiler"
+      },
+      {
+        "ytId": "_onLUDusszw",
+        "title": "The Descent - New Official Trailer HD - 20th Anniversary & 4K Restoration"
+      },
+      {
+        "ytId": "vJ0Kg8UyHK0",
+        "title": "The Descent: 20th Anniversary 4K Restoration | Official Trailer | Park Circus"
+      },
+      {
+        "ytId": "6_AMOs3r4Yo",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "id": "tt0066999",
+    "type": "movie",
+    "name": "Harry el sucio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gJ3VDY75PGksnba8aTOueb5Gtm4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
+    "releaseInfo": "1971",
+    "description": "Harry Callahan es un duro policía que se ha criado en la calle. Sus compañeros le llaman Harry el Sucio por sus particulares métodos de lucha contra el crimen y porque siempre se encarga de los trabajos más desagradables. En San Francisco, un francotirador ha matado ya a dos personas. Harry será el encargado de resolver el caso.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0066999",
+    "trailers": [
+      {
+        "source": "GjY8JVQs8x0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Harry el sucio (Subtitulado)",
+        "description": "ANTES Y DESPUES DE HARRY EL SUCIO (Subtitulado en español)"
+      },
+      {
+        "source": "eeyiCqKikLE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Harry el sucio (Subtitulado) (2)",
+        "description": "Asi se hizo HARRY EL SUCIO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "zb332iWPwNc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Harry el sucio (Subtitulado) (3)",
+        "description": "EL LEGADO DE HARRY CALLAHAN (Subtitulado en español)"
+      },
+      {
+        "source": "QVDdEsdx2uQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Harry el sucio (Subtitulado) (4)",
+        "description": "EL TALENTO DETRAS DE HARRY (Subtitulado en español)"
+      },
+      {
+        "source": "7zYcgs0k9_Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Harry el sucio (Subtitulado) (5)",
+        "description": "LA FILOSOFIA DE HARRY EL SUCIO (Subtitulado en español)"
+      },
+      {
+        "source": "_kuZuLq7q5Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Harry el sucio (Subtitulado) (6)",
+        "description": "LA VIOLENCIA DE HARRY EL SUCIO (Subtitulado en español)"
+      },
+      {
+        "source": "CLlXL3r_Xj8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Harry el sucio (Entrevistas)",
+        "description": "Asi se hizo HARRY EL SUCIO (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "S6bnGiyBXuU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dirty Harry | 4K Ultra HD Official Trailer | Warner Classics"
+      },
+      {
+        "source": "K6Vi1VurN9s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dirty Harry - Trailer"
+      },
+      {
+        "source": "H5L-T64AXoE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Law's Crazy - Movie Clip"
+      },
+      {
+        "source": "dmvRbevV0g0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Where's The Girl?!\" Chase Scene - Movie Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GjY8JVQs8x0",
+        "title": "Making Of — Harry el sucio (Subtitulado)",
+        "description": "ANTES Y DESPUES DE HARRY EL SUCIO (Subtitulado en español)"
+      },
+      {
+        "ytId": "eeyiCqKikLE",
+        "title": "Making Of — Harry el sucio (Subtitulado) (2)",
+        "description": "Asi se hizo HARRY EL SUCIO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "zb332iWPwNc",
+        "title": "Making Of — Harry el sucio (Subtitulado) (3)",
+        "description": "EL LEGADO DE HARRY CALLAHAN (Subtitulado en español)"
+      },
+      {
+        "ytId": "QVDdEsdx2uQ",
+        "title": "Making Of — Harry el sucio (Subtitulado) (4)",
+        "description": "EL TALENTO DETRAS DE HARRY (Subtitulado en español)"
+      },
+      {
+        "ytId": "7zYcgs0k9_Y",
+        "title": "Making Of — Harry el sucio (Subtitulado) (5)",
+        "description": "LA FILOSOFIA DE HARRY EL SUCIO (Subtitulado en español)"
+      },
+      {
+        "ytId": "_kuZuLq7q5Y",
+        "title": "Making Of — Harry el sucio (Subtitulado) (6)",
+        "description": "LA VIOLENCIA DE HARRY EL SUCIO (Subtitulado en español)"
+      },
+      {
+        "ytId": "CLlXL3r_Xj8",
+        "title": "Making Of — Harry el sucio (Entrevistas)",
+        "description": "Asi se hizo HARRY EL SUCIO (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "S6bnGiyBXuU",
+        "title": "Dirty Harry | 4K Ultra HD Official Trailer | Warner Classics"
+      },
+      {
+        "ytId": "K6Vi1VurN9s",
+        "title": "Dirty Harry - Trailer"
+      },
+      {
+        "ytId": "H5L-T64AXoE",
+        "title": "The Law's Crazy - Movie Clip"
+      },
+      {
+        "ytId": "dmvRbevV0g0",
+        "title": "\"Where's The Girl?!\" Chase Scene - Movie Clip"
+      }
+    ]
+  }
+}

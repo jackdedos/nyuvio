@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt1649419",
+    "type": "movie",
+    "name": "Lo Imposible",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3NfM0sRwVLnsQkCd5YBPGvM9a5v.jpg",
+    "releaseInfo": "2012",
+    "description": "Maria y Henry viajan a Tailandia con sus tres hijos para disfrutar de unas vacaciones navideñas. Sin embargo, lo que comienza como una estancia familiar idílica se transforma en una auténtica pesadilla cuando un devastador tsunami arrasa la costa y los separa en medio del caos. Heridos, desorientados y sin saber qué ha sido de sus seres queridos, deberán luchar por sobrevivir y encontrar el camino de regreso unos a otros. Una historia conmovedora basada en hechos reales que retrata la fuerza del amor, la esperanza y la lucha de una familia por mantenerse unida frente a una de las mayores catástrofes naturales de la historia.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Historia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1649419",
+    "trailers": [
+      {
+        "source": "KqIZMWJdNXI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lo Imposible",
+        "description": "Asi se hizo LO IMPOSIBLE (Making Of en español)"
+      },
+      {
+        "source": "_vFQHamVaR0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Lo Imposible - Tercer Trailer oficial HD - En cines 11 Octubre"
+      },
+      {
+        "source": "gfve6tSfMXA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Lo Imposible - Segundo Tráiler Oficial HD"
+      },
+      {
+        "source": "PaY8EeUYh10",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KqIZMWJdNXI",
+        "title": "Making Of — Lo Imposible",
+        "description": "Asi se hizo LO IMPOSIBLE (Making Of en español)"
+      },
+      {
+        "ytId": "_vFQHamVaR0",
+        "title": "Lo Imposible - Tercer Trailer oficial HD - En cines 11 Octubre"
+      },
+      {
+        "ytId": "gfve6tSfMXA",
+        "title": "Lo Imposible - Segundo Tráiler Oficial HD"
+      },
+      {
+        "ytId": "PaY8EeUYh10",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

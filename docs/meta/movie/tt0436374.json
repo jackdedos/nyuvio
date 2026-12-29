@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0436374",
+    "type": "movie",
+    "name": "El habitante incierto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3HsRlc2rljbUL8VoIKj4v3cXvFN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oeyy49GIm1ZBLMcM5JLI6CY39fY.jpg",
+    "releaseInfo": "2005",
+    "description": "Félix es un arquitecto que siente cómo su equilibrio mental y emocional se resquebraja cuando su novia Vera lo abandona. Una noche, llama a su puerta un desconocido que quiere hacer una llamada telefónica, pero, en un momento de descuido, el individuo desaparece dentro de su casa sin dejar rastro alguno. A partir de ese instante, debido a ciertos fenómenos cada vez más angustiosos, Félix tiene la convicción de que el intruso vive en su casa y constituye una amenaza para su vida, lo que da lugar a una enloquecedora relación entre el protagonista y el espacio que lo rodea. Y de este modo, Félix llega a la conclusión de que el espacio tiene una entidad, un alma propia, y puede atrapar mortalmente a quienes lo desafían.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0436374",
+    "trailers": [
+      {
+        "source": "z9JDWkuCA8o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El habitante incierto",
+        "description": "Asi se hizo EL HABITANTE INCIERTO (Making Of en español)"
+      },
+      {
+        "source": "fQWN6L-gttc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Uninvited Guest - Trailer"
+      },
+      {
+        "source": "_yg5rHqhNbg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "El Habitante Incierto Trailer [2004] Eng Subs"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "z9JDWkuCA8o",
+        "title": "Making Of — El habitante incierto",
+        "description": "Asi se hizo EL HABITANTE INCIERTO (Making Of en español)"
+      },
+      {
+        "ytId": "fQWN6L-gttc",
+        "title": "The Uninvited Guest - Trailer"
+      },
+      {
+        "ytId": "_yg5rHqhNbg",
+        "title": "El Habitante Incierto Trailer [2004] Eng Subs"
+      }
+    ]
+  }
+}

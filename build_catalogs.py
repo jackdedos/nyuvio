@@ -741,11 +741,17 @@ def generate_all(
                 return imdb_id, []
 
         tmdb_videos_by_imdb: dict[str, list[dict[str, Any]]] = {}
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
-            for imdb_id, vids in executor.map(_fetch_tmdb_videos, extras_trailers.keys()):
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
+            for idx_vid, (imdb_id, vids) in enumerate(
+                executor.map(_fetch_tmdb_videos, extras_trailers.keys()), start=1
+            ):
                 tmdb_videos_by_imdb[imdb_id] = vids
+                if idx_vid % 100 == 0 and client.use_cache:
+                    client.save_cache()
+        if client.use_cache:
+            client.save_cache()
 
-        for imdb_id, items in extras_trailers.items():
+        for meta_idx, (imdb_id, items) in enumerate(extras_trailers.items(), start=1):
             base = dict(base_meta_by_imdb.get(imdb_id) or {})
             if not base:
                 try:
@@ -817,6 +823,8 @@ def generate_all(
                 encoding="utf-8",
             )
             meta_count += 1
+            if meta_idx % 100 == 0 and client.use_cache:
+                client.save_cache()
         print(f"Fichas meta con tráilers/tertulias generadas: {meta_count} -> {out_meta_dir}")
 
     if client.use_cache:

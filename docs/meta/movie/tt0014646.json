@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0014646",
+    "type": "movie",
+    "name": "Aelita: Reina de Marte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/y2LLcOZzLUmp0qarpzFArEa9B50.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oJ9vjxwUUCKO3fVIQ0XidTYil3b.jpg",
+    "releaseInfo": "1924",
+    "description": "Adaptación de una novela del conde Alexei Tolstoi, pariente lejano de León Tolstoi. Aelita, la reina de Marte, harta de vivir sometida a su despótico padre, lanza una llamada de socorro a la Tierra. Tras descifrar el mensaje, el ingeniero de la Estación de Radio de Moscú, al que se une el revolucionario Gusev, emprende un viaje a Marte en la nave que ha construido. Los dos ayudan a Aelita a derrocar al tirano, pero, a continuación, también ella implanta un régimen totalitario.",
+    "genres": [
+      "Ciencia ficción",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0014646",
+    "trailers": [
+      {
+        "source": "uiJuqVQL0sg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Aelita: Reina de Marte",
+        "description": "Asi se hizo AELITA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "OY3PJrrK9zU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Aelita: Queen of Mars Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uiJuqVQL0sg",
+        "title": "Making Of — Aelita: Reina de Marte",
+        "description": "Asi se hizo AELITA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "OY3PJrrK9zU",
+        "title": "Aelita: Queen of Mars Trailer"
+      }
+    ]
+  }
+}

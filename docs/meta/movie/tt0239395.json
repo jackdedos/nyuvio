@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0239395",
+    "type": "movie",
+    "name": "Como perros y gatos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ee8wZ0jIVS2w7BJvVxbyu9DgEh6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3ipuPBeBfsxcsry7Gh5m9J1rwJ1.jpg",
+    "releaseInfo": "2001",
+    "description": "Mr. Tinkles es un gato persa ansioso de poder y decide encabezar un masivo movimiento felino contra el mejor amigo del hombre, el perro. Los agentes caninos de primera, que han protegido siempre a la raza humana, se encuentran en apuros. Uno de los principales perros de campo se ha retirado del servicio y se han visto obligados a utilizar a un agente novato, un cachorro de Beagle llamado Lou que tendrá que demostrar su valía en el combate contra Mr. Tinkles y su ejército de soldados bien entrenados.",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt0239395",
+    "trailers": [
+      {
+        "source": "JY_g0DrM3ec",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Como perros y gatos",
+        "description": "Asi se hizo COMO PERROS Y GATOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "PQ5RCk1iCY8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cats & Dogs - Trailer"
+      },
+      {
+        "source": "IbR2bdm2Jj8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cats & Dogs (2001) Trailer"
+      },
+      {
+        "source": "MuFfh15AMLU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cats & Dogs (6/10) Movie CLIP - Stopping the Bomb (2001) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JY_g0DrM3ec",
+        "title": "Making Of — Como perros y gatos",
+        "description": "Asi se hizo COMO PERROS Y GATOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "PQ5RCk1iCY8",
+        "title": "Cats & Dogs - Trailer"
+      },
+      {
+        "ytId": "IbR2bdm2Jj8",
+        "title": "Cats & Dogs (2001) Trailer"
+      },
+      {
+        "ytId": "MuFfh15AMLU",
+        "title": "Cats & Dogs (6/10) Movie CLIP - Stopping the Bomb (2001) HD"
+      }
+    ]
+  }
+}

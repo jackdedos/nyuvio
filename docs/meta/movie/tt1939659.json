@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1939659",
+    "type": "movie",
+    "name": "Carrie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mJX62lKNQAzowhAsHLGqp9yzuNN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ffi2k8g5NOXbfwYhpg0HyZfx5Vz.jpg",
+    "releaseInfo": "2013",
+    "description": "Carrie White, una adolescente a la que sus compañeros humillan constantemente, posee poderes psíquicos que se manifiestan cuando se siente dominada por la ira. El día del baile de graduación la situación llega a hacérsele insoportable.",
+    "genres": [
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt1939659",
+    "trailers": [
+      {
+        "source": "h249qgXzDaQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Carrie",
+        "description": "Asi se hizo CARRIE (2013) de Stephen King (Making Of subtitulado en español)"
+      },
+      {
+        "source": "5gIB9ECiKAI",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Carrie (2013) - Teaser tráiler español"
+      },
+      {
+        "source": "szzw_SQlfpU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Carrie"
+      },
+      {
+        "source": "LxwPUSWRaJo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "KKBv--hxj9w",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Carrie - Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "h249qgXzDaQ",
+        "title": "Making Of — Carrie",
+        "description": "Asi se hizo CARRIE (2013) de Stephen King (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "5gIB9ECiKAI",
+        "title": "Carrie (2013) - Teaser tráiler español"
+      },
+      {
+        "ytId": "szzw_SQlfpU",
+        "title": "Carrie"
+      },
+      {
+        "ytId": "LxwPUSWRaJo",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "KKBv--hxj9w",
+        "title": "Carrie - Official Teaser Trailer"
+      }
+    ]
+  }
+}

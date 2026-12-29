@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt1981107",
+    "type": "movie",
+    "name": "El extraordinario viaje de T.S. Spivet",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sMumv55oa7E67pe0AaSHidU84rk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/q9wnyYMAyKhOvfycUERFNKTHEaL.jpg",
+    "releaseInfo": "2013",
+    "description": "T. S. Spivet es un genio de diez años que vive en un rancho de Montana con su peculiar familia. Su gran talento para la cartografía pronto tiene recompensa: una institución científica le concede un prestigioso premio y, con la única compañía de una maleta, se dispone a recorrer el país para plasmarlo en mapas.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1981107",
+    "trailers": [
+      {
+        "source": "MBNq_DNmd8c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El extraordinario viaje de T.S. Spivet",
+        "description": "Asi se hizo EL EXTRAORDINARIO VIAJE DE TS SPIVET (Making Of subtitulado en español)"
+      },
+      {
+        "source": "wjOYX_a8GXw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE YOUNG AND PRODIGIOUS SPIVET Trailer (2013)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MBNq_DNmd8c",
+        "title": "Making Of — El extraordinario viaje de T.S. Spivet",
+        "description": "Asi se hizo EL EXTRAORDINARIO VIAJE DE TS SPIVET (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "wjOYX_a8GXw",
+        "title": "THE YOUNG AND PRODIGIOUS SPIVET Trailer (2013)"
+      }
+    ]
+  }
+}

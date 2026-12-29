@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt1231580",
+    "type": "movie",
+    "name": "Alvin y las ardillas 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1DqgIFHVJwjlaIITCcYtobrirfd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3lf6YCItKcF3Wrrs7tp1PL0eyOT.jpg",
+    "releaseInfo": "2009",
+    "description": "Las ardillas más famosas y divertidas del cine regresan a la gran pantalla para protagonizar una nueva aventura. En ella, Alvin y sus compañeros deben enfrentarse a la presión de la escuela, a los problemas de la celebridad y a un grupo de chicas ardilla que les está haciendo la competencia",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Animación",
+      "Fantasía",
+      "Música"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt1231580",
+    "trailers": [
+      {
+        "source": "OwZMLrf98W8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alvin y las ardillas 2",
+        "description": "Asi se hizo ALVIN Y LAS ARDILLAS 2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "5UpIz48hZmA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Alvin and the Chipmunks 2 Trailer - Alvin and the Chipmunks 2 Movie Trailer"
+      },
+      {
+        "source": "HwVzCtRvcyY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Alvin and the Chipmunks | The Squeakquel | Official Trailer HD"
+      },
+      {
+        "source": "EE9YKrPahfU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Alvin And The Chipmunks: The Squeakquel (2009) Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OwZMLrf98W8",
+        "title": "Making Of — Alvin y las ardillas 2",
+        "description": "Asi se hizo ALVIN Y LAS ARDILLAS 2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "5UpIz48hZmA",
+        "title": "Alvin and the Chipmunks 2 Trailer - Alvin and the Chipmunks 2 Movie Trailer"
+      },
+      {
+        "ytId": "HwVzCtRvcyY",
+        "title": "Alvin and the Chipmunks | The Squeakquel | Official Trailer HD"
+      },
+      {
+        "ytId": "EE9YKrPahfU",
+        "title": "Alvin And The Chipmunks: The Squeakquel (2009) Official Trailer"
+      }
+    ]
+  }
+}

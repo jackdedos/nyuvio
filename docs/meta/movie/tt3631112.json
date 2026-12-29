@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3631112",
+    "type": "movie",
+    "name": "La chica del tren",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mGtyNQ7Ioyv1AZ5aSOpL0Jlqwxx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4SO6pbGJTpM9YYovYxFLY3MXqZn.jpg",
+    "releaseInfo": "2016",
+    "description": "Rachel (Emily Blunt) es una mujer devastada por su reciente divorcio que dedica cada mañana de camino a su trabajo a fantasear sobre la vida de una pareja aparentemente perfecta que vive en una casa por la que su tren pasa cada día. Pero una mañana Rachel es testigo desde la ventana del tren de un impactante suceso y se ve involucrada en un misterioso y desconcertante caso... Adaptación del best seller homónimo de Paula Hawkins.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt3631112",
+    "trailers": [
+      {
+        "source": "NA6fA2tqP_k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La chica del tren",
+        "description": "Asi se hizo LA CHICA DEL TREN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "AvOcTThP2ls",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"LA CHICA DEL TREN\" - Tráiler OFICIAL ESPAÑOL en HD"
+      },
+      {
+        "source": "y5yk-HGqKmM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "-CKPj4O5_9s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      },
+      {
+        "source": "gfjJv-PkaJI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Girl On The Train"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NA6fA2tqP_k",
+        "title": "Making Of — La chica del tren",
+        "description": "Asi se hizo LA CHICA DEL TREN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "AvOcTThP2ls",
+        "title": "\"LA CHICA DEL TREN\" - Tráiler OFICIAL ESPAÑOL en HD"
+      },
+      {
+        "ytId": "y5yk-HGqKmM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "-CKPj4O5_9s",
+        "title": "Official Teaser Trailer"
+      },
+      {
+        "ytId": "gfjJv-PkaJI",
+        "title": "The Girl On The Train"
+      }
+    ]
+  }
+}

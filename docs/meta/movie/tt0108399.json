@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0108399",
+    "type": "movie",
+    "name": "Amor a quemarropa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6wPdBa1Nk70zUfDA7nKbDoynZM1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1Uh8yuXlFcMDpVHWZJidjanT06e.jpg",
+    "releaseInfo": "1993",
+    "description": "El joven y solitario Clarence está celebrando su cumpleaños como siempre lo hace, viendo películas de Kun-fú en un destartalado cine de Detroit, cunado una rubia explosiva, Alabama, hace su entrada en la sala derramando palomitas sobre él. De este incidente surgirá una loca aventura de amor que llevará a los dos jóvenes a vivir una verdadera noche de pasión. Alabama es en realidad una prostituta alquilada por el mejor amigo de Clarence como regalo de cumpleaños. Los dos jóvenes se enamoran y contraen matrimonio. Clarence intenta alejar a su mujer de la prostitución y se enfrenta con su chulo al ir a recoger las pertenencias de Alabama, pero al abrir la maleta se encuentran con una considerable cantidad de cocaína que utilizarán como esperanza para realizar todos lo sueños que han deseador.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0108399",
+    "trailers": [
+      {
+        "source": "hydBfgbQEzY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Amor a quemarropa",
+        "description": "Asi se hizo AMOR A QUEMARROPA (Making Of con doblaje al castellano)"
+      },
+      {
+        "source": "TUq0PgnHve0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER amor a quemarropa"
+      },
+      {
+        "source": "6uoPeUa7Gkc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Arrow Trailer"
+      },
+      {
+        "source": "mMwN2KFetsw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Classic Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hydBfgbQEzY",
+        "title": "Making Of — Amor a quemarropa",
+        "description": "Asi se hizo AMOR A QUEMARROPA (Making Of con doblaje al castellano)"
+      },
+      {
+        "ytId": "TUq0PgnHve0",
+        "title": "TRAILER amor a quemarropa"
+      },
+      {
+        "ytId": "6uoPeUa7Gkc",
+        "title": "Arrow Trailer"
+      },
+      {
+        "ytId": "mMwN2KFetsw",
+        "title": "Classic Trailer"
+      }
+    ]
+  }
+}

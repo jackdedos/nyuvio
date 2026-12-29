@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0239986",
+    "type": "movie",
+    "name": "Las aceras de Nueva York",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3BtWoMHzsliz6haEICftBtXh3JD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hkRqomcT1A39BtmVU9wjbk8PIq8.jpg",
+    "releaseInfo": "2001",
+    "description": "Tommy es un neoyorquino del barrio de Queens que ha conseguido el éxito y vive en Midtown. Ahora que parece tenerlo todo, busca formar una familia. Tras romper un largo noviazgo, regresa cautelosamente al mundo de las citas de mano de Carpo, un seductor que asegura haberse acostado con más de quinientas mujeres. Siempre se comporta como el presentador de televisión que es, y contempla el sexo como un concurso. Así, en la Gran Manzana, en medio de seis millones de personas, seis personajes van en busca del amor y la felicidad. Los coqueteos y las especulaciones formarán parte del juego.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0239986",
+    "trailers": [
+      {
+        "source": "8oiE3ZCSC58",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las aceras de Nueva York",
+        "description": "Asi se hizo LAS ACERAS DE NUEVA YORK (Making Of subtitulado al español)"
+      },
+      {
+        "source": "FHVpgT0UuDg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sidewalks of New York Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8oiE3ZCSC58",
+        "title": "Making Of — Las aceras de Nueva York",
+        "description": "Asi se hizo LAS ACERAS DE NUEVA YORK (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "FHVpgT0UuDg",
+        "title": "Sidewalks of New York Trailer"
+      }
+    ]
+  }
+}

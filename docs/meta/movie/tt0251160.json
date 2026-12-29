@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0251160",
+    "type": "movie",
+    "name": "John Q",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/faGkU8DuIjmNmTs9ecumzZ3rrtJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sBB39VMtByFltGGGW2c5N6LOAvj.jpg",
+    "releaseInfo": "2002",
+    "description": "John Q. Archibald es un padre de familia que ve cómo su mundo se derrumba cuando su hijo Michael sufre una grave afección cardíaca y necesita urgentemente un trasplante de corazón para sobrevivir. Sin recursos económicos y con un seguro médico que no cubre la operación, John se enfrenta a la impotencia de no poder salvar a su hijo. Desesperado ante la negativa del hospital a realizar el trasplante, decide tomar una medida extrema: entrar armado en el centro médico y retener a pacientes y trabajadores como rehenes para obligar a los médicos a operar a Michael. Una historia conmovedora sobre el amor de un padre, la desesperación y las desigualdades del sistema sanitario.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0251160",
+    "trailers": [
+      {
+        "source": "Eri1eHegjY8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — John Q",
+        "description": "Asi se hizo JOHN Q. (Making Of subtitulado al español)"
+      },
+      {
+        "source": "-29JK-UA4E0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "IOB2fvQPpck",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Take My Heart"
+      },
+      {
+        "source": "xrt8a7OwSUY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Hospital is Under New Management"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Eri1eHegjY8",
+        "title": "Making Of — John Q",
+        "description": "Asi se hizo JOHN Q. (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "-29JK-UA4E0",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "IOB2fvQPpck",
+        "title": "Take My Heart"
+      },
+      {
+        "ytId": "xrt8a7OwSUY",
+        "title": "The Hospital is Under New Management"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt1365519",
+    "type": "movie",
+    "name": "Tomb Raider",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1GK1Qyt5SZeRCimVfqG0Wcynth0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ohijjhvNqAPKTURQr6VIF7xuAjY.jpg",
+    "releaseInfo": "2018",
+    "description": "Tras la desaparición de su padre, Lara vive una vida imprudente y despreocupada. Cuando la policía la arresta después de provocar un accidente de tráfico,  Ana Miller, la socia de negocios de su progenitor, deposita su fianza y le advierte que si no reclama la herencia de éste,  se liquidarán todos sus bienes.",
+    "genres": [
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt1365519",
+    "trailers": [
+      {
+        "source": "Jj-9t9zQrh8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tomb Raider (Subtitulado)",
+        "description": "Asi se hizo TOMB RAIDER (2018) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "s1Bq7k-6UQE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tomb Raider (Subtitulado) (2)",
+        "description": "Asi se hizo TOMB RAIDER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1fM_WoZmVFE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tomb Raider - Tráiler Oficial 2 - Castellano HD"
+      },
+      {
+        "source": "phsWSladwOI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tomb Raider - Tráiler Oficial 1 - Castellano HD"
+      },
+      {
+        "source": "3KkhD0MnaJU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "TOMB RAIDER - Official Trailer #2"
+      },
+      {
+        "source": "8ndhidEmUbI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "TOMB RAIDER - Official Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Jj-9t9zQrh8",
+        "title": "Making Of — Tomb Raider (Subtitulado)",
+        "description": "Asi se hizo TOMB RAIDER (2018) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "s1Bq7k-6UQE",
+        "title": "Making Of — Tomb Raider (Subtitulado) (2)",
+        "description": "Asi se hizo TOMB RAIDER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1fM_WoZmVFE",
+        "title": "Tomb Raider - Tráiler Oficial 2 - Castellano HD"
+      },
+      {
+        "ytId": "phsWSladwOI",
+        "title": "Tomb Raider - Tráiler Oficial 1 - Castellano HD"
+      },
+      {
+        "ytId": "3KkhD0MnaJU",
+        "title": "TOMB RAIDER - Official Trailer #2"
+      },
+      {
+        "ytId": "8ndhidEmUbI",
+        "title": "TOMB RAIDER - Official Trailer #1"
+      }
+    ]
+  }
+}

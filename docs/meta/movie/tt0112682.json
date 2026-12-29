@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0112682",
+    "type": "movie",
+    "name": "La ciudad de los niños perdidos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gZWry2QAKoDCUw965vomZAzIN0b.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yDjsUoEANHggKFabkAyTu3Y9j4N.jpg",
+    "releaseInfo": "1995",
+    "description": "Sobre una plataforma marina perdida en la niebla, el malvado Krank envejece prematuramente, pues carece de una cualidad esencial: la facultad de soñar. Por esta razón, rapta a los niños de la ciudad para robarles sus sueños. Sus compañeros de infortunio son: Irvin, un cerebro que flota dentro de un acuario, la señorita Bismuth y una banda de clónicos. Al otro lado de la niebla, en la ciudad portuaria, se encuentra One, una fuerza de la naturaleza ingenua, pero extraordinariamente valiente, que busca a su hermano pequeño desaparecido.",
+    "genres": [
+      "Fantasía",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0112682",
+    "trailers": [
+      {
+        "source": "vSWmMNSm78A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La ciudad de los niños perdidos",
+        "description": "Asi se hizo LA CIUDAD DE LOS NIÑOS PERDIDOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "F-F3Fz6DadE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The City of Lost Children 1995 Trailer HD | Ron Perlman"
+      },
+      {
+        "source": "toH1vzAmDBI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cité des enfants perdus - City of Lost Children - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vSWmMNSm78A",
+        "title": "Making Of — La ciudad de los niños perdidos",
+        "description": "Asi se hizo LA CIUDAD DE LOS NIÑOS PERDIDOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "F-F3Fz6DadE",
+        "title": "The City of Lost Children 1995 Trailer HD | Ron Perlman"
+      },
+      {
+        "ytId": "toH1vzAmDBI",
+        "title": "Cité des enfants perdus - City of Lost Children - Trailer"
+      }
+    ]
+  }
+}

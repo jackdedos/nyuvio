@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0344510",
+    "type": "movie",
+    "name": "Largo domingo de noviazgo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u6DEnb5ki2g3xKBNxd5Z1yWq52M.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vOpm4wQk5qIl8UepoKrpaloqaPC.jpg",
+    "releaseInfo": "2004",
+    "description": "Cuando la I Guerra Mundial (1914-1918) se acerca a su fin, para una joven francesa está a punto de comenzar la más cruel de las batallas. Mathilde ha recibido la noticia de que su prometido Manech es uno de los cinco soldados heridos que, tras haber sido sometidos a un consejo de guerra, han sido enviados a la tierra de nadie que hay entre el ejército francés y el alemán, lo cual supone una muerte casi segura. Mathilde, que se niega a aceptar esa situación, emprende un extraordinario viaje para conocer el destino de su prometido. Las noticias que va recibiendo sobre Manech son desalentadoras. Aún así, animada por una fe y una esperanza inquebrantables y también por un gran optimismo, sigue su investigación hasta el final. A medida que se acerca a la verdad sobre los desafortunados soldados y su brutal castigo, se ve más envuelta en los horrores de la guerra y en las marcas indelebles que deja en quienes la han vivido.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Bélica"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0344510",
+    "trailers": [
+      {
+        "source": "LGKZ-rdfMKk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Largo domingo de noviazgo",
+        "description": "Asi se hizo LARGO DOMINGO DE NOVIAZGO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "BNx2iuOGVVI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Very Long Engagement - Original Theatrical Trailer Trailer 1"
+      },
+      {
+        "source": "2HJXPvM1y2E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Very Long Engagement (2004) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LGKZ-rdfMKk",
+        "title": "Making Of — Largo domingo de noviazgo",
+        "description": "Asi se hizo LARGO DOMINGO DE NOVIAZGO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "BNx2iuOGVVI",
+        "title": "A Very Long Engagement - Original Theatrical Trailer Trailer 1"
+      },
+      {
+        "ytId": "2HJXPvM1y2E",
+        "title": "A Very Long Engagement (2004) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0113269",
+    "type": "movie",
+    "name": "Hechizados",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/htoHZNS6ZCubzu0mTBEzcbKRHCp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7MyaGCabKNgJvg5Cpe5NInND7h9.jpg",
+    "releaseInfo": "1995",
+    "description": "El profesor David Ash acude a Edbrook para calmar los temores de Tess, la niñera de los Mariell, que asegura ver cosas muy extrañas. Ash intenta convencerla de que son alucinaciones fruto del cansancio y el estrés; sin embargo, también él empieza a dudar de sus sentidos ante la anómala conducta de los tres hijos mayores de la familia.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0113269",
+    "trailers": [
+      {
+        "source": "ucF6mfmQXj8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hechizados",
+        "description": "Asi se hizo HECHIZADOS (1995) con Kate Beckinsale (Making Of subtitulado al español)"
+      },
+      {
+        "source": "KB_aYW3ig-k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Haunted (1995)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ucF6mfmQXj8",
+        "title": "Making Of — Hechizados",
+        "description": "Asi se hizo HECHIZADOS (1995) con Kate Beckinsale (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "KB_aYW3ig-k",
+        "title": "Haunted (1995)"
+      }
+    ]
+  }
+}

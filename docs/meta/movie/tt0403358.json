@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0403358",
+    "type": "movie",
+    "name": "Guardianes de la noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2TwfNYxj4pHtLioN94kFhjYtKip.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2f6La6ZJDIQTNPcn2WSR6qdXy8Q.jpg",
+    "releaseInfo": "2004",
+    "description": "Al caer la noche, las fuerzas de la oscuridad combaten a los “Otros”, sobrehumanos, Guardianes de la Noche, cuya misión es patrullar y proteger a la humanidad, manteniendo la calma. Pero existe un temor constante de que una antigüa profecía se convierta en realidad: que un poderoso “Otro” aparecerá, será tentado por uno de los lados e inclinará la balanza, haciendo que se desate una guerra entre la luz y la oscuridad, cuyos resultados pueden ser catastróficos.",
+    "genres": [
+      "Fantasía",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0403358",
+    "trailers": [
+      {
+        "source": "qDgu8GZY_LI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guardianes de la noche (Featurette)",
+        "description": "Asi se hizo GUARDIANES DE LA NOCHE (Featurette subtitulada al español)"
+      },
+      {
+        "source": "7zPuFQQfRbE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Guardianes de la Noche (Trailer español)"
+      },
+      {
+        "source": "SU-7ZwbH7Fc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Night Watch (2004) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qDgu8GZY_LI",
+        "title": "Making Of — Guardianes de la noche (Featurette)",
+        "description": "Asi se hizo GUARDIANES DE LA NOCHE (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "7zPuFQQfRbE",
+        "title": "Guardianes de la Noche (Trailer español)"
+      },
+      {
+        "ytId": "SU-7ZwbH7Fc",
+        "title": "Night Watch (2004) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

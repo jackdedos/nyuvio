@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt3289724",
+    "type": "movie",
+    "name": "Bienvenidos a Marwen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/o7bYaxTmbGWw6XhcbbWoZPsvoIL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/q9hnJ9SzwcF30seRtXEzLd5l1gw.jpg",
+    "releaseInfo": "2018",
+    "description": "Film inspirado en el documental \"Marwencol\" (2010), que narraba la historia real de Mark Hogancamp, un hombre que tras sufrir un terrible asalto estuvo en coma nueve días, tras el cual se despertó con una amnesia completa. Su única terapia fue construir en su jardín unas maquetas con figuras de soldados de II Guerra Mundial...",
+    "genres": [
+      "Drama",
+      "Animación"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt3289724",
+    "trailers": [
+      {
+        "source": "PQghWsFq77M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bienvenidos a Marwen",
+        "description": "Asi se hizo BIENVENIDOS A MARWEN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "GTVNu49pTi0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Bienvenidos a Marwen - Trailer español (HD)"
+      },
+      {
+        "source": "qZGxWSuiiZk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Welcome to Marwen - Official Trailer 3"
+      },
+      {
+        "source": "rBiyoc4E3mM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Welcome to Marwen - Official Trailer 2"
+      },
+      {
+        "source": "W6dy7xQ8NeE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Welcome to Marwen - Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PQghWsFq77M",
+        "title": "Making Of — Bienvenidos a Marwen",
+        "description": "Asi se hizo BIENVENIDOS A MARWEN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "GTVNu49pTi0",
+        "title": "Bienvenidos a Marwen - Trailer español (HD)"
+      },
+      {
+        "ytId": "qZGxWSuiiZk",
+        "title": "Welcome to Marwen - Official Trailer 3"
+      },
+      {
+        "ytId": "rBiyoc4E3mM",
+        "title": "Welcome to Marwen - Official Trailer 2"
+      },
+      {
+        "ytId": "W6dy7xQ8NeE",
+        "title": "Welcome to Marwen - Official Trailer"
+      }
+    ]
+  }
+}

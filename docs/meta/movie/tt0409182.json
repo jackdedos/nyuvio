@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0409182",
+    "type": "movie",
+    "name": "Poseidón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4OlwVoSxeeP9TuZ5OdKWnIPLvsO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cmif4raVnSublaj6wEswHHPPL65.jpg",
+    "releaseInfo": "2006",
+    "description": "En el Atlántico Norte, a bordo del lujoso trasatlántico Poseidón (veinte pisos, trece cubiertas) comienza la fiesta de Nochevieja. Mientras tanto, una gigantesca ola de treinta metros de altura se dirige hacia la nave a gran velocidad. Los intentos para desviar el barco y evitar el choque son inútiles. La ola lo golpea con una fuerza colosal y lo vuelca. Los pasajeros y los miembros de la tripulación caen desde una gran altura y van a parar entre los restos del naufragio o se sumergen en el mar. Tras el espectacular y dramático vuelco, las tuberías de gas quedan rotas y escupen fuego, y la electricidad falla dejando grandes secciones del buque sumergidas en la oscuridad y el caos.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0409182",
+    "trailers": [
+      {
+        "source": "TD7mnn7kgZs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Poseidón",
+        "description": "Asi se hizo POSEIDON (Making Of subtitulado al español)"
+      },
+      {
+        "source": "lMBnf57f3AU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "K-Hcdd_t9gg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "piYigIOzyv0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Massive Wave Hits The Ship"
+      },
+      {
+        "source": "PLcLUEE2pyY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Poseidon (2006) Official Trailer - Emmy Rossum, Kurt Russell Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TD7mnn7kgZs",
+        "title": "Making Of — Poseidón",
+        "description": "Asi se hizo POSEIDON (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "lMBnf57f3AU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "K-Hcdd_t9gg",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "piYigIOzyv0",
+        "title": "Massive Wave Hits The Ship"
+      },
+      {
+        "ytId": "PLcLUEE2pyY",
+        "title": "Poseidon (2006) Official Trailer - Emmy Rossum, Kurt Russell Movie HD"
+      }
+    ]
+  }
+}

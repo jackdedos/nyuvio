@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt1313104",
+    "type": "movie",
+    "name": "The Cove",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bzRcd8MljVVRnwoVWJPmbqhl5JJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gpyu3jQeMQeUFAVjCSrVCrYYK3f.jpg",
+    "releaseInfo": "2009",
+    "description": "Documental que muestra la matanza de más de 23.000 delfines en una cala en Taiji, Wakayama (Japón). El filme fue dirigido por el antiguo fotógrafo de National Geographic Louis Psihoyos, y fue grabado secretamente durante 2007 empleando micrófonos submarinos y cámaras de alta definición camufladas como rocas. Ganó el Premio de la Audiencia de los Estados Unidos en el Festival de Cine de Sundance anual número 25, en Park City, Estados Unidos, en enero de 2009.",
+    "genres": [
+      "Documental"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt1313104",
+    "trailers": [
+      {
+        "source": "jHFX2U3JKQQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Cove",
+        "description": "Asi se hizo THE COVE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "FBWd-1vUNHI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "2TM6y8DLwig",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jHFX2U3JKQQ",
+        "title": "Making Of — The Cove",
+        "description": "Asi se hizo THE COVE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "FBWd-1vUNHI",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "2TM6y8DLwig",
+        "title": "Clip"
+      }
+    ]
+  }
+}

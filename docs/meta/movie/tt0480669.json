@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0480669",
+    "type": "movie",
+    "name": "Los cronocrímenes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rxAMIH5VmzsdiGDbHwqTGWqooVn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/anA2hEvG5SWrYETwcJ1SUPUfKDz.jpg",
+    "releaseInfo": "2007",
+    "description": "Un hombre descubre a través de sus prismáticos a una preciosa joven e intenta encontrarla en la profundidad del bosque. De repente, un individuo armado con unas tijeras y con la cara cubierta por vendas rosas le ataca por la espalda. Consigue huir y alcanza un complejo científico en mitad del bosque. Allí, una máquina lo transporta al pasado, poco más de una hora. Encontrarse consigo mismo será la primera de una serie de catástrofes de consecuencias imprevisibles.",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0480669",
+    "trailers": [
+      {
+        "source": "IOmLhkWEiiE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los cronocrímenes",
+        "description": "Asi se hizo LOS CRONOCRIMENES (Making Of en español)"
+      },
+      {
+        "source": "vmi3OY7cQfA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER DE \"LOS CRONOCRIMENES\""
+      },
+      {
+        "source": "0XSAGj2liCI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K UHD/Blu-ray Promo Trailer [Subtitled]"
+      },
+      {
+        "source": "3XuWoe9NSic",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IOmLhkWEiiE",
+        "title": "Making Of — Los cronocrímenes",
+        "description": "Asi se hizo LOS CRONOCRIMENES (Making Of en español)"
+      },
+      {
+        "ytId": "vmi3OY7cQfA",
+        "title": "TRAILER DE \"LOS CRONOCRIMENES\""
+      },
+      {
+        "ytId": "0XSAGj2liCI",
+        "title": "4K UHD/Blu-ray Promo Trailer [Subtitled]"
+      },
+      {
+        "ytId": "3XuWoe9NSic",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

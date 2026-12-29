@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0109920",
+    "type": "movie",
+    "name": "Un buen hombre en África",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4BBZLZVEANsnCVqIF9fgf0bshQD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5U7rLNr15sgUnIM9DPWOtvlMpet.jpg",
+    "releaseInfo": "1994",
+    "description": "Una historia de dinero, sexo, alcohol y vudú en la sábana africana para un filme que, a pesar de contar con reconocidos y consagrados nombres entre su reparto técnico y artístico (el director de la oscarizada \"Paseando a Miss Daisy\", el director de fotografía habitual de Spielberg y el tambien ganador de un Oscar Sean Connery), obtuvo un rotundo fracaso comercial. La crítica la calificó como poco divertida para ser una comedia y demasiado irreverente para tratarse de un drama.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "4.9",
+    "imdb_id": "tt0109920",
+    "trailers": [
+      {
+        "source": "2TuULo4OUJk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un buen hombre en África",
+        "description": "Asi se hizo UN BUEN HOMBRE EN AFRICA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "m2godocX2A0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Good Man in Africa Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2TuULo4OUJk",
+        "title": "Making Of — Un buen hombre en África",
+        "description": "Asi se hizo UN BUEN HOMBRE EN AFRICA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "m2godocX2A0",
+        "title": "A Good Man in Africa Trailer"
+      }
+    ]
+  }
+}

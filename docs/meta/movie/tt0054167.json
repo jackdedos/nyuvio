@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0054167",
+    "type": "movie",
+    "name": "El fotógrafo del pánico",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9IJuvJ5khuoZyB7k2fLw4cgs3L2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rLm66DbLwxHeRB34oJ1mhsu0urc.jpg",
+    "releaseInfo": "1960",
+    "description": "Böhm interpreta a psicópata que fotografía a sus víctimas mientras mueren; es un hombre profundamente perturbado, cuyo desequilibrio hunde sus raíces en la infancia. Su padre, un científico obsesionado por estudiar las reacciones infantiles ante el miedo, destrozó su psique y lo convirtió en un adulto acomplejado y afectado por una demencia demoníaca. El personaje necesita registrar en imágenes el terror que sienten sus víctimas antes de morir. Por eso ejerce la profesión de fotógrafo, para encubrir sus intenciones y poder satisfacer sus morbosos impulsos sin levantar sospechas.",
+    "genres": [
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0054167",
+    "trailers": [
+      {
+        "source": "fGhVXhoA3ps",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El fotógrafo del pánico",
+        "description": "Hablando de PEEPING TOM (EL FOTOGRAFO DEL PÁNICO) con Martin Scorsese (Subtitulado al español)"
+      },
+      {
+        "source": "0pOdgj4zKKA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Restoration Trailer"
+      },
+      {
+        "source": "LAZZmclLdo8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "8sWPYb8GsjM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Opening scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fGhVXhoA3ps",
+        "title": "Making Of — El fotógrafo del pánico",
+        "description": "Hablando de PEEPING TOM (EL FOTOGRAFO DEL PÁNICO) con Martin Scorsese (Subtitulado al español)"
+      },
+      {
+        "ytId": "0pOdgj4zKKA",
+        "title": "Official 4K Restoration Trailer"
+      },
+      {
+        "ytId": "LAZZmclLdo8",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "8sWPYb8GsjM",
+        "title": "Opening scene"
+      }
+    ]
+  }
+}

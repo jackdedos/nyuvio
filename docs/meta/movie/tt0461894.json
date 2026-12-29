@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0461894",
+    "type": "movie",
+    "name": "7 vírgenes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/g3o2jxOM3IpYuT7RPACFNeChYHR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f7ipX1Uc9XJFf2skYp4zptqVzS7.jpg",
+    "releaseInfo": "2005",
+    "description": "Es verano en un barrio obrero y marginal de una ciudad del sur. Tano, un adolescente que cumple condena en un reformatorio, recibe un permiso especial de 48 horas para asistir a la boda de su hermano Santacana. Con su mejor amigo, Richi, se lanza a vivir esas horas con el firme propósito de divertirse y de hacer todo lo que le está prohibido: se emborracha, se droga, roba, ama y vuelve a sentirse vivo y libre. Pero, a medida que pasan las horas, Tano también asiste al desmoronamiento de todos sus puntos de referencia: el barrio, la familia, el amor, la amistad, todo ha cambiado. Más allá de un permiso de 48 horas, la libertad de Tano se convierte en un viaje obligado hacia la madurez. Algunas de las secuencias o patrones de luces intermitentes podrían afectar a los espectadores fotosensibles.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0461894",
+    "trailers": [
+      {
+        "source": "rLFexxE87cE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 7 vírgenes",
+        "description": "Asi se hizo 7 VIRGENES (Making Of en castellano)"
+      },
+      {
+        "source": "47huIkkd6wg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "7 Virgins - N. Amer Trailer - add &fmt=18 to URL to see Hi-Def version"
+      },
+      {
+        "source": "t7-Ll62_080",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 7 vírgenes"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rLFexxE87cE",
+        "title": "Making Of — 7 vírgenes",
+        "description": "Asi se hizo 7 VIRGENES (Making Of en castellano)"
+      },
+      {
+        "ytId": "47huIkkd6wg",
+        "title": "7 Virgins - N. Amer Trailer - add &fmt=18 to URL to see Hi-Def version"
+      },
+      {
+        "ytId": "t7-Ll62_080",
+        "title": "Trailer 7 vírgenes"
+      }
+    ]
+  }
+}

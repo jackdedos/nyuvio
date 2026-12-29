@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0223897",
+    "type": "movie",
+    "name": "Cadena de favores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8MFVGTbYnOqAmwq6tLz8NUE5bZC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rPJpE9sL2kD3jAxV9QrI4qGkiO8.jpg",
+    "releaseInfo": "2000",
+    "description": "Un niño imagina un curioso sistema para mejorar el mundo; hacer favores incluso antes de que te los devuelvan. Es decir: no devolver favores, sino pagarlos por adelantado, y no necesariamente a quien te lo hizo a ti. Para sorpresa de todos, la desinteresada propuesta causa furor entre la gente. Entretenida comedia con toques dramáticos y un eficaz reparto. Como anécdota el personaje interpretado por Spacey es, en la novela, de raza negra, lo que provocó polémica en USA entre el colectivo afroamericano.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0223897",
+    "trailers": [
+      {
+        "source": "61KygtrYUIQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cadena de favores",
+        "description": "Asi se hizo CADENA DE FAVORES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_pCtXRP1edo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pay It Forward Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "61KygtrYUIQ",
+        "title": "Making Of — Cadena de favores",
+        "description": "Asi se hizo CADENA DE FAVORES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_pCtXRP1edo",
+        "title": "Pay It Forward Trailer"
+      }
+    ]
+  }
+}

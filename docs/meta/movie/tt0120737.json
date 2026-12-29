@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0120737",
+    "type": "movie",
+    "name": "El señor de los anillos: La comunidad del anillo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+    "releaseInfo": "2001",
+    "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt0120737",
+    "trailers": [
+      {
+        "source": "CAsDNb9Gr2Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El señor de los anillos: La comunidad del anillo",
+        "description": "Asi se hizo EL SEÑOR DE LOS ANILLOS : LA COMUNIDAD DEL ANILLO (Con doblaje al español)"
+      },
+      {
+        "source": "3GJp6p_mgPo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Señor De Los Anillos: La Comunidad Del Anillo. Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "_nZdmwHrcnw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "hmxlQWkgfCs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Ring's Journey"
+      },
+      {
+        "source": "9P-9uVo4zg4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Mountain Pass Battle"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CAsDNb9Gr2Y",
+        "title": "Making Of — El señor de los anillos: La comunidad del anillo",
+        "description": "Asi se hizo EL SEÑOR DE LOS ANILLOS : LA COMUNIDAD DEL ANILLO (Con doblaje al español)"
+      },
+      {
+        "ytId": "3GJp6p_mgPo",
+        "title": "El Señor De Los Anillos: La Comunidad Del Anillo. Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "_nZdmwHrcnw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "hmxlQWkgfCs",
+        "title": "The Ring's Journey"
+      },
+      {
+        "ytId": "9P-9uVo4zg4",
+        "title": "Mountain Pass Battle"
+      }
+    ]
+  }
+}

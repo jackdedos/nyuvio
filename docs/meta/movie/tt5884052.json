@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt5884052",
+    "type": "movie",
+    "name": "Pokémon Detective Pikachu",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ttTX80AzrOlLIpwPiW1DsYHqWWA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yXybBEC45p84D0Ky7GmQQYrclVr.jpg",
+    "releaseInfo": "2019",
+    "description": "Ryme City, una metrópoli futurista en la que los humanos y los Pokémon conviven en armonía. Tras la misteriosa desaparición de su padre, toda una leyenda en la ciudad, el joven Tim Goodman (Justice Smith) comienza una investigación para buscarle y averiguar lo que le ha sucedido. En esta misión le ayudará el adorable súper-detective Pikachu, un inteligente Pokémon que habla, aunque curiosamente el chico es el único que puede entenderle. Ambos unirán sus fuerzas y trabajarán juntos para resolver este gran misterio, con la ayuda de Lucy (Kathryn Newton), una reportera que trabaja en su primera gran historia. Será una aventura en la que descubrirán a entrañables personajes del universo Pokémon, además de una trama espeluznante que podría amenazar la convivencia pacífica de todo este universo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt5884052",
+    "trailers": [
+      {
+        "source": "4UCgyIxtG4A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pokémon Detective Pikachu (Featurette)",
+        "description": "Asi se hizo POKEMON : DETECTIVE PIKACHU (Featurette subtitulada al español)"
+      },
+      {
+        "source": "DotI1HXpJFk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "POKÉMON Detective Pikachu – Tráiler Oficial 2"
+      },
+      {
+        "source": "8PvyIAEfPgE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "POKÉMON Detective Pikachu - Tráiler Oficial #1"
+      },
+      {
+        "source": "S_uE8kX0CkY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Trailer"
+      },
+      {
+        "source": "bILE5BEyhdo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4UCgyIxtG4A",
+        "title": "Making Of — Pokémon Detective Pikachu (Featurette)",
+        "description": "Asi se hizo POKEMON : DETECTIVE PIKACHU (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "DotI1HXpJFk",
+        "title": "POKÉMON Detective Pikachu – Tráiler Oficial 2"
+      },
+      {
+        "ytId": "8PvyIAEfPgE",
+        "title": "POKÉMON Detective Pikachu - Tráiler Oficial #1"
+      },
+      {
+        "ytId": "S_uE8kX0CkY",
+        "title": "Official 4K Trailer"
+      },
+      {
+        "ytId": "bILE5BEyhdo",
+        "title": "Official Trailer 2"
+      }
+    ]
+  }
+}

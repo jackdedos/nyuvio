@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1972591",
+    "type": "movie",
+    "name": "Rey Arturo: La leyenda de Excalibur",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jeaNeVFVOdR81E8oIdNm0W2CMqz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sVkjgKq8cwKm95LCyfrLldLbQIG.jpg",
+    "releaseInfo": "2017",
+    "description": "Arturo es un joven intrépido que dirige a su pandilla por los callejones de Londonium. Tras sacar la espada de Excalibur, se verá obligado a tomar algunas duras decisiones. Junto a una misteriosa mujer llamada Guinevere, deberá aprender a manejar la espada, vencer a sus demonios y unir al pueblo para derrotar al tirano Vortigern, quien robó su corona y asesinó a sus padres antes de convertirse en rey.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1972591",
+    "trailers": [
+      {
+        "source": "pxtaVynlOOs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rey Arturo: La leyenda de Excalibur",
+        "description": "Asi se hizo EL REY ARTURO de Guy Ritchie (Making Of subtitulado al español)"
+      },
+      {
+        "source": "8md0ReKuSiw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Rey Arturo: La Leyenda de la Espada - Tráiler Castellano 'Reglas' HD"
+      },
+      {
+        "source": "X1a7mQigI0A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Rey Arturo: La Leyenda de Excalibur - Tráiler Final Castellano HD"
+      },
+      {
+        "source": "cAKUObrfCAA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Rey Arturo: La Leyenda de Excalibur - Tráiler Oficial Castellano HD"
+      },
+      {
+        "source": "SX9y5JPuRHY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pxtaVynlOOs",
+        "title": "Making Of — Rey Arturo: La leyenda de Excalibur",
+        "description": "Asi se hizo EL REY ARTURO de Guy Ritchie (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "8md0ReKuSiw",
+        "title": "Rey Arturo: La Leyenda de la Espada - Tráiler Castellano 'Reglas' HD"
+      },
+      {
+        "ytId": "X1a7mQigI0A",
+        "title": "Rey Arturo: La Leyenda de Excalibur - Tráiler Final Castellano HD"
+      },
+      {
+        "ytId": "cAKUObrfCAA",
+        "title": "Rey Arturo: La Leyenda de Excalibur - Tráiler Oficial Castellano HD"
+      },
+      {
+        "ytId": "SX9y5JPuRHY",
+        "title": "Final Trailer"
+      }
+    ]
+  }
+}

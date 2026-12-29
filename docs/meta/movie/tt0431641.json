@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt0431641",
+    "type": "movie",
+    "name": "Azumi 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fziaqDpMdnhqM0btgaJAApUrbkA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3P0rmJsVImfYWng2mGCtFRZJTiG.jpg",
+    "releaseInfo": "2005",
+    "description": "Azumi (Aya Ueto) sigue su camino junto al asesino Nagara (Yuma Ishikagi), el único amigo vivo que le queda. Kanubi (Kazuzi Kitamura), un vengativo samurai cuyo señor fue eliminado por Azumi, ha organizado unas tropas de ninjas entrenados para matar, que intentan acabar con la pareja. Azumi deberá librarse de ellos si quiere hacer frente a su última misión: asesinar a un oficial del gobierno que está causando problemas internos, y evitar así una guerra civil en Japón.",
+    "genres": [
+      "Acción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0431641",
+    "trailers": [
+      {
+        "source": "BuES-Wl-lC4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Azumi 2",
+        "description": "Asi se hizo AZUMI 2 (Making Of subtitulado al español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BuES-Wl-lC4",
+        "title": "Making Of — Azumi 2",
+        "description": "Asi se hizo AZUMI 2 (Making Of subtitulado al español)"
+      }
+    ]
+  }
+}

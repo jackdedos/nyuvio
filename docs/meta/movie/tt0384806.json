@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0384806",
+    "type": "movie",
+    "name": "La morada del miedo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uzhqxq3OfIsoqs3OAcoMIvEyOXW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fxgZg5oV3PKzk1xQPF673KzzLFh.jpg",
+    "releaseInfo": "2005",
+    "description": "Basada en un suceso real. El 14 de Noviembre de 1974 en Long Island, Nueva York, la policía recibió una escalofriante llamada telefónica que les condujo a una espantosa escena de un crimen en una residencia en Amityville, Long Island. Una familia había sido asesinada en sus propias camas. En los siguientes días, Ronald Defeo confesó que él mismo había disparado a sus padres mientras dormían, culpando a unas voces que le decían que debía matarlos. Un año después, George y Kathy Lutz y sus tres hijos se mudan a la misma casa, creyendo que se trata del hogar de sus sueños. Pero poco después de haberse mudado, extrañas situaciones empiezan a suceder, mientras George comienza a ser atormentado por las voces que existen en la casa...",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0384806",
+    "trailers": [
+      {
+        "source": "krzXSOM3BFU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La morada del miedo (Featurette)",
+        "description": "Asi se hizo LA MORADA DEL MIEDO (Featurette subtitulada en español)"
+      },
+      {
+        "source": "c5Maq9H1lZ8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Amityville Horror (2005) - On DVD Trailer"
+      },
+      {
+        "source": "j_Lm2PXb3tk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ISYnCBldovk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Chelsea Walks Off The Roof"
+      },
+      {
+        "source": "_Qt_z4bxEsQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Girl In The Window"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "krzXSOM3BFU",
+        "title": "Making Of — La morada del miedo (Featurette)",
+        "description": "Asi se hizo LA MORADA DEL MIEDO (Featurette subtitulada en español)"
+      },
+      {
+        "ytId": "c5Maq9H1lZ8",
+        "title": "The Amityville Horror (2005) - On DVD Trailer"
+      },
+      {
+        "ytId": "j_Lm2PXb3tk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ISYnCBldovk",
+        "title": "Chelsea Walks Off The Roof"
+      },
+      {
+        "ytId": "_Qt_z4bxEsQ",
+        "title": "The Girl In The Window"
+      }
+    ]
+  }
+}

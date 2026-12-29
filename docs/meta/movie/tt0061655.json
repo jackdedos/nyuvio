@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0061655",
+    "type": "movie",
+    "name": "El baile de los vampiros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yvlIIKgpfGbxBNSDA3zbLN7mk6E.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pmO4NERkXjJiCfpEuLT1raZS5fA.jpg",
+    "releaseInfo": "1967",
+    "description": "El doctor Abronsius y su ayudante Alfred, viajan por Transilvania para confirmar una teoría que afirma la existencia real de los vampiros y que tropieza con el escepticismo de sus colegas de la Universidad de Könisberg. Se detienen en una posada, cuyas paredes y ventanas están cubiertas de ristras de ajos, pero tanto los parroquianos como el posadero afirman que no existe ningún castillo por los alrededores y justifican la presencia de los ajos como un motivo ornamental típico de la región. El rapto de la hija del posadero y la vampirización de éste proporcionan a los protagonistas pistas suficientes para llegar al castillo.",
+    "genres": [
+      "Comedia",
+      "Terror"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0061655",
+    "trailers": [
+      {
+        "source": "C30WAE-cDIs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El baile de los vampiros",
+        "description": "Todo sobre EL BAILE DE LOS VAMPIROS (Subtitulado en castellano)"
+      },
+      {
+        "source": "W527bf_qpqM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer HD | The Fearless Vampire Killers | Warner Archive"
+      },
+      {
+        "source": "LK46jK_6YsI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Fearless Vampire Killers | Original Trailer | Coolidge Corner Theatre"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "C30WAE-cDIs",
+        "title": "Making Of — El baile de los vampiros",
+        "description": "Todo sobre EL BAILE DE LOS VAMPIROS (Subtitulado en castellano)"
+      },
+      {
+        "ytId": "W527bf_qpqM",
+        "title": "Trailer HD | The Fearless Vampire Killers | Warner Archive"
+      },
+      {
+        "ytId": "LK46jK_6YsI",
+        "title": "The Fearless Vampire Killers | Original Trailer | Coolidge Corner Theatre"
+      }
+    ]
+  }
+}

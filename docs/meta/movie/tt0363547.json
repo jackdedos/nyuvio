@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0363547",
+    "type": "movie",
+    "name": "Amanecer de los muertos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6aue0EtBfftVryNP11acJqOZu2h.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rspbS1E9wJtslrb8amfJgtMBUVh.jpg",
+    "releaseInfo": "2004",
+    "description": "Un grupo de supervivientes se refugia en un centro comercial tras una epidemia que ha convertido a la mayoría de la población en zombis. El líder del grupo es el policía Kenneth Hall (Ving Rhames), que junto con otros personajes como la enfermera Ana Clark (Sarah Polley), el vendedor Michael (Jake Weber) o el experto en armas Andy (Bruce Bohne) intenta sobrevivir y escapar de los muertos vivientes. El grupo tendrá que enfrentarse a los zombis, a otros supervivientes hostiles y a sus propios conflictos internos, mientras busca una salida y una esperanza.",
+    "genres": [
+      "Terror",
+      "Acción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0363547",
+    "trailers": [
+      {
+        "source": "lNpjY9JtNJ0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Amanecer de los muertos (Subtitulado)",
+        "description": "Asi se hizo AMANECER DE LOS MUERTOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "l4EkGCFlYc0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Amanecer de los muertos (Extra)",
+        "description": "AMANECER DE LOS MUERTOS : Imágenes encontradas de los últimos dias de Andy (subt. al español)"
+      },
+      {
+        "source": "DV8mJcuYVaA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dawn Of The Dead (2004) - Official Trailer (HD)"
+      },
+      {
+        "source": "Aq-oVyxJJUs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dawn of the Dead (2004) | There Goes the Neighborhood"
+      },
+      {
+        "source": "-x3YzqElTIw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Dawn of the Dead (2004) TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lNpjY9JtNJ0",
+        "title": "Making Of — Amanecer de los muertos (Subtitulado)",
+        "description": "Asi se hizo AMANECER DE LOS MUERTOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "l4EkGCFlYc0",
+        "title": "Making Of — Amanecer de los muertos (Extra)",
+        "description": "AMANECER DE LOS MUERTOS : Imágenes encontradas de los últimos dias de Andy (subt. al español)"
+      },
+      {
+        "ytId": "DV8mJcuYVaA",
+        "title": "Dawn Of The Dead (2004) - Official Trailer (HD)"
+      },
+      {
+        "ytId": "Aq-oVyxJJUs",
+        "title": "Dawn of the Dead (2004) | There Goes the Neighborhood"
+      },
+      {
+        "ytId": "-x3YzqElTIw",
+        "title": "Dawn of the Dead (2004) TV Spot"
+      }
+    ]
+  }
+}

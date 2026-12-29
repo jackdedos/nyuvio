@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0306892",
+    "type": "movie",
+    "name": "George y el dragón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5sCHUkbGShsk4tvNTM00Dqz6wx2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lGkxrGlxnUELoZHaRYlXH7eygM0.jpg",
+    "releaseInfo": "2004",
+    "description": "Cuando el caballero Jorge regresa de las Cruzadas a su Inglaterra natal, su único sueño es llevar una vida tranquila y en paz ocupándose de sus tierras. Pero para poder tomar posesión de las mismas tendrá que ayudar primero a encontrar a la hija del rey Edgar, que ha desaparecido misteriosamente. Junto a Garth de Guerney, prometido de la princesa Lunna, se lanzan en busca de ésta y, tras varias aventuras, la encuentran. Pero Lunna no está secuestrada, sino que está custodiando un huevo de dragón, que también es codiciado por un grupo de mercenarios. Lunna quiere mantener con vida el huevo, pero Jorge es partidario de destruirlo. Garth, vista la falta de entusiasmo de Lunna respecto a su matrimonio, decide raptarla para luego arrebatar el trono al rey Edgar. Al final todos se verán implicados en una batalla en la que aparece un visitante inesperado: la madre del pequeño dragón.",
+    "genres": [
+      "Aventura"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0306892",
+    "trailers": [
+      {
+        "source": "IDrik2ov50Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — George y el dragón (Entrevistas)",
+        "description": "Asi se hizo GEORGE AND THE DRAGON (Entrevistas subtitulado al español)"
+      },
+      {
+        "source": "nLPiqQ6aQhY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "George y el Dragón (Trailer español)"
+      },
+      {
+        "source": "GM7e5nEcNHw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2021 UK Trailer"
+      },
+      {
+        "source": "dgfF7lZa9R4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "US Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IDrik2ov50Y",
+        "title": "Making Of — George y el dragón (Entrevistas)",
+        "description": "Asi se hizo GEORGE AND THE DRAGON (Entrevistas subtitulado al español)"
+      },
+      {
+        "ytId": "nLPiqQ6aQhY",
+        "title": "George y el Dragón (Trailer español)"
+      },
+      {
+        "ytId": "GM7e5nEcNHw",
+        "title": "2021 UK Trailer"
+      },
+      {
+        "ytId": "dgfF7lZa9R4",
+        "title": "US Trailer"
+      }
+    ]
+  }
+}

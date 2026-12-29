@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0275947",
+    "type": "movie",
+    "name": "El protector",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4SzYZtPKbNHYILBJWF92TqDqdQ7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/UNP6AvoiTo1am5WBx11slm5NOQ.jpg",
+    "releaseInfo": "2002",
+    "description": "Jennifer Barrett no sabe que es la hija de Angelo Allighieri, un poderoso capo de la mafia. Cuando éste es asesinado durante un tiroteo en un restaurante, su leal guardaespaldas Frankie Delano jura proteger a Jennifer de los enemigos de su padre, que supone que intentarán deshacerse de ella. Pero lo primero que tiene que hacer es revelarle a Jennifer su verdadera identidad y advertirla del grave peligro que corre.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt0275947",
+    "trailers": [
+      {
+        "source": "-41NXEYRFyM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El protector",
+        "description": "Asi se hizo EL PROTECTOR (AVENGING ANGELO) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "_sefeU2bTc0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El protector (Avenging Angelo) (Tráiler en castellano)"
+      },
+      {
+        "source": "6uS-YBsJKEg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Avenging Angelo - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-41NXEYRFyM",
+        "title": "Making Of — El protector",
+        "description": "Asi se hizo EL PROTECTOR (AVENGING ANGELO) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "_sefeU2bTc0",
+        "title": "El protector (Avenging Angelo) (Tráiler en castellano)"
+      },
+      {
+        "ytId": "6uS-YBsJKEg",
+        "title": "Avenging Angelo - Trailer"
+      }
+    ]
+  }
+}

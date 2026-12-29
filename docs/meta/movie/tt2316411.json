@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2316411",
+    "type": "movie",
+    "name": "Enemy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/n0szSxuF7xWsQv8Y7e3PyDVYvad.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/teT1Mo9hZkNCDQ6DFBr5eMJwOpz.jpg",
+    "releaseInfo": "2014",
+    "description": "Adam es un afable profesor de historia que lleva una vida bastante monótona. Un día, viendo una película, descubre a un actor que es idéntico a él. Obsesionado con la idea de tener un doble, la búsqueda de ese hombre tendrá para él consecuencias inesperadas...",
+    "genres": [
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt2316411",
+    "trailers": [
+      {
+        "source": "tl2PtQxmqfA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Enemy",
+        "description": "Curiosidades detrás de ENEMY de Denis Villeneuve (Subtitulada al español)"
+      },
+      {
+        "source": "YlHXu2Nn_7E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Enemy - Trailer en español (HD)"
+      },
+      {
+        "source": "aVvgt3jIUsc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Enemy | Official Trailer HD | A24"
+      },
+      {
+        "source": "yP-6y-Cki3U",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Watch Enemy in cinemas or on demand now"
+      },
+      {
+        "source": "7_xkbc4lRvg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Enemy | Official Teaser Trailer HD | A24 (NSFW)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tl2PtQxmqfA",
+        "title": "Making Of — Enemy",
+        "description": "Curiosidades detrás de ENEMY de Denis Villeneuve (Subtitulada al español)"
+      },
+      {
+        "ytId": "YlHXu2Nn_7E",
+        "title": "Enemy - Trailer en español (HD)"
+      },
+      {
+        "ytId": "aVvgt3jIUsc",
+        "title": "Enemy | Official Trailer HD | A24"
+      },
+      {
+        "ytId": "yP-6y-Cki3U",
+        "title": "Watch Enemy in cinemas or on demand now"
+      },
+      {
+        "ytId": "7_xkbc4lRvg",
+        "title": "Enemy | Official Teaser Trailer HD | A24 (NSFW)"
+      }
+    ]
+  }
+}

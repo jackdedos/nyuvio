@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0328828",
+    "type": "movie",
+    "name": "American Pie ¡Menuda boda!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4BR9o06Svs7MpLr3AWGo11dmcxx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qW703anWHFXulRTKWOckAg9i70K.jpg",
+    "releaseInfo": "2003",
+    "description": "Jim (Jason Biggs) le pide matrimonio a su novia Michelle (Alyson Hannigan) después de un incidente vergonzoso en un restaurante. Ella acepta, pero los problemas no terminan ahí para Jim. Ahora tiene que planear la boda con la ayuda de sus amigos Kevin y Finch, y evitar que Stifler, su grosero compañero de escuela, arruine la fiesta. Jim también se preocupa por caerle bien a los padres de Michelle y por aprender a bailar antes del gran día. Entre bromas pesadas, situaciones cómicas y momentos emotivos, Jim y Michelle intentan llegar al altar sanos y salvos.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0328828",
+    "trailers": [
+      {
+        "source": "2jeGGIj8rfQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — American Pie ¡Menuda boda!",
+        "description": "Asi se hizo AMERICAN PIE 3 : MENUDA BODA (Making of subtitulado al español)"
+      },
+      {
+        "source": "jSxD-QAhJPs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "AMERICAN PIE 3: ¡Menuda Boda! (Trailer español)"
+      },
+      {
+        "source": "xXv-ZtOjkAA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Stifler Eats the “Chocolate Truffle”"
+      },
+      {
+        "source": "-U9tASzpics",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Finch Meets Michelle's Sister"
+      },
+      {
+        "source": "4bqeLmhNbfI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "American Wedding Official Trailer #1 - Seann William Scott, Jason Biggs Movie (2003) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2jeGGIj8rfQ",
+        "title": "Making Of — American Pie ¡Menuda boda!",
+        "description": "Asi se hizo AMERICAN PIE 3 : MENUDA BODA (Making of subtitulado al español)"
+      },
+      {
+        "ytId": "jSxD-QAhJPs",
+        "title": "AMERICAN PIE 3: ¡Menuda Boda! (Trailer español)"
+      },
+      {
+        "ytId": "xXv-ZtOjkAA",
+        "title": "Stifler Eats the “Chocolate Truffle”"
+      },
+      {
+        "ytId": "-U9tASzpics",
+        "title": "Finch Meets Michelle's Sister"
+      },
+      {
+        "ytId": "4bqeLmhNbfI",
+        "title": "American Wedding Official Trailer #1 - Seann William Scott, Jason Biggs Movie (2003) HD"
+      }
+    ]
+  }
+}

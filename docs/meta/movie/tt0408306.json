@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0408306",
+    "type": "movie",
+    "name": "Munich",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6YTX9q7Rpjxwn8FxWaxAyHDbsmN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/titl6uMe5u974sLAA2Zy1kFi4sC.jpg",
+    "releaseInfo": "2005",
+    "description": "Basada en hechos reales. Tras el asesinato de varios atletas israelíes por el grupo terrorista \"Septiembre negro\" en los Juegos Olímpicos de Múnich de 1972, un agente especial del Mossad tuvo que ejecutar una misión altamente secreta: asesinar a los responsables.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0408306",
+    "trailers": [
+      {
+        "source": "SQTnm8HLAso",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Munich",
+        "description": "Asi se hizo MUNICH (Making Of subtitulado en español)"
+      },
+      {
+        "source": "OuT_uh0CAf8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "1M0Qt2uo0IQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Phone Call Awaits Extended Preview"
+      },
+      {
+        "source": "kuehOfHwnYY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer (35mm)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SQTnm8HLAso",
+        "title": "Making Of — Munich",
+        "description": "Asi se hizo MUNICH (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "OuT_uh0CAf8",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "1M0Qt2uo0IQ",
+        "title": "A Phone Call Awaits Extended Preview"
+      },
+      {
+        "ytId": "kuehOfHwnYY",
+        "title": "Theatrical Trailer (35mm)"
+      }
+    ]
+  }
+}

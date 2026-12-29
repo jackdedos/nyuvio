@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0089218",
+    "type": "movie",
+    "name": "Los Goonies",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v7dWDGqLS0FHsVpSLNeKo9xlkg1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5qsyqA7FeYRymBmNbPBqBgqWPO4.jpg",
+    "releaseInfo": "1985",
+    "description": "Mikey, un muchacho de trece años, que junto con su hermano mayor y sus amigos se hacen llamar 'Los Goonies', decide subir a jugar al desván de su casa, donde su padre guarda antigüedades. Allí, el grupo encuentra el mapa de un tesoro.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0089218",
+    "trailers": [
+      {
+        "source": "WPRbA11ejE0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Goonies",
+        "description": "Asi se hizo LOS GOONIES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "3IKAk4DhTWE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Los Goonies HD en español"
+      },
+      {
+        "source": "lYLAGAwcpSQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "AaM2vMbY4_Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "VYbF0VdMGrM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blu-ray Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WPRbA11ejE0",
+        "title": "Making Of — Los Goonies",
+        "description": "Asi se hizo LOS GOONIES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "3IKAk4DhTWE",
+        "title": "Trailer Los Goonies HD en español"
+      },
+      {
+        "ytId": "lYLAGAwcpSQ",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "AaM2vMbY4_Y",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "VYbF0VdMGrM",
+        "title": "Blu-ray Trailer"
+      }
+    ]
+  }
+}

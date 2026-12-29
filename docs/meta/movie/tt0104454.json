@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0104454",
+    "type": "movie",
+    "name": "Regreso a Howards End",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mYocZ1Ce4lT3sS7KxpwfUblwt6w.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/novvibtQv0B4psRxuqvd8g2qS5M.jpg",
+    "releaseInfo": "1992",
+    "description": "Finales del siglo XIX. Margaret Schlegel y su hermana Helen son dos mujeres cultas y emancipadas para la época en que viven. Su relación con la convencional familia Wilcox acaba en enemistad. Sin embargo, pasado cierto tiempo, se establece una estrecha relación entre Margaret y la señora Ruth Wilcox, quien, para disgusto de su familia, decide nombrar heredera de su mansión a la mayor de las Schlegel.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0104454",
+    "trailers": [
+      {
+        "source": "k30Zf_6ybL0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Regreso a Howards End",
+        "description": "Asi se hizo REGRESO A HOWARD'S END (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Cg-zD82REVU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Regreso a Howards End: Fragmento de la muerte y las flores"
+      },
+      {
+        "source": "jI54a8wfPmM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Watch the new trailer for Howards End"
+      },
+      {
+        "source": "dNJdbu4p1Fg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Merchant Ivory's HOWARDS END (4K Restoration) | Official US Trailer | Academy Award Winner"
+      },
+      {
+        "source": "gCtggNNFYyM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Howards End (1992) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "k30Zf_6ybL0",
+        "title": "Making Of — Regreso a Howards End",
+        "description": "Asi se hizo REGRESO A HOWARD'S END (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Cg-zD82REVU",
+        "title": "Regreso a Howards End: Fragmento de la muerte y las flores"
+      },
+      {
+        "ytId": "jI54a8wfPmM",
+        "title": "Watch the new trailer for Howards End"
+      },
+      {
+        "ytId": "dNJdbu4p1Fg",
+        "title": "Merchant Ivory's HOWARDS END (4K Restoration) | Official US Trailer | Academy Award Winner"
+      },
+      {
+        "ytId": "gCtggNNFYyM",
+        "title": "Howards End (1992) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

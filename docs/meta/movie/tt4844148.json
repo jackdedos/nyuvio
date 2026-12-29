@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt4844148",
+    "type": "movie",
+    "name": "Mia y el león blanco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qlP3Ci2d2A3HuZFzl3OHlDGQrQt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bGgcTfGf8jggZZotx3uKpRF2zbv.jpg",
+    "releaseInfo": "2018",
+    "description": "Una joven que se ha trasladado con sus padres desde Londres a África desarrolla un vínculo sorprendente y especial con un león salvaje. Su increíble amistad la impulsa a viajar por la sabana para salvar a su mejor amigo.",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt4844148",
+    "trailers": [
+      {
+        "source": "UedMnqMNKD0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mia y el león blanco",
+        "description": "Asi se hizo MIA Y EL LEON BLANCO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "3JhedeByjLE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mia y el león blanco - Trailer español (HD)"
+      },
+      {
+        "source": "u7trHXjb19I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mia and The White Lion - Official Trailer | April 12"
+      },
+      {
+        "source": "lXC0Tg3a8Zs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "MIA AND THE WHITE LION | IT'S A MIRACLE (ONLY IN THEATERS APRIL 12)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UedMnqMNKD0",
+        "title": "Making Of — Mia y el león blanco",
+        "description": "Asi se hizo MIA Y EL LEON BLANCO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "3JhedeByjLE",
+        "title": "Mia y el león blanco - Trailer español (HD)"
+      },
+      {
+        "ytId": "u7trHXjb19I",
+        "title": "Mia and The White Lion - Official Trailer | April 12"
+      },
+      {
+        "ytId": "lXC0Tg3a8Zs",
+        "title": "MIA AND THE WHITE LION | IT'S A MIRACLE (ONLY IN THEATERS APRIL 12)"
+      }
+    ]
+  }
+}

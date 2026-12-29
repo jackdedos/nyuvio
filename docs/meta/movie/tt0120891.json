@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0120891",
+    "type": "movie",
+    "name": "Wild Wild West",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ouXYnBoBKZO8tiZrj2qK1c5308O.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tbzWgnaqhFwN5mCIiwbgN5oiw0V.jpg",
+    "releaseInfo": "1999",
+    "description": "Jim West es un viejo héroe de la guerra de Secesión (1861-1865). Artemus Gordon es un imaginativo shériff que lo supera en el arte del disfraz. Cuando los Estados Unidos se ven amenazados por Arliss Loveless, un lunático confederado, el presidente Ulysses Grant encarga a esta excéntrica pareja que se ocupe de él. En un movido viaje desde Washington a Utah, nuestros héroes deberán enfrentarse a los diabólicos artilugios de Loveless.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Ciencia ficción",
+      "Western"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0120891",
+    "trailers": [
+      {
+        "source": "Q6d1ZNGDD7k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Wild Wild West",
+        "description": "Asi se hizo WILD WILD WEST (Making Of subtitulado en español)"
+      },
+      {
+        "source": "wSRtRrPBTT8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "l07iVOiDRH0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Deadly Magnetic Collar!"
+      },
+      {
+        "source": "KIDMP5_omrE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Infiltrating the Loveless Party"
+      },
+      {
+        "source": "MP_3WiTKGiY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Loveless's Tank Train"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Q6d1ZNGDD7k",
+        "title": "Making Of — Wild Wild West",
+        "description": "Asi se hizo WILD WILD WEST (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "wSRtRrPBTT8",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "l07iVOiDRH0",
+        "title": "The Deadly Magnetic Collar!"
+      },
+      {
+        "ytId": "KIDMP5_omrE",
+        "title": "Infiltrating the Loveless Party"
+      },
+      {
+        "ytId": "MP_3WiTKGiY",
+        "title": "Loveless's Tank Train"
+      }
+    ]
+  }
+}

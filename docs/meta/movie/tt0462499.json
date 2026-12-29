@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "id": "tt0462499",
+    "type": "movie",
+    "name": "John Rambo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qp9Q0JeHQ6JShQPm6KA8euYhWLF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wzfTG1obTazlGXiIcfRIviBZ1QU.jpg",
+    "releaseInfo": "2008",
+    "description": "John Rambo, el ex-boina verde con una ajetreada vida marcada por la guerra, vive ahora una solitaria y apacible existencia en la jungla del norte de Tailandia, pescando y cazando cobras para luego venderlas. Todo cambia cuando un grupo de misioneros católicos necesita que les guíe hasta la frontera con Birmania para suministrar medicinas y alimentos a unos refugiados asediados por el ejército birmano, que ha hecho de las torturas y los asesinatos algo habitual. Rambo no tendrá más remedio que volver a involucrarse. Se verá obligado a hacer lo que mejor sabe porque, muy a su pesar, lleva la guerra en la sangre.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0462499",
+    "trailers": [
+      {
+        "source": "Qg4z0aU7Z-w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — John Rambo (Parte 1/3)",
+        "description": "Asi se hizo JOHN RAMBO (RAMBO 4) - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "dnTZCUU2BE8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — John Rambo (Parte 2/3)",
+        "description": "Asi se hizo JOHN RAMBO (RAMBO 4) - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "7Lr_NAa_wFk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — John Rambo (Parte 3/3)",
+        "description": "Asi se hizo JOHN RAMBO (RAMBO 4) - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ioiB6gzVWzM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — John Rambo (Subtitulado)",
+        "description": "Asi se hizo RAMBO (ACORRALADO II) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "2oVMgRVk4lE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rambo (2008) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Qg4z0aU7Z-w",
+        "title": "Making Of — John Rambo (Parte 1/3)",
+        "description": "Asi se hizo JOHN RAMBO (RAMBO 4) - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "dnTZCUU2BE8",
+        "title": "Making Of — John Rambo (Parte 2/3)",
+        "description": "Asi se hizo JOHN RAMBO (RAMBO 4) - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "7Lr_NAa_wFk",
+        "title": "Making Of — John Rambo (Parte 3/3)",
+        "description": "Asi se hizo JOHN RAMBO (RAMBO 4) - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ioiB6gzVWzM",
+        "title": "Making Of — John Rambo (Subtitulado)",
+        "description": "Asi se hizo RAMBO (ACORRALADO II) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "2oVMgRVk4lE",
+        "title": "Rambo (2008) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

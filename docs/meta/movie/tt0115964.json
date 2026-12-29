@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0115964",
+    "type": "movie",
+    "name": "Crash",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cBRBYgO7Fo00Bvzjn9KdYeKFQBH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vQNknPEVSAui6IL6eUlDBPfUzcW.jpg",
+    "releaseInfo": "1996",
+    "description": "Una noche, James Ballard estrella su coche contra el de Helen y ambos son ingresados en un hospital. Lo sorprendente es que inmediatamente después del choque los dos experimentaron una extraña atracción mutua. A partir de entonces, la vida de James se precipitará hacia un mundo oscuro y prohibido, dominado por el peligro, el sexo y la muerte.",
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0115964",
+    "trailers": [
+      {
+        "source": "Bfj3nWgqfgU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Crash (Entrevistas + Rodaje)",
+        "description": "Asi se hizo CRASH de David Cronenberg (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "source": "9dIC-lDgpZU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Arrow Trailer"
+      },
+      {
+        "source": "aKvck-t_t3s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "x_ABJM8XesQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official MK2 Trailer"
+      },
+      {
+        "source": "uPOpvN_lyVg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Opening in Canadian Theatres August 14"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Bfj3nWgqfgU",
+        "title": "Making Of — Crash (Entrevistas + Rodaje)",
+        "description": "Asi se hizo CRASH de David Cronenberg (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "9dIC-lDgpZU",
+        "title": "Official Arrow Trailer"
+      },
+      {
+        "ytId": "aKvck-t_t3s",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "x_ABJM8XesQ",
+        "title": "Official MK2 Trailer"
+      },
+      {
+        "ytId": "uPOpvN_lyVg",
+        "title": "Opening in Canadian Theatres August 14"
+      }
+    ]
+  }
+}

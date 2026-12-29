@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0116629",
+    "type": "movie",
+    "name": "Independence Day",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zhYisFUKLhlrbcrABMxQRzwuAM5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kFI1oF6KVnLEbUT7yLIbKXeyvu.jpg",
+    "releaseInfo": "1996",
+    "description": "En víspera del 4 de julio, unas gigantescas naves espaciales aparecen en el cielo. El estupor inicial se convierte en terror al ver cómo éstas atacan al planeta lanzando rayos destructivos en las mayores ciudades de todo el mundo. Ahora la única esperanza para la salvación de la tierra está en la voluntad de algunos supervivientes, que se unen planeando el último ataque masivo contra los alienígenas, antes de que sea demasiado tarde para la humanidad.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0116629",
+    "trailers": [
+      {
+        "source": "71FcLvzCbxo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Independence Day (Parte 1/2, Doblado)",
+        "description": "Asi se hizo INDEPENDENCE DAY - Parte 1/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "ZRvTb4Ges3w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Independence Day (Parte 2/2)",
+        "description": "Asi se hizo INDEPENDENCE DAY - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "E19dTE5ejmA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Independence Day (1996) TEASER TRÁILER ESPAÑOL"
+      },
+      {
+        "source": "Yvd45OXnHEU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Película | Independence Day | Día de la Independencia | Trailer"
+      },
+      {
+        "source": "T7rtmhnhIe4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Independence day (Trailer en castellano)"
+      },
+      {
+        "source": "B1E7h3SeMDk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "71FcLvzCbxo",
+        "title": "Making Of — Independence Day (Parte 1/2, Doblado)",
+        "description": "Asi se hizo INDEPENDENCE DAY - Parte 1/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "ZRvTb4Ges3w",
+        "title": "Making Of — Independence Day (Parte 2/2)",
+        "description": "Asi se hizo INDEPENDENCE DAY - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "E19dTE5ejmA",
+        "title": "Independence Day (1996) TEASER TRÁILER ESPAÑOL"
+      },
+      {
+        "ytId": "Yvd45OXnHEU",
+        "title": "Película | Independence Day | Día de la Independencia | Trailer"
+      },
+      {
+        "ytId": "T7rtmhnhIe4",
+        "title": "Independence day (Trailer en castellano)"
+      },
+      {
+        "ytId": "B1E7h3SeMDk",
+        "title": "Official Trailer #1"
+      }
+    ]
+  }
+}

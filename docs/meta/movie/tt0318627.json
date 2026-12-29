@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0318627",
+    "type": "movie",
+    "name": "Resident Evil 2: Apocalipsis",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8tNrm8TgAeSgH35rPs2WJD26Hnf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9ISeQW8JpObgBJi9m9jdmgIJrY8.jpg",
+    "releaseInfo": "2004",
+    "description": "Un virus mortal ha sido liberado sobre la población de Raccoon City. Alice, una de las supervivientes del desastre bioquímico, se encuentra en el corazón de esta devastada ciudad. Sometida a experimentos que han alterado su genética, ahora posee fuerza, sentidos y destreza sobrehumana. Estas habilidades, y más, serán las que deba utilizar quien quiera sobrevivir en esta nueva aventura. Junto con otros supervivientes deberá escapar de la cada vez más peligrosa Raccoon City. Para alcanzar su meta necesitarán luchar contra las fuerzas de la Umbrella Corporation, las violentas criaturas de bioingeniería creadas en sus laboratorios, los zombies que plagan la ciudad y, finalmente, enfrentarse a la más colosal y mortal de estas creaciones: Nemesis.",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0318627",
+    "trailers": [
+      {
+        "source": "_ZJ8iT3am2g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Resident Evil 2: Apocalipsis",
+        "description": "Asi se hizo RESIDENT EVIL 2 : APOCALIPSIS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "PkutbYENBis",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Resident Evil: Apocalypse (2004) Original Trailer [FHD]"
+      },
+      {
+        "source": "YSt7RarJQJk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Resident Evil: Apocalypse (2004) Teaser Trailer"
+      },
+      {
+        "source": "oPc4zpWXd_8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Resident Evil: Apocalypse (2004) - Nemesis vs. S.T.A.R.S. Scene | Movieclips"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_ZJ8iT3am2g",
+        "title": "Making Of — Resident Evil 2: Apocalipsis",
+        "description": "Asi se hizo RESIDENT EVIL 2 : APOCALIPSIS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "PkutbYENBis",
+        "title": "Resident Evil: Apocalypse (2004) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "YSt7RarJQJk",
+        "title": "Resident Evil: Apocalypse (2004) Teaser Trailer"
+      },
+      {
+        "ytId": "oPc4zpWXd_8",
+        "title": "Resident Evil: Apocalypse (2004) - Nemesis vs. S.T.A.R.S. Scene | Movieclips"
+      }
+    ]
+  }
+}

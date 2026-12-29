@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "id": "tt0344854",
+    "type": "movie",
+    "name": "Arthur y los Minimoys",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uOsgh66VTfsXtp7WWL87zZGsZlP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zwV8u4kq6ClZ3IDylLGF3DprKDv.jpg",
+    "releaseInfo": "2006",
+    "description": "Justo cuando su abuela está a punto de perder la casa en la que vive, Arthur, un niño de 10 años, recuerda que su abuelo le había hablado de un gran tesoro oculto en la tierra de los Minimoys, un universo de pequeños seres fantásticos que viven en armonía con la naturaleza, un mundo tan lejano y sin embargo tan cercano e invisible al ojo humano. Decidido a salvar a su abuela, Arthur conseguirá la llave para entrar en él y allí conocerá a la princesa Selenia y a su hermano Betameche. Juntos buscarán el tesoro escondido y deberán enfrentarse al diabólico M, en una aventura que nos enseñará que, en ocasiones, los pequeños héroes son capaces de conseguir grandes logros.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Animación",
+      "Familia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0344854",
+    "trailers": [
+      {
+        "source": "dvayYY7zNZA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Arthur y los Minimoys",
+        "description": "Asi se hizo ARTHUR Y LOS MINIMOYS (Español)"
+      },
+      {
+        "source": "DYlMbYKc5AU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Arthur y los Minimoys (Doblado)",
+        "description": "ELENA ANAYA y CARLOS JEAN en el doblaje de ARTHUR Y LOS MINIMOYS"
+      },
+      {
+        "source": "xIzKgO3C6Z8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Arthur and the Invisibles - Official Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dvayYY7zNZA",
+        "title": "Making Of — Arthur y los Minimoys",
+        "description": "Asi se hizo ARTHUR Y LOS MINIMOYS (Español)"
+      },
+      {
+        "ytId": "DYlMbYKc5AU",
+        "title": "Making Of — Arthur y los Minimoys (Doblado)",
+        "description": "ELENA ANAYA y CARLOS JEAN en el doblaje de ARTHUR Y LOS MINIMOYS"
+      },
+      {
+        "ytId": "xIzKgO3C6Z8",
+        "title": "Arthur and the Invisibles - Official Trailer [HD]"
+      }
+    ]
+  }
+}

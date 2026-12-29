@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt2309021",
+    "type": "movie",
+    "name": "Somos lo que somos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8rBp13Y4jc2QfZ00lhgBeK7Z2x8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4FEMs3JkziJoxU8KEGcSQw4QcI0.jpg",
+    "releaseInfo": "2013",
+    "description": "Los Parker son una familia aparentemente estable. El patriarca, decidido a mantener intactas las tradiciones familiares, gobierna con mano de hierro. Como si de la tempestad de lluvia torrencial que acecha la zona se tratase, la tragedia golpea a los Parker cuando las hijas, Iris y Rose, se ven obligados a asumir responsabilidades que van más allá de las de una familia típica. Su tarea más importante, a partir de ahora, será la de poner la carne en la mesa, pero no el tipo de carne que puede encontrarse en el supermercado local. Las autoridades locales empiezan a descubrir pistas que les acercan al secreto que los Parker han mantenido oculto durante años.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt2309021",
+    "trailers": [
+      {
+        "source": "LQ6a3lpCM3c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Somos lo que somos",
+        "description": "Asi se hizo SOMOS LO QUE SOMOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "YFqzMt-PVp0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "'We Are What We Are' Trailer"
+      },
+      {
+        "source": "kPG9kZmEwcs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "We Are What We Are Official Trailer 1 (2013) - Ambyr Childers Horror Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LQ6a3lpCM3c",
+        "title": "Making Of — Somos lo que somos",
+        "description": "Asi se hizo SOMOS LO QUE SOMOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "YFqzMt-PVp0",
+        "title": "'We Are What We Are' Trailer"
+      },
+      {
+        "ytId": "kPG9kZmEwcs",
+        "title": "We Are What We Are Official Trailer 1 (2013) - Ambyr Childers Horror Movie HD"
+      }
+    ]
+  }
+}

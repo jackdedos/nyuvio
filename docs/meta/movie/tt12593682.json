@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt12593682",
+    "type": "movie",
+    "name": "Bullet Train",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kM6iLHkDfyoMsTIm567mUFzFO9e.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+    "releaseInfo": "2022",
+    "description": "Cinco asesinos a sueldo se encuentran a bordo de un tren bala que viaja de Tokio a Morioka con unas pocas paradas intermedias. Descubren que sus misiones no son ajenas entre sí. La pregunta es quién saldrá vivo del tren y qué les espera en la estación final.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt12593682",
+    "trailers": [
+      {
+        "source": "aR7hmaD6Ffg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bullet Train",
+        "description": "Asi se hizo BULLET TRAIN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "C1rWd1iQfd0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial"
+      },
+      {
+        "source": "seXT447JDfo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial"
+      },
+      {
+        "source": "qHkZeaepqtU",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "El evento cinematográfico del verano"
+      },
+      {
+        "source": "Vjy5wgZK4uI",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Teaser 8"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aR7hmaD6Ffg",
+        "title": "Making Of — Bullet Train",
+        "description": "Asi se hizo BULLET TRAIN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "C1rWd1iQfd0",
+        "title": "Tráiler oficial"
+      },
+      {
+        "ytId": "seXT447JDfo",
+        "title": "Tráiler oficial"
+      },
+      {
+        "ytId": "qHkZeaepqtU",
+        "title": "El evento cinematográfico del verano"
+      },
+      {
+        "ytId": "Vjy5wgZK4uI",
+        "title": "Teaser 8"
+      }
+    ]
+  }
+}

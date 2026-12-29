@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1139328",
+    "type": "movie",
+    "name": "El escritor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vSfc6sznIOFHlkVh7BlNoSuypxl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dXWJ3cNNx3BOk124s7VT5xrklTI.jpg",
+    "releaseInfo": "2010",
+    "description": "Un escritor acepta a regañadientes el encargo de terminar las memorias del antiguo primer ministro británico Adam Lang, después de la muerte en un accidente de la persona que lo estaba haciendo. Para ello, se instala en una isla de la costa este de Estados Unidos. Al día siguiente de su llegada, un antiguo ministro acusa a Lang de autorizar la captura ilegal de presuntos terroristas y su entrega a la CIA, hechos que constituirían un crimen de guerra. El escándalo atrae a periodistas y manifestantes a la mansión de la isla donde se aloja Lang con su mujer y su ayudante personal.",
+    "genres": [
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt1139328",
+    "trailers": [
+      {
+        "source": "mLo2owNz8L4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El escritor",
+        "description": "Asi se hizo EL ESCRITOR (THE GHOST WRITER) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "WrvkY6rAgHU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "B3NrIz5lwVo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ghost Writer (2010) Official Trailer - Ewan McGregor, Pierce Brosnan Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mLo2owNz8L4",
+        "title": "Making Of — El escritor",
+        "description": "Asi se hizo EL ESCRITOR (THE GHOST WRITER) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "WrvkY6rAgHU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "B3NrIz5lwVo",
+        "title": "The Ghost Writer (2010) Official Trailer - Ewan McGregor, Pierce Brosnan Movie HD"
+      }
+    ]
+  }
+}

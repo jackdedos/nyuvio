@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0308644",
+    "type": "movie",
+    "name": "Descubriendo Nunca Jamás",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ibdzSgStiFFXXnQc3WsMrNqv0wt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ursbJ6xP9YnmtlTFKf77KPxmw7U.jpg",
+    "releaseInfo": "2004",
+    "description": "Basada en la vida de James Barrie, el autor \"Peter Pan\". La historia comienza en Londres en 1904 y muestra el proceso que desembocó en la creación de Peter Pan, desde que a Barrie se le ocurrió la idea hasta el estreno de la obra en el teatro Duke de Nueva York, una noche en la que no sólo cambió la vida del autor, sino la de todos los que estaban con él.",
+    "genres": [
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0308644",
+    "trailers": [
+      {
+        "source": "zoOvathHn3c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Descubriendo Nunca Jamás (Subtitulado)",
+        "description": "Asi se hizo DESCUBRIENDO NUNCA JAMAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "eGniisRCUc4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Descubriendo Nunca Jamás (Escenas eliminadas)",
+        "description": "Escenas eliminadas de DESCUBRIENDO NUNCA JAMAS (Subtituladas al español)"
+      },
+      {
+        "source": "CW8IkT0wJSA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer de la película Descubriendo Nunca Jamás"
+      },
+      {
+        "source": "m41gObaKgOw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Finding Neverland Trailer [HQ]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zoOvathHn3c",
+        "title": "Making Of — Descubriendo Nunca Jamás (Subtitulado)",
+        "description": "Asi se hizo DESCUBRIENDO NUNCA JAMAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "eGniisRCUc4",
+        "title": "Making Of — Descubriendo Nunca Jamás (Escenas eliminadas)",
+        "description": "Escenas eliminadas de DESCUBRIENDO NUNCA JAMAS (Subtituladas al español)"
+      },
+      {
+        "ytId": "CW8IkT0wJSA",
+        "title": "Trailer de la película Descubriendo Nunca Jamás"
+      },
+      {
+        "ytId": "m41gObaKgOw",
+        "title": "Finding Neverland Trailer [HQ]"
+      }
+    ]
+  }
+}

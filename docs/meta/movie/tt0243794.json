@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0243794",
+    "type": "movie",
+    "name": "El Bola",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i51PMyfiomYL9dw9zcHc3Z7BpjZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7mWd9OJVmQqJRAwSXPpE6kKkusP.jpg",
+    "releaseInfo": "2000",
+    "description": "El Bola es un chaval de 12 años que vive una atmósfera violenta y sórdida. Su situación familiar, que oculta avergonzado, le incapacita para relacionarse y comunicarse con otros chicos. La llegada de un nuevo compañero al colegio, con quien descubre la amistad, y la posibilidad que ello le brinda de conocer una realidad familiar distinta por completo, le darán fuerzas para aceptar y finalmente ser capaz de enfrentarse a la suya.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0243794",
+    "trailers": [
+      {
+        "source": "xGulWG2MxHM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El Bola",
+        "description": "Asi se hizo EL BOLA (Making Of)"
+      },
+      {
+        "source": "TqA2MfK7-xU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Bola Trailer, El Bola, Trailer"
+      },
+      {
+        "source": "E2nBfLozAAk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "El Bola (2000) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xGulWG2MxHM",
+        "title": "Making Of — El Bola",
+        "description": "Asi se hizo EL BOLA (Making Of)"
+      },
+      {
+        "ytId": "TqA2MfK7-xU",
+        "title": "El Bola Trailer, El Bola, Trailer"
+      },
+      {
+        "ytId": "E2nBfLozAAk",
+        "title": "El Bola (2000) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

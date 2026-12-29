@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "id": "tt0467110",
+    "type": "movie",
+    "name": "Superdog",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kHlXtndIRk8k1pEmE6cQyRGvoU1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1BEuoA7UpCF51WpiIZ7rypAhxfs.jpg",
+    "releaseInfo": "2007",
+    "description": "Basada en la serie clásica de dibujos animados “Underdog”. Tras un accidente en el misterioso laboratorio del científico chiflado, el Dr. Simon Barsinister (Peter Dinklage), un perro de raza beagle descubre de repente que tiene unos poderes inimaginables además de la capacidad de hablar. Ataviado con un traje de superhéroe, Superdog (voz original de Jason Lee) jura proteger a los atormentados ciudadanos de Capitol City y, en especial, a una bonita spaniel llamada Polly Purebread (voz de Amy Adams). Cuando un siniestro plan de Barsinister y su secuaz Cad (Patrick Warburton) amenaza con destruir Capitol City, sólo Superdog puede arreglar las cosas...",
+    "genres": [
+      "Familia",
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0467110",
+    "trailers": [
+      {
+        "source": "TwSSW92S76I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Superdog",
+        "description": "Asi se hizo SUPERDOG (Making Of en español)"
+      },
+      {
+        "source": "6jooThaqeYg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UNDERDOG - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TwSSW92S76I",
+        "title": "Making Of — Superdog",
+        "description": "Asi se hizo SUPERDOG (Making Of en español)"
+      },
+      {
+        "ytId": "6jooThaqeYg",
+        "title": "UNDERDOG - Trailer"
+      }
+    ]
+  }
+}

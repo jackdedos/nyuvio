@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0097239",
+    "type": "movie",
+    "name": "Paseando a Miss Daisy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ffg0xZcdZvcRvjauf86YJFa2q2A.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4XC0HwRNOvub6xksENsOl68zHOn.jpg",
+    "releaseInfo": "1989",
+    "description": "Miss Daisy (Jessica Tandy), una antipática profesora jubilada de 72 años, decide comprarse un coche. Su hijo, temiendo un posible caos circulatorio o, peor aún, un accidente, contrata a un chófer negro para que conduzca el vehículo. Al principio, la anciana y el tranquilo conductor no se llevan demasiado bien.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0097239",
+    "trailers": [
+      {
+        "source": "9ggKxbU-FxY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Paseando a Miss Daisy",
+        "description": "Asi se hizo PASEANDO A MISS DAISY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "p_gi28yWLtM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "pKRj7QCIXnY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Driving Miss Daisy - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9ggKxbU-FxY",
+        "title": "Making Of — Paseando a Miss Daisy",
+        "description": "Asi se hizo PASEANDO A MISS DAISY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "p_gi28yWLtM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "pKRj7QCIXnY",
+        "title": "Driving Miss Daisy - Trailer"
+      }
+    ]
+  }
+}

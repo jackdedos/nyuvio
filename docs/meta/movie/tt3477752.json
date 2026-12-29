@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt3477752",
+    "type": "movie",
+    "name": "Sweet Home",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rgP1AdU6hPYohxzR33E8N1GhODQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o0FHzs3tTqRhiBxQ6qYNlhyXydh.jpg",
+    "releaseInfo": "2015",
+    "description": "Una pareja decide pasar una noche romántica en un piso de un edificio semiabandonado al que se cuelan porque ella trabaja como asesora de inmuebles para el Ayuntamiento y tiene las llaves. Durante la velada descubren que unos encapuchados han asesinado al único inquilino que quedaba en el edificio… y ellos se convierten en su nuevo objetivo.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "4.9",
+    "imdb_id": "tt3477752",
+    "trailers": [
+      {
+        "source": "Pwdi3ZoFxZs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sweet Home",
+        "description": "Asi se hizo SWEET HOME (en castellano)"
+      },
+      {
+        "source": "YXH7XvQ_nQs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SWEET HOME - Tráiler Oficial Español - Ya en cines"
+      },
+      {
+        "source": "SyKqSa3lK1w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sweet Home Official Trailer 1 (2016) - Horror Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Pwdi3ZoFxZs",
+        "title": "Making Of — Sweet Home",
+        "description": "Asi se hizo SWEET HOME (en castellano)"
+      },
+      {
+        "ytId": "YXH7XvQ_nQs",
+        "title": "SWEET HOME - Tráiler Oficial Español - Ya en cines"
+      },
+      {
+        "ytId": "SyKqSa3lK1w",
+        "title": "Sweet Home Official Trailer 1 (2016) - Horror Movie HD"
+      }
+    ]
+  }
+}

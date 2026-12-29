@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0354899",
+    "type": "movie",
+    "name": "La ciencia del sueño",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ThCUP7DrSyQtpzJ4obUQzapjB5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/on2LtRJ41aS3vwQfu8F5H1cyV6D.jpg",
+    "releaseInfo": "2006",
+    "description": "Stephane (García Bernal), un joven diseñador mexicano tímido e introvertido, es cautivo de sus propios sueños, y siempre trata de despertarse para controlar su imaginación, que amenaza con suplantar el mundo real. En su vida se presenta una oportunidad de cambio cuando su madre, francesa, lo convence para que vuelva a su casa natal en París, prometiéndole un trabajo. Su decepción es grande cuando comprueba que se trata de un rutinario trabajo en una pequeña oficina que comparte con tres singulares compañeros, en especial el excéntrico Guy (Alain Chabat). Sin embargo, la decepción desaparece cuando conoce a su vecina Stephanie (Charlotte Gainsbourg) y a su amiga Zoe (Emma de Caunes).",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0354899",
+    "trailers": [
+      {
+        "source": "sXo7x5Iu_RQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La ciencia del sueño (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA CIENCIA DEL SUEÑO (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "dHtE0szIip0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sXo7x5Iu_RQ",
+        "title": "Making Of — La ciencia del sueño (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA CIENCIA DEL SUEÑO (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "dHtE0szIip0",
+        "title": "Trailer 1"
+      }
+    ]
+  }
+}

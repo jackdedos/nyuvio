@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "id": "tt0372873",
+    "type": "movie",
+    "name": "Guerra de dragones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5l3SyHcxizajXKUEswDYcbLckRu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5WWqrUIGrCb1QvZtYVaSfZgUG8n.jpg",
+    "releaseInfo": "2007",
+    "description": "D-war, basada en una leyenda coreana nos cuenta una enrevesada y delirante historia que comienza hace 500 años en una remota aldea de Corea: una pareja son asediados por un malvado Imogi (en el folklore coreano una criatura gigante que se encarga de salvaguardar la tierra) dispuesto a no dejarles vivir en paz. A lo largo de los años y de varias reencarnaciones el malvado ser y su ejercito de criaturas perseguirán incansablemente a la pareja. Tras dar un salto de varios siglos la trama continua en la actualidad, en Los Ángeles.",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Terror",
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "4.6",
+    "imdb_id": "tt0372873",
+    "trailers": [
+      {
+        "source": "ZEl-HA0tabM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guerra de dragones",
+        "description": "Asi se hizo DRAGON WARS (D-WAR) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "LbF4DtgO_yY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "D-War Official Trailer (2007.07.02)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZEl-HA0tabM",
+        "title": "Making Of — Guerra de dragones",
+        "description": "Asi se hizo DRAGON WARS (D-WAR) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "LbF4DtgO_yY",
+        "title": "D-War Official Trailer (2007.07.02)"
+      }
+    ]
+  }
+}

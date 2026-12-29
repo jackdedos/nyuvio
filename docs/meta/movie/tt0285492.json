@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0285492",
+    "type": "movie",
+    "name": "Cube II. Hipercubo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gN5jiymsQW00AK7ZT2ftM7hVsWD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zJqv6s4XCdHWrnoqfLqlGzzxSjH.jpg",
+    "releaseInfo": "2002",
+    "description": "Ocho personas despiertan encerradas en una extraña habitación con forma de cubo sin saber cómo llegaron hasta ahí. Pronto descubren que las leyes de la física no se aplican en ese extraño mundo, así que tendrán que descubrir los secretos del cubo para poder sobrevivir.",
+    "genres": [
+      "Suspense",
+      "Ciencia ficción",
+      "Misterio"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0285492",
+    "trailers": [
+      {
+        "source": "fz4z1uIEWi8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cube II. Hipercubo (Entrevistas)",
+        "description": "Asi se hizo CUBE 2 : HYPERCUBE (Entrevista subtitulada al español)"
+      },
+      {
+        "source": "2m1aCPB_Ni8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cube 2: Hyper Cube - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fz4z1uIEWi8",
+        "title": "Making Of — Cube II. Hipercubo (Entrevistas)",
+        "description": "Asi se hizo CUBE 2 : HYPERCUBE (Entrevista subtitulada al español)"
+      },
+      {
+        "ytId": "2m1aCPB_Ni8",
+        "title": "Cube 2: Hyper Cube - Trailer"
+      }
+    ]
+  }
+}

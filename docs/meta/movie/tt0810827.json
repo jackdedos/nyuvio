@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0810827",
+    "type": "movie",
+    "name": "Death Note: El último nombre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8fE6JqiY9vCzKWyUKDnHbLBRJzY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8swHho6hoIlHERMrX2Z83OBQJCa.jpg",
+    "releaseInfo": "2006",
+    "description": "Esta segunda película continúa la historia de \"Death Note\" y narra el enfrentamiento final entre Light y \"L\".",
+    "genres": [
+      "Fantasía",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0810827",
+    "trailers": [
+      {
+        "source": "MkEAV3SimCc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Death Note: El último nombre (Diario de rodaje)",
+        "description": "Asi se hizo DEATH NOTE 2 - EL ULTIMO NOMBRE (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "source": "MT04dmyrreU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Death Note: The Last Name (2006) English Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MkEAV3SimCc",
+        "title": "Making Of — Death Note: El último nombre (Diario de rodaje)",
+        "description": "Asi se hizo DEATH NOTE 2 - EL ULTIMO NOMBRE (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "ytId": "MT04dmyrreU",
+        "title": "Death Note: The Last Name (2006) English Trailer [FHD]"
+      }
+    ]
+  }
+}

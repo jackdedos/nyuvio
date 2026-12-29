@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0032728",
+    "type": "movie",
+    "name": "Hombres intrépidos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tcOBPiSbLfLSSV3hkNH4kYMyblE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o2bN1lMPgWnlylcaQHMnit1BxYR.jpg",
+    "releaseInfo": "1940",
+    "description": "Segunda Guerra Mundial. Tras una noche de diversión en las Antillas, la tripulación del carguero SS Glencairn vuelve a la dura rutina y navega rumbo a Baltimore. Son un grupo heterogéneo: Driscoll, un irlandés de mediana edad, Ole Olsen, un joven ex-granjero de origen sueco, y Smitty, un caballero inglés. Tras recoger una carga de dinamita, la tripulación debe regresar a casa, pero la amenaza que suponen los submarinos alemanes, siempre al acecho, hará que se vivan momentos de enorme tensión.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0032728",
+    "trailers": [
+      {
+        "source": "RbgF_f7VZpU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hombres intrépidos",
+        "description": "Curiosidades de HOMBRES INTREPIDOS (1940) de John Ford (subtitulado en castellano)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RbgF_f7VZpU",
+        "title": "Making Of — Hombres intrépidos",
+        "description": "Curiosidades de HOMBRES INTREPIDOS (1940) de John Ford (subtitulado en castellano)"
+      }
+    ]
+  }
+}

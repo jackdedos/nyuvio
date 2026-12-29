@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "id": "tt0253754",
+    "type": "movie",
+    "name": "Star Trek X Nemesis",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/opmDF2sPIBCvTDbJWBtmhqUFXmi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6z9w8eidKWDDXwZNSVNaRolAYEP.jpg",
+    "releaseInfo": "2002",
+    "description": "La policía romulana obtiene ADN del Capitán Picard y fabrican un clon, llamado Shinzon, con la finalidad de introducirlo en la Federación, pero ese plan queda en nada y envían al clon a las minas de dilitio de Remo, el planeta hermano de Rómulo, la capital del Imperio Romulano. Shinzon organiza un golpe de estado gracias a las fuerzas Remanas y su imbatible nave erigiéndose nuevo Pretor Romulano.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0253754",
+    "trailers": [
+      {
+        "source": "Sd5Fj8Ss8CA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek X Nemesis (Parte 1/3)",
+        "description": "Asi se hizo STAR TREK X : NEMESIS - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Dd9JdJ-zmWQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek X Nemesis (Parte 2/3)",
+        "description": "Asi se hizo STAR TREK X : NEMESIS - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "eV0Ryyp1Du8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek X Nemesis (Parte 3/3)",
+        "description": "Asi se hizo STAR TREK X : NEMESIS - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Ts8dfaRtlqM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Castellano - Star Trek: Nemesis (2002)🇺🇲"
+      },
+      {
+        "source": "TXvCIWWCiFo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek: Nemesis (2002) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Sd5Fj8Ss8CA",
+        "title": "Making Of — Star Trek X Nemesis (Parte 1/3)",
+        "description": "Asi se hizo STAR TREK X : NEMESIS - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Dd9JdJ-zmWQ",
+        "title": "Making Of — Star Trek X Nemesis (Parte 2/3)",
+        "description": "Asi se hizo STAR TREK X : NEMESIS - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "eV0Ryyp1Du8",
+        "title": "Making Of — Star Trek X Nemesis (Parte 3/3)",
+        "description": "Asi se hizo STAR TREK X : NEMESIS - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Ts8dfaRtlqM",
+        "title": "Tráiler Castellano - Star Trek: Nemesis (2002)🇺🇲"
+      },
+      {
+        "ytId": "TXvCIWWCiFo",
+        "title": "Star Trek: Nemesis (2002) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

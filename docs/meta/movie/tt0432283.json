@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0432283",
+    "type": "movie",
+    "name": "Fantástico Sr. Fox",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2B2IcoSMpOa64Yw8DDtGzXdS4vl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xRxSLhhjPG2D8l0BXi0KdN4IvPt.jpg",
+    "releaseInfo": "2009",
+    "description": "Un astuto zorro llamado Fox (voz original de George Clooney) parece llevar una vida idílica con su esposa (Meryl Streep) y con su hijo Ash (Jason Schwartzman). Pero, por las noches, el señor Fox se dedica a robar gallinas, patos y pavos en las granjas vecinas. Los granjeros deciden acabar con la situación cazando a Mr. Fox. Basada en el famoso libro para niños de Roald Dahl.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0432283",
+    "trailers": [
+      {
+        "source": "yOI_ooFNW3Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fantástico Sr. Fox",
+        "description": "Asi se hizo FANTASTICO SR FOX (Making Of subtitulado al español)"
+      },
+      {
+        "source": "pinKl-pXmAk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial \"Fantástico Sr. Fox\""
+      },
+      {
+        "source": "VuIaCvIFWIA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blu-ray/DVD Trailer"
+      },
+      {
+        "source": "1v6-T52zLO0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "n2igjYFojUo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yOI_ooFNW3Y",
+        "title": "Making Of — Fantástico Sr. Fox",
+        "description": "Asi se hizo FANTASTICO SR FOX (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "pinKl-pXmAk",
+        "title": "Tráiler oficial \"Fantástico Sr. Fox\""
+      },
+      {
+        "ytId": "VuIaCvIFWIA",
+        "title": "Blu-ray/DVD Trailer"
+      },
+      {
+        "ytId": "1v6-T52zLO0",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "n2igjYFojUo",
+        "title": "Official Theatrical Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0048605",
+    "type": "movie",
+    "name": "La tentación vive arriba",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1jKos4IpcY7sgb2juqrSXLplRHj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o1rW0pM3nxyY6YKl0bQVXbEqKHt.jpg",
+    "releaseInfo": "1955",
+    "description": "Como miles de neoyorkinos, Richard Sherman se ha quedado trabajando en agosto mientras su mujer e hijos disfrutan de unas gratas vacaciones en la playa. Siguiendo las recomendaciones de su esposa, está dispuesto a dejar de fumar, de beber, a acostarse pronto y sobre todo a no echar una cana al aire. Pero la tentación aparece cuando conoce a una despampanante vecina, tan sexy como ingenua.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0048605",
+    "trailers": [
+      {
+        "source": "oN92xQHOfec",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La tentación vive arriba",
+        "description": "Asi se hizo LA TENTACIÓN VIVE ARRIBA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1xeS5W-3n1o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Seven Year Itch (1955) Spanish Trailer"
+      },
+      {
+        "source": "UObTt29qDlo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Seven Year Itch | Theatrical Trailer | 1955"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oN92xQHOfec",
+        "title": "Making Of — La tentación vive arriba",
+        "description": "Asi se hizo LA TENTACIÓN VIVE ARRIBA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1xeS5W-3n1o",
+        "title": "The Seven Year Itch (1955) Spanish Trailer"
+      },
+      {
+        "ytId": "UObTt29qDlo",
+        "title": "The Seven Year Itch | Theatrical Trailer | 1955"
+      }
+    ]
+  }
+}

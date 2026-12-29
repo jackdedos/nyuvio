@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0026138",
+    "type": "movie",
+    "name": "La novia de Frankenstein",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7FZPVHG3Llotb1rUzHWouSzevYV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hrED8MSOn4xJP9Cpk7WomUcFKGI.jpg",
+    "releaseInfo": "1935",
+    "description": "Después de la huida del monstruo creado por el doctor Frankenstein, el siniestro Dr. Praetorius propone al científico la creación de una compañera para el monstruo.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0026138",
+    "trailers": [
+      {
+        "source": "Pubhyb1aE1M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La novia de Frankenstein",
+        "description": "Asi se hizo LA NOVIA DE FRANKENSTEIN. Con JOE DANTE !!! (Making Of subtitulado al español)"
+      },
+      {
+        "source": "FnHJ63zS9aQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Frankenstein’s Monster Blows Up the Laboratory After the Bride's Created"
+      },
+      {
+        "source": "gJoE3AIHTjU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Bride of Frankenstein (1935) Trailer"
+      },
+      {
+        "source": "rYD3-pIF9jQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bride of Frankenstein Official Trailer #1 - (1935) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Pubhyb1aE1M",
+        "title": "Making Of — La novia de Frankenstein",
+        "description": "Asi se hizo LA NOVIA DE FRANKENSTEIN. Con JOE DANTE !!! (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "FnHJ63zS9aQ",
+        "title": "Frankenstein’s Monster Blows Up the Laboratory After the Bride's Created"
+      },
+      {
+        "ytId": "gJoE3AIHTjU",
+        "title": "The Bride of Frankenstein (1935) Trailer"
+      },
+      {
+        "ytId": "rYD3-pIF9jQ",
+        "title": "Bride of Frankenstein Official Trailer #1 - (1935) HD"
+      }
+    ]
+  }
+}

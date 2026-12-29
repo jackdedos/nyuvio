@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0272020",
+    "type": "movie",
+    "name": "La última fortaleza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oXxpmoZpAh9pDSceCOB7GT501h4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mYnCnyGxdtXo2PDhhyFT0er9sp5.jpg",
+    "releaseInfo": "2001",
+    "description": "Acusado de un acto de desobediencia que tuvo fatales consecuencias, el venerado general Irwin, un héroe de guerra, es sometido a un consejo de guerra, degradado y encerrado en una prisión militar conocida como 'La fortaleza'. Allí pronto se convierte en el punto de mira del alcaide, el coronel Winter, un hombre de carácter autoritario que comienza a sentirse acomplejado ante el carisma de Irwin con los reclusos.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0272020",
+    "trailers": [
+      {
+        "source": "a_R1m7NEz8A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La última fortaleza",
+        "description": "Asi se hizo LA ULTIMA FORTALEZA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "THWd2Qtp_mo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "a_R1m7NEz8A",
+        "title": "Making Of — La última fortaleza",
+        "description": "Asi se hizo LA ULTIMA FORTALEZA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "THWd2Qtp_mo",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

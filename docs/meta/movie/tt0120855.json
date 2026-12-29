@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0120855",
+    "type": "movie",
+    "name": "Tarzán",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1Gk8iihu4Q4BGh2n1IwNLB3zM8E.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a0E1mbejev56Ii51hCnYUDj4tZS.jpg",
+    "releaseInfo": "1999",
+    "description": "Cuando Kala, una gorila hembra, encuentra un niño huérfano en la jungla, decide adoptarlo como su propio hijo a pesar de la oposición de Kerchak, el jefe de la manada. Junto a Terk, un gracioso mono, y Tantor, un elefante algo neurótico, Tazán crecerá en la jungla desarrollando los instintos de los animales y aprendiendo a deslizarse entre los árboles a velocidad de vértigo. Pero cuando una expedición se adentra en la jungla y Tarzán conoce a Jane, descubrirá quién es realmente y cuál es el mundo al que pertenece...",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0120855",
+    "trailers": [
+      {
+        "source": "lXXztHOxZ10",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tarzán",
+        "description": "Asi se hizo TARZAN de DISNEY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "JYOMf4SS2oA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tarzan - Theatrical Trailer #1 (35mm 4K)"
+      },
+      {
+        "source": "OAw3mojccj4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tarzan - 2005 Special Edition DVD Trailer"
+      },
+      {
+        "source": "FV9GYz1g4GY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tarzan - Trailer #2"
+      },
+      {
+        "source": "hjadsNwxJAc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tarzan - Trailer #3"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lXXztHOxZ10",
+        "title": "Making Of — Tarzán",
+        "description": "Asi se hizo TARZAN de DISNEY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "JYOMf4SS2oA",
+        "title": "Tarzan - Theatrical Trailer #1 (35mm 4K)"
+      },
+      {
+        "ytId": "OAw3mojccj4",
+        "title": "Tarzan - 2005 Special Edition DVD Trailer"
+      },
+      {
+        "ytId": "FV9GYz1g4GY",
+        "title": "Tarzan - Trailer #2"
+      },
+      {
+        "ytId": "hjadsNwxJAc",
+        "title": "Tarzan - Trailer #3"
+      }
+    ]
+  }
+}

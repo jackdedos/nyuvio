@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt2403021",
+    "type": "movie",
+    "name": "El infierno verde",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jusadS0u0P0BFAYcUpI1pSBF6IN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qJcUobr34c77YRQQ7zacTNrBdKj.jpg",
+    "releaseInfo": "2014",
+    "description": "Justine y sus idealistas compañeros activistas de Nueva York viajan a la selva en Perú para impedir la destrucción de una parte de la jungla por la tala de árboles que perturbe la vida de una tribu indígena local. Hasta aquí todo son buenas intenciones, que se torcerán cuando descubran que la tribu en cuestión es caníbal.",
+    "genres": [
+      "Aventura",
+      "Terror"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt2403021",
+    "trailers": [
+      {
+        "source": "NnIj5eByK7M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El infierno verde (Featurette)",
+        "description": "Asi se hizo EL INFIERNO VERDE (Featurettes subtituladas al español)"
+      },
+      {
+        "source": "aGGPTlrX_PE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Green Inferno - Official Trailer (2015)"
+      },
+      {
+        "source": "QrPuLzFOKgU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "THE GREEN INFERNO - \"First Encounter\" Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NnIj5eByK7M",
+        "title": "Making Of — El infierno verde (Featurette)",
+        "description": "Asi se hizo EL INFIERNO VERDE (Featurettes subtituladas al español)"
+      },
+      {
+        "ytId": "aGGPTlrX_PE",
+        "title": "The Green Inferno - Official Trailer (2015)"
+      },
+      {
+        "ytId": "QrPuLzFOKgU",
+        "title": "THE GREEN INFERNO - \"First Encounter\" Clip"
+      }
+    ]
+  }
+}

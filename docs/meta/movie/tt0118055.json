@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0118055",
+    "type": "movie",
+    "name": "Íntimo y personal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8oOTCrHxoFoyG9jW7133b7z6JXv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wqD5zMFFITtzySK7fuYX42AtbJE.jpg",
+    "releaseInfo": "1996",
+    "description": "Tally Atwater (Michelle Pfieffer) es una ambiciosa periodista que presenta la información meteorológica. Pero, cuando conoce a Warren Justice (Robert Redford), un veterano presentador y antiguo corresponsal en la Casa Blanca, su carrera se dispara y llega a presentar un informativo de máxima audiencia. Al tiempo, surge una relación sentimental entre ella y el atractivo Warren.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0118055",
+    "trailers": [
+      {
+        "source": "W3kjPTnX2C8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Íntimo y personal",
+        "description": "Asi se hizo INTIMO Y PERSONAL (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "6Y28HLt-fEg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Up Close & Personal - 1996 MOVIE TRAILER Michelle Pfeiffer Robert Redford"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "W3kjPTnX2C8",
+        "title": "Making Of — Íntimo y personal",
+        "description": "Asi se hizo INTIMO Y PERSONAL (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "6Y28HLt-fEg",
+        "title": "Up Close & Personal - 1996 MOVIE TRAILER Michelle Pfeiffer Robert Redford"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0107362",
+    "type": "movie",
+    "name": "El último gran héroe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wsqkU03Ujr4L6f0KoW1c5YTcjQP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bumIpNTKmLY380bruTgIDTrXfpZ.jpg",
+    "releaseInfo": "1993",
+    "description": "Danny Madigan es un fantasioso chico, ferviente admirador de Jack Slater, el mayor héroe del cine de acción. Nunca se pierde ninguna de sus películas, así que, ante el estreno de su última superproducción, el viejo acomodador del cine le regala al joven fan una entrada para que la vea en primicia. Gracias a esa entrada, que resulta tener poderes mágicos, Danny consigue introducirse en la pantalla y vivir trepidantes aventuras con Jack.",
+    "genres": [
+      "Fantasía",
+      "Acción",
+      "Comedia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0107362",
+    "trailers": [
+      {
+        "source": "jB_6OPR91es",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El último gran héroe",
+        "description": "Asi se hizo EL ULTIMO GRAN HEROE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "IeHRd-cLa24",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER El último gran héroe"
+      },
+      {
+        "source": "fWt5SgCNtPQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Extended Preview"
+      },
+      {
+        "source": "OJw8o49CNZI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Last Action Hero (1993) HD Trailer"
+      },
+      {
+        "source": "Kx0ApCyC_cg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Last Action Hero (1993) Theatrical Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jB_6OPR91es",
+        "title": "Making Of — El último gran héroe",
+        "description": "Asi se hizo EL ULTIMO GRAN HEROE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "IeHRd-cLa24",
+        "title": "TRAILER El último gran héroe"
+      },
+      {
+        "ytId": "fWt5SgCNtPQ",
+        "title": "Extended Preview"
+      },
+      {
+        "ytId": "OJw8o49CNZI",
+        "title": "Last Action Hero (1993) HD Trailer"
+      },
+      {
+        "ytId": "Kx0ApCyC_cg",
+        "title": "Last Action Hero (1993) Theatrical Trailer [HD]"
+      }
+    ]
+  }
+}

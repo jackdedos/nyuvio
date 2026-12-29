@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0499603",
+    "type": "movie",
+    "name": "Dame 10 razones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jdnAw6IbL02StVlG5btg3hZ3wAR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uXFmUOVUvw2coUYSCQu3Z4AnKCd.jpg",
+    "releaseInfo": "2006",
+    "description": "Him, un famoso actor en horas bajas, se ve obligado a aceptar un papel en un filme independiente sobre un encargado de una gran superficie. Para saber más sobre su personaje, Him decide visitar un supermercado de un barrio obrero de Los Ángeles donde conoce a Scarlet, una enérgica cajera. Poco a poco, entre ambos nace una extraña relación, gracias a la cual aprenderán mucho el uno del otro.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0499603",
+    "trailers": [
+      {
+        "source": "gg_YTPewn_I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dame 10 razones (Entrevistas)",
+        "description": "Asi se hizo DAME 10 RAZONES (Entrevistas subtitulado en español)"
+      },
+      {
+        "source": "Jd64Ms_xvcQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER \"DAME 10 RAZONES"
+      },
+      {
+        "source": "gxsV-S81hVY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "10 Items or Less (2006) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gg_YTPewn_I",
+        "title": "Making Of — Dame 10 razones (Entrevistas)",
+        "description": "Asi se hizo DAME 10 RAZONES (Entrevistas subtitulado en español)"
+      },
+      {
+        "ytId": "Jd64Ms_xvcQ",
+        "title": "TRAILER \"DAME 10 RAZONES"
+      },
+      {
+        "ytId": "gxsV-S81hVY",
+        "title": "10 Items or Less (2006) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

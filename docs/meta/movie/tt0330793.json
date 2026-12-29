@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0330793",
+    "type": "movie",
+    "name": "The Punisher (El castigador)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bXEjRdWopGO4RhUlX0wdxMTT0Os.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ziexSS07RmowuyqAdJMh1sGxjHg.jpg",
+    "releaseInfo": "2004",
+    "description": "Frank Castle es un agente secreto del FBI que hasta el momento ha logrado una carrera intachable. Frank también es un ex operativo de las Fuerzas Especiales. Finalmente sale del campo de batalla para trabajar en una oficina y así poder tener una vida normal con su esposa e hijo. Será entonces cuando el mundo de Frank se viene abajo por el peor temor que siempre tuvo: Su familia es ejecutada como repercusión de su último trabajo. Ahora Castle busca castigar a los asesinos, para encontrar al final lo que menos esperaba, la redención.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0330793",
+    "trailers": [
+      {
+        "source": "Fi5v91bH5RY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Punisher (El castigador) (Subtitulado)",
+        "description": "Asi se hizo THE PUNISHER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "oAocfH-8Bxk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Punisher (El castigador) (Subtitulado) (2)",
+        "description": "Asi se hizo THE PUNISHER 2 : ZONA DE GUERRA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "TqVSFchQEyM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Punisher (2004) Trailer"
+      },
+      {
+        "source": "jNT92z4NGSQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Punisher Trailer HQ (2004)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Fi5v91bH5RY",
+        "title": "Making Of — The Punisher (El castigador) (Subtitulado)",
+        "description": "Asi se hizo THE PUNISHER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "oAocfH-8Bxk",
+        "title": "Making Of — The Punisher (El castigador) (Subtitulado) (2)",
+        "description": "Asi se hizo THE PUNISHER 2 : ZONA DE GUERRA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "TqVSFchQEyM",
+        "title": "The Punisher (2004) Trailer"
+      },
+      {
+        "ytId": "jNT92z4NGSQ",
+        "title": "The Punisher Trailer HQ (2004)"
+      }
+    ]
+  }
+}

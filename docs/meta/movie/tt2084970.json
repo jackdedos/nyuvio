@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt2084970",
+    "type": "movie",
+    "name": "The Imitation Game (Descifrando Enigma)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pdd20KgHJec4BM4sfHS8oefaDUI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8FCHJ21JBQOgATY2WI8vwYAiXg8.jpg",
+    "releaseInfo": "2014",
+    "description": "Durante el invierno de 1952, las autoridades británicas entraron en el hogar del matemático, analista y héroe de guerra Alan Turing, con la intención de investigar la denuncia de un robo. Al final acabaron arrestando a Turing acusándole de indecencia grave, un cargo que le supondría una devastadora condena por una ofensa criminal: ser homosexual. Los oficiales no tenían ni idea de que en realidad estaban incriminando al pionero de la informática actual. Liderando a un heterogéneo grupo de académicos, lingüistas, campeones de ajedrez y oficiales de inteligencia, se le conoce por haber descifrado el código de la inquebrantable máquina Enigma de los alemanes durante la Segunda Guerra Mundial.",
+    "genres": [
+      "Historia",
+      "Drama",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt2084970",
+    "trailers": [
+      {
+        "source": "1EQQmJODwPY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Imitation Game (Descifrando Enigma)",
+        "description": "Asi se hizo THE IMITATION GAME (DESCIFRANDO ENIGMA) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "v1m6l7QuF6g",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler The Imitation Game"
+      },
+      {
+        "source": "6vyc2gA49Lg",
+        "type": "Clip",
+        "lang": "es",
+        "name": "THE IMITATION GAME CLIP 4"
+      },
+      {
+        "source": "1qpkzGIVH64",
+        "type": "Clip",
+        "lang": "es",
+        "name": "THE IMITATION GAME CLIP 3"
+      },
+      {
+        "source": "Tb7Iv92z51Q",
+        "type": "Clip",
+        "lang": "es",
+        "name": "THE IMITATION GAME CLIP 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1EQQmJODwPY",
+        "title": "Making Of — The Imitation Game (Descifrando Enigma)",
+        "description": "Asi se hizo THE IMITATION GAME (DESCIFRANDO ENIGMA) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "v1m6l7QuF6g",
+        "title": "Tráiler The Imitation Game"
+      },
+      {
+        "ytId": "6vyc2gA49Lg",
+        "title": "THE IMITATION GAME CLIP 4"
+      },
+      {
+        "ytId": "1qpkzGIVH64",
+        "title": "THE IMITATION GAME CLIP 3"
+      },
+      {
+        "ytId": "Tb7Iv92z51Q",
+        "title": "THE IMITATION GAME CLIP 2"
+      }
+    ]
+  }
+}

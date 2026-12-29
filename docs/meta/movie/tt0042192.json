@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0042192",
+    "type": "movie",
+    "name": "Eva al desnudo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/or4l6YmNSQlkN5QRaAFsqxd0wWX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zAL3LOswagN9onjN8DPcNFTqKuD.jpg",
+    "releaseInfo": "1950",
+    "description": "Una joven que aspira a convertirse en actriz y triunfar en los escenarios se las ingenia para introducirse en un grupo de actores de teatro y hacerse amiga y confidente de una famosa y veterana actriz. El deseo de actuar y los celos la consumen hasta el punto de traicionar a sus compañeros en su escalada hacia el éxito. Ella halaga, atrae, seduce, pero también pisotea a todo el que se cruza en su camino: escritores, directores, productores. Sólo un inteligente crítico teatral adivina lo que se esconde tras su dulce apariencia, sólo él es capaz de ver a Eva al desnudo.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0042192",
+    "trailers": [
+      {
+        "source": "m9ALe5K4jXs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Eva al desnudo",
+        "description": "Asi se hizo EVA AL DESNUDO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "MILphnfj2mo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "All About Eve | #TBT Trailer | 20th Century FOX"
+      },
+      {
+        "source": "qRwXGlJJFuQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "All About Eve (1950): Classic Scene - Fasten Your Seatbelts - Bette Davis - Marilyn Monroe"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "m9ALe5K4jXs",
+        "title": "Making Of — Eva al desnudo",
+        "description": "Asi se hizo EVA AL DESNUDO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "MILphnfj2mo",
+        "title": "All About Eve | #TBT Trailer | 20th Century FOX"
+      },
+      {
+        "ytId": "qRwXGlJJFuQ",
+        "title": "All About Eve (1950): Classic Scene - Fasten Your Seatbelts - Bette Davis - Marilyn Monroe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt4998632",
+    "type": "movie",
+    "name": "Ambulance. Plan de huida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/y7Lnz3ayJyW9IWmbA0M19vpBbu4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/peJmavN1H3Js9SiqQbPNs8Hgwgr.jpg",
+    "releaseInfo": "2022",
+    "description": "Después del complicado asalto a un banco, dos hermanos roban una ambulancia y toman como rehén a una paramédico.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt4998632",
+    "trailers": [
+      {
+        "source": "1cwWR2eK0e8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ambulance. Plan de huida",
+        "description": "Asi se hizo AMBULANCE : PLAN DE HUIDA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "tFWOyZNHjX8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "7NU-STboFeI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ev82iHoLk8s",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser"
+      },
+      {
+        "source": "eRdQWGG7fIU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jake Gyllenhaal's Huge Score - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1cwWR2eK0e8",
+        "title": "Making Of — Ambulance. Plan de huida",
+        "description": "Asi se hizo AMBULANCE : PLAN DE HUIDA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "tFWOyZNHjX8",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "7NU-STboFeI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ev82iHoLk8s",
+        "title": "Teaser"
+      },
+      {
+        "ytId": "eRdQWGG7fIU",
+        "title": "Jake Gyllenhaal's Huge Score - Extended Preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0113071",
+    "type": "movie",
+    "name": "El primer caballero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p8JX9Tor5VhRExWvnC5nKy1aOqT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tsgEdYjwWVhdGHv01djx7KdXDJm.jpg",
+    "releaseInfo": "1995",
+    "description": "Amor, honor, traición y pasión en el Reino de Camelot. Cuando Lady Ginebra contrae matrimonio con el rey Arturo, lo hace movida por dos razones: el respeto y la admiración que siente por él y la necesidad de que proteja su reino, Leonesse. Pero el destino hace que se cruce en su camino el apuesto caballero Lanzarote, recién llegado a Camelot. Surge de inmediato el amor entre ellos, colocando a Ginebra en la tesitura de elegir entre el rey o Lanzarote.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0113071",
+    "trailers": [
+      {
+        "source": "yVNNur8_cEM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El primer caballero",
+        "description": "Asi se hizo EL PRIMER CABALLERO (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "zO1_r6slUlk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "first knight trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yVNNur8_cEM",
+        "title": "Making Of — El primer caballero",
+        "description": "Asi se hizo EL PRIMER CABALLERO (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "zO1_r6slUlk",
+        "title": "first knight trailer"
+      }
+    ]
+  }
+}

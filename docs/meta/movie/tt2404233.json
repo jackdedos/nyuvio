@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt2404233",
+    "type": "movie",
+    "name": "Dioses de Egipto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hwHQjGEkAmfdoN8CuACCaYKZ57q.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pl2zr5efo9Dz1fi2gpsslGwEQm.jpg",
+    "releaseInfo": "2016",
+    "description": "La supervivencia de la humanidad pende de un hilo, pero Beck, un héroe mortal, está decidido a salvar el mundo y a rescatar a su verdadero amor. Para conseguirlo busca la ayuda del poderoso dios Horus, con el que establecerá una alianza contra Set, el despiadado dios de la oscuridad que ha usurpado el trono de Egipto, sumiendo al país en el caos. Para ganar la batalla contra Set y sus secuaces tendrán que someterse a terribles pruebas de valentía y sacrificio.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt2404233",
+    "trailers": [
+      {
+        "source": "ld_sla94cAo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dioses de Egipto",
+        "description": "Asi se hizo DIOSES DE EGIPTO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "tuVg_6UaQsU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer – “The Journey Begins”"
+      },
+      {
+        "source": "cMVxECWC-vk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer – “Battle For Mankind”"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ld_sla94cAo",
+        "title": "Making Of — Dioses de Egipto",
+        "description": "Asi se hizo DIOSES DE EGIPTO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "tuVg_6UaQsU",
+        "title": "Official Trailer – “The Journey Begins”"
+      },
+      {
+        "ytId": "cMVxECWC-vk",
+        "title": "Official Trailer – “Battle For Mankind”"
+      }
+    ]
+  }
+}

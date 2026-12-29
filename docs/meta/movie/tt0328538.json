@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0328538",
+    "type": "movie",
+    "name": "Thirteen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yLxpW2OggSD3ZcRFm0jSfVhTIqz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ow2boWFZWza7D4qDvJohg9GJVoH.jpg",
+    "releaseInfo": "2003",
+    "description": "Tracy, una joven de 13 años de Los Ángeles, queda fascinada por Evie, la chica más popular del instituto. Tras hacerse muy amigas, y debido a la peligrosa influencia de la \"cool\" Evie, la antes inocente Tracy se verá poco a poco atrapada en un trepidante ritmo de vida que nada tenía que ver con su anterior vida sedentaria. Tracy se embarca en un mundo salvaje sobre el que no tiene control. Mientras, Mel, la madre de Tracy, trata desesperadamente de comprender la radical transformación que está sufriendo su hija.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0328538",
+    "trailers": [
+      {
+        "source": "jXn9D2gFH-A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Thirteen",
+        "description": "Asi se hizo THIRTEEN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "a_OlFt2XgmE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jXn9D2gFH-A",
+        "title": "Making Of — Thirteen",
+        "description": "Asi se hizo THIRTEEN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "a_OlFt2XgmE",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

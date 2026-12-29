@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt2091478",
+    "type": "movie",
+    "name": "Air",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vs7xGGYZltIZuLTcCgDp73tTJYn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/st3saCQAN1q72ws0gHoFLmQ0rL.jpg",
+    "releaseInfo": "2015",
+    "description": "La trama de Air nos sitúa en unas instalaciones de conservación criogénica donde dos guardias de seguridad patrullan constantemente sin poder salir del lugar, ya que una guerra nuclear ha convertido el aire exterior en irrespirable. Ambos custodian a los científicos durmientes que, llegado el día, saldrán a la luz para reconstruir el planeta, pero poco a poco el claustrofóbico entorno comienza a hacer mella en su cordura.",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "5.0",
+    "imdb_id": "tt2091478",
+    "trailers": [
+      {
+        "source": "0z2hAO0NFDo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Air",
+        "description": "Asi se hizo AIR (2015) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "dIoNZ8hy96U",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "AIR - Tráiler español (doblaje)"
+      },
+      {
+        "source": "L8tKXWulnu0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AIR (Starring Norman Reedus, Djimon Hounsou) - OFFICIAL TRAILER"
+      },
+      {
+        "source": "Pb2fuFUwbRg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AIR (2014) - San Diego Comic-Con Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0z2hAO0NFDo",
+        "title": "Making Of — Air",
+        "description": "Asi se hizo AIR (2015) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "dIoNZ8hy96U",
+        "title": "AIR - Tráiler español (doblaje)"
+      },
+      {
+        "ytId": "L8tKXWulnu0",
+        "title": "AIR (Starring Norman Reedus, Djimon Hounsou) - OFFICIAL TRAILER"
+      },
+      {
+        "ytId": "Pb2fuFUwbRg",
+        "title": "AIR (2014) - San Diego Comic-Con Teaser Trailer"
+      }
+    ]
+  }
+}

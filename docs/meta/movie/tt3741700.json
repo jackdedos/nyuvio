@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt3741700",
+    "type": "movie",
+    "name": "Godzilla: Rey de los Monstruos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yQ59NPwzHE2XlYwU2VwHF9Wb0IJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mzRJpkWPjXdXak0WCc8ZxVH4hug.jpg",
+    "releaseInfo": "2019",
+    "description": "Los criptozoólogos de la agencia Monarch se enfrentan a un grupo de enormes monstruos: Godzilla, Mothra, Rodan y el enemigo de la humanidad, King Ghidorah. Estas ancianas criaturas harán todo lo posible por sobrevivir, poniendo en riesgo la existencia del ser humano en el planeta.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt3741700",
+    "trailers": [
+      {
+        "source": "M26SuV0_hw4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Godzilla: Rey de los Monstruos",
+        "description": "Asi se hizo GODZILLA REY DE LOS MONSTRUOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "fscvluNWT9U",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "GODZILLA: REY DE LOS MONSTRUOS – Tráiler Final"
+      },
+      {
+        "source": "-FBlAPt2pI4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Godzilla: Rey de Los Monstruos - Tráiler Oficial 2 - Castellano"
+      },
+      {
+        "source": "J31XTtOSNcM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Godzilla: Rey de los Monstruos - Tráiler Oficial 1 Castellano"
+      },
+      {
+        "source": "QFxN2oDKk0E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "M26SuV0_hw4",
+        "title": "Making Of — Godzilla: Rey de los Monstruos",
+        "description": "Asi se hizo GODZILLA REY DE LOS MONSTRUOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "fscvluNWT9U",
+        "title": "GODZILLA: REY DE LOS MONSTRUOS – Tráiler Final"
+      },
+      {
+        "ytId": "-FBlAPt2pI4",
+        "title": "Godzilla: Rey de Los Monstruos - Tráiler Oficial 2 - Castellano"
+      },
+      {
+        "ytId": "J31XTtOSNcM",
+        "title": "Godzilla: Rey de los Monstruos - Tráiler Oficial 1 Castellano"
+      },
+      {
+        "ytId": "QFxN2oDKk0E",
+        "title": "Final Trailer"
+      }
+    ]
+  }
+}

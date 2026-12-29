@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0368891",
+    "type": "movie",
+    "name": "La búsqueda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2c0gn21jGROhZEvdrraXV35mAKd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9EnZD3ZWjpJy4IPoQkqTzxvZrso.jpg",
+    "releaseInfo": "2004",
+    "description": "Benjamin Franklin Gates ha dedicado su vida a buscar el legendario tesoro de los Caballeros Templarios, del que se decía que estaba escondido en algún lugar de Estados Unidos. Durante siete generaciones, la familia Gates, siguiendo las pistas que dejaron los 'Padres Fundadores' de Estados Unidos, recorrieron el país en busca del tesoro. Cuando, por fin, Ben descubre la pista definitiva: un mapa oculto en el reverso de la Declaración de Independencia, la noticia llega a oídos de su rival Ian Howe. Para impedir que el documento caiga en manos de alguien tan peligroso, Gates cuenta con la ayuda de su compañero de aventuras Riley, un genio de la tecnología, y de Abigail Chase, la atractiva conservadora de los Archivos Nacionales.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Misterio"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0368891",
+    "trailers": [
+      {
+        "source": "eMFfe5VdlF0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La búsqueda",
+        "description": "Asi se hizo LA BUSQUEDA (NATIONAL TREASURE) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "sDrCKTCfEiI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "National Treasure Ultimate Trailer"
+      },
+      {
+        "source": "PGfjhGQPrQM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Heist That Started It All"
+      },
+      {
+        "source": "86NKUH8wyx0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "They Found Something Hidden Underground"
+      },
+      {
+        "source": "k7Y1qSqQPvc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Every great adventure starts with a plan..."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eMFfe5VdlF0",
+        "title": "Making Of — La búsqueda",
+        "description": "Asi se hizo LA BUSQUEDA (NATIONAL TREASURE) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "sDrCKTCfEiI",
+        "title": "National Treasure Ultimate Trailer"
+      },
+      {
+        "ytId": "PGfjhGQPrQM",
+        "title": "The Heist That Started It All"
+      },
+      {
+        "ytId": "86NKUH8wyx0",
+        "title": "They Found Something Hidden Underground"
+      },
+      {
+        "ytId": "k7Y1qSqQPvc",
+        "title": "Every great adventure starts with a plan..."
+      }
+    ]
+  }
+}

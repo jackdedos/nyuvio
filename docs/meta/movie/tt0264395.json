@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0264395",
+    "type": "movie",
+    "name": "Basic",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5yk0f45lv7TqLd3qSgaNNiPX7js.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nbQccqxcpAV1dwofccLeM3c6qzn.jpg",
+    "releaseInfo": "2003",
+    "description": "Canal de Panama. 1 de Noviembre. 18:00 horas. Un huracán golpea con fuerza una base del ejército norteamericano y alrededores. Un equipo de Rangers, un cuerpo de élite de operaciones encubiertas, a las órdenes del temible sargento Nathan West (Samuel L. Jackson) se despliega en la jungla en lo que parecen unas simples maniobras. 17 horas después, el sargento y varios miembros de su equipo han desaparecido. Dos soldados son rescatados del lugar de los hechos y cada uno tiene una versión distinta de lo sucedido. El ejército convoca al brillante e indisciplinado interrogador Tom Hardy (John Travolta) para descubrir la verdad. Todo parece indicar que no se trataba de una simple misión de entrenamiento...",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0264395",
+    "trailers": [
+      {
+        "source": "5Cz2B1AXKQM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Basic",
+        "description": "Asi se hizo BASIC de John Mc Tiernan (Making Of subtitulado al español)"
+      },
+      {
+        "source": "kE7Ue5hjJc0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Basic Trailer - 2003 HQ"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5Cz2B1AXKQM",
+        "title": "Making Of — Basic",
+        "description": "Asi se hizo BASIC de John Mc Tiernan (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "kE7Ue5hjJc0",
+        "title": "Basic Trailer - 2003 HQ"
+      }
+    ]
+  }
+}

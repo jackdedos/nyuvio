@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0309530",
+    "type": "movie",
+    "name": "Abajo el amor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hWQ40UE2SUpxOEbgiYZL1GoQHkS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gncvmif7zzVOpMNxnpAOPfSXgUq.jpg",
+    "releaseInfo": "2003",
+    "description": "Barbara Novak (Zellweger) es una joven escritora feminista cuyo primer libro, titulado precisamente \"Abajo el amor\", se ha convertido en un modelo que siguen las mujeres de todo el mundo. El libro parte de un principio: las mujeres pueden disfrutar del sexo sin que el amor sea un obstáculo. Convencido de que Novak es un fraude y de que, en el fondo desea lo que cualquier mujer (amor y matrimonio), el reportero estrella de una revista de caballeros (Ewan McGregor) intenta desenmascararla, haciendo que se enamore de él, para lo cual adopta la tímida personalidad del astronauta Zip Martin.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0309530",
+    "trailers": [
+      {
+        "source": "MihNQoMCuyo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Abajo el amor",
+        "description": "Asi se hizo ABAJO EL AMOR (Making Of subtitulado en español)"
+      },
+      {
+        "source": "2wzS37O7m-E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Down With Love (2003) Trailer #1 | Movieclips Classic Trailers"
+      },
+      {
+        "source": "McHxfuTa2sU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ewan McGregor - Down with Love Trailer"
+      },
+      {
+        "source": "izt6sT9aJUU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Here's to Love [from DOWN WITH LOVE"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MihNQoMCuyo",
+        "title": "Making Of — Abajo el amor",
+        "description": "Asi se hizo ABAJO EL AMOR (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "2wzS37O7m-E",
+        "title": "Down With Love (2003) Trailer #1 | Movieclips Classic Trailers"
+      },
+      {
+        "ytId": "McHxfuTa2sU",
+        "title": "Ewan McGregor - Down with Love Trailer"
+      },
+      {
+        "ytId": "izt6sT9aJUU",
+        "title": "Here's to Love [from DOWN WITH LOVE"
+      }
+    ]
+  }
+}

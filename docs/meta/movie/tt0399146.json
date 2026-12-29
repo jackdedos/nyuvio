@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0399146",
+    "type": "movie",
+    "name": "Una historia de violencia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rZLpsfxj2qKbJzSzXiKFYrRIeB1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dwdZKVRjMqIGLDkdWAU0qs3VdU.jpg",
+    "releaseInfo": "2005",
+    "description": "Tom Stall lleva una vida feliz y tranquila con su mujer –abogada– y sus dos hijos en la pequeña ciudad de Millbrook (Indiana) hasta que una noche su existencia idílica se ve destrozada cuando frustra un violento intento de robo en su restaurante. Tom percibe el peligro y salva a sus clientes y amigos matando en defensa propia a dos criminales buscados por la justicia. Aplaudido como un héroe, la vida de Tom cambia de la noche a la mañana y de repente se encuentra convertido en el centro de atención de todos los medios de comunicación. Incómodo con esta fama no buscada, intenta volver a su vida normal, pero un hombre amenazante y misterioso llega a la ciudad para enfrentarse a él porque cree que Tom es el hombre con quien tiene una cuenta pendiente del pasado.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0399146",
+    "trailers": [
+      {
+        "source": "ht7ZuD2vEck",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Una historia de violencia",
+        "description": "Asi se hizo UNA HISTORIA DE VIOLENCIA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "jsEcDGKh56U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A History of Violence (Trailer)"
+      },
+      {
+        "source": "yJHoVkMsYeE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Settling the Score"
+      },
+      {
+        "source": "tmr9JnKP8rk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "I Shoulda Killed You Back in Philly"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ht7ZuD2vEck",
+        "title": "Making Of — Una historia de violencia",
+        "description": "Asi se hizo UNA HISTORIA DE VIOLENCIA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "jsEcDGKh56U",
+        "title": "A History of Violence (Trailer)"
+      },
+      {
+        "ytId": "yJHoVkMsYeE",
+        "title": "Settling the Score"
+      },
+      {
+        "ytId": "tmr9JnKP8rk",
+        "title": "I Shoulda Killed You Back in Philly"
+      }
+    ]
+  }
+}

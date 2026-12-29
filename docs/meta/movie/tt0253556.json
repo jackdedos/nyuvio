@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0253556",
+    "type": "movie",
+    "name": "El imperio del fuego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v9GdtnYIdYtJwn8LMqx0fpcRAPO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gAozjuCvXYyrxhpkb0P4SuLnEkV.jpg",
+    "releaseInfo": "2002",
+    "description": "En el Londres actual, Quinn, un niño de 12 años, despierta por error a un enorme dragón de su letargo de siglos. Veinte años más tarde, pueden apreciarse las devastadoras consecuencias del paso de la bestia y de sus vástagos en la práctica totalidad del planeta. Los dragones son seres extremadamente inteligentes, muy evolucionados… y no tienen ninguna intención de compartir la Tierra con los humanos. Quinn se ha hecho mayor y ahora es Jefe de Bomberos. Su tarea es mantener a las bestias alejadas y defender a una pequeña comunidad que lucha por su supervivencia. En medio de este caos aparece Van Zan, un emprendedor americano que afirma saber cómo acabar con los dragones y salvar a la humanidad; y además con un método que Quinn jamás había visto utilizar antes…",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Fantasía"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0253556",
+    "trailers": [
+      {
+        "source": "zPeQ3ho3FU8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El imperio del fuego",
+        "description": "Asi se hizo EL IMPERIO DEL FUEGO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "NFZoDnP-1eE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Reign of Fire - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zPeQ3ho3FU8",
+        "title": "Making Of — El imperio del fuego",
+        "description": "Asi se hizo EL IMPERIO DEL FUEGO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "NFZoDnP-1eE",
+        "title": "Reign of Fire - Trailer"
+      }
+    ]
+  }
+}

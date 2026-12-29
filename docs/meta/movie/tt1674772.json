@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt1674772",
+    "type": "movie",
+    "name": "Todos tenemos un plan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nzQEjBenXVjwp2v1XSvAOrtMOZr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ntGL1dRDgdtbwf4TiBLeIhlBibW.jpg",
+    "releaseInfo": "2012",
+    "description": "Tras vivir algunos años en Buenos Aires, Agustín (Mortensen) vive desesperado y obsesionado con la idea de abandonar para siempre su frustrante vida en esa ciudad. Después de la muerte de Pedro, su hermano gemelo, Agustín se dispone a empezar una nueva vida asumiendo la identidad de su hermano y retornando a la misteriosa región del Delta del Tigre, donde transcurrió la infancia de ambos. Sin embargo, poco tiempo después de su regreso, Agustín se ve involuntariamente implicado en el peligroso mundo criminal del que su hermano había formado parte.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "4.6",
+    "imdb_id": "tt1674772",
+    "trailers": [
+      {
+        "source": "QNM9cSvdb0Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Todos tenemos un plan",
+        "description": "Asi se hizo TODOS TENEMOS UN PLAN (En español)"
+      },
+      {
+        "source": "NnDHdSskUZg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Viggo Mortensen y Todos Tenemos un Plan: trailer estreno"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QNM9cSvdb0Y",
+        "title": "Making Of — Todos tenemos un plan",
+        "description": "Asi se hizo TODOS TENEMOS UN PLAN (En español)"
+      },
+      {
+        "ytId": "NnDHdSskUZg",
+        "title": "Viggo Mortensen y Todos Tenemos un Plan: trailer estreno"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0857376",
+    "type": "movie",
+    "name": "Gabriel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fXHvEFPKESYHoq5Dba1XCxJW5K7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/381VJtVELz6gH7NwsLNVeXHIxVp.jpg",
+    "releaseInfo": "2007",
+    "description": "Cuenta la historia de un arcangel que lucha por brindar nuevamente luz al purgartorio, en un lugar en el que sólo reina la oscuridad y donde deberá salvar las almas de los habitantes de una ciudad. Fun",
+    "genres": [
+      "Fantasía",
+      "Terror",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0857376",
+    "trailers": [
+      {
+        "source": "dnbMBvixpdk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gabriel",
+        "description": "Asi se hizo GABRIEL (2007) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "bbs_TiENOAk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Gabriel (2007) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dnbMBvixpdk",
+        "title": "Making Of — Gabriel",
+        "description": "Asi se hizo GABRIEL (2007) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "bbs_TiENOAk",
+        "title": "Gabriel (2007) Trailer"
+      }
+    ]
+  }
+}

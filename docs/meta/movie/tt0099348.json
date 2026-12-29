@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "id": "tt0099348",
+    "type": "movie",
+    "name": "Bailando con lobos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/NYzUSchNAs0Q3K2ebPRvkPrlrs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ywWva4trKw7f3wtbz81Fe3FnrtC.jpg",
+    "releaseInfo": "1990",
+    "description": "En torno a 1860, en vísperas de la Guerra de Secesión y a punto de terminar el periodo de colonización del Oeste (1785-1890), el teniente John J. Dunbar se dirige a un lejano puesto fronterizo que ha sido abandonado por los soldados. Su soledad lo impulsa a entrar en contacto con los indios sioux y, gracias a ello, conoce a 'En pie con el puño en alto', una mujer blanca que fue adoptada por la tribu cuando era niña. Poco a poco, entre Dunbar y los sioux se establece una relación de respeto y admiración mutuos.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0099348",
+    "trailers": [
+      {
+        "source": "zWrSgAnA-2U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bailando con lobos (Parte 1/4)",
+        "description": "Asi se hizo BAILANDO CON LOBOS - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Cr0b4NEFnAg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bailando con lobos (Parte 2/4)",
+        "description": "Asi se hizo BAILANDO CON LOBOS - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "mGmyFrBEowI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bailando con lobos (Parte 3/4)",
+        "description": "Asi se hizo BAILANDO CON LOBOS - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "6Kp42OfajM0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bailando con lobos (Parte 4/4)",
+        "description": "Asi se hizo BAILANDO CON LOBOS - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "g2P5QuLP7GE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Bailando con lobos tráiler en castellano"
+      },
+      {
+        "source": "N4gr-uXUg1M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dances with Wolves (1990) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "hLg-IaVoaJY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dances With Wolves"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zWrSgAnA-2U",
+        "title": "Making Of — Bailando con lobos (Parte 1/4)",
+        "description": "Asi se hizo BAILANDO CON LOBOS - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Cr0b4NEFnAg",
+        "title": "Making Of — Bailando con lobos (Parte 2/4)",
+        "description": "Asi se hizo BAILANDO CON LOBOS - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "mGmyFrBEowI",
+        "title": "Making Of — Bailando con lobos (Parte 3/4)",
+        "description": "Asi se hizo BAILANDO CON LOBOS - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "6Kp42OfajM0",
+        "title": "Making Of — Bailando con lobos (Parte 4/4)",
+        "description": "Asi se hizo BAILANDO CON LOBOS - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "g2P5QuLP7GE",
+        "title": "Bailando con lobos tráiler en castellano"
+      },
+      {
+        "ytId": "N4gr-uXUg1M",
+        "title": "Dances with Wolves (1990) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "hLg-IaVoaJY",
+        "title": "Dances With Wolves"
+      }
+    ]
+  }
+}

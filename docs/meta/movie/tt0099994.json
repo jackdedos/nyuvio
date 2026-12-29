@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0099994",
+    "type": "movie",
+    "name": "La matanza de Texas 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gCMEnRU8CLiA81FNdx9ToBTrNem.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1XVfmGPQslh25GMJeaggGtYPc9E.jpg",
+    "releaseInfo": "1990",
+    "description": "Una pareja que se dirige a Florida en plena crisis sentimental se detiene en una gasolinera en mitad del desierto de Texas para repostar gasolina. Allí son acosados por el encargado que, iracundo al ser despreciado por la chica y refrenado por su compañero, ataca con una escopeta a la pareja que milagrosamente consigue huir. En el camino se cruzarán con el temible Leatherface y su moto sierra eléctrica pero nuevamente lograrán escapar, esta vez, por un excursionista armado con un fusil. La familia de caníbales no descansará hasta que estos tres pasen por su parrilla y conseguir su cena...",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt0099994",
+    "trailers": [
+      {
+        "source": "Ybk9cJIWCDQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La matanza de Texas 3",
+        "description": "Asi se hizo LA MATANZA DE TEXAS 3 : LEATHERFACE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "6qUo2U3gWsg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "76NHZZnqgHk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Leatherface Hunts the Woods"
+      },
+      {
+        "source": "hwZPkm11hHg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Wish You Called Me Tex"
+      },
+      {
+        "source": "6zl6qCrxvzY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Road Trip of Terror"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ybk9cJIWCDQ",
+        "title": "Making Of — La matanza de Texas 3",
+        "description": "Asi se hizo LA MATANZA DE TEXAS 3 : LEATHERFACE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "6qUo2U3gWsg",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "76NHZZnqgHk",
+        "title": "Leatherface Hunts the Woods"
+      },
+      {
+        "ytId": "hwZPkm11hHg",
+        "title": "Wish You Called Me Tex"
+      },
+      {
+        "ytId": "6zl6qCrxvzY",
+        "title": "Road Trip of Terror"
+      }
+    ]
+  }
+}

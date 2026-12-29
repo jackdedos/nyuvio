@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0120804",
+    "type": "movie",
+    "name": "Resident Evil",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nlAi9cw2uLZ9hHwhzCMOG6TZMHc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/WcmrlndXAPw3a2l9VJw9hHeKOo.jpg",
+    "releaseInfo": "2002",
+    "description": "En un centro clandestino de investigación genética -con fines militares- de una poderosa multinacional se produce un brote vírico que contamina todo el edificio. Para contener la fuga el ordenador que controla el centro sella toda la instalación y, en un principio se cree que mueren todos los empleados, pero en realidad se han convertido en feroces zombis...",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0120804",
+    "trailers": [
+      {
+        "source": "xkguJGkXHMc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Resident Evil (Doblado)",
+        "description": "Asi se hizo RESIDENT EVIL (Making Of doblado al castellano)"
+      },
+      {
+        "source": "L7l0Jj5ZBfU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Resident Evil (Entrevistas)",
+        "description": "Reportaje de TVE sobre RESIDENT EVIL + Entrevistas al equipo (Doblado al castellano)"
+      },
+      {
+        "source": "B8Htt3yx-fo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Resident Evil - Tráiler español"
+      },
+      {
+        "source": "HhBAIDHvRTc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "npAobLjmCn8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Virus Attack On High Speed Train"
+      },
+      {
+        "source": "lOnJ7wd0ls0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Early Experiment Gone Wrong"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xkguJGkXHMc",
+        "title": "Making Of — Resident Evil (Doblado)",
+        "description": "Asi se hizo RESIDENT EVIL (Making Of doblado al castellano)"
+      },
+      {
+        "ytId": "L7l0Jj5ZBfU",
+        "title": "Making Of — Resident Evil (Entrevistas)",
+        "description": "Reportaje de TVE sobre RESIDENT EVIL + Entrevistas al equipo (Doblado al castellano)"
+      },
+      {
+        "ytId": "B8Htt3yx-fo",
+        "title": "Resident Evil - Tráiler español"
+      },
+      {
+        "ytId": "HhBAIDHvRTc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "npAobLjmCn8",
+        "title": "Virus Attack On High Speed Train"
+      },
+      {
+        "ytId": "lOnJ7wd0ls0",
+        "title": "Early Experiment Gone Wrong"
+      }
+    ]
+  }
+}

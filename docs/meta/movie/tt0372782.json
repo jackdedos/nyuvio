@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0372782",
+    "type": "movie",
+    "name": "La mujer del abogado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/h4ibYJYZPzovDWJd6jP7dH5CIdo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sSDRNbPa7eUv5yN7cAVSCwn8FEq.jpg",
+    "releaseInfo": "2003",
+    "description": "El exitoso abogado Youngiak vive atrapado en un matrimonio que no desea. Su mujer, la retirada bailarina Hojung, le espera cada día en casa mientras él comparte unas copas con sus amigos o se acuesta con su amante, la modelo Yeon. El deseo sexual de Hojung despierta sorprendentemente de su letargo cuando su vecino adolescente se obsesiona con ella. Al principio, ella se muestra reticente, pero al asumir la infidelidad de su marido se lanza a una aventura erótica y sensual que desentierra los secretos más íntimos de su sexualidad, mientras su estabilidad familiar se tambalea. (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0372782",
+    "trailers": [
+      {
+        "source": "ee1NynGsESw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La mujer del abogado (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA MUJER DEL ABOGADO (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "source": "3hfHvNbEgaQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Good Lawyer's Wife Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ee1NynGsESw",
+        "title": "Making Of — La mujer del abogado (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA MUJER DEL ABOGADO (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "3hfHvNbEgaQ",
+        "title": "A Good Lawyer's Wife Trailer"
+      }
+    ]
+  }
+}

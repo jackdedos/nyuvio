@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0071411",
+    "type": "movie",
+    "name": "Dersu Uzala (El cazador)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xYWPyzDfCmX6xK51wwGNkQNA9fv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/33hRze5MIFzwV2MR3kF5QzPkgjR.jpg",
+    "releaseInfo": "1975",
+    "description": "Un explorador del ejército conoce a un hombre de la tribu Goldi en los bosques no mapeados de Rusia. Con el tiempo, se crea un vínculo duradero entre los dos hombres: uno civilizado en el sentido usual, y el otro que tiene por hogar los bosques glaciares de Siberia.",
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0071411",
+    "trailers": [
+      {
+        "source": "h-coWCL1jBc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dersu Uzala (El cazador)",
+        "description": "Asi se hizo DERSU UZALA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "oXGB-dKchz8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Дерсу Узала (Uzala der Kirgise) (Dersu Uzala) (Dersou Ouzala) (Trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "h-coWCL1jBc",
+        "title": "Making Of — Dersu Uzala (El cazador)",
+        "description": "Asi se hizo DERSU UZALA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "oXGB-dKchz8",
+        "title": "Дерсу Узала (Uzala der Kirgise) (Dersu Uzala) (Dersou Ouzala) (Trailer)"
+      }
+    ]
+  }
+}

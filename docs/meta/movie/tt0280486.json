@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0280486",
+    "type": "movie",
+    "name": "9 días",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dNBs879sh9cH22NUxmF4LwvlV96.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9oLrsekWm3sfEGw5HOav6roW1h7.jpg",
+    "releaseInfo": "2002",
+    "description": "Oakes, un veterano agente de la CIA, debe convertir a Jake Hayes, un buscavidas callejero, en un espía astuto y sofisticado para que sustituya a su hermano gemelo que ha sido asesinado. Oakes, que ni siquiera sabía que tuviera un hermano, debe cumplir esta misión antes de que se celebre una negociación para alcanzar un acuerdo sobre armas nucleares, de modo que dispone tan sólo de nueve días.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Suspense"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0280486",
+    "trailers": [
+      {
+        "source": "xVugTe2S8oo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 9 días",
+        "description": "Asi se hizo 9 DIAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "HddSL5meQ6k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER 9 DIAS"
+      },
+      {
+        "source": "-h8wWFqwmcA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bad Company"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xVugTe2S8oo",
+        "title": "Making Of — 9 días",
+        "description": "Asi se hizo 9 DIAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "HddSL5meQ6k",
+        "title": "TRAILER 9 DIAS"
+      },
+      {
+        "ytId": "-h8wWFqwmcA",
+        "title": "Bad Company"
+      }
+    ]
+  }
+}

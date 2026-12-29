@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0012349",
+    "type": "movie",
+    "name": "El chico",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/we8AMv9ufyoXgmOlfX0SmubKOrd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4H81TyAvjt7WOLXl7km34ZZQGl6.jpg",
+    "releaseInfo": "1921",
+    "description": "Una mujer londinense, sumamente pobre, se ve en la necesidad de abandonar a su hijo en una casa de millonarios, aunque por una serie de circustancias el niño terminará siendo cuidado por un vagabundo que se convierte así en su padre. Cinco años después, y con la madre convertida en una popular cantante, el destino tratará de separarlos...",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0012349",
+    "trailers": [
+      {
+        "source": "G79kvpP1BE4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El chico (Parte 1/2)",
+        "description": "Asi se hizo EL CHICO de Charles Chaplin - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "source": "rwsL_MUcvf4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El chico (Parte 2/2)",
+        "description": "Asi se hizo EL CHICO de Charles Chaplin - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "source": "O5WXokyub-4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE KID – NEW 100TH ANNIVERSARY TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "G79kvpP1BE4",
+        "title": "Making Of — El chico (Parte 1/2)",
+        "description": "Asi se hizo EL CHICO de Charles Chaplin - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "rwsL_MUcvf4",
+        "title": "Making Of — El chico (Parte 2/2)",
+        "description": "Asi se hizo EL CHICO de Charles Chaplin - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "O5WXokyub-4",
+        "title": "THE KID – NEW 100TH ANNIVERSARY TRAILER"
+      }
+    ]
+  }
+}

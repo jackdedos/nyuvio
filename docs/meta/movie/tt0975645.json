@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0975645",
+    "type": "movie",
+    "name": "Hitchcock",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jVgGyUlyKVPnNvvAAKa3sDMCgF5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ktY9QTrPToBZ1RlpSOcD7CaExdy.jpg",
+    "releaseInfo": "2012",
+    "description": "En la cima de su carrera como director, Alfred Hitchcock decide filmar una película de terror aparentemente de baja categoría. Ningún estudio apoya el proyecto, así que Hitchcock decide financiarlo él mismo y rodarla con un equipo barato de TV. El resultado fue un fenómeno internacional y una de las películas más famosas e influyentes de la historia.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0975645",
+    "trailers": [
+      {
+        "source": "QybgIlYdpVo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hitchcock",
+        "description": "Asi se hizo HITCHCOCK (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_Uw6fweoB8E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "HITCHCOCK: Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QybgIlYdpVo",
+        "title": "Making Of — Hitchcock",
+        "description": "Asi se hizo HITCHCOCK (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_Uw6fweoB8E",
+        "title": "HITCHCOCK: Official Trailer"
+      }
+    ]
+  }
+}

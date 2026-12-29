@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0090022",
+    "type": "movie",
+    "name": "Silverado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bgRpDloYQgD2cPcVzcHJpqvfUZL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rPDcuFniW2yZrSRbLjeNdQy7P45.jpg",
+    "releaseInfo": "1985",
+    "description": "Silverado es una vieja ciudad fronteriza del Oeste. En 1880, cuatro vaqueros cabalgan por el polvoriento camino de la ciudad: los hermanos Emmett, el aventurero Paden y un duro vaquero de raza negra. Al llegar encuentran un ambiente hostil que les obliga a tomar decisiones con las que no todos están de acuerdo. Su principal enemigo es el comisario, que se dice salvaguarda de la ley, aunque muy a su manera. Para empezar, regenta una cantina.",
+    "genres": [
+      "Western",
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0090022",
+    "trailers": [
+      {
+        "source": "MnSJWNNbGt8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Silverado",
+        "description": "Asi se hizo SILVERADO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "oPLSventoUI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Silverado - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MnSJWNNbGt8",
+        "title": "Making Of — Silverado",
+        "description": "Asi se hizo SILVERADO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "oPLSventoUI",
+        "title": "Silverado - Trailer"
+      }
+    ]
+  }
+}

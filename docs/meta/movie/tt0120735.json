@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0120735",
+    "type": "movie",
+    "name": "Lock & Stock",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/prewFR5HkUNpU1tNGUBPMal20rI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qQz3DeR9PxrMBtVGMnH3EqvMlVU.jpg",
+    "releaseInfo": "1998",
+    "description": "Eddie convence a tres amigos para jugarse sus ahorros en una partida de cartas contra Harry el Hacha, un mafioso del barrio. La partida está amañada, y Eddie no sólo pierde todo el dinero sino que contrae una deuda de medio millón de libras, que debe pagar en el plazo de una semana. El mafioso pretende quedarse con el local de su padre para resarcirse de la deuda, pero los cuatro amigos planean saldarla de una forma mucho más arriesgada.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0120735",
+    "trailers": [
+      {
+        "source": "cs6ca6hVAIs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lock & Stock (Parte 1/2)",
+        "description": "Asi se hizo LOCK & STOCK Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "zgj3NJ_p_LE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lock & Stock (Parte 2/2)",
+        "description": "Asi se hizo LOCK & STOCK Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "HY7mRdQuUSw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cs6ca6hVAIs",
+        "title": "Making Of — Lock & Stock (Parte 1/2)",
+        "description": "Asi se hizo LOCK & STOCK Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "zgj3NJ_p_LE",
+        "title": "Making Of — Lock & Stock (Parte 2/2)",
+        "description": "Asi se hizo LOCK & STOCK Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "HY7mRdQuUSw",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

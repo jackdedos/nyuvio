@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt13188064",
+    "type": "movie",
+    "name": "Date el piro, vampiro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dnUcP1IzJmtjB0O64hnqniB3q6O.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3tuXATLo1LMouHwQPBKS7siUuQC.jpg",
+    "releaseInfo": "2021",
+    "description": "Matt es un ingenuo adolescente que trabaja en un supermercado. Su vida cambia cuando descubre que su hermano mayor, un marginado llamado Deco, se ha convertido en un vampiro. Entonces tiene que decidir si lo ayuda a continuar con vida o, por el contrario, clavarle una estaca para que no muerda a nadie.",
+    "genres": [
+      "Comedia",
+      "Terror"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt13188064",
+    "trailers": [
+      {
+        "source": "-qzcDa7CCqE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Date el piro, vampiro",
+        "description": "Asi se hizo DATE EL PIRO VAMPIRO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "FzOmU6VjNtE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Date el piro, vampiro - Tráiler"
+      },
+      {
+        "source": "ieY4pYOlD4I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Irish Trailer"
+      },
+      {
+        "source": "_XFO2Wk9DxY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "1MIbWAG_6GQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LET THE WRONG ONE IN | Trailer deutsch german [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-qzcDa7CCqE",
+        "title": "Making Of — Date el piro, vampiro",
+        "description": "Asi se hizo DATE EL PIRO VAMPIRO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "FzOmU6VjNtE",
+        "title": "Date el piro, vampiro - Tráiler"
+      },
+      {
+        "ytId": "ieY4pYOlD4I",
+        "title": "Official Irish Trailer"
+      },
+      {
+        "ytId": "_XFO2Wk9DxY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "1MIbWAG_6GQ",
+        "title": "LET THE WRONG ONE IN | Trailer deutsch german [HD]"
+      }
+    ]
+  }
+}

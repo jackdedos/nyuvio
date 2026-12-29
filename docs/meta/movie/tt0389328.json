@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0389328",
+    "type": "movie",
+    "name": "Rise: Cazadora de sangre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nX9qhZpZFasBtIdLKISnYtc1b5f.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wai7w9pjMK2NEY22pns8nIY0ZQC.jpg",
+    "releaseInfo": "2007",
+    "description": "Sadie (Lucy Liu) es una periodista que está investigando una extraña secta que atrae a multitud de jóvenes de Los Ángeles. Los iniciados proclaman la resurrección de los muertos y practican ciertos cultos antiguos que mezclan con fiestas secretas. Tras infiltrarse en la secta, Sadie averigua la horrible verdad que se oculta detrás de toda esa parafernalia.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0389328",
+    "trailers": [
+      {
+        "source": "6XBEH-hhlqk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rise: Cazadora de sangre",
+        "description": "Asi se hizo RISE : CAZADORA DE SANGRE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "2_QQkB54Cg0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RISE: BLOOD HUNTER - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6XBEH-hhlqk",
+        "title": "Making Of — Rise: Cazadora de sangre",
+        "description": "Asi se hizo RISE : CAZADORA DE SANGRE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "2_QQkB54Cg0",
+        "title": "RISE: BLOOD HUNTER - Trailer"
+      }
+    ]
+  }
+}

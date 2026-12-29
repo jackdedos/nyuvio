@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0117500",
+    "type": "movie",
+    "name": "La roca",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qr6SlXftn9oiyIgBI2Zzv7radw4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qDVdTL1KqGmGLGsy7UPA3vksku7.jpg",
+    "releaseInfo": "1996",
+    "description": "Un grupo de soldados renegados roba un arma química y toma la antigua cárcel de Alcatraz con 81 turistas como rehenes. Su líder, un general del ejército muy condecorado, pide 100 millones de dólares para entregárselos a las familias de los soldados muertos en operaciones secretas llevadas a cabo por el ejército. Un equipo de élite y un recluso, que en su día pudo huir de Alcatraz, y que conoce los pasadizos que pueblan la prisión, tratarán de evitar que una gran catástrofe se produzca.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0117500",
+    "trailers": [
+      {
+        "source": "6kVCKXed5yU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La roca",
+        "description": "Asi se hizo LA ROCA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "a3qcNyjj9ZQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Rock (1996) Trailer #1 | Movieclips Classic Trailers"
+      },
+      {
+        "source": "pQmi0vECEqk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Rock ≣ 1996 ≣ Trailer #1"
+      },
+      {
+        "source": "zDLL79-w1rU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Rock ≣ 1996 ≣ Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6kVCKXed5yU",
+        "title": "Making Of — La roca",
+        "description": "Asi se hizo LA ROCA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "a3qcNyjj9ZQ",
+        "title": "The Rock (1996) Trailer #1 | Movieclips Classic Trailers"
+      },
+      {
+        "ytId": "pQmi0vECEqk",
+        "title": "The Rock ≣ 1996 ≣ Trailer #1"
+      },
+      {
+        "ytId": "zDLL79-w1rU",
+        "title": "The Rock ≣ 1996 ≣ Trailer #2"
+      }
+    ]
+  }
+}

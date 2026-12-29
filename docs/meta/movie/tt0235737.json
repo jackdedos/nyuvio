@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0235737",
+    "type": "movie",
+    "name": "The Salton Sea",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i3InMSlLUNBEdQTKazMdyVP1ryX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mGhz7vE2EvWm6MfFqPJXDidNgAY.jpg",
+    "releaseInfo": "2002",
+    "description": "Danny Parker es un hombre en busca de la redención, consumido por una sensación de soledad y alienación. Tras la muerte de su esposa, se queda a la deriva en unos sórdidos bajos fondos habitados por un ecléctico, y a menudo cómico, grupo de personajes unidos más que nada por su elección del tipo de droga: la metanfetamina cristalina.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0235737",
+    "trailers": [
+      {
+        "source": "O_0hH-QMUvc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Salton Sea",
+        "description": "Asi se hizo THE SALTON SEA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "hvkGhYkF2nw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Salton Sea (2002) Official Trailer - Val Kilmer, BD Wong Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "O_0hH-QMUvc",
+        "title": "Making Of — The Salton Sea",
+        "description": "Asi se hizo THE SALTON SEA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "hvkGhYkF2nw",
+        "title": "The Salton Sea (2002) Official Trailer - Val Kilmer, BD Wong Movie HD"
+      }
+    ]
+  }
+}

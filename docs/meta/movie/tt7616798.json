@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt7616798",
+    "type": "movie",
+    "name": "Uno más de la familia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eLkMb4AT31jABolXiEo3E7qeTKy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/w7MsyOpP003FYhsiTgVHa3rNsrz.jpg",
+    "releaseInfo": "2019",
+    "description": "Bella es una perra que ha crecido junto a su dueño Lucas (Jonah Hauer-King). Juntos, perra y dueño, viven felices. Pero un día, Bella se pierde y empieza así una nueva y apasionante aventura, ya que se embarca en un viaje de más de 600 kilómetros para volver a su casa y poder reencontrarse con su dueño. En el camino, Bella se encontrará con una serie de nuevos amigos y se las arreglará para traer un poco de consuelo y alegría a sus vidas.",
+    "genres": [
+      "Drama",
+      "Aventura",
+      "Familia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt7616798",
+    "trailers": [
+      {
+        "source": "VOPedZFYkD0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Uno más de la familia",
+        "description": "Asi se hizo UNO MAS DE LA FAMILIA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "CRhSIUFFRgU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "UNO MÁS DE LA FAMILIA. Tráiler Oficial HD en español. Ya en cines."
+      },
+      {
+        "source": "1pKdCHvH310",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A DOG'S WAY HOME - Official Trailer (HD)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VOPedZFYkD0",
+        "title": "Making Of — Uno más de la familia",
+        "description": "Asi se hizo UNO MAS DE LA FAMILIA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "CRhSIUFFRgU",
+        "title": "UNO MÁS DE LA FAMILIA. Tráiler Oficial HD en español. Ya en cines."
+      },
+      {
+        "ytId": "1pKdCHvH310",
+        "title": "A DOG'S WAY HOME - Official Trailer (HD)"
+      }
+    ]
+  }
+}

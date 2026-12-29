@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0094631",
+    "type": "movie",
+    "name": "Alien Nación",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wkoWjshHinwIjkuVaepVklfHJKw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bsPZIQNhyqRZ5TbQbTGjbaUCdxt.jpg",
+    "releaseInfo": "1988",
+    "description": "En el futuro, la Tierra ha sido colonizada, en parte, pacíficamente por extraterrestres, que comparten con los humanos un modo de vida en el que se mezclan continuamente. Llegaron en una nave y, tras serles concedido asilo por parte de las autoridades, los alienígenas se han integrado rápidamente en la sociedad, pese al recelo de una parte de los humanos. Hicks (James Caan) no siente ninguna simpatía por los \"recien llegados\", sin embargo cuando su compañero es abatido por uno de éstos, consiente en trabajar con un policí alienígena (Mandy Patinkin) para llegar al fondo del asunto e intentar atrapar al asesino de su compañero, un peligroso alienígena metido en un asunto muy turbio.",
+    "genres": [
+      "Ciencia ficción",
+      "Crimen",
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0094631",
+    "trailers": [
+      {
+        "source": "u389cXppDtU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alien Nación",
+        "description": "Asi se hizo ALIEN NACION (Making Of subtitulado al español)"
+      },
+      {
+        "source": "TmDRQWn7jgk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Alien Nation"
+      },
+      {
+        "source": "q9Y8-EF4qAU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Alien Nation Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u389cXppDtU",
+        "title": "Making Of — Alien Nación",
+        "description": "Asi se hizo ALIEN NACION (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "TmDRQWn7jgk",
+        "title": "Alien Nation"
+      },
+      {
+        "ytId": "q9Y8-EF4qAU",
+        "title": "Alien Nation Trailer"
+      }
+    ]
+  }
+}

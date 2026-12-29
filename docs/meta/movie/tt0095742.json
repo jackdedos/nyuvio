@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0095742",
+    "type": "movie",
+    "name": "Pesadilla en Elm Street 4 El amo del sueño",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/waLzjguZwn83nCtSuG22l87eHZx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eMzBeFVxYS63O7lf1S2QYUJRB3Z.jpg",
+    "releaseInfo": "1988",
+    "description": "Freddy Krueger vuelve a la vida después de su aparente muerte en la entrega anterior y comienza a matar a los chicos que viven en Elm Street. Pero, Kristen, capaz de atraer a los demás dentro de sus sueños, le concede este poder especial a su amiga Alice. Sin embargo, ésta se da cuenta de que Freddy está sacando partido a este extraño poder.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0095742",
+    "trailers": [
+      {
+        "source": "N3VT5-LdouA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla en Elm Street 4 El amo del sueño (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 4 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "source": "tBZ5vXB3Qpo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla en Elm Street 4 El amo del sueño (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 4 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "8MAAASH1n9M",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pesadilla en Elm Street 4 El amo del sueño"
+      },
+      {
+        "source": "hT9Olz_bB-A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Want To Suck Face?"
+      },
+      {
+        "source": "sIXXrCdEllM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Waterbed\""
+      },
+      {
+        "source": "6qw5YcXgQZw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Soul Pizza\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N3VT5-LdouA",
+        "title": "Making Of — Pesadilla en Elm Street 4 El amo del sueño (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 4 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "ytId": "tBZ5vXB3Qpo",
+        "title": "Making Of — Pesadilla en Elm Street 4 El amo del sueño (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 4 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "8MAAASH1n9M",
+        "title": "Pesadilla en Elm Street 4 El amo del sueño"
+      },
+      {
+        "ytId": "hT9Olz_bB-A",
+        "title": "Want To Suck Face?"
+      },
+      {
+        "ytId": "sIXXrCdEllM",
+        "title": "\"Waterbed\""
+      },
+      {
+        "ytId": "6qw5YcXgQZw",
+        "title": "\"Soul Pizza\""
+      }
+    ]
+  }
+}

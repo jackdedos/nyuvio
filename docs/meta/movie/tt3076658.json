@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt3076658",
+    "type": "movie",
+    "name": "Creed. La leyenda de Rocky",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bDFnBBeXt9uBUcLNDGXsbEgU61t.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kODNw6GJNdgldUMEhKPlCw8wQCr.jpg",
+    "releaseInfo": "2015",
+    "description": "Adonis Johnson, hijo del legendario campeón Apollo Creed, nunca llegó a conocer a su padre, fallecido antes de su nacimiento. Sin embargo, lleva el boxeo en la sangre y está decidido a seguir sus pasos y alcanzar la gloria en el ring. Para conseguirlo, se traslada a Philadelphia en busca de Rocky Balboa, antiguo rival y amigo de su padre, con la esperanza de que se convierta en su entrenador. Aunque Rocky ha dejado atrás el mundo del boxeo, termina aceptando al ver en Adonis el talento, la fuerza y la determinación que caracterizaban a Apollo. Juntos emprenderán un camino lleno de sacrificios, esfuerzo y superación, en el que Adonis no solo luchará por hacerse un nombre, sino también por descubrir quién es y construir su propio legado.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt3076658",
+    "trailers": [
+      {
+        "source": "rDhueYk-xLU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Creed. La leyenda de Rocky",
+        "description": "Asi se hizo CREED (Making Of subtitulado al español)"
+      },
+      {
+        "source": "8pPXp7pRKbQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "CREED. La leyenda de Rocky - Tráiler Teaser en español HD"
+      },
+      {
+        "source": "JQ9OhBYjTds",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "Uv554B7YHk4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "aaVvBYAUQlw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Now Playing TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rDhueYk-xLU",
+        "title": "Making Of — Creed. La leyenda de Rocky",
+        "description": "Asi se hizo CREED (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "8pPXp7pRKbQ",
+        "title": "CREED. La leyenda de Rocky - Tráiler Teaser en español HD"
+      },
+      {
+        "ytId": "JQ9OhBYjTds",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "Uv554B7YHk4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "aaVvBYAUQlw",
+        "title": "Now Playing TV Spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0425661",
+    "type": "movie",
+    "name": "La Gran Guerra Yokai",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q3LkdQwYRjqFr1jPJRyEwwAkGX3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sZDyCMPvTCbDtJY1yzlB9FjpSce.jpg",
+    "releaseInfo": "2005",
+    "description": "Durante las celebraciones populares, el joven de diez años Tadashi es elegido “Jinete Kirin”, defensor de la justicia y la paz. La leyenda cuenta que el Jinete kirin debe ir a una montaña cercana y reclamar una legendaria espada, guardada por el gran Goblin para así luchar contra el malvado ejército de Yomotsumono. Cuando los niños a lo largo del país empiezan a desaparecer y terroríficos monstruos comienzan a atacar a la gente, Tadashi deberá olvidar sus miedos y con la ayuda de los espíritus del bien se embarcará en la mayor aventura de su vida para derrotar al malvado Yomotsumono y rescatar a los niños de Japón en una épica batalla...",
+    "genres": [
+      "Comedia",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0425661",
+    "trailers": [
+      {
+        "source": "y8-9iw0x4R0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La Gran Guerra Yokai",
+        "description": "Asi se hizo LA GRAN GUERRA YOKAI (Making Of subtitulado en español)"
+      },
+      {
+        "source": "a-h6_7VfQ34",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Great Yokai War (2005) 妖怪大戦争 - Movie Trailer - Far East Films"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "y8-9iw0x4R0",
+        "title": "Making Of — La Gran Guerra Yokai",
+        "description": "Asi se hizo LA GRAN GUERRA YOKAI (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "a-h6_7VfQ34",
+        "title": "The Great Yokai War (2005) 妖怪大戦争 - Movie Trailer - Far East Films"
+      }
+    ]
+  }
+}

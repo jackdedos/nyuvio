@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt1422032",
+    "type": "movie",
+    "name": "También la lluvia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wIgN4qGIydCAkgeFfPomqLRqRbg.jpg",
+    "releaseInfo": "2011",
+    "description": "Costa, un descreído productor de cine, y Sebastián, joven e idealista realizador, trabajan juntos en un proyecto ambicioso que van a rodar en Bolivia. La cinta que van a filmar tratará sobre la llegada de los españoles a América poniendo el acento en la brutalidad de su empresa y en el coraje de varios miembros de la Iglesia que se enfrentaron con palabras a las espadas y las cadenas. Pero Costa y Sebastián no pueden imaginar que en Bolivia, donde han decidido instalar su Santo Domingo cinematográfico, les espera un desafío que les hará tambalearse hasta lo más profundo. Tan pronto como estalla la Guerra del Agua (abril de 2000) las convicciones de uno y el desapego del otro comienzan a resquebrajarse, obligándoles a hacer un viaje emocional en sentidos opuestos.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1422032",
+    "trailers": [
+      {
+        "source": "rqBfo_WSX94",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — También la lluvia",
+        "description": "Asi se hizo TAMBIEN LA LLUVIA (Making Of en castellano)"
+      },
+      {
+        "source": "lfjROoB2O-A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Even the Rain Trailer 2010 (HD)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rqBfo_WSX94",
+        "title": "Making Of — También la lluvia",
+        "description": "Asi se hizo TAMBIEN LA LLUVIA (Making Of en castellano)"
+      },
+      {
+        "ytId": "lfjROoB2O-A",
+        "title": "Even the Rain Trailer 2010 (HD)"
+      }
+    ]
+  }
+}

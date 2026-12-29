@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0056687",
+    "type": "movie",
+    "name": "¿Qué fue de Baby Jane?",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hNvM9dKmWlbLTXR92D3ASpQsm8K.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gkXL5ka6ciU4A4KYSvLIAXtvh7k.jpg",
+    "releaseInfo": "1962",
+    "description": "Baby Jane fue una niña estrella en su juventud, años despues su carrera fracasa mientras su hermana Blanche triunfa como actriz. En el presente ambas hermanas, ya de avanzada edad, viven juntas. Blanche, que está paralítica por un extraño accidente que sucedió en el pasado, vive prácticamente secuestrada y maltratada por Jane, que sufre grandes transtornos psicológicos.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0056687",
+    "trailers": [
+      {
+        "source": "Hb9BRKxV2WY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — ¿Qué fue de Baby Jane?",
+        "description": "Asi se hizo QUE FUE DE BABY JANE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "3qFYjkFCxiE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer- 50th Anniversary"
+      },
+      {
+        "source": "39Bowa6fseI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Didn't Eat Your Din Din"
+      },
+      {
+        "source": "mtJIf9JymXU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Scene: What's for Dinner?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Hb9BRKxV2WY",
+        "title": "Making Of — ¿Qué fue de Baby Jane?",
+        "description": "Asi se hizo QUE FUE DE BABY JANE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "3qFYjkFCxiE",
+        "title": "Trailer- 50th Anniversary"
+      },
+      {
+        "ytId": "39Bowa6fseI",
+        "title": "Didn't Eat Your Din Din"
+      },
+      {
+        "ytId": "mtJIf9JymXU",
+        "title": "Scene: What's for Dinner?"
+      }
+    ]
+  }
+}

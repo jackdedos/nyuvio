@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0146336",
+    "type": "movie",
+    "name": "Leyenda urbana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8PzCghswFVa6yq047e3hC7Awkgk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sWYtXkNr4iGDd2khTqBxtoAM555.jpg",
+    "releaseInfo": "1998",
+    "description": "Hay un asesino suelto por el campus que está convirtiendo en realidad leyendas urbanas, como la de que comer poprocks (peta-zetas) y beber cocacola a la vez hará explotar tu estómago o la del psicópata con un hacha que entra, cuando no miras, en el asiento trasero de tu coche al repostar en una gasolinera.",
+    "genres": [
+      "Misterio",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0146336",
+    "trailers": [
+      {
+        "source": "2sYEpfhqdmY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Leyenda urbana",
+        "description": "Asi se hizo LEYENDA URBANA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "R4d1_D90BwU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "_43kEtG5euI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot #2"
+      },
+      {
+        "source": "ahw7A6nOTK8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot #1"
+      },
+      {
+        "source": "RL4RHKgAXKM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Killer In The Backseat"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2sYEpfhqdmY",
+        "title": "Making Of — Leyenda urbana",
+        "description": "Asi se hizo LEYENDA URBANA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "R4d1_D90BwU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "_43kEtG5euI",
+        "title": "TV Spot #2"
+      },
+      {
+        "ytId": "ahw7A6nOTK8",
+        "title": "TV Spot #1"
+      },
+      {
+        "ytId": "RL4RHKgAXKM",
+        "title": "Killer In The Backseat"
+      }
+    ]
+  }
+}

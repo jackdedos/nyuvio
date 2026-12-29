@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1622979",
+    "type": "movie",
+    "name": "Destino final 5",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/T0IGau7Alj52OLrrthzftkLMIA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5cG2XcylxUIclQsGPBKTtfoqcBV.jpg",
+    "releaseInfo": "2011",
+    "description": "Sam Lawton tiene una premonición sobre la destrucción de un puente colgante que causaría su muerte y la de otras personas. La visión se hace realidad, pero Sam se las arregla para salvarse a sí mismo y a algunos otros de la catastrófica tragedia. Sin embargo, Sam y su novia Molly descubren que no están realmente a salvo: la muerte los persigue a ellos y a los que sobrevivieron al horrible accidente... Quinta entrega de la popular serie de terror \"Destino final\".",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1622979",
+    "trailers": [
+      {
+        "source": "yMBKvvxdMTY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Destino final 5 (Featurette)",
+        "description": "Asi se hizo DESTINO FINAL 5 (Featurette subtitulada al español)"
+      },
+      {
+        "source": "egTD8qFKMbU",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Final Destination 5 (Spanish) - Opening Credits"
+      },
+      {
+        "source": "24abND3yDq0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "g7V84i92H4A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "kMHMWFCOOSI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot :15 Now Playing"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yMBKvvxdMTY",
+        "title": "Making Of — Destino final 5 (Featurette)",
+        "description": "Asi se hizo DESTINO FINAL 5 (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "egTD8qFKMbU",
+        "title": "Final Destination 5 (Spanish) - Opening Credits"
+      },
+      {
+        "ytId": "24abND3yDq0",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "g7V84i92H4A",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "kMHMWFCOOSI",
+        "title": "TV Spot :15 Now Playing"
+      }
+    ]
+  }
+}

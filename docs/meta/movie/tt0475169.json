@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0475169",
+    "type": "movie",
+    "name": "Calle Tzameti: 13 - El club del suicidio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xPkR0dOqzMnMgjt5wVD9vdt67RP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mmZvBvbAMPrDEJoP9YXUrRabQQz.jpg",
+    "releaseInfo": "2006",
+    "description": "Sebastian es un joven de 20 años cuya familia inmigrante está pasando por penurias económicas. Para intentar sacarles de esa situación, acepta seguir unas instrucciones de un hombre adicto a la morfina para conseguir sacarse un dinero fácil. Así, una casual serie de acontecimientos, y el hallazgo de una carta que contiene un billete de tren y una reserva de hotel, llevarán a Sébastien a embarcarse en un viaje del que todo desconoce.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0475169",
+    "trailers": [
+      {
+        "source": "RkHUnnFmMf4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Calle Tzameti: 13 - El club del suicidio (Entrevistas)",
+        "description": "Asi se hizo 13 TZAMETI (Entrevista subtitulada al español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RkHUnnFmMf4",
+        "title": "Making Of — Calle Tzameti: 13 - El club del suicidio (Entrevistas)",
+        "description": "Asi se hizo 13 TZAMETI (Entrevista subtitulada al español)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0458339",
+    "type": "movie",
+    "name": "Capitán América: El primer vengador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/82ucHZ4ioVGiweT1XMl1mUZaodq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yFuKvT4Vm3sKHdFY4eG6I4ldAnn.jpg",
+    "releaseInfo": "2011",
+    "description": "Nacido durante la Gran Depresión, Steve Rogers creció como un chico enclenque en una familia pobre. Horrorizado por las noticias que llegaban de Europa sobre los nazis, decidió enrolarse en el ejército; sin embargo, debido a su precaria salud, fue rechazado una y otra vez. Enternecido por sus súplicas, el general Chester Phillips le ofrece la oportunidad de tomar parte en un experimento especial: la Operación Renacimiento. Tras meses de preparación y entrenamiento recibe su primera misión como Capitán América. Armado con un escudo indestructible y su inteligencia para la batalla, el Capitán América emprende la guerra contra el mal, como centinela de la libertad y como líder de los Vengadores.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0458339",
+    "trailers": [
+      {
+        "source": "3zRIXZIy2vo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Capitán América: El primer vengador",
+        "description": "Asi se hizo CAPITAN AMERICA - PRIMER VENGADOR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "YqEJ0jpFvSU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Capitán América: El Primer Vengador. Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "W4DlMggBPvc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "JerVrbLldXw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "osMdcMFS7mc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot 10"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3zRIXZIy2vo",
+        "title": "Making Of — Capitán América: El primer vengador",
+        "description": "Asi se hizo CAPITAN AMERICA - PRIMER VENGADOR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "YqEJ0jpFvSU",
+        "title": "Capitán América: El Primer Vengador. Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "W4DlMggBPvc",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "JerVrbLldXw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "osMdcMFS7mc",
+        "title": "TV Spot 10"
+      }
+    ]
+  }
+}

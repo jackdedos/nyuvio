@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0116477",
+    "type": "movie",
+    "name": "Hamlet",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hPS1ryG1a4BCdc9kiNUtx8i54UD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9kkzRKwGKTVWNFBMruCT3RKUrzx.jpg",
+    "releaseInfo": "1996",
+    "description": "Cuando Hamlet, el príncipe heredero de Dinamarca, regresa a su patria, recibe la noticia de que su padre ha fallecido y de que su madre, la reina Gertrudis, se va a casar con su tío Claudio. El espectro de su padre le revela que el responsable de su muerte es Claudio. A partir de entonces, Hamlet sólo pensará en vengar la muerte de su progenitor.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0116477",
+    "trailers": [
+      {
+        "source": "FQHq9bYMWuc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hamlet",
+        "description": "Asi se hizo HAMLET (1996) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "05zTajDCXLc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hamlet - Kenneth Branagh -  Kate Winslet - Julie Christie - Derek Jacobi - 1996 - Trailer - 4K"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FQHq9bYMWuc",
+        "title": "Making Of — Hamlet",
+        "description": "Asi se hizo HAMLET (1996) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "05zTajDCXLc",
+        "title": "Hamlet - Kenneth Branagh -  Kate Winslet - Julie Christie - Derek Jacobi - 1996 - Trailer - 4K"
+      }
+    ]
+  }
+}

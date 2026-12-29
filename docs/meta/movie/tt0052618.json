@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0052618",
+    "type": "movie",
+    "name": "Ben-Hur",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bG0yaRTC7N0bWhlaPXsyi3ZnbMo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nk5gq5rNLBJiHvNGMRT6I9VRQX7.jpg",
+    "releaseInfo": "1959",
+    "description": "Antigua Roma, bajo el reinado de los emperadores Augusto y Tiberio (s. I d.C.). Judá Ben-Hur, hijo de una familia noble de Jerusalén, y Mesala, tribuno romano que dirige los ejércitos de ocupación, son dos antiguos amigos, pero un accidente involuntario los convierte en enemigos irreconciliables: Ben-Hur es acusado de atentar contra la vida del nuevo gobernador romano, y Mesala lo encarcela a él y a su familia. Mientras Ben-Hur es trasladado a galeras para cumplir su condena, un hombre llamado Jesús de Nazaret se apiada de él y le da de beber. En galeras conocerá al comandante de la nave y más tarde a un jeque árabe que participa con sus magníficos caballos en carreras de cuadrigas.",
+    "genres": [
+      "Historia",
+      "Drama",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0052618",
+    "trailers": [
+      {
+        "source": "SPAZ3-FuNOA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ben-Hur",
+        "description": "75 AÑOS DE WARNER BROS : José Luis Garci nos habla de BEN HUR"
+      },
+      {
+        "source": "0ic7XeN0LsA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler del reestreno de \"Ben-Hur\" en español"
+      },
+      {
+        "source": "f2y1gDeZ230",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "50th Anniversary Ultimate Collector's Edition Trailer"
+      },
+      {
+        "source": "nUSoNmIK-Dk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      },
+      {
+        "source": "2VqQjoZyhKE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM 60th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SPAZ3-FuNOA",
+        "title": "Making Of — Ben-Hur",
+        "description": "75 AÑOS DE WARNER BROS : José Luis Garci nos habla de BEN HUR"
+      },
+      {
+        "ytId": "0ic7XeN0LsA",
+        "title": "Tráiler del reestreno de \"Ben-Hur\" en español"
+      },
+      {
+        "ytId": "f2y1gDeZ230",
+        "title": "50th Anniversary Ultimate Collector's Edition Trailer"
+      },
+      {
+        "ytId": "nUSoNmIK-Dk",
+        "title": "Fathom Events Spot"
+      },
+      {
+        "ytId": "2VqQjoZyhKE",
+        "title": "TCM 60th Anniversary Spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt30439035",
+    "type": "movie",
+    "name": "Todo saldrá bien",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1PEhxSctFV3BJAc8gWVXDhE7r2N.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2h0Be13p5wmONQk42KRqp5iH7ZN.jpg",
+    "releaseInfo": "2024",
+    "description": "Tras el repentino fallecimiento de su novia, Angie comienza a luchar no sólo por su propia tranquilidad ante el dolor, sino también por conservar el apartamento al que llamaban hogar, frente a los deseos de la familia de la que fue su pareja. Una de las joyas cinematográficas de esta edición que consiguió el premio Teddy Award LGBTQ+ en el Festival de Berlín y el Premio Rambal en el FICX.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt30439035",
+    "trailers": [
+      {
+        "source": "SSa2CEwjX94",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Todo saldrá bien (Entrevistas)",
+        "description": "Asi se hizo TODO SALDRA BIEN (2024) (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "CRplrqjYd5E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TODO SALDRÁ BIEN | TRÁILER ESPAÑOL | ESTRENO EN CINES 13 DE JUNIO"
+      },
+      {
+        "source": "i9SLP5J7X8I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SSa2CEwjX94",
+        "title": "Making Of — Todo saldrá bien (Entrevistas)",
+        "description": "Asi se hizo TODO SALDRA BIEN (2024) (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "CRplrqjYd5E",
+        "title": "TODO SALDRÁ BIEN | TRÁILER ESPAÑOL | ESTRENO EN CINES 13 DE JUNIO"
+      },
+      {
+        "ytId": "i9SLP5J7X8I",
+        "title": "Official Trailer [Subtitled]"
+      }
+    ]
+  }
+}

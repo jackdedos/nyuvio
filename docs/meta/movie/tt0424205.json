@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "id": "tt0424205",
+    "type": "movie",
+    "name": "Feliz Navidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/34nEcjsYTaggGbcaERZkyG7Pw2Y.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5ChBhGXIX7RgOMSjIlXgBp6UjMf.jpg",
+    "releaseInfo": "2005",
+    "description": "Francia, 1914, durante la Primera Guerra Mundial. En Nochebuena, un extraordinario acontecimiento tiene lugar en la sangrienta tierra de nadie que los franceses y los escoceses disputan a los alemanes...",
+    "genres": [
+      "Drama",
+      "Bélica",
+      "Romance",
+      "Historia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0424205",
+    "trailers": [
+      {
+        "source": "noKL57FejK8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Feliz Navidad (Parte 1/2)",
+        "description": "Asi se hizo FELIZ NAVIDAD (2005) - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "6IYN9Xj2S78",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Feliz Navidad (Parte 2/2)",
+        "description": "Asi se hizo FELIZ NAVIDAD (2005) - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "xDZJPVHIAZk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Feliz Navidad (Diario de rodaje)",
+        "description": "Diario de rodaje de FELIZ NAVIDAD (2005) (Subtitulado al español)"
+      },
+      {
+        "source": "KRrr-CDXijs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "iiZPt80VGgc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Movie Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "noKL57FejK8",
+        "title": "Making Of — Feliz Navidad (Parte 1/2)",
+        "description": "Asi se hizo FELIZ NAVIDAD (2005) - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "6IYN9Xj2S78",
+        "title": "Making Of — Feliz Navidad (Parte 2/2)",
+        "description": "Asi se hizo FELIZ NAVIDAD (2005) - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "xDZJPVHIAZk",
+        "title": "Making Of — Feliz Navidad (Diario de rodaje)",
+        "description": "Diario de rodaje de FELIZ NAVIDAD (2005) (Subtitulado al español)"
+      },
+      {
+        "ytId": "KRrr-CDXijs",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "iiZPt80VGgc",
+        "title": "Official Movie Trailer"
+      }
+    ]
+  }
+}

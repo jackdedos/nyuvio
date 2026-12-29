@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0397535",
+    "type": "movie",
+    "name": "Memorias de una geisha",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/c1bRPGCTTz970dkxqOtKVaiRgru.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zJDnqXtGNHUmexiaWNa52Vslve5.jpg",
+    "releaseInfo": "2005",
+    "description": "Japón, 1929. Chiyo, una niña de nueve años, es vendida por sus padres para trabajar en la casa de Geishas de Nitta Okiya. Su hermana mayor Satsu no es aceptada y es enviada a un prostíbulo. En la casa Chiyo conoce a Pumpkin, otra niña que va a ser instruida para ser geisha, así como a las famosas geishas Hatsumomo y su rival Mameha. Los comienzos de Chiyo son duros, pero un encuentro con el que será el amor de su vida, el Presidente, hará que desde ese momento sólo desee convertirse en una famosa geisha para estar más cerca de él.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Historia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0397535",
+    "trailers": [
+      {
+        "source": "O0QvQWLayBs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Memorias de una geisha",
+        "description": "Asi se hizo MEMORIAS DE UNA GEISHA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "NwJw70Yufug",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "O0QvQWLayBs",
+        "title": "Making Of — Memorias de una geisha",
+        "description": "Asi se hizo MEMORIAS DE UNA GEISHA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "NwJw70Yufug",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

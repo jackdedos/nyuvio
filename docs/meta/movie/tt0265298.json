@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0265298",
+    "type": "movie",
+    "name": "Big fat liar (Gordo mentiroso)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2f4eJx2C1ow6nWDsYyuxxDYXPjB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/d8B0UIH8yBsVKjLDIT9MIeHrlZX.jpg",
+    "releaseInfo": "2002",
+    "description": "Jason Shepherd, un chico de 14 años, es un mentiroso compulsivo. Precisamente por eso, cuando Marty Wolf, un productor de Hollywood, le roba un trabajo suyo de clase para convertirlo en una superproducción, le resultará muy difícil convencer a la gente de la verdad. Una comedia para adolescentes que obtuvo un gran éxito de taquilla en USA.",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Aventura"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0265298",
+    "trailers": [
+      {
+        "source": "XaGOasfFt8c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Big fat liar (Gordo mentiroso)",
+        "description": "Asi se hizo BIG FAT LIAR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "bpc2wgc_b3E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Big Fat Liar Official Trailer #1 - Paul Giamatti Movie (2002) HD"
+      },
+      {
+        "source": "S94qNUP7guU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Big Fat Liar (2002) Teaser (VHS Capture)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XaGOasfFt8c",
+        "title": "Making Of — Big fat liar (Gordo mentiroso)",
+        "description": "Asi se hizo BIG FAT LIAR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "bpc2wgc_b3E",
+        "title": "Big Fat Liar Official Trailer #1 - Paul Giamatti Movie (2002) HD"
+      },
+      {
+        "ytId": "S94qNUP7guU",
+        "title": "Big Fat Liar (2002) Teaser (VHS Capture)"
+      }
+    ]
+  }
+}

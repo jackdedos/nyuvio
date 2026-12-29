@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0245674",
+    "type": "movie",
+    "name": "13 fantasmas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/77pqeCDToMB0EpfJyT8JUiupze1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x30bpi16AFWrfGVhYMqujbcCAWS.jpg",
+    "releaseInfo": "2001",
+    "description": "Arthur Kriticos (Tony Shalhoub), un profesor viudo, hereda la majestuosa mansión de su tío Cyrus y se traslada a vivir allí con sus dos hijos, su niñera y un médium. Pronto descubren que la casa está construida con paredes de cristal inscritas con frases en latín que son hechizos de barrera. Encerrados en la casa, se dan cuenta de que contiene a 13 fantasmas capturados por Cyrus, cada uno encerrado por los hechizos. Con la ayuda del médium Dennis Rafkin (Matthew Lillard), intentan sobrevivir y desentrañar el misterio de la mansión antes de que sea demasiado tarde.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0245674",
+    "trailers": [
+      {
+        "source": "HnQ9CK2lEE4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 13 fantasmas",
+        "description": "Asi se hizo 13 FANTASMAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Xj1LWNgG0Ng",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "8h3QfjVuT5s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Conjuring The 13th Ghost"
+      },
+      {
+        "source": "d5R_nlwXzpU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Jackal Is Loose"
+      },
+      {
+        "source": "0XdxS71pP-c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Well, this is terrifying"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HnQ9CK2lEE4",
+        "title": "Making Of — 13 fantasmas",
+        "description": "Asi se hizo 13 FANTASMAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Xj1LWNgG0Ng",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "8h3QfjVuT5s",
+        "title": "Conjuring The 13th Ghost"
+      },
+      {
+        "ytId": "d5R_nlwXzpU",
+        "title": "The Jackal Is Loose"
+      },
+      {
+        "ytId": "0XdxS71pP-c",
+        "title": "Well, this is terrifying"
+      }
+    ]
+  }
+}

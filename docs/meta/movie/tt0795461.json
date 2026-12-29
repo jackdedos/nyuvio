@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0795461",
+    "type": "movie",
+    "name": "Scary Movie 5",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/XS0RXeHzDP0lLTcguppQptsI2Z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2eW8VlLXjUq4OKk8SYf5KTr91Kv.jpg",
+    "releaseInfo": "2013",
+    "description": "Los felizmente casados Dan y Jody empiezan a observar algunos fenómenos extraños en su casa tras volver del hospital con su bebé, Aiden. Pero cuando el caos se apodera del trabajo de Jody como bailarina de ballet y de la carrera de Dan como investigador de monos, la pareja descubre que está siendo acosada por una presencia demoníaca. Juntos, con la ayuda de expertos cualificados y de numerosas cámaras, intentarán deshacerse del maléfico ser antes de que sea demasiado tarde.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "4.8",
+    "imdb_id": "tt0795461",
+    "trailers": [
+      {
+        "source": "2qH9-9u8BeQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scary Movie 5 (Entrevistas)",
+        "description": "Asi se hizo SCARY MOVIE 5 (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "Vn1uwEiTfMM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Scary movie 5 - Trailer final en español"
+      },
+      {
+        "source": "-2juYFzh7MU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "UTAxAVeUHog",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "rBSHBWA12EI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "'Scary Lives' TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2qH9-9u8BeQ",
+        "title": "Making Of — Scary Movie 5 (Entrevistas)",
+        "description": "Asi se hizo SCARY MOVIE 5 (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "Vn1uwEiTfMM",
+        "title": "Scary movie 5 - Trailer final en español"
+      },
+      {
+        "ytId": "-2juYFzh7MU",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "UTAxAVeUHog",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "rBSHBWA12EI",
+        "title": "'Scary Lives' TV Spot"
+      }
+    ]
+  }
+}

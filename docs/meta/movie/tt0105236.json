@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0105236",
+    "type": "movie",
+    "name": "Reservoir Dogs",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hxmJqXFFnXLlvPIdCW2k3UGLCgZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jwt159hXWA9Q5xpBo8hWb3zwLi7.jpg",
+    "releaseInfo": "1992",
+    "description": "Una banda organizada formada por seis individuos es contratada para dar un golpe. Anteriormente varios de los miembros no se conocían entre sí, por lo que entre ellos usan nombres en clave. El objetivo: atracar una empresa para llevarse unos diamantes. Pero, antes de que suene la alarma, la policía ya está allí. Algunos mueren en el atraco, y el resto se reúne en el lugar convenido.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0105236",
+    "trailers": [
+      {
+        "source": "ppjNnQo4ARE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Reservoir Dogs (Entrevistas)",
+        "description": "Entrevistando al equipo y amigos de Tarantino para hablar de RESERVOIR DOGS (Subtitulado al español)"
+      },
+      {
+        "source": "KlDJKZ8kJ-A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer"
+      },
+      {
+        "source": "2KLZ4fSXtgI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Park Circus Trailer"
+      },
+      {
+        "source": "zrkgS8GYjoY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K UHD + Blu-ray Limited Edition Large Lenticular Hardbox Trailer"
+      },
+      {
+        "source": "azwAJYpnKzQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Opening Credits"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ppjNnQo4ARE",
+        "title": "Making Of — Reservoir Dogs (Entrevistas)",
+        "description": "Entrevistando al equipo y amigos de Tarantino para hablar de RESERVOIR DOGS (Subtitulado al español)"
+      },
+      {
+        "ytId": "KlDJKZ8kJ-A",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "2KLZ4fSXtgI",
+        "title": "Official Park Circus Trailer"
+      },
+      {
+        "ytId": "zrkgS8GYjoY",
+        "title": "4K UHD + Blu-ray Limited Edition Large Lenticular Hardbox Trailer"
+      },
+      {
+        "ytId": "azwAJYpnKzQ",
+        "title": "Opening Credits"
+      }
+    ]
+  }
+}

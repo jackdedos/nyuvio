@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt1323045",
+    "type": "movie",
+    "name": "Bajo cero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pm9GX8TUtrr5LreiqYUa012Wisp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vD1yKObsRS2cvpmtuaCaMhr4zxe.jpg",
+    "releaseInfo": "2010",
+    "description": "Tres locos por el snowboard van en el telesilla de una estación de esquí ambicionando la última bajada por la ladera antes de marchar a casa. De pronto, el telesilla se detiene por completo. Ni un alma alrededor. Todo empeora cuando las luces de la estación se apagan para no encenderse de nuevo hasta el próximo fin de semana. Entonces tendrán que hacer cosas impensables para poder sobrevivir a una muerte segura por congelación. Pero además, pronto se darán cuenta de que el frío no es su peor enemigo.",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt1323045",
+    "trailers": [
+      {
+        "source": "eMVutbP-ldA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bajo cero",
+        "description": "Asi se hizo FROZEN : BAJO CERO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "tebjF7YuBpk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Bajo Cero (Frozen) - Trailer"
+      },
+      {
+        "source": "5cZPZ7dwvZk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "FROZEN Theatrical Trailer (2010)"
+      },
+      {
+        "source": "GiUNsDVjCbo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "FROZEN - Trailer"
+      },
+      {
+        "source": "biFCPU34pEE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "FROZEN - TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eMVutbP-ldA",
+        "title": "Making Of — Bajo cero",
+        "description": "Asi se hizo FROZEN : BAJO CERO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "tebjF7YuBpk",
+        "title": "Bajo Cero (Frozen) - Trailer"
+      },
+      {
+        "ytId": "5cZPZ7dwvZk",
+        "title": "FROZEN Theatrical Trailer (2010)"
+      },
+      {
+        "ytId": "GiUNsDVjCbo",
+        "title": "FROZEN - Trailer"
+      },
+      {
+        "ytId": "biFCPU34pEE",
+        "title": "FROZEN - TV Spot"
+      }
+    ]
+  }
+}

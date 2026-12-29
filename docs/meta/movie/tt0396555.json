@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt0396555",
+    "type": "movie",
+    "name": "Descubriendo a los Robinsons",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qIoHO9lAZlqasvwDLeMLc3nlReR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AsWuvFnzgmG6kZMIpJO7HZpvYRB.jpg",
+    "releaseInfo": "2007",
+    "description": "Cuando Lewis conoce a un misterioso chico que viene del futuro llamado Wilbur Robinson, ambos harán un viaje en el tiempo donde Lewis descubre el asombroso secreto de la familia Robinson.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0396555",
+    "trailers": [
+      {
+        "source": "Ab8QUMEDRXE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Descubriendo a los Robinsons",
+        "description": "Asi se hizo DESCUBRIENDO A LOS ROBINSONS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "S396-fnLldk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Meet The Robinsons Movie Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ab8QUMEDRXE",
+        "title": "Making Of — Descubriendo a los Robinsons",
+        "description": "Asi se hizo DESCUBRIENDO A LOS ROBINSONS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "S396-fnLldk",
+        "title": "Meet The Robinsons Movie Trailer"
+      }
+    ]
+  }
+}

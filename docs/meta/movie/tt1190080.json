@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1190080",
+    "type": "movie",
+    "name": "2012",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gWE2GIrIqqf1OLV2Talxph11MC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4P71rDf6roxVskbvdcbNayVMpXd.jpg",
+    "releaseInfo": "2009",
+    "description": "El geólogo Adrian Helmsley, descubre de que el núcleo de la Tierra se está calentando. Teme que la corteza se vuelva inestable, coincidiendo con las predicciones mayas del fin del mundo. Entre tanto, los líderes del mundo \"venden\" plazas para escapar del cataclismo. El escritor Curtis Jackson tropieza con esa información... y luchará por salvar a su familia mientras el suelo se hunde bajo sus pies, y los terremotos y las erupciones volcánicas destruyen el mundo tal y como lo conocemos.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt1190080",
+    "trailers": [
+      {
+        "source": "xEvWtLVDr7c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 2012",
+        "description": "Asi se hizo 2012 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "CcSf1whgEJo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "2012 - Trailer Español"
+      },
+      {
+        "source": "ce0N3TEcFw0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      },
+      {
+        "source": "rvI66Xaj9-o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      },
+      {
+        "source": "sFXGrTng0gQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xEvWtLVDr7c",
+        "title": "Making Of — 2012",
+        "description": "Asi se hizo 2012 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "CcSf1whgEJo",
+        "title": "2012 - Trailer Español"
+      },
+      {
+        "ytId": "ce0N3TEcFw0",
+        "title": "Trailer #2"
+      },
+      {
+        "ytId": "rvI66Xaj9-o",
+        "title": "UK Trailer"
+      },
+      {
+        "ytId": "sFXGrTng0gQ",
+        "title": "Trailer #1"
+      }
+    ]
+  }
+}

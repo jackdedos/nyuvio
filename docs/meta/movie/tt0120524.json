@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0120524",
+    "type": "movie",
+    "name": "Wishmaster",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4BwP7ruojwdGr73iD9UWKSA7M19.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y5uIU4LMXPpINIpTDT6ry1lu9P4.jpg",
+    "releaseInfo": "1997",
+    "description": "Hace tiempo, cuando Dios creó los cielos y la Tierra, también creó un lugar lleno de criaturas demoníacas a las que llamó Djinn. Ahora, los Djinn han logrado escapar de sus confines en respuesta a los deseos de un humano. Torciendo sus sueños horrorosamente, el líder de los Djinn deja un sendero de sangre y asesinato mientras espera su oportunidad de entrar en nuestro mundo... una oportunidad que sólo llegará si quien los ha liberado utiliza sus tres deseos.",
+    "genres": [
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0120524",
+    "trailers": [
+      {
+        "source": "JZVJZ_iD4YI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Wishmaster",
+        "description": "Asi se hizo WISHMASTER (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "dbbUSeXxc_A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Wishmaster (1997) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JZVJZ_iD4YI",
+        "title": "Making Of — Wishmaster",
+        "description": "Asi se hizo WISHMASTER (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "dbbUSeXxc_A",
+        "title": "Wishmaster (1997) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

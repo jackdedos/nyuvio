@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0187696",
+    "type": "movie",
+    "name": "Anatomía",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eWiS9ROrhfaKLv6XhEoV0aowopv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6OzOuU2JE0lm11p0UEUm3dCiH3L.jpg",
+    "releaseInfo": "2000",
+    "description": "Paula Henning es una estudiante de medicina que consigue una plaza en una prestigiosa escuela médica de Heidelberg. Hija de un simple médico de cabecera, prefiere ser conocida por sí misma y no por su prestigioso abuelo. En la clase inaugural, el profesor Grombek les asegura que la mitad de ellos no llegará a final de curso, pero no por motivos académicos.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0187696",
+    "trailers": [
+      {
+        "source": "dGZZXBVPFeU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Anatomía",
+        "description": "Asi se hizo ANATOMIA (2000) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "0nXtQ5QIF6o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Anatomy ≣ 2000 ≣ Trailer ≣ Remastered"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dGZZXBVPFeU",
+        "title": "Making Of — Anatomía",
+        "description": "Asi se hizo ANATOMIA (2000) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "0nXtQ5QIF6o",
+        "title": "Anatomy ≣ 2000 ≣ Trailer ≣ Remastered"
+      }
+    ]
+  }
+}

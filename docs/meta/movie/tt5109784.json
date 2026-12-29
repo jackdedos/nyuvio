@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt5109784",
+    "type": "movie",
+    "name": "Madre!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bKqXhnc9gCF3Zp24kySVV3jzavc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2wS8pMZgvzq7kaZb5LHX54poQnA.jpg",
+    "releaseInfo": "2017",
+    "description": "A una mujer (Jennifer Lawrence) le pilla por sorpresa que su marido (Javier Bardem) deje entrar en casa a unas personas a las que no había invitado. Poco a poco el comportamiento de su marido va siendo más extraño, y ella empieza a estresarse y a intentar echar a todo el mundo.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt5109784",
+    "trailers": [
+      {
+        "source": "JzoMVDq2luw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Madre!",
+        "description": "Asi se hizo MADRE (2017) de Darren Aronofsky (Making Of subtitulado al español)"
+      },
+      {
+        "source": "4XpK3NqkqY0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Madre! | Tráiler 1"
+      },
+      {
+        "source": "I26TtPhtqqY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "experience"
+      },
+      {
+        "source": "IOuM3hiiKe4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "wife"
+      },
+      {
+        "source": "XpICoc65uh0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "official trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JzoMVDq2luw",
+        "title": "Making Of — Madre!",
+        "description": "Asi se hizo MADRE (2017) de Darren Aronofsky (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "4XpK3NqkqY0",
+        "title": "Madre! | Tráiler 1"
+      },
+      {
+        "ytId": "I26TtPhtqqY",
+        "title": "experience"
+      },
+      {
+        "ytId": "IOuM3hiiKe4",
+        "title": "wife"
+      },
+      {
+        "ytId": "XpICoc65uh0",
+        "title": "official trailer"
+      }
+    ]
+  }
+}

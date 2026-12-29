@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2139881",
+    "type": "movie",
+    "name": "Casi imposible",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d5SjdpTAyn0zLzJYSAJ1AzosHh8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jYnQgKYACzQ06gRf15hRbyRkQsp.jpg",
+    "releaseInfo": "2019",
+    "description": "Cuando Fred Flarsky (Seth Rogen) se reencuentra inesperadamente con el primer amor de su vida, que ahora es una de las mujeres más influyentes del mundo, Charlotte Field (Charlize Theron), logra llamar su atención gracias a su peculiar sentido del humor y a su visión idealista del mundo y de la política. Mientras se prepara para aspirar a la presidencia del país, Charlotte contrata a Fred para que sea el encargado de escribir sus discursos. Sin embargo, Fred se va a encontrar como un pez fuera del agua en el equipo de élite de Charlotte.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt2139881",
+    "trailers": [
+      {
+        "source": "4rVsZICLazg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Casi imposible",
+        "description": "Asi se hizo CASI IMPOSIBLE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "JkFZ2sX9pxw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Casi imposible - Trailer español (HD)"
+      },
+      {
+        "source": "p5N8H8HqnXc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Long Shot (2019 Movie) Official Trailer “Unexpected” – Seth Rogen, Charlize Theron"
+      },
+      {
+        "source": "pHU_B-NYphs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Long Shot (2019 Movie) New Trailer \"Green Band\" – Seth Rogen, Charlize Theron"
+      },
+      {
+        "source": "jTdr445vnDo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Long Shot (2019 Movie) New Trailer – Seth Rogen, Charlize Theron"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4rVsZICLazg",
+        "title": "Making Of — Casi imposible",
+        "description": "Asi se hizo CASI IMPOSIBLE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "JkFZ2sX9pxw",
+        "title": "Casi imposible - Trailer español (HD)"
+      },
+      {
+        "ytId": "p5N8H8HqnXc",
+        "title": "Long Shot (2019 Movie) Official Trailer “Unexpected” – Seth Rogen, Charlize Theron"
+      },
+      {
+        "ytId": "pHU_B-NYphs",
+        "title": "Long Shot (2019 Movie) New Trailer \"Green Band\" – Seth Rogen, Charlize Theron"
+      },
+      {
+        "ytId": "jTdr445vnDo",
+        "title": "Long Shot (2019 Movie) New Trailer – Seth Rogen, Charlize Theron"
+      }
+    ]
+  }
+}

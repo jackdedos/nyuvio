@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1961175",
+    "type": "movie",
+    "name": "American Assassin",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aCETMxBqd4h0Uq3R2ImntL2hrra.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wb78lmqAXsUVG84xrmAOJBfgZHr.jpg",
+    "releaseInfo": "2017",
+    "description": "Adaptación cinematográfica de la novela homónima de Vince Flynnm, cuya trama presenta a Mitch Rapp, un estudiante ejemplar que, tras la terrible muerte de su novia en una playa a manos de unos terorristas, decide cambiar el rumbo de su vida y dedicarse a la caza de esta clase de delincuentes. Un año más tarde, entra en las filas de la CIA, institución en la que estará a las órdenes de su mentor, Stan Hurley.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt1961175",
+    "trailers": [
+      {
+        "source": "QJovL4Rmq6I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — American Assassin (Entrevistas)",
+        "description": "Asi se hizo AMERICAN ASSASSIN (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "2zdGcPdtfrc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "AMERICAN ASSASSIN - Tráiler - Estreno 3 de noviembre"
+      },
+      {
+        "source": "OLSyJT4y_I8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "D9iWGcx4krg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Restricted Trailer"
+      },
+      {
+        "source": "VW0PrPgI8F8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AMERICAN ASSASSIN New Trailer 3 (Extended) 2017"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QJovL4Rmq6I",
+        "title": "Making Of — American Assassin (Entrevistas)",
+        "description": "Asi se hizo AMERICAN ASSASSIN (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "2zdGcPdtfrc",
+        "title": "AMERICAN ASSASSIN - Tráiler - Estreno 3 de noviembre"
+      },
+      {
+        "ytId": "OLSyJT4y_I8",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "D9iWGcx4krg",
+        "title": "Official Restricted Trailer"
+      },
+      {
+        "ytId": "VW0PrPgI8F8",
+        "title": "AMERICAN ASSASSIN New Trailer 3 (Extended) 2017"
+      }
+    ]
+  }
+}

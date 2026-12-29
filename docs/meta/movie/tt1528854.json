@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt1528854",
+    "type": "movie",
+    "name": "Padres por desigual",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/stFOBXXoEMeGm7S5z7nTNGXJZ4G.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4kui3QA55M2ZOmBgoRlrYj5MSlK.jpg",
+    "releaseInfo": "2015",
+    "description": "Brad Taggart, un ejecutivo que acaba de casarse, intenta por todos los medios ganarse el afecto de los hijos de Sarah, pero le resulta muy difícil porque los niños echan mucho de menos a su padre. Las cosas se pondrán peor con el regreso de Dusty, ex marido de Sarah y padre de los dos niños. Entre ellos surge una fuerte rivalidad: uno intenta integrarse en su nueva familia, el otro pretende reconquistar a su ex esposa y a sus hijos.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt1528854",
+    "trailers": [
+      {
+        "source": "Yopa0j37Sj4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Padres por desigual",
+        "description": "Asi se hizo PADRES POR DESIGUAL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1TnuRgnn40k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Padres Por Desigual | Trailer definitivo | Paramount Pictures Spain"
+      },
+      {
+        "source": "arhMMJx7tCU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "TUliGD5Ey1U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Will Ferrell and Mark Wahlberg Find the Perfect Christmas Tree"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Yopa0j37Sj4",
+        "title": "Making Of — Padres por desigual",
+        "description": "Asi se hizo PADRES POR DESIGUAL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1TnuRgnn40k",
+        "title": "Padres Por Desigual | Trailer definitivo | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "arhMMJx7tCU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "TUliGD5Ey1U",
+        "title": "Will Ferrell and Mark Wahlberg Find the Perfect Christmas Tree"
+      }
+    ]
+  }
+}

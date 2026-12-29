@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt0227445",
+    "type": "movie",
+    "name": "The Score (Un golpe maestro)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5iBPMjYayPmQwWkDO4aBMhbFaa7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tCBcuOw60wjzLvg9oJdZKlBn1nG.jpg",
+    "releaseInfo": "2001",
+    "description": "Nick Wells (Robert De Niro), un famoso ladrón de guante blanco, ha decidido dejar para siempre su vida criminal y dedicarse a lo que realmente le interesa: su club de Jazz y su novia Diane (Angela Bassett). Pero Max (Marlon Brando) -su amigo, cómplice y socio- tiene otros planes para él: realizar su último golpe, un golpe maestro... Entrar en el edificio de Aduanas de Montreal y robar una obra de arte valorada en varios millones de dólares. Para ejecutar el plan necesitan la ayuda de Jackie Teller (Edward Norton), un joven y agresivo ladrón de mucho talento, experto en sistemas de alarma.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense",
+      "Misterio",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0227445",
+    "trailers": [
+      {
+        "source": "_AzMS7cOCNc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Score (Un golpe maestro)",
+        "description": "Asi se hizo THE SCORE (UN GOLPE MAESTRO) (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "8W1D_D7ZG8o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Score (2001) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_AzMS7cOCNc",
+        "title": "Making Of — The Score (Un golpe maestro)",
+        "description": "Asi se hizo THE SCORE (UN GOLPE MAESTRO) (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "8W1D_D7ZG8o",
+        "title": "The Score (2001) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

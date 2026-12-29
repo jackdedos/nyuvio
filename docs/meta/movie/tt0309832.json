@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0309832",
+    "type": "movie",
+    "name": "Maléfique",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2Ypfs4yETjYlfPzHCQSMv0nK1Lw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1hUp9RxrVoG9Nbzhak2nHDdzvVt.jpg",
+    "releaseInfo": "2003",
+    "description": "En lo profundo de una gótica prisión tiene lugar un drama satánico cuando cuatro reclusos juegan con magia negra en su desesperado esfuerzo de fugarse. Liderados por Carrére, un empresario condenado por fraude, descubrirán un libro oculto en su celda durante el último siglo. El libro contiene numerosos hechizos de ocultismo y los presos no perderán la oportunidad de encontrar una salida. Como en una ópera negra, trabajarán con encantamientos y rituales, intentado descifrar las consecuencias sobrenaturales de los hechizos mientras se hunden en el oscuro desconocido. Si hay una lección que aprenderán, es que la magia negra no funciona especialmente bien en mano de novatos… (FILMAFFINITY)",
+    "genres": [
+      "Fantasía",
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0309832",
+    "trailers": [
+      {
+        "source": "f0HWZP7WmWA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Maléfique",
+        "description": "Asi se hizo MALEFIQUE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "D6e2UaE4fps",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Maléfique (2003) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f0HWZP7WmWA",
+        "title": "Making Of — Maléfique",
+        "description": "Asi se hizo MALEFIQUE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "D6e2UaE4fps",
+        "title": "Maléfique (2003) - Trailer"
+      }
+    ]
+  }
+}

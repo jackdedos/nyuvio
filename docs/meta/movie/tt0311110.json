@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0311110",
+    "type": "movie",
+    "name": "Cosas de familia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fO5uDrdX6BHOJkc6sDGWNaWLz3Q.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u42S6M2yca5czyRLu5YRE886PTw.jpg",
+    "releaseInfo": "2003",
+    "description": "A Alex Gromberg (Michael Douglas) no le resulta nada fácil ejercer el delicado papel de padre, hijo y marido. Intenta evitar los errores de su padre y aceptar los que ya ha cometido con sus hijos. Su mujer (Bernadette Peters), es una psicóloga que intenta hallar el equilibrio entre la vida profesional y familiar. Mitchell Gromberg (Kirk Douglas), el abuelo, es un prestigioso abogado de Nueva York ya jubilado. Su mujer Evelyn (Diana Douglas) es la esposa entregada que le ha servido siempre de apoyo moral y ha suavizado la conflictiva relación entre Alex y su padre. Asher Gromberg (Cameron Douglas), el hijo mayor de Alex. es un joven bastante irresponsable. Eli (Rory Culkin), el hijo de once años, es el más maduro de los hombres de la familia Gromberg. Tres generaciones de una familia americana cada una de las cuales vive a su aire.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0311110",
+    "trailers": [
+      {
+        "source": "fm-drh0fZD0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cosas de familia",
+        "description": "KIRK DOUGLAS y MICHAEL DOUGLAS hablando de COSAS DE FAMILIA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "MjBy15Th-PE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "It Runs in the Family Official Trailer #1 - Kirk Douglas Movie (2003) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fm-drh0fZD0",
+        "title": "Making Of — Cosas de familia",
+        "description": "KIRK DOUGLAS y MICHAEL DOUGLAS hablando de COSAS DE FAMILIA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "MjBy15Th-PE",
+        "title": "It Runs in the Family Official Trailer #1 - Kirk Douglas Movie (2003) HD"
+      }
+    ]
+  }
+}

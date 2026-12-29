@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0071853",
+    "type": "movie",
+    "name": "Los caballeros de la mesa cuadrada y sus locos seguidores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sbxnHlkHSeffxwzPhnfwd42ojqQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1KgXxv6tHXOnakqYvMPvFwYKWiw.jpg",
+    "releaseInfo": "1975",
+    "description": "El rey Arturo y sus caballeros reciben un encargo divino: partir en búsqueda del Santo Grial, para lo cual deberán luchar contra enemigos muy diversos: malignos caballeros rivales, bestias sanguinarias (que solo son visibles como dibujo animado), groseros caballeros franceses fortificando un castillo en Inglaterra, brujas, adivinos mefistofélicos, Scotland Yard, y hasta un conejo asesino y carnívoro (que muere destruido por una cómica reliquia traída de las Cruzadas: la \"Santa Granada de Mano de Antioquia\").",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0071853",
+    "trailers": [
+      {
+        "source": "5CBzB9U__UI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los caballeros de la mesa cuadrada y sus locos seguidores",
+        "description": "Asi se hizo LOS CABALLEROS DE LA MESA CUADRADA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "4b52A3sKz-I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer Fall 2023"
+      },
+      {
+        "source": "67yCrKqAPQk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer [FHD]"
+      },
+      {
+        "source": "LRWJxhP-9n4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Monty Python and the Holy Grail ≣ 1975 ≣ DVD trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5CBzB9U__UI",
+        "title": "Making Of — Los caballeros de la mesa cuadrada y sus locos seguidores",
+        "description": "Asi se hizo LOS CABALLEROS DE LA MESA CUADRADA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "4b52A3sKz-I",
+        "title": "Trailer Fall 2023"
+      },
+      {
+        "ytId": "67yCrKqAPQk",
+        "title": "Original Trailer [FHD]"
+      },
+      {
+        "ytId": "LRWJxhP-9n4",
+        "title": "Monty Python and the Holy Grail ≣ 1975 ≣ DVD trailer"
+      }
+    ]
+  }
+}

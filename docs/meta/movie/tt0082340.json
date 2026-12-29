@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0082340",
+    "type": "movie",
+    "name": "1997: Rescate en Nueva York",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xuaGAc03ajytR8SKaWHNBdh84cC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vsIpYIa23bi5beLReFtgtIROS2N.jpg",
+    "releaseInfo": "1981",
+    "description": "Es el año 1997. Debido al crecimiento  de la criminalidad, Estados Unidos ha convertido la gran ciudad de Nueva York en una prisión de máxima seguridad, donde los presos están encerrados de por vida. Un nuevo prisionero y anterior héroe de guerra, Serpiente Plissken, es elegido a cambio le devolverle su libertad, para rescatar al Presidente de los Estados Unidos de la isla de Manhattan, después de que un terrorista hiciera caer el avión del Presidente allí.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0082340",
+    "trailers": [
+      {
+        "source": "g1vrn7Ltld0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 1997: Rescate en Nueva York",
+        "description": "Asi se hizo 1997 RESCATE EN NUEVA YORK (Making Of subtitulado en español)"
+      },
+      {
+        "source": "iS-AWBhGBjQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Escape From New York Theatrical Trailer"
+      },
+      {
+        "source": "L08ez2HhMFE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Escape From New York Teaser Trailer 2"
+      },
+      {
+        "source": "TTejRhfIFXs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Escape From New York Teaser Trailer 1"
+      },
+      {
+        "source": "bqT09APfNKI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g1vrn7Ltld0",
+        "title": "Making Of — 1997: Rescate en Nueva York",
+        "description": "Asi se hizo 1997 RESCATE EN NUEVA YORK (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "iS-AWBhGBjQ",
+        "title": "Escape From New York Theatrical Trailer"
+      },
+      {
+        "ytId": "L08ez2HhMFE",
+        "title": "Escape From New York Teaser Trailer 2"
+      },
+      {
+        "ytId": "TTejRhfIFXs",
+        "title": "Escape From New York Teaser Trailer 1"
+      },
+      {
+        "ytId": "bqT09APfNKI",
+        "title": "Official Trailer #2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0050598",
+    "type": "movie",
+    "name": "Un rey en Nueva York",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1mAzXMAPMcvNLsEVce0CNd7rRRP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fncQ9zRFPoBF9BxSEuxTEAomssP.jpg",
+    "releaseInfo": "1957",
+    "description": "Shahdov, rey de Estrovia, tiene que huir precipitadamente de su país al estallar una revolución. Llega a los Estados Unidos sin recursos económicos, pero una joven publicista de televisión Le sugiere que protagonice algunos anuncios, aunque no parece la persona más adecuada para este trabajo.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0050598",
+    "trailers": [
+      {
+        "source": "qr0GwbNMFmw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un rey en Nueva York (Parte 1/2)",
+        "description": "Asi se hizo UN REY EN NUEVA YORK - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "source": "itXVQObmBOY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un rey en Nueva York (Parte 2/2)",
+        "description": "Asi se hizo UN REY EN NUEVA YORK - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "source": "uF4jTT1t2hU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A King in New York ≣ 1957 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qr0GwbNMFmw",
+        "title": "Making Of — Un rey en Nueva York (Parte 1/2)",
+        "description": "Asi se hizo UN REY EN NUEVA YORK - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "itXVQObmBOY",
+        "title": "Making Of — Un rey en Nueva York (Parte 2/2)",
+        "description": "Asi se hizo UN REY EN NUEVA YORK - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "uF4jTT1t2hU",
+        "title": "A King in New York ≣ 1957 ≣ Trailer"
+      }
+    ]
+  }
+}

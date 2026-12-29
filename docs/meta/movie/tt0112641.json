@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0112641",
+    "type": "movie",
+    "name": "Casino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7x8lsyTB0G7OrLzQ7qxt3ywQ4OY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
+    "releaseInfo": "1995",
+    "description": "Las Vegas, 1973. Sam \"Ace\" Rothstein, un profesional de las apuestas, es el eficaz director de un importante casino que pertenece a un grupo de mafiosos. Su misión es controlar el funcionamiento del negocio y garantizar que la corriente de dinero que va a parar a manos de sus jefes siga fluyendo. Las Vegas es un lugar ideal para millonarios y políticos, pero es también lugar de paso de tahúres, prestamistas, traficantes de drogas y matones. Un día el violento Nicky Santoro, al que sus jefes han encargado que cuide de Sam, llega a Las Vegas con la intención de quedarse.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0112641",
+    "trailers": [
+      {
+        "source": "r5zKAypjKRM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Casino (Parte 1/2)",
+        "description": "Asi se hizo CASINO de SCORSESE - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "RiBsUTcOMG0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Casino (Parte 2/2)",
+        "description": "Asi se hizo CASINO de SCORSESE - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "aFP8CjozpkY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Casino (1995) Trailer español HD"
+      },
+      {
+        "source": "znde2PAq8hI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Casino - Trailer Español (1995)"
+      },
+      {
+        "source": "zFUKn_75m1o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "x6QssutxoO4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ginger Freaks Out on Sam"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "r5zKAypjKRM",
+        "title": "Making Of — Casino (Parte 1/2)",
+        "description": "Asi se hizo CASINO de SCORSESE - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "RiBsUTcOMG0",
+        "title": "Making Of — Casino (Parte 2/2)",
+        "description": "Asi se hizo CASINO de SCORSESE - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "aFP8CjozpkY",
+        "title": "Casino (1995) Trailer español HD"
+      },
+      {
+        "ytId": "znde2PAq8hI",
+        "title": "Casino - Trailer Español (1995)"
+      },
+      {
+        "ytId": "zFUKn_75m1o",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "x6QssutxoO4",
+        "title": "Ginger Freaks Out on Sam"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0085959",
+    "type": "movie",
+    "name": "El sentido de la vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tlM66Ms9pCo89W3TzEPk6mKloAj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eIcJq4QDmToJeu4g6fS4iLPKY8n.jpg",
+    "releaseInfo": "1983",
+    "description": "Conjunto de episodios que muestran de forma disparatada los momentos más importantes del ciclo de la vida. Desde el nacimiento a la muerte, pasando por asuntos como la filosofía, la historia o la medicina, todo tratado con el inconfundible humor de los populares cómicos ingleses.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0085959",
+    "trailers": [
+      {
+        "source": "Qw0DYIilGyw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El sentido de la vida (Parte 1/2)",
+        "description": "Asi se hizo MONTY PYTHON - EL SENTIDO DE LA VIDA - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "cNBD2m2LQmA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El sentido de la vida (Parte 2/2)",
+        "description": "Asi se hizo MONTY PYTHON - EL SENTIDO DE LA VIDA - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Q1oQwQ9RAsg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Monty Python's The Meaning Of Life in 4K Ultra HD | The Gift of War | Extended Preview"
+      },
+      {
+        "source": "_YruT2ROEUc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Monty Python's The Meaning of Life | The Miracle of Birth"
+      },
+      {
+        "source": "wMJ24QwHdCY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Meaning of Life (1983) ORIGINAL TRAILER [HQ]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Qw0DYIilGyw",
+        "title": "Making Of — El sentido de la vida (Parte 1/2)",
+        "description": "Asi se hizo MONTY PYTHON - EL SENTIDO DE LA VIDA - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "cNBD2m2LQmA",
+        "title": "Making Of — El sentido de la vida (Parte 2/2)",
+        "description": "Asi se hizo MONTY PYTHON - EL SENTIDO DE LA VIDA - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Q1oQwQ9RAsg",
+        "title": "Monty Python's The Meaning Of Life in 4K Ultra HD | The Gift of War | Extended Preview"
+      },
+      {
+        "ytId": "_YruT2ROEUc",
+        "title": "Monty Python's The Meaning of Life | The Miracle of Birth"
+      },
+      {
+        "ytId": "wMJ24QwHdCY",
+        "title": "The Meaning of Life (1983) ORIGINAL TRAILER [HQ]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0214529",
+    "type": "movie",
+    "name": "La máscara del faraón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iC2YbbRQi9wfp7XwYzQCGtBjKJV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cJEGLh6N2OpLE8Gv6ZmeEk1g0kv.jpg",
+    "releaseInfo": "2001",
+    "description": "Una colección de objetos procedentes de una excavación arqueológica en Egipto se deposita en el famoso museo del Louvre en París, y mientras los expertos utilizan un escáner láser para determinar la edad de un sarcófago, un espíritu fantasmagórico se escapa y se abre camino hacia el sistema eléctrico del museo.",
+    "genres": [
+      "Fantasía",
+      "Misterio"
+    ],
+    "imdbRating": "4.6",
+    "imdb_id": "tt0214529",
+    "trailers": [
+      {
+        "source": "wurYGB4g2oo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La máscara del faraón",
+        "description": "Asi se hizo LA MASCARA DEL FARAON (Making Of con DOBLAJE en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wurYGB4g2oo",
+        "title": "Making Of — La máscara del faraón",
+        "description": "Asi se hizo LA MASCARA DEL FARAON (Making Of con DOBLAJE en español)"
+      }
+    ]
+  }
+}

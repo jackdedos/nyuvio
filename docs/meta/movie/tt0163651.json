@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0163651",
+    "type": "movie",
+    "name": "American Pie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sMG6u3qypPpru6GNV05WC3DdtfB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cvH1gNIMRITdLzoWv1HNAbRyH3n.jpg",
+    "releaseInfo": "1999",
+    "description": "Una legión de jóvenes inexpertos están intentando apuntarse un tanto con el sexo opuesto. Jim es como cualquier otro chico de su edad, un joven sano y vigoroso que también resulta ser virgen, el principal motivo de su galopante desesperación. Desde que sus padres le sorprendieron viendo películas pornográficas, las cosas han ido a peor. En casa, su bienintencionado padre extiende un celo mortificador en todo lo referente a la educación sexual de su hijo; en el colegio, las cosas no van mucho mejor: sus experiencias con una belleza perteneciente a un programa de intercambio tienen toda la pinta de fracasar. Así que su último recurso se llama Michelle, una integrante de la banda de música que resulta ser todo un prodigio.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0163651",
+    "trailers": [
+      {
+        "source": "FK71oe__31g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — American Pie (Entrevistas + Rodaje)",
+        "description": "Asi se hizo AMERICAN PIE (Entrevistas + Detrás de las cámaras subtituladas al español)"
+      },
+      {
+        "source": "_ULIV2sRSvk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "American Pie (Official Trailer) Tu Primera Vez (1999) HQ"
+      },
+      {
+        "source": "FfnLX1kXvCo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "American Pie, Trailer en español"
+      },
+      {
+        "source": "YXd7ruWo9Gg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Sithad108Og",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Red Band Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FK71oe__31g",
+        "title": "Making Of — American Pie (Entrevistas + Rodaje)",
+        "description": "Asi se hizo AMERICAN PIE (Entrevistas + Detrás de las cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "_ULIV2sRSvk",
+        "title": "American Pie (Official Trailer) Tu Primera Vez (1999) HQ"
+      },
+      {
+        "ytId": "FfnLX1kXvCo",
+        "title": "American Pie, Trailer en español"
+      },
+      {
+        "ytId": "YXd7ruWo9Gg",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Sithad108Og",
+        "title": "Red Band Trailer"
+      }
+    ]
+  }
+}

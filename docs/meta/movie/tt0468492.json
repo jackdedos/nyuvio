@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0468492",
+    "type": "movie",
+    "name": "The Host",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i7nBba1XE6hVLzZZnGBkorkupBa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m0wczZyNfWpu5q9wNuhFUGGiLxG.jpg",
+    "releaseInfo": "2006",
+    "description": "Los habitantes de Seúl observan sorprendidos un extraño objeto que cuelga de un puente sobre el río Han. El objeto es, en realidad, una monstruosa criatura mutante que al despertar devora a todo aquel que se cruza en su camino. En medio de tanto horror, la criatura mutante rapta a la hija del dueño de un quiosco que vive felizmente a la orilla del río. Mientras el ejército fracasa una y otra vez en sus intentos de destruir al monstruo, este hombrecillo anónimo y su familia intentan recuperar a su hija.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0468492",
+    "trailers": [
+      {
+        "source": "Nxpm43wYkqE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Host",
+        "description": "Asi se hizo THE HOST de Bong Joon Ho (2006) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "jDmbIm3gCUk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Host - Tráiler español"
+      },
+      {
+        "source": "0Zq5fL6BQjw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer | 4K Restoration [Subtitled]"
+      },
+      {
+        "source": "xrLY0wO06l4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Australian Trailer"
+      },
+      {
+        "source": "1HRTy26s4hw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Nxpm43wYkqE",
+        "title": "Making Of — The Host",
+        "description": "Asi se hizo THE HOST de Bong Joon Ho (2006) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "jDmbIm3gCUk",
+        "title": "The Host - Tráiler español"
+      },
+      {
+        "ytId": "0Zq5fL6BQjw",
+        "title": "Official Trailer | 4K Restoration [Subtitled]"
+      },
+      {
+        "ytId": "xrLY0wO06l4",
+        "title": "Official Australian Trailer"
+      },
+      {
+        "ytId": "1HRTy26s4hw",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

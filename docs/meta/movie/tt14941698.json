@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt14941698",
+    "type": "movie",
+    "name": "Tadeo Jones 3: La Tabla Esmeralda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sK5e1HbxVbvzUuobpVWtaItRSSJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tUBN1paMQ1tmVA5Sjy1ZjPWVsiF.jpg",
+    "releaseInfo": "2022",
+    "description": "A Tadeo le encantaría que sus colegas arqueólogos le aceptasen como a uno más, pero siempre acaba liándola: destroza un sarcófago y desata un conjuro que pone en peligro la vida de sus amigos, Momia, Jeff y Belzoni. Con todos en contra y solo ayudado por Sara, Tadeo emprenderá una huida llena de aventuras, que le llevará de México a Chicago y de París a Egipto, para encontrar la manera de acabar con la maldición de la momia.",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Familia",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt14941698",
+    "trailers": [
+      {
+        "source": "pwLKtMJBi_8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tadeo Jones 3: La Tabla Esmeralda",
+        "description": "Asi se hizo TADEO JONES 3 (Making Of en español)"
+      },
+      {
+        "source": "W1XUBKGSLIg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tadeo Jones 3: La Tabla Esmeralda | Tráiler Oficial | Estreno 26 agosto | Paramount Pictures Spain"
+      },
+      {
+        "source": "t07Nq-NL_jU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pwLKtMJBi_8",
+        "title": "Making Of — Tadeo Jones 3: La Tabla Esmeralda",
+        "description": "Asi se hizo TADEO JONES 3 (Making Of en español)"
+      },
+      {
+        "ytId": "W1XUBKGSLIg",
+        "title": "Tadeo Jones 3: La Tabla Esmeralda | Tráiler Oficial | Estreno 26 agosto | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "t07Nq-NL_jU",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

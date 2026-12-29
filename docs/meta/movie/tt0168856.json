@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0168856",
+    "type": "movie",
+    "name": "¡Socorro, soy un pez!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wjtd9oMMHeJRDxo2iO6tZV0gbWB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yQ0eSp9Cfpixnp1EvFpFWQzKhB5.jpg",
+    "releaseInfo": "2000",
+    "description": "Fly, Stella y Charlie son tres niños traviesos que van a vivir una trepidante aventura al beberse una poción mágica que les convertirá en... ¡peces! A partir de ese momento, en las profundidades del mar, dispondrán de 48 horas para encontrar el antídoto que les permita recuperar su forma humana. Para conseguirlo deberán superar innumerables peligros que pondrán a prueba su valor, su solidaridad y su indestructible sentido de la amistad.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0168856",
+    "trailers": [
+      {
+        "source": "yLgQRe-eG4s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — ¡Socorro, soy un pez!",
+        "description": "Asi se hizo SOCORRO SOY UN PEZ (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "hFqqXmaqaos",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "¡Socorro, soy un pez! (Tráiler Original 2001 Castellano)"
+      },
+      {
+        "source": "eodWgXqQZxE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Help Im A Fish Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yLgQRe-eG4s",
+        "title": "Making Of — ¡Socorro, soy un pez!",
+        "description": "Asi se hizo SOCORRO SOY UN PEZ (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "hFqqXmaqaos",
+        "title": "¡Socorro, soy un pez! (Tráiler Original 2001 Castellano)"
+      },
+      {
+        "ytId": "eodWgXqQZxE",
+        "title": "Help Im A Fish Trailer"
+      }
+    ]
+  }
+}

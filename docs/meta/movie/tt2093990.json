@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt2093990",
+    "type": "movie",
+    "name": "El Niño",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wJt1THSshTQPedR6zC9a4WCzF26.jpg",
+    "releaseInfo": "2014",
+    "description": "Gibraltar, el Estrecho. Apenas 15 kilómetros que separan al continente europeo de África. El lugar idóneo para hacerse de oro o morir en el intento atrapado por las olas. La tarea no es fácil, pues la recompensa no se recibe hasta conseguir hacer llegar la lancha con hachís a la otra orilla, esquivando por supuesto, todos los controles policiales aéreos y marítimos. \"El niño\" y \"El Compi\" saben que el mundo del narcotráfico da mucho dinero y esta es su oportunidad para iniciarse. Llevan toda la vida viviendo de ello, pero es hora de montar su propio negocio.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt2093990",
+    "trailers": [
+      {
+        "source": "oEZCO16A_d8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El Niño",
+        "description": "Asi se hizo EL NIÑO de Daniel Monzón (Making Of)"
+      },
+      {
+        "source": "11kNUtZba1E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Niño - Tráiler"
+      },
+      {
+        "source": "qB2ef_1jcKc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Niño | Tráiler español HD"
+      },
+      {
+        "source": "VnuFKCohNLg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oEZCO16A_d8",
+        "title": "Making Of — El Niño",
+        "description": "Asi se hizo EL NIÑO de Daniel Monzón (Making Of)"
+      },
+      {
+        "ytId": "11kNUtZba1E",
+        "title": "El Niño - Tráiler"
+      },
+      {
+        "ytId": "qB2ef_1jcKc",
+        "title": "El Niño | Tráiler español HD"
+      },
+      {
+        "ytId": "VnuFKCohNLg",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

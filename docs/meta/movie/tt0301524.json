@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0301524",
+    "type": "movie",
+    "name": "El otro lado de la cama",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jdH0phjY6TlOlg1IwSIebmz0PjG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gw108P9cMhSgCw2Efsp7eNWis2U.jpg",
+    "releaseInfo": "2002",
+    "description": "Sonia y Javier viven juntos y son novios desde hace muchos años. Pedro y Paula no viven juntos pero también son novios. Paula le dice a Pedro que se ha enamorado de otro chico, pero no le dice que es Javier, su mejor amigo. La situación de Javier tampoco es fácil: por un lado Paula le pide que sólo sea amigo de Sonia y, por otro, tiene que intentar que Pedro no sepa que es él quien está con Paula. Pero a Pedro eso es lo único que le interesa, tanto que acaba contratando a un estrafalario detective.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0301524",
+    "trailers": [
+      {
+        "source": "dxF_19VojII",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El otro lado de la cama",
+        "description": "Asi se hizo EL OTRO LADO DE LA CAMA (Making Of en castellano)"
+      },
+      {
+        "source": "aP82flj8MmI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El otro lado de la cama Trailer"
+      },
+      {
+        "source": "3LYvBIOvgh4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "El otro lado de la cama Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dxF_19VojII",
+        "title": "Making Of — El otro lado de la cama",
+        "description": "Asi se hizo EL OTRO LADO DE LA CAMA (Making Of en castellano)"
+      },
+      {
+        "ytId": "aP82flj8MmI",
+        "title": "El otro lado de la cama Trailer"
+      },
+      {
+        "ytId": "3LYvBIOvgh4",
+        "title": "El otro lado de la cama Trailer"
+      }
+    ]
+  }
+}

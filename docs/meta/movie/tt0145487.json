@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0145487",
+    "type": "movie",
+    "name": "Spider-Man",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bCDaKZLRkrVVtPNyHxUfKvepW1N.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+    "releaseInfo": "2002",
+    "description": "Peter Parker es un joven y tímido estudiante que vive con su tía May y su tío Ben desde la muerte de sus padres. Un día es mordido por una araña que ha sido modificada genéticamente, descubriendo al día siguiente que posee unos poderes poco habituales: tiene la fuerza y agilidad de una araña.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0145487",
+    "trailers": [
+      {
+        "source": "EdM-l3kdsnk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spider-Man",
+        "description": "Asi se hizo SPIDERMAN de SAM RAIMI (Making Of subtitulado al español)"
+      },
+      {
+        "source": "8vKR8559EMo",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Revive la saga protagonizada por Tobey Maguire"
+      },
+      {
+        "source": "zWT32yFM8bU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Spiderman  - Trailer Español HD"
+      },
+      {
+        "source": "t06RUxPbp_c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "nwyO5Ue6JUQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EdM-l3kdsnk",
+        "title": "Making Of — Spider-Man",
+        "description": "Asi se hizo SPIDERMAN de SAM RAIMI (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "8vKR8559EMo",
+        "title": "Revive la saga protagonizada por Tobey Maguire"
+      },
+      {
+        "ytId": "zWT32yFM8bU",
+        "title": "Spiderman  - Trailer Español HD"
+      },
+      {
+        "ytId": "t06RUxPbp_c",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "nwyO5Ue6JUQ",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

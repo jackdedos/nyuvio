@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0185183",
+    "type": "movie",
+    "name": "Campo de batalla: La Tierra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fUia7wlYS2B6tMjdcn4LSsWjwAK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sKTTPiNq6tgBpecmoHAvmqG4I4K.jpg",
+    "releaseInfo": "2000",
+    "description": "En el año 3000 ya no existen ciudades ni naciones, la Tierra es un yermo desolado y la raza humana está a punto de extinguirse. Desde hace mil años, una malvada raza de alienígenas, los Psychlo, aniquilaron las defensas terrestres y esclavizaron a los hombres. El joven Jonni Goodboy Tyler parece ser la única esperanza de la humanidad.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "3.3",
+    "imdb_id": "tt0185183",
+    "trailers": [
+      {
+        "source": "gGqCtML5Jlo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Campo de batalla: La Tierra",
+        "description": "Asi se hizo CAMPO DE BATALLA LA TIERRA (Making Of + Breakdown subtitulado al español)"
+      },
+      {
+        "source": "7VbfuehRjpw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 1"
+      },
+      {
+        "source": "8jqxSFn4Uoc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Battlefield Earth (2000) - Trailer HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gGqCtML5Jlo",
+        "title": "Making Of — Campo de batalla: La Tierra",
+        "description": "Asi se hizo CAMPO DE BATALLA LA TIERRA (Making Of + Breakdown subtitulado al español)"
+      },
+      {
+        "ytId": "7VbfuehRjpw",
+        "title": "Trailer 1"
+      },
+      {
+        "ytId": "8jqxSFn4Uoc",
+        "title": "Battlefield Earth (2000) - Trailer HD 1080p"
+      }
+    ]
+  }
+}

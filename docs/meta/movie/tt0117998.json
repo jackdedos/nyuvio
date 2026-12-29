@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0117998",
+    "type": "movie",
+    "name": "Twister",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sqGlDmGDNv8jtUQkPiZx83WbaUd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5oCAo7LFj2x0yByfi5JYirGnK8I.jpg",
+    "releaseInfo": "1996",
+    "description": "Dos grupos de científicos persiguen a las tormentas en busca de conseguir estudiar los comportamientos de los tornados. Ambos compiten por ser los primeros en analizar estos peculiares fenómenos meteorológicos desde dentro de un tornado. Su objetivo es analizar en profundidad la mayor tormenta que caerá sobre Oklahoma en el último medio siglo. En uno de los grupos está Jo Harding, una mujer que, con escasos medios y a punto de divorciarse, tendrá que pedir ayuda a su todavía marido Bill. Este se la da, pero se presenta acompañado de su nueva novia.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0117998",
+    "trailers": [
+      {
+        "source": "nM-Uo5VEQZ4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Twister",
+        "description": "Asi se hizo TWISTER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "beHzfQPaTaw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Ultra HD Official Trailer"
+      },
+      {
+        "source": "QnKguPX9KKk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "FB7haistlIE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "MC6XOwYtVIU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "4K Ultra HD Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nM-Uo5VEQZ4",
+        "title": "Making Of — Twister",
+        "description": "Asi se hizo TWISTER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "beHzfQPaTaw",
+        "title": "4K Ultra HD Official Trailer"
+      },
+      {
+        "ytId": "QnKguPX9KKk",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "FB7haistlIE",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "MC6XOwYtVIU",
+        "title": "4K Ultra HD Extended Preview"
+      }
+    ]
+  }
+}

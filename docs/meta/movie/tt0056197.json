@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0056197",
+    "type": "movie",
+    "name": "El día más largo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/glWepCvby6ve4y8ZhlWxGRikJZt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yt9FIS2Osm97M7w4dLFkBu7YxW8.jpg",
+    "releaseInfo": "1962",
+    "description": "Reconstrucción con todo lujo de detalles de uno de los episodios claves para el desarrollo de la II Guerra Mundial: el desembarco en las playas de Normandía llevado a cabo por las tropas aliadas en junio de 1944.",
+    "genres": [
+      "Bélica",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0056197",
+    "trailers": [
+      {
+        "source": "xWflGTNL1Dc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El día más largo",
+        "description": "Asi se hizo EL DIA MAS LARGO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "nqFn_pM5QxU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Longest Day trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xWflGTNL1Dc",
+        "title": "Making Of — El día más largo",
+        "description": "Asi se hizo EL DIA MAS LARGO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "nqFn_pM5QxU",
+        "title": "The Longest Day trailer"
+      }
+    ]
+  }
+}

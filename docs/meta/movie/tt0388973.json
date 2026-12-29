@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0388973",
+    "type": "movie",
+    "name": "The Girl from Monday",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9eCsRqLyALNbWw5FNX3ALjNDwiW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/78zbtT4Rml9ArE0021FUR0jYqBf.jpg",
+    "releaseInfo": "2005",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "4.2",
+    "imdb_id": "tt0388973",
+    "trailers": [
+      {
+        "source": "i2AW6PTbunU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Girl from Monday",
+        "description": "Asi se hizo THE GIRL FROM MONDAY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "hp2AJSewO0c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The titles to The Girl From Monday (2005)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "i2AW6PTbunU",
+        "title": "Making Of — The Girl from Monday",
+        "description": "Asi se hizo THE GIRL FROM MONDAY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "hp2AJSewO0c",
+        "title": "The titles to The Girl From Monday (2005)"
+      }
+    ]
+  }
+}

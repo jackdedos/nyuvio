@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt12889404",
+    "type": "movie",
+    "name": "Cyrano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/81AlvOm9E8EaXwmAdmdCTV3uTfl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cfDQh8STZvzXtyr1iyb4cXzkLju.jpg",
+    "releaseInfo": "2021",
+    "description": "Un hombre adelantado a su tiempo, Cyrano de Bergerac deslumbra ya sea con feroces juegos de palabras en una justa verbal o con un brillante manejo de la espada en un duelo. Pero, convencido de que su apariencia lo hace indigno del amor de una devota amiga, la luminosa Roxanne, Cyrano aún tiene que declarar sus sentimientos por ella, y Roxanne se ha enamorado, a primera vista, de Christian.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt12889404",
+    "trailers": [
+      {
+        "source": "aeasx-GLR9Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cyrano",
+        "description": "Asi se hizo CYRANO (2021) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "nzUJrBJqSu4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Cyrano - Trailer español"
+      },
+      {
+        "source": "fOInHcgmKus",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      },
+      {
+        "source": "5e8apSFDXsQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "GAIiGBwmpK4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Love Letter To Roxanne"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aeasx-GLR9Y",
+        "title": "Making Of — Cyrano",
+        "description": "Asi se hizo CYRANO (2021) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "nzUJrBJqSu4",
+        "title": "Cyrano - Trailer español"
+      },
+      {
+        "ytId": "fOInHcgmKus",
+        "title": "Official UK Trailer"
+      },
+      {
+        "ytId": "5e8apSFDXsQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "GAIiGBwmpK4",
+        "title": "Love Letter To Roxanne"
+      }
+    ]
+  }
+}

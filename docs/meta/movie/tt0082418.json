@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0082418",
+    "type": "movie",
+    "name": "Viernes 13, 2ª parte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nNlygLc5kLx3bpvtJOdP3ZNhhlu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hf9sg69GyFiyPC6R6ukKFkseV5z.jpg",
+    "releaseInfo": "1981",
+    "description": "Alice, superviviente de la tragedia del campamento de Crystal Lake, muere asesinada en su apartamento. Cinco años más tarde, un grupo de jóvenes aparece en el escenario de las macabras muertes, que aparentemente ha recuperado la normalidad, para realizar un curso de entrenamiento. Cuando el grupo se separa empieza de nuevo el implacable ritual sangriento. Paul, el líder del grupo, y su novia Ginny vuelven al campo para descubrir la masacre y también al autor de los crímenes, un Jason milagrosamente vivo pero terriblemente deformado y sediento de venganza.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0082418",
+    "trailers": [
+      {
+        "source": "OsDB0xSDcTg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13, 2ª parte (Parte 2, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 2 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "3mNnJuOoI80",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "99AmGJO8L1Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Discovering the Shrine"
+      },
+      {
+        "source": "ww5H_UUlJzs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OsDB0xSDcTg",
+        "title": "Making Of — Viernes 13, 2ª parte (Parte 2, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 2 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "3mNnJuOoI80",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "99AmGJO8L1Y",
+        "title": "Discovering the Shrine"
+      },
+      {
+        "ytId": "ww5H_UUlJzs",
+        "title": "Original TV Spot"
+      }
+    ]
+  }
+}

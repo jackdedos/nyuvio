@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0120616",
+    "type": "movie",
+    "name": "La momia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aGRMxB5ve2nSKsq8ww6PyUwhWpP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8zLS8p1tRyWFLRFfmgQq0j5WE6z.jpg",
+    "releaseInfo": "1999",
+    "description": "El legionario Rick O'Connell y su socio descubren durante una batalla en Egipto las ruinas de Hamunaptra, la ciudad de los muertos. Pasado un tiempo, este descubrimiento le permitirá salvar su vida y volver al lugar con una egiptóloga y su hermano, donde coinciden con un grupo de americanos. Todos ellos, seducidos por la aventura, provocarán la resurrección de la momia de un diabólico sacerdote egipcio que intenta desesperadamente recuperar a su amada.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Fantasía"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0120616",
+    "trailers": [
+      {
+        "source": "NLQ1DwV65sM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La momia",
+        "description": "Asi se hizo LA MOMIA (1999) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "OGOBz4t7OXs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary | Official Trailer"
+      },
+      {
+        "source": "00o5PVi5xXo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Resurrection of Imhotep - Extended Preview"
+      },
+      {
+        "source": "ZGrakfSLQ3E",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Rick O'Connell Fights Imhotep in the Tomb"
+      },
+      {
+        "source": "y5x3h18Cr_U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Imhotep's Worst Fear"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NLQ1DwV65sM",
+        "title": "Making Of — La momia",
+        "description": "Asi se hizo LA MOMIA (1999) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "OGOBz4t7OXs",
+        "title": "25th Anniversary | Official Trailer"
+      },
+      {
+        "ytId": "00o5PVi5xXo",
+        "title": "The Resurrection of Imhotep - Extended Preview"
+      },
+      {
+        "ytId": "ZGrakfSLQ3E",
+        "title": "Rick O'Connell Fights Imhotep in the Tomb"
+      },
+      {
+        "ytId": "y5x3h18Cr_U",
+        "title": "Imhotep's Worst Fear"
+      }
+    ]
+  }
+}

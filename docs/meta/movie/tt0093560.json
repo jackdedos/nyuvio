@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0093560",
+    "type": "movie",
+    "name": "Una pandilla alucinante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lrQTy2WfoqoRPNGuVD4Blyjv60x.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6p9Mvwvt1KtzM9OlMntqu7Iefxr.jpg",
+    "releaseInfo": "1987",
+    "description": "Los habitantes de una pequeña y pacífica ciudad se ven alterados por la llegada de un extraño personaje y por sus no menos extraños acompañantes, quienes están decididos a encontrar, sea como sea, un amuleto que controla el equilibrio entre el bien y el mal. Cada cien años las fuerzas del mal desafían a las del bien y éste es el año.",
+    "genres": [
+      "Comedia",
+      "Acción",
+      "Fantasía"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0093560",
+    "trailers": [
+      {
+        "source": "QWyaQhgLbE0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Una pandilla alucinante",
+        "description": "Asi se hizo UNA PANDILLA ALUCINANTE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "z7yUCAQ1a4I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Una Pandilla Alucinante"
+      },
+      {
+        "source": "bdLO3riTwJU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "XaAmd0EC1gM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Monster Squad (1987) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QWyaQhgLbE0",
+        "title": "Making Of — Una pandilla alucinante",
+        "description": "Asi se hizo UNA PANDILLA ALUCINANTE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "z7yUCAQ1a4I",
+        "title": "Una Pandilla Alucinante"
+      },
+      {
+        "ytId": "bdLO3riTwJU",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "XaAmd0EC1gM",
+        "title": "The Monster Squad (1987) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

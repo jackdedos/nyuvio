@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0854672",
+    "type": "movie",
+    "name": "El destino de Nunik",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pNDXoDEcFqPuAf5Huj1yafrIIoB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5foOQp8rlcO2AjAY0gEzeuoL9xU.jpg",
+    "releaseInfo": "2007",
+    "description": "Primera Guerra Mundial (1914-1918). En una pequeña ciudad turca, la guerra y las persecuciones contra la minoría armenia parecen muy lejanas. Después de haber emigrado a Italia, el hijo mayor de una familia armenia, intenta volver a su casa para reunirse con los suyos. Los esfuerzos de su familia por darle una calurosa bienvenida se ven truncados al intervenir Turquía en la guerra. Comienza entonces el éxodo armenio, una odisea marcada por el hambre, la sed y la voluntad desesperada de las mujeres de esta familia por salvarse de la muerte y de la indignidad",
+    "genres": [
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0854672",
+    "trailers": [
+      {
+        "source": "qT-7qALlvS4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El destino de Nunik (Entrevistas)",
+        "description": "Asi se hizo EL DESTINO DE NUNIK (Entrevista con DOBLAJE en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qT-7qALlvS4",
+        "title": "Making Of — El destino de Nunik (Entrevistas)",
+        "description": "Asi se hizo EL DESTINO DE NUNIK (Entrevista con DOBLAJE en español)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0129167",
+    "type": "movie",
+    "name": "El gigante de hierro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jNYoBF1FtSgYBC1LnVHV6XrwZZt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
+    "releaseInfo": "1999",
+    "description": "Año 89\n\nEn 1957, en la pequeña localidad de Rockwell, alguien ha visto cómo un enorme hombre metálico caía al mar. Un imaginativo niño descubre que se trata de un robot gigante, cuyo apetito de metal es insaciable. Entre ambos nace una fuerte amistad, pero el gobierno envía a un agente para investigar los hechos. El niño esconde a su nuevo compañero en la chatarrería de un amigo. Pero los habitantes del pueblo comienzan a sentirse aterrados porque creen que es una nueva amenaza en plena Guerra Fría.",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Familia",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0129167",
+    "trailers": [
+      {
+        "source": "5_2VGtjBy8Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El gigante de hierro",
+        "description": "Asi se hizo EL GIGANTE DE HIERRO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "2izFEWmzPdk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Signature Edition Trailer"
+      },
+      {
+        "source": "obLtyj8hfFk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Signature Edition - Official Trailer"
+      },
+      {
+        "source": "fq2FZdvQXXg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "mkTLdTTe118",
+        "type": "Clip",
+        "lang": "en",
+        "name": "You Can Fix Yourself?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5_2VGtjBy8Y",
+        "title": "Making Of — El gigante de hierro",
+        "description": "Asi se hizo EL GIGANTE DE HIERRO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "2izFEWmzPdk",
+        "title": "Signature Edition Trailer"
+      },
+      {
+        "ytId": "obLtyj8hfFk",
+        "title": "Signature Edition - Official Trailer"
+      },
+      {
+        "ytId": "fq2FZdvQXXg",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "mkTLdTTe118",
+        "title": "You Can Fix Yourself?"
+      }
+    ]
+  }
+}

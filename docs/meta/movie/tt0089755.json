@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0089755",
+    "type": "movie",
+    "name": "Memorias de África",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lovoT4KeD7iyKcDMFo8Y8lFtCle.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5hCGJLTuRlD5WoscKhVPHVnD4gz.jpg",
+    "releaseInfo": "1985",
+    "description": "A principios del siglo XX Karen Blixen (Streep), una mujer europea de gran coraje, llega a Kenia para dirigir una plantación de café junto a su marido (Brandauer), un mujeriego incorregible con el que no se ha casado por amor. Para su sorpresa, Karen se da cuenta de que poco a poco se está enamorando de la tierra, de sus gentes... y de Denys Finch-Hatton (Redford), un enigmático cazador aventurero.",
+    "genres": [
+      "Historia",
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0089755",
+    "trailers": [
+      {
+        "source": "zjlr4nBhKKE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Memorias de África",
+        "description": "Asi se hizo MEMORIAS DE AFRICA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "5RrEv9-ks2Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "eX74S-06Nok",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Denys Refuses to Shoot the Lioness"
+      },
+      {
+        "source": "uM_3l6AZ4mI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Karen Fights the Lioness"
+      },
+      {
+        "source": "Of3lXUqP0VM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Robert Redford and Meryl Streep Own a Coffee Farm in Kenya"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zjlr4nBhKKE",
+        "title": "Making Of — Memorias de África",
+        "description": "Asi se hizo MEMORIAS DE AFRICA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "5RrEv9-ks2Y",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "eX74S-06Nok",
+        "title": "Denys Refuses to Shoot the Lioness"
+      },
+      {
+        "ytId": "uM_3l6AZ4mI",
+        "title": "Karen Fights the Lioness"
+      },
+      {
+        "ytId": "Of3lXUqP0VM",
+        "title": "Robert Redford and Meryl Streep Own a Coffee Farm in Kenya"
+      }
+    ]
+  }
+}

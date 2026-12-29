@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0090249",
+    "type": "movie",
+    "name": "Vampiros en La Habana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/l6yEHyeEGKtUfhrc5vwRAPwdm9Z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dWxaJaZUXedrNP2oADPRQLMV190.jpg",
+    "releaseInfo": "1985",
+    "description": "Un científico vampiro ha creado el Vampisol, una pócima revolucionaria, que permite a los vampiros pasear bajo la luz del Sol. En cuanto la noticia llega a oídos de los grandes clanes de vampiros, todos viajan a La Habana para hacerse con el control de la fórmula: los estirados y siniestros vampiros europeos, y los mafiosos vampiros norteamericanos. Pepito, un trompetista, sobrino del creador de Vampisol, será perseguido por ambos grupos desde que se le encarga la custodia de la fórmula.",
+    "genres": [
+      "Comedia",
+      "Animación",
+      "Terror"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0090249",
+    "trailers": [
+      {
+        "source": "zWUYwdXzv1g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Vampiros en La Habana",
+        "description": "Asi se hizo VAMPIROS EN LA HABANA (Making Of)"
+      },
+      {
+        "source": "9c9OifE5DSQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Vampires in Havana - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zWUYwdXzv1g",
+        "title": "Making Of — Vampiros en La Habana",
+        "description": "Asi se hizo VAMPIROS EN LA HABANA (Making Of)"
+      },
+      {
+        "ytId": "9c9OifE5DSQ",
+        "title": "Vampires in Havana - Trailer"
+      }
+    ]
+  }
+}

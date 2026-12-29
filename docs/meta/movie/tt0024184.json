@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0024184",
+    "type": "movie",
+    "name": "El hombre invisible",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cGpe9dIdab3EJjzzbx4myi6abg7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uGXid3UHMzoL2hyNfWSPDWkqbKC.jpg",
+    "releaseInfo": "1933",
+    "description": "Un científico encuentra la forma de volverse invisible pero al conseguirlo se vuelve totalmente inestable y demente.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0024184",
+    "trailers": [
+      {
+        "source": "Lme9gwVkhQM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El hombre invisible",
+        "description": "Asi se hizo EL HOMBRE INVISIBLE (1933) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "sJ-AQXw1gUk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Invisible Man (1933) | The Terror of Claude Rains' Invisible Man"
+      },
+      {
+        "source": "C4rEv7ArYwg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Invisible Man (1933) Official Trailer | Fear: Classic Monsters"
+      },
+      {
+        "source": "9D5WsQNIAcE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Invisible Man (1933) - Visible at the End Scene (10/10) | Movieclips"
+      },
+      {
+        "source": "r7aXjBDUk8w",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Invisible Man (1933) - Trapped in a Barn Scene (9/10) | Movieclips"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Lme9gwVkhQM",
+        "title": "Making Of — El hombre invisible",
+        "description": "Asi se hizo EL HOMBRE INVISIBLE (1933) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "sJ-AQXw1gUk",
+        "title": "The Invisible Man (1933) | The Terror of Claude Rains' Invisible Man"
+      },
+      {
+        "ytId": "C4rEv7ArYwg",
+        "title": "The Invisible Man (1933) Official Trailer | Fear: Classic Monsters"
+      },
+      {
+        "ytId": "9D5WsQNIAcE",
+        "title": "The Invisible Man (1933) - Visible at the End Scene (10/10) | Movieclips"
+      },
+      {
+        "ytId": "r7aXjBDUk8w",
+        "title": "The Invisible Man (1933) - Trapped in a Barn Scene (9/10) | Movieclips"
+      }
+    ]
+  }
+}

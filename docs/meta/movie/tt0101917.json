@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0101917",
+    "type": "movie",
+    "name": "Pesadilla final: La muerte de Freddy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dq8Q4SwqIvu2lBPxzMxRu5E6IA1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j0ZugvhxSwvAIDpAKDdtPBjETMy.jpg",
+    "releaseInfo": "1991",
+    "description": "Después de diez años, Freddy Krueger vuelve a sembrar el pánico entre los adolescentes de Springswood. Utiliza para su venganza a un joven amnésico que le servirá para revitalizar sus poderes y localizar a su propia hija.",
+    "genres": [
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0101917",
+    "trailers": [
+      {
+        "source": "rnjhe7ujWmI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla final: La muerte de Freddy (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 6 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "source": "3NUkgS91aKo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla final: La muerte de Freddy (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 6 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "wgfsfDcnmIk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pesadilla en Elm Street 6 La muerte de Freddy"
+      },
+      {
+        "source": "Wt9aXGoNvOE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Every Town Has An Elm Street - 4K Movie Clip"
+      },
+      {
+        "source": "8p4OFibBYVA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ear cleaning gone wrong"
+      },
+      {
+        "source": "h3F1b7vsG84",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ear Check and Cut"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rnjhe7ujWmI",
+        "title": "Making Of — Pesadilla final: La muerte de Freddy (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 6 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "ytId": "3NUkgS91aKo",
+        "title": "Making Of — Pesadilla final: La muerte de Freddy (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 6 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "wgfsfDcnmIk",
+        "title": "Pesadilla en Elm Street 6 La muerte de Freddy"
+      },
+      {
+        "ytId": "Wt9aXGoNvOE",
+        "title": "Every Town Has An Elm Street - 4K Movie Clip"
+      },
+      {
+        "ytId": "8p4OFibBYVA",
+        "title": "Ear cleaning gone wrong"
+      },
+      {
+        "ytId": "h3F1b7vsG84",
+        "title": "Ear Check and Cut"
+      }
+    ]
+  }
+}

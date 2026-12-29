@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0211443",
+    "type": "movie",
+    "name": "Jason X",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/unUZcKhI54Op76n1yhBnG3Z9kJz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fR5Hkf4OH6aLExl2qP2ucMV2Xdt.jpg",
+    "releaseInfo": "2001",
+    "description": "En el año 2445, la Tierra es un lugar contaminado al que regresan de vez en cuando los hombres para recoger residuos de la vieja civilización. Poco se imaginan los jóvenes e intrépidos exploradores que acaban de aterrizar en la Tierra el destino que les aguarda.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "4.9",
+    "imdb_id": "tt0211443",
+    "trailers": [
+      {
+        "source": "2g_4unBXlHM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jason X (Parte 10, Doblado)",
+        "description": "Asi se hizo JASON X (VIERNES 13 PARTE 10) (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "vDwRFAAY4Xw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jason X (Parte 10)",
+        "description": "Entrevistas + Detrás de las cámaras de JASON X (VIERNES 13 PARTE 10) (con DOBLAJE al castellano)"
+      },
+      {
+        "source": "RDwYC3W-Fmc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "dAE99Tmwjkg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jason Kills In Space"
+      },
+      {
+        "source": "YaCGV5TTELM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jason Just Wants His Machete.."
+      },
+      {
+        "source": "5aA9A_p6ixY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jason Loves His College Girls.."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2g_4unBXlHM",
+        "title": "Making Of — Jason X (Parte 10, Doblado)",
+        "description": "Asi se hizo JASON X (VIERNES 13 PARTE 10) (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "vDwRFAAY4Xw",
+        "title": "Making Of — Jason X (Parte 10)",
+        "description": "Entrevistas + Detrás de las cámaras de JASON X (VIERNES 13 PARTE 10) (con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "RDwYC3W-Fmc",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "dAE99Tmwjkg",
+        "title": "Jason Kills In Space"
+      },
+      {
+        "ytId": "YaCGV5TTELM",
+        "title": "Jason Just Wants His Machete.."
+      },
+      {
+        "ytId": "5aA9A_p6ixY",
+        "title": "Jason Loves His College Girls.."
+      }
+    ]
+  }
+}

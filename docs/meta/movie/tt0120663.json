@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0120663",
+    "type": "movie",
+    "name": "Eyes Wide Shut",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yPRAwhPyB0njl6hnuu3LG2iP9Nb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+    "releaseInfo": "1999",
+    "description": "William Harford es un respetable médico neoyorquino cuya vida parece ir muy bien: está casado con una preciosa mujer, tiene una hija y tiene un trabajo que le gusta. Pero, al día siguiente de asistir a una fiesta, su esposa Alice le habla de unas fantasías eróticas y de cómo estuvo a punto de romper su matrimonio por un desconocido. Abrumado por esta confesión, acaba entrando en un local, donde un antiguo compañero le habla de una congregación secreta dedicada al hedonismo y al placer sin límites. A partir de entonces un mundo dominado por el sexo y el erotismo se abre ante él.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0120663",
+    "trailers": [
+      {
+        "source": "VUBfW8_6mi0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Eyes Wide Shut",
+        "description": "Asi se hizo EYES WIDE SHUT (Making Of subtitulado en español)"
+      },
+      {
+        "source": "qku0sbMkFZo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "VSS47StLOhk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary Official Trailer"
+      },
+      {
+        "source": "kDXSmhOQkk4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AFS Trailer"
+      },
+      {
+        "source": "yxqrzWe0Ggc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VUBfW8_6mi0",
+        "title": "Making Of — Eyes Wide Shut",
+        "description": "Asi se hizo EYES WIDE SHUT (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "qku0sbMkFZo",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "VSS47StLOhk",
+        "title": "20th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "kDXSmhOQkk4",
+        "title": "AFS Trailer"
+      },
+      {
+        "ytId": "yxqrzWe0Ggc",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

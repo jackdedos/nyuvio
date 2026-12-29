@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0060401",
+    "type": "movie",
+    "name": "Faraón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tdn191TUBUkuKupZuqJVNjjhnvE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oHxgUzwwLv0a9EQfsmnUxaoFVSC.jpg",
+    "releaseInfo": "1966",
+    "description": "Imperio Nuevo. Egipto se encuentra en una difícil coyuntura. Por una parte, los asirios amenazan con invadir el país y, por otra, el empobrecimiento del pueblo es cada vez mayor. Una vez proclamado faraón, el joven Ramsés XIII (faraón inexistente) decide poner remedio a esta situación sirviéndose de las riquezas de la casta sacerdotal, que concentra en sus manos el poder económico, religioso y, de hecho, también el político. Prueba de ello es que el faraón fue derrotado y sus reformas nunca se llevaron a cabo.",
+    "genres": [
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0060401",
+    "trailers": [
+      {
+        "source": "V-jbUTWhg7w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Faraón",
+        "description": "Asi se hizo FARAON de Jerzy Kawalerowicz (Making Of subtitulado en español)"
+      },
+      {
+        "source": "qYg2QDNDKXU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pharaoh (Modern Trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V-jbUTWhg7w",
+        "title": "Making Of — Faraón",
+        "description": "Asi se hizo FARAON de Jerzy Kawalerowicz (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "qYg2QDNDKXU",
+        "title": "Pharaoh (Modern Trailer)"
+      }
+    ]
+  }
+}

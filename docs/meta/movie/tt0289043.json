@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0289043",
+    "type": "movie",
+    "name": "28 días después",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sIGsLU7hMDVKhGKsRFcFxUAtFyT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aJFwk1clMal1prxAvKAgHxKPAf.jpg",
+    "releaseInfo": "2002",
+    "description": "Londres es un cementerio. Las calles están ahora desiertas. Reina un silencio total. Tras la propagación de un virus que acabó con la mayor parte de la población, tuvo lugar la invasión de unos seres terroríficos. El virus se difundió, tras la incursión en un laboratorio, de un grupo de defensores de los derechos de los animales. Transmitido por la sangre, el virus produce efectos devastadores. En 28 días la epidemia se extiende por todo el país y sólo queda un puñado de supervivientes...",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0289043",
+    "trailers": [
+      {
+        "source": "QWQXN2PRx7A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 28 días después (Parte 1/2)",
+        "description": "Asi se hizo 28 DIAS DESPUES - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "C30NLEQ5Vys",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 28 días después (Parte 2/2)",
+        "description": "Asi se hizo 28 DIAS DESPUES - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "DOgaxqKGDSY",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "El 21 de mayo vuelve donde todo comenzó, 28 Días Después vuelve a la gran pantalla."
+      },
+      {
+        "source": "1C4uQzQ-RQU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "28 dias después (Exterminio)- Trailer español"
+      },
+      {
+        "source": "mWEhfF27O0c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "VECsFbRwAlg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Longer Than a Heartbeat Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QWQXN2PRx7A",
+        "title": "Making Of — 28 días después (Parte 1/2)",
+        "description": "Asi se hizo 28 DIAS DESPUES - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "C30NLEQ5Vys",
+        "title": "Making Of — 28 días después (Parte 2/2)",
+        "description": "Asi se hizo 28 DIAS DESPUES - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "DOgaxqKGDSY",
+        "title": "El 21 de mayo vuelve donde todo comenzó, 28 Días Después vuelve a la gran pantalla."
+      },
+      {
+        "ytId": "1C4uQzQ-RQU",
+        "title": "28 dias después (Exterminio)- Trailer español"
+      },
+      {
+        "ytId": "mWEhfF27O0c",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "VECsFbRwAlg",
+        "title": "Longer Than a Heartbeat Scene"
+      }
+    ]
+  }
+}

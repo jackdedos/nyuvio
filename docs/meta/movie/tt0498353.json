@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0498353",
+    "type": "movie",
+    "name": "Hostel 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jkXPu3wyhKRyooYjO0GqKYE9nPh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7MorkyWQXVOi2XKYci6pIGbjb2x.jpg",
+    "releaseInfo": "2007",
+    "description": "Tres chicas americanas que estudian en Roma, deciden irse de viaje un fin de semana y, casualmente, se encuentran con una compañera de clase. Ésta, que también se proponía hacer una \"escapada exótica\", las invita a acompañarla a un lugar donde podrán relajarse y olvidar el stress de la ciudad. Pero allí descubrirán la horrible realidad que se esconde dentro...",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0498353",
+    "trailers": [
+      {
+        "source": "dvXVfK7Quds",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hostel 2",
+        "description": "Asi se hizo HOSTEL 2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "EjCAjsAahkA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Hostel 2 - Trailer final Español - Meveo.es"
+      },
+      {
+        "source": "x7j8NLqO6bE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dvXVfK7Quds",
+        "title": "Making Of — Hostel 2",
+        "description": "Asi se hizo HOSTEL 2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "EjCAjsAahkA",
+        "title": "Hostel 2 - Trailer final Español - Meveo.es"
+      },
+      {
+        "ytId": "x7j8NLqO6bE",
+        "title": "Teaser"
+      }
+    ]
+  }
+}

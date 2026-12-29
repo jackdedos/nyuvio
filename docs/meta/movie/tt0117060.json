@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0117060",
+    "type": "movie",
+    "name": "Misión imposible",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xCpmxw3UUjv4PGzbIPOHeoKAV0l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sra8XnL96OyLHENcglmZJg6HA8z.jpg",
+    "releaseInfo": "1996",
+    "description": "Ethan Hunt es un superespía capaz de resolver cualquier arriesgada situación con la máxima elegancia. Forma parte de un competente equipo dirigido por el agente Jim Phelps, que ha vuelto a reunir a sus hombres para participar en una dificilísima misión: evitar la venta de un disco robado que contiene información secreta de vital importancia.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0117060",
+    "trailers": [
+      {
+        "source": "vj3YxIa_Tfw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Misión imposible",
+        "description": "Asi se hizo MISION IMPOSIBLE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "L8Pbjh4EZRk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vj3YxIa_Tfw",
+        "title": "Making Of — Misión imposible",
+        "description": "Asi se hizo MISION IMPOSIBLE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "L8Pbjh4EZRk",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

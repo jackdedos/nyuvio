@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt2132324",
+    "type": "movie",
+    "name": "Elefante blanco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aAUQfrFww2C2qdCEB8YtOqgNiil.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jIf6hqjDOFvl444fZVeyEiCwfus.jpg",
+    "releaseInfo": "2012",
+    "description": "Gerónimo es un hombre de 45 años devastado por un suceso trágico. Su amigo Julián intenta sacarlo a flote animándolo a participar en el proyecto de un poblado marginal de los alrededores de Buenos Aires. Los dos son sacerdotes católicos que decidieron dedicar su vida a los más pobres: Gerónimo en el Tercer Mundo y Julián en Argentina. Mientras trabajan en Villa Virgen, Gerónimo empieza a cuestionarse si la Iglesia es la institución adecuada para proteger a los más débiles. Julián, por su parte, decide que el mejor camino para cambiar las condiciones de vida de los necesitados es la política. El contrapunto lo representa Luciana, una abogada atea, que tiene una perspectiva distinta sobre las reformas sociales.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt2132324",
+    "trailers": [
+      {
+        "source": "62EBIAcL10U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Elefante blanco",
+        "description": "Asi se hizo ELEFANTE BLANCO (Making Of)"
+      },
+      {
+        "source": "2el1OiOR-c4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Elefante blanco - Trailer HD"
+      },
+      {
+        "source": "m3NdYX7ysmA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Elefante Blanco (2012) Official Trailer- English Friendly"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "62EBIAcL10U",
+        "title": "Making Of — Elefante blanco",
+        "description": "Asi se hizo ELEFANTE BLANCO (Making Of)"
+      },
+      {
+        "ytId": "2el1OiOR-c4",
+        "title": "Elefante blanco - Trailer HD"
+      },
+      {
+        "ytId": "m3NdYX7ysmA",
+        "title": "Elefante Blanco (2012) Official Trailer- English Friendly"
+      }
+    ]
+  }
+}

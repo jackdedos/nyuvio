@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0212720",
+    "type": "movie",
+    "name": "A.I. Inteligencia Artificial",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5WeNxarV4DNRnuBvUmj5CuwIMbJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
+    "releaseInfo": "2001",
+    "description": "En un futuro donde los avances científicos hacen posible la existencia, los humanos confían todos los aspectos de sus vidas a sofisticados robots denominados Mecas. La emoción es la última frontera en la evolución de las máquinas. Pero cuando un avanzado niño robótico llamado David es programado para amar, los humanos no están preparados para las consecuencias.",
+    "genres": [
+      "Drama",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0212720",
+    "trailers": [
+      {
+        "source": "rezBtZ1q1X4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — A.I. Inteligencia Artificial",
+        "description": "Conversaciones Kubrick-Spielberg (Making Of de INTELIGENCIA ARTIFICIAL subtitulado al español)"
+      },
+      {
+        "source": "4DUVcNPCNvo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Arcadium Cine: Trailer de Inteligencia Artificial"
+      },
+      {
+        "source": "5t_SyEaBNnc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer #1"
+      },
+      {
+        "source": "oH_nqHO2V54",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer #2"
+      },
+      {
+        "source": "vzviK8IibAY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rezBtZ1q1X4",
+        "title": "Making Of — A.I. Inteligencia Artificial",
+        "description": "Conversaciones Kubrick-Spielberg (Making Of de INTELIGENCIA ARTIFICIAL subtitulado al español)"
+      },
+      {
+        "ytId": "4DUVcNPCNvo",
+        "title": "Arcadium Cine: Trailer de Inteligencia Artificial"
+      },
+      {
+        "ytId": "5t_SyEaBNnc",
+        "title": "Teaser Trailer #1"
+      },
+      {
+        "ytId": "oH_nqHO2V54",
+        "title": "Teaser Trailer #2"
+      },
+      {
+        "ytId": "vzviK8IibAY",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

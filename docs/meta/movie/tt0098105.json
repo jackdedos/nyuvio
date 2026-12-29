@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0098105",
+    "type": "movie",
+    "name": "Loca academia de policía 6: Ciudad sitiada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hB4qarPxjdfpqKoiTv1eRnQN2BS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fVuhshAl0izxOaWSqNOHLQUcoPM.jpg",
+    "releaseInfo": "1989",
+    "description": "El comandante Lassard y su variopinto equipo de policías son asignados a la difícil misión de detener a una banda de ladrones de bancos y joyerías que tiene aterrorizada a la ciudad. La banda, formada por tres delincuentes, cuyo éxito criminal es inversamente proporcional a su inteligencia, son también la pesadilla del capitán Harris que, junto al comandante, no parará hasta detener al responsable último de los robos, el malvado Mr. Big.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "5.1",
+    "imdb_id": "tt0098105",
+    "trailers": [
+      {
+        "source": "NZ3xpp8QZNQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Loca academia de policía 6: Ciudad sitiada",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 6 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "unhfOWzPy9M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Police Academy 6: City Under Siege (1989) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NZ3xpp8QZNQ",
+        "title": "Making Of — Loca academia de policía 6: Ciudad sitiada",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 6 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "unhfOWzPy9M",
+        "title": "Police Academy 6: City Under Siege (1989) - Trailer"
+      }
+    ]
+  }
+}

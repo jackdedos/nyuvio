@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0100258",
+    "type": "movie",
+    "name": "La noche de los muertos vivientes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sbicFO23YT3XitaPwHh2StYve6A.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4CYo6O6p0bANfXLIwQZJpXPxmPc.jpg",
+    "releaseInfo": "1990",
+    "description": "Siete desconocidos quedan atrapados en una granja solitaria mientras unos zombis caníbales, que recobran vida por la influencia de una onda espacial radiactiva, emprenden un ataque despiadado y atacan a todo aquel que encuentran a su paso... Remake del clásico de terror de mismo nombre dirigido en 1968 por George A. Romero -aquí en labores de guionista-.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0100258",
+    "trailers": [
+      {
+        "source": "g3P5R4OJ610",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La noche de los muertos vivientes",
+        "description": "Asi se hizo LA NOCHE DE LOS MUERTOS VIVIENTES (1990) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "tJs0q_GQLOI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer- La noche de los muertos vivientes"
+      },
+      {
+        "source": "21bYsumzkeg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Night of the Livind Dead 1990 - Theatrical Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g3P5R4OJ610",
+        "title": "Making Of — La noche de los muertos vivientes",
+        "description": "Asi se hizo LA NOCHE DE LOS MUERTOS VIVIENTES (1990) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "tJs0q_GQLOI",
+        "title": "Trailer- La noche de los muertos vivientes"
+      },
+      {
+        "ytId": "21bYsumzkeg",
+        "title": "Night of the Livind Dead 1990 - Theatrical Trailer HD"
+      }
+    ]
+  }
+}

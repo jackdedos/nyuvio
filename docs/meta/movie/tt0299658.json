@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0299658",
+    "type": "movie",
+    "name": "Chicago",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wzp1KCDHGIprSIm2g11bIyyVnM1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/urzdsMoUGkyu033YV3IP1i8dl5k.jpg",
+    "releaseInfo": "2002",
+    "description": "La promesa de oportunidades que ofrece Chicago en 1929 deslumbra a Roxie, una inocente y extrovertida chica que sueña con cantar y bailar para salir de su vida gris. Su ilusión es seguir los pasos de oro de Velma, su admirada cantante de vodevil.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0299658",
+    "trailers": [
+      {
+        "source": "J3bun6dmlZw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Chicago",
+        "description": "Asi se hizo CHICAGO (2002) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "YwXWryx-oJ0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "9EpaMmF9WVU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "J3bun6dmlZw",
+        "title": "Making Of — Chicago",
+        "description": "Asi se hizo CHICAGO (2002) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "YwXWryx-oJ0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "9EpaMmF9WVU",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

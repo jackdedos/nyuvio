@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0192614",
+    "type": "movie",
+    "name": "The Skulls: Sociedad secreta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7RKML3GxadFGgDkoAfQhpo5hMeW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4kWVUyJAF9AUrcBlNBOxs4ikcQf.jpg",
+    "releaseInfo": "2000",
+    "description": "Luke McNamara, un estudiante universitario perteneciente a la clase trabajadora, se une a una fraternidad elitista y secreta conocida como \"The Skulls\", esperando conseguir ser aceptado en la escuela de derecho de Harvard. Su fascinación inicial se verá enturbiada por una serie de incidentes, entre ellos el suicidio de su compañero de cuarto, un estudiante de periodismo.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0192614",
+    "trailers": [
+      {
+        "source": "5QiGNpj0uso",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Skulls: Sociedad secreta",
+        "description": "Asi se hizo THE SKULLS : SOCIEDAD SECRETA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "B03lvL3pVp8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Skulls Trailer (2000)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5QiGNpj0uso",
+        "title": "Making Of — The Skulls: Sociedad secreta",
+        "description": "Asi se hizo THE SKULLS : SOCIEDAD SECRETA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "B03lvL3pVp8",
+        "title": "The Skulls Trailer (2000)"
+      }
+    ]
+  }
+}

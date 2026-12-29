@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "id": "tt0088847",
+    "type": "movie",
+    "name": "El club de los cinco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/f0DhsS50Ksn6rBZhwsH9Rgh9xGi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/s5HDOmFZaPVQFjk9BxxDrLu1T0g.jpg",
+    "releaseInfo": "1985",
+    "description": "Cinco estudiantes de distinta educación, formación y gustos son castigados a pasar un sábado en el instituto en el que estudian. Pronto las desavenencias entre ellos aparecen, especialmente cuando el director que les vigila se ausenta del aula... Comedia juvenil de culto de los años ochenta.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0088847",
+    "trailers": [
+      {
+        "source": "2sLSjzNS45s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El club de los cinco (Parte 1/3)",
+        "description": "Asi se hizo EL CLUB DE LOS CINCO - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "WEsyQ_Z6nts",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El club de los cinco (Parte 2/3)",
+        "description": "Asi se hizo EL CLUB DE LOS CINCO - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "DD7x0971FHs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El club de los cinco (Parte 3/3)",
+        "description": "Asi se hizo EL CLUB DE LOS CINCO - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "8_7UkjKja7w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL CLUB DE LOS CINCO"
+      },
+      {
+        "source": "c7VUZ29Ezcc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Celebration Trailer"
+      },
+      {
+        "source": "pfhIcgGpWhs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Breakfast Club Trailer"
+      },
+      {
+        "source": "qr1BEFJRgtE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "35th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2sLSjzNS45s",
+        "title": "Making Of — El club de los cinco (Parte 1/3)",
+        "description": "Asi se hizo EL CLUB DE LOS CINCO - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "WEsyQ_Z6nts",
+        "title": "Making Of — El club de los cinco (Parte 2/3)",
+        "description": "Asi se hizo EL CLUB DE LOS CINCO - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "DD7x0971FHs",
+        "title": "Making Of — El club de los cinco (Parte 3/3)",
+        "description": "Asi se hizo EL CLUB DE LOS CINCO - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "8_7UkjKja7w",
+        "title": "EL CLUB DE LOS CINCO"
+      },
+      {
+        "ytId": "c7VUZ29Ezcc",
+        "title": "30th Anniversary Celebration Trailer"
+      },
+      {
+        "ytId": "pfhIcgGpWhs",
+        "title": "The Breakfast Club Trailer"
+      },
+      {
+        "ytId": "qr1BEFJRgtE",
+        "title": "35th Anniversary Spot"
+      }
+    ]
+  }
+}

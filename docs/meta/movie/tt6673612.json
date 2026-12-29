@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt6673612",
+    "type": "movie",
+    "name": "Las aventuras del doctor Dolittle",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aodZLzbl7JaKSsdV6EJzl86EjcX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xcUf6yIheo78btFqihlRLftdR3M.jpg",
+    "releaseInfo": "2020",
+    "description": "Después de perder a su mujer hace siete años, el excéntrico Dr. John Dolittle , un reputado doctor y veterinario, se encerró en sí mismo tras los muros de su mansión con la única compañía de su colección de animales exóticos. Pero cuando la joven reina cae gravemente enferma, Dolittle tendrá que dejar, muy a su pesar, su vida de ermitaño para embarcarse en una épica aventura a una mítica isla en busca de una cura, recuperando su sentido del humor y su coraje a medida que se cruza con viejos adversarios y mientras descubre maravillosas criaturas.",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Fantasía",
+      "Aventura"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt6673612",
+    "trailers": [
+      {
+        "source": "aH31eg166O8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las aventuras del doctor Dolittle",
+        "description": "Asi se hizo LAS AVENTURAS DEL DOCTOR DOLITTLE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "2nRmhSKYItE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LAS AVENTURAS DEL DOCTOR DOLITTLE - Tráiler Mundial (Universal Pictures) - HD"
+      },
+      {
+        "source": "zjm6rDgKNMY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "FEf412bSPLs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "bPjeYKOSDS4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Robert Downey Jr. Sets Sail On An Epic Adventure - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aH31eg166O8",
+        "title": "Making Of — Las aventuras del doctor Dolittle",
+        "description": "Asi se hizo LAS AVENTURAS DEL DOCTOR DOLITTLE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "2nRmhSKYItE",
+        "title": "LAS AVENTURAS DEL DOCTOR DOLITTLE - Tráiler Mundial (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "zjm6rDgKNMY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "FEf412bSPLs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "bPjeYKOSDS4",
+        "title": "Robert Downey Jr. Sets Sail On An Epic Adventure - Extended Preview"
+      }
+    ]
+  }
+}

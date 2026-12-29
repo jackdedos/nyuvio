@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0185937",
+    "type": "movie",
+    "name": "El proyecto de la bruja de Blair",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4VkdY6GlFchXcHgg3Bsl1A73jsH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ghPJw3XfhELokIf6V5QL0VpsXtK.jpg",
+    "releaseInfo": "1999",
+    "description": "Durante el octubre de 1994, tres estudiantes de cine en el Montgomery College, Heather Donahue, Joshua Leonard y Michael Williams realizaron la propuesta de crear un proyecto para presentarla en la clase de cine, el proyecto llamado por Heather \"El Proyecto de la Bruja de Blair\" contaba de entrevistas con los residentes del pueblo de Burkittsville, Maryland, sobre la bruja local.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0185937",
+    "trailers": [
+      {
+        "source": "c-tXUTNvx6I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El proyecto de la bruja de Blair (Entrevistas)",
+        "description": "Entrevista de BLAIR WITCH PROJECT : EL PROYECTO DE LA BRUJA DE BLAIR (Subtitulada al español)"
+      },
+      {
+        "source": "AcTh2YItSaM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "UX1fwbUSpu8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Limited Edition Redux Blu-ray Trailer"
+      },
+      {
+        "source": "AGrubLEfomg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Blu-ray Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "c-tXUTNvx6I",
+        "title": "Making Of — El proyecto de la bruja de Blair (Entrevistas)",
+        "description": "Entrevista de BLAIR WITCH PROJECT : EL PROYECTO DE LA BRUJA DE BLAIR (Subtitulada al español)"
+      },
+      {
+        "ytId": "AcTh2YItSaM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "UX1fwbUSpu8",
+        "title": "Limited Edition Redux Blu-ray Trailer"
+      },
+      {
+        "ytId": "AGrubLEfomg",
+        "title": "Blu-ray Trailer"
+      }
+    ]
+  }
+}

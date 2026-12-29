@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "id": "tt0243585",
+    "type": "movie",
+    "name": "Stuart Little 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z9cQ9EFjE1j8d09g3jT8v5ApcZE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iEvlXeDvLW5IjmWa5jwO0Tieu1g.jpg",
+    "releaseInfo": "2002",
+    "description": "Una nueva aventura del valiente y pequeño héroe Stuart Little. Dos nuevos personajes forman parte de la familia Little: una hermana de nueve meses llamada Martha y un pájaro lleno de vida llamado Margalo.",
+    "genres": [
+      "Familia",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0243585",
+    "trailers": [
+      {
+        "source": "XL2htR-Yap0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Stuart Little 2 (Parte 1/3, Doblado)",
+        "description": "Asi se hizo STUART LITTLE 2 - Parte 1/3 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "SF4w6N_M1Tk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Stuart Little 2 (Parte 2/3)",
+        "description": "Asi se hizo STUART LITTLE 2 - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "cBg7cpRZj0U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Stuart Little 2 (Parte 3/3)",
+        "description": "Asi se hizo STUART LITTLE 2 - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "k--OdtbKyqE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XL2htR-Yap0",
+        "title": "Making Of — Stuart Little 2 (Parte 1/3, Doblado)",
+        "description": "Asi se hizo STUART LITTLE 2 - Parte 1/3 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "SF4w6N_M1Tk",
+        "title": "Making Of — Stuart Little 2 (Parte 2/3)",
+        "description": "Asi se hizo STUART LITTLE 2 - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "cBg7cpRZj0U",
+        "title": "Making Of — Stuart Little 2 (Parte 3/3)",
+        "description": "Asi se hizo STUART LITTLE 2 - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "k--OdtbKyqE",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

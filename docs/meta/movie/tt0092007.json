@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0092007",
+    "type": "movie",
+    "name": "Star Trek IV. Misión salvar la Tierra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vf47SrKxzFjoTl3ilcRkjKsGWW8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2LiU13aDAWpU2mX25JdacTzBnyr.jpg",
+    "releaseInfo": "1986",
+    "description": "En el siglo XXIII, un misterioso poder alienígena amenaza la Tierra, evaporando los océanos y destruyendo la atmósfera. En un frenético intento para salvar a la humanidad, el Capitán Kirk y su tripulación viajan en el tiempo y regresan al San Francisco de 1986, encontrándose con un mundo de punks, pizza y autobuses de cambio exacto, que les resultan tan alienígenas como todo lo que han encontrado en los lugares más recónditos de la galaxia.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0092007",
+    "trailers": [
+      {
+        "source": "6_P_ZsbqSiY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek IV. Misión salvar la Tierra",
+        "description": "Asi se hizo STAR TREK 4 : MISION SALVAR LA TIERRA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "4IJVV2sjPT8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek IV: The Voyage Home (1986) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6_P_ZsbqSiY",
+        "title": "Making Of — Star Trek IV. Misión salvar la Tierra",
+        "description": "Asi se hizo STAR TREK 4 : MISION SALVAR LA TIERRA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "4IJVV2sjPT8",
+        "title": "Star Trek IV: The Voyage Home (1986) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

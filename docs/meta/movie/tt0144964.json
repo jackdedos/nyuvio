@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0144964",
+    "type": "movie",
+    "name": "Los inmortales IV. Juego final",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5lVlajdAMI2WnX5X8OnguITpmZM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mvbBw9pxhxznSNxrvIWT8GsTTb3.jpg",
+    "releaseInfo": "2000",
+    "description": "Connor MacLeod está cansado de su condición de inmortal y de ver cómo sobrevive a todos los que ama. Se recluye en un santuario en el que los inmortales pueden reposar en paz, sin tener que luchar. Pero el santuario es atacado por un viejo enemigo, Jacob Kell, que, después de asesinar a todos los que se encontraban retirados, excepto Connor, se ha convertido en el inmortal más poderoso. Ahora, Connor y su hermano Duncan tendrán que detenerlo y evitar así que sea el malvado Kell el último inmortal que quede.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "4.8",
+    "imdb_id": "tt0144964",
+    "trailers": [
+      {
+        "source": "yrg0b-vMDl4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los inmortales IV. Juego final",
+        "description": "Asi se hizo LOS INMORTALES 4 : JUEGO FINAL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "M7mqpGNx8FI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "highlander endgame trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yrg0b-vMDl4",
+        "title": "Making Of — Los inmortales IV. Juego final",
+        "description": "Asi se hizo LOS INMORTALES 4 : JUEGO FINAL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "M7mqpGNx8FI",
+        "title": "highlander endgame trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0013442",
+    "type": "movie",
+    "name": "Nosferatu",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qh9LPme9thkJCY2DwcxBXNcVOJs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cA9iGtvjRGJHzDBfrq48l0eyCvA.jpg",
+    "releaseInfo": "1922",
+    "description": "Año 1838. En la ciudad de Wisborg viven felices el joven Hutter y su mujer Ellen, hasta que el oscuro agente inmobiliario Knock decide enviar a Hutter a Transilvania para cerrar un negocio con el conde Orlok. Se trata de la venta de una finca de Wisborg, que linda con la casa de Hutter. Durante el largo viaje Hutter pernocta en una posada, donde hojea un viejo tratado sobre vampiros que encuentra en su habitación. Una vez en el castillo, es recibido por el siniestro conde. Al día siguiente, Hutter amanece con dos pequeñas marcas en el cuello, que interpreta como picaduras de mosquito. Una vez firmado el contrato, descubre que el conde es, en realidad, un vampiro. Al verle partir hacia su nuevo hogar, Hutter teme por Ellen.",
+    "genres": [
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0013442",
+    "trailers": [
+      {
+        "source": "CfeesE06OR0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Nosferatu",
+        "description": "Asi se hizo NOSFERATU de FW MURNAU (Making Of subtitulado al español)"
+      },
+      {
+        "source": "e_xpuux5nO0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"NOSFERATU\" (1922) trailer"
+      },
+      {
+        "source": "npxhdRMYHy0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "100th Anniversary Trailer"
+      },
+      {
+        "source": "kD73Zz7yaec",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "0LOOhc2eML4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2013 Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CfeesE06OR0",
+        "title": "Making Of — Nosferatu",
+        "description": "Asi se hizo NOSFERATU de FW MURNAU (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "e_xpuux5nO0",
+        "title": "\"NOSFERATU\" (1922) trailer"
+      },
+      {
+        "ytId": "npxhdRMYHy0",
+        "title": "100th Anniversary Trailer"
+      },
+      {
+        "ytId": "kD73Zz7yaec",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "0LOOhc2eML4",
+        "title": "2013 Theatrical Trailer"
+      }
+    ]
+  }
+}

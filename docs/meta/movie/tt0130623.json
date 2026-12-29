@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0130623",
+    "type": "movie",
+    "name": "Dinosaurio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ilwycGvqymMw16Z9AOPWh5ihteZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/laeEtakR2pLKu3CeRwB2lU5Y53X.jpg",
+    "releaseInfo": "2000",
+    "description": "Prehistoria, hace 65 millones de años, al final del periodo cretáceo. Un iguanodonte de tres toneladas llamado Aladar se cría separado de los de su especie y crece en una isla paradisiaca al amparo de un clan de lémures. Cuando una devastadora lluvia de meteoritos provoca el caos en su pacífico mundo, Aladar pone rumbo a tierra firme y se une a un grupo de dinosaurios que buscan desesperadamente un lugar donde anidar en paz. Pero el agua y la comida empiezan a escasear, y los carnotaurios, sedientos de sangre fresca, representan un peligro constante. Es entonces cuando Aladar se ve obligado a desafiar el \"orden establecido\" y demuestra que saber adaptarse a cualquier situación es la mejor manera de sobrevivir.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0130623",
+    "trailers": [
+      {
+        "source": "JBlL9rSSn-Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dinosaurio",
+        "description": "Asi se hizo DINOSAURIO de DISNEY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ewi_p9sNQoc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Dinosaurio (Tráiler Original 2000 Castellano)"
+      },
+      {
+        "source": "4A1HmuamgPw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "DINOSAURIO (Trailer español)"
+      },
+      {
+        "source": "yrhGIq5o5Yc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dinosaur - 2000 Theatrical Trailer #2"
+      },
+      {
+        "source": "sCqYuBIFE5I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dinosaur (2000) trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JBlL9rSSn-Q",
+        "title": "Making Of — Dinosaurio",
+        "description": "Asi se hizo DINOSAURIO de DISNEY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ewi_p9sNQoc",
+        "title": "Dinosaurio (Tráiler Original 2000 Castellano)"
+      },
+      {
+        "ytId": "4A1HmuamgPw",
+        "title": "DINOSAURIO (Trailer español)"
+      },
+      {
+        "ytId": "yrhGIq5o5Yc",
+        "title": "Dinosaur - 2000 Theatrical Trailer #2"
+      },
+      {
+        "ytId": "sCqYuBIFE5I",
+        "title": "Dinosaur (2000) trailer"
+      }
+    ]
+  }
+}

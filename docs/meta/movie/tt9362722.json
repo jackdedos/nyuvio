@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt9362722",
+    "type": "movie",
+    "name": "Spider-Man: Cruzando el Multiverso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/37WcNMgNOMxdhT87MFl7tq7FM1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+    "releaseInfo": "2023",
+    "description": "Miles Morales regresa en una nueva aventura a través del Multiverso, donde volverá a encontrarse con Gwen Stacy y conocerá a un extraordinario equipo formado por diferentes versiones de Spider-Man. Juntos deberán enfrentarse a una poderosa amenaza que pone en peligro todas las realidades. Sin embargo, las diferencias sobre cómo afrontar el peligro llevarán a Miles a cuestionar las decisiones de sus compañeros y a tomar su propio camino. Ante la difícil elección de proteger el Multiverso o salvar a las personas que más quiere, el joven héroe tendrá que demostrar su valentía y descubrir qué significa realmente ser Spider-Man.",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt9362722",
+    "trailers": [
+      {
+        "source": "G-P4AhICVfE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spider-Man: Cruzando el Multiverso",
+        "description": "Asi se hizo SPIDER-MAN : CRUZANDO EL MULTIVERSO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "b_yMOiRgMmQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial 2 en español"
+      },
+      {
+        "source": "0BJ9J5ZFMSI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      },
+      {
+        "source": "CCGAzA185ak",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "El poder de la máscara"
+      },
+      {
+        "source": "UF_Z6uw6Vxs",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "La nueva película de Spider-Man"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "G-P4AhICVfE",
+        "title": "Making Of — Spider-Man: Cruzando el Multiverso",
+        "description": "Asi se hizo SPIDER-MAN : CRUZANDO EL MULTIVERSO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "b_yMOiRgMmQ",
+        "title": "Tráiler oficial 2 en español"
+      },
+      {
+        "ytId": "0BJ9J5ZFMSI",
+        "title": "Tráiler Oficial"
+      },
+      {
+        "ytId": "CCGAzA185ak",
+        "title": "El poder de la máscara"
+      },
+      {
+        "ytId": "UF_Z6uw6Vxs",
+        "title": "La nueva película de Spider-Man"
+      }
+    ]
+  }
+}

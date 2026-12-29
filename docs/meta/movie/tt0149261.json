@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0149261",
+    "type": "movie",
+    "name": "Deep Blue Sea",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xNa8pcnF1oQUav6h3Sh6jEClmD0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bdDTda15ZPbNumwkKa9eH9RplIe.jpg",
+    "releaseInfo": "1999",
+    "description": "Utilizando tiburones Mako, una de las máquinas de matar más rápidas y perfectas de la naturaleza, la doctora McAlester espera encontrar la clave de la regeneración de los tejidos del cerebro humano. Pero para alcanzar su meta ha violado los códigos éticos, modificando el ADN de los tiburones, haciendo que sean más inteligentes y más rápidos, convirtiéndolos de depredadores peligrosos en monstruos depredadores que pondrán en peligro a todo el equipo de trabajo...",
+    "genres": [
+      "Acción",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0149261",
+    "trailers": [
+      {
+        "source": "bWcM7gtsBz4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Deep Blue Sea",
+        "description": "Asi se hizo DEEP BLUE SEA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "l2C07HRRd5g",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Deep Blue Sea Trailer [HQ]"
+      },
+      {
+        "source": "NPVFybrhHnc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "OHWq0L4QHno",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer F4"
+      },
+      {
+        "source": "wM7pZdbHKMQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shark Eats Crew"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bWcM7gtsBz4",
+        "title": "Making Of — Deep Blue Sea",
+        "description": "Asi se hizo DEEP BLUE SEA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "l2C07HRRd5g",
+        "title": "Deep Blue Sea Trailer [HQ]"
+      },
+      {
+        "ytId": "NPVFybrhHnc",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "OHWq0L4QHno",
+        "title": "Trailer F4"
+      },
+      {
+        "ytId": "wM7pZdbHKMQ",
+        "title": "Shark Eats Crew"
+      }
+    ]
+  }
+}

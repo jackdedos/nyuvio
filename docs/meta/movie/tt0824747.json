@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0824747",
+    "type": "movie",
+    "name": "El intercambio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rqMNyKVQII7FWpW3QSe3H6sbhex.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yWs9QUP2kamsnfdV4cloxLM5RUw.jpg",
+    "releaseInfo": "2008",
+    "description": "Christine Collins es una madre que recupera a su hijo, al que habían secuestrado meses antes. Pero en la locura del muy fotografiado reencuentro, comienza a sospechar que el niño que le han entregado no es su hijo. A pesar de unas fuerzas del orden corruptas y de una opinión pública más que escéptica, intenta dilucidar el misterio cueste lo que cueste. Tachada de loca e incapacitada, por fin encuentra un aliado en el reverendo Briegleb, que la ayudará en su búsqueda.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0824747",
+    "trailers": [
+      {
+        "source": "dusjJbLBnZU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El intercambio",
+        "description": "Asi se hizo EL INTERCAMBIO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "d01lr4KHUjk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"That Is Not My Son\" Scene"
+      },
+      {
+        "source": "IF5hwg4FNEU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      },
+      {
+        "source": "pHvNvYijtBU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip - Reverend Briegleb's Sermon"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dusjJbLBnZU",
+        "title": "Making Of — El intercambio",
+        "description": "Asi se hizo EL INTERCAMBIO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "d01lr4KHUjk",
+        "title": "\"That Is Not My Son\" Scene"
+      },
+      {
+        "ytId": "IF5hwg4FNEU",
+        "title": "Trailer #1"
+      },
+      {
+        "ytId": "pHvNvYijtBU",
+        "title": "Clip - Reverend Briegleb's Sermon"
+      }
+    ]
+  }
+}

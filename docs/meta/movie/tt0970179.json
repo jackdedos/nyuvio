@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0970179",
+    "type": "movie",
+    "name": "La invención de Hugo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wgiscmtnwuMrj8Ts7qCqp8pSrOm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/Aj81Gu3u1a64qXFOLDuF5gdxyy0.jpg",
+    "releaseInfo": "2011",
+    "description": "'La invención de Hugo' cuenta la historia de Hugo Cabret (Asa Butterflied, 'El niño con el pijama a rayas'), un niño huérfano que vive oculto en la estación de tren de París, en el año 1930.  Hijo de un relojero, y habiendo heredado su habilidad con la precisión para las máquinas, intentará reconstruir un autómata que dejó incompleto su progenitor. Lo hará acompañado de una excéntrica niña, Isabelle (Chloë Grace Moretz, 'Kick Ass. Listos para machacar') y de un viejo juguetero (Ben Kingsley, 'La lista de Schlinder'), que no es otro que George Méliès. A partir de el momento que se encuentren, se internarán juntos en un mundo inesperado repleto de fantasías en el que cada uno encontrará sus propias respuestas a los enigmas tanto terrenales como de su imaginación. En la era de los inventos, de las máquinas y de la ciencia ficción, todo es posible, incluso que los sueños se hagan realidad.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0970179",
+    "trailers": [
+      {
+        "source": "V6EWyHTUx8U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La invención de Hugo",
+        "description": "Asi se hizo LA INVENCION DE HUGO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Hd4DLtEB5OM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Invención de Hugo"
+      },
+      {
+        "source": "nZGyAx7YyYM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer (Without 3D Text)"
+      },
+      {
+        "source": "gUthyrYwXUc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "Hv3obL9HqyY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V6EWyHTUx8U",
+        "title": "Making Of — La invención de Hugo",
+        "description": "Asi se hizo LA INVENCION DE HUGO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Hd4DLtEB5OM",
+        "title": "La Invención de Hugo"
+      },
+      {
+        "ytId": "nZGyAx7YyYM",
+        "title": "Original Trailer (Without 3D Text)"
+      },
+      {
+        "ytId": "gUthyrYwXUc",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "Hv3obL9HqyY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

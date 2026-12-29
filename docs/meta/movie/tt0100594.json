@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0100594",
+    "type": "movie",
+    "name": "El cielo protector",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fXwObuYE1KI92MGtYlMgPtzDRCv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/27nvfP0Y7cBP2Bd7ewqv90HZltq.jpg",
+    "releaseInfo": "1990",
+    "description": "Adaptación de la novela homónima de Paul Bowles. Una pareja de neoyorquinos viaja a África en busca de nuevas experiencias que puedan dar un nuevo sentido a su relación. En 1947, Port y Kit Moresby llegan en barco al norte de África. Tras diez años de matrimonio, para esta sofisticada pareja resulta difícil la convivencia. Port, un músico que lleva un año sin trabajar, busca en el desierto una fuente de inspiración y nueva savia para un matrimonio que se muere. Kit Por su parte, está cansada de viajar y espera que un milagro le devuelva a su marido. Tienen un compañero de viaje, George Tunner, un joven rico y mundano, fascinado por los Moresby, especialmente por Kit. Port, que se define como un viajero y no como un turista, está decidido a dejar atrás el mundo moderno y a adentrarse en el Sáhara para encontrarse a sí mismo.",
+    "genres": [
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0100594",
+    "trailers": [
+      {
+        "source": "AZPc50MI27s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El cielo protector",
+        "description": "Asi se hizo EL CIELO PROTECTOR (Making Of subtitulado en español)"
+      },
+      {
+        "source": "kKzAaSI_OEM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "p8gX5i2sHZQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sheltering Sky (1990) Theatrical Trailer 35mm FLAT"
+      },
+      {
+        "source": "LDZy2Xl2kho",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Sheltering Sky 1990 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AZPc50MI27s",
+        "title": "Making Of — El cielo protector",
+        "description": "Asi se hizo EL CIELO PROTECTOR (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "kKzAaSI_OEM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "p8gX5i2sHZQ",
+        "title": "The Sheltering Sky (1990) Theatrical Trailer 35mm FLAT"
+      },
+      {
+        "ytId": "LDZy2Xl2kho",
+        "title": "The Sheltering Sky 1990 TV trailer"
+      }
+    ]
+  }
+}

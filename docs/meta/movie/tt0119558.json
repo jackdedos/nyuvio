@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0119558",
+    "type": "movie",
+    "name": "Lolita",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3nTCYIR9kwBDAnbjNlf6IHMEHry.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/b9diKSmofRcgjbUxDrSPms82yAN.jpg",
+    "releaseInfo": "1997",
+    "description": "Humbert es un europeo culto, brillante y atractivo que se instala en una ciudad de Nueva Inglaterra como profesor. Una vez allí, se hospeda en casa de Charlotte, una voluptuosa viuda, que ve en Humbert la encarnación de sus fantasías provincianas. Pero Humbert oculta una herida envenenada: el recuerdo de un frustrado amor de adolescencia. Por eso, Lolita, la hija de Charlotte, se le aparece a Humbert como la materialización de sus sueños.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0119558",
+    "trailers": [
+      {
+        "source": "pOy2SUEc_Bc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lolita",
+        "description": "Asi se hizo LOLITA  de Adrian Lyne (1997) (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "vaO_L0n0zhc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Lolita (1997) Trailer"
+      },
+      {
+        "source": "ro4ty8zWcko",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lolita (1997) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pOy2SUEc_Bc",
+        "title": "Making Of — Lolita",
+        "description": "Asi se hizo LOLITA  de Adrian Lyne (1997) (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "vaO_L0n0zhc",
+        "title": "Lolita (1997) Trailer"
+      },
+      {
+        "ytId": "ro4ty8zWcko",
+        "title": "Lolita (1997) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

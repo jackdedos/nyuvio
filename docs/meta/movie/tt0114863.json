@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0114863",
+    "type": "movie",
+    "name": "La mirada de Ulises",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rzZZsqE0fbN6t2JRXsiRzWh5oJx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2CqkiCDXftfhTGMy3odCgTFkHP5.jpg",
+    "releaseInfo": "1995",
+    "description": "Un cineasta griego, exiliado en los Estados Unidos, regresa a su ciudad natal para emprender un apasionante viaje. De Albania a Macedonia, de Bucarest a Constanza (Rumanía), a través del Danubio hasta Belgrado y por fin a Sarajevo. En su camino se cruza con su propia historia, con el pasado de los Balcanes, con las mujeres que podría amar. Espera recobrar con estas imágenes olvidadas la inocencia de la primera mirada.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0114863",
+    "trailers": [
+      {
+        "source": "xNX-e9a8HYU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La mirada de Ulises (Entrevistas)",
+        "description": "Asi se hizo LA MIRADA DE ULISES (Entrevista con Theo Angelopoulos subtitulada al español)"
+      },
+      {
+        "source": "4sLpusSzOx8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Ulysses' gaze\" (1995)  official movie trailer"
+      },
+      {
+        "source": "8VF48LWXCjU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "La mirada de Ulises (Ulysses' Gaze) Angelopoulos 1995"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xNX-e9a8HYU",
+        "title": "Making Of — La mirada de Ulises (Entrevistas)",
+        "description": "Asi se hizo LA MIRADA DE ULISES (Entrevista con Theo Angelopoulos subtitulada al español)"
+      },
+      {
+        "ytId": "4sLpusSzOx8",
+        "title": "\"Ulysses' gaze\" (1995)  official movie trailer"
+      },
+      {
+        "ytId": "8VF48LWXCjU",
+        "title": "La mirada de Ulises (Ulysses' Gaze) Angelopoulos 1995"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0873886",
+    "type": "movie",
+    "name": "Red State",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vqaMx567PkL9b1qlI0Cm1XqTCs5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kEr29qsdYt5FQ2sBORL9DBgGrJw.jpg",
+    "releaseInfo": "2011",
+    "description": "Las hormonas pueden ser muy traicioneras. Y si no, que se lo digan a los adolescentes que, atraídos por un anuncio que promete sexo en grupo con una mujer, caen en la trampa de un grupo de fanáticos religiosos dispuestos a erradicar con métodos extremos la libido de la juventud norteamericana. Historia inspirada en la figura real de Fred Phelps, el líder de un grupo religioso extremista que se hacía llamar la Iglesia Bautista Westboro.",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0873886",
+    "trailers": [
+      {
+        "source": "-wAviNyMaos",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Red State (Parte 1/2)",
+        "description": "Asi se hizo RED STATE de KEVIN SMITH Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ROpumemKiRU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Red State (Parte 2/2)",
+        "description": "Asi se hizo RED STATE de KEVIN SMITH Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "uJ1v6oFHefc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "GAOL1CNpnUQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Coming 2011"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-wAviNyMaos",
+        "title": "Making Of — Red State (Parte 1/2)",
+        "description": "Asi se hizo RED STATE de KEVIN SMITH Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ROpumemKiRU",
+        "title": "Making Of — Red State (Parte 2/2)",
+        "description": "Asi se hizo RED STATE de KEVIN SMITH Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "uJ1v6oFHefc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "GAOL1CNpnUQ",
+        "title": "Coming 2011"
+      }
+    ]
+  }
+}

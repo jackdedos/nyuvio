@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0220651",
+    "type": "movie",
+    "name": "Morir (o no)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5mNoJJxxbb9mA4v5MyWomT7jKjI.jpg",
+    "releaseInfo": "2000",
+    "description": "Morir: Siete historias independientes que culminan con la muerte de uno de los protagonistas. Un director de cine que quiere salir de su bache creativo. Un heroinómano que no se resiste a la droga. Una niña que se ahoga con los huesos del pollo. Un enfermo que no alcanza el botón de alarma del hospital. una histérica que se atiborra con pastillas y Agua del Carmen. Un joven motorista atropellado por la policía. un ejecutivo víctima de un asesino a sueldo. No morir: Las siete historia se encadenan, en clave de humor, en una sola: nadie muere y todos los personajes tiene relación entre ellos. ¿Es una segunda oportunidad del destino o tan sólo las elucubraciones de un director de cine ávido de un buen tema para su nueva película?",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0220651",
+    "trailers": [
+      {
+        "source": "9yF0l5FGmfw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Morir (o no)",
+        "description": "Asi se hizo MORIR (O NO) (Making Of subtitulado en castellano)"
+      },
+      {
+        "source": "zFLMz9R8Tsw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Morir (o no)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9yF0l5FGmfw",
+        "title": "Making Of — Morir (o no)",
+        "description": "Asi se hizo MORIR (O NO) (Making Of subtitulado en castellano)"
+      },
+      {
+        "ytId": "zFLMz9R8Tsw",
+        "title": "Morir (o no)"
+      }
+    ]
+  }
+}

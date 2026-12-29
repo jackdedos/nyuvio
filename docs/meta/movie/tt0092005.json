@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0092005",
+    "type": "movie",
+    "name": "Cuenta conmigo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9G8jBygNrPVGqxxcbzDbrjKnLbS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yjGllQUm28R4X9xD9T5xMszirgw.jpg",
+    "releaseInfo": "1986",
+    "description": "En un pequeño pueblo de Oregon, cuatro jóvenes amigos salen de la ciudad en busca de un chico desaparecido: el sentimental Geordie, el rudo Chris, el extravagante Teddy y el miedoso Vern. Deseando ser vistos como héroes ante ellos mismos y ante los ojos del pueblo, emprenden una inolvidable excursión de dos días que se convierte en una aventura increíble. Fuman a escondidas, cuentan historias, sueltan tacos porque les gusta y hacen causa común cuando las cosas se ponen difíciles. Cuando se encuentran con los matones del pueblo, que armados de cuchillos también buscan el cuerpo, los chicos descubren una fuerza que nunca supieron que tenían.",
+    "genres": [
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0092005",
+    "trailers": [
+      {
+        "source": "SEmuI324soQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cuenta conmigo (Parte 1/2)",
+        "description": "Asi se hizo STAND BY ME (CUENTA CONMIGO) Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "JEl2eWE2sOI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cuenta conmigo (Parte 2/2)",
+        "description": "Asi se hizo STAND BY ME (CUENTA CONMIGO) Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "2rBenGsz23E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "40th Anniversary | Official 4K Trailer"
+      },
+      {
+        "source": "9UUcTNZKrks",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "40th Anniversary - Official Trailer"
+      },
+      {
+        "source": "xEhNkv-v4i8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "“I’m in the prime of my youth! And I’ll only be young once!”"
+      },
+      {
+        "source": "l_IgiF8MvP0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Gordie Stands Up To Ace"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SEmuI324soQ",
+        "title": "Making Of — Cuenta conmigo (Parte 1/2)",
+        "description": "Asi se hizo STAND BY ME (CUENTA CONMIGO) Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "JEl2eWE2sOI",
+        "title": "Making Of — Cuenta conmigo (Parte 2/2)",
+        "description": "Asi se hizo STAND BY ME (CUENTA CONMIGO) Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "2rBenGsz23E",
+        "title": "40th Anniversary | Official 4K Trailer"
+      },
+      {
+        "ytId": "9UUcTNZKrks",
+        "title": "40th Anniversary - Official Trailer"
+      },
+      {
+        "ytId": "xEhNkv-v4i8",
+        "title": "“I’m in the prime of my youth! And I’ll only be young once!”"
+      },
+      {
+        "ytId": "l_IgiF8MvP0",
+        "title": "Gordie Stands Up To Ace"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0280380",
+    "type": "movie",
+    "name": "Atrapada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sA1p8RQQp5z9JjhEbBW1tWdCqLV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/97hT5h4hiQxXd1hfrAVNQsdVZOG.jpg",
+    "releaseInfo": "2002",
+    "description": "Tres criminales expertos en chantajear a familias ricas, secuestran a una niña de seis años. Pero esta vez se han equivocado de familia, ya que los padres de la niña están decididos a llegar a dónde sea con tal de recuperar a su hija.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0280380",
+    "trailers": [
+      {
+        "source": "iGUgOBr6jgA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Atrapada",
+        "description": "Asi se hizo ATRAPADA (2002) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "lv6tJGK3kPE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trapped - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iGUgOBr6jgA",
+        "title": "Making Of — Atrapada",
+        "description": "Asi se hizo ATRAPADA (2002) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "lv6tJGK3kPE",
+        "title": "Trapped - Trailer"
+      }
+    ]
+  }
+}

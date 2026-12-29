@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0056937",
+    "type": "movie",
+    "name": "Cleopatra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7JMiLtYv8rRjoAmbFqdu9EvyC6f.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qQGHkmLWPcMGkKws78pFh14SzUo.jpg",
+    "releaseInfo": "1963",
+    "description": "La apasionada y ambiciosa reina egipcia Cleopatra tiene la determinación de seducir al emperador romano Julio César. Cuando Julio César es asesinado, Cleopatra redirige sus atenciones a su general Marco Antonio, quien jura llegar al poder. Pero el sucesor del césar tiene otros planes...",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0056937",
+    "trailers": [
+      {
+        "source": "AeXQM8Bs0jU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cleopatra",
+        "description": "Asi se hizo CLEOPATRA (1963) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "qepcw9Abw3E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cleopatra Blu-Ray - Official® Trailer [HD]"
+      },
+      {
+        "source": "NGDyZHlHklo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cleopatra - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AeXQM8Bs0jU",
+        "title": "Making Of — Cleopatra",
+        "description": "Asi se hizo CLEOPATRA (1963) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "qepcw9Abw3E",
+        "title": "Cleopatra Blu-Ray - Official® Trailer [HD]"
+      },
+      {
+        "ytId": "NGDyZHlHklo",
+        "title": "Cleopatra - Trailer"
+      }
+    ]
+  }
+}

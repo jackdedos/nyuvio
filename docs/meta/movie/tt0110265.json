@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0110265",
+    "type": "movie",
+    "name": "Killing Zoe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8znqXHh4W1l4qgLimEsHlQdPdG6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lA2EYuuyvWDDSL9rqONIByoQRDy.jpg",
+    "releaseInfo": "1993",
+    "description": "Zed (Eric Stoltz) es un ladrón de cajas fuertes americano que llega a París para ayudar a Eric (Jean-Hughes Anglade), su amigo de la infancia, a atracar un banco. Al llegar a la capital francesa un taxista le ofrece a Zed \"una esposa para la noche\". Al abrir la puerta de su habitación del hotel, Zed se encuentra a una adorable parisina llamada Zoe (Julie Delpy). Pero la pasión entre ambos se interrumpe bruscamente cuando Eric irrumpe en la habitación, echa a Zoe, aún desnuda, y arrastra a Zed fuera para que conozca a los miembros de la banda. Al día siguiente, todos irrumpen en el banco tomando a rehenes, incluida Zoe que, durante el día, trabaja como secretaria en el banco. Pero una vez dentro la tensión va en aumento, los atracadores pierden el control de la situación con los rehenes, los cadáveres van en aumento y la policía rodea el edificio.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0110265",
+    "trailers": [
+      {
+        "source": "btrX0DgV8TM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Killing Zoe",
+        "description": "Asi se hizo KILLING ZOE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "u_4mhnd-098",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Killing Zoe (1993) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "btrX0DgV8TM",
+        "title": "Making Of — Killing Zoe",
+        "description": "Asi se hizo KILLING ZOE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "u_4mhnd-098",
+        "title": "Killing Zoe (1993) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

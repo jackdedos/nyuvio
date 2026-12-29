@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "id": "tt0064505",
+    "type": "movie",
+    "name": "Un trabajo en Italia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/orjQ2o8leG9gXPTLVIVGGAdgLOF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wdjp8KsyE47GUOXm8KDIyQtXL1N.jpg",
+    "releaseInfo": "1969",
+    "description": "Narra la planificación y ejecución de un minucioso golpe preparado por una banda de ladrones para robar un cargamento de oro en las calles de Turín creando un gigantesco embotellamiento de tráfico. Charlie Croker (Michael Caine) sale de la cárcel dispuesto a dar el golpe del siglo con el más ingenioso de los robos; va a hacerse ni más ni menos con 4.000.000 de libras ante las mismísimas narices de la policía de Turín, para lo que va a contar con la ayuda del brillante criminal Mr. Bridger (Noël Coward) y de una banda de maleantes. El problema es que, con la policía y la mafia pisándole los talones, le resulta más fácil robar el dinero que sacarlo del país.",
+    "genres": [
+      "Crimen",
+      "Comedia",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0064505",
+    "trailers": [
+      {
+        "source": "rGuaI5NCkfw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un trabajo en Italia (Parte 1/3)",
+        "description": "Asi se hizo UN TRABAJO EN ITALIA - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "zdfjVRYSeY8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un trabajo en Italia (Parte 2/3)",
+        "description": "Asi se hizo UN TRABAJO EN ITALIA - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "VgkWA40jDz0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un trabajo en Italia (Parte 3/3)",
+        "description": "Asi se hizo UN TRABAJO EN ITALIA - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wC_PLbC4daI",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Un Trabajo en Italia - Tráiler"
+      },
+      {
+        "source": "Z0uN32GV1_c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Italian Job (1969) - Trailer"
+      },
+      {
+        "source": "E41MDJjE87s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ITALIAN JOB Trailer [1969]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rGuaI5NCkfw",
+        "title": "Making Of — Un trabajo en Italia (Parte 1/3)",
+        "description": "Asi se hizo UN TRABAJO EN ITALIA - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "zdfjVRYSeY8",
+        "title": "Making Of — Un trabajo en Italia (Parte 2/3)",
+        "description": "Asi se hizo UN TRABAJO EN ITALIA - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "VgkWA40jDz0",
+        "title": "Making Of — Un trabajo en Italia (Parte 3/3)",
+        "description": "Asi se hizo UN TRABAJO EN ITALIA - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wC_PLbC4daI",
+        "title": "Un Trabajo en Italia - Tráiler"
+      },
+      {
+        "ytId": "Z0uN32GV1_c",
+        "title": "The Italian Job (1969) - Trailer"
+      },
+      {
+        "ytId": "E41MDJjE87s",
+        "title": "ITALIAN JOB Trailer [1969]"
+      }
+    ]
+  }
+}

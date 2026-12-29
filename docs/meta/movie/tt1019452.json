@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1019452",
+    "type": "movie",
+    "name": "Un tipo serio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/t4wM2xD8YmajreYBKuKyS24TZAr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6j3YrwkG4TZo8oNR4U4SDpql4pP.jpg",
+    "releaseInfo": "2009",
+    "description": "«Un tipo serio» es la historia del intento, por parte de un hombre común y corriente, de comprensión de un mundo donde en la radio se escucha a «Jefferson Airplane» y donde la televisión emite «F-Troop». Estamos en 1967, y la mujer de Larry Gopnik, un profesor de física en una tranquila universidad del Medio Oeste, acaba de decirle que le va a dejar. Se ha enamorado de uno de sus conocidos más pomposos: Sy Ableman.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1019452",
+    "trailers": [
+      {
+        "source": "ZwQeJq-Apwc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un tipo serio",
+        "description": "Asi se hizo UN TIPO SERIO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "OTz1aeKCL5E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "UN TIPO SERIO - Trailer"
+      },
+      {
+        "source": "mDKHWRbK2_Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "SSIPWNd5eXQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Student Tries to Bribe his Professor"
+      },
+      {
+        "source": "8iIGBWH0gks",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Advice from the Junior Rabbi"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZwQeJq-Apwc",
+        "title": "Making Of — Un tipo serio",
+        "description": "Asi se hizo UN TIPO SERIO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "OTz1aeKCL5E",
+        "title": "UN TIPO SERIO - Trailer"
+      },
+      {
+        "ytId": "mDKHWRbK2_Q",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "SSIPWNd5eXQ",
+        "title": "Student Tries to Bribe his Professor"
+      },
+      {
+        "ytId": "8iIGBWH0gks",
+        "title": "Advice from the Junior Rabbi"
+      }
+    ]
+  }
+}

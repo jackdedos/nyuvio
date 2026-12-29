@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0203019",
+    "type": "movie",
+    "name": "Hombres de honor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bnsEO5HeS5AgS8OWIZ8BYGHyKNQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/laNHiehbOHYM3y9FVFfqmLuX8X5.jpg",
+    "releaseInfo": "2000",
+    "description": "La historia de Carl Brashear, un hombre que combatió el racismo y se convirtió en el primer oficial afroamericano de la armada americana. La acción se desarrolla durante más de 30 años, periodo en el que destaca su relación con Billy Sunday , un oficial rebelde de alta graduación y experto buceador que fue degradado por permitir la graduación de Brashear.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0203019",
+    "trailers": [
+      {
+        "source": "5GmCM5gYI8w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hombres de honor",
+        "description": "Asi se hizo HOMBRES DE HONOR (Making Of subtitulado en español)"
+      },
+      {
+        "source": "iC3pHZwdmGg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Men of Honor (2000) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5GmCM5gYI8w",
+        "title": "Making Of — Hombres de honor",
+        "description": "Asi se hizo HOMBRES DE HONOR (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "iC3pHZwdmGg",
+        "title": "Men of Honor (2000) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2241351",
+    "type": "movie",
+    "name": "Money Monster",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/l9V0EnK4NfoNfG9ncTJG5ggU84u.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ct5kjqyBwzH6OSxuOIluChs3FFN.jpg",
+    "releaseInfo": "2016",
+    "description": "Lee Gates (George Clooney), un famoso presentador de televisión, es también uno de los principales gurús de Wall Street. Pero cuando el joven Kyle Budwell (Jack O'Connell), siguiendo sus consejos, pierde todo el dinero de su familia, decide secuestrar a Gates durante la emisión en directo de su programa.",
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt2241351",
+    "trailers": [
+      {
+        "source": "TTnn4dxStVA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Money Monster",
+        "description": "Asi se hizo MONEY MONSTER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "lEOVdbUYaN0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MONEY MONSTER. Tráiler Oficial HD en español. En cines 6 de julio."
+      },
+      {
+        "source": "xT3SLHlnEUI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer (Now Playing)"
+      },
+      {
+        "source": "qr_nGAbFkmk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "PfbhS_2y3PI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Now on VOD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TTnn4dxStVA",
+        "title": "Making Of — Money Monster",
+        "description": "Asi se hizo MONEY MONSTER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "lEOVdbUYaN0",
+        "title": "MONEY MONSTER. Tráiler Oficial HD en español. En cines 6 de julio."
+      },
+      {
+        "ytId": "xT3SLHlnEUI",
+        "title": "Official International Trailer (Now Playing)"
+      },
+      {
+        "ytId": "qr_nGAbFkmk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "PfbhS_2y3PI",
+        "title": "Now on VOD"
+      }
+    ]
+  }
+}

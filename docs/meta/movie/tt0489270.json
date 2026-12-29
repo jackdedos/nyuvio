@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0489270",
+    "type": "movie",
+    "name": "Saw III",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/raUejCvrhUl0VTjcj8b0gJLBUhQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qx8Pb3nVnHLBizI9792pbRN5nnm.jpg",
+    "releaseInfo": "2006",
+    "description": "Nuevas y macabras aventuras del siniestro Jigsaw, el hombre que mueve los hilos de los espantosos juegos que han aterrorizado a la comunidad y desconcertado a la policía. Jigsaw, una vez más, ha conseguido escapar, esta vez con la ayuda de su nueva aprendiz, Amanda (Shawnee Smith). Mientras la policía local intenta localizarle, el Doctor Lynn Denlon (Bahar Soomekh) y Jeff (Angus Macfayden) no saben que están a punto de convertirse en los siguientes peones de este horrible juego.",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0489270",
+    "trailers": [
+      {
+        "source": "WD6imD48Ejw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Saw III",
+        "description": "Como se hicieron todas las muertes de SAW 3 (Subtitulado al castellano)"
+      },
+      {
+        "source": "r8XAgmujwSo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SAW 3 (Trailer español)"
+      },
+      {
+        "source": "Whxt7ewIbGo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "zLLDDSknHaI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Saw III - Official® Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WD6imD48Ejw",
+        "title": "Making Of — Saw III",
+        "description": "Como se hicieron todas las muertes de SAW 3 (Subtitulado al castellano)"
+      },
+      {
+        "ytId": "r8XAgmujwSo",
+        "title": "SAW 3 (Trailer español)"
+      },
+      {
+        "ytId": "Whxt7ewIbGo",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "zLLDDSknHaI",
+        "title": "Saw III - Official® Trailer [HD]"
+      }
+    ]
+  }
+}

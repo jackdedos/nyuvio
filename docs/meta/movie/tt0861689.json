@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0861689",
+    "type": "movie",
+    "name": "A ciegas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pIcC108VX2JUxIS3VMxFi6Sfplw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sN0czEtCT1jEFQVajWBsKwdFBKm.jpg",
+    "releaseInfo": "2008",
+    "description": "Una misteriosa epidemia de ceguera se propaga en todo un país. Las primeras víctimas son recluidas en un hospital sin recibir explicaciones. Entre ellas está una mujer que conserva la vista, pero lo mantiene en secreto para poder acompañar a su marido, que se ha quedado ciego. Dentro del hospital se impone la ley del más fuerte, lo que dará lugar a todo tipo de atrocidades. Mientras tanto, el caos y el terror dominan las calles. Adaptación de la novela \"Ensayo sobre la ceguera\", del Premio Nobel portugués José Saramago.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0861689",
+    "trailers": [
+      {
+        "source": "fm2n2HWTGOY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — A ciegas",
+        "description": "Asi se hizo A CIEGAS (2008) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "CrKGNaeoKo0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "A Ciegas (Blindness) - Trailer español"
+      },
+      {
+        "source": "HAR2w1zNrlY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blindness - Official® Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fm2n2HWTGOY",
+        "title": "Making Of — A ciegas",
+        "description": "Asi se hizo A CIEGAS (2008) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "CrKGNaeoKo0",
+        "title": "A Ciegas (Blindness) - Trailer español"
+      },
+      {
+        "ytId": "HAR2w1zNrlY",
+        "title": "Blindness - Official® Trailer [HD]"
+      }
+    ]
+  }
+}

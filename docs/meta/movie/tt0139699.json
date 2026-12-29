@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0139699",
+    "type": "movie",
+    "name": "Juego de campeones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/btEGORik9yiYzaa0m2djb6klWBf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rTlMsaE2MQ8NG2cs0bEkwVhMOrV.jpg",
+    "releaseInfo": "1999",
+    "description": "Los West Canaan Coyotes están muy cerca de lograr su 23º título de liga. De la mano de su entrenador, el mítico Bud Kilmer, el equipo ha alcanzado la cima del fútbol americano juvenil en Texas, un estado en el que la afición por este deporte es prácticamente una forma de vida. Sus grandes logros han convertido a Kilmer en un mito para los habitantes de l pequeña ciudad en la que juega el equipo y nadie, ni padres ni jugadores, se han atrevido nunca a cuestionar las técnicas más que dudosas que el popular entrenador ha venido utilizando para encumbrar a sus jóvenes deportistas a lo más alto.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0139699",
+    "trailers": [
+      {
+        "source": "K5cbwXc6SOU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Juego de campeones",
+        "description": "Asi se hizo JUEGO DE CAMPEONES (VARSITY BLUES) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "eSnkWiacUW4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Varsity Blues - Trailer"
+      },
+      {
+        "source": "BGmmY8Utu14",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Winning Touchdown - Full Scene"
+      },
+      {
+        "source": "I-wv3cvQh-Q",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Let's Be Heroes\" Game Speech"
+      },
+      {
+        "source": "HFTV-phVwAw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Varsity Blues (1999) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "K5cbwXc6SOU",
+        "title": "Making Of — Juego de campeones",
+        "description": "Asi se hizo JUEGO DE CAMPEONES (VARSITY BLUES) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "eSnkWiacUW4",
+        "title": "Varsity Blues - Trailer"
+      },
+      {
+        "ytId": "BGmmY8Utu14",
+        "title": "Winning Touchdown - Full Scene"
+      },
+      {
+        "ytId": "I-wv3cvQh-Q",
+        "title": "\"Let's Be Heroes\" Game Speech"
+      },
+      {
+        "ytId": "HFTV-phVwAw",
+        "title": "Varsity Blues (1999) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

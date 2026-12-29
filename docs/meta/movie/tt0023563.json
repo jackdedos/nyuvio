@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0023563",
+    "type": "movie",
+    "name": "El testamento del Dr. Mabuse",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/otx7AsDEGqEuPMnMlL7HuU2EDh0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1cqCq9KJUeeygcUpip4qfokmQG2.jpg",
+    "releaseInfo": "1933",
+    "description": "Al inspector Lohmann lo llama por teléfono un antiguo miembro del Departamento de Policía para denunciar un caso de falsificación. Sin embargo, antes de que pueda testificar y revelar los detalles del delito, se vuelve loco a causa de un atentado. Las investigaciones de Lohmann en seguida lo conducen hasta el doctor Mabuse, pero el famoso criminal hace años que está recluido en una clínica mental, cuyo director, el doctor Baum, es un eminente psiquiatra que se ha dejado fascinar por el genio de Mabuse y por su legado: una especie de testamento donde describe el camino que hay que seguir para fundar el Imperio del Crimen.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0023563",
+    "trailers": [
+      {
+        "source": "knZNhfVnMdM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El testamento del Dr. Mabuse",
+        "description": "Asi se hizo EL TESTAMENTO DEL DOCTOR MABUSE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "IEEjeviFMeY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original German Trailer [Subtitled]"
+      },
+      {
+        "source": "p_-nesvnyxg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Diversion\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "knZNhfVnMdM",
+        "title": "Making Of — El testamento del Dr. Mabuse",
+        "description": "Asi se hizo EL TESTAMENTO DEL DOCTOR MABUSE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "IEEjeviFMeY",
+        "title": "Original German Trailer [Subtitled]"
+      },
+      {
+        "ytId": "p_-nesvnyxg",
+        "title": "\"Diversion\""
+      }
+    ]
+  }
+}

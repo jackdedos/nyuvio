@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0328832",
+    "type": "movie",
+    "name": "Animatrix",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3vq0XC4a7C1IRqpnI2tdfkuMB7g.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7a4WHNllmX5ZGR0MfYJDPhV69eM.jpg",
+    "releaseInfo": "2003",
+    "description": "Directamente de los creadores de la revolucionaria trilogía de Matrix, esta colección de cortos de animación de los principales directores de anime del mundo, fusionan gráficos por ordenador y el anime japonés para ilustrar los antecedentes del universo de Matrix y el conflicto entre el hombre y las máquinas. Los cortos son: El último vuelo de Osiris, El Segundo Renacimiento, Historia de Niños, Programa, Récord mundial, Más allá, Una historia de detectives y Matriculado.",
+    "genres": [
+      "Animación",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0328832",
+    "trailers": [
+      {
+        "source": "6ArycOvLvqM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Animatrix",
+        "description": "Asi se hizo ANIMATRIX (Making Of subtitulado al español)"
+      },
+      {
+        "source": "94fPVqJqBGA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "dqi_v6vhRE4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Remastered & Extended Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6ArycOvLvqM",
+        "title": "Making Of — Animatrix",
+        "description": "Asi se hizo ANIMATRIX (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "94fPVqJqBGA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "dqi_v6vhRE4",
+        "title": "Remastered & Extended Trailer"
+      }
+    ]
+  }
+}

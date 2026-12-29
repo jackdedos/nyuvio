@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt2170593",
+    "type": "movie",
+    "name": "St Vincent",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1bb7MTHCIPhpKZFysDpxNaNrdMk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ltTMapHOSqmgMvVHVxdRkH6EQ9V.jpg",
+    "releaseInfo": "2014",
+    "description": "La película cuenta la historia de un chico cuyos padres se acaban de divorciar. La situación no es sencilla para él, le cuesta aceptar la nueva realidad y lo está pasando mal. Sin embargo, las cosas cambian cuando conoce al vecino que vive al lado de él. El hombre es un veterano de guerra misántropo y hedonista, y aparentemente no tienen nada en común. No obstante, entre ambos se establece una extraña relación de amistad y el hombre se convierte en el mentor del chico.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt2170593",
+    "trailers": [
+      {
+        "source": "ErARACQ248E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — St Vincent (Entrevistas)",
+        "description": "Asi se hizo ST VINCENT (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "y4rVNVE9ieE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "St. Vincent ( St. Vincent ) - Trailer castellano"
+      },
+      {
+        "source": "hAx6-bW7EuM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "St Vincent (2014) Official Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ErARACQ248E",
+        "title": "Making Of — St Vincent (Entrevistas)",
+        "description": "Asi se hizo ST VINCENT (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "y4rVNVE9ieE",
+        "title": "St. Vincent ( St. Vincent ) - Trailer castellano"
+      },
+      {
+        "ytId": "hAx6-bW7EuM",
+        "title": "St Vincent (2014) Official Trailer [HD]"
+      }
+    ]
+  }
+}

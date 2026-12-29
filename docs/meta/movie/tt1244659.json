@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt1244659",
+    "type": "movie",
+    "name": "Medidas extraordinarias",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xrsWJA3REFktT2kBrES32NMNoEh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o2AFwD4v62296mxkF74EMYL6P7j.jpg",
+    "releaseInfo": "2010",
+    "description": "Drama centrado en los esfuerzos de John y Aileen Crowley por encontrar a algún investigador que encuentre una cura para sus dos hijos, aquejados de un raro desorden genético.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt1244659",
+    "trailers": [
+      {
+        "source": "ToPgtPfNyF8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Medidas extraordinarias",
+        "description": "Asi se hizo MEDIDAS EXTRAORDINARIAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "cmnMdwYAhTY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "EXTRAORDINARY MEASURES - Official Trailer!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ToPgtPfNyF8",
+        "title": "Making Of — Medidas extraordinarias",
+        "description": "Asi se hizo MEDIDAS EXTRAORDINARIAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "cmnMdwYAhTY",
+        "title": "EXTRAORDINARY MEASURES - Official Trailer!"
+      }
+    ]
+  }
+}

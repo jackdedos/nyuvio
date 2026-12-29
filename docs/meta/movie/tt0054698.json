@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0054698",
+    "type": "movie",
+    "name": "Desayuno con diamantes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aHFIHN7yenVYk1wkDWJ7hs1czh4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jXZ2tyJl44yKvh22I6ooQwU5rFM.jpg",
+    "releaseInfo": "1961",
+    "description": "Holly Golightly es una bella joven de la alta sociedad neoyorquina que bajo su vida alegre esconde una gran tristeza. Holly tiene un comportamiento algo alocado, y alguna manía, como por ejemplo desayunar contemplando el escaparate de la lujosa joyería Tiffanys. Un día se muda a su mismo edificio Paul Varjak, un escritor en ciernes que mientras espera alcanzar un éxito que nunca llega vive de la relación con una mujer madura que le mantiene. Holly y Paul enseguida entablarán una bonita amistad.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0054698",
+    "trailers": [
+      {
+        "source": "9YBo0_6KbGE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Desayuno con diamantes",
+        "description": "Asi se hizo DESAYUNO CON DIAMANTES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "KlZ4fYqjGJI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "Gb9VgXnRY0s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "FfEPx0C0b_4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Diamonds Clip"
+      },
+      {
+        "source": "Uqc9XutbOIU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Waking Up\" Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9YBo0_6KbGE",
+        "title": "Making Of — Desayuno con diamantes",
+        "description": "Asi se hizo DESAYUNO CON DIAMANTES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "KlZ4fYqjGJI",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "Gb9VgXnRY0s",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "FfEPx0C0b_4",
+        "title": "Diamonds Clip"
+      },
+      {
+        "ytId": "Uqc9XutbOIU",
+        "title": "\"Waking Up\" Clip"
+      }
+    ]
+  }
+}

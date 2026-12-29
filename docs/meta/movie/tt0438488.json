@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0438488",
+    "type": "movie",
+    "name": "Terminator Salvation",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kr7PbK7uGYyNyc4nvuqn6wvnQnu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+    "releaseInfo": "2009",
+    "description": "Nueva entrega de la saga de Terminator, que transcurre en un post-apocalíptico 2018, tras el día del Juicio Final. John Connor es el hombre destinado a liderar la resistencia de los humanos contra Skynet y su ejército de Terminators. Pero el futuro en el que a Connor le enseñaron a creer se ve alterado en parte por la aparición de Marcus Wright, un extraño cuyo último recuerdo es haber estado en el corredor de la muerte, y que afirma haber estado con Kyle Reese, el padre de John. Connor debe decidir si Marcus ha sido enviado desde el futuro o rescatado del pasado, todo en una carrera contrareloj mientras la Resistencia prepara su ataque final contra el corazón del centro de operaciones de Skynet.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0438488",
+    "trailers": [
+      {
+        "source": "193BrroSVLU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Terminator Salvation",
+        "description": "Asi se hizo TERMINATOR SALVATION (Making Of subtitulado en español)"
+      },
+      {
+        "source": "DfpWaRfN35w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Terminator Salvation: Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "dayIedrLq_U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 3"
+      },
+      {
+        "source": "CYQqsFclbHQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4-Minute Trailer"
+      },
+      {
+        "source": "Sv6SM0w0B5A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Full UK Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "193BrroSVLU",
+        "title": "Making Of — Terminator Salvation",
+        "description": "Asi se hizo TERMINATOR SALVATION (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "DfpWaRfN35w",
+        "title": "Terminator Salvation: Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "dayIedrLq_U",
+        "title": "Trailer 3"
+      },
+      {
+        "ytId": "CYQqsFclbHQ",
+        "title": "4-Minute Trailer"
+      },
+      {
+        "ytId": "Sv6SM0w0B5A",
+        "title": "Full UK Trailer"
+      }
+    ]
+  }
+}

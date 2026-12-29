@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "id": "tt0093894",
+    "type": "movie",
+    "name": "Perseguido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/72L6fIJWZf7OTttU6wWuhcOOTxo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ssQ7IcGmgUJdFLv8cHY3vC3OR4f.jpg",
+    "releaseInfo": "1987",
+    "description": "En el año 2017, el mundo se ha colapsado por culpa de una grave crisis económica. La primera potencia del planeta, los Estados Unidos de América, se hallan inmersos en el caos y el desconcierto. Para salir del atolladero, el gobierno inventa un videojuego que se emite por televisión y que logra altas cotas de audiencia. Consiste en soltar a varios convictos para que corran hacia la libertad mientras son perseguidos por auténticas máquinas de matar. Entre los participantes se encuentra Ben Richards (Arnold Schwarzenneger), dispuesto a aprovechar la oportunidad que le han ofrecido.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0093894",
+    "trailers": [
+      {
+        "source": "1_OiXs0DqWw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Perseguido (Parte 1/3)",
+        "description": "Asi se hizo PERSEGUIDO (THE RUNNING MAN) con Arnold Schwarzenegger - Parte 1/3 (Subt. en español)"
+      },
+      {
+        "source": "VZ3sk4Iwz5Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Perseguido (Parte 2/3)",
+        "description": "Asi se hizo PERSEGUIDO (THE RUNNING MAN) con Arnold Schwarzenegger - Parte 2/3 (Subt. en español)"
+      },
+      {
+        "source": "ZfUR3rz5DKo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Perseguido (Parte 3/3)",
+        "description": "Asi se hizo PERSEGUIDO (THE RUNNING MAN) con Arnold Schwarzenegger - Parte 3/3 (Subt. en español)"
+      },
+      {
+        "source": "i2FMhBg0h_8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Running Man, The - Trailer"
+      },
+      {
+        "source": "CpB6AJqjxvs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Running Man 1987 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1_OiXs0DqWw",
+        "title": "Making Of — Perseguido (Parte 1/3)",
+        "description": "Asi se hizo PERSEGUIDO (THE RUNNING MAN) con Arnold Schwarzenegger - Parte 1/3 (Subt. en español)"
+      },
+      {
+        "ytId": "VZ3sk4Iwz5Q",
+        "title": "Making Of — Perseguido (Parte 2/3)",
+        "description": "Asi se hizo PERSEGUIDO (THE RUNNING MAN) con Arnold Schwarzenegger - Parte 2/3 (Subt. en español)"
+      },
+      {
+        "ytId": "ZfUR3rz5DKo",
+        "title": "Making Of — Perseguido (Parte 3/3)",
+        "description": "Asi se hizo PERSEGUIDO (THE RUNNING MAN) con Arnold Schwarzenegger - Parte 3/3 (Subt. en español)"
+      },
+      {
+        "ytId": "i2FMhBg0h_8",
+        "title": "Running Man, The - Trailer"
+      },
+      {
+        "ytId": "CpB6AJqjxvs",
+        "title": "The Running Man 1987 TV trailer"
+      }
+    ]
+  }
+}

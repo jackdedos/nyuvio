@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0092972",
+    "type": "movie",
+    "name": "Epidemic",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bGSElg1FQyIWqjfaQTVYHTTvuZv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dLiEN68i1HgTf2voTzPAtsI1P1m.jpg",
+    "releaseInfo": "1987",
+    "description": "Un director de cine y su guionista (interpretados por Lars von Trier y Niels Vørsel) escriben un guión para una película sobre una epidemia que se expande por el mundo. Mientras trabajan, no se dan cuenta de que una epidemia real se está propagando a su alrededor. Segunda película de la llamada \"trilogía europea\" cuyo fin es poner de manifiesto los traumas de Europa. Comprende las películas \"El elemento del crimen\" (1984), \"Epidemic\" (1987) y \"Europa (Zentropa)\" (1991).",
+    "genres": [
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0092972",
+    "trailers": [
+      {
+        "source": "UUR3F6MDPnU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Epidemic",
+        "description": "Asi se hizo EPIDEMIC de LARS VON TRIER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "cVv8--KUBV8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Epidemic -- Epidemia -- (1987)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UUR3F6MDPnU",
+        "title": "Making Of — Epidemic",
+        "description": "Asi se hizo EPIDEMIC de LARS VON TRIER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "cVv8--KUBV8",
+        "title": "Epidemic -- Epidemia -- (1987)"
+      }
+    ]
+  }
+}

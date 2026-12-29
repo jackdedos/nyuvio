@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0993842",
+    "type": "movie",
+    "name": "Hanna",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6QDeHwBXDHbCbuzStgUpuUAqnap.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qq39KWLKBBJmOtj54grO58XyoXG.jpg",
+    "releaseInfo": "2011",
+    "description": "Hanna tiene 16 años. Es brillante, curiosa y una devota hija. Excepcionalmente, tiene la fuerza y la energía de un soldado; esto se debe a que fue criada por su padre viudo, Erik, un ex hombre de la CIA, en las salvajes tierras del norte de Finlandia. Erik ha enseñado a Hanna a cazar, le ha entrenado con un duro programa de autodefensa y le ha enseñado a leer y escribir con tan solo una enciclopedia y un libro de cuentos de hadas. Hanna ha vivido una vida muy diferente a la de cualquier otra adolescente; toda su educación y entrenamiento se reduce a un objetivo, convertirla en la perfecta asesina. Pero en el mundo real hay una cuenta pendiente con la familia de Hanna, y con una mezcla de orgullo paternal y temor Erik se da cuenta de que ya no puede retener más a su hija. Este momento crucial cambia bruscamente la adolescencia de Hanna y se embarca en la misión para que estaba destinada.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Aventura"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0993842",
+    "trailers": [
+      {
+        "source": "_AOuvVTZbVA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hanna",
+        "description": "Asi se hizo HANNA (2011) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "jod1UKasuyM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"HANNA\" - Tráiler (español)"
+      },
+      {
+        "source": "7ImxHJtLEDs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "oZ746ywGlCM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Who is Hanna?"
+      },
+      {
+        "source": "zFDVtKMC2xA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "She Trained"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_AOuvVTZbVA",
+        "title": "Making Of — Hanna",
+        "description": "Asi se hizo HANNA (2011) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "jod1UKasuyM",
+        "title": "\"HANNA\" - Tráiler (español)"
+      },
+      {
+        "ytId": "7ImxHJtLEDs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "oZ746ywGlCM",
+        "title": "Who is Hanna?"
+      },
+      {
+        "ytId": "zFDVtKMC2xA",
+        "title": "She Trained"
+      }
+    ]
+  }
+}

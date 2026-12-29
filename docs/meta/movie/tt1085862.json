@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt1085862",
+    "type": "movie",
+    "name": "El rey de la montaña",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yTOSbiS6Lz3GS4RtSiRFa5apfW9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7BC1PM7TDeqh6Ejmamxi8HEZ63O.jpg",
+    "releaseInfo": "2008",
+    "description": "Buscando a su ex novia por estrechas carreteras de montaña, Quim (Leonardo Sbaraglia) acaba extraviándose: se encuentra atrapado en una zona laberíntica de caminos cortados y agobiante paisaje. De repente, ve una silueta encima de una colina y cree que está salvado, pero la silueta le dispara con un rifle. Se aleja de allí a toda velocidad y sigue buscando ayuda. Una nueva silueta se acerca y dispara, alcanzándole en una pierna. No hay duda: alguien quiere matarle, pero él no sabe por qué. Herido y desorientado, se encuentra con una joven (María Valverde) que también se ha perdido y cuyo coche se ha quedado sin gasolina. Pese a la inicial desconfianza mutua, ambos deciden unirse para intentar salir de allí.",
+    "genres": [
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt1085862",
+    "trailers": [
+      {
+        "source": "btI9wgCrUYM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El rey de la montaña",
+        "description": "Asi se hizo EL REY DE LA MONTAÑA (Making Of en español)"
+      },
+      {
+        "source": "irlzqWLgX4Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer El Rey de la montaña"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "btI9wgCrUYM",
+        "title": "Making Of — El rey de la montaña",
+        "description": "Asi se hizo EL REY DE LA MONTAÑA (Making Of en español)"
+      },
+      {
+        "ytId": "irlzqWLgX4Y",
+        "title": "Trailer El Rey de la montaña"
+      }
+    ]
+  }
+}

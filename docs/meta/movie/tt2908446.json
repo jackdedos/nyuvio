@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2908446",
+    "type": "movie",
+    "name": "La serie Divergente: Insurgente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/auUoVDnrPTtfn9zqQ5KKUvjwRZN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8YNNyQiPZlF9qv5EGOUK20mnXVk.jpg",
+    "releaseInfo": "2015",
+    "description": "Tris y Cuatro son ahora fugitivos que son perseguidos por Jeanine, la líder de los eruditos. Tris deberá averiguar lo que su familia se sacrificó para proteger mientras los eruditos harán cualquier cosa para detenerlos. Atormentada por las elecciones de su pasado pero desesperada por proteger a los que ama, Tris, junto a Cuatro, se enfrentarán a un reto tras otro para desbloquear la verdad de su pasado y el futuro de su mundo.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt2908446",
+    "trailers": [
+      {
+        "source": "gsWznoVCOSE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La serie Divergente: Insurgente",
+        "description": "Asi se hizo LA SERIE DIVERGENTE : INSURGENTE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "J7cbKGLQ6W8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA SERIE DIVERGENTE:INSURGENTE - Trailer - Estreno 1 Abril"
+      },
+      {
+        "source": "jfaqVegF2mo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Divergent Series: Insurgent"
+      },
+      {
+        "source": "HzoOnfO9nLc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Divergent Series: Insurgent IMAX® Trailer 2"
+      },
+      {
+        "source": "m4shmCdWEXw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Divergent Series: Insurgent IMAX® Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gsWznoVCOSE",
+        "title": "Making Of — La serie Divergente: Insurgente",
+        "description": "Asi se hizo LA SERIE DIVERGENTE : INSURGENTE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "J7cbKGLQ6W8",
+        "title": "LA SERIE DIVERGENTE:INSURGENTE - Trailer - Estreno 1 Abril"
+      },
+      {
+        "ytId": "jfaqVegF2mo",
+        "title": "The Divergent Series: Insurgent"
+      },
+      {
+        "ytId": "HzoOnfO9nLc",
+        "title": "The Divergent Series: Insurgent IMAX® Trailer 2"
+      },
+      {
+        "ytId": "m4shmCdWEXw",
+        "title": "The Divergent Series: Insurgent IMAX® Trailer"
+      }
+    ]
+  }
+}

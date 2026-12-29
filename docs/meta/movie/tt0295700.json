@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0295700",
+    "type": "movie",
+    "name": "Km. 666 (Desvío al infierno)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/76TiHoedBCu2A4NyHSzk09GNdjH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6FYkeJOKKEdrUVg9g5sSye802RH.jpg",
+    "releaseInfo": "2003",
+    "description": "Seis adolescentes viajan en coche cuando, de pronto, deben desviarse de su ruta al encontrar la carretera bloqueada por un accidente. Pero los jóvenes se pierden en los densos bosques de West Virginia, donde serán perseguidos por una raza humana de caníbales, horriblemente desfigurados por su antinatural alimentación a lo largo de generaciones...",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0295700",
+    "trailers": [
+      {
+        "source": "NxhlKfYkfF8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Km. 666 (Desvío al infierno)",
+        "description": "Stan Winston creando los monstruos de KM 666 (CAMINO SANGRIENTO) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "YL3ICJuK6nY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Km. 666: Desvío al infierno (Trailer español)"
+      },
+      {
+        "source": "_WqHuwZcENM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NxhlKfYkfF8",
+        "title": "Making Of — Km. 666 (Desvío al infierno)",
+        "description": "Stan Winston creando los monstruos de KM 666 (CAMINO SANGRIENTO) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "YL3ICJuK6nY",
+        "title": "Km. 666: Desvío al infierno (Trailer español)"
+      },
+      {
+        "ytId": "_WqHuwZcENM",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

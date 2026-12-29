@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0067445",
+    "type": "movie",
+    "name": "Muerte en Venecia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3eTpRJ6IL8U6A3Sa0w3l0QZ38co.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tyWnJeMatQGLsiLfLsxBV0pp9nk.jpg",
+    "releaseInfo": "1971",
+    "description": "Adaptación de la obra homónima del escritor Thomas Mann. A principios del siglo XX, un compositor alemán de delicada salud y cuya última obra acaba de fracasar, llega a Venecia a pasar el verano. En la ciudad de los canales se sentirá profundamente atraído por un hermoso y angelical adolescente, sentimiento que le irá consumiendo mientras la decadencia también alcanza a la ciudad en forma de epidemia.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0067445",
+    "trailers": [
+      {
+        "source": "dy2bDa7cUqw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Muerte en Venecia",
+        "description": "Kitustrailers : MUERTE EN VENECIA (Making Of Subtitulado en Español)"
+      },
+      {
+        "source": "GPkmRY3pDAE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Death in Venice (1971) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dy2bDa7cUqw",
+        "title": "Making Of — Muerte en Venecia",
+        "description": "Kitustrailers : MUERTE EN VENECIA (Making Of Subtitulado en Español)"
+      },
+      {
+        "ytId": "GPkmRY3pDAE",
+        "title": "Death in Venice (1971) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

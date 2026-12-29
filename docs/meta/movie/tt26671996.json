@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt26671996",
+    "type": "movie",
+    "name": "Blindado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xIyIiJCss0HpychoUKFQYKiZiBH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r4X2xRrWleVgx0kahP27xRmm3ia.jpg",
+    "releaseInfo": "2025",
+    "description": "Un ladrón irrumpe en un todoterreno de lujo y se da cuenta de que ha tropezado con una trampa compleja y mortal tendida por una misteriosa figura.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt26671996",
+    "trailers": [
+      {
+        "source": "UhKAEka0ItY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Blindado",
+        "description": "Asi se hizo BLINDADO (2025) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "5WlFF9gtxFs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Blindado - Trailer español"
+      },
+      {
+        "source": "MHAf0S9kEZw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "SGTiKynjubw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "KojA43FmHqM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Vertical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UhKAEka0ItY",
+        "title": "Making Of — Blindado",
+        "description": "Asi se hizo BLINDADO (2025) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "5WlFF9gtxFs",
+        "title": "Blindado - Trailer español"
+      },
+      {
+        "ytId": "MHAf0S9kEZw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "SGTiKynjubw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "KojA43FmHqM",
+        "title": "Official Vertical Trailer"
+      }
+    ]
+  }
+}

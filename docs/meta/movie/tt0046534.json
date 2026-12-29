@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0046534",
+    "type": "movie",
+    "name": "La guerra de los mundos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1rwQg2CqcBAlfEueLm2EUNpnBcJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/74Q8M90Tg2TsV3iKjoDpJ77WPMJ.jpg",
+    "releaseInfo": "1953",
+    "description": "Cerca de un pequeño pueblo de Estados Unidos cae algo que, a primera vista, parece ser un meteorito. Los vecinos acuden al lugar del acontecimiento y descubren que un extraño objeto de que emerge una especie de ojo que empieza a disparar un rayo mortal. Es una nave marciana que, junto con otras muchas, ha llegado a la Tierra para conquistarla. La invasión está teniendo lugar simultáneamente en todo el planeta y ni siquiera la bomba atómica podría detenerla. La humanidad está perdida.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0046534",
+    "trailers": [
+      {
+        "source": "V4LQoNFhvLo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La guerra de los mundos",
+        "description": "La historia detrás de LA GUERRA DE LOS MUNDOS (1953) (Subtitulada al español)"
+      },
+      {
+        "source": "iISa2VMK7Ts",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The War of the Worlds (1953) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V4LQoNFhvLo",
+        "title": "Making Of — La guerra de los mundos",
+        "description": "La historia detrás de LA GUERRA DE LOS MUNDOS (1953) (Subtitulada al español)"
+      },
+      {
+        "ytId": "iISa2VMK7Ts",
+        "title": "The War of the Worlds (1953) Original Trailer [HD]"
+      }
+    ]
+  }
+}

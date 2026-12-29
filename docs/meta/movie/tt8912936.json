@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "id": "tt8912936",
+    "type": "movie",
+    "name": "DC Liga de supermascotas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8RNFUMjIyqvqz2OiGSA4493YLc6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xfNHRI2f5kHGvogxLd0C5sB90L7.jpg",
+    "releaseInfo": "2022",
+    "description": "Krypto el Superperro y Superman son amigos inseparables que comparten los mismos superpoderes y luchan juntos contra el crimen en Metrópolis. Cuando Superman y el resto de la Liga de la Justicia son secuestrados, Krypto debe convencer a un variopinto grupo de un albergue –Ace el sabueso, PB la cerdita barrigona, Merton la tortuga y Chip la ardilla– de dominar sus nuevos poderes y ayudarlo a rescatar a los superhéroes.",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Aventura",
+      "Animación",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt8912936",
+    "trailers": [
+      {
+        "source": "6f3pdiqTfXo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — DC Liga de supermascotas",
+        "description": "Asi se hizo DC LIGA DE SUPERMASCOTAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "SKN1yVbdJ1g",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "DC LIGA DE SUPERMASCOTAS - Tráiler Oficial"
+      },
+      {
+        "source": "xEbpPP-_1Ig",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "ME_upzi4boc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Batman Trailer"
+      },
+      {
+        "source": "1jkw2JPCl18",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6f3pdiqTfXo",
+        "title": "Making Of — DC Liga de supermascotas",
+        "description": "Asi se hizo DC LIGA DE SUPERMASCOTAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "SKN1yVbdJ1g",
+        "title": "DC LIGA DE SUPERMASCOTAS - Tráiler Oficial"
+      },
+      {
+        "ytId": "xEbpPP-_1Ig",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "ME_upzi4boc",
+        "title": "Batman Trailer"
+      },
+      {
+        "ytId": "1jkw2JPCl18",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0365270",
+    "type": "movie",
+    "name": "Juegos salvajes 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kw8OyQKhWD1Xk8x5NmbiaDFxjky.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/76H7IcoLjN1WR3ENYUijomJu854.jpg",
+    "releaseInfo": "2004",
+    "description": "Cuando el millonario padre de Brittney Harvers muere, su ostentosa vida parece terminarse. Pero las cosas dan un giro cuando Maya, su compañera, presenta una demanda por el dinero del difunto. Con todo en juego, las dos jóvenes se enfrentan cara a cara, creando una relación que entremezcla venganza, lujuria y asesinato.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0365270",
+    "trailers": [
+      {
+        "source": "wGYr_gwXekI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Juegos salvajes 2",
+        "description": "Asi se hizo JUEGOS SALVAJES 2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "-CIF82f1QgM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "WILD THINGS 2 TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wGYr_gwXekI",
+        "title": "Making Of — Juegos salvajes 2",
+        "description": "Asi se hizo JUEGOS SALVAJES 2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "-CIF82f1QgM",
+        "title": "WILD THINGS 2 TRAILER"
+      }
+    ]
+  }
+}

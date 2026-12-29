@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0469111",
+    "type": "movie",
+    "name": "Sé lo que hicisteis el último verano 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mUYkMFA32iN62zfQ4Q5bocdMFok.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pbyV9R16jbLbeUreN8KSztN0Zn4.jpg",
+    "releaseInfo": "2006",
+    "description": "Un grupo de adolecentes mata accidentalmente a un sujeto en la fiesta del 4 de julio. Todo el grupo de amigos decide mantener el secreto hasta la muerte. Están convencidos que ninguno de ellos hablará pero, justo un año después, lo secreto vuelve para vengarse...",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "4.1",
+    "imdb_id": "tt0469111",
+    "trailers": [
+      {
+        "source": "krXRdCSRc4M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sé lo que hicisteis el último verano 3",
+        "description": "Asi se hizo SE LO QUE HICISTEIS EL ULTIMO VERANO 3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "8NwP8MFZqlk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "I'll Always Know What You Did Last Summer - TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "krXRdCSRc4M",
+        "title": "Making Of — Sé lo que hicisteis el último verano 3",
+        "description": "Asi se hizo SE LO QUE HICISTEIS EL ULTIMO VERANO 3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "8NwP8MFZqlk",
+        "title": "I'll Always Know What You Did Last Summer - TRAILER"
+      }
+    ]
+  }
+}

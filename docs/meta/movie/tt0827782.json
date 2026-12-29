@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0827782",
+    "type": "movie",
+    "name": "Return to House on Haunted Hill",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bazFF0j5NqoERsXrBxT3h7rBMHx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/esKuxnXKUTLNxx8v3YmCMtorQxl.jpg",
+    "releaseInfo": "2007",
+    "description": "Sarah Wolfe es la única superviviente de la masacre en la Mansión Vanacutt. Nadie cree en la versión de Sarah que hace responsable de los espeluznantes asesinatos a los espíritus malignos que poseen la casa. Pero su reciente y cuestionable suicidio deja a su hermana Ariel sin otra opción que encontrar quien o qué ha sido su asesino o responsable de conducirla a la locura. Ariel descubre que Sarah le envió el diario del sádico Doctor Vanacutt justo antes de morir, lo que la convierte en el principal objetivo del asesino encabezando un grupo de nuevas víctimas que regresan a la Mansión Vanacutt. (FILMAFFINITY)",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt0827782",
+    "trailers": [
+      {
+        "source": "__koiRUIZRY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Return to House on Haunted Hill",
+        "description": "Asi se hizo RETURN TO HOUSE ON HAUNTED HILL (Making Of subtitulado en español)"
+      },
+      {
+        "source": "rB7DTGY5ufw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Return to House on Haunted Hill Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "__koiRUIZRY",
+        "title": "Making Of — Return to House on Haunted Hill",
+        "description": "Asi se hizo RETURN TO HOUSE ON HAUNTED HILL (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "rB7DTGY5ufw",
+        "title": "Return to House on Haunted Hill Official Trailer"
+      }
+    ]
+  }
+}

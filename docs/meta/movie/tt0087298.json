@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0087298",
+    "type": "movie",
+    "name": "Viernes 13. Último capítulo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zt072q8cEtBtsZWwI2jIFuq6B3D.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2bbEE2aLu47unsPJwS57UZW0YF4.jpg",
+    "releaseInfo": "1984",
+    "description": "Jason, el más impopular de los habitantes de Cristal Lake, regresa para causar mayores estragos en esta parte. Tras su resurgimiento en el depósito de cadáveres de un hospital, el asesino enmascarado centra su venganza en la familia Jarvis y en un grupo de despreocupados adolescentes. El joven Tommy Jarvis es un gran aficionado al cine de terror con un talento especial para las máscaras y el maquillaje. ¿Ha encontrado el diabólico Jasón finalmente la horma de su zapato?",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0087298",
+    "trailers": [
+      {
+        "source": "dUyrfuVWT6Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13. Último capítulo (Parte 4, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 4 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "8zcPf9fuDPg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Friday the 13th Part - IV: The Final Chapter - Trailer"
+      },
+      {
+        "source": "g1D-ELIc6t8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Friday the 13th: The Final Chapter 1984 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dUyrfuVWT6Y",
+        "title": "Making Of — Viernes 13. Último capítulo (Parte 4, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 4 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "8zcPf9fuDPg",
+        "title": "Friday the 13th Part - IV: The Final Chapter - Trailer"
+      },
+      {
+        "ytId": "g1D-ELIc6t8",
+        "title": "Friday the 13th: The Final Chapter 1984 TV trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0381061",
+    "type": "movie",
+    "name": "Casino Royale",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qplE2N7QWTO6w7X8zW46X3cGUBZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mXFmGlMCgTIOyHaGmQG1Hb6Rv2m.jpg",
+    "releaseInfo": "2006",
+    "description": "La primera misión del agente británico James Bond como agente 007 lo lleva hasta Le Chiffre, banquero de los terroristas de todo el mundo. Para detenerlo y desmantelar la red terrorista, Bond debe derrotarlo en una arriesgada partida de póquer en el Casino Royale. Al principio a Bond le disgusta Vesper Lynd, la hermosa oficial del Tesoro que debe vigilar el dinero del gobierno. Pero, a medida que Bond y Vesper se ven obligados a defenderse juntos de los mortales ataques de Le Chiffre y sus secuaces, nace entre ellos una atracción mutua.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0381061",
+    "trailers": [
+      {
+        "source": "8u9QouHfKYg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Casino Royale",
+        "description": "Asi se hizo CASINO ROYALE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Y6-Jmc4tTk4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Casino Royale Trailer Español HD"
+      },
+      {
+        "source": "p7D4U5YsZlM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary | Official Trailer"
+      },
+      {
+        "source": "U4NT78c-pYs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "First Trailer"
+      },
+      {
+        "source": "y3jX45gi-Dc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "In Concert Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8u9QouHfKYg",
+        "title": "Making Of — Casino Royale",
+        "description": "Asi se hizo CASINO ROYALE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Y6-Jmc4tTk4",
+        "title": "Casino Royale Trailer Español HD"
+      },
+      {
+        "ytId": "p7D4U5YsZlM",
+        "title": "20th Anniversary | Official Trailer"
+      },
+      {
+        "ytId": "U4NT78c-pYs",
+        "title": "First Trailer"
+      },
+      {
+        "ytId": "y3jX45gi-Dc",
+        "title": "In Concert Trailer"
+      }
+    ]
+  }
+}

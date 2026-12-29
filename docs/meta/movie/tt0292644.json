@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0292644",
+    "type": "movie",
+    "name": "Las reglas del juego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xRyeCMkbeo33Cv0hcAn70hb8qNJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yTHvJqk7IFqnDCBBQ0ou60p2qvO.jpg",
+    "releaseInfo": "2002",
+    "description": "Según la novela del polémico Bret Easton Ellis -\"Less than Zero\" (Golpe al sueño americano), \"American Psycho\"- , otro nuevo y demoledor retrato de la juventud adinerada estadounidense. Un grupo de jóvenes estudiantes de arte se dedica a organizar fiestas temáticas donde drogas, alcohol y sexo son los componentes principales.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0292644",
+    "trailers": [
+      {
+        "source": "1HXMXxkibqE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las reglas del juego (Entrevistas)",
+        "description": "Asi se hizo LAS REGLAS DEL JUEGO (Entrevistas con DOBLAJE en español)"
+      },
+      {
+        "source": "Pl3lL4RDscY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Rules of Attraction - Trailer"
+      },
+      {
+        "source": "TUgPOO4Z5FI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Rules of Attraction (2002) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1HXMXxkibqE",
+        "title": "Making Of — Las reglas del juego (Entrevistas)",
+        "description": "Asi se hizo LAS REGLAS DEL JUEGO (Entrevistas con DOBLAJE en español)"
+      },
+      {
+        "ytId": "Pl3lL4RDscY",
+        "title": "The Rules of Attraction - Trailer"
+      },
+      {
+        "ytId": "TUgPOO4Z5FI",
+        "title": "The Rules of Attraction (2002) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

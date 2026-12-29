@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0097757",
+    "type": "movie",
+    "name": "La sirenita",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/Vc0KvO7z2OzEbRs6nyZs9xD81s.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qGZXYHvWR1TYOU9raCaEABrj9m7.jpg",
+    "releaseInfo": "1989",
+    "description": "Ariel es una sirena adolescente, hija de Tritón, el rey del mar. Desobedeciendo a su padre, visita la superficie y se enamora del príncipe Eric. Con la esperanza de encontrar a su amado, la sirenita cae inocentemente bajo los encantos de Úrsula, la bruja del mar, que la transforma en un ser humano. Pero la bruja tiene planes terribles para Ariel y su padre.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0097757",
+    "trailers": [
+      {
+        "source": "bUlI_D4ZjrQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La sirenita",
+        "description": "Asi se hizo LA SIRENITA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ZGZX5-PAwR8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"The Little Mermaid\" Trailer"
+      },
+      {
+        "source": "J0KsXGZ6y8s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Little Mermaid 35th Anniversary - Tickets on Sale December 5, 2024"
+      },
+      {
+        "source": "7hPtD0nhKos",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Little Mermaid - Back in US Theaters for its 35th Anniversary December 13, 2024!"
+      },
+      {
+        "source": "_8FYESAKh_I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Little Mermaid - 2006 Platinum Edition DVD Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bUlI_D4ZjrQ",
+        "title": "Making Of — La sirenita",
+        "description": "Asi se hizo LA SIRENITA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ZGZX5-PAwR8",
+        "title": "\"The Little Mermaid\" Trailer"
+      },
+      {
+        "ytId": "J0KsXGZ6y8s",
+        "title": "The Little Mermaid 35th Anniversary - Tickets on Sale December 5, 2024"
+      },
+      {
+        "ytId": "7hPtD0nhKos",
+        "title": "The Little Mermaid - Back in US Theaters for its 35th Anniversary December 13, 2024!"
+      },
+      {
+        "ytId": "_8FYESAKh_I",
+        "title": "The Little Mermaid - 2006 Platinum Edition DVD Trailer"
+      }
+    ]
+  }
+}

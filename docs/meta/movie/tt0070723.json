@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0070723",
+    "type": "movie",
+    "name": "Cuando el destino nos alcance",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5EFeIerwkWBEKOV29r8sXz29xRk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/100DtVKrW33WrLzHm7u7s8LKVtb.jpg",
+    "releaseInfo": "1973",
+    "description": "En el año 2022, la población de Nueva York, unos cuarenta millones de habitantes, vive en condiciones miserables. Para combatir el hambre se crea un alimento sintético, el soylent green, pero el policía Thorn y el viejo Roth, un superviviente de otra época, sospechan que detrás del nuevo alimento hay algo inquietante.",
+    "genres": [
+      "Ciencia ficción",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0070723",
+    "trailers": [
+      {
+        "source": "OU6uOcPKqI4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cuando el destino nos alcance",
+        "description": "Asi se hizo CUANDO EL DESTINO NOS ALCANCE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "qTsqrniHuhw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "PPIOp31up_U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OU6uOcPKqI4",
+        "title": "Making Of — Cuando el destino nos alcance",
+        "description": "Asi se hizo CUANDO EL DESTINO NOS ALCANCE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "qTsqrniHuhw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "PPIOp31up_U",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

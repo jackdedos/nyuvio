@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt7008872",
+    "type": "movie",
+    "name": "Identidad borrada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/s8uSSxbk1m0h8PEnyhtoWeoeCCT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2ePViXIOnifrugvnjlFxzmvjwKL.jpg",
+    "releaseInfo": "2018",
+    "description": "El hijo (Lucas Hedges) de un predicador baptista de una pequeña ciudad norteamericana, se ve obligado a participar en un programa para \"curar\" su homosexualidad, apoyado por la Iglesia. Cuando a los 19 años Jared Eamons (Lucas Hedges) cuenta a sus padres Nancy y Marshall Eamons (Nicole Kidman y Russell Crowe) que es gay, el joven comienza a ser presionado para que asista a un programa de terapia de conversión gay, o de lo contrario será rechazado por su familia, su amigos y la iglesia. Dentro del programa Jared entrará en conflicto con el terapeuta jefe Victor Sykes (Joel Edgerton).",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt7008872",
+    "trailers": [
+      {
+        "source": "_SMe3CXEbfw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Identidad borrada",
+        "description": "Asi se hizo IDENTIDAD BORRADA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "EjZhT_HbNQw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Identidad borrada - Trailer español (HD)"
+      },
+      {
+        "source": "QEpU7EF0oVY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "-B71eyB_Onw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Kv_cBXIHDxc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "First Day At Conversion Therapy - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_SMe3CXEbfw",
+        "title": "Making Of — Identidad borrada",
+        "description": "Asi se hizo IDENTIDAD BORRADA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "EjZhT_HbNQw",
+        "title": "Identidad borrada - Trailer español (HD)"
+      },
+      {
+        "ytId": "QEpU7EF0oVY",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "-B71eyB_Onw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Kv_cBXIHDxc",
+        "title": "First Day At Conversion Therapy - Extended Preview"
+      }
+    ]
+  }
+}

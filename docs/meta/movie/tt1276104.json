@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1276104",
+    "type": "movie",
+    "name": "Looper",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/t6ogdhdjP9KDCLJR9i4HG3bplQL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4GPCnwvTbsDleH5QIOyDLMsK8a2.jpg",
+    "releaseInfo": "2012",
+    "description": "Como en 2072 los asesinatos están terminantemente prohibidos, las víctimas son enviadas a través de una máquina del tiempo al pasado (2042), donde los Loopers, un grupo de asesinos a sueldo, se encargan de eliminarlas y deshacerse rápidamente de sus cuerpos. El problema surge cuando Joe (Gordon-Levitt), uno de los Loopers, recibe desde el futuro un encargo muy especial: eliminarse a sí mismo (Bruce Willis).",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1276104",
+    "trailers": [
+      {
+        "source": "AtKx_6LSDTs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Looper",
+        "description": "Asi se hizo LOOPER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "3tRLll52SeM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LOOPER. TRAILER HD.  ESTRENO 19 DE OCTUBRE"
+      },
+      {
+        "source": "2iQuhsmtfHw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LOOPER - Official Trailer"
+      },
+      {
+        "source": "5AXwtch744A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LOOPER - Official Trailer"
+      },
+      {
+        "source": "4Kn-MmuK3BI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Looper - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AtKx_6LSDTs",
+        "title": "Making Of — Looper",
+        "description": "Asi se hizo LOOPER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "3tRLll52SeM",
+        "title": "LOOPER. TRAILER HD.  ESTRENO 19 DE OCTUBRE"
+      },
+      {
+        "ytId": "2iQuhsmtfHw",
+        "title": "LOOPER - Official Trailer"
+      },
+      {
+        "ytId": "5AXwtch744A",
+        "title": "LOOPER - Official Trailer"
+      },
+      {
+        "ytId": "4Kn-MmuK3BI",
+        "title": "Looper - Trailer"
+      }
+    ]
+  }
+}

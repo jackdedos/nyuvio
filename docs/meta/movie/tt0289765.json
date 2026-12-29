@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0289765",
+    "type": "movie",
+    "name": "El dragón rojo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/y6wmFX2hY3GS1rWpCwh5MnsMzLa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kLWavbQnfAPE0s8BKtOhWVcJHvs.jpg",
+    "releaseInfo": "2002",
+    "description": "Un investigador del FBI especializado en analizar la mente y el comportamiento de los asesinos en serie se ve obligado a recurrir a Hannibal Lecter, a quien mandó a la cárcel, para que le ayude en el caso de un asesino de familias, cuyo patrón de conducta le resulta imposible desentrañar.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0289765",
+    "trailers": [
+      {
+        "source": "gfdd3L1JBwY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El dragón rojo",
+        "description": "Asi se hizo EL DRAGON ROJO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Fq4SiyZWoc4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Película | Dragón Rojo"
+      },
+      {
+        "source": "1zXN6_QuU48",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "4Ft2f2IvV30",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hannibal Lecter Reveals His Appetite"
+      },
+      {
+        "source": "4zmSHyFBiTk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The FBI Find the Tooth Fairy's Note in Hannibal's Cell"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gfdd3L1JBwY",
+        "title": "Making Of — El dragón rojo",
+        "description": "Asi se hizo EL DRAGON ROJO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Fq4SiyZWoc4",
+        "title": "Película | Dragón Rojo"
+      },
+      {
+        "ytId": "1zXN6_QuU48",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "4Ft2f2IvV30",
+        "title": "Hannibal Lecter Reveals His Appetite"
+      },
+      {
+        "ytId": "4zmSHyFBiTk",
+        "title": "The FBI Find the Tooth Fairy's Note in Hannibal's Cell"
+      }
+    ]
+  }
+}

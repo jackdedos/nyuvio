@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt1524137",
+    "type": "movie",
+    "name": "Contraband",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bmIphBwlYwChptmUH8UYzBO6yBh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3se6YngJYOQ8rpbp7ZeNcnSKmmM.jpg",
+    "releaseInfo": "2012",
+    "description": "Hace tiempo que Chris Farraday (Mark Wahlberg) dejó el mundo de la delincuencia, pero cuando su cuñado Andy (Caleb Landry Jones) mete la pata en un asunto de drogas encargado por su implacable jefe Tim Briggs (Giovanni Ribisi), Chris se ve obligado a volver a hacer lo que mejor se le da, pasar contrabando, para pagar la deuda de Andy. Chris es un legendario contrabandista y no tarda en reunir a un equipo de primera con la ayuda de su mejor amigo, Sebastian (Ben Foster), y realizar un último viaje a Panamá para traer millones de dólares en billetes falsos.  Pero las cosas no salen como estaba previsto y con solo unas horas para hacerse con el dinero, Chris deberá hacer uso de sus oxidadas habilidades y superar una traicionera red criminal con brutales narcos, polis y sicarios, antes de que su esposa Kate (Kate Beckinsale) y sus hijos se conviertan en objetivos.",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt1524137",
+    "trailers": [
+      {
+        "source": "ZnZQe3tvirc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Contraband",
+        "description": "Grabando los accidentes de coche en CONTRABAND (Making Of subtitulado al español)"
+      },
+      {
+        "source": "QL598xrteO4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "CONTRABAND -TRAILER HD"
+      },
+      {
+        "source": "Rp0b5ZXIUvE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "4oqYwiREToI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "On Demand & Digital Trailer"
+      },
+      {
+        "source": "yavU0_xuWRY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Chris Rescues his Wife from a Concrete Pour"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZnZQe3tvirc",
+        "title": "Making Of — Contraband",
+        "description": "Grabando los accidentes de coche en CONTRABAND (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "QL598xrteO4",
+        "title": "CONTRABAND -TRAILER HD"
+      },
+      {
+        "ytId": "Rp0b5ZXIUvE",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "4oqYwiREToI",
+        "title": "On Demand & Digital Trailer"
+      },
+      {
+        "ytId": "yavU0_xuWRY",
+        "title": "Chris Rescues his Wife from a Concrete Pour"
+      }
+    ]
+  }
+}

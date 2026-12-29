@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0096446",
+    "type": "movie",
+    "name": "Willow",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kymxskRkwRGGrlJLdneItwTIAHm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2n0RONl606FEpBC8U1qjJI2AdHu.jpg",
+    "releaseInfo": "1988",
+    "description": "Cuento medieval con brujas, enanos y poderes mágicos. En las mazmorras del castillo de la malvada reina hechicera Bavmorda, una prisionera da a luz una niña que, de acuerdo a una antigua profecía, pondrá fin al reinado de la hechicera. La comadrona salva a la niña de la ira de Bavmorda, pero se ve obligada a arrojar su cuna al río cuando es alcanzada por sus perros de presa. La corriente le hace alcanzar un pueblo de enanos en donde es adoptada por el valiente Willow.",
+    "genres": [
+      "Fantasía",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0096446",
+    "trailers": [
+      {
+        "source": "LmzyS3qVQVs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Willow (Subtitulado)",
+        "description": "Asi se hizo WILLOW (El Making Of de los 80's. Subtitulado al castellano)"
+      },
+      {
+        "source": "SxCEzyxGaTU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Willow (Subtitulado) (2)",
+        "description": "WILLOW : LOS INICIOS DE LOS EFECTOS DIGITALES EN EL CINE (Subtitulado al castellano)"
+      },
+      {
+        "source": "9KhFp9fqrHc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Willow Blu-ray TRAILER 1 (2012) - George Lucas, Ron Howard Movie HD"
+      },
+      {
+        "source": "uzn2izehkno",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Willow Official Trailer #2 - Val Kilmer, Warwick Davis Movie (1988) HD"
+      },
+      {
+        "source": "JkSkdMw9qis",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Willow (1988) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LmzyS3qVQVs",
+        "title": "Making Of — Willow (Subtitulado)",
+        "description": "Asi se hizo WILLOW (El Making Of de los 80's. Subtitulado al castellano)"
+      },
+      {
+        "ytId": "SxCEzyxGaTU",
+        "title": "Making Of — Willow (Subtitulado) (2)",
+        "description": "WILLOW : LOS INICIOS DE LOS EFECTOS DIGITALES EN EL CINE (Subtitulado al castellano)"
+      },
+      {
+        "ytId": "9KhFp9fqrHc",
+        "title": "Willow Blu-ray TRAILER 1 (2012) - George Lucas, Ron Howard Movie HD"
+      },
+      {
+        "ytId": "uzn2izehkno",
+        "title": "Willow Official Trailer #2 - Val Kilmer, Warwick Davis Movie (1988) HD"
+      },
+      {
+        "ytId": "JkSkdMw9qis",
+        "title": "Willow (1988) - Trailer"
+      }
+    ]
+  }
+}

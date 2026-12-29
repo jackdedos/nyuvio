@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0360717",
+    "type": "movie",
+    "name": "King Kong",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tSfZ6LoZgnz8BOrSQVo24vqv4nW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mRM2NB0i3wv4HqxXvwIjEVi4Qqq.jpg",
+    "releaseInfo": "2005",
+    "description": "La suerte de Ann Darrow cambia cuando conoce a Carl Denham, un empresario que lucha para abrirse camino en el mundo del espectáculo. A ellos se une Jack Driscoll, un autor de teatro neoyorquino. Los tres emprenden un viaje que los llevará hasta una remota isla, donde Denham tiene previsto dirigir una película. Allí descubren un ser increíble, un gorila gigante, King Kong, que habita en una frondosa selva, donde criaturas prehistóricas han vivido ocultas durante millones de años. Denham, con un apetito insaciable de grandeza, enseguida ve la fama que puede reportarle la captura del gorila y su exhibición en Nueva York.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0360717",
+    "trailers": [
+      {
+        "source": "KVNLmWPpzik",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — King Kong (Diario de rodaje)",
+        "description": "Asi se hizo KING KONG (2005) (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "source": "9extfjDZCts",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "X9gyI4xapsM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ann Entertains Kong With a Dance"
+      },
+      {
+        "source": "Xi_r4Nacs04",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Kong Saves Ann From the V. rex's"
+      },
+      {
+        "source": "Q419_kkghDc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Kong vs T-Rex - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KVNLmWPpzik",
+        "title": "Making Of — King Kong (Diario de rodaje)",
+        "description": "Asi se hizo KING KONG (2005) (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "ytId": "9extfjDZCts",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "X9gyI4xapsM",
+        "title": "Ann Entertains Kong With a Dance"
+      },
+      {
+        "ytId": "Xi_r4Nacs04",
+        "title": "Kong Saves Ann From the V. rex's"
+      },
+      {
+        "ytId": "Q419_kkghDc",
+        "title": "Kong vs T-Rex - Extended Preview"
+      }
+    ]
+  }
+}

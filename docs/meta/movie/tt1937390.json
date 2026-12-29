@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt1937390",
+    "type": "movie",
+    "name": "Nymphomaniac. Volumen 1",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/y3pyIkcXMUv8ToIa3hShqKXDi8F.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8tDhIbueuM4PK9b1q0Rshzgovee.jpg",
+    "releaseInfo": "2013",
+    "description": "Historia de una ninfómana contada por ella misma. Una fría noche invernal, un viejo solterón (Stellan Skarsgård) encuentra en un callejón a una joven (Charlotte Gainsbourg) herida y casi inconsciente. Después de recogerla y cuidarla, siente curiosidad por saber cómo pudo haber llegado esa mujer a semejante situación; escucha atentamente el relato que ella hace de su vida, una vida llena de conflictos y turbias relaciones. Para su estreno comercial se dividirá en dos partes. Hay una versión completa de cinco horas y media que sólo se verá en ciertos actos culturales.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1937390",
+    "trailers": [
+      {
+        "source": "kNv3lDTfdLs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Nymphomaniac. Volumen 1 (Entrevistas)",
+        "description": "Asi se hizo NYMPHOMANIAC (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "w7-UH6d_Oyo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official U.S. Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kNv3lDTfdLs",
+        "title": "Making Of — Nymphomaniac. Volumen 1 (Entrevistas)",
+        "description": "Asi se hizo NYMPHOMANIAC (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "w7-UH6d_Oyo",
+        "title": "Official U.S. Trailer"
+      }
+    ]
+  }
+}

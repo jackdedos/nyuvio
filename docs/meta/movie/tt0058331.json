@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0058331",
+    "type": "movie",
+    "name": "Mary Poppins",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8hU9v0EYEiAWYOkROcy4iWnSNpl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nMXLizoHhVTeh3GjFyUOfNx3b7i.jpg",
+    "releaseInfo": "1964",
+    "description": "Reinado de Eduardo VII (1901-1910). Una familia inglesa formada por un padre banquero, una madre sufragista y dos niños rebeldes -que pretenden llamar la atención de su padre haciendo la vida imposible a todas las niñeras-, se verá alterada con la llegada de Mary Poppins, una institutriz muy especial, que desciende de las nubes empleando su paraguas como paracaídas. Debut y Oscar para Julie Andrews en este clásico del cine familiar que en su día batió récords de taquilla. Una niñera mágica y canciones pegadizas que harán las delicias de los más pequeños de la casa.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0058331",
+    "trailers": [
+      {
+        "source": "Awp4gGinQZQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mary Poppins",
+        "description": "Asi se hizo MARY POPPINS (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "aCRPrFiUFiM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mary Poppins (Tráiler en Vídeo)"
+      },
+      {
+        "source": "8lawrTvl35c",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Mary Poppins (VE) - Tráiler"
+      },
+      {
+        "source": "AM0gDlOf9jU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Feed The Birds - Lyric Video"
+      },
+      {
+        "source": "SVDgTbGZEw4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Spoonful Of Sugar - Lyric Video"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Awp4gGinQZQ",
+        "title": "Making Of — Mary Poppins",
+        "description": "Asi se hizo MARY POPPINS (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "aCRPrFiUFiM",
+        "title": "Mary Poppins (Tráiler en Vídeo)"
+      },
+      {
+        "ytId": "8lawrTvl35c",
+        "title": "Mary Poppins (VE) - Tráiler"
+      },
+      {
+        "ytId": "AM0gDlOf9jU",
+        "title": "Feed The Birds - Lyric Video"
+      },
+      {
+        "ytId": "SVDgTbGZEw4",
+        "title": "A Spoonful Of Sugar - Lyric Video"
+      }
+    ]
+  }
+}

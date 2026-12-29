@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt2358891",
+    "type": "movie",
+    "name": "La gran belleza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2Ao6h3iC24dA7QvzIsIqlBI9cRt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4T5d7KGrpx3BTDq9IKm6KpMeeNp.jpg",
+    "releaseInfo": "2013",
+    "description": "Una historia ambientada en la ciudad de Roma. Se trata de un retrato desde la mirada de Jap Gambardella, un periodista de 65 años, que regresa a la ciudad en la que nació para recuperar sus recuerdos y esencia juveniles, y con ello reflejar la brillantez, hermosura y variedad de la capital italiana.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt2358891",
+    "trailers": [
+      {
+        "source": "jTf0RyEP780",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La gran belleza",
+        "description": "Asi se hizo LA GRAN BELLEZA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "koxRDhAQOpw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE GREAT BEAUTY - Official HD Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jTf0RyEP780",
+        "title": "Making Of — La gran belleza",
+        "description": "Asi se hizo LA GRAN BELLEZA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "koxRDhAQOpw",
+        "title": "THE GREAT BEAUTY - Official HD Trailer"
+      }
+    ]
+  }
+}

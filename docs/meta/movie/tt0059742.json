@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0059742",
+    "type": "movie",
+    "name": "Sonrisas y lágrimas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3mYxH1mwSmNoyZF4xvDvcEpH18F.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
+    "releaseInfo": "1965",
+    "description": "Austria, 1938. Maria es una alegre novicia que abandona la abadía de Salzburgo para convertirse en la institutriz de los siete hijos de un militar retirado, el capitán Von Trapp, viudo desde hace poco tiempo. La casa de los Von Trapp funciona como un cuartel, pero Maria consigue devolver la alegría a los niños y ganarse su respeto y cariño.",
+    "genres": [
+      "Drama",
+      "Familia",
+      "Música",
+      "Romance"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0059742",
+    "trailers": [
+      {
+        "source": "Wn42GRRb6P0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sonrisas y lágrimas",
+        "description": "SONRISAS Y LAGRIMAS : 50 AÑOS DESPUÉS. Con Julie Andrews (Subtitulado al español)"
+      },
+      {
+        "source": "Q7wZClqWm_o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International 4K Trailer"
+      },
+      {
+        "source": "pVOnaq7xR88",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sing-A-Long (Official Trailer)"
+      },
+      {
+        "source": "ygyK0HStjwg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New 4K Restoration - Official Trailer"
+      },
+      {
+        "source": "bZNcqtx83Io",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original 1965 Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Wn42GRRb6P0",
+        "title": "Making Of — Sonrisas y lágrimas",
+        "description": "SONRISAS Y LAGRIMAS : 50 AÑOS DESPUÉS. Con Julie Andrews (Subtitulado al español)"
+      },
+      {
+        "ytId": "Q7wZClqWm_o",
+        "title": "Official International 4K Trailer"
+      },
+      {
+        "ytId": "pVOnaq7xR88",
+        "title": "Sing-A-Long (Official Trailer)"
+      },
+      {
+        "ytId": "ygyK0HStjwg",
+        "title": "New 4K Restoration - Official Trailer"
+      },
+      {
+        "ytId": "bZNcqtx83Io",
+        "title": "Original 1965 Theatrical Trailer"
+      }
+    ]
+  }
+}

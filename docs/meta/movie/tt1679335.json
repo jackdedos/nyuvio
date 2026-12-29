@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt1679335",
+    "type": "movie",
+    "name": "Trolls",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/grCBNLzAGbRrGMzF4eTM9EXwP78.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gXyYOWAkk4FdQU3adK8WFj8nN9J.jpg",
+    "releaseInfo": "2016",
+    "description": "Conocidos por sus pelos de colores, locos y mágicos, los Trolls son las criaturas más felices y alegres que irrumpen en el mundo de la canción. Pero su mundo de arco iris y cupcakes cambiará para siempre cuando su líder Poppy debe embarcarse en una misión de rescate que la llevará muy lejos del único mundo que siempre ha conocido.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1679335",
+    "trailers": [
+      {
+        "source": "QDoWvgAUm_M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Trolls",
+        "description": "Asi se hizo TROLLS (2016) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "yGXDktdsjBA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TROLLS | Nuevo Trailer"
+      },
+      {
+        "source": "xyjm5VQ11TQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      },
+      {
+        "source": "tDnRVKPjj8k",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Teaser #1"
+      },
+      {
+        "source": "5j1GgeZoHPo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Why Won't Branch Sing?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QDoWvgAUm_M",
+        "title": "Making Of — Trolls",
+        "description": "Asi se hizo TROLLS (2016) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "yGXDktdsjBA",
+        "title": "TROLLS | Nuevo Trailer"
+      },
+      {
+        "ytId": "xyjm5VQ11TQ",
+        "title": "Official Trailer #1"
+      },
+      {
+        "ytId": "tDnRVKPjj8k",
+        "title": "Official Teaser #1"
+      },
+      {
+        "ytId": "5j1GgeZoHPo",
+        "title": "Why Won't Branch Sing?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0101765",
+    "type": "movie",
+    "name": "La doble vida de Verónica",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6JlKQggwMaDy2lzDVb7dScninFM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vjsFyeCf5W5rxCFpS9MIAEZJkIG.jpg",
+    "releaseInfo": "1991",
+    "description": "Weronika vive en Polonia y tiene una brillante carrera como cantante, pero padece una grave dolencia cardíaca. En Francia, a más de mil kilómetros, vive Véronique, otra joven idéntica que guarda muchas similitudes vitales con ella, como su enfermedad y su gran pasión por la música. Ambas, a pesar de la distancia y de no tener aparentemente ninguna relación, son capaces de sentir que no están solas.",
+    "genres": [
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0101765",
+    "trailers": [
+      {
+        "source": "hwqs74VLlCc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La doble vida de Verónica",
+        "description": "Asi se hizo LA DOBLE VIDA DE VERONICA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_baGBH7_G4U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Double Life of Véronique (1991) Trailer | Director: Krzysztof Kieslowski"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hwqs74VLlCc",
+        "title": "Making Of — La doble vida de Verónica",
+        "description": "Asi se hizo LA DOBLE VIDA DE VERONICA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_baGBH7_G4U",
+        "title": "The Double Life of Véronique (1991) Trailer | Director: Krzysztof Kieslowski"
+      }
+    ]
+  }
+}

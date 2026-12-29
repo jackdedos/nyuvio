@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0086960",
+    "type": "movie",
+    "name": "Superdetective en Hollywood",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q8RtQuLStydGdJmHR4p8jNVssbv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/p256RduW9wMC3uhGJTerywmGiiX.jpg",
+    "releaseInfo": "1984",
+    "description": "Axel Foley es un impetuoso e inteligente detective de Detroit que sigue la pista del asesino de un amigo suyo hasta los barrios más elegantes de Beverly Hills. Pero antes de que Axel logre su objetivo, va a verse involucrado en una red internacional de contrabandistas y traficantes de droga.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Acción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0086960",
+    "trailers": [
+      {
+        "source": "ulM__gOWbaA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Superdetective en Hollywood (Parte 1/2)",
+        "description": "Asi se hizo SUPERDETECTIVE EN HOLLYWOOD Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "-f8rSPFpKMg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Superdetective en Hollywood (Parte 2/2)",
+        "description": "Asi se hizo SUPERDETECTIVE EN HOLLYWOOD Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "nfUPsOKywO8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Superdetective en Hollywood"
+      },
+      {
+        "source": "atvorLVDbYY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Superdetective en Hollywood"
+      },
+      {
+        "source": "1UV-lUZIyQk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "rD6MLFJQ85k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cops Shocked to Learn Axel Foley Is One of Them"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ulM__gOWbaA",
+        "title": "Making Of — Superdetective en Hollywood (Parte 1/2)",
+        "description": "Asi se hizo SUPERDETECTIVE EN HOLLYWOOD Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "-f8rSPFpKMg",
+        "title": "Making Of — Superdetective en Hollywood (Parte 2/2)",
+        "description": "Asi se hizo SUPERDETECTIVE EN HOLLYWOOD Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "nfUPsOKywO8",
+        "title": "Superdetective en Hollywood"
+      },
+      {
+        "ytId": "atvorLVDbYY",
+        "title": "TRAILER Superdetective en Hollywood"
+      },
+      {
+        "ytId": "1UV-lUZIyQk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "rD6MLFJQ85k",
+        "title": "Cops Shocked to Learn Axel Foley Is One of Them"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0455407",
+    "type": "movie",
+    "name": "The Crazies",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tVuAEloskv8GDNJwNRUtCV7aHDk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/n6wLCq16XxY5p0PG3EWU18LdFAM.jpg",
+    "releaseInfo": "2010",
+    "description": "Una misteriosa toxina en el agua convierte a cualquiera que esté expuesto a ella en un asesino sin escrúpulos. Los residentes de una idílica ciudad empiezan a sucumbir a un desenfreno incontrolable de violencia y la escalofriante masacre acaba en una sanguinaria anarquía. En un intento por controlar la epidemia, el ejército envía una fuerza de élite a bloquear los accesos a la ciudad, aislando a los pocos ciudadanos no infectados que quedan y dejándolos a merced de los despiadados asesinos que acechan en la oscuridad.",
+    "genres": [
+      "Misterio",
+      "Terror",
+      "Acción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0455407",
+    "trailers": [
+      {
+        "source": "fq92vuTp5-M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Crazies (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LOS CRAZIES (2010) (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "TfeK0aN9w24",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Crazies | Film Trailer | Participant Media"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fq92vuTp5-M",
+        "title": "Making Of — The Crazies (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LOS CRAZIES (2010) (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "TfeK0aN9w24",
+        "title": "The Crazies | Film Trailer | Participant Media"
+      }
+    ]
+  }
+}

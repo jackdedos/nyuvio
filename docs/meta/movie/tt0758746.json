@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "id": "tt0758746",
+    "type": "movie",
+    "name": "Viernes 13",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wYQA4UwVLaI4Sf0d5IXEhGO2Ueh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/564Ei4zy6X2JfdBIW4PSeGfyqkI.jpg",
+    "releaseInfo": "2009",
+    "description": "Remake del clásico film de terror, dirigido en 1980 por Sean S. Cunningham. Buscando a su hermana desaparecida, Clay se dirige al espeluznante bosque del legendario Crystal Lake, donde tropieza con los viejos y decrépitos restos de una cabaña que yace detrás de unos árboles cubiertos por denso musgo. Y esto no es lo único que se esconde entre la maleza… En contra del consejo de la policía y las advertencias de los habitantes de la zona, Clay continúa con su búsqueda, ayudado por una joven mujer que ha conocido entre un grupo de jóvenes estudiantes preparados para pasar un emocionante fin de semana. Sin embargo, ellos están a punto de encontrar algo más que no habían tenido en cuenta. Lo que menos se imaginan es que han entrado en el dominio de uno de los más terroríficos espectros de la historia del cine americano: el infame asesino que caza en Crystal Lake armado con una sierra eléctrica",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0758746",
+    "trailers": [
+      {
+        "source": "V1bXpmxJIVg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13 (Doblado)",
+        "description": "Asi se hizo VIERNES 13 (2009) (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "1ZguTRDw_9Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13 (Subtitulado)",
+        "description": "Asi se hizo VIERNES 13 (2009) - Versión 2.0 (Making Of subtitulado al castellano)"
+      },
+      {
+        "source": "J-gx4AHReGs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "LQeTdDNNacc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "cCfO1aB8CIE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "ZzoF8SO6paE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jason Claims Two Lives at Crystal Lake"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V1bXpmxJIVg",
+        "title": "Making Of — Viernes 13 (Doblado)",
+        "description": "Asi se hizo VIERNES 13 (2009) (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "1ZguTRDw_9Y",
+        "title": "Making Of — Viernes 13 (Subtitulado)",
+        "description": "Asi se hizo VIERNES 13 (2009) - Versión 2.0 (Making Of subtitulado al castellano)"
+      },
+      {
+        "ytId": "J-gx4AHReGs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "LQeTdDNNacc",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "cCfO1aB8CIE",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "ZzoF8SO6paE",
+        "title": "Jason Claims Two Lives at Crystal Lake"
+      }
+    ]
+  }
+}

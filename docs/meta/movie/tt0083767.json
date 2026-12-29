@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0083767",
+    "type": "movie",
+    "name": "Creepshow",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5ELCQTrBI2KdbgMiJUwWAT1VauY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8aqTmCHLkktH7RZNALeaOMneHSl.jpg",
+    "releaseInfo": "1982",
+    "description": "Cinco historias de terror creadas por Stephen King, enmarcadas dentro de las páginas de un cómic que un insensible padre le ha tirado a su hijo a la basura.",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0083767",
+    "trailers": [
+      {
+        "source": "28KQaPz7UaA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Creepshow (Detrás de las cámaras)",
+        "description": "Asi se hizo CREEPSHOW (Detrás de las cámaras subtitulado en español)"
+      },
+      {
+        "source": "exDLo8rcrbs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Creepshow"
+      },
+      {
+        "source": "_u0ZX_zk4rY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Lonesome Death of Jordy Verrill"
+      },
+      {
+        "source": "WLVgWqCeou0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Zombies Get Revenge"
+      },
+      {
+        "source": "boRLk8i8CGQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Roaches Everywhere!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "28KQaPz7UaA",
+        "title": "Making Of — Creepshow (Detrás de las cámaras)",
+        "description": "Asi se hizo CREEPSHOW (Detrás de las cámaras subtitulado en español)"
+      },
+      {
+        "ytId": "exDLo8rcrbs",
+        "title": "Creepshow"
+      },
+      {
+        "ytId": "_u0ZX_zk4rY",
+        "title": "The Lonesome Death of Jordy Verrill"
+      },
+      {
+        "ytId": "WLVgWqCeou0",
+        "title": "Zombies Get Revenge"
+      },
+      {
+        "ytId": "boRLk8i8CGQ",
+        "title": "Roaches Everywhere!"
+      }
+    ]
+  }
+}

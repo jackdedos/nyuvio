@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0086250",
+    "type": "movie",
+    "name": "El precio del poder",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iDABT5GD9OQmFiXM3wR0DJIxtkY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
+    "releaseInfo": "1983",
+    "description": "Un emigrante cubano frío y sanguinario, Tony Montana, llega de Cuba para instalarse en Miami, donde se propone hacerse con un nombre dentro del crimen organizado de Florida. Junto a su amigo, Manny Rivera, inicia una ascendente carrera delictiva.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0086250",
+    "trailers": [
+      {
+        "source": "bVc9s-olUnY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El precio del poder (Parte 1/3)",
+        "description": "Asi se hizo SCARFACE (EL PRECIO DEL PODER) Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "rF3r0y-Fugc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El precio del poder (Parte 2/3)",
+        "description": "Asi se hizo SCARFACE (EL PRECIO DEL PODER) Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "lmNVfr4MP2k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El precio del poder (Parte 3/3)",
+        "description": "Asi se hizo SCARFACE (EL PRECIO DEL PODER) Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "vSp_kLkNdnE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Scarface | Trailer subtitulado"
+      },
+      {
+        "source": "lZMIrD36MG8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "5JfyFrJfJmI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blu-ray Trailer"
+      },
+      {
+        "source": "QyM1mQHz_2U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blu-ray Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bVc9s-olUnY",
+        "title": "Making Of — El precio del poder (Parte 1/3)",
+        "description": "Asi se hizo SCARFACE (EL PRECIO DEL PODER) Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "rF3r0y-Fugc",
+        "title": "Making Of — El precio del poder (Parte 2/3)",
+        "description": "Asi se hizo SCARFACE (EL PRECIO DEL PODER) Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "lmNVfr4MP2k",
+        "title": "Making Of — El precio del poder (Parte 3/3)",
+        "description": "Asi se hizo SCARFACE (EL PRECIO DEL PODER) Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "vSp_kLkNdnE",
+        "title": "Scarface | Trailer subtitulado"
+      },
+      {
+        "ytId": "lZMIrD36MG8",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "5JfyFrJfJmI",
+        "title": "Blu-ray Trailer"
+      },
+      {
+        "ytId": "QyM1mQHz_2U",
+        "title": "Blu-ray Trailer"
+      }
+    ]
+  }
+}

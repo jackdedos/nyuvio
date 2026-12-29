@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt4500922",
+    "type": "movie",
+    "name": "El corredor del laberinto: La cura mortal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kuZOnvzplxPVh71t827F19zY5Ab.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zGCfnZ3bCowMY9So9ZGpsyuOYl3.jpg",
+    "releaseInfo": "2018",
+    "description": "Thomas lidera a su grupo en una última misión. Deberán entrar en la legendaria Last City, un laberinto controlado por WCKD que puede llegar a ser el laberinto más mortífero de todos. Cualquier persona que lo supere obtendrá las respuestas a las preguntas y los protagonistas quieren saber lo que realmente sucede.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt4500922",
+    "trailers": [
+      {
+        "source": "MEm6KQH4BDw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El corredor del laberinto: La cura mortal",
+        "description": "Asi se hizo EL CORREDOR DEL LABERINTO : CURA MORTAL (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ZqlvJSNGfYA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL CORREDOR DEL LABERINTO: LA CURA MORTAL | Nuevo Tráiler | Ya en cines"
+      },
+      {
+        "source": "cKUEfHMG9Sc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL CORREDOR DEL LABERINTO: LA CURA MORTAL | Tráiler | Ya en cines"
+      },
+      {
+        "source": "619FJJoBqUE",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "EL CORREDOR DEL LABERINTO: LA CURA MORTAL | Ya en cines"
+      },
+      {
+        "source": "CMylyNHP9Zc",
+        "type": "Clip",
+        "lang": "es",
+        "name": "EL CORREDOR DEL LABERINTO: LA CURA MORTAL | \"El Túnel\" | Ya en cines"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MEm6KQH4BDw",
+        "title": "Making Of — El corredor del laberinto: La cura mortal",
+        "description": "Asi se hizo EL CORREDOR DEL LABERINTO : CURA MORTAL (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ZqlvJSNGfYA",
+        "title": "EL CORREDOR DEL LABERINTO: LA CURA MORTAL | Nuevo Tráiler | Ya en cines"
+      },
+      {
+        "ytId": "cKUEfHMG9Sc",
+        "title": "EL CORREDOR DEL LABERINTO: LA CURA MORTAL | Tráiler | Ya en cines"
+      },
+      {
+        "ytId": "619FJJoBqUE",
+        "title": "EL CORREDOR DEL LABERINTO: LA CURA MORTAL | Ya en cines"
+      },
+      {
+        "ytId": "CMylyNHP9Zc",
+        "title": "EL CORREDOR DEL LABERINTO: LA CURA MORTAL | \"El Túnel\" | Ya en cines"
+      }
+    ]
+  }
+}

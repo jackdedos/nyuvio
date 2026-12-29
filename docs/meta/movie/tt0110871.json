@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0110871",
+    "type": "movie",
+    "name": "El porqué de las cosas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ndbH7YzdPNiSva6qJCcOoqeZjCB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6ZCyv2jU8VdNoMP27fdVtloppeE.jpg",
+    "releaseInfo": "1995",
+    "description": "Friso minimalista en quince episodios sobre el comportamiento humano (deseo, sumisión, amor, celos, sensatez, honestidad, sinceridad, pasión, fe...) situado entre dos historias fantásticas sobre la voluntad y la duda. Basada en relatos de cortos de Quim Monzó.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0110871",
+    "trailers": [
+      {
+        "source": "a96XBPiSpDU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El porqué de las cosas",
+        "description": "Asi se hizo EL PORQUE DE LAS COSAS (EL PERQUE DE TOT PLEGAT) (Making Of)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "a96XBPiSpDU",
+        "title": "Making Of — El porqué de las cosas",
+        "description": "Asi se hizo EL PORQUE DE LAS COSAS (EL PERQUE DE TOT PLEGAT) (Making Of)"
+      }
+    ]
+  }
+}

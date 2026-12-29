@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "id": "tt0116365",
+    "type": "movie",
+    "name": "Agárrame esos fantasmas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1v7Z2fCo7cg78S4Q4BhFYyhg0yF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/krR08gys45BTnY3qXIfBJVDKrvK.jpg",
+    "releaseInfo": "1996",
+    "description": "Frank Bannister es un charlatán que posee extraordinarias facultades psíquicas, pero no las usa para hacer el bien, sino para ganar dinero hostigando a sus clientes con la ayuda de algunos espectros que trabajan a su servicio. La situación cambiará cuando en el pueblo empiecen a producirse una serie de muertes inexplicables.",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0116365",
+    "trailers": [
+      {
+        "source": "QlAkT-hDsew",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Agárrame esos fantasmas (Parte 1/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 1/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "source": "C44ptVHww4k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Agárrame esos fantasmas (Parte 2/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 2/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Yq04MLQCY-M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Agárrame esos fantasmas (Parte 3/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 3/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "source": "2A7OOgpe-Lo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Agárrame esos fantasmas (Parte 4/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 4/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "source": "OExNkA3i4rE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Agárrame esos fantasmas (Parte 5/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 5/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "source": "9FBZxkNSmTs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "zmQxM32PWRM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Frighteners - Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QlAkT-hDsew",
+        "title": "Making Of — Agárrame esos fantasmas (Parte 1/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 1/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "C44ptVHww4k",
+        "title": "Making Of — Agárrame esos fantasmas (Parte 2/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 2/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Yq04MLQCY-M",
+        "title": "Making Of — Agárrame esos fantasmas (Parte 3/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 3/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "2A7OOgpe-Lo",
+        "title": "Making Of — Agárrame esos fantasmas (Parte 4/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 4/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "OExNkA3i4rE",
+        "title": "Making Of — Agárrame esos fantasmas (Parte 5/5)",
+        "description": "Asi se hizo AGARRAME ESOS FANTASMAS --Parte 5/5-- (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "9FBZxkNSmTs",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "zmQxM32PWRM",
+        "title": "Frighteners - Trailer HD"
+      }
+    ]
+  }
+}

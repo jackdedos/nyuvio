@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0292542",
+    "type": "movie",
+    "name": "El hijo de la novia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d7asQbYjP3iAICg7CRKbis0MIcf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kPRHoq1g68O5qawcnrB1c4LeO4I.jpg",
+    "releaseInfo": "2001",
+    "description": "A los 42, Rafael Belvedere está pasando una crisis. Vive a la sombra de su padre, se siente culpable porque rara vez visita a su anciana madre, su ex esposa dice que no pasa suficiente tiempo con su hija y aún tiene que adquirir un compromiso con su novia. En su punto más bajo, un pequeño ataque cardiaco lo reúne con Juan Carlos, un amigo de la infancia que le ayuda a reconstruir su pasado.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0292542",
+    "trailers": [
+      {
+        "source": "kjDqgFcTk4Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El hijo de la novia",
+        "description": "Asi se hizo EL HIJO DE LA NOVIA (Making Of en español)"
+      },
+      {
+        "source": "W-bp_E0Xq7w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "EL HIJO DE LA NOVIA — Trailer oficial | Una película de Juan José Campanella (2001)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kjDqgFcTk4Y",
+        "title": "Making Of — El hijo de la novia",
+        "description": "Asi se hizo EL HIJO DE LA NOVIA (Making Of en español)"
+      },
+      {
+        "ytId": "W-bp_E0Xq7w",
+        "title": "EL HIJO DE LA NOVIA — Trailer oficial | Una película de Juan José Campanella (2001)"
+      }
+    ]
+  }
+}

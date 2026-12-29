@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0298504",
+    "type": "movie",
+    "name": "Funerarias S.A.",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9QGGHOfABMoMfKkyfC1EokJZxZi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/llOXGvKkFyUAaabusi4JMHM7OKy.jpg",
+    "releaseInfo": "2002",
+    "description": "Comedia de humor negro ambientada en un pueblo galés. Cuando era un tímido joven, Boris Plotz (Alfred Molina) soñaba con el baile y con Betty (Brenda Blethyn). Betty también lo amaba, pero, incapaz de contradecir los deseos de sus padres, se casó con el cazafortunas Hugh Rhys Jones (Robert Pugh). Boris se hizo cargo entonces del negocio familiar de pompas fúnebres. Desde entonces el tedio y la rutina presidió la vida de ambos. Pero, cuando se reunieron para organizar el funeral de la suegra de ella, se reavivó la pasión de su juventud. Mientras tanto, la ceremonia fúnebre despierta los celos del director de la funeraria rival (Christopher Walken), un excéntrico americano, decidido a revolucionar el negocio con la novedad de los funerales \"temáticos\".",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0298504",
+    "trailers": [
+      {
+        "source": "gJh3XcZqF3s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Funerarias S.A.",
+        "description": "Asi se hizo FUNERARIAS S.A (Making Of subtitulado en español)"
+      },
+      {
+        "source": "bXhDTZX0cWk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Plots with a View   Undertaking Betty"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gJh3XcZqF3s",
+        "title": "Making Of — Funerarias S.A.",
+        "description": "Asi se hizo FUNERARIAS S.A (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "bXhDTZX0cWk",
+        "title": "Plots with a View   Undertaking Betty"
+      }
+    ]
+  }
+}

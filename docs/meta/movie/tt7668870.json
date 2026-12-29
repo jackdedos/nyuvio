@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt7668870",
+    "type": "movie",
+    "name": "Searching",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dhluarMp34GfG369Y1aH2F6lAvC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jOqOduY1tLhXgVZo7ypCtDVr0mM.jpg",
+    "releaseInfo": "2018",
+    "description": "Después de que la hija de 16 años de David Kim desaparece, se abre una investigación policial. Pero 37 horas más tarde y sin una sola pista, David decide buscar en el único lugar donde nadie ha buscado todavía y donde se guardan todos los secretos hoy en día: el ordenador portátil de su hija. David debe rastrear las huellas digitales de su hija antes de que desaparezca para siempre. Un thriller que se desarrolla en la pantalla del ordenador.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt7668870",
+    "trailers": [
+      {
+        "source": "hU7qoX6pQKo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Searching (Featurette)",
+        "description": "Asi se hizo SEARCHING (2018) (Featurette subtitulada al español)"
+      },
+      {
+        "source": "CEh2FNlKKS4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SEARCHING. Tráiler Oficial HD en español. En cines 28 de septiembre."
+      },
+      {
+        "source": "1f-nx8OAMVk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "【人肉搜索】正式預告"
+      },
+      {
+        "source": "T8zaNxmQC9s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "9eccvs0b_oU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hU7qoX6pQKo",
+        "title": "Making Of — Searching (Featurette)",
+        "description": "Asi se hizo SEARCHING (2018) (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "CEh2FNlKKS4",
+        "title": "SEARCHING. Tráiler Oficial HD en español. En cines 28 de septiembre."
+      },
+      {
+        "ytId": "1f-nx8OAMVk",
+        "title": "【人肉搜索】正式預告"
+      },
+      {
+        "ytId": "T8zaNxmQC9s",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "9eccvs0b_oU",
+        "title": "Official International Trailer"
+      }
+    ]
+  }
+}

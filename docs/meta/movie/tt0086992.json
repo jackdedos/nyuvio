@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0086992",
+    "type": "movie",
+    "name": "Las bostonianas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3JYKpNuApj2r1u1ldedJDEU20Zx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mxssjbAmCuD8ocq2BYY6V4ebsRX.jpg",
+    "releaseInfo": "1984",
+    "description": "Adaptación de la novela homónima del escritor norteamericano Henry James. Las primeras sufragistas bostonianas son burguesas ilustradas que luchan por conseguir la emancipación de las mujeres. Cuando Olive Chancellor (Vanessa Redgrave), su más destacada representante, conoce a Verena Tarrant (Madeleine Potter), una hermosa joven dotada de una rara elocuencia, queda tan prendada de ella que se la lleva a vivir a su casa y decide convertirla en portavoz del incipiente movimiento feminista. La visita de Basil (Cristopher Reeve) a su prima Olive desencadena entre ambos una lucha feroz a propósito de Verena.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0086992",
+    "trailers": [
+      {
+        "source": "qotbGUohuVo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las bostonianas (Entrevistas)",
+        "description": "Asi se hizo LAS BOSTONIANAS (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "4JfzGSN_-94",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Bostonians (1984) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qotbGUohuVo",
+        "title": "Making Of — Las bostonianas (Entrevistas)",
+        "description": "Asi se hizo LAS BOSTONIANAS (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "4JfzGSN_-94",
+        "title": "The Bostonians (1984) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0099653",
+    "type": "movie",
+    "name": "Ghost (Más allá del amor)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gwli1EMll3AJfL5waL9SWEtg3ZI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6nLdSON3ErniBZTXWG7WRqs5jGz.jpg",
+    "releaseInfo": "1990",
+    "description": "Una pareja de enamorados ve truncada su felicidad cuando él es asesinado por un ladrón. La necesidad de salvar la vida a la chica hace que él permanezca en la Tierra en forma de fantasma, e intente advertirla del peligro que corre. Su único medio de comunicación es una alocada vidente.",
+    "genres": [
+      "Fantasía",
+      "Romance",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0099653",
+    "trailers": [
+      {
+        "source": "yYcdcmA9kpA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ghost (Más allá del amor)",
+        "description": "Asi se hizo GHOST - MAS ALLA DEL AMOR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "jWvUTmvaOyU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Official Trailer"
+      },
+      {
+        "source": "xBIDr221GSw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM Big Screen Classics Spot"
+      },
+      {
+        "source": "vzTUh3pGDfY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Whoopi Goldberg's Hilarious Fake Medium Act"
+      },
+      {
+        "source": "yTVpg5A51Dg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sam Realizes He's Dead"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yYcdcmA9kpA",
+        "title": "Making Of — Ghost (Más allá del amor)",
+        "description": "Asi se hizo GHOST - MAS ALLA DEL AMOR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "jWvUTmvaOyU",
+        "title": "30th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "xBIDr221GSw",
+        "title": "TCM Big Screen Classics Spot"
+      },
+      {
+        "ytId": "vzTUh3pGDfY",
+        "title": "Whoopi Goldberg's Hilarious Fake Medium Act"
+      },
+      {
+        "ytId": "yTVpg5A51Dg",
+        "title": "Sam Realizes He's Dead"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "id": "tt0363988",
+    "type": "movie",
+    "name": "La ventana secreta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tNPnEp91xKShOIGh1VJgAIXIGT9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dBSYDUZpps3LWru7ofUZAYoFgUj.jpg",
+    "releaseInfo": "2004",
+    "description": "Thriller basado en una novela de Stephen King. Depp es un escritor que atraviesa un mal momento: a la sequía creativa se une el proceso de separación de su esposa. En tales circunstancias, aparece en su vida un extraño personaje que lo acusa de haber plagiado uno de sus relatos.",
+    "genres": [
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0363988",
+    "trailers": [
+      {
+        "source": "8ukeyEXwsSY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La ventana secreta (Parte 1/3)",
+        "description": "Asi se hizo LA VENTANA SECRETA - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "M0NJjwYWc7Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La ventana secreta (Parte 2/3)",
+        "description": "Asi se hizo LA VENTANA SECRETA - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "7yg5hCUtfYc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La ventana secreta (Parte 3/3)",
+        "description": "Asi se hizo LA VENTANA SECRETA - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "mVUdiP66Vuc",
+        "type": "Clip",
+        "lang": "es",
+        "name": "La Ventana Secreta - Tráiler en Castellano - Ya Disponible en DVD, BLU RAY y Plataformas Digitales"
+      },
+      {
+        "source": "QboGT3v7c5A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Secret Window - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8ukeyEXwsSY",
+        "title": "Making Of — La ventana secreta (Parte 1/3)",
+        "description": "Asi se hizo LA VENTANA SECRETA - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "M0NJjwYWc7Q",
+        "title": "Making Of — La ventana secreta (Parte 2/3)",
+        "description": "Asi se hizo LA VENTANA SECRETA - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "7yg5hCUtfYc",
+        "title": "Making Of — La ventana secreta (Parte 3/3)",
+        "description": "Asi se hizo LA VENTANA SECRETA - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "mVUdiP66Vuc",
+        "title": "La Ventana Secreta - Tráiler en Castellano - Ya Disponible en DVD, BLU RAY y Plataformas Digitales"
+      },
+      {
+        "ytId": "QboGT3v7c5A",
+        "title": "Secret Window - Trailer"
+      }
+    ]
+  }
+}

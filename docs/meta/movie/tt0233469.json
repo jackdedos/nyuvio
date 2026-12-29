@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0233469",
+    "type": "movie",
+    "name": "Daño colateral",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2zSBTVpUA2FGvIOJw7GlcnsbSgz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tmLZMOhiqYL76PfzTYexXwTnouJ.jpg",
+    "releaseInfo": "2002",
+    "description": "La familia de Gordy Brewer (Arnold Schwarzenegger), un bombero de Los Ángeles, muere a manos de un grupo terrorista colombiano en un atentado con bomba en el centro de la ciudad, y él es testigo del horrible suceso. Convencido de que la justicia nunca detendrá a los que han arruinado su vida matando a su mujer y su hijo, Brewer decide viajar a la selva colombiana para vengarse por su cuenta.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0233469",
+    "trailers": [
+      {
+        "source": "j-YFQ0vEE8k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Daño colateral",
+        "description": "Asi se hizo DAÑO COLATERAL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_SLvpM2IpT8",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Arnold Schwarzenegger - Daño Colateral - Escena inicial"
+      },
+      {
+        "source": "YywOMlbqLPo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Collateral Damage - Trailer"
+      },
+      {
+        "source": "HZ4Pq_QSYOI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Entering the Columbian Guerilla Zone"
+      },
+      {
+        "source": "rrEB6zHt7I0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Brewer Attacks The Wolf's Compound"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "j-YFQ0vEE8k",
+        "title": "Making Of — Daño colateral",
+        "description": "Asi se hizo DAÑO COLATERAL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_SLvpM2IpT8",
+        "title": "Arnold Schwarzenegger - Daño Colateral - Escena inicial"
+      },
+      {
+        "ytId": "YywOMlbqLPo",
+        "title": "Collateral Damage - Trailer"
+      },
+      {
+        "ytId": "HZ4Pq_QSYOI",
+        "title": "Entering the Columbian Guerilla Zone"
+      },
+      {
+        "ytId": "rrEB6zHt7I0",
+        "title": "Brewer Attacks The Wolf's Compound"
+      }
+    ]
+  }
+}

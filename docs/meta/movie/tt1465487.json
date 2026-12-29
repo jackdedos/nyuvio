@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt1465487",
+    "type": "movie",
+    "name": "Los seductores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sEOj3Ic948wfT5LwC9H3SC7AYPI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6VNPGHMUP5de1Z6xw7NS62e9FnM.jpg",
+    "releaseInfo": "2010",
+    "description": "Álex y su hermana se dedican a separar parejas. Desde Mónaco hasta Marruecos, ningún sitio está demasiado lejos y ningún trabajo es demasiado difícil. Con una tasa de éxito del 100%, son los mejores en lo que hacen. Por más inmoral que pueda parecer su profesión, ellos tienen su propio código de honor: Regla nº1: no separar nunca una pareja estable. Regla nº2: no enamorarse jamás. Pero cuando un hombre los contrata para que pongan fin a la relación de su hija con su novio, empiezan a romper las reglas.",
+    "genres": [
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1465487",
+    "trailers": [
+      {
+        "source": "WQDFSCAkGx4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los seductores",
+        "description": "Asi se hizo LOS SEDUCTORES (2010) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1WCVzEAa38c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Heartbreaker - (2010) Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WQDFSCAkGx4",
+        "title": "Making Of — Los seductores",
+        "description": "Asi se hizo LOS SEDUCTORES (2010) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1WCVzEAa38c",
+        "title": "Heartbreaker - (2010) Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0495900",
+    "type": "movie",
+    "name": "Street Fighter Alpha: Generations",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dvh9NncJ3zHEwy6NK4uzR2cMfL6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rAAHFRkY4EVlj7pE5aLY44zHY03.jpg",
+    "releaseInfo": "2005",
+    "description": "Precuela de Street Fighter Alpha. Narra las aventuras de Ryu, un joven que vaga por el mundo entrenando contra todo tipo de combatientes con la finalidad de hacerse fuerte para cuando encuentre a Akuma, asesino de su maestro. Cuando lo localiza, comienza una impresionante batalla donde sólo el más fuerte podrá salir airoso.",
+    "genres": [
+      "Acción",
+      "Animación"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0495900",
+    "trailers": [
+      {
+        "source": "2W8gdgQ7C5s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Street Fighter Alpha: Generations",
+        "description": "Asi se hizo STREET FIGHTER ALPHA GENERATIONS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_yGTTccBIRU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Street Fighter Alpha: Generations Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2W8gdgQ7C5s",
+        "title": "Making Of — Street Fighter Alpha: Generations",
+        "description": "Asi se hizo STREET FIGHTER ALPHA GENERATIONS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_yGTTccBIRU",
+        "title": "Street Fighter Alpha: Generations Trailer"
+      }
+    ]
+  }
+}

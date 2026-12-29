@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt23037846",
+    "type": "movie",
+    "name": "La Navidad en sus manos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7J9Rni7j9Hp6hpzourH2mPRcpNI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m50k6zpoOeGugKsiEkhgwIcS7zu.jpg",
+    "releaseInfo": "2023",
+    "description": "¿Qué pasaría si un año Papá Noel no pudiera acudir a su cita de Nochebuena con todos los niños del mundo?",
+    "genres": [
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt23037846",
+    "trailers": [
+      {
+        "source": "S0CYNQc86mA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La Navidad en sus manos",
+        "description": "Asi se hizo LA NAVIDAD EN SUS MANOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "CbSk3z2G5vQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA NAVIDAD EN SUS MANOS - Tráiler"
+      },
+      {
+        "source": "BxJCVlIAPrw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Navidad en sus manos - Tráiler"
+      },
+      {
+        "source": "wGC4Yejzm1c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LA NAVIDAD EN SUS MANOS - TRÁILER OFICIAL"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "S0CYNQc86mA",
+        "title": "Making Of — La Navidad en sus manos",
+        "description": "Asi se hizo LA NAVIDAD EN SUS MANOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "CbSk3z2G5vQ",
+        "title": "LA NAVIDAD EN SUS MANOS - Tráiler"
+      },
+      {
+        "ytId": "BxJCVlIAPrw",
+        "title": "La Navidad en sus manos - Tráiler"
+      },
+      {
+        "ytId": "wGC4Yejzm1c",
+        "title": "LA NAVIDAD EN SUS MANOS - TRÁILER OFICIAL"
+      }
+    ]
+  }
+}

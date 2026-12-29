@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0277296",
+    "type": "movie",
+    "name": "El rey escorpión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aKuouKg9pHiWe1Nu1YsEREBdGsM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nZSUgauXlVUrJGdGUGWMXCtnZx4.jpg",
+    "releaseInfo": "2002",
+    "description": "La historia se sitúa hace 5000 años en la célebre ciudad de Gomorrah, en la cual un malvado gobernador decide arrasar con todas las tribus nómadas del desierto. Las pocas tribús que sobreviven, que por naturaleza nunca han sido aliadas, deben unirse o morir. Sabiendo que su enemigo confía en las predicciones de un brujo, contratan a un afamado asesino, Mathayus, para que liquide al vidente. Tras infiltrarse en el campamento enemigo, Mathayus descubre que el brujo es una bella mujer. En lugar de asesinarla la conduce a los páramos del desierto profundo, sabiendo que los hombres del gobernador harán cualquier cosa con tal de rescatarla y llevarla de nuevo a su campamento. Gravemente herido tras la batalla, Mathayus debe encontrar la fuerza para llevar a sus exhautos aliados de vuelta a Gomorrah para luchar en la batalla final.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0277296",
+    "trailers": [
+      {
+        "source": "_1qmT9-MpiY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El rey escorpión",
+        "description": "Asi se hizo THE SCORPION KING (EL REY ESCORPION) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "BDWrB-VteOg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Rey Escorpión Trailer Oficial"
+      },
+      {
+        "source": "IJbvYWdP63A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Mathayus Abducts The Sorceress Extended Preview"
+      },
+      {
+        "source": "zwmHk_w35q8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Abducting the Sorceress in 4K HDR"
+      },
+      {
+        "source": "xxugyHeqzBg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Showdown in the Desert in 4K HDR"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_1qmT9-MpiY",
+        "title": "Making Of — El rey escorpión",
+        "description": "Asi se hizo THE SCORPION KING (EL REY ESCORPION) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "BDWrB-VteOg",
+        "title": "El Rey Escorpión Trailer Oficial"
+      },
+      {
+        "ytId": "IJbvYWdP63A",
+        "title": "Mathayus Abducts The Sorceress Extended Preview"
+      },
+      {
+        "ytId": "zwmHk_w35q8",
+        "title": "Abducting the Sorceress in 4K HDR"
+      },
+      {
+        "ytId": "xxugyHeqzBg",
+        "title": "Showdown in the Desert in 4K HDR"
+      }
+    ]
+  }
+}

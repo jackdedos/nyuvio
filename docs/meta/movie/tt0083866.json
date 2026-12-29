@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0083866",
+    "type": "movie",
+    "name": "E.T., el extraterrestre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ojvKem8WUzRK5PLvO7wTuAFinnz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+    "releaseInfo": "1982",
+    "description": "Un pequeño ser de otro planeta se queda abandonado en la Tierra cuando su nave se marcha olvidándose de él. Tiene miedo. Está completamente solo, pero se hará amigo de un niño, que lo esconde en su casa. El niño y sus hermanos intentarán encontrar la forma de que el pequeño extraterrestre regrese a su planeta antes de que los científicos y la policía lo encuentren.",
+    "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Familia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0083866",
+    "trailers": [
+      {
+        "source": "eMVar9ptbWQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — E.T., el extraterrestre (Subtitulado)",
+        "description": "Asi se hizo E.T. EL EXTRATERRESTRE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "0d5z_yoYbB0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — E.T., el extraterrestre (Subtitulado) (2)",
+        "description": "E.T. EL EXTRATERRESTRE : EL REENCUENTRO (20 Años Después) (subtitulado al español)"
+      },
+      {
+        "source": "jzC0c-GWeDQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "E.T. El Extraterrestre (Trailer 20 Aniversario)"
+      },
+      {
+        "source": "NsvdZ_z56c0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2022 40th Anniversary IMAX Release"
+      },
+      {
+        "source": "Z2btlVncQK0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "XwFZ7IJrbJI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2002 Rerelease Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eMVar9ptbWQ",
+        "title": "Making Of — E.T., el extraterrestre (Subtitulado)",
+        "description": "Asi se hizo E.T. EL EXTRATERRESTRE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "0d5z_yoYbB0",
+        "title": "Making Of — E.T., el extraterrestre (Subtitulado) (2)",
+        "description": "E.T. EL EXTRATERRESTRE : EL REENCUENTRO (20 Años Después) (subtitulado al español)"
+      },
+      {
+        "ytId": "jzC0c-GWeDQ",
+        "title": "E.T. El Extraterrestre (Trailer 20 Aniversario)"
+      },
+      {
+        "ytId": "NsvdZ_z56c0",
+        "title": "2022 40th Anniversary IMAX Release"
+      },
+      {
+        "ytId": "Z2btlVncQK0",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "XwFZ7IJrbJI",
+        "title": "2002 Rerelease Theatrical Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt1077258",
+    "type": "movie",
+    "name": "Planet Terror",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/a9r5YxDiZDiVg6WpJ4zC0kTw88Z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iZBUOcku0xv9MMfiEMXiDqErPXl.jpg",
+    "releaseInfo": "2007",
+    "description": "Mientras los afectados por un extraño virus se convierten en un ejército de agresores enloquecidos, Cherry, una bailarina de striptease lisiada, y su ex-novio Wray dirigen un espontáneo equipo de guerreros, adentrándose en la noche hacia un destino que dejará millones de afectados, infinidad de muertos y unos cuantos afortunados supervivientes que lucharán por encontrar el último rincón seguro en el mundo.",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1077258",
+    "trailers": [
+      {
+        "source": "GpFUsZGNITY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Planet Terror",
+        "description": "Asi se hizo PLANET TERROR (Making Of subtitulado en español)"
+      },
+      {
+        "source": "eMyazYhHbU0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Planet Terror"
+      },
+      {
+        "source": "j1cjXKdox0M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailers: Grindhouse - Planet Terror & Death Proof (2007)"
+      },
+      {
+        "source": "KaWPHLZAZbg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Planet Terror (2007) - International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GpFUsZGNITY",
+        "title": "Making Of — Planet Terror",
+        "description": "Asi se hizo PLANET TERROR (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "eMyazYhHbU0",
+        "title": "TRAILER Planet Terror"
+      },
+      {
+        "ytId": "j1cjXKdox0M",
+        "title": "Official Trailers: Grindhouse - Planet Terror & Death Proof (2007)"
+      },
+      {
+        "ytId": "KaWPHLZAZbg",
+        "title": "Planet Terror (2007) - International Trailer"
+      }
+    ]
+  }
+}

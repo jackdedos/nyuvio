@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0156887",
+    "type": "movie",
+    "name": "Perfect Blue",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kk8p22JheV6MB0fBXOOUgZK9UWQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wqNks7mG1SR8FXQyFnoCW9WksP8.jpg",
+    "releaseInfo": "1998",
+    "description": "Tras años siendo una ídolo juvenil que forma parte del exitoso trío musical CHAM!, Mima Kirigoe decide abandonar el grupo para perseguir su sueño de convertirse en actriz. Alentada por su entorno, decide romper con su imagen de niña buena y acepta un papel en una serie policíaca subida de tono, lo que provoca la ira de muchos de sus fans. Pronto descubre que alguien está escribiendo un blog en internet en el que explica detalles íntimos sobre su vida y además su misterioso acosador pasa a la acción amenazando a sus seres queridos. Mientras los cadáveres comienzan a acumularse a su alrededor, la realidad y las alucinaciones se mezclan en un mundo terrorífico en el que no hay lugar para la inocencia y los sueños se convierten en pesadillas.",
+    "genres": [
+      "Animación",
+      "Suspense"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0156887",
+    "trailers": [
+      {
+        "source": "PUmpoJVOlR8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Perfect Blue (Entrevistas)",
+        "description": "Asi se hizo PARANOIA AGENT (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "RS3fB6KLz8A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "perfect blue spanish trailer"
+      },
+      {
+        "source": "RrWausp8zDQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Remastered - Official 4K Trailer [Subtitled]"
+      },
+      {
+        "source": "Olsdzqe2y9Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer [Subtitled]"
+      },
+      {
+        "source": "UXQraSkOOGs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Exclusive Trailer [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PUmpoJVOlR8",
+        "title": "Making Of — Perfect Blue (Entrevistas)",
+        "description": "Asi se hizo PARANOIA AGENT (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "RS3fB6KLz8A",
+        "title": "perfect blue spanish trailer"
+      },
+      {
+        "ytId": "RrWausp8zDQ",
+        "title": "Remastered - Official 4K Trailer [Subtitled]"
+      },
+      {
+        "ytId": "Olsdzqe2y9Y",
+        "title": "Official Trailer [Subtitled]"
+      },
+      {
+        "ytId": "UXQraSkOOGs",
+        "title": "UK Exclusive Trailer [Subtitled]"
+      }
+    ]
+  }
+}

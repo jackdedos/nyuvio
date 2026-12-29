@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0063518",
+    "type": "movie",
+    "name": "Romeo y Julieta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/t4T0Ah3Jv9cluTUDF1wRGYEpMq4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zf8DvfTPHUWhJSb24937ZJKW5pH.jpg",
+    "releaseInfo": "1968",
+    "description": "Adaptación del clásico de Shakespeare. Dos familias de Verona, los Montesco y los Capuleto, llevan enfrentadas durante años. El joven Romeo Montesco va junto con sus amigos a causar problemas en una fiesta en la que los Capuleto son los anfitriones. Allí conoce a Julieta Capuleta, e inmediatamente se enamora de ella.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0063518",
+    "trailers": [
+      {
+        "source": "KxhNxY83E_w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Romeo y Julieta",
+        "description": "Asi se hizo ROMEO Y JULIETA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "gvCpDknV6Ps",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ROMEO AND JULIET (1968) - OFICIAL TRAILER"
+      },
+      {
+        "source": "4FHpmn-KYec",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A time for us Romeo and Juliet 1968"
+      },
+      {
+        "source": "nl_eFSeCb-4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Romeo and Juliet 1968 Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KxhNxY83E_w",
+        "title": "Making Of — Romeo y Julieta",
+        "description": "Asi se hizo ROMEO Y JULIETA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "gvCpDknV6Ps",
+        "title": "ROMEO AND JULIET (1968) - OFICIAL TRAILER"
+      },
+      {
+        "ytId": "4FHpmn-KYec",
+        "title": "A time for us Romeo and Juliet 1968"
+      },
+      {
+        "ytId": "nl_eFSeCb-4",
+        "title": "Romeo and Juliet 1968 Original Trailer"
+      }
+    ]
+  }
+}

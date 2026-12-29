@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0071115",
+    "type": "movie",
+    "name": "Alicia ya no vive aquí",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aHjiUmbMwiz0VoDfHtyj7lOnwKK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5AibuYyzAlJesXvZVjW4vFeqKpj.jpg",
+    "releaseInfo": "1974",
+    "description": "Alice Hyatt, casada con un repartidor y madre de un rebelde hijo de once años, lleva una vida mediocre en Socorro, Nuevo México. Un día, conversando con su confidente y vecina, recibe la noticia de que su marido ha fallecido en un accidente de tráfico. A partir de ese instante se plantea cambiar totalmente de vida y, tras vender sus escasas pertenencias, ella y su hijo se dirigen a Monterrey, California, su ciudad natal y el único lugar donde Alice cree que podrá hacer realidad el sueño de su vida: cantar.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0071115",
+    "trailers": [
+      {
+        "source": "jQTia5KVnUg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alicia ya no vive aquí",
+        "description": "Asi se hizo ALICIA YA NO VIVE AQUI (Making Of subtitulado en español)"
+      },
+      {
+        "source": "H8jV98slav8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "aXDq48wj9Uk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Go With the Flo"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jQTia5KVnUg",
+        "title": "Making Of — Alicia ya no vive aquí",
+        "description": "Asi se hizo ALICIA YA NO VIVE AQUI (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "H8jV98slav8",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "aXDq48wj9Uk",
+        "title": "Go With the Flo"
+      }
+    ]
+  }
+}

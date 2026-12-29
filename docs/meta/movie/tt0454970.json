@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0454970",
+    "type": "movie",
+    "name": "Turistas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9ii6r5qUdqqYMmrT4aU4dh0IvBY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aAhl5eoAV2At26QQxnFZeUsVuvy.jpg",
+    "releaseInfo": "2006",
+    "description": "Tras un grave accidente de autobús, un grupo de turistas norteamericanos y australianos se encuentra sin medio de transporte en un remoto pueblo costero de Brasil. Allí en seguida confraternizan con la gente del lugar y montan una fiesta, pero a la mañana siguiente descubren que los nativos no eran tan hospitalarios como parecían, y que las paradisiacas playas de arena blanca y las junglas exuberantes esconden un secreto oscuro e inquietante...",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0454970",
+    "trailers": [
+      {
+        "source": "wHzIpU0rxdg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Turistas (Entrevistas + Rodaje)",
+        "description": "Asi se hizo TURISTAS (2006) (Entrevistas + Detras de las cámaras subtituladas al español)"
+      },
+      {
+        "source": "gRu91mkfHh4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "TURISTAS (2006) - Official Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wHzIpU0rxdg",
+        "title": "Making Of — Turistas (Entrevistas + Rodaje)",
+        "description": "Asi se hizo TURISTAS (2006) (Entrevistas + Detras de las cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "gRu91mkfHh4",
+        "title": "TURISTAS (2006) - Official Trailer [HD]"
+      }
+    ]
+  }
+}

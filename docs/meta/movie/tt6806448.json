@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt6806448",
+    "type": "movie",
+    "name": "Fast & Furious: Hobbs & Shaw",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e7B7TiPlLsrdHYMkfIHPCaqajmw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hpgda6P9GutvdkDX5MUJ92QG9aj.jpg",
+    "releaseInfo": "2019",
+    "description": "Desde que Hobbs, agente del Servicio de Seguridad Diplomática de Estados Unidos, y el británico Shaw, proscrito sin ley, se enfrentaron por primera vez, solo han intercambiado bofetadas y malas palabras. Pero cuando las despiadadas acciones de Brixton, un anarquista cibergenéticamente mejorado, amenazan el futuro de la humanidad, ambos se unen para derrotarlo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt6806448",
+    "trailers": [
+      {
+        "source": "_YAfxHgqurE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fast & Furious: Hobbs & Shaw",
+        "description": "Asi se hizo FAST & FURIOUS 9 : HOBBS & SHAW (Making Of subtitulado al español)"
+      },
+      {
+        "source": "LlIU1o2iyjw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "b736ZM_KfEk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "HZ7PAyCDwEg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "9SA7FaKxZVI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_YAfxHgqurE",
+        "title": "Making Of — Fast & Furious: Hobbs & Shaw",
+        "description": "Asi se hizo FAST & FURIOUS 9 : HOBBS & SHAW (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "LlIU1o2iyjw",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "b736ZM_KfEk",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "HZ7PAyCDwEg",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "9SA7FaKxZVI",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

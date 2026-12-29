@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt2431286",
+    "type": "movie",
+    "name": "Philomena",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cbZGSZwmadokDFox2cp3keWYKY6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eyn0vuN4IZjImE5Dws0iPhZrCMc.jpg",
+    "releaseInfo": "2013",
+    "description": "Philomena es la verdadera historia de la búsqueda de una madre por su hijo perdido. Quedando embarazada cuando era un adolescente en Irlanda en 1952, Philomena Lee fue enviada al convento de Roscrea para ser atendidas como una \"mujer en desgracia\". Cuando su hijo era sólo un bebé, las monjas se lo llevaron para darlo en adopción en Estados Unidos. Philomena pasó los próximos cincuenta años buscándolo en vano. Entonces conoció a Martin Sixsmith, un periodista cansado del mundo, tan cínico que Philomena confiaba en él. Juntos partieron hacia América en un viaje que no sólo revelaría la extraordinaria historia del hijo de Philomena, sino que también crearía un vínculo muy cercano e inesperado entre Philomena y Martin.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt2431286",
+    "trailers": [
+      {
+        "source": "HCIfNv5LeiA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Philomena",
+        "description": "Asi se hizo PHILOMENA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "a8WyFLsdtNw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "fr88sVLxVeo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      },
+      {
+        "source": "yg84tAnyDAk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Golden Globes Nomination TV Spot"
+      },
+      {
+        "source": "uKB4DK9g_VA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "30 Second Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HCIfNv5LeiA",
+        "title": "Making Of — Philomena",
+        "description": "Asi se hizo PHILOMENA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "a8WyFLsdtNw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "fr88sVLxVeo",
+        "title": "Official UK Trailer"
+      },
+      {
+        "ytId": "yg84tAnyDAk",
+        "title": "Golden Globes Nomination TV Spot"
+      },
+      {
+        "ytId": "uKB4DK9g_VA",
+        "title": "30 Second Spot"
+      }
+    ]
+  }
+}

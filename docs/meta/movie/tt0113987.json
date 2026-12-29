@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0113987",
+    "type": "movie",
+    "name": "Nixon",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cz2MTGr2wpDZLirgV2rGHBdA2t3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zAaFQHZV23SJgSwRBvW5PeD219H.jpg",
+    "releaseInfo": "1995",
+    "description": "Richard Nixon fue uno de los presidentes más controvertidos de los EE.UU. Mientras que para algunos representó, a raíz del Caso Watergate (1973), lo peor de la democracia americana; para otros fue un gran estadista que contribuyó a poner fin a la Guerra Fría.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0113987",
+    "trailers": [
+      {
+        "source": "AeHNMvYnm18",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Nixon",
+        "description": "Asi se hizo NIXON (Making Of subtitulado al español)"
+      },
+      {
+        "source": "dO2LWKpeyI8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "NIXON Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AeHNMvYnm18",
+        "title": "Making Of — Nixon",
+        "description": "Asi se hizo NIXON (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "dO2LWKpeyI8",
+        "title": "NIXON Original Theatrical Trailer"
+      }
+    ]
+  }
+}

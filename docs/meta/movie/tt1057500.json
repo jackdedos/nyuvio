@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1057500",
+    "type": "movie",
+    "name": "Invictus",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gWW20yeF5t6ZHn3gCjidLuWtQMU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vHwrJiFc74Lb8D0Trvdc0v04gRK.jpg",
+    "releaseInfo": "2009",
+    "description": "Película basada en el libro de John Carlin \"El factor humano\" (Playing the enemy: Nelson Mandela and the Game That Changed the World) y ambientada después de que Nelson Mandela saliera de la cárcel y se convirtiera en presidente de Sudáfrica. Poco después, en 1995, el país celebró el campeonato del mundo de rugby, tras años de ser excluidos de las competiciones debido al apartheid. Evento que Mandela (Morgan Freeman) impulsó y utilizó, con la ayuda de la estrella de rugby Francois Pienaar, como vía para acabar con el odio y la desconfianza existente durante décadas entre la población blanca y negra del país.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt1057500",
+    "trailers": [
+      {
+        "source": "PfnnfogzV1M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Invictus",
+        "description": "Asi se hizo INVICTUS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "z4cq9kZPxF0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Invictus Tráiler en Castellano"
+      },
+      {
+        "source": "kKLDqC0rLIY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Invictus - Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PfnnfogzV1M",
+        "title": "Making Of — Invictus",
+        "description": "Asi se hizo INVICTUS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "z4cq9kZPxF0",
+        "title": "Invictus Tráiler en Castellano"
+      },
+      {
+        "ytId": "kKLDqC0rLIY",
+        "title": "Invictus - Trailer HD"
+      }
+    ]
+  }
+}

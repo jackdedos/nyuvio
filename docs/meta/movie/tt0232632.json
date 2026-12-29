@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0232632",
+    "type": "movie",
+    "name": "Shiner",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8Ccd7MeyNM7Lp580GCkQ1gVoCA0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qQRY1Ctil9QTMWhKjnN2MzlKSQJ.jpg",
+    "releaseInfo": "2000",
+    "description": "Billy \"Shiner\" Simpson (Michael Caine), un ambicioso e implacable promotor de boxeo, que había llegado a ser en su juventud una gran figura dentro del mundo pugilístico, se encuentra en plena decadencia. Sin embargo, cree estar ante la gran oportunidad de su vida: se trata de apostar todo su dinero, a un solo combate, en favor de su hijo, un prometedor boxeador.",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt0232632",
+    "trailers": [
+      {
+        "source": "maK2eUbLQkA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Shiner",
+        "description": "Asi se hizo SHINER (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "naKq2i84SLw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "SHINER - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "maK2eUbLQkA",
+        "title": "Making Of — Shiner",
+        "description": "Asi se hizo SHINER (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "naKq2i84SLw",
+        "title": "SHINER - Trailer"
+      }
+    ]
+  }
+}

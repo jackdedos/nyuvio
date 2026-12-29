@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0425123",
+    "type": "movie",
+    "name": "Ojalá fuera cierto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bDzmhWd2hRVJwSLVPEoeKRq98ZJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k63j5qexRlpD3wxzETKfuZRVWiT.jpg",
+    "releaseInfo": "2005",
+    "description": "David alquila un pintoresco piso en San Francisco y lo que menos espera -y quiere- es compartirlo. Ya lo tiene casi desordenado a su gusto cuando aparece una bonita chica, aunque bastante mandona, llamada Elizabeth que insiste en que el piso es suyo. David piensa que ha habido un enorme malentendido... hasta que Elizabeth desaparece tan misteriosamente como ha llegado. Nada, ni siquiera cambiar la cerradura, impide que Elizabeth entre y salga a su antojo, principalmente para regañar a David por ensuciar \"su\" piso.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Fantasía"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0425123",
+    "trailers": [
+      {
+        "source": "1pVwiaC8zWM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ojalá fuera cierto",
+        "description": "Asi se hizo OJALA FUERA CIERTO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "cgIS8Vfp1MU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Just Like Heaven - Trailer"
+      },
+      {
+        "source": "pLp2tgybrKA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Just Like Heaven (2005) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1pVwiaC8zWM",
+        "title": "Making Of — Ojalá fuera cierto",
+        "description": "Asi se hizo OJALA FUERA CIERTO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "cgIS8Vfp1MU",
+        "title": "Just Like Heaven - Trailer"
+      },
+      {
+        "ytId": "pLp2tgybrKA",
+        "title": "Just Like Heaven (2005) Original Trailer [HD]"
+      }
+    ]
+  }
+}

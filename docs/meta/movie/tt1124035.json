@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt1124035",
+    "type": "movie",
+    "name": "Los idus de marzo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q0kIH8jo6wlILNozAkcNOFqEuZO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bfKtxw6HTxkZ6C5XU3BFYodHLug.jpg",
+    "releaseInfo": "2011",
+    "description": "Stephen Meyers es un idealista y brillante comunicador. Es el segundo de a bordo de la campaña presidencial del gobernador Mike Morris, en quien confía ciegamente. Durante las primarias de Ohio, Tom Duffy, el jefe de campaña del máximo oponente de Morris, ofrece a Meyers un puesto de trabajo. Al mismo tiempo, las negociaciones de Morris para conseguir el apoyo adicional de un senador de Carolina del Sur se estancan. Y la joven becaria Molly Sterns capta la atención de Stephen. Los republicanos guardan varios ases bajo la manga, Meyers puede haberse confiado en exceso y Molly guarda un secreto. ¿Qué es más importante: la carrera, la victoria o la verdad?",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1124035",
+    "trailers": [
+      {
+        "source": "aN82jaFEJHM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los idus de marzo (Entrevistas)",
+        "description": "Asi se hizo LOS IDUS DE MARZO (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "ta_PGS5pCC0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LOS IDUS DE MARZO -Tráiler HD"
+      },
+      {
+        "source": "Uha0XfGBdMw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE IDES OF MARCH - Official Trailer - In Theaters 10/7"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aN82jaFEJHM",
+        "title": "Making Of — Los idus de marzo (Entrevistas)",
+        "description": "Asi se hizo LOS IDUS DE MARZO (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "ta_PGS5pCC0",
+        "title": "LOS IDUS DE MARZO -Tráiler HD"
+      },
+      {
+        "ytId": "Uha0XfGBdMw",
+        "title": "THE IDES OF MARCH - Official Trailer - In Theaters 10/7"
+      }
+    ]
+  }
+}

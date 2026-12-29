@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0093870",
+    "type": "movie",
+    "name": "RoboCop",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aWUZ3gcjaWzjEr0KcZubpeJ4hFr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xcaX6BZ1JUPSVMH2gBkWIckLLaA.jpg",
+    "releaseInfo": "1987",
+    "description": "Parte del cuerpo de un policía asesinado, es utilizado para crear un «superpolicía» con cuerpo mecánico y cerebro humano. Aunque los científicos aseguran que el robot no tendrá remordimientos, éstos acabarán apareciendo en la memoria del humanoide.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0093870",
+    "trailers": [
+      {
+        "source": "LnQ4QxLVz-s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — RoboCop",
+        "description": "Asi se hizo ROBOCOP (1987) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "avjhBziqypU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Robocop"
+      },
+      {
+        "source": "IqvRDhW-XVA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "3mYNl6GcCWQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "xBvBoaHT55E",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Detective Murphy Sees His Face"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LnQ4QxLVz-s",
+        "title": "Making Of — RoboCop",
+        "description": "Asi se hizo ROBOCOP (1987) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "avjhBziqypU",
+        "title": "TRAILER Robocop"
+      },
+      {
+        "ytId": "IqvRDhW-XVA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "3mYNl6GcCWQ",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "xBvBoaHT55E",
+        "title": "Detective Murphy Sees His Face"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0216216",
+    "type": "movie",
+    "name": "El sexto día",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iqQkG4TfxZs8SfUxErusTyZylKM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pf5xJlqKLPSCXnyn3KlbAuxcklZ.jpg",
+    "releaseInfo": "2000",
+    "description": "El piloto de helicóptero Adam Gibson, después de una jornada aparentemente normal, regresa a casa para estar con su familia, y se encuentra que ha sido suplantado por un clon. Cuando los creadores de su réplica descubren que no ha muerto en un accidente, como habían previsto, intentan darle caza.",
+    "genres": [
+      "Acción",
+      "Misterio",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0216216",
+    "trailers": [
+      {
+        "source": "VZohKhKJR9U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El sexto día",
+        "description": "Asi se hizo EL SEXTO DIA a.k.a EL 6º DIA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "0VP44dGIi9c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The 6th Day (2000) Official Trailer 1 - Arnold Schwarzenegger Movie"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VZohKhKJR9U",
+        "title": "Making Of — El sexto día",
+        "description": "Asi se hizo EL SEXTO DIA a.k.a EL 6º DIA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "0VP44dGIi9c",
+        "title": "The 6th Day (2000) Official Trailer 1 - Arnold Schwarzenegger Movie"
+      }
+    ]
+  }
+}

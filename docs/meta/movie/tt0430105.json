@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0430105",
+    "type": "movie",
+    "name": "Cuatro hermanos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1HtCW7TO9HvsEyK7Nm1bQYwcgxD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2pITFeesu6aikrEknoH6bNXOdhk.jpg",
+    "releaseInfo": "2005",
+    "description": "Después del asesinato de su madre adoptiva en un atraco, los hermanos Mercer -el impulsivo Bobby (Mark Wahlberg), el seductor Angel (Tyrese Gibson), el padre de familia y hombre de negocios Jeremiah (André Benjamin) y el roquero duro Jack (Garrett Hedlund) - se reúnen de nuevo para aclarar su muerte. Ya en la pista del asesino, no tardan en darse cuenta de que su habitual comportamiento tiene nuevas consecuencias. En este drama de acción basado en la fuerza de los personajes dirigido por John Singleton (Los chicos del barrio, 2 Fast 2 Furious/A todo gas 2) y producido por Lorenzo di Bonaventura (Constantine), cuatro hermanos descubren que les une algo mucho más poderoso que la sangre.",
+    "genres": [
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0430105",
+    "trailers": [
+      {
+        "source": "q1v4mZqIi9U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cuatro hermanos",
+        "description": "Asi se hizo CUATRO HERMANOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "kQYR1sIFM48",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Four Brothers (cuatro hermanos) Trailer"
+      },
+      {
+        "source": "vZPi0K6UoP8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Four Brothers - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "q1v4mZqIi9U",
+        "title": "Making Of — Cuatro hermanos",
+        "description": "Asi se hizo CUATRO HERMANOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "kQYR1sIFM48",
+        "title": "Four Brothers (cuatro hermanos) Trailer"
+      },
+      {
+        "ytId": "vZPi0K6UoP8",
+        "title": "Four Brothers - Trailer"
+      }
+    ]
+  }
+}

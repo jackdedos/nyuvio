@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0076538",
+    "type": "movie",
+    "name": "Pedro y el dragón Elliot",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/stP0ysD60PyUCGUeGDbD121WFKO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c7fS4NmCQ2XLAcJDMSAqrS1X2VU.jpg",
+    "releaseInfo": "1977",
+    "description": "Pedro, un joven huérfano, huye a un pueblo de pescadores de Maine con su mejor amigo - un dragón entrañable, y a veces invisible llamado Elliott. Un amable farero  (Mickey Rooney), y su hija Nora deciden alojarlos. Pero una broma de Elliott les mete en grandes problemas. Cuando unos vendedores sin escrúpulos tratan de capturar Elliott, Pedro debe intentar un audaz rescate.",
+    "genres": [
+      "Fantasía",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0076538",
+    "trailers": [
+      {
+        "source": "dEuumAWTJ4M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pedro y el dragón Elliot",
+        "description": "Asi se hizo PEDRO Y EL DRAGON ELLIOT (Making Of subtitulado en español)"
+      },
+      {
+        "source": "DcV-rVrXsWs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pedro y el Dragón Elliot (Trailer español)"
+      },
+      {
+        "source": "9xI2NouriHI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pete's Dragon - 1984 Reissue Trailer"
+      },
+      {
+        "source": "plAiu2cA3p4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pete's Dragon - 1977 Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dEuumAWTJ4M",
+        "title": "Making Of — Pedro y el dragón Elliot",
+        "description": "Asi se hizo PEDRO Y EL DRAGON ELLIOT (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "DcV-rVrXsWs",
+        "title": "Pedro y el Dragón Elliot (Trailer español)"
+      },
+      {
+        "ytId": "9xI2NouriHI",
+        "title": "Pete's Dragon - 1984 Reissue Trailer"
+      },
+      {
+        "ytId": "plAiu2cA3p4",
+        "title": "Pete's Dragon - 1977 Theatrical Trailer"
+      }
+    ]
+  }
+}

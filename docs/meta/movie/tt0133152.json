@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0133152",
+    "type": "movie",
+    "name": "El planeta de los simios",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rRvUkYCByrlVMy4GMME3iDAe6er.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1HQoPSRZR5CdNPvuSWTvz3aSQQt.jpg",
+    "releaseInfo": "2001",
+    "description": "Año 2029. En una misión rutinaria, el astronauta Leo Davidson pierde el control de su nave y aterriza en un extraño planeta, habitado por una raza de simios de inteligencia similar a la de los humanos y que tratan a éstos como a animales. Con la ayuda de una chimpancé llamada Ari y de una pequeña banda de humanos rebeldes, Leo encabeza el enfrentamineto contra el terrible ejército dirigido por el general Thade y su hombre de confianza, el guerrero Attar. La clave es llegar a un templo sagrado que se encuentra en la zona prohibida del planeta.",
+    "genres": [
+      "Suspense",
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0133152",
+    "trailers": [
+      {
+        "source": "_JjXzx1h9rU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El planeta de los simios",
+        "description": "Asi se hizo EL PLANETA DE LOS SIMIOS (de Tim Burton) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "E-a4eIA8KWM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Planet Of The Apes | #TBT Trailer | 20th Century FOX"
+      },
+      {
+        "source": "N9_EwsMhn2Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Planet of the Apes (2001) Trailer #1"
+      },
+      {
+        "source": "h2yzzzfLSeE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Planet of the Apes (2001) Trailer"
+      },
+      {
+        "source": "rwhGmiEoQXs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Planet of the Apes (2001) - Official® Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_JjXzx1h9rU",
+        "title": "Making Of — El planeta de los simios",
+        "description": "Asi se hizo EL PLANETA DE LOS SIMIOS (de Tim Burton) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "E-a4eIA8KWM",
+        "title": "Planet Of The Apes | #TBT Trailer | 20th Century FOX"
+      },
+      {
+        "ytId": "N9_EwsMhn2Y",
+        "title": "Planet of the Apes (2001) Trailer #1"
+      },
+      {
+        "ytId": "h2yzzzfLSeE",
+        "title": "Planet of the Apes (2001) Trailer"
+      },
+      {
+        "ytId": "rwhGmiEoQXs",
+        "title": "Planet of the Apes (2001) - Official® Trailer [HD]"
+      }
+    ]
+  }
+}

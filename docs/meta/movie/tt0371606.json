@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0371606",
+    "type": "movie",
+    "name": "Chicken Little",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AsDUBjrECTVstxCSGvPbwpA0I0M.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h5Bwxe6dTVFtAFkybkd1EAB4yUW.jpg",
+    "releaseInfo": "2005",
+    "description": "Ha transcurrido un año desde el \"desafortunado incidente de la bellota\" cuando Chicken Little causó un gran revuelo en su pueblo natal de Oakey Oaks al proclamar que el cielo se estaba cayendo tras ser golpeado en la cabeza por lo que aparentemente era una bellota. Sin contemplaciones, el valiente pollito se une al equipo local de béisbol con la esperanza de restablecer su reputación y ganarse el respeto de su padre, Buck Cluck. Cuando él conduce al pueblo a una inesperada victoria, se convierte en el centro de toda la atención. Pero tan pronto como el pollito campeón es redimido, vuelve a recibir otro golpe en la cabeza. ¡Y esta vez el cielo sí se está cayendo! Temeroso de ser tachado una vez más de loco, se niega a decirle a nadie lo que ha sucedido. En lugar de eso, recluta la ayuda de sus amigos más cercanos - Runt el benjamón, Abby Patosa (alias Patito Feo), y Pez fuera del agua - en un intento por salvar el mundo sin hacer que todo el pueblo entre nuevamente en pánico.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0371606",
+    "trailers": [
+      {
+        "source": "bvg6Xkl5A7g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Chicken Little",
+        "description": "Asi se hizo CHICKEN LITTLE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "PPuk2JQgMkU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Chicken Little"
+      },
+      {
+        "source": "POAACdKjsn0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Chicken Little - Teaser Trailer #2 (35mm 4K) (October 28, 2004)"
+      },
+      {
+        "source": "VUBFCaWiQ28",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Chicken Little (2005) Trailer"
+      },
+      {
+        "source": "6Gfb2VLd970",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Chicken Little (2005) Teaser Trailer 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bvg6Xkl5A7g",
+        "title": "Making Of — Chicken Little",
+        "description": "Asi se hizo CHICKEN LITTLE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "PPuk2JQgMkU",
+        "title": "Chicken Little"
+      },
+      {
+        "ytId": "POAACdKjsn0",
+        "title": "Chicken Little - Teaser Trailer #2 (35mm 4K) (October 28, 2004)"
+      },
+      {
+        "ytId": "VUBFCaWiQ28",
+        "title": "Chicken Little (2005) Trailer"
+      },
+      {
+        "ytId": "6Gfb2VLd970",
+        "title": "Chicken Little (2005) Teaser Trailer 1"
+      }
+    ]
+  }
+}

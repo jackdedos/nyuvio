@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt1188729",
+    "type": "movie",
+    "name": "Pandorum",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/g3wRjKk9IhztDnvc8e94Kw8tLBK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2M5V8VcK02o4R5cxe7Ew1ltaxKr.jpg",
+    "releaseInfo": "2009",
+    "description": "Dos miembros de la tripulación de una nave espacial, el Teniente Payton (Dennis Quaid) y el Cabo Bower (Ben Foster), se despiertan en sus cámaras de hibernación sin recordar nada de lo que ha sucedido: ni quiénes son, ni cuál era su misión o por qué, aparentemente, son los únicos supervivientes. Conforme se adentren en las zonas más profundas de la nave, descubrirán que no están solos, y desvelarán el terrible misterio que rodea la desaparición del resto de la tripulación y de los pasajeros. Pronto se darán cuenta de que mantenerse con vida es mucho más importante de lo que puedan imaginarse: es el único modo de evitar la extinción de la raza humana.",
+    "genres": [
+      "Acción",
+      "Terror",
+      "Misterio",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1188729",
+    "trailers": [
+      {
+        "source": "AEukU5VAQm0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pandorum",
+        "description": "Asi se hizo PANDORUM (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Vq-R6EXZwHE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pandorum - Trailer Español HD"
+      },
+      {
+        "source": "9q42L4XNVhQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pandorum - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AEukU5VAQm0",
+        "title": "Making Of — Pandorum",
+        "description": "Asi se hizo PANDORUM (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Vq-R6EXZwHE",
+        "title": "Pandorum - Trailer Español HD"
+      },
+      {
+        "ytId": "9q42L4XNVhQ",
+        "title": "Pandorum - Trailer"
+      }
+    ]
+  }
+}

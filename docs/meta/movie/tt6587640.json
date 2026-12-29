@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "id": "tt6587640",
+    "type": "movie",
+    "name": "Trolls 2: Gira mundial",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9GdgycCYq3vnxLHw5Ldah8JEjH4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qsxhnirlp7y4Ae9bd11oYJSX59j.jpg",
+    "releaseInfo": "2020",
+    "description": "En una aventura que les llevará más allá de todo lo que habían conocido, Poppy y Branch descubren que su tribu de Trolls es solo una de las seis que existen, que el resto están repartidas en seis reinos y consagradas a seis tipos distintos de música: funk, country, tecno, clásica, pop y rock. La reina Bárbara, miembro de la realeza del hard rock, y su padre, el Rey Metal, quieren acabar con el resto de géneros musicales e imponer el reinado del rock. Con el destino del mundo en juego, Poppy y Branch, junto con el resto de la pandilla — Grandullón, Chanelle, Satén, Cooper y Guy Diamante—, visitarán los demás reinos para unir a los Trolls contra los planes de Barb de eclipsarlos a todos.",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Comedia",
+      "Fantasía",
+      "Aventura",
+      "Música"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt6587640",
+    "trailers": [
+      {
+        "source": "-3XQD7fM9Ig",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Trolls 2: Gira mundial",
+        "description": "Asi se hizo TROLLS 2 : GIRA MUNDIAL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6zaZFUqURFA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TROLLS 2 - GIRA MUNDIAL - Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "source": "08AExF6dETA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 3"
+      },
+      {
+        "source": "3cCoDDhFpmY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "SyTg7RIn-X8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-3XQD7fM9Ig",
+        "title": "Making Of — Trolls 2: Gira mundial",
+        "description": "Asi se hizo TROLLS 2 : GIRA MUNDIAL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6zaZFUqURFA",
+        "title": "TROLLS 2 - GIRA MUNDIAL - Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "08AExF6dETA",
+        "title": "Official Trailer 3"
+      },
+      {
+        "ytId": "3cCoDDhFpmY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "SyTg7RIn-X8",
+        "title": "Official Trailer 2"
+      }
+    ]
+  }
+}

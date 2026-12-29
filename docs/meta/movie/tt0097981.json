@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0097981",
+    "type": "movie",
+    "name": "Pesadilla en Elm Street 5: El niño de los sueños",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vUEPnN7ZkW3buaTDmosFubwC7ZH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/48eGqD1OvrCPC7zqCEaD6GDiqoT.jpg",
+    "releaseInfo": "1989",
+    "description": "Alice y Dan viven felices tras haber acabado con Freddy. Las pesadillas han terminado y Alice espera plácidamente que nazca su bebé. Ssin embargo, Freddy planea apoderarse del alma del hijo que espera Alice.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt0097981",
+    "trailers": [
+      {
+        "source": "X26O1NWs1to",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla en Elm Street 5: El niño de los sueños (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 5 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "source": "vAufxHbIBdg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla en Elm Street 5: El niño de los sueños (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 5 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "xChllge8r7s",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pesadilla en Elm Street 5 El niño de los sueños"
+      },
+      {
+        "source": "nT4Xsxvwxng",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Pool Scare - 4K Movie Clip"
+      },
+      {
+        "source": "yc2k9pm3UeM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Super Freddy\""
+      },
+      {
+        "source": "BaBrfkUuwJE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"School's Out\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "X26O1NWs1to",
+        "title": "Making Of — Pesadilla en Elm Street 5: El niño de los sueños (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 5 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "ytId": "vAufxHbIBdg",
+        "title": "Making Of — Pesadilla en Elm Street 5: El niño de los sueños (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 5 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "xChllge8r7s",
+        "title": "Pesadilla en Elm Street 5 El niño de los sueños"
+      },
+      {
+        "ytId": "nT4Xsxvwxng",
+        "title": "Pool Scare - 4K Movie Clip"
+      },
+      {
+        "ytId": "yc2k9pm3UeM",
+        "title": "\"Super Freddy\""
+      },
+      {
+        "ytId": "BaBrfkUuwJE",
+        "title": "\"School's Out\""
+      }
+    ]
+  }
+}

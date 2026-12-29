@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0091149",
+    "type": "movie",
+    "name": "Basil, el ratón superdetective",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/51PJmH9pG55nbq69Zp34zgpxGzV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ijCfzdRLhrdu9OUIaPsVt08ogT5.jpg",
+    "releaseInfo": "1986",
+    "description": "A finales del siglo XIX, Basil, el Sherlock Holmes del mundo de los ratones tiene que enfrentarse a su eterno enemigo: el profesor Ratigan. La aventura comienza cuando una jovencita es raptada por el villano Ratigan. Entonces Basil y sus inseparables amigos, el Dr. Dawson y Tobi, se embarcarán en una apasionante misión de rescate.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Misterio",
+      "Crimen",
+      "Aventura"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0091149",
+    "trailers": [
+      {
+        "source": "zRPyqtxsLD0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Basil, el ratón superdetective",
+        "description": "Asi se hizo BASIL EL RATON SUPERDETECTIVE con VINCENT PRICE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "hRSi1BzfKOg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Basil Loses Hope - Official Clip"
+      },
+      {
+        "source": "s-v9FiDKyaA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Great Mouse Detective - 1992 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "source": "J9u_0d8k2_c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Great Mouse Detective - 1999 VHS Trailer #1"
+      },
+      {
+        "source": "fvGtMzlPJ7E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Great Mouse Detective (1986): Theatrical Trailer [RAW Open Matte 35mm Scan]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zRPyqtxsLD0",
+        "title": "Making Of — Basil, el ratón superdetective",
+        "description": "Asi se hizo BASIL EL RATON SUPERDETECTIVE con VINCENT PRICE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "hRSi1BzfKOg",
+        "title": "Basil Loses Hope - Official Clip"
+      },
+      {
+        "ytId": "s-v9FiDKyaA",
+        "title": "The Great Mouse Detective - 1992 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "ytId": "J9u_0d8k2_c",
+        "title": "The Great Mouse Detective - 1999 VHS Trailer #1"
+      },
+      {
+        "ytId": "fvGtMzlPJ7E",
+        "title": "The Great Mouse Detective (1986): Theatrical Trailer [RAW Open Matte 35mm Scan]"
+      }
+    ]
+  }
+}

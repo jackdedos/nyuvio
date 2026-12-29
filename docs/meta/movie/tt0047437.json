@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0047437",
+    "type": "movie",
+    "name": "Sabrina",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e1Po9NDrH7IJZhv89467gJH5FS0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3y8NgBIey8sivJAHaeIiyOnkDOz.jpg",
+    "releaseInfo": "1954",
+    "description": "La joven Sabrina, hija del chofer británico de los poderosos Larrabee, está enamorada del hijo menor de la familia, que coquetea con ella por puro entretenimiento. El padre la envía a Paris, de donde vuelve convertida en una mujer elegante y seductora que trastorna a los dos hermanos Larrabee, tanto al frívolo David como al hermético y adusto Linus.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0047437",
+    "trailers": [
+      {
+        "source": "wCGQeaWFkuE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sabrina",
+        "description": "Asi se hizo SABRINA de Billy Wilder (Making Of subtitulado en español)"
+      },
+      {
+        "source": "TD7sN3qFZrg",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Sabrina (1954) de Billy Wilder (El Despotricador Cinéfilo)"
+      },
+      {
+        "source": "SMnXKeWHphk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Seen You Before\" Clip"
+      },
+      {
+        "source": "AiKm3DrWpdU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "ROMAN HOLIDAY | \"Haircut\" Clip | Paramount Movies"
+      },
+      {
+        "source": "AOZuxReeNTk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wCGQeaWFkuE",
+        "title": "Making Of — Sabrina",
+        "description": "Asi se hizo SABRINA de Billy Wilder (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "TD7sN3qFZrg",
+        "title": "Sabrina (1954) de Billy Wilder (El Despotricador Cinéfilo)"
+      },
+      {
+        "ytId": "SMnXKeWHphk",
+        "title": "\"Seen You Before\" Clip"
+      },
+      {
+        "ytId": "AiKm3DrWpdU",
+        "title": "ROMAN HOLIDAY | \"Haircut\" Clip | Paramount Movies"
+      },
+      {
+        "ytId": "AOZuxReeNTk",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

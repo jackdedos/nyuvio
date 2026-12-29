@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0397065",
+    "type": "movie",
+    "name": "La casa de cera",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2LQS9JNfbRlsalAe2BlTDXquSyH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2J7re6BvXXxLFXCYZpTUmRKkTHn.jpg",
+    "releaseInfo": "2005",
+    "description": "Seis amigos que viajan por carretera para asistir al campeonato universitario de fútbol más importante del año, deciden acampar al aire libre la víspera del partido. A la mañana siguiente, se dan cuenta de que su coche ha sido manipulado, así que aceptan la invitación de un conductor que los lleva hasta Ambrose. Al llegar, visitan la principal atracción de la ciudad: la Casa de Cera de Trudy, que está llena de esculturas de cera cuyo parecido con personas reales es asombroso. Cuando descubren, horrorizados, la razón de esta inquietante semejanza, comprenden que o escapan de la ciudad o se convertirán en estatuas del tenebroso museo de cera.",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0397065",
+    "trailers": [
+      {
+        "source": "gk6ZMiV1aYM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La casa de cera",
+        "description": "Asi se hizo LA CASA DE CERA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "kbCfuFJ30t4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "House of Wax Trailer (2005)"
+      },
+      {
+        "source": "ezUtqfB24Cg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Fe2_gFjgobY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Paris Hilton Death Scene"
+      },
+      {
+        "source": "8npOFKRWeQE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Trapped Among the Wax"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gk6ZMiV1aYM",
+        "title": "Making Of — La casa de cera",
+        "description": "Asi se hizo LA CASA DE CERA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "kbCfuFJ30t4",
+        "title": "House of Wax Trailer (2005)"
+      },
+      {
+        "ytId": "ezUtqfB24Cg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Fe2_gFjgobY",
+        "title": "Paris Hilton Death Scene"
+      },
+      {
+        "ytId": "8npOFKRWeQE",
+        "title": "Trapped Among the Wax"
+      }
+    ]
+  }
+}

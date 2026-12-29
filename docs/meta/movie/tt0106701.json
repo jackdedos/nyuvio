@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0106701",
+    "type": "movie",
+    "name": "Daniel, el travieso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oKPEU70iKpsmVgTMQCf5U56DiNz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r0MDuymjP02XA3BtC2qp0sLXU1c.jpg",
+    "releaseInfo": "1993",
+    "description": "Daniel es un chiquillo inquieto que inunda la vecindad con ruidosos juegos. Un fin de semana que debe quedarse con sus vecinos, los Wilson, provoca un incidente que acaba con la paciencia del Sr. Wilson y le convierte en héroe involuntario al capturar a un ladrón de poca monta.",
+    "genres": [
+      "Familia",
+      "Comedia"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0106701",
+    "trailers": [
+      {
+        "source": "gCgn91uyyCE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Daniel, el travieso",
+        "description": "Asi se hizo DANIEL EL TRAVIESO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "63XgkkkEPMo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "CEH9HaVQLJ4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gCgn91uyyCE",
+        "title": "Making Of — Daniel, el travieso",
+        "description": "Asi se hizo DANIEL EL TRAVIESO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "63XgkkkEPMo",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "CEH9HaVQLJ4",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

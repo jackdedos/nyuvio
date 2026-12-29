@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0249462",
+    "type": "movie",
+    "name": "Billy Elliot (Quiero bailar)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lN6JppeFXbPFXFREickSSeHOjCz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qYt91jP1XRTKA6uHiOvBUeVyfND.jpg",
+    "releaseInfo": "2000",
+    "description": "En 1984, durante una huelga de mineros en el condado de Durham, se suceden los enfrentamientos entre piquetes y policía. Entre los mineros más exaltados están Tony y su padre. Éste se ha empeñado en que Billy, su hijo pequeño, reciba clases de boxeo. Pero, aunque el chico tiene un buen juego de piernas, carece por completo de pegada. Un día, en el gimnasio, Billy observa la clase de ballet de la señora Wilkinson, una mujer de carácter severo que lo anima a participar. A partir de ese momento, Billy se dedicará apasionadamente a la danza.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Música"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0249462",
+    "trailers": [
+      {
+        "source": "lsFOtUVneNI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Billy Elliot (Quiero bailar)",
+        "description": "Asi se hizo BILLY ELLIOT - QUIERO BAILAR (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ScWt2ksQdV0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER BILLY ELIOT"
+      },
+      {
+        "source": "WVUoWgyDxeo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New 4K Trailer"
+      },
+      {
+        "source": "glKDtUXNAZw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary Official Trailer"
+      },
+      {
+        "source": "Im7n8HGOQMs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Billy Elliot Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lsFOtUVneNI",
+        "title": "Making Of — Billy Elliot (Quiero bailar)",
+        "description": "Asi se hizo BILLY ELLIOT - QUIERO BAILAR (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ScWt2ksQdV0",
+        "title": "TRAILER BILLY ELIOT"
+      },
+      {
+        "ytId": "WVUoWgyDxeo",
+        "title": "New 4K Trailer"
+      },
+      {
+        "ytId": "glKDtUXNAZw",
+        "title": "20th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "Im7n8HGOQMs",
+        "title": "Billy Elliot Trailer"
+      }
+    ]
+  }
+}

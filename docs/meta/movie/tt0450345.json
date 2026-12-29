@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0450345",
+    "type": "movie",
+    "name": "Wicker Man",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ilfjxDN1833pZgRPo4DQysJUrjJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7t1ZMaVY92KqkaxJtRO89tARg6V.jpg",
+    "releaseInfo": "2006",
+    "description": "Mientras se recupera de un accidente de tráfico, Edward Malus recibe una carta en la que Willow, la novia que lo abandonó hace años sin darle ninguna explicación, le pide ayuda para encontrar a su hija que ha desaparecido misteriosamente. Edward se desplaza hasta la isla privada donde Willow forma parte de una tenebrosa comunidad pagana que realiza extraños ritos.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "4.4",
+    "imdb_id": "tt0450345",
+    "trailers": [
+      {
+        "source": "zQxq0pmsIRE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Wicker Man (Entrevistas + Rodaje)",
+        "description": "Asi se hizo WICKER MAN (2006) (Entrevistas + Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "source": "r86OlE7rlFc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "4o6h0UoK7mE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Wicker Man Trailer"
+      },
+      {
+        "source": "G8tHgGncPA0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Wicker Man - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zQxq0pmsIRE",
+        "title": "Making Of — Wicker Man (Entrevistas + Rodaje)",
+        "description": "Asi se hizo WICKER MAN (2006) (Entrevistas + Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "ytId": "r86OlE7rlFc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "4o6h0UoK7mE",
+        "title": "The Wicker Man Trailer"
+      },
+      {
+        "ytId": "G8tHgGncPA0",
+        "title": "The Wicker Man - Trailer"
+      }
+    ]
+  }
+}

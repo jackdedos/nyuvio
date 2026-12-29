@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0067525",
+    "type": "movie",
+    "name": "El último hombre... vivo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pR6gbM0uKtKeYZEvSdzoehyAEpU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zE7DPxbY0u6vRLftpoYAG4QYXzY.jpg",
+    "releaseInfo": "1971",
+    "description": "Como consecuencia de la guerra bacteriológica entre Rusia y China, un solo individuo parece ser el único superviviente: se trata del coronel Neville, famoso científico, que se salva gracias a una única dósis de vacuna que estaba experimentando. A partir de este momento, y durante dos largos años, tendrá que defenderse del asedio de unos seres que también han conseguido salvarse, pero que, al no poseer la defensa de unos anticuerpos, han ido degenerando hasta convertirse en unos seres monstruosos, y cuyo único afan es acabar con Neville, en el que polarizan la responsabilidad de la destrucción de la humanidad.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0067525",
+    "trailers": [
+      {
+        "source": "F_CUIJWJUDs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El último hombre... vivo",
+        "description": "Asi se hizo EL ULTIMO HOMBRE VIVO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "bWB6Ufh4O98",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Omega Man (1971) Official Trailer - Charlton Heston Movie"
+      },
+      {
+        "source": "KfxxSeURcKI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Omega Man 1971 TV trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "F_CUIJWJUDs",
+        "title": "Making Of — El último hombre... vivo",
+        "description": "Asi se hizo EL ULTIMO HOMBRE VIVO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "bWB6Ufh4O98",
+        "title": "The Omega Man (1971) Official Trailer - Charlton Heston Movie"
+      },
+      {
+        "ytId": "KfxxSeURcKI",
+        "title": "The Omega Man 1971 TV trailer"
+      }
+    ]
+  }
+}

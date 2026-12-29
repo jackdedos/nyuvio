@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0314412",
+    "type": "movie",
+    "name": "Mi vida sin mí",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uxm1RCFWTlROoLojSiP0HmFq8be.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kZyurQjTMLHalUxs7sHgH5XeiwO.jpg",
+    "releaseInfo": "2003",
+    "description": "Ann tiene 23 años, dos hijas, un marido que pasa más tiempo en paro que trabajando, una madre que odia al mundo, un padre que lleva 10 años en la cárcel, un trabajo como limpiadora nocturna en una universidad a la que nunca podrá asistir durante el día... Vive en una caravana en el jardín de su madre, en las afueras de Vancouver. Esta existencia gris cambia completamente tras un reconocimiento médico. Desde ese día, paradójicamente, Ann descubre el placer de vivir, guiada por un impulso vital: completar una lista de \"cosas por hacer antes de morir\".",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0314412",
+    "trailers": [
+      {
+        "source": "qF7f93uB1Os",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mi vida sin mí",
+        "description": "Asi se hizo MI VIDA SIN MI (Making Of doblado y subtitulado al español)"
+      },
+      {
+        "source": "JTgkNC1MX6w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mi vida sin mí - Trailer"
+      },
+      {
+        "source": "rxPRhy276ls",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer - MY LIFE WITHOUT ME (2003, Sarah Polley, Scott Speedman)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qF7f93uB1Os",
+        "title": "Making Of — Mi vida sin mí",
+        "description": "Asi se hizo MI VIDA SIN MI (Making Of doblado y subtitulado al español)"
+      },
+      {
+        "ytId": "JTgkNC1MX6w",
+        "title": "Mi vida sin mí - Trailer"
+      },
+      {
+        "ytId": "rxPRhy276ls",
+        "title": "Official Trailer - MY LIFE WITHOUT ME (2003, Sarah Polley, Scott Speedman)"
+      }
+    ]
+  }
+}

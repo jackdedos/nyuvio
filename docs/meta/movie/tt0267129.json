@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0267129",
+    "type": "movie",
+    "name": "Yamakasi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aI6o4IXSF4yPPIIrUU9aTEs7ek5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2AhqGf85JmX6jrIEisCqwt7IZ6m.jpg",
+    "releaseInfo": "2001",
+    "description": "Los Yamakasi han inventado un nuevo deporte de calle e intentan conquistar la ciudad, más exactamente sus muros, tejados y puentes. Ligeros, rápidos y ágiles, saltan de un edificio a otro y desafían todos los peligros.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0267129",
+    "trailers": [
+      {
+        "source": "B67CFenzbLU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Yamakasi",
+        "description": "Asi se hizo YAMAKASI (Making Of con DOBLAJE y subtitulos en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "B67CFenzbLU",
+        "title": "Making Of — Yamakasi",
+        "description": "Asi se hizo YAMAKASI (Making Of con DOBLAJE y subtitulos en español)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1051904",
+    "type": "movie",
+    "name": "Pesadillas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1lkLAebxvk5iAm986un6XhlR8dE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6mPe4rBHzDMal2oL6hVgOBkaHz9.jpg",
+    "releaseInfo": "2015",
+    "description": "El adolescente Zach Cooper se muda sin muchas ganas con su familia desde Nueva York al pequeño pueblo de Greendale. Allí encuentra un resquicio de ilusión cuando conoce a su vecina, la guapa Hannah, y hace un amigo: Champ. También se entera de que el padre de Hannah es RL Stine, autor del Bestseller de la serie \"Pesadillas\". Pero Zach descubre que Stine tiene un secreto: las criaturas de sus historias son reales, y las mantiene encerradas en sus libros. Así que cuando en un descuido todos los demonios de Stine son liberados involuntariamente de sus libros, Zach, Hannah, Champ y el propio Stine, en una alocada noche llena de aventuras, tendrán que formar equipo y atrapar a todas las criaturas de la imaginación de Stine para devolverlos a los libros donde pertenecen, con el fin de salvar la ciudad.",
+    "genres": [
+      "Aventura",
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt1051904",
+    "trailers": [
+      {
+        "source": "1n1KULmXRxQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadillas",
+        "description": "Asi se hizo PESADILLAS (GOOSEBUMPS) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "oDSYH5VRmAA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PESADILLAS. Tráiler Oficial HD en español. Ya en cines"
+      },
+      {
+        "source": "dr8hmqAgbtg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Now On Digital! On Blu-ray 1/26!"
+      },
+      {
+        "source": "IIEmUFGJPSw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "twmQRJJZpfQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1n1KULmXRxQ",
+        "title": "Making Of — Pesadillas",
+        "description": "Asi se hizo PESADILLAS (GOOSEBUMPS) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "oDSYH5VRmAA",
+        "title": "PESADILLAS. Tráiler Oficial HD en español. Ya en cines"
+      },
+      {
+        "ytId": "dr8hmqAgbtg",
+        "title": "Now On Digital! On Blu-ray 1/26!"
+      },
+      {
+        "ytId": "IIEmUFGJPSw",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "twmQRJJZpfQ",
+        "title": "International Trailer"
+      }
+    ]
+  }
+}

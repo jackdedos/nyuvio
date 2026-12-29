@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0836682",
+    "type": "movie",
+    "name": "Nocturna, una aventura mágica",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ulAjLGPTbPtiJS9QsFosNSUhIgY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ad1XvK3C1CfzXyL6iZqKYx2yh5N.jpg",
+    "releaseInfo": "2007",
+    "description": "En un orfanato, los días transcurren lentamente, pero las noches son diferentes, al menos para Tim. La luz que emiten las estrellas es su único consuelo frente al miedo a la oscuridad. Una noche, ese temor lo lleva hasta el tejado, donde descubre que su estrella favorita ha desaparecido. Y no parece ser la única.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía",
+      "Misterio"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0836682",
+    "trailers": [
+      {
+        "source": "WgXGq_bbUX4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Nocturna, una aventura mágica",
+        "description": "Asi se hizo NOCTURNA (2007) (Castellano)"
+      },
+      {
+        "source": "_GEQ3PEPcv4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Nocturna, una aventura mágica (Trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WgXGq_bbUX4",
+        "title": "Making Of — Nocturna, una aventura mágica",
+        "description": "Asi se hizo NOCTURNA (2007) (Castellano)"
+      },
+      {
+        "ytId": "_GEQ3PEPcv4",
+        "title": "Nocturna, una aventura mágica (Trailer)"
+      }
+    ]
+  }
+}

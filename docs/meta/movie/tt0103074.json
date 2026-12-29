@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0103074",
+    "type": "movie",
+    "name": "Thelma & Louise",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zS4vosCL144152a1hlU2vbiv8cO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u49EZzHvGCNrHdQxkc3hhLmQEPP.jpg",
+    "releaseInfo": "1991",
+    "description": "Thelma Dickinson, un ama de casa de vida vacía y anodina, está casada con un cretino detestable que la trata como a una niña. Por su parte, Louise Sawyer trabaja como camarera en una cafetería y sueña con que su novio Jimmy, que es músico, se case con ella. Un fin de semana deciden hacer un viaje juntas en el coche de Louise para alejarse de la mortal rutina de sus vidas y de todas sus frustraciones. Sin embargo, su escapada, que prometía ser divertida y, sobre todo, liberadora, acaba siendo una experiencia llena de episodios dramáticos.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0103074",
+    "trailers": [
+      {
+        "source": "wkc5y2lLx1M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Thelma & Louise",
+        "description": "Asi se hizo THELMA & LOUISE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "dZWffRsh_WI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Thelma y Louise (Trailer en Español)"
+      },
+      {
+        "source": "g8Uti7PDLnI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Rerelease Trailer"
+      },
+      {
+        "source": "2iBFmKlO4BY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "9AS0wsPL7iY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wkc5y2lLx1M",
+        "title": "Making Of — Thelma & Louise",
+        "description": "Asi se hizo THELMA & LOUISE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "dZWffRsh_WI",
+        "title": "Thelma y Louise (Trailer en Español)"
+      },
+      {
+        "ytId": "g8Uti7PDLnI",
+        "title": "Official Rerelease Trailer"
+      },
+      {
+        "ytId": "2iBFmKlO4BY",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "9AS0wsPL7iY",
+        "title": "Clip"
+      }
+    ]
+  }
+}

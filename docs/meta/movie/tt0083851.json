@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0083851",
+    "type": "movie",
+    "name": "El contrato del dibujante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wekEuQ2rG3gxuSWz23h7PAE0UzU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4cExyNONv6JNlOuBH1qcUvIyd8O.jpg",
+    "releaseInfo": "1982",
+    "description": "En el verano de 1694, el señor Neville, un ambicioso y prometedor dibujante, visita la mansión del señor Herbert, en Compton Anstey (Wiltshire). La mujer del anfitrión le encarga doce dibujos de la casa con el foso y los exquisitos jardines. Sin embargo, Neville se verá envuelto en una intriga doméstica que lo convertirá en sospechoso de adulterio y algunas cosas más.",
+    "genres": [
+      "Historia",
+      "Misterio",
+      "Comedia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0083851",
+    "trailers": [
+      {
+        "source": "1Zdt_elmrbM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El contrato del dibujante (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL CONTRATO DEL DIBUJANTE (Entrevista + Detrás de las cámaras subt al español)"
+      },
+      {
+        "source": "CmCMumlxfX0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2022 Re-Release Trailer"
+      },
+      {
+        "source": "6GalHM6qzEo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Draughtsman's Contract (1982) clip - in cinemas and on Blu-ray November 2022 | BFI"
+      },
+      {
+        "source": "92-LPtzRfTQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Draughtsman's Contract - trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1Zdt_elmrbM",
+        "title": "Making Of — El contrato del dibujante (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL CONTRATO DEL DIBUJANTE (Entrevista + Detrás de las cámaras subt al español)"
+      },
+      {
+        "ytId": "CmCMumlxfX0",
+        "title": "2022 Re-Release Trailer"
+      },
+      {
+        "ytId": "6GalHM6qzEo",
+        "title": "The Draughtsman's Contract (1982) clip - in cinemas and on Blu-ray November 2022 | BFI"
+      },
+      {
+        "ytId": "92-LPtzRfTQ",
+        "title": "The Draughtsman's Contract - trailer"
+      }
+    ]
+  }
+}

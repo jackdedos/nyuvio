@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0110907",
+    "type": "movie",
+    "name": "Pret-a-porter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yHjCq0WdsMVDvmboS98SNDtCMEJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1hCwhL4zmMDJI8YAe9XYrN2kDAJ.jpg",
+    "releaseInfo": "1994",
+    "description": "En el mundo de la moda, el acontecimiento del año es la presentación en París de las colecciones de prêt-à-porter. Allí acuden diseñadores, modelos, fotógrafos, periodistas y famosos, aunque los auténticos protagonistas son las envidias y las rivalidades personales. Este año, el asesinato del jefe de la Chambre Sindical de la moda los ha convertido a todos en sospechosos.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0110907",
+    "trailers": [
+      {
+        "source": "9g09lHF8wwI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pret-a-porter",
+        "description": "Asi se hizo PRET A PORTER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ENrpGFroUbw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ready to Wear (1994) Official Trailer - Sophia Loren, Julia Roberts Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9g09lHF8wwI",
+        "title": "Making Of — Pret-a-porter",
+        "description": "Asi se hizo PRET A PORTER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ENrpGFroUbw",
+        "title": "Ready to Wear (1994) Official Trailer - Sophia Loren, Julia Roberts Movie HD"
+      }
+    ]
+  }
+}

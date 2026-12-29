@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0230011",
+    "type": "movie",
+    "name": "Atlantis: El imperio perdido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uR7AKWMDTwyAub5r4QoPPiJImvx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4eTiLRTYwAVQyQAjuFuf3BXAony.jpg",
+    "releaseInfo": "2001",
+    "description": "Un joven aventurero llamado Milo encuentra un antiguo diario que contiene pistas de cómo llegar a Atlantis, el mítico reino hundido. Junto a otros intrépidos personajes Milo decide embarcarse en el Ulises, un impresionante submarino, en una arriesgada expedición al fondo del mar.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0230011",
+    "trailers": [
+      {
+        "source": "4RdzkTQgk20",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Atlantis: El imperio perdido",
+        "description": "Asi se hizo ATLANTIS : EL IMPERIO PERDIDO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "r39ys9K3LgA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Atlantis: el imperio perdido (Trailer)"
+      },
+      {
+        "source": "DIA1OxnY3s4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Atlantis: The Lost Empire - 2001 Theatrical Teaser #1 (35mm 4K)"
+      },
+      {
+        "source": "zjy81Ja6Zes",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Atlantis: The Lost Empire (2001) Trailer 4"
+      },
+      {
+        "source": "--3UI9-1PD4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Atlantis: The Lost Empire (2001) Trailer 3"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4RdzkTQgk20",
+        "title": "Making Of — Atlantis: El imperio perdido",
+        "description": "Asi se hizo ATLANTIS : EL IMPERIO PERDIDO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "r39ys9K3LgA",
+        "title": "Atlantis: el imperio perdido (Trailer)"
+      },
+      {
+        "ytId": "DIA1OxnY3s4",
+        "title": "Atlantis: The Lost Empire - 2001 Theatrical Teaser #1 (35mm 4K)"
+      },
+      {
+        "ytId": "zjy81Ja6Zes",
+        "title": "Atlantis: The Lost Empire (2001) Trailer 4"
+      },
+      {
+        "ytId": "--3UI9-1PD4",
+        "title": "Atlantis: The Lost Empire (2001) Trailer 3"
+      }
+    ]
+  }
+}

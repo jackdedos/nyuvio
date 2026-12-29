@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1197624",
+    "type": "movie",
+    "name": "Un ciudadano ejemplar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iaY5L2gY60La8ImK7ll7QBXXk26.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nazre7z7MoUwAqimnrSlMlfLR5t.jpg",
+    "releaseInfo": "2009",
+    "description": "Clyde Shelton es un ciudadano normal que lo ha perdido todo. Diez años antes su mujer y su hija fueron brutalmente asesinadas y los criminales nunca fueron condenados. El culpable es Nick Rice, el ambicioso ayudante del fiscal del distrito, porque hizo un pacto con el abogado de uno de ellos. Pero Clyde descubre ese acuerdo, y su deseo de venganza lo lleva a cometer una serie de asesinatos",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1197624",
+    "trailers": [
+      {
+        "source": "mzYouPCfrA0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un ciudadano ejemplar",
+        "description": "Asi se hizo UN CIUDADANO EJEMPLAR (Making Of subtitulado en español)"
+      },
+      {
+        "source": "diBj-JyyWjE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Un ciudadano ejemplar  HD"
+      },
+      {
+        "source": "LX6kVRsdXW4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "-euAdMLrOnY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Mayor's Plan"
+      },
+      {
+        "source": "x6PcMxqwXXs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Stand Up"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mzYouPCfrA0",
+        "title": "Making Of — Un ciudadano ejemplar",
+        "description": "Asi se hizo UN CIUDADANO EJEMPLAR (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "diBj-JyyWjE",
+        "title": "Trailer Un ciudadano ejemplar  HD"
+      },
+      {
+        "ytId": "LX6kVRsdXW4",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "-euAdMLrOnY",
+        "title": "The Mayor's Plan"
+      },
+      {
+        "ytId": "x6PcMxqwXXs",
+        "title": "Stand Up"
+      }
+    ]
+  }
+}

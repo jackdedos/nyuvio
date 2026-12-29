@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0082010",
+    "type": "movie",
+    "name": "Un hombre lobo americano en Londres",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9sAJdIZgFZEqz3Kyg97RA97CP9n.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4js6VLf6qHWUbW42BpXiQKPBP7t.jpg",
+    "releaseInfo": "1981",
+    "description": "Dos mochileros norteamericanos, David Kessler y Jack están de viaje por Europa. Caminando por una zona rural de Inglaterra, la población local los mira mal cuando entran en un bar. Al salir, reciben todo tipo de extrañas advertencias: 'Manténganse en la carretera y aléjense de los pantanos' y 'Cuidado con la luna'. Aun así, los jóvenes se adentran en la oscuridad y no se dan cuenta que están siendo seguidos por una terrible criatura.",
+    "genres": [
+      "Comedia",
+      "Terror"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0082010",
+    "trailers": [
+      {
+        "source": "LBR2TjY-9Uk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un hombre lobo americano en Londres (Parte 1/2)",
+        "description": "Asi se hizo UN HOMBRE LOBO AMERICANO EN LONDRES - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "hgxpu58FWWM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un hombre lobo americano en Londres (Parte 2/2)",
+        "description": "Asi se hizo UN HOMBRE LOBO AMERICANO EN LONDRES - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_tb0HZrobUE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Transformation"
+      },
+      {
+        "source": "EM9quAtFUH4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "An American Werewolf in London ≣ 1981 ≣ Trailer"
+      },
+      {
+        "source": "ArJhUEAeiw0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "An American Werewolf in London (1981) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "3q_T4oRsfpY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "An American Werewolf in London (1981) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LBR2TjY-9Uk",
+        "title": "Making Of — Un hombre lobo americano en Londres (Parte 1/2)",
+        "description": "Asi se hizo UN HOMBRE LOBO AMERICANO EN LONDRES - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "hgxpu58FWWM",
+        "title": "Making Of — Un hombre lobo americano en Londres (Parte 2/2)",
+        "description": "Asi se hizo UN HOMBRE LOBO AMERICANO EN LONDRES - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_tb0HZrobUE",
+        "title": "The Transformation"
+      },
+      {
+        "ytId": "EM9quAtFUH4",
+        "title": "An American Werewolf in London ≣ 1981 ≣ Trailer"
+      },
+      {
+        "ytId": "ArJhUEAeiw0",
+        "title": "An American Werewolf in London (1981) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "3q_T4oRsfpY",
+        "title": "An American Werewolf in London (1981) Trailer"
+      }
+    ]
+  }
+}

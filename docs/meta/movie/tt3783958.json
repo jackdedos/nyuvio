@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3783958",
+    "type": "movie",
+    "name": "La ciudad de las estrellas (La La Land)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7pFsAaJmiOppVHcldBzg8JKBHwe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+    "releaseInfo": "2016",
+    "description": "Mia, una joven aspirante a actriz que compagina los castings con su trabajo de camarera, y Sebastian, un pianista de jazz que se gana la vida tocando en sórdidos tugurios, se enamoran. Pero la gran ambición por llegar a la cima en sus carreras artísticas amenaza con separarlos.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt3783958",
+    "trailers": [
+      {
+        "source": "K0e4mXDo04g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La ciudad de las estrellas (La La Land)",
+        "description": "Asi se hizo LA LA LAND (Making Of subtitulado en español)"
+      },
+      {
+        "source": "zBRkZZ6K1YU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA CIUDAD DE LAS ESTRELLAS - LA LA LAND. Tráiler Final"
+      },
+      {
+        "source": "KtqSUk0kwJs",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "LA CIUDAD DE LAS ESTRELLAS - LA LA LAND. Tráiler 1"
+      },
+      {
+        "source": "Zfy4rGzZDes",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "10th Anniversary Trailer"
+      },
+      {
+        "source": "_oBwwSXdO_E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer - Dolby Screening Event"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "K0e4mXDo04g",
+        "title": "Making Of — La ciudad de las estrellas (La La Land)",
+        "description": "Asi se hizo LA LA LAND (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "zBRkZZ6K1YU",
+        "title": "LA CIUDAD DE LAS ESTRELLAS - LA LA LAND. Tráiler Final"
+      },
+      {
+        "ytId": "KtqSUk0kwJs",
+        "title": "LA CIUDAD DE LAS ESTRELLAS - LA LA LAND. Tráiler 1"
+      },
+      {
+        "ytId": "Zfy4rGzZDes",
+        "title": "10th Anniversary Trailer"
+      },
+      {
+        "ytId": "_oBwwSXdO_E",
+        "title": "Official Trailer - Dolby Screening Event"
+      }
+    ]
+  }
+}

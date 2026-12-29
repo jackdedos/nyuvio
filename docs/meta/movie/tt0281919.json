@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0281919",
+    "type": "movie",
+    "name": "Cómo fabricar un monstruo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/grqZXUg6UzQhBmd5Yuwvex42Csp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/99jyzZKS4qw2MAwiGVmLudCVxTI.jpg",
+    "releaseInfo": "2001",
+    "description": "El creador de videojuegos Clayton Software recluta a un variado repertorio de genios de la programación para crear el juego de lucha más terrorífico: Evilution. El equipo, que dispone de cuatro semanas para poner el producto en el mercado y se juega una prima de un millón de dólares, decide utilizar un modelo telemétrico para representar la versión tridimensional del jugador en pantalla.",
+    "genres": [
+      "Película de TV",
+      "Terror",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "4.3",
+    "imdb_id": "tt0281919",
+    "trailers": [
+      {
+        "source": "TonPnfNA9Uw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cómo fabricar un monstruo",
+        "description": "Asi se hizo COMO FABRICAR UN MONSTRUO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "wp_vUl3-d_A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "How To Make A Monster - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TonPnfNA9Uw",
+        "title": "Making Of — Cómo fabricar un monstruo",
+        "description": "Asi se hizo COMO FABRICAR UN MONSTRUO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "wp_vUl3-d_A",
+        "title": "How To Make A Monster - Trailer"
+      }
+    ]
+  }
+}

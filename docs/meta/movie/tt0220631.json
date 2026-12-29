@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0220631",
+    "type": "movie",
+    "name": "El mar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2wsNLhToOjGfsBIdLJywmSHZI9P.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tfxZ8efiyreNDCszGosj9GOfMRF.jpg",
+    "releaseInfo": "2000",
+    "description": "Manuel Tur y Andreu Ramallo tienen diez años cuando la Guerra Civil llega a la isla de Mallorca. Su primer encuentro con la crueldad de la guerra se produce al ver cómo fusilan al padre de un amigo frente a la tapia del cementerio. Transcurridos diez años, Manuel y Ramallo vuelven a encontrarse en un sanatorio para enfermos de tuberculosis, situación que afrontan de manera diferente: Ramallo procura olvidar la enfermedad mientras que Manuel se refugia en la religión. La amistad entre ellos se basa en la fascinación que siente Manuel por la vitalidad de Ramallo y en la admiración de éste por la entereza de Manuel. Pero poco a poco las creencias religiosas de Manuel entran en crisis al darse cuenta de que lo que siente por Ramallo es algo más que amistad.",
+    "genres": [
+      "Bélica",
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0220631",
+    "trailers": [
+      {
+        "source": "LSmrXojktqU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El mar",
+        "description": "Asi se hizo EL MAR de Agustí Villaronga (Making Of en castellano)"
+      },
+      {
+        "source": "hhxfAKVB7IU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Sea (2000) El mar"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LSmrXojktqU",
+        "title": "Making Of — El mar",
+        "description": "Asi se hizo EL MAR de Agustí Villaronga (Making Of en castellano)"
+      },
+      {
+        "ytId": "hhxfAKVB7IU",
+        "title": "The Sea (2000) El mar"
+      }
+    ]
+  }
+}

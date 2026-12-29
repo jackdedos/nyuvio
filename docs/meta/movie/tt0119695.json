@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0119695",
+    "type": "movie",
+    "name": "El dinero es lo primero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nm4GZ6qrWVjlc4Iih0hyi71v9QJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mPId0j7owQmeOQHyOl2kEbzQpXd.jpg",
+    "releaseInfo": "1997",
+    "description": "Franklin es un timador que, tras ser detenido, es trasladado a una cárcel junto a un peligroso traficante de diamantes llamado Villard. Durante el traslado, Villard es rescatado por sus compañeros, pero permanece atado a Franklin quien, tras lograr escapar, es buscado como el causante de la fuga.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0119695",
+    "trailers": [
+      {
+        "source": "2dRnZXTckk8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El dinero es lo primero (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL DINERO ES LO PRIMERO (Entrevistas + Detrás de las Cámaras subtituladas  al español)"
+      },
+      {
+        "source": "FQjAVpz4k-U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Money Talks (1997) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2dRnZXTckk8",
+        "title": "Making Of — El dinero es lo primero (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL DINERO ES LO PRIMERO (Entrevistas + Detrás de las Cámaras subtituladas  al español)"
+      },
+      {
+        "ytId": "FQjAVpz4k-U",
+        "title": "Money Talks (1997) Original Trailer [HD]"
+      }
+    ]
+  }
+}

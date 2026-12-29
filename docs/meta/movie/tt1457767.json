@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1457767",
+    "type": "movie",
+    "name": "Expediente Warren",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sKuHxkCogdk6YWzTyXYPoo9qd9n.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ecKQlAEG95k62SMGhvX83oEqANK.jpg",
+    "releaseInfo": "2013",
+    "description": "Basada en una historia real documentada por los reputados demonólogos Ed y Lorraine Warren. Narra los encuentros sobrenaturales que vivió la familia Perron en su casa de Rhode Island a principios de los 70. El matrimonio Warren, investigadores de renombre en el mundo de los fenómenos paranormales, acudieron a la llamada de esta familia aterrorizada por la presencia en su granja de un ser maligno.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt1457767",
+    "trailers": [
+      {
+        "source": "BkMl4e7jZjA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Expediente Warren",
+        "description": "Asi se hizo EXPEDIENTE WARREN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "1kOlrEwTfco",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Expediente Warren: The Conjuring - Tráiler Oficial Español HD"
+      },
+      {
+        "source": "k10ETZ41q5o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Main Trailer"
+      },
+      {
+        "source": "Gb-jRz7HWqs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      },
+      {
+        "source": "hMw30Dx55Mk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "He's Right Behind You"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BkMl4e7jZjA",
+        "title": "Making Of — Expediente Warren",
+        "description": "Asi se hizo EXPEDIENTE WARREN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "1kOlrEwTfco",
+        "title": "Expediente Warren: The Conjuring - Tráiler Oficial Español HD"
+      },
+      {
+        "ytId": "k10ETZ41q5o",
+        "title": "Official Main Trailer"
+      },
+      {
+        "ytId": "Gb-jRz7HWqs",
+        "title": "Official Teaser Trailer"
+      },
+      {
+        "ytId": "hMw30Dx55Mk",
+        "title": "He's Right Behind You"
+      }
+    ]
+  }
+}

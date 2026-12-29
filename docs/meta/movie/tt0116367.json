@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0116367",
+    "type": "movie",
+    "name": "Abierto hasta el amanecer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4hPWRrWGFD6WuuzihqDbYMS51pc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/phiRQhfwZZeMMn3osvQUmGYmJbp.jpg",
+    "releaseInfo": "1996",
+    "description": "Los hermanos Gecko, Seth y Richard, dos peligrosos criminales, se dirigen a la frontera de México escapando de la policia. En su huida utilizarán la caravana de la familia Fuller, tomando al pastor Jacob y a sus dos hijos como rehenes. Los cinco viajeros,llegan hasta el Titty Twister, un siniestro local donde espera el contacto de los hemanos Gecko.",
+    "genres": [
+      "Acción",
+      "Terror",
+      "Crimen"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0116367",
+    "trailers": [
+      {
+        "source": "4WaHu1nr5LY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Abierto hasta el amanecer",
+        "description": "Asi se hizo ABIERTO HASTA EL AMANECER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "5jZEsOEF8Tg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Abierto hasta el amanecer"
+      },
+      {
+        "source": "M0RGile69e0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "20th Anniversary Fathom Events Trailer + Tarantino / Rodriguez Intro"
+      },
+      {
+        "source": "iBzrRCGn-Ko",
+        "type": "Clip",
+        "lang": "en",
+        "name": "‘Welcome to Slavery’"
+      },
+      {
+        "source": "FVgdYFmtmtM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "‘Come On In, Lovers’"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4WaHu1nr5LY",
+        "title": "Making Of — Abierto hasta el amanecer",
+        "description": "Asi se hizo ABIERTO HASTA EL AMANECER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "5jZEsOEF8Tg",
+        "title": "TRAILER Abierto hasta el amanecer"
+      },
+      {
+        "ytId": "M0RGile69e0",
+        "title": "20th Anniversary Fathom Events Trailer + Tarantino / Rodriguez Intro"
+      },
+      {
+        "ytId": "iBzrRCGn-Ko",
+        "title": "‘Welcome to Slavery’"
+      },
+      {
+        "ytId": "FVgdYFmtmtM",
+        "title": "‘Come On In, Lovers’"
+      }
+    ]
+  }
+}

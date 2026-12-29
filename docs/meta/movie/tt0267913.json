@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0267913",
+    "type": "movie",
+    "name": "Scooby-Doo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vX6NAkWHicHDgGYa192Kt47dPWI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1RAxtBxslR4OZCZC1vxIRUxjR7a.jpg",
+    "releaseInfo": "2002",
+    "description": "Basada en los personajes de la serie Scooby-Doo, creados por Hanna Barbera.  Dos años después de que un choque de egos obligase a Mystery Inc. a cerrar sus puertas, Scooby-Doo y sus avispados amigos son llamados individualmente a Spooky Island para investigar una serie de incidentes paranormales en el parque de atracciones. El propietario de Spooky Island, Emile Mondavarious trata de volver a unir a los jóvenes para que resuelvan el misterio antes de que su secreto sobrenatural ahuyente a la multitud de universitarios que lo frecuentan.",
+    "genres": [
+      "Misterio",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0267913",
+    "trailers": [
+      {
+        "source": "FN3s6ESU1Ms",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scooby-Doo",
+        "description": "Asi se hizo SCOOBY-DOO (2002) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "2GV_eLwNAjc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SCOOBY-DOO (Trailer español)"
+      },
+      {
+        "source": "lh6v23z6iek",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Film Trailer"
+      },
+      {
+        "source": "mBKZkhWoUxA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Scrappy-Doo Gets His REVENGE!"
+      },
+      {
+        "source": "eQYKIBTwSzM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Unmasking Scrappy Doo"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FN3s6ESU1Ms",
+        "title": "Making Of — Scooby-Doo",
+        "description": "Asi se hizo SCOOBY-DOO (2002) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "2GV_eLwNAjc",
+        "title": "SCOOBY-DOO (Trailer español)"
+      },
+      {
+        "ytId": "lh6v23z6iek",
+        "title": "Film Trailer"
+      },
+      {
+        "ytId": "mBKZkhWoUxA",
+        "title": "Scrappy-Doo Gets His REVENGE!"
+      },
+      {
+        "ytId": "eQYKIBTwSzM",
+        "title": "Unmasking Scrappy Doo"
+      }
+    ]
+  }
+}

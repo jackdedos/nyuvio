@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1895587",
+    "type": "movie",
+    "name": "Spotlight",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oejKAjGVxmm8cJLiKQMGe2A2A4g.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8FbbcmwmpGd7brfiC7f7lWFNGdi.jpg",
+    "releaseInfo": "2015",
+    "description": "Cuando el tenaz equipo de reporteros de la sección \"Spotlight\" ahonda en los alegatos de abuso dentro de la Iglesia Católica, descubren en su investigación el encubrimiento llevado a cabo durante décadas por parte de las altas esferas de organizaciones religiosas, legales y gubernamentales de Boston, desatando una ola de revelaciones alrededor del mundo.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt1895587",
+    "trailers": [
+      {
+        "source": "IjBuaacDwwY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spotlight",
+        "description": "Asi se hizo SPOTLIGHT (Making Of subtitulado en español)"
+      },
+      {
+        "source": "vwae8QE21UY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SPOTLIGHT - Trailer - Estreno 29 Enero"
+      },
+      {
+        "source": "WgnrwwiIDlI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Spotlight | Trailer 2 [HD] | Global Road Entertainment"
+      },
+      {
+        "source": "yXymzwz0V2g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Spotlight | Official Trailer [HD] | Global Road Entertainment"
+      },
+      {
+        "source": "Z8ZRAC2HRfo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Spotlight Film Clip \"Looks The Other Way\" #SpotlightMovie"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IjBuaacDwwY",
+        "title": "Making Of — Spotlight",
+        "description": "Asi se hizo SPOTLIGHT (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "vwae8QE21UY",
+        "title": "SPOTLIGHT - Trailer - Estreno 29 Enero"
+      },
+      {
+        "ytId": "WgnrwwiIDlI",
+        "title": "Spotlight | Trailer 2 [HD] | Global Road Entertainment"
+      },
+      {
+        "ytId": "yXymzwz0V2g",
+        "title": "Spotlight | Official Trailer [HD] | Global Road Entertainment"
+      },
+      {
+        "ytId": "Z8ZRAC2HRfo",
+        "title": "Spotlight Film Clip \"Looks The Other Way\" #SpotlightMovie"
+      }
+    ]
+  }
+}

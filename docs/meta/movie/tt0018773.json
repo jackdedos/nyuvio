@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0018773",
+    "type": "movie",
+    "name": "El circo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vlWZkAzInOFU0snxealMUTpyDCv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hVla7xGSvz2z3Q81Nijax3zc5N5.jpg",
+    "releaseInfo": "1928",
+    "description": "Año 2\n\nÚltimo film mudo de Chaplin. El vagabundo Charlot viaja con un circo ambulante y se enamora de una mujer jinete que está enamorada de un musculoso trapecista. Mientras tanto, le suceden mil y una peripecias.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0018773",
+    "trailers": [
+      {
+        "source": "MZ0oPrAXK3k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El circo (Parte 1/2)",
+        "description": "Asi se hizo EL CIRCO de Charles Chaplin - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "source": "OhrqqGmso8M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El circo (Parte 2/2)",
+        "description": "Asi se hizo EL CIRCO de Charles Chaplin - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "source": "FTZfMBREBtc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Circus ≣ 1928 ≣ Trailer"
+      },
+      {
+        "source": "YEIzkT1eFgc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Circus - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MZ0oPrAXK3k",
+        "title": "Making Of — El circo (Parte 1/2)",
+        "description": "Asi se hizo EL CIRCO de Charles Chaplin - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "OhrqqGmso8M",
+        "title": "Making Of — El circo (Parte 2/2)",
+        "description": "Asi se hizo EL CIRCO de Charles Chaplin - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "FTZfMBREBtc",
+        "title": "The Circus ≣ 1928 ≣ Trailer"
+      },
+      {
+        "ytId": "YEIzkT1eFgc",
+        "title": "The Circus - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt1325004",
+    "type": "movie",
+    "name": "La saga Crepúsculo: Eclipse",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yjfrg4H8sCst4Z5gAW0Asn7506T.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yiWfT2Bl1Nul3Xie39Ahs3FqSjA.jpg",
+    "releaseInfo": "2010",
+    "description": "Bella tendrá que elegir entre Edward y Jacob. La ciudad de Seattle es devastada por una serie de misteriosos asesinatos que va en aumento, mientras una vampiresa busca venganza. Bella debe escoger entre su amor por Edward y su amistad con Jacob, consciente de que su decisión puede iniciar una batalla entre vampiros y licántropos. Rodeada de peligro y con su graduación acercándose, ahora se enfrenta a la decisión más importante de su vida.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1325004",
+    "trailers": [
+      {
+        "source": "fS-SseXxpug",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La saga Crepúsculo: Eclipse (Featurette)",
+        "description": "Asi se hizo LA SAGA CREPUSCULO : ECLIPSE (Featurette subtitulado al español)"
+      },
+      {
+        "source": "I1_3xCHJ0wk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Saga Crepúsculo: Eclipse - Trailer Español"
+      },
+      {
+        "source": "hZxJzhIPTTg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Theatrical Trailer"
+      },
+      {
+        "source": "np8gExIhXOg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Edward and Jacob Train for Battle"
+      },
+      {
+        "source": "kX2DKZcDM-o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Twilight Saga: Eclipse Trailer (2010) - Kristen Stewart, Robert Pattinson Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fS-SseXxpug",
+        "title": "Making Of — La saga Crepúsculo: Eclipse (Featurette)",
+        "description": "Asi se hizo LA SAGA CREPUSCULO : ECLIPSE (Featurette subtitulado al español)"
+      },
+      {
+        "ytId": "I1_3xCHJ0wk",
+        "title": "La Saga Crepúsculo: Eclipse - Trailer Español"
+      },
+      {
+        "ytId": "hZxJzhIPTTg",
+        "title": "Final Theatrical Trailer"
+      },
+      {
+        "ytId": "np8gExIhXOg",
+        "title": "Edward and Jacob Train for Battle"
+      },
+      {
+        "ytId": "kX2DKZcDM-o",
+        "title": "The Twilight Saga: Eclipse Trailer (2010) - Kristen Stewart, Robert Pattinson Movie HD"
+      }
+    ]
+  }
+}

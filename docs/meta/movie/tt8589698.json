@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt8589698",
+    "type": "movie",
+    "name": "Ninja Turtles: Caos mutante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mgBXgA8jHext4KRWg84Cux5Y94L.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2Cpg8hUn60PK9CW9d5SWf605Ah8.jpg",
+    "releaseInfo": "2023",
+    "description": "Después de pasar años apartados del mundo humano, los hermanos Tortuga se proponen ganarse el corazón de los habitantes de Nueva York y que les acepten como quinceañeros normales, llevando a cabo actos heroicos. Su nueva amiga April O'Neil les ayuda a enfrentarse a un misterioso sindicato del crimen, pero pronto se ven superados ante el ataque de un ejército de mutantes que se abalanza sobre ellos.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt8589698",
+    "trailers": [
+      {
+        "source": "zm3BetJvPi0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ninja Turtles: Caos mutante",
+        "description": "Asi se hizo NINJA TURTLES CAOS MUTANTE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "LAR3RCuzMUU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Final"
+      },
+      {
+        "source": "KBzgApgJhBg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      },
+      {
+        "source": "GTX1prQ6d-8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teaser Tráiler"
+      },
+      {
+        "source": "g8k8BXgheG0",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot Awesome"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zm3BetJvPi0",
+        "title": "Making Of — Ninja Turtles: Caos mutante",
+        "description": "Asi se hizo NINJA TURTLES CAOS MUTANTE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "LAR3RCuzMUU",
+        "title": "Tráiler Final"
+      },
+      {
+        "ytId": "KBzgApgJhBg",
+        "title": "Tráiler Oficial"
+      },
+      {
+        "ytId": "GTX1prQ6d-8",
+        "title": "Teaser Tráiler"
+      },
+      {
+        "ytId": "g8k8BXgheG0",
+        "title": "Spot Awesome"
+      }
+    ]
+  }
+}

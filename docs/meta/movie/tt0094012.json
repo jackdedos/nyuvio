@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0094012",
+    "type": "movie",
+    "name": "La loca historia de las galaxias",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kO0lVdkp5pawQFZl1YKCh30pXCU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5j77rB8NRa7lXuu1Sgmm6wfgrzZ.jpg",
+    "releaseInfo": "1987",
+    "description": "La princesa Vespa (Daphne Zuniga) decide huir justo antes de su boda con el príncipe Valium (JM J. Bullock), para ello se lleva a su robot Dot Matrix (Lorene Yarnell) y una pequeña nave espacial. Ante esto su padre, el rey Roland de Druidia (Dick Van Patten) ofrece una recompensa a quien encuentre a su hija. La recompensa interesa mucho a Lone Starr (Bill Pullman) y a su ayudante Vomito Barf (John Candy) que deben mucho dinero a un delincuente llamado Pizza el Hutt (Dom DeLuise). En su huida la princesa Vespa es interceptada por la nave del malvado Lord Casco Oscuro (Rick Moranis) que trabaja para el presidente del planeta Spaceballs (Mel Brooks), que ansía el aire puro del planeta Druidia. Lone Starr, con la ayuda del maestro Yogurt (Mel Brooks), que le enseña a usar la suerte, debe rescatar a la princesa y acabar con los Spaceball.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0094012",
+    "trailers": [
+      {
+        "source": "nY4GTFJ08S0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La loca historia de las galaxias",
+        "description": "Asi se hizo LA LOCA HISTORIA DE LAS GALAXIAS (SPACEBALLS) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "mN09YLA1_-I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La loca historia de las galaxias"
+      },
+      {
+        "source": "LYqTjnSrDuQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "RK0yd4LtLdg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "wxsTB_B0Oak",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"1,2,3,4,5\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nY4GTFJ08S0",
+        "title": "Making Of — La loca historia de las galaxias",
+        "description": "Asi se hizo LA LOCA HISTORIA DE LAS GALAXIAS (SPACEBALLS) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "mN09YLA1_-I",
+        "title": "La loca historia de las galaxias"
+      },
+      {
+        "ytId": "LYqTjnSrDuQ",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "RK0yd4LtLdg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "wxsTB_B0Oak",
+        "title": "\"1,2,3,4,5\""
+      }
+    ]
+  }
+}

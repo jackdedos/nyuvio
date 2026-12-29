@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0053114",
+    "type": "movie",
+    "name": "La condición Humana I: No hay amor más grande",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eSQrc2nfBUymd1YmvA7xl3hAroE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/d9IXxTrra12erdjVXoWUhuTVzTH.jpg",
+    "releaseInfo": "1959",
+    "description": "Durante la Segunda Guerra Mundial (1939-1945), Kaji, un japonés pacifista, trata de librarse del servicio militar aceptando un trabajo como supervisor laboral en las minas de la Manchuria ocupada. Kaji se dedica a mejorar las pésimas condiciones de vida de los prisioneros, pero sus esfuerzos son despreciados por el jefe del campo de concentración. Un día, el odio acumulado estalla y tiene terribles consecuencias.",
+    "genres": [
+      "Bélica",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0053114",
+    "trailers": [
+      {
+        "source": "XDZlOckVQKM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La condición Humana I: No hay amor más grande (Entrevistas)",
+        "description": "Asi se hizo LA CONDICION HUMANA (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "p4qufXQSfzY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Human Condition 1: No Greater Love Original Trailer (Masaki Kobayashi, 1959)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XDZlOckVQKM",
+        "title": "Making Of — La condición Humana I: No hay amor más grande (Entrevistas)",
+        "description": "Asi se hizo LA CONDICION HUMANA (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "p4qufXQSfzY",
+        "title": "The Human Condition 1: No Greater Love Original Trailer (Masaki Kobayashi, 1959)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0477311",
+    "type": "movie",
+    "name": "Para entrar a vivir",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yiTRCiDPQNsvXdLZA2wXUI9m2Ll.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yLJQaBPkSQzss0qtPSnX8KPlRnQ.jpg",
+    "releaseInfo": "2006",
+    "description": "Mario y Clara, su novia, que está embarazada, tratan de encontrar un nuevo piso donde instalarse lo antes posible, así que van a visitar uno situado en un barrio lejano que parece abandonado. Una vez allí, las cosas no son como esperaban.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0477311",
+    "trailers": [
+      {
+        "source": "hTr2pcB27co",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Para entrar a vivir",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - PARA ENTRAR A VIVIR (making of en español)"
+      },
+      {
+        "source": "ojKbdMwpJdQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "LbYa1OokzI4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler español"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hTr2pcB27co",
+        "title": "Making Of — Para entrar a vivir",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - PARA ENTRAR A VIVIR (making of en español)"
+      },
+      {
+        "ytId": "ojKbdMwpJdQ",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "LbYa1OokzI4",
+        "title": "Tráiler español"
+      }
+    ]
+  }
+}

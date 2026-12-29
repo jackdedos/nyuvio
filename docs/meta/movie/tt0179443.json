@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0179443",
+    "type": "movie",
+    "name": "Rancid Aluminium",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sSAqWukG8lY5D0DqU5xWCSWRWaV.jpg",
+    "releaseInfo": "2000",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "3.7",
+    "imdb_id": "tt0179443",
+    "trailers": [
+      {
+        "source": "49NN4_kyZxk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rancid Aluminium",
+        "description": "Asi se hizo EL SABOR DE LA TRAICION (Making Of subtitulado en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "49NN4_kyZxk",
+        "title": "Making Of — Rancid Aluminium",
+        "description": "Asi se hizo EL SABOR DE LA TRAICION (Making Of subtitulado en español)"
+      }
+    ]
+  }
+}

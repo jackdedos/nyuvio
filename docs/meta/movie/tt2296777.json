@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt2296777",
+    "type": "movie",
+    "name": "Sherlock Gnomes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wqnzpJR3PwS4doVkAkt9seSEpoX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jVUR1W6cq8VuT4A6N4fd2yDNhji.jpg",
+    "releaseInfo": "2018",
+    "description": "Los famosos gnomos de jardín Gnomeo y Julieta contratan a un mundialmente conocido detective: Sherlock Gnomes, para investigar la misteriosa desaparición de algunos ornamentos del jardín.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Aventura",
+      "Misterio"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt2296777",
+    "trailers": [
+      {
+        "source": "3WPQduZv9B4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sherlock Gnomes",
+        "description": "Asi se hizo SHERLOCK GNOMES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "5BZQPENO8uo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Sherlock Gnomes | Tráiler 2"
+      },
+      {
+        "source": "gwcdJXhngBw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "comz38kRsb0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      },
+      {
+        "source": "zpvTZ0G0UiM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sherlock Gnomes (2018) - Stronger Than I Ever Was Scene (7/10) | Movieclips"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3WPQduZv9B4",
+        "title": "Making Of — Sherlock Gnomes",
+        "description": "Asi se hizo SHERLOCK GNOMES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "5BZQPENO8uo",
+        "title": "Sherlock Gnomes | Tráiler 2"
+      },
+      {
+        "ytId": "gwcdJXhngBw",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "comz38kRsb0",
+        "title": "Official UK Trailer"
+      },
+      {
+        "ytId": "zpvTZ0G0UiM",
+        "title": "Sherlock Gnomes (2018) - Stronger Than I Ever Was Scene (7/10) | Movieclips"
+      }
+    ]
+  }
+}

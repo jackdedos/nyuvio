@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt9603060",
+    "type": "movie",
+    "name": "Star Trek: Sección 31",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bx9btF0Jo4rRF68xny7VPqHNt3z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3SOunz2Z0qcOVlrkYFj20HquziB.jpg",
+    "releaseInfo": "2025",
+    "description": "En Star Trek: Sección 31, la Emperadora Philippa Georgiou, se une a una división secreta de la Flota Estelar encargada de proteger a la Federación Unida de Planetas y se enfrenta a los pecados de su pasado.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "4.6",
+    "imdb_id": "tt9603060",
+    "trailers": [
+      {
+        "source": "c_cuyxRqXdk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek: Sección 31 (Parte 1/2)",
+        "description": "Asi se hizo STAR TREK : SECCION 31 - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "LdEYywwt-xc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek: Sección 31 (Parte 2/2)",
+        "description": "Asi se hizo STAR TREK : SECCION 31 - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "5yyQsFwjNvc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "kYfXhCp2UVY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "c_cuyxRqXdk",
+        "title": "Making Of — Star Trek: Sección 31 (Parte 1/2)",
+        "description": "Asi se hizo STAR TREK : SECCION 31 - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "LdEYywwt-xc",
+        "title": "Making Of — Star Trek: Sección 31 (Parte 2/2)",
+        "description": "Asi se hizo STAR TREK : SECCION 31 - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "5yyQsFwjNvc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "kYfXhCp2UVY",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

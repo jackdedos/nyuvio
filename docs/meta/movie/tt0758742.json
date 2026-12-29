@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0758742",
+    "type": "movie",
+    "name": "Death Note",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pVGfx7tU3I9PpS2PFxfrVuOYnpL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mJMriqsFTXzNE37maThHHb6zCGy.jpg",
+    "releaseInfo": "2006",
+    "description": "Light Yagami es un brillante estudiante japonés que verá cambiar radicalmente su vida cuando se encuentra en el suelo un misterioso cuaderno en cuya portada se lee DEATH NOTE (Cuaderno de muerte). El cuaderno permite matar a cualquier persona si se conoce su nombre y su rostro, por lo que Yagami decide usarlo para limpiar el mundo de maldad.",
+    "genres": [
+      "Fantasía",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0758742",
+    "trailers": [
+      {
+        "source": "qTclB16bw08",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Death Note (Diario de rodaje, Parte 1/2)",
+        "description": "Asi se hizo DEATH NOTE (2006) - Parte 1/2 (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "source": "HoBiVo-YNm4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Death Note (Diario de rodaje, Parte 2/2)",
+        "description": "Asi se hizo DEATH NOTE (2006) - Parte 2/2 (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "source": "mdZQ-_GLzYs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Death Note (2006) English Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qTclB16bw08",
+        "title": "Making Of — Death Note (Diario de rodaje, Parte 1/2)",
+        "description": "Asi se hizo DEATH NOTE (2006) - Parte 1/2 (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "ytId": "HoBiVo-YNm4",
+        "title": "Making Of — Death Note (Diario de rodaje, Parte 2/2)",
+        "description": "Asi se hizo DEATH NOTE (2006) - Parte 2/2 (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "ytId": "mdZQ-_GLzYs",
+        "title": "Death Note (2006) English Trailer [FHD]"
+      }
+    ]
+  }
+}

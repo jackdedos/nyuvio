@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "id": "tt0293508",
+    "type": "movie",
+    "name": "El fantasma de la ópera",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pFU7x7kurooXazRiPdHsN5YAdPH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/p3P0eTh8AnqauhRZg0wgoBFvcjF.jpg",
+    "releaseInfo": "2004",
+    "description": "Deforme de nacimiento, un hombre amargado conocido únicamente como el Fantasma vive en las alcantarillas debajo del teatro de la Ópera de París. Se enamora de la solitaria cantante del coro Christine, y en secreto la coge bajo su tutela mientras aterroriza al resto de la gente de la ópera y demanda que a Christine le den papeles protagonistas. Las cosas van a peor cuando Christine se reencuentra con un conocido de su infancia, Raoul, y ambos se enamoran.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0293508",
+    "trailers": [
+      {
+        "source": "fCFDqx6J2wM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El fantasma de la ópera (Parte 1/4)",
+        "description": "Asi se hizo EL FANTASMA DE LA OPERA (2004) - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "LEHOh_0u234",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El fantasma de la ópera (Parte 2/4)",
+        "description": "Asi se hizo EL FANTASMA DE LA OPERA (2004) - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "fhfAFGwHV5I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El fantasma de la ópera (Parte 3/4)",
+        "description": "Asi se hizo EL FANTASMA DE LA OPERA (2004) - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "f32eT1_-QdU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El fantasma de la ópera (Parte 4/4)",
+        "description": "Asi se hizo EL FANTASMA DE LA OPERA (2004) - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "6MFjkOirEKg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Fantasma de la Ópera (2004) - Trailer español"
+      },
+      {
+        "source": "fX3HuPZ5q5g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Phantom of the Opera - Original Theatrical Trailer"
+      },
+      {
+        "source": "OSemQ2EKkY4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Phantom of the Opera - 2004 Trailer"
+      },
+      {
+        "source": "o1XY_ux5iUI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Phantom of the Opera - 2004 Film | The Phantom of the Opera"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fCFDqx6J2wM",
+        "title": "Making Of — El fantasma de la ópera (Parte 1/4)",
+        "description": "Asi se hizo EL FANTASMA DE LA OPERA (2004) - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "LEHOh_0u234",
+        "title": "Making Of — El fantasma de la ópera (Parte 2/4)",
+        "description": "Asi se hizo EL FANTASMA DE LA OPERA (2004) - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "fhfAFGwHV5I",
+        "title": "Making Of — El fantasma de la ópera (Parte 3/4)",
+        "description": "Asi se hizo EL FANTASMA DE LA OPERA (2004) - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "f32eT1_-QdU",
+        "title": "Making Of — El fantasma de la ópera (Parte 4/4)",
+        "description": "Asi se hizo EL FANTASMA DE LA OPERA (2004) - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "6MFjkOirEKg",
+        "title": "El Fantasma de la Ópera (2004) - Trailer español"
+      },
+      {
+        "ytId": "fX3HuPZ5q5g",
+        "title": "The Phantom of the Opera - Original Theatrical Trailer"
+      },
+      {
+        "ytId": "OSemQ2EKkY4",
+        "title": "The Phantom of the Opera - 2004 Trailer"
+      },
+      {
+        "ytId": "o1XY_ux5iUI",
+        "title": "The Phantom of the Opera - 2004 Film | The Phantom of the Opera"
+      }
+    ]
+  }
+}

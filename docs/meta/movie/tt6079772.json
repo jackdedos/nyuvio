@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt6079772",
+    "type": "movie",
+    "name": "La Protegida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/IRdFT8ikE5HDWwQjEpZqnY9o7P.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fbTxsnJcQwuwzCEu9VEiU9lV75Y.jpg",
+    "releaseInfo": "2021",
+    "description": "Cuando no era más que una niña, Ana (Maggie Q) fue rescatada por Moody (Samuel L. Jackson), un legendario asesino, su mentor y figura paterna. Tras 20 años, Ana se ha convertido en una de las mejores asesinas a sueldo del mundo.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt6079772",
+    "trailers": [
+      {
+        "source": "u-zhdOnhVDY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La Protegida (Entrevistas)",
+        "description": "Asi se hizo LA PROTEGIDA (con Maggie Q) (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "2HPq92n7i7I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La protegida - Trailer español"
+      },
+      {
+        "source": "fSqa0a3mGk8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u-zhdOnhVDY",
+        "title": "Making Of — La Protegida (Entrevistas)",
+        "description": "Asi se hizo LA PROTEGIDA (con Maggie Q) (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "2HPq92n7i7I",
+        "title": "La protegida - Trailer español"
+      },
+      {
+        "ytId": "fSqa0a3mGk8",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

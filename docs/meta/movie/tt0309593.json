@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0309593",
+    "type": "movie",
+    "name": "Destino final 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6m4TTnatasZcMi6qE4Hbe9LdJgz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tKnmfO5lAyu8hpTZMyMaI4lhZpJ.jpg",
+    "releaseInfo": "2003",
+    "description": "Kimberly Corman se va de vacaciones con sus amigos Dano , Shaina  y Frankie hacia Daytona Beach. De repente, un camión cargado de troncos pierde el control al reventarse la cadena que los sostiene, cayendo y rodando por la autopista donde se origina un trágico accidente, matando a todos los que se encuentran a su paso. Pero esto solo fue una premonición de Kimberly, que al volver a la realidad se asusta y detiene la camioneta en plena desviación de la autopista, de modo que ocasiona que los autos que van detrás se detengan haciendo un gran atasco. Un policía , se acerca a ver que ocurre, y Kim le cuenta lo que ha visto. El policía no le cree y trata de tranquilizarla haciéndole entender que es solo su imaginación, y le ruega que retire el auto del camino, pero Kim se niega, cuando de repente, el camión de troncos cruza ante sus ojos y se cumple la catástrofe, tal y como ella lo había contado.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0309593",
+    "trailers": [
+      {
+        "source": "NP-NdN_c1AA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Destino final 2",
+        "description": "Asi se hizo DESTINO FINAL 2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "MNXpuPu4URk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "zewvNLnhCic",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Infamous Log Truck Scene"
+      },
+      {
+        "source": "688BopgKsRY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "She shouldn't have opened that door..."
+      },
+      {
+        "source": "JtZoJM8mkWw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hospital Death Trap"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NP-NdN_c1AA",
+        "title": "Making Of — Destino final 2",
+        "description": "Asi se hizo DESTINO FINAL 2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "MNXpuPu4URk",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "zewvNLnhCic",
+        "title": "The Infamous Log Truck Scene"
+      },
+      {
+        "ytId": "688BopgKsRY",
+        "title": "She shouldn't have opened that door..."
+      },
+      {
+        "ytId": "JtZoJM8mkWw",
+        "title": "Hospital Death Trap"
+      }
+    ]
+  }
+}

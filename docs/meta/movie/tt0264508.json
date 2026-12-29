@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0264508",
+    "type": "movie",
+    "name": "Dagon: La secta del mar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jSfKSb8xIQ22JydSrARqgCMFktc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nO8lpaJLo1UVIXL7eM5ewwudvtY.jpg",
+    "releaseInfo": "2001",
+    "description": "Paul y su novia Barbara están celebrando el éxito de su nueva empresa dot.com con su socio Howard y Vicki, su glamourosa esposa. Los cuatro están disfrutando de unas vacaciones en el barco de Howard, en la costa de Galicia. Inesperadamente, el barco choca contra un arrecife, quedando Vicki atrapada entre los restos. Mientras Howard se queda con ella, Paul y Barbara van al pueblo más cercano en busca de ayuda. Llegan a un decrépito y siniestro pueblo de pescadores llamado Imboca. Cuando Paul regresa al barco descubre con sorpresa que Howard y Vicki han desaparecido. Mientras tanto, Barbara es secuestrada en el hotel del pueblo. Al regresar, Paul es perseguido por los extraños habitantes del pueblo. Huyendo para salvar su vida, Paul descubre el oscuro secreto de Imboca: todos adoran a DAGON, un monstruoso dios del mar...",
+    "genres": [
+      "Fantasía",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0264508",
+    "trailers": [
+      {
+        "source": "ntEZJ1rar84",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dagon: La secta del mar",
+        "description": "Asi se hizo DAGON : LA SECTA DEL MAR (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "72D1Rnxdsg4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dagon (2001) ORIGINAL TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ntEZJ1rar84",
+        "title": "Making Of — Dagon: La secta del mar",
+        "description": "Asi se hizo DAGON : LA SECTA DEL MAR (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "72D1Rnxdsg4",
+        "title": "Dagon (2001) ORIGINAL TRAILER [HD]"
+      }
+    ]
+  }
+}

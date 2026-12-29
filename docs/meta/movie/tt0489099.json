@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0489099",
+    "type": "movie",
+    "name": "Jumper",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jtd5jdh3rquFMr25qoRAENwlwa7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1R4DZbEwWTPnRShBumJsOwsfAiB.jpg",
+    "releaseInfo": "2008",
+    "description": "David Rice ha crecido con el misterioso poder que casi todos sueñan poseer: teletransportarse a cualquier lugar del mundo que imagine. Hasta ahora ha utilizado sus poderes para escapar de su pasado, alimentar su inmensa fortuna y permanecer completamente independiente. Nunca ha conocido límites, fronteras ni consecuencias. Pero cuando David descubre a otro joven igual que él, un exaltado trotamundos rebelde llamado Griffin, la verdad de su existencia se revela. Ya no es un curioso fenómeno singular de la naturaleza, sino parte de una larga línea de anomalías genéticas conocidas como \"saltadores\", que además nunca están a salvo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0489099",
+    "trailers": [
+      {
+        "source": "2uCTQWErnQc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jumper",
+        "description": "Los problemas del rodaje de JUMPER (Subtitulado al español)"
+      },
+      {
+        "source": "ToNzgppC4Nc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Jumper Trailer Español HD"
+      },
+      {
+        "source": "ktEg11onRgI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer 1 Jumper en Castellano"
+      },
+      {
+        "source": "hY5vDXOW4Nk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jumper"
+      },
+      {
+        "source": "3BgwRL3wOy0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jumper"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2uCTQWErnQc",
+        "title": "Making Of — Jumper",
+        "description": "Los problemas del rodaje de JUMPER (Subtitulado al español)"
+      },
+      {
+        "ytId": "ToNzgppC4Nc",
+        "title": "Jumper Trailer Español HD"
+      },
+      {
+        "ytId": "ktEg11onRgI",
+        "title": "Trailer 1 Jumper en Castellano"
+      },
+      {
+        "ytId": "hY5vDXOW4Nk",
+        "title": "Jumper"
+      },
+      {
+        "ytId": "3BgwRL3wOy0",
+        "title": "Jumper"
+      }
+    ]
+  }
+}

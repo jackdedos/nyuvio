@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt8350360",
+    "type": "movie",
+    "name": "Annabelle: Vuelve a casa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zxwPksbRKGaAi06rapPfFTVsMHv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tKgOSGe3f8qG5EqG0I82NHJmCRS.jpg",
+    "releaseInfo": "2019",
+    "description": "Annabelle Vuelve a Casa es la tercera entrega de la saga \"Annabelle\" de New Line Cinema, protagonizada por la infame y siniestra muñeca del universo \"Expediente Warren\".  Los demonólogos Ed y Lorraine Warren están decididos a evitar que Annabelle cause más estragos, así que llevan a la muñeca poseída a la sala de objetos bajo llave que tienen en su casa. La colocan \"a salvo\" en una vitrina sagrada bendecida por un sacerdote. Pero una terrorífica noche nada santa, Annabelle despierta a los espíritus malignos de la habitación que se fijan un nuevo objetivo: la hija de diez años de los Warren, Judy, y sus amigas.",
+    "genres": [
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt8350360",
+    "trailers": [
+      {
+        "source": "2iulz2RgRcQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Annabelle: Vuelve a casa",
+        "description": "Asi se hizo ANNABELLE VUELVE A CASA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1VTnFrWGD-w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Annabelle Vuelve A Casa - Tráiler Oficial"
+      },
+      {
+        "source": "bCxm7cTpBAs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "UULg8WnOAOo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Annabelle Comes Home"
+      },
+      {
+        "source": "QQdWTOihyIk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Coin for eyes"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2iulz2RgRcQ",
+        "title": "Making Of — Annabelle: Vuelve a casa",
+        "description": "Asi se hizo ANNABELLE VUELVE A CASA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1VTnFrWGD-w",
+        "title": "Annabelle Vuelve A Casa - Tráiler Oficial"
+      },
+      {
+        "ytId": "bCxm7cTpBAs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "UULg8WnOAOo",
+        "title": "Annabelle Comes Home"
+      },
+      {
+        "ytId": "QQdWTOihyIk",
+        "title": "Coin for eyes"
+      }
+    ]
+  }
+}

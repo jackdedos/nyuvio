@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0101700",
+    "type": "movie",
+    "name": "Delicatessen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cACoQdccxToUn0PRC1yW81bZHOG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ii6L97z4uzJ1vPTHOnpTgzkvrXs.jpg",
+    "releaseInfo": "1991",
+    "description": "Esta comedia negra y surrealista nos cuenta acerca de un pequeño pueblo postapocalíptico, donde Clapet, el carnicero, alimenta a sus clientes con carne humana. Cuando su hija se enamora de su siguiente víctima, las cosas se empiezan a torcer.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción",
+      "Fantasía"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0101700",
+    "trailers": [
+      {
+        "source": "1qDxAmi_yd0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Delicatessen",
+        "description": "Asi se hizo DELICATESSEN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "GVL5_I4CvTc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Delicatessen - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1qDxAmi_yd0",
+        "title": "Making Of — Delicatessen",
+        "description": "Asi se hizo DELICATESSEN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "GVL5_I4CvTc",
+        "title": "Delicatessen - Trailer"
+      }
+    ]
+  }
+}

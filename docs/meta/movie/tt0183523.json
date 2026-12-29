@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0183523",
+    "type": "movie",
+    "name": "Misión a Marte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fQM0eyV5b7jQefpSLvQS6b0e1yc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qurwfjYAzSgSsQl99IY6ttZ0S7P.jpg",
+    "releaseInfo": "2000",
+    "description": "En el año 2020 el comandante Luke Graham es seleccionado para dirigir la primera misión tripulada de la NASA a Marte. Una vez en el planeta rojo, descubren una antigua estructura con forma de cúpula que parece ser una especie de baliza. La cúpula mata a la tripulación y deja herido a Luke. El coronel Jim McConnell, recientemente enviudado, encabezará la misión de rescate.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0183523",
+    "trailers": [
+      {
+        "source": "na_rVBYL4sY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Misión a Marte",
+        "description": "Asi se hizo MISION A MARTE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "njIN5HU4UMQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mission to Mars (2000) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "na_rVBYL4sY",
+        "title": "Making Of — Misión a Marte",
+        "description": "Asi se hizo MISION A MARTE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "njIN5HU4UMQ",
+        "title": "Mission to Mars (2000) Original Trailer [HD]"
+      }
+    ]
+  }
+}

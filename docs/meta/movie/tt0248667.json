@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0248667",
+    "type": "movie",
+    "name": "Alí",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/psCjNaWvssNxaJCpDERKKwQEThn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sdWxVWhnJBiMq9N2ikfOmxeozKh.jpg",
+    "releaseInfo": "2001",
+    "description": "Con determinación y resistencia física, agresividad e inteligencia, Muhammad Ali, llamado antes de convertirse al islam Cassius Clay, transformó para siempre la vida de muchos americanos. Sus combates, tanto fuera como dentro del ring, le hicieron conocer todos los lados de la vida. Belinda, su esposa; Angelo Dundee, su entrenador; Brew Brown, su consejero; Howard Bingham, su fotógrafo y biógrafo; y Fernie Pacheco, su doctor, todos personajes muy cercanos al boxeador, fueron testigos de excepción de su comportamiento arriesgado y de sus acciones fuera de lo común. Así, Ali se convirtió en uno de los personajes más entrañables de la historia contemporánea de los EEUU. Campeón, líder y gran figura mediática. Ali reunía más carisma que nadie. El film narra la vida, tanto del hombre como del campeón, desde sus comienzos hasta su mítico combate contra Foreman en 1974.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0248667",
+    "trailers": [
+      {
+        "source": "Ru97hK7pUhQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alí",
+        "description": "Asi se hizo ALI (Con Will Smith) (Making Of con doblaje al español)"
+      },
+      {
+        "source": "STuHQ5HpmEE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "ALI Trailer"
+      },
+      {
+        "source": "Gej0ngCyHf4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ali (2001) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ru97hK7pUhQ",
+        "title": "Making Of — Alí",
+        "description": "Asi se hizo ALI (Con Will Smith) (Making Of con doblaje al español)"
+      },
+      {
+        "ytId": "STuHQ5HpmEE",
+        "title": "ALI Trailer"
+      },
+      {
+        "ytId": "Gej0ngCyHf4",
+        "title": "Ali (2001) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

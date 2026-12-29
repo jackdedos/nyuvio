@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1408101",
+    "type": "movie",
+    "name": "Star Trek II. En la oscuridad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7ncnBVignnCQ4vFNxiSLWDpFUcs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/npDrIM6ZbuD7nUxI7ZzNBxs4IRF.jpg",
+    "releaseInfo": "2013",
+    "description": "Cuando a la tripulación de la nave Enterprise le ordenan que regrese a casa, en la Tierra se enfrentan a una terrorífica fuerza que, aparentemente desde dentro, ha perpetrado un ataque a la cúpula de la Federación y todo lo que ésta representa, sumiendo a la flota en una profunda crisis. Para intentar solucionar el problema, y con un asunto personal que resolver, el capitán Kirk encabeza una incursión a un planeta en guerra, para capturar a un hombre que es un arma de destrucción masiva. A medida que nuestros héroes se van sumergiendo en una épica partida de ajedrez a vida o muerte, la lealtad se verá puesta a prueba, las amistades se romperán, y habrá que hacer ciertos sacrificios por la única familia que le queda a Kirk: su tripulación.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1408101",
+    "trailers": [
+      {
+        "source": "hPxlcnpD7hs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek II. En la oscuridad",
+        "description": "Asi se hizo STAR TREK : EN LA OSCURIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "source": "FFAiOtL_rNo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "STAR TREK EN LA OSCURIDAD - TRAILER INTERNACIONAL - ESPAÑA"
+      },
+      {
+        "source": "RJ1qOs7jkIQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "jJMYAJ3_0uw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "4pFjsiN2SRY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Announcement Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hPxlcnpD7hs",
+        "title": "Making Of — Star Trek II. En la oscuridad",
+        "description": "Asi se hizo STAR TREK : EN LA OSCURIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "FFAiOtL_rNo",
+        "title": "STAR TREK EN LA OSCURIDAD - TRAILER INTERNACIONAL - ESPAÑA"
+      },
+      {
+        "ytId": "RJ1qOs7jkIQ",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "jJMYAJ3_0uw",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "4pFjsiN2SRY",
+        "title": "Official Announcement Trailer"
+      }
+    ]
+  }
+}

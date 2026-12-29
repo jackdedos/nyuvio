@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0259711",
+    "type": "movie",
+    "name": "Vanilla Sky",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nphloW8RV0agLvy6iXYaITFmbuJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wwLufumafJojc59hgIamHyJSTO9.jpg",
+    "releaseInfo": "2001",
+    "description": "Re-boot. David Aames lo tiene todo: es apuesto, tiene dinero y una hermosa mujer a su lado. Pero justo cuando ha encontrado el verdadero amor en Sofía, sufre un accidente de automóvil que le deja la cara horriblemente desfigurada y lo pierde todo.",
+    "genres": [
+      "Misterio",
+      "Romance",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0259711",
+    "trailers": [
+      {
+        "source": "7xWYqsq9tIY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Vanilla Sky",
+        "description": "Asi se hizo VANILLA SKY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "MpmPZUR-9bQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Yes, I turned it off and on already."
+      },
+      {
+        "source": "rRUnUbVB-eU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "7w2gRi0170U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Vanilla Sky 2001 Trailer HD | Tom Cruise | Penelope Cruz | Cameron Diaz"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7xWYqsq9tIY",
+        "title": "Making Of — Vanilla Sky",
+        "description": "Asi se hizo VANILLA SKY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "MpmPZUR-9bQ",
+        "title": "Yes, I turned it off and on already."
+      },
+      {
+        "ytId": "rRUnUbVB-eU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "7w2gRi0170U",
+        "title": "Vanilla Sky 2001 Trailer HD | Tom Cruise | Penelope Cruz | Cameron Diaz"
+      }
+    ]
+  }
+}

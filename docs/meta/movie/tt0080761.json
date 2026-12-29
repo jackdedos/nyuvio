@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "id": "tt0080761",
+    "type": "movie",
+    "name": "Viernes 13",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wLdUNsyeSd9OvKmM0CeXF6n13IL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c8nLNYQICkUhx1F2MakabvVJORS.jpg",
+    "releaseInfo": "1980",
+    "description": "Varios jóvenes pasan sus vacaciones en un campamento de verano, reabierto recientemente, y en el que unos años antes murió un joven ahogado en el lago. En poco tiempo, algunos de ellos son encontrados sin vida.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0080761",
+    "trailers": [
+      {
+        "source": "RtjPMrfz1lU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13 (Doblado)",
+        "description": "Asi se hizo VIERNES 13 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "ykrrFUmXU_M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13 (Doblado) (2)",
+        "description": "Asi se hizo VIERNES 13 : EPILOGO FINAL (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "4HE_HVnQ4Vs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13 (Subtitulado)",
+        "description": "Asi se hizo VIERNES 13 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "CQV4fPLrBzo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Friday the 13th (1980) Martes 13 - HD Trailer Remasterizado Subtitulado Español - Slasher"
+      },
+      {
+        "source": "8nYuu5jpWVs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "sAzkW7HFh5U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "aDrOvFtzyPQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RtjPMrfz1lU",
+        "title": "Making Of — Viernes 13 (Doblado)",
+        "description": "Asi se hizo VIERNES 13 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "ykrrFUmXU_M",
+        "title": "Making Of — Viernes 13 (Doblado) (2)",
+        "description": "Asi se hizo VIERNES 13 : EPILOGO FINAL (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "4HE_HVnQ4Vs",
+        "title": "Making Of — Viernes 13 (Subtitulado)",
+        "description": "Asi se hizo VIERNES 13 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "CQV4fPLrBzo",
+        "title": "Friday the 13th (1980) Martes 13 - HD Trailer Remasterizado Subtitulado Español - Slasher"
+      },
+      {
+        "ytId": "8nYuu5jpWVs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "sAzkW7HFh5U",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "aDrOvFtzyPQ",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

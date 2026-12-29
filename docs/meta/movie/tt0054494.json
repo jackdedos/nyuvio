@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0054494",
+    "type": "movie",
+    "name": "Zazie en el metro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9HTSRxJUqZMWnTPB0owml3HfwyP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dxjjKUulnhB6sLND0WuYJtURUxE.jpg",
+    "releaseInfo": "1960",
+    "description": "Para poder estar con su amante, la madre de Zazie la manda a París, a casa de unos familiares. Pero la niña, que tiene doce años, se escapa para recorrer París y conocer lugares y gentes nuevas.",
+    "genres": [
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0054494",
+    "trailers": [
+      {
+        "source": "U6Kp_e8gHV8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Zazie en el metro",
+        "description": "Asi se hizo ZAZIE EN EL METRO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "lpt0xB7qSj4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Three Reasons: Zazie dans le métro"
+      },
+      {
+        "source": "5bZ5MoRKYTg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Zazie dans le Métro (1960) trailer w/ English subs"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "U6Kp_e8gHV8",
+        "title": "Making Of — Zazie en el metro",
+        "description": "Asi se hizo ZAZIE EN EL METRO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "lpt0xB7qSj4",
+        "title": "Three Reasons: Zazie dans le métro"
+      },
+      {
+        "ytId": "5bZ5MoRKYTg",
+        "title": "Zazie dans le Métro (1960) trailer w/ English subs"
+      }
+    ]
+  }
+}

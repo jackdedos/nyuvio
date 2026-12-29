@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0146838",
+    "type": "movie",
+    "name": "Un domingo cualquiera",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/A1qe4eqVHZwzXMrhi79r4yU4ytf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lqASDYSyYMgC1gYY7VHqK9Tnv0I.jpg",
+    "releaseInfo": "1999",
+    "description": "Cuatro años antes, los Tiburones de Miami, dirigidos por el entrenador D'Amato, habían ganado dos campeonatos consecutivos, pero ahora sólo consiguen acumular derrotas. Además, el público escasea y los antiguos ídolos están en el ocaso de sus carreras, particularmente Jack \"Cap\" Rooney, que a sus 39 años se aferra desesperadamente a lo poco que le queda como jugador profesional. Por otra parte, son frecuentes los conflictos con Christina Pagniacci, la joven presidenta y propietaria del equipo.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0146838",
+    "trailers": [
+      {
+        "source": "LVq83YthBTI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un domingo cualquiera",
+        "description": "Asi se hizo UN DOMINGO CUALQUIERA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Ebpi48s3dP8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Locker Room Speech"
+      },
+      {
+        "source": "cC2rkQThgX0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Any Given Sunday (1999) Teaser (VHS Capture)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LVq83YthBTI",
+        "title": "Making Of — Un domingo cualquiera",
+        "description": "Asi se hizo UN DOMINGO CUALQUIERA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Ebpi48s3dP8",
+        "title": "Locker Room Speech"
+      },
+      {
+        "ytId": "cC2rkQThgX0",
+        "title": "Any Given Sunday (1999) Teaser (VHS Capture)"
+      }
+    ]
+  }
+}

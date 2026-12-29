@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0266543",
+    "type": "movie",
+    "name": "Buscando a Nemo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jPhak722pNGxQIXSEfeWIUqBrO5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+    "releaseInfo": "2003",
+    "description": "Nemo, un pececillo, hijo único muy querido y protegido por su padre, ha sido capturado en un arrecife australiano y ahora vive en una pecera en la oficina de un dentista de Sidney. El tímido padre de Nemo se embarcará en una peligrosa aventura para rescatar a su hijo. Pero Nemo y sus nuevos amigos tienen también un astuto plan para escapar de la pecera y volver al mar.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0266543",
+    "trailers": [
+      {
+        "source": "oA-9i51Y_Bk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Buscando a Nemo",
+        "description": "Asi se hizo BUSCANDO A NEMO (Making Of doblado y subtitulado al español)"
+      },
+      {
+        "source": "ABDiB48VPJc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney Pixar España | Tráiler Buscando a Nemo 3D"
+      },
+      {
+        "source": "ic53iM_WZWs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "BUSCANDO A NEMO (Trailer español)"
+      },
+      {
+        "source": "SPHfeNgogVs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Finding Nemo 3D Trailer"
+      },
+      {
+        "source": "HdfQW6dAX9Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Celebrating World Ocean Day - Official Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oA-9i51Y_Bk",
+        "title": "Making Of — Buscando a Nemo",
+        "description": "Asi se hizo BUSCANDO A NEMO (Making Of doblado y subtitulado al español)"
+      },
+      {
+        "ytId": "ABDiB48VPJc",
+        "title": "Disney Pixar España | Tráiler Buscando a Nemo 3D"
+      },
+      {
+        "ytId": "ic53iM_WZWs",
+        "title": "BUSCANDO A NEMO (Trailer español)"
+      },
+      {
+        "ytId": "SPHfeNgogVs",
+        "title": "Finding Nemo 3D Trailer"
+      },
+      {
+        "ytId": "HdfQW6dAX9Y",
+        "title": "Celebrating World Ocean Day - Official Clip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0983193",
+    "type": "movie",
+    "name": "Las aventuras de Tintín: El secreto del unicornio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dxOPe0RQMlBT0Z19qgSquS9KRto.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yMAqgJyxLm7wqeuQOr3J6FlIHxf.jpg",
+    "releaseInfo": "2011",
+    "description": "Tintín, un joven periodista dotado de una curiosidad insaciable, y su leal perro Milú descubren que la maqueta de un barco contiene un enigmático y secular secreto que deben investigar. A partir de ese momento, Tintín se verá acosado por Ivan Ivanovitch Sakharine, un diabólico villano que cree que el joven ha robado un valioso tesoro vinculado a un cruel pirata llamado Rackham el Rojo. Pero, con la ayuda de Milú, del cascarrabias capitán Haddock y de los torpes detectives Hernández y Fernández, viajará por medio mundo, sirviéndose de su proverbial astucia para burlar a sus perseguidores y encontrar antes que ellos El Unicornio, un navío hundido que puede proporcionar la clave de una fabulosa fortuna y de una antigua maldición.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Misterio"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0983193",
+    "trailers": [
+      {
+        "source": "YA3M30IAUx0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las aventuras de Tintín: El secreto del unicornio",
+        "description": "Asi se hizo LAS AVENTURAS DE TINTIN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "LTnCE_SaU38",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Watch the International Trailer for The Adventures of Tintin"
+      },
+      {
+        "source": "7NWtW699XME",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Adventures of Tintin - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YA3M30IAUx0",
+        "title": "Making Of — Las aventuras de Tintín: El secreto del unicornio",
+        "description": "Asi se hizo LAS AVENTURAS DE TINTIN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "LTnCE_SaU38",
+        "title": "Watch the International Trailer for The Adventures of Tintin"
+      },
+      {
+        "ytId": "7NWtW699XME",
+        "title": "The Adventures of Tintin - Trailer"
+      }
+    ]
+  }
+}

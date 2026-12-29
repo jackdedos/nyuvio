@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0019415",
+    "type": "movie",
+    "name": "Los espías",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iz9EOuLq77cIYkLKLFT1bGuBTVk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h749gsHjvzST11avCDHp1fCkyNQ.jpg",
+    "releaseInfo": "1928",
+    "description": "El agente 326 de la Policía Estatal (Willy Fritsch) debe desbaratar una red de espionaje y detener a su cabecilla. El nº 326 desconoce que se trata del banquero Haghi (Rudolf Kein Rogge), quien trata por todos los medios de confundir al Servicio Secreto y neutralizar al nº 326 especialmente tras saber que su mejor espía, Sonja (Gerda Maurus), se ha enamorado del agente.",
+    "genres": [
+      "Suspense",
+      "Romance"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0019415",
+    "trailers": [
+      {
+        "source": "C9XFKbaX1yQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los espías",
+        "description": "Asi se hizo SPIONE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "xbIeDOTe7zY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Spies (1928) ORIGINAL TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "C9XFKbaX1yQ",
+        "title": "Making Of — Los espías",
+        "description": "Asi se hizo SPIONE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "xbIeDOTe7zY",
+        "title": "Spies (1928) ORIGINAL TRAILER [HD]"
+      }
+    ]
+  }
+}

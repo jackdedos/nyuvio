@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0119891",
+    "type": "movie",
+    "name": "Phantoms",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1oOXslpgUj1MbhcKS1L4Vjsjlvl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sU4n8z8rEoKiDZwTSVFURu6GPka.jpg",
+    "releaseInfo": "1998",
+    "description": "En un pueblo de Colorado desaparecen misteriosamente durante la noche casi sus 700 habitantes. Solo sobreviven un experto en epidemias históricas, dos hermanas y el sheriff. La investigación del caso les permite averiguar que una extraña criatura que adquiere diferentes formas habita en el subsuelo del pueblo.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0119891",
+    "trailers": [
+      {
+        "source": "fWJejBa84Dk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Phantoms (Entrevistas + Rodaje)",
+        "description": "Asi se hizo PHANTOMS (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "xhfZcPM48xk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Phantoms (Trailer español)"
+      },
+      {
+        "source": "HynK3ZkjtcE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Phantoms - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fWJejBa84Dk",
+        "title": "Making Of — Phantoms (Entrevistas + Rodaje)",
+        "description": "Asi se hizo PHANTOMS (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "xhfZcPM48xk",
+        "title": "Phantoms (Trailer español)"
+      },
+      {
+        "ytId": "HynK3ZkjtcE",
+        "title": "Phantoms - Trailer"
+      }
+    ]
+  }
+}

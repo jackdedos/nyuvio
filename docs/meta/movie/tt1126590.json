@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt1126590",
+    "type": "movie",
+    "name": "Big Eyes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3TgU7hinG5xJfob5ygC1ZmCiseE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qis71iUABx2eTxN9FzOnLbnJ2OA.jpg",
+    "releaseInfo": "2014",
+    "description": "'Big Eyes' está basada en el caso real de Margaret y Walter Keane. La historia gira alrededor del enorme éxito, durante los años 50 y 60 del siglo pasado, de las reproducciones de los cuadros de niños con grandes ojos, creados por ella pero firmados en su momento por su marido, Walter, supuestamente porque él tenía una gran facilidad para el marketing, consiguiendo así ampliar la popularidad de la obra de su esposa.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1126590",
+    "trailers": [
+      {
+        "source": "OQn3nFeudOQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Big Eyes",
+        "description": "Asi se hizo BIG EYES (Making Of + Mesa redonda subtitulado al español)"
+      },
+      {
+        "source": "fLR_L21aVxo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Big eyes - Trailer en español (HD)"
+      },
+      {
+        "source": "lHDNhWUUhFY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "3GuXIC_6tTU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "I Painted 'Em"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OQn3nFeudOQ",
+        "title": "Making Of — Big Eyes",
+        "description": "Asi se hizo BIG EYES (Making Of + Mesa redonda subtitulado al español)"
+      },
+      {
+        "ytId": "fLR_L21aVxo",
+        "title": "Big eyes - Trailer en español (HD)"
+      },
+      {
+        "ytId": "lHDNhWUUhFY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "3GuXIC_6tTU",
+        "title": "I Painted 'Em"
+      }
+    ]
+  }
+}

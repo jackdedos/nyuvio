@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt7975244",
+    "type": "movie",
+    "name": "Jumanji: Siguiente nivel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/a8R5yw0vShsgHSjeikVcPdkaWAW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oLma4sWjqlXVr0E3jpaXQCytuG9.jpg",
+    "releaseInfo": "2019",
+    "description": "En esta ocasión, los 'jugadores' vuelven al juego, pero sus personajes se han intercambiado entre sí, lo que ofrece un curioso plantel: los mismos héroes con distinta apariencia. Pero, ¿dónde está el resto de la gente? Los participantes sólo tienen una opción: jugar una vez más a esta peligrosa partida para descubrir qué es realmente lo que está sucediendo.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt7975244",
+    "trailers": [
+      {
+        "source": "dQhlIK0obHE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jumanji: Siguiente nivel",
+        "description": "Asi se hizo JUMANJI - SIGUIENTE NIVEL (Making Of subtitulado en español)"
+      },
+      {
+        "source": "YOpySpo2Kig",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "JUMANJI: SIGUIENTE NIVEL. Tráiler Oficial HD en español. En cines 13 de diciembre."
+      },
+      {
+        "source": "F6QaLsw8EWY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "rBxcF-r9Ibs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "TBPXrfy0bGY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "In Theaters Thursday"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dQhlIK0obHE",
+        "title": "Making Of — Jumanji: Siguiente nivel",
+        "description": "Asi se hizo JUMANJI - SIGUIENTE NIVEL (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "YOpySpo2Kig",
+        "title": "JUMANJI: SIGUIENTE NIVEL. Tráiler Oficial HD en español. En cines 13 de diciembre."
+      },
+      {
+        "ytId": "F6QaLsw8EWY",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "rBxcF-r9Ibs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "TBPXrfy0bGY",
+        "title": "In Theaters Thursday"
+      }
+    ]
+  }
+}

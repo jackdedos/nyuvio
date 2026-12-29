@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt1838618",
+    "type": "movie",
+    "name": "XP3D",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xzB7pOuZupWxhYfHJQgSvuqsu0g.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mCoxbnoHHKgViBGXfQazEWSaXYV.jpg",
+    "releaseInfo": "2011",
+    "description": "Salamanca. Ángela es una estudiante de psiquiatría que se muestra muy escéptica en cuanto a la existencia de fenómenos paranormales. El profesor más exigente de la facultad le propone que trabaje en equipo con un grupo de compañeros para demostrar o rechazar la existencia del Más Allá. Sin miedo a lo desconocido, los estudiantes y Diana, la hermana menor de Ángela, se desplazan a Susurro, un pueblo minero que oculta una oscura historia. Juntos recorren el municipio, visitan sus antiguas minas de sal y, haciendo caso omiso de las advertencias, abren una vía hacia el Más Allá, cuyas consecuencias serán imprevisibles.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "4.3",
+    "imdb_id": "tt1838618",
+    "trailers": [
+      {
+        "source": "33IyebCzcgs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — XP3D",
+        "description": "Asi se hizo XP3D (Making Of)"
+      },
+      {
+        "source": "42dj2CB-Lgg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "XP3D- Estreno el 28 de Diciembre- Trailer Oficial"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "33IyebCzcgs",
+        "title": "Making Of — XP3D",
+        "description": "Asi se hizo XP3D (Making Of)"
+      },
+      {
+        "ytId": "42dj2CB-Lgg",
+        "title": "XP3D- Estreno el 28 de Diciembre- Trailer Oficial"
+      }
+    ]
+  }
+}

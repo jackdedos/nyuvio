@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1727770",
+    "type": "movie",
+    "name": "Absolutamente todo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dV1aYFiTEnV9Hjco38bKE4ANRTq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o8tw3KD8UfKoCmOaQ1mylYgqwGZ.jpg",
+    "releaseInfo": "2015",
+    "description": "Farsa de ciencia ficción en la que un grupo de extraterrestres conceden poderes a un profesor de la Tierra. El profesor descubre que sus nuevas habilidades le permiten hacer cualquier cosa, desde dar una lección a sus peores estudiantes hasta resucitar a los muertos... Con las voces originales de los miembros de Monty Python.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt1727770",
+    "trailers": [
+      {
+        "source": "UC3qk6hTpE4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Absolutamente todo",
+        "description": "Asi se hizo ABSOLUTAMENTE TODO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "AkNGf-kH56E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer: Absolutamente Todo"
+      },
+      {
+        "source": "0CYVGN98ZLA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UC3qk6hTpE4",
+        "title": "Making Of — Absolutamente todo",
+        "description": "Asi se hizo ABSOLUTAMENTE TODO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "AkNGf-kH56E",
+        "title": "Trailer: Absolutamente Todo"
+      },
+      {
+        "ytId": "0CYVGN98ZLA",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

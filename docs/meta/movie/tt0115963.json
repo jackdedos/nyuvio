@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0115963",
+    "type": "movie",
+    "name": "Jóvenes y brujas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zrevj9eXFr1ocxRVq4UEDXh48tK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4QG8uxp2ycntjMT0f5f94SpH7J8.jpg",
+    "releaseInfo": "1996",
+    "description": "Sara es una chica recién llegada a Los Ángeles que se siente sola entre sus nuevos compañeros de instituto. Pero conoce a tres amigas que sienten intereses afines a los suyos: las ciencias ocultas, y que además poseen poderes similares. Juntas formarán un círculo secreto que cambiará sus vidas para siempre.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0115963",
+    "trailers": [
+      {
+        "source": "Kw7npr7Z39k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jóvenes y brujas",
+        "description": "Asi se hizo JOVENES Y BRUJAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "SxEqB--5ToI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "DqAoJBe0Bpc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Leaves are changing and spells are being cast."
+      },
+      {
+        "source": "miargVA5rFY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sarah Invokes The Spirit To Defeat Nancy"
+      },
+      {
+        "source": "PmVOqAUWmv0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Chris Meets His End"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Kw7npr7Z39k",
+        "title": "Making Of — Jóvenes y brujas",
+        "description": "Asi se hizo JOVENES Y BRUJAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "SxEqB--5ToI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "DqAoJBe0Bpc",
+        "title": "Leaves are changing and spells are being cast."
+      },
+      {
+        "ytId": "miargVA5rFY",
+        "title": "Sarah Invokes The Spirit To Defeat Nancy"
+      },
+      {
+        "ytId": "PmVOqAUWmv0",
+        "title": "Chris Meets His End"
+      }
+    ]
+  }
+}

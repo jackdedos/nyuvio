@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2872732",
+    "type": "movie",
+    "name": "Lucy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uy2TvHFwgKk6UzxxKnPsLkbQwTt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ozVwXlfxqNsariipatGwa5px3Pm.jpg",
+    "releaseInfo": "2014",
+    "description": "Lucy, una joven obligada a ejercer de mula de una nueva y potente droga, adquiere de repente enormes poderes sobrenaturales cuando la bolsa de la droga se rompe y los narcóticos entran en contacto con su cuerpo. Entonces, su cerebro comienza a aumentar la capacidad de uso hasta poder ser utilizado al 100%, convirtiéndose en una máquina letal con habilidades extraordinarias.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt2872732",
+    "trailers": [
+      {
+        "source": "dduUdSSpECg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lucy",
+        "description": "Asi se hizo LUCY (2014) con Scarlett Johansson (Making Of subtitulado en español. 4K)"
+      },
+      {
+        "source": "luOcWjmAUuA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Lucy - Tráiler Oficial Español"
+      },
+      {
+        "source": "l7zAV_MDC68",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lucy - International Trailer (Universal Pictures) HD"
+      },
+      {
+        "source": "bN7ksFEVO9U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lucy - Trailer (Official - HD)"
+      },
+      {
+        "source": "izGcSSuivvM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "LUCY Official :60 TV Spot CDN"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dduUdSSpECg",
+        "title": "Making Of — Lucy",
+        "description": "Asi se hizo LUCY (2014) con Scarlett Johansson (Making Of subtitulado en español. 4K)"
+      },
+      {
+        "ytId": "luOcWjmAUuA",
+        "title": "Lucy - Tráiler Oficial Español"
+      },
+      {
+        "ytId": "l7zAV_MDC68",
+        "title": "Lucy - International Trailer (Universal Pictures) HD"
+      },
+      {
+        "ytId": "bN7ksFEVO9U",
+        "title": "Lucy - Trailer (Official - HD)"
+      },
+      {
+        "ytId": "izGcSSuivvM",
+        "title": "LUCY Official :60 TV Spot CDN"
+      }
+    ]
+  }
+}

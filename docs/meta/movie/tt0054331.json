@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0054331",
+    "type": "movie",
+    "name": "Espartaco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/azXoEA108BvWjeKxIW9tfYlxY2I.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9caD0fGCrp96JTFFeGyI0CGNj7.jpg",
+    "releaseInfo": "1960",
+    "description": "Hacia el año 75 antes de Cristo, un esclavo llamado Espartaco es vendido a una escuela de gladiadores donde le adiestran para combatir en la arena de los circos romanos. Pronto, Espartaco lidera una rebelión por el maltrato sufrido.",
+    "genres": [
+      "Historia",
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0054331",
+    "trailers": [
+      {
+        "source": "r5bDs-Dfrqc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Espartaco",
+        "description": "Asi se hizo ESPARTACO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "R8aWcZa18pc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "2VFdkUjVWEs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Last Stand Against Crassus | Extended Preview"
+      },
+      {
+        "source": "bpGC37IiuYM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Epic Battle Between Romans And Gladiators - Extended Preview"
+      },
+      {
+        "source": "MAuCEY_EJFk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Gladiator Duel: Spartacus vs. Draba"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "r5bDs-Dfrqc",
+        "title": "Making Of — Espartaco",
+        "description": "Asi se hizo ESPARTACO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "R8aWcZa18pc",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "2VFdkUjVWEs",
+        "title": "The Last Stand Against Crassus | Extended Preview"
+      },
+      {
+        "ytId": "bpGC37IiuYM",
+        "title": "Epic Battle Between Romans And Gladiators - Extended Preview"
+      },
+      {
+        "ytId": "MAuCEY_EJFk",
+        "title": "Gladiator Duel: Spartacus vs. Draba"
+      }
+    ]
+  }
+}

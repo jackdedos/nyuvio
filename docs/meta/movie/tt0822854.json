@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0822854",
+    "type": "movie",
+    "name": "Shooter: El tirador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/regcyuwMtiDV2ZrfF9OWmS6h3aO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uy2trYgO8MOQfQXlvMaLhBnkUqg.jpg",
+    "releaseInfo": "2007",
+    "description": "Bob Lee Swagger (Mark Whalberg) es un ex-tirador de élite del ejército de los Estados Unidos que abandona las fuerzas armadas después del fracaso de una misión extraoficial. Cuando le piden que se reincorpore, regresa al servicio a regañadientes, pero vuelven a engañarlo. A pesar de llevar dos balas en el cuerpo y de ser el objetivo de una caza a nivel nacional, Swagger planea su venganza...",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0822854",
+    "trailers": [
+      {
+        "source": "f9gSfnsXRoc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Shooter: El tirador",
+        "description": "Asi se hizo SHOOTER : EL TIRADOR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "0cDsb-SsaDY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Shooter: El Tirador - Tráiler"
+      },
+      {
+        "source": "A3lPVwYOdzA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "-6jgkXHdNi4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f9gSfnsXRoc",
+        "title": "Making Of — Shooter: El tirador",
+        "description": "Asi se hizo SHOOTER : EL TIRADOR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "0cDsb-SsaDY",
+        "title": "Shooter: El Tirador - Tráiler"
+      },
+      {
+        "ytId": "A3lPVwYOdzA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "-6jgkXHdNi4",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

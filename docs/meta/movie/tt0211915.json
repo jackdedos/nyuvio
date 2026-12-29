@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0211915",
+    "type": "movie",
+    "name": "Amelie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mYvUib00miJWxWkiXhy3QnrCj96.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+    "releaseInfo": "2001",
+    "description": "Amélie Poulain (Audrey Tautou) es una joven camarera que vive en París y que tiene una imaginación desbordante. Un día, encuentra una caja con objetos antiguos que pertenecían al antiguo inquilino de su apartamento. Amélie decide devolver la caja a su dueño y ver su reacción. Al ver la felicidad que le provoca, Amélie se propone hacer felices a los demás con pequeños gestos. Así, ayuda a sus vecinos, a sus compañeros de trabajo y a su padre, mientras se divierte con sus ocurrencias. Pero en su búsqueda de la felicidad ajena, Amélie se olvida de la suya propia, hasta que conoce a Nino Quincampoix (Mathieu Kassovitz), un joven coleccionista de fotos que le roba el corazón.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0211915",
+    "trailers": [
+      {
+        "source": "Jf4DSsE4PQw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Amelie",
+        "description": "Asi se hizo AMELIE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "UQRxJfMqQcE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Amélie Tráiler en Español"
+      },
+      {
+        "source": "555A7T_kmIc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary | Official UK & IRE Trailer [Subtitled]"
+      },
+      {
+        "source": "Py7cDXQae2U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "2UT5xaAfxWU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Jf4DSsE4PQw",
+        "title": "Making Of — Amelie",
+        "description": "Asi se hizo AMELIE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "UQRxJfMqQcE",
+        "title": "Amélie Tráiler en Español"
+      },
+      {
+        "ytId": "555A7T_kmIc",
+        "title": "25th Anniversary | Official UK & IRE Trailer [Subtitled]"
+      },
+      {
+        "ytId": "Py7cDXQae2U",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "2UT5xaAfxWU",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

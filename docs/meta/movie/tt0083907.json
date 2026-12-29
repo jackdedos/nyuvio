@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0083907",
+    "type": "movie",
+    "name": "Posesión infernal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vgQDogdqPrSk2zRdy2JESq2LGvy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qBayL198ACrAVX9ixzFPYtqvxQX.jpg",
+    "releaseInfo": "1983",
+    "description": "Cinco chicos van a pasar el fin de semana a una cabaña perdida en un espeso bosque en las montañas de Tennessee. Una vez instalados, y cuando se encuentran cenando, la trampilla que da acceso al sótano se abre de golpe. Extrañados, deciden bajar a investigar. Allí encuentran un magnetófono, un extraño cuchillo ritual y un libro antiquísimo.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0083907",
+    "trailers": [
+      {
+        "source": "QQTch0Mab8I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Posesión infernal (Subtitulado)",
+        "description": "Así se hizo EVIL DEAD : POSESION INFERNAL (1982) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "B4IkX8ssNC0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Posesión infernal (Subtitulado) (2)",
+        "description": "La historia jamás contada de EVIL DEAD : POSESION INFERNAL (1982) (Subtitulado al español)"
+      },
+      {
+        "source": "0cQmKgV0cug",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QQTch0Mab8I",
+        "title": "Making Of — Posesión infernal (Subtitulado)",
+        "description": "Así se hizo EVIL DEAD : POSESION INFERNAL (1982) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "B4IkX8ssNC0",
+        "title": "Making Of — Posesión infernal (Subtitulado) (2)",
+        "description": "La historia jamás contada de EVIL DEAD : POSESION INFERNAL (1982) (Subtitulado al español)"
+      },
+      {
+        "ytId": "0cQmKgV0cug",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt1032755",
+    "type": "movie",
+    "name": "RocknRolla",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fToZMkSQ1xSrhETOfBIdNXQWCyp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/11V6JMreBokxvTZTsxmSQsibaRb.jpg",
+    "releaseInfo": "2008",
+    "description": "Cuando un mafioso ruso crea una estafa inmobiliaria que genera millones de libras, varios miembros del hampa de Londres empiezan a perseguir su parte del botín. Varios personajes sospechosos, entre ellos Mr One-Two, Stella la contable, y Johnny Quid, estrella del rock y drogadicto, tratan de reclamar su tajada.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1032755",
+    "trailers": [
+      {
+        "source": "1_3A9i1lcp4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — RocknRolla",
+        "description": "Asi se hizo ROCKNROLLA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "mnigSqJ2i10",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RocknRolla | Trailer"
+      },
+      {
+        "source": "QiQCdLIz3BY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rocknrolla - Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1_3A9i1lcp4",
+        "title": "Making Of — RocknRolla",
+        "description": "Asi se hizo ROCKNROLLA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "mnigSqJ2i10",
+        "title": "RocknRolla | Trailer"
+      },
+      {
+        "ytId": "QiQCdLIz3BY",
+        "title": "Rocknrolla - Original Theatrical Trailer"
+      }
+    ]
+  }
+}

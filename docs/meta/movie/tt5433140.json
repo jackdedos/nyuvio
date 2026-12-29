@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt5433140",
+    "type": "movie",
+    "name": "Fast & Furious X",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3P9QvWVN02Etn4kYGC702WVoXEb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4XM8DUTQb3lhLemJC51Jx4a2EuA.jpg",
+    "releaseInfo": "2023",
+    "description": "Durante numerosas misiones más que imposibles, Dom Toretto y su familia han sido capaces de ser más listos, de tener más valor y de ir más rápido que cualquier enemigo que se cruzara con ellos. Pero ahora tendrán que enfrentarse al oponente más letal que jamás hayan conocido: Un terrible peligro que resurge del pasado, que se mueve por una sangrienta sed de venganza y que está dispuesto a destrozar a la familia y destruir para siempre todo lo que a Dom le importa.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt5433140",
+    "trailers": [
+      {
+        "source": "uiUKKdulPmE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fast & Furious X",
+        "description": "Asi se hizo FAST & FURIOUS 10 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "KOQy0AwA7k8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial 2"
+      },
+      {
+        "source": "FDhvbIqTQwI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      },
+      {
+        "source": "Hz1hKcT1p8k",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Clip - Tess le dice a Dom que no hay forma de ayudar a Letty"
+      },
+      {
+        "source": "mOPFydP1TRo",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Clip - Letty empieza a pelear con Cipher mientras escapan"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uiUKKdulPmE",
+        "title": "Making Of — Fast & Furious X",
+        "description": "Asi se hizo FAST & FURIOUS 10 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "KOQy0AwA7k8",
+        "title": "Tráiler Oficial 2"
+      },
+      {
+        "ytId": "FDhvbIqTQwI",
+        "title": "Tráiler Oficial"
+      },
+      {
+        "ytId": "Hz1hKcT1p8k",
+        "title": "Clip - Tess le dice a Dom que no hay forma de ayudar a Letty"
+      },
+      {
+        "ytId": "mOPFydP1TRo",
+        "title": "Clip - Letty empieza a pelear con Cipher mientras escapan"
+      }
+    ]
+  }
+}

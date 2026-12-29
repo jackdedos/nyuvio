@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0134154",
+    "type": "movie",
+    "name": "Cabalga con el diablo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b04Nu5GbqMQQdMwYSHwlkTVTbrX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yBkZyxzIl46PVgFEDsTCtoGd5F4.jpg",
+    "releaseInfo": "1999",
+    "description": "1861, Guerra de Secesión (1861-1865). Al mismo tiempo que los ejércitos se enfrentan en el campo de batalla, en la retaguardia, los partidarios de la causa sudista practican la guerra de guerrillas. En un lugar de la frontera entre Kansas y Missouri, Jake Roedel y Jack Bull Chiles, dos amigos de la infancia, se unen a un grupo guerrillero. Los actos de crueldad por parte de ambos bandos producirán en ellos una profunda transformación.",
+    "genres": [
+      "Drama",
+      "Bélica",
+      "Romance",
+      "Western"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0134154",
+    "trailers": [
+      {
+        "source": "OCOrpXMY1Y8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cabalga con el diablo (Featurette)",
+        "description": "Asi se hizo CABALGA CON EL DIABLO (Featurette subtitulada en español)"
+      },
+      {
+        "source": "F8Vwm6dBQI8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RIDE WITH THE DEVIL Trailer (1999) - The Criterion Collection"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OCOrpXMY1Y8",
+        "title": "Making Of — Cabalga con el diablo (Featurette)",
+        "description": "Asi se hizo CABALGA CON EL DIABLO (Featurette subtitulada en español)"
+      },
+      {
+        "ytId": "F8Vwm6dBQI8",
+        "title": "RIDE WITH THE DEVIL Trailer (1999) - The Criterion Collection"
+      }
+    ]
+  }
+}

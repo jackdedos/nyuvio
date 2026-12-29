@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0929425",
+    "type": "movie",
+    "name": "Gomorra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fiEzYHVTKmpe9zGaT0HRk17dMVV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dmxAEDURAwfz6iTXTWu1GCYcOR3.jpg",
+    "releaseInfo": "2008",
+    "description": "Basado en el libro de Roberto Saviano, lanza una mirada al interior de las familias del crimen de la Italia de hoy en día: la Camorra en Nápoles y Caserta. Poder, dinero y sangre: estos son los \"valores\" a los que se tienen que enfrentar cada día los residentes de la provincia de Nápoles y Caserta. Casi nunca tienen opción, y se ven obligados a obedecer las reglas de la Camorra. Sólo un pocos afortunados pueden pensar en llevar una vida normal.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0929425",
+    "trailers": [
+      {
+        "source": "QIj8HiInsz8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gomorra (Subtitulado)",
+        "description": "Asi se hizo GOMORRA (Making Of contado con 5 HISTORIAS. Subtitulado al español)"
+      },
+      {
+        "source": "OSkkSfxjp-Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gomorra (Entrevistas)",
+        "description": "Entrevista a Roberto Saviano hablando de GOMORRA (Subtitulada al español)"
+      },
+      {
+        "source": "MN7-tepnIfY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "US Trailer [Subtitled]"
+      },
+      {
+        "source": "HT7Wok6jPzI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QIj8HiInsz8",
+        "title": "Making Of — Gomorra (Subtitulado)",
+        "description": "Asi se hizo GOMORRA (Making Of contado con 5 HISTORIAS. Subtitulado al español)"
+      },
+      {
+        "ytId": "OSkkSfxjp-Y",
+        "title": "Making Of — Gomorra (Entrevistas)",
+        "description": "Entrevista a Roberto Saviano hablando de GOMORRA (Subtitulada al español)"
+      },
+      {
+        "ytId": "MN7-tepnIfY",
+        "title": "US Trailer [Subtitled]"
+      },
+      {
+        "ytId": "HT7Wok6jPzI",
+        "title": "Official UK Trailer [Subtitled]"
+      }
+    ]
+  }
+}

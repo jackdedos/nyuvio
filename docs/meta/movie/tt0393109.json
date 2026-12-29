@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0393109",
+    "type": "movie",
+    "name": "Brick",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/roC592ikm9eN6gmrndU3ZxsmaiH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sDr2KjWpEbJ8M1F88rEmhoczLkX.jpg",
+    "releaseInfo": "2006",
+    "description": "Brendan Frye es un estudiante de instituto del sur de California, de aguda inteligencia, que no teme respaldar sus palabras con acciones si la situación lo requiere. No obstante, prefiere mantenerse al margen de todo. Pero eso cambia cuando su ex-novia Emily reaparece inesperadamente para desaparecer sin dejar rastro poco después. Sus sentimientos por ella aún son profundos, de modo que intentará encontrarla con la ayuda de su único amigo, El Cerebro, gracias al cual podrá conocer los oscuros secretos de los alumnos de su instituto y entrará en conflicto con extraños personajes como Laura, una sofisticada niña rica, el matón Tugger, el yonqui Dode, la seductora Kara y el siniestro The Pin.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0393109",
+    "trailers": [
+      {
+        "source": "szRIzW9JJ8M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Brick",
+        "description": "Asi se hizo BRICK (2005) con Joseph Gordon-Levitt (Making Of subtitulado en español)"
+      },
+      {
+        "source": "awbOgB7yB_Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Brick 2005 Trailer"
+      },
+      {
+        "source": "GkazWO8_17I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Pin's Mom"
+      },
+      {
+        "source": "S-L3LiVzLzM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Joseph Gordon-Levitt Fights the School Jock"
+      },
+      {
+        "source": "d9xjSoIyE-4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Joseph Gordon-Levitt Is Chased in Rian Johnson's Debut Film"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "szRIzW9JJ8M",
+        "title": "Making Of — Brick",
+        "description": "Asi se hizo BRICK (2005) con Joseph Gordon-Levitt (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "awbOgB7yB_Q",
+        "title": "Brick 2005 Trailer"
+      },
+      {
+        "ytId": "GkazWO8_17I",
+        "title": "The Pin's Mom"
+      },
+      {
+        "ytId": "S-L3LiVzLzM",
+        "title": "Joseph Gordon-Levitt Fights the School Jock"
+      },
+      {
+        "ytId": "d9xjSoIyE-4",
+        "title": "Joseph Gordon-Levitt Is Chased in Rian Johnson's Debut Film"
+      }
+    ]
+  }
+}

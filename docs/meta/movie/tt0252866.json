@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0252866",
+    "type": "movie",
+    "name": "American Pie 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1EGEt2tDnfzta5eCS5EEofOibqX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/as3gvp4DIXVRlXsj5x7OWPQI5lI.jpg",
+    "releaseInfo": "2001",
+    "description": "Jim (Jason Biggs) y sus amigos se reúnen en una casa de la playa después de su primer año de universidad. Allí, Jim busca mejorar sus habilidades sexuales con la ayuda de Michelle (Alyson Hannigan), su antigua cita del baile de graduación. Mientras tanto, Kevin (Thomas Ian Nicholas) intenta recuperar a Vicky (Tara Reid), Oz (Chris Klein) mantiene una relación a distancia con Heather (Mena Suvari), Finch (Eddie Kaye Thomas) practica el tantra y Stifler (Seann William Scott) hace de las suyas con sus bromas y su lujuria. Entre risas, líos y situaciones embarazosas, los amigos planean organizar la fiesta más grande de sus vidas.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0252866",
+    "trailers": [
+      {
+        "source": "yAZrysgnLFI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — American Pie 2",
+        "description": "Asi se hizo AMERICAN PIE 2 (Making of subtitulado al español)"
+      },
+      {
+        "source": "TXQDmsNXLRA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "AMERICAN PIE 2 (Trailer español)"
+      },
+      {
+        "source": "ntxIBzJ0tU8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "American Pie 2 Official Trailer #1 - (2001) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yAZrysgnLFI",
+        "title": "Making Of — American Pie 2",
+        "description": "Asi se hizo AMERICAN PIE 2 (Making of subtitulado al español)"
+      },
+      {
+        "ytId": "TXQDmsNXLRA",
+        "title": "AMERICAN PIE 2 (Trailer español)"
+      },
+      {
+        "ytId": "ntxIBzJ0tU8",
+        "title": "American Pie 2 Official Trailer #1 - (2001) HD"
+      }
+    ]
+  }
+}

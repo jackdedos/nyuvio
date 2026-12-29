@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0787505",
+    "type": "movie",
+    "name": "Área de descanso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yXIGHxJTGjaBP0clvzPJ0jIsj48.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/prpkkiV5prfklqYR6O5jMN8VEOq.jpg",
+    "releaseInfo": "2006",
+    "description": "Una joven y su novio paran en un área de descanso de carretera, cuando ella vuelve del baño, Jess, su novio ya no está. Desde ese momento se vera acosada por un psicópata, que le hará todo tipo de vejaciones y no descansará hasta que consiga matarla.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0787505",
+    "trailers": [
+      {
+        "source": "bROHxQf5AdY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Área de descanso",
+        "description": "Asi se hizo AREA DE DESCANSO (Making Of subtitulado al español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bROHxQf5AdY",
+        "title": "Making Of — Área de descanso",
+        "description": "Asi se hizo AREA DE DESCANSO (Making Of subtitulado al español)"
+      }
+    ]
+  }
+}

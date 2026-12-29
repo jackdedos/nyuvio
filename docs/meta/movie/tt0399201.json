@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0399201",
+    "type": "movie",
+    "name": "La isla",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u7j6OTRX2ZjgdkzOYDYZwpPsQ5J.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zZZ1FDl5FPClZ9OnMrlaPA4Iuxv.jpg",
+    "releaseInfo": "2005",
+    "description": "Año 2019. Lincoln Seis-Eco y Jordan Dos-Delta se encuentran entre los cientos de residentes de una especie de campo de concentración. Dentro de ese lugar cuidadosamente vigilado, su vida cotidiana, como la de los demás, está rigurosamente controlada y llena de restricciones. La única salida -y la esperanza que todos comparten- consiste en ser elegidos para ir a \"La isla\", el único lugar del mundo que no ha sufrido los efectos contaminantes de un desastre ecológico que, al parecer, acabó con todos los humanos excepto los habitantes de esa zona. Lincoln, que vive atormentado por pesadillas inexplicables, se siente cada vez más inquieto, y su creciente curiosidad lo llevará a descubrir un terrible secreto.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0399201",
+    "trailers": [
+      {
+        "source": "Ji46Nuz-n8g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La isla",
+        "description": "Asi se hizo LA ISLA (2005) de Michael Bay (Making Of subtitulado al español)"
+      },
+      {
+        "source": "xb4PR2zYUrk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Island (2005) La Isla - Trailer HD -"
+      },
+      {
+        "source": "2ho8PYUG0bw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER LA ISLA"
+      },
+      {
+        "source": "pZsDzeJh4nU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "IrTpTKbNJO0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Scarlett Johansson Train Escape"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ji46Nuz-n8g",
+        "title": "Making Of — La isla",
+        "description": "Asi se hizo LA ISLA (2005) de Michael Bay (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "xb4PR2zYUrk",
+        "title": "The Island (2005) La Isla - Trailer HD -"
+      },
+      {
+        "ytId": "2ho8PYUG0bw",
+        "title": "TRAILER LA ISLA"
+      },
+      {
+        "ytId": "pZsDzeJh4nU",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "IrTpTKbNJO0",
+        "title": "Scarlett Johansson Train Escape"
+      }
+    ]
+  }
+}

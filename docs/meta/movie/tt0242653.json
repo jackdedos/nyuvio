@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0242653",
+    "type": "movie",
+    "name": "Matrix Revolutions",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zi1UMF9jIM2JnQz0u2AyUw8QFZi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+    "releaseInfo": "2003",
+    "description": "Quedan veinte horas para la irrupción de las máquinas en Sión, el último bastión de los humanos libres. Mientras el cuerpo de Neo permanece en coma, su consciencia se encuentra en tierra de nadie, en un lugar entre el mundo humano y el de las máquinas.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0242653",
+    "trailers": [
+      {
+        "source": "QUZkh-IYIbg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Matrix Revolutions",
+        "description": "Asi se hizo MATRIX REVOLUTIONS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "VjI7JLqeQ6E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Matrix 3 Revolutions"
+      },
+      {
+        "source": "zOh_pjoYTq8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Matrix Revolutions | Full Movie Preview | Warner Bros. Entertainment"
+      },
+      {
+        "source": "hMbexEPAOQI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      },
+      {
+        "source": "RP7pZNhYm3c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Saviors of Zion"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QUZkh-IYIbg",
+        "title": "Making Of — Matrix Revolutions",
+        "description": "Asi se hizo MATRIX REVOLUTIONS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "VjI7JLqeQ6E",
+        "title": "TRAILER Matrix 3 Revolutions"
+      },
+      {
+        "ytId": "zOh_pjoYTq8",
+        "title": "The Matrix Revolutions | Full Movie Preview | Warner Bros. Entertainment"
+      },
+      {
+        "ytId": "hMbexEPAOQI",
+        "title": "Official Trailer #1"
+      },
+      {
+        "ytId": "RP7pZNhYm3c",
+        "title": "Saviors of Zion"
+      }
+    ]
+  }
+}

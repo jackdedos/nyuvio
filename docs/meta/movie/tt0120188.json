@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0120188",
+    "type": "movie",
+    "name": "Tres reyes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bGEsaXcVgn9AzW93xPybJcpDjEU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gysZn2XnFlDDQROXdBPiku4Aujg.jpg",
+    "releaseInfo": "1999",
+    "description": "En marzo de 1991, el capitán Archie Gates, los sargentos Troy Barlow y Chief Elgin, y el soldado Conrad Vig matan el tiempo en el desierto iraquí mientras aguardan el fin de la guerra y la vuelta a la aburrida y desesperanzada vida civil que les espera en casa. Cuando descubren un mapa que indica la ubicación de una reserva de oro Kuwatí robado por los iraquíes, los cuatro hombres deciden iniciar su propia guerra para llegar hasta el oro. Por el camino irán descubriendo las verdaderas condiciones de vida del pueblo iraquí, convirtiendo su misión en una historia de redención que cambiará todos sus puntos de vista y pondrá a prueba su humanidad.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Bélica"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0120188",
+    "trailers": [
+      {
+        "source": "hcJwPvfAqpQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tres reyes",
+        "description": "Asi se hizo TRES REYES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Bdal5c1TfmE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "UR1jb5n5WP0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Finding Saddam's Gold"
+      },
+      {
+        "source": "Rr4Vkh91iPc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Checkpoint\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hcJwPvfAqpQ",
+        "title": "Making Of — Tres reyes",
+        "description": "Asi se hizo TRES REYES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Bdal5c1TfmE",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "UR1jb5n5WP0",
+        "title": "Finding Saddam's Gold"
+      },
+      {
+        "ytId": "Rr4Vkh91iPc",
+        "title": "\"Checkpoint\""
+      }
+    ]
+  }
+}

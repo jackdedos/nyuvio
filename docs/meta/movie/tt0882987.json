@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0882987",
+    "type": "movie",
+    "name": "Gritos en el pasillo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ud9HIkpCAPxfZ7Y7jSAdAZMy0TS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1WB4TPVxyp6uN8ocRBvj91hKODF.jpg",
+    "releaseInfo": "2006",
+    "description": "En esta película realizada con cacahuetes como personajes, un prestigioso ilustrador de cuentos infantiles es contratado por el director de un MANIcomio. Su misión allí será decorar las paredes con sus dibujos, para mejorar el ambiente del lugar. Parece un trabajo fácil, pero las cosas se complican cuando el dibujante descubre un oscuro pasillo tras el que se escuchan unos gritos escalofriantes...",
+    "genres": [
+      "Terror",
+      "Animación"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0882987",
+    "trailers": [
+      {
+        "source": "GSVyWdrZ1BI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gritos en el pasillo",
+        "description": "Asi se hizo GRITOS EN EL PASILLO (Making Of en castellano)"
+      },
+      {
+        "source": "pxsnHJkQYQ8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Gritos en el Pasillo (Going Nuts) - Trailer Español"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GSVyWdrZ1BI",
+        "title": "Making Of — Gritos en el pasillo",
+        "description": "Asi se hizo GRITOS EN EL PASILLO (Making Of en castellano)"
+      },
+      {
+        "ytId": "pxsnHJkQYQ8",
+        "title": "Gritos en el Pasillo (Going Nuts) - Trailer Español"
+      }
+    ]
+  }
+}

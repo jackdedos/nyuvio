@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0218619",
+    "type": "movie",
+    "name": "Escapando de la oscuridad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ieA7BwckrcXwZNmFbei3PiX3C38.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x5IFsaNFSC8i9OTqTYNZHsBZAud.jpg",
+    "releaseInfo": "2001",
+    "description": "Cassandra lleva una vida feliz. Está a punto de empezar su primer año en la Universidad cuando, en un momento, su vida da un giro abismal. Una noche, regresando de una fiesta con sus amigos, una discusión con su novio hace que se distraiga y se produzca un terrible accidente. Ella queda herida y Sean muere. Durante su recuperación, se ve atormentada por la culpabilidad y perseguida por terribles visiones y premoniciones. Personajes del mundo de los muertos parecen rodearla e intentan llamar su atención.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "4.6",
+    "imdb_id": "tt0218619",
+    "trailers": [
+      {
+        "source": "CZP1M7hessw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Escapando de la oscuridad",
+        "description": "Asi se hizo ESCAPANDO DE LA OSCURIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6y5IRWxSc-k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Soul Survivors (2001) VHS Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CZP1M7hessw",
+        "title": "Making Of — Escapando de la oscuridad",
+        "description": "Asi se hizo ESCAPANDO DE LA OSCURIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6y5IRWxSc-k",
+        "title": "Soul Survivors (2001) VHS Trailer"
+      }
+    ]
+  }
+}

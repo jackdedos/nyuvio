@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "id": "tt0181739",
+    "type": "movie",
+    "name": "Osmosis Jones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2sLBDwbxBpHyeiEGnaDwdRPc4gX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/b4bOy4QfEN9DfWrH2iTVi2W9eOp.jpg",
+    "releaseInfo": "2001",
+    "description": "Frank Detorri (Bill Murray) no goza de buena salud. Se alimenta de comida basura, no hace ejercicio y trata a su cuerpo de todas formas menos como si fuera su templo. Esta forma tan poco sana de afrontar la vida hace que el interior del cuerpo de Frank sea un campo de batalla en el que se enzarzan las bacterias. El día en que consume un huevo duro que recoge del suelo, descubrimos que dentro de Frank se esconde una ciudad orgánica llena de vida y de pequeños personajes que imitan la vida humana. Cuando una enfermedad desconocida y letal infecta a Frank, el poco ortodoxo agente Osmosis Jones (Chris Rock) es mandado a investigarlo junto a la pastilla Drixenol (David Hyde Pierce). Después de una lucha constante de bacterias y glóbulos blancos el cuerpo se recupera y Frank se da cuenta de que estaba maltratandolo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0181739",
+    "trailers": [
+      {
+        "source": "CGT1Y2RMjmo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Osmosis Jones",
+        "description": "Asi se hizo OSMOSIS JONES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "iI6nzmvDBfE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Osmosis Jones"
+      },
+      {
+        "source": "SyA6TXFkpQU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Thrax Infects Frank"
+      },
+      {
+        "source": "zv7hzo_an_s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Osmosis Jones Meets Drix"
+      },
+      {
+        "source": "KF9mfwXAFgY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Osmosis Jones Trailer 1 (2001)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CGT1Y2RMjmo",
+        "title": "Making Of — Osmosis Jones",
+        "description": "Asi se hizo OSMOSIS JONES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "iI6nzmvDBfE",
+        "title": "Osmosis Jones"
+      },
+      {
+        "ytId": "SyA6TXFkpQU",
+        "title": "Thrax Infects Frank"
+      },
+      {
+        "ytId": "zv7hzo_an_s",
+        "title": "Osmosis Jones Meets Drix"
+      },
+      {
+        "ytId": "KF9mfwXAFgY",
+        "title": "Osmosis Jones Trailer 1 (2001)"
+      }
+    ]
+  }
+}

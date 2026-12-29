@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3464902",
+    "type": "movie",
+    "name": "Langosta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uGJ7JNSwvt9wr4XO2uoNGtXIdrq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/s48CvFbWoWHhSPgz2wW9Rffw04q.jpg",
+    "releaseInfo": "2015",
+    "description": "Narra una historia de amor no convencional, ambientada en un mundo distópico, en el que según las reglas establecidas, los solteros son arrestados y enviados a un lugar donde tienen que encontrar pareja en un plazo de 45 días. El tema central es la soledad, el temor a morir solo, a vivir solo, y también al temor a vivir con alguien.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt3464902",
+    "trailers": [
+      {
+        "source": "VytVvJWu8Pc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Langosta",
+        "description": "Asi se hizo LANGOSTA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "fvpcpf40Upo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LANGOSTA (THE LOBSTER) - trailer español"
+      },
+      {
+        "source": "LTNZmOJxuAc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "fpt0tn1-54k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "rwVlVYLC93w",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Promo 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VytVvJWu8Pc",
+        "title": "Making Of — Langosta",
+        "description": "Asi se hizo LANGOSTA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "fvpcpf40Upo",
+        "title": "LANGOSTA (THE LOBSTER) - trailer español"
+      },
+      {
+        "ytId": "LTNZmOJxuAc",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "fpt0tn1-54k",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "rwVlVYLC93w",
+        "title": "Official Promo 2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2704998",
+    "type": "movie",
+    "name": "Noche de juegos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cSrbnS7SItBFenF6jrKGhgFAiaq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aKPCZwkSZy2ASLo0QKeYmcoplfA.jpg",
+    "releaseInfo": "2018",
+    "description": "Max y Annie son una pareja que forman parte de un grupo de amigos que queda todas las semanas para una noche de juegos organizada por uno de ellos. En una de esas noches Brooks (Kyle Chandler), el carismático hermano de Max, organiza un misterioso juego en el que sus amigos deberán resolver un asesinato con falsos matones y falsos agentes. Pero, cuando Brooks es secuestrado, los 6 jugadores comienzan a dudar sobre lo que es falso y lo que es real, y se ven inmersos en una noche caótica en la que deberán resolver el caso.",
+    "genres": [
+      "Misterio",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt2704998",
+    "trailers": [
+      {
+        "source": "v4xdxKYoNcM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Noche de juegos (Featurette)",
+        "description": "Asi se hizo NOCHE DE JUEGOS (Featurette subtitulada al español)"
+      },
+      {
+        "source": "oDcq4GBOaTg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Noche de Juegos - Tráiler Oficial - Castellano HD"
+      },
+      {
+        "source": "qmxMAdV6s4U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "AAb0W2z7eNA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Up a Notch"
+      },
+      {
+        "source": "jx784YWg2W4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Murder Mystery Party"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "v4xdxKYoNcM",
+        "title": "Making Of — Noche de juegos (Featurette)",
+        "description": "Asi se hizo NOCHE DE JUEGOS (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "oDcq4GBOaTg",
+        "title": "Noche de Juegos - Tráiler Oficial - Castellano HD"
+      },
+      {
+        "ytId": "qmxMAdV6s4U",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "AAb0W2z7eNA",
+        "title": "Up a Notch"
+      },
+      {
+        "ytId": "jx784YWg2W4",
+        "title": "Murder Mystery Party"
+      }
+    ]
+  }
+}

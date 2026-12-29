@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt3896102",
+    "type": "movie",
+    "name": "Tadeo Jones 2: El secreto del rey Midas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zsaGcfQcGuRmSHfvQEbjj4gR9jP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4Pv4JRqT7LT1F290JbbjQsaB6LD.jpg",
+    "releaseInfo": "2017",
+    "description": "Segunda entrega de las aventuras de este albañil con un espíritu aventurero y soñador que acaba como arqueólogo por casualidad. En esta ocasión, Tadeo Jones viajará hasta Las Vegas. Allí acude a la presentación del último descubrimiento de la arqueóloga Sara Lavroff. Se trata de un papiro que demuestra que el Collar de Midas, el Rey que convertía todo lo que tocaba en oro, existe de verdad. Pero las cosas se complicarán cuando un malvado ricachón secuestre a Sara para así hacerse con la reliquia y conseguir riquezas infinitas. Será entonces cuando Tadeo emprenderá un viaje por medio mundo para evitarlo. Junto a sus fieles amigos el loro Belzoni y su perro Jeff, Tadeo tendrá que echar mano de su ingenio para rescatar a Sara, en un arriesgado viaje, donde encontrará nuevos amigos… y nuevos villanos. ¿Conseguirá salvar a Sara y evitar que el villano se haga con el poder?",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt3896102",
+    "trailers": [
+      {
+        "source": "X6iDE9bzX1I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tadeo Jones 2: El secreto del rey Midas",
+        "description": "Asi se hizo TADEO JONES 2 (Making Of en español)"
+      },
+      {
+        "source": "vJIJXabDqU0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tadeo Jones 2: El Secreto del Rey Midas | Tráiler"
+      },
+      {
+        "source": "2N9A4IfFrRc",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Tadeo Jones 2: El Secreto del Rey Midas | Teaser Trailer"
+      },
+      {
+        "source": "rvhcsYV0zsk",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Tadeo Jones 2: El Secreto Del Rey Midas | Clip Taxista"
+      },
+      {
+        "source": "3g-0DXXygkw",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Tadeo Jones 2: El Secreto Del Rey Midas | Clip Obra"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "X6iDE9bzX1I",
+        "title": "Making Of — Tadeo Jones 2: El secreto del rey Midas",
+        "description": "Asi se hizo TADEO JONES 2 (Making Of en español)"
+      },
+      {
+        "ytId": "vJIJXabDqU0",
+        "title": "Tadeo Jones 2: El Secreto del Rey Midas | Tráiler"
+      },
+      {
+        "ytId": "2N9A4IfFrRc",
+        "title": "Tadeo Jones 2: El Secreto del Rey Midas | Teaser Trailer"
+      },
+      {
+        "ytId": "rvhcsYV0zsk",
+        "title": "Tadeo Jones 2: El Secreto Del Rey Midas | Clip Taxista"
+      },
+      {
+        "ytId": "3g-0DXXygkw",
+        "title": "Tadeo Jones 2: El Secreto Del Rey Midas | Clip Obra"
+      }
+    ]
+  }
+}

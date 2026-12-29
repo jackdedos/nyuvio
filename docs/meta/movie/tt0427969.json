@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0427969",
+    "type": "movie",
+    "name": "Hollywoodland",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tqmiw4x3OckpD8t0CoWcuOAbLGn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/grBVNhFI7iNB54eFfXVzbYfDSQk.jpg",
+    "releaseInfo": "2006",
+    "description": "En los años 50, un detective investiga la muerte en Hollywood de George Reeves, el actor que interpretó a Superman en una conocida serie de televisión.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0427969",
+    "trailers": [
+      {
+        "source": "yPV_znmP7PQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hollywoodland",
+        "description": "Asi se hizo HOLLYWOODLAND (Making Of subtitulado en español)"
+      },
+      {
+        "source": "-e3Q4EOs624",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "-HRkRfxfXt0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yPV_znmP7PQ",
+        "title": "Making Of — Hollywoodland",
+        "description": "Asi se hizo HOLLYWOODLAND (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "-e3Q4EOs624",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "-HRkRfxfXt0",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0811080",
+    "type": "movie",
+    "name": "Speed Racer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2qSweN78MRsv2zbiJ1KeFYH99zV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4CLeg52cRU2hBZk2O6bvsAf57sD.jpg",
+    "releaseInfo": "2008",
+    "description": "Basada en una popular serie de animación japonesa de los años sesenta, sigue las aventuras de Speed Racer (Emile Hirsch), que parece haber nacido para conducir coches de carreras. Es un piloto agresivo y temerario. Su ídolo es su hermano, el legendario Rex Racer, muerto en un accidente durante una carrera. Speed apoya el negocio familiar automovilístico que dirige su padre (John Goodman), el diseñador del potente bólido Mach 5. Cuando Speed rechaza una oferta muy lucrativa y tentadora de las Industrias Royalton, no sólo hace enfurecer al maniático dueño de la empresa (Roger Allam), sino que, además, descubre un terrible secreto: algunas de las carreras más importantes están siendo manipuladas por unos desalmados empresarios. Si Speed no pilota para la escudería de Royalton, el Mach 5 no podrá nunca ganar una carrera. Si quiere salvar el negocio familiar y el deporte que ama, tendrá que ganarle la partida Royalton.",
+    "genres": [
+      "Familia",
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0811080",
+    "trailers": [
+      {
+        "source": "jfQ1ZFa3UAg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Speed Racer",
+        "description": "Asi se hizo SPEED RACER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "YeXDSYF2xDk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Speed Racer 4 MINUTES Extended Trailer HD (OFFICIAL TRAILER)"
+      },
+      {
+        "source": "M_RpBi3W1Eo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "YY_CRbsp1zQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Racer X Reveals the Truth - Movie Clip"
+      },
+      {
+        "source": "JiDx2UI3wjk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Speed & Trixie Date, Speed Meets with Royalton - Movie Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jfQ1ZFa3UAg",
+        "title": "Making Of — Speed Racer",
+        "description": "Asi se hizo SPEED RACER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "YeXDSYF2xDk",
+        "title": "Speed Racer 4 MINUTES Extended Trailer HD (OFFICIAL TRAILER)"
+      },
+      {
+        "ytId": "M_RpBi3W1Eo",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "YY_CRbsp1zQ",
+        "title": "Racer X Reveals the Truth - Movie Clip"
+      },
+      {
+        "ytId": "JiDx2UI3wjk",
+        "title": "Speed & Trixie Date, Speed Meets with Royalton - Movie Clip"
+      }
+    ]
+  }
+}

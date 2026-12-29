@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1843866",
+    "type": "movie",
+    "name": "Capitán América: El Soldado de Invierno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6QBRnyvJHD7slOlX6aukvMwcEu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
+    "releaseInfo": "2014",
+    "description": "Capitán América, Viuda Negra y un nuevo aliado, Falcon, se enfrentan a un enemigo inesperado mientras intentan sacar a la luz una conspiración que pone en riesgo al mundo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt1843866",
+    "trailers": [
+      {
+        "source": "USoysPHYTVE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Capitán América: El Soldado de Invierno (Featurette)",
+        "description": "Asi se hizo CAPITAN AMERICA : EL SOLDADO DE INVIERNO (Featurette subtitulada en español)"
+      },
+      {
+        "source": "Ics4g1xppFg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Capitán América: El Soldado de Invierno de Marvel | Tráiler Oficial en español | HD"
+      },
+      {
+        "source": "jwOp9DLfsqk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Capitán América: El soldado de invierno - Trailer en español (HD)"
+      },
+      {
+        "source": "7SlILk2WMTI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "tbayiPxkUMM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "USoysPHYTVE",
+        "title": "Making Of — Capitán América: El Soldado de Invierno (Featurette)",
+        "description": "Asi se hizo CAPITAN AMERICA : EL SOLDADO DE INVIERNO (Featurette subtitulada en español)"
+      },
+      {
+        "ytId": "Ics4g1xppFg",
+        "title": "Capitán América: El Soldado de Invierno de Marvel | Tráiler Oficial en español | HD"
+      },
+      {
+        "ytId": "jwOp9DLfsqk",
+        "title": "Capitán América: El soldado de invierno - Trailer en español (HD)"
+      },
+      {
+        "ytId": "7SlILk2WMTI",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "tbayiPxkUMM",
+        "title": "Official Trailer 1"
+      }
+    ]
+  }
+}

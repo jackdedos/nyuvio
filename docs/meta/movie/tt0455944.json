@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0455944",
+    "type": "movie",
+    "name": "The Equalizer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wNKqSUg2lGAFaoingqmPJ05Qft5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9vAoubhoZE8aSkUZoSfxs3UWZhO.jpg",
+    "releaseInfo": "2014",
+    "description": "Robert McCall, un antiguo agente de la CIA que lleva ahora una vida tranquila, abandona su retiro para ayudar a Teri, que está siendo explotada por la mafia rusa. A pesar de que aseguró no volver a ser violento, contemplar tanta crueldad despertará en Robert un implacable y renovado deseo de justicia.",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0455944",
+    "trailers": [
+      {
+        "source": "V0ZEkXcq6Ew",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Equalizer",
+        "description": "Asi se hizo THE EQUALIZER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "rlMaxFG7blg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "THE EQUALIZER: El Protector. Con Denzel Washington. Tráiler Oficial. Ya en Cines."
+      },
+      {
+        "source": "BP_FwE0Z7no",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Online Trailer"
+      },
+      {
+        "source": "VjctHUEmutw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "82jMI0-kQ1c",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Mashup"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V0ZEkXcq6Ew",
+        "title": "Making Of — The Equalizer",
+        "description": "Asi se hizo THE EQUALIZER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "rlMaxFG7blg",
+        "title": "THE EQUALIZER: El Protector. Con Denzel Washington. Tráiler Oficial. Ya en Cines."
+      },
+      {
+        "ytId": "BP_FwE0Z7no",
+        "title": "Official Online Trailer"
+      },
+      {
+        "ytId": "VjctHUEmutw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "82jMI0-kQ1c",
+        "title": "Mashup"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0091777",
+    "type": "movie",
+    "name": "Loca academia de policía 3: De vuelta a la escuela",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6D3CuPOQH4WDMRjvjrlY2mQeE1t.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zIp8rPr0UzL2QhB5JCU04DqPeHQ.jpg",
+    "releaseInfo": "1986",
+    "description": "La academia está a punto de desaparecer. Para evitarlo, la única solución es luchar por su supervivencia contra su competidora, la academia del comandante Mauser.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0091777",
+    "trailers": [
+      {
+        "source": "_HPrf4deMFI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Loca academia de policía 3: De vuelta a la escuela",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "oodRggGr_l0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Police Academy 3: Back in Training (1986) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_HPrf4deMFI",
+        "title": "Making Of — Loca academia de policía 3: De vuelta a la escuela",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "oodRggGr_l0",
+        "title": "Police Academy 3: Back in Training (1986) - Trailer"
+      }
+    ]
+  }
+}

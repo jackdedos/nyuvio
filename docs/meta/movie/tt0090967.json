@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0090967",
+    "type": "movie",
+    "name": "Bajo el peso de la ley",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yZNFj9E1K2pRsMzY43rxfMyXcND.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8kVPLOzuZ1G9EBYxcOrzaHbxCeC.jpg",
+    "releaseInfo": "1986",
+    "description": "Año 22\n\nTres hombres muy diferentes se conocen al compartir celda en una cárcel de Louisiana. Zack es un DJ; Jack, un chulo de poca monta y Roberto, un turista italiano.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0090967",
+    "trailers": [
+      {
+        "source": "xIVuFzoF4RE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bajo el peso de la ley (Subtitulado)",
+        "description": "Conversaciones telefónicas para DOWN BY LAW (BAJO EL PESO DE LA LEY) (Ssubtituladas al español)"
+      },
+      {
+        "source": "DOaUmR7XV40",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bajo el peso de la ley (Entrevistas)",
+        "description": "Asi se hizo DOWN BY LAW (BAJO EL PESO DE LA LEY) (Entrevista subtitulada al español)"
+      },
+      {
+        "source": "IeFU1PJ-APQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "DOWN BY LAW Official Trailer [1986] 4K"
+      },
+      {
+        "source": "7OHg4Ayewao",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Down by Law (1986) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xIVuFzoF4RE",
+        "title": "Making Of — Bajo el peso de la ley (Subtitulado)",
+        "description": "Conversaciones telefónicas para DOWN BY LAW (BAJO EL PESO DE LA LEY) (Ssubtituladas al español)"
+      },
+      {
+        "ytId": "DOaUmR7XV40",
+        "title": "Making Of — Bajo el peso de la ley (Entrevistas)",
+        "description": "Asi se hizo DOWN BY LAW (BAJO EL PESO DE LA LEY) (Entrevista subtitulada al español)"
+      },
+      {
+        "ytId": "IeFU1PJ-APQ",
+        "title": "DOWN BY LAW Official Trailer [1986] 4K"
+      },
+      {
+        "ytId": "7OHg4Ayewao",
+        "title": "Down by Law (1986) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

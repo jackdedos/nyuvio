@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0107630",
+    "type": "movie",
+    "name": "Mi vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eF8wNMMqY3kukUTTAVXLLx94UhB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5ccAivPcFEJazxwZZnr5QOGNcz6.jpg",
+    "releaseInfo": "1993",
+    "description": "Bob Jones es un ejecutivo de éxito al que la vida le va a poner a prueba. Casado con Gail, la felicidad le llega con la noticia del próximo nacimiento de su primer hijo. Pero la alegría se tornará en tristeza cuando, tras unas pruebas médicas, le comunican que padece una grave enfermedad y que quizá no podrá llegar a conocer a su hijo. (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0107630",
+    "trailers": [
+      {
+        "source": "L5hBzgyp8R4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mi vida (Entrevistas)",
+        "description": "Asi se hizo MI VIDA (1993) con Michael Keaton y Nicole Kidman (Entrevistas con DOBLAJE en español)"
+      },
+      {
+        "source": "XGdlCrkscMA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "My Life (1993) Michael Keaton, Nicole Kidman - Original Trailer by Film&Clips"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "L5hBzgyp8R4",
+        "title": "Making Of — Mi vida (Entrevistas)",
+        "description": "Asi se hizo MI VIDA (1993) con Michael Keaton y Nicole Kidman (Entrevistas con DOBLAJE en español)"
+      },
+      {
+        "ytId": "XGdlCrkscMA",
+        "title": "My Life (1993) Michael Keaton, Nicole Kidman - Original Trailer by Film&Clips"
+      }
+    ]
+  }
+}

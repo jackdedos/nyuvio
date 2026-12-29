@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "id": "tt0458352",
+    "type": "movie",
+    "name": "El diablo viste de Prada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gvBvYFS9LVeukBYcdBX2HJZN4DL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+    "releaseInfo": "2006",
+    "description": "En el vertiginoso mundo de la moda en Nueva York, la revista 'Runway' es el Santo Grial. Dirigida con puño de hierro y elegante manicura por Miranda Priestly, trabajar en ella es un temible reto para todo aquel que quiera triunfar en ese mundo. Hacerlo como ayudante de Miranda podría abrirle cualquier puerta a Andy Sachs, recientemente graduada. Pero ella es una chica que destaca por su desaliño dentro del pequeño ejército de guapísimas redactoras de la revista. Andy comprende muy pronto que para triunfar en ese negocio va a necesitar algo más que iniciativa y determinación. Y la prueba definitiva está delante de ella, vestida de Prada de pies a cabeza.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0458352",
+    "trailers": [
+      {
+        "source": "E6RhilRQtUg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El diablo viste de Prada (Parte 1/2)",
+        "description": "Asi se hizo EL DIABLO VISTE DE PRADA - PARTE 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "BZ5hPka18YE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El diablo viste de Prada (Parte 2/2)",
+        "description": "Asi se hizo EL DIABLO VISTE DE PRADA - PARTE 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "lzSnqq9ZWhE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El diablo viste de Prada (Escenas eliminadas)",
+        "description": "Tomas Falsas y Escenas Eliminadas de EL DIABLO VISTE DE PRADA (Subtituladas al español)"
+      },
+      {
+        "source": "bb3NblYZwQU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El diablo viste de prada (trailer)"
+      },
+      {
+        "source": "t4isatjZ0BM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "-rDTRuCOs9g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Miranda Priestly Educates Andy About Her Cerulean Sweater"
+      },
+      {
+        "source": "5UBpZCalhyU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Andy Sachs Gets A Makeover"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "E6RhilRQtUg",
+        "title": "Making Of — El diablo viste de Prada (Parte 1/2)",
+        "description": "Asi se hizo EL DIABLO VISTE DE PRADA - PARTE 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "BZ5hPka18YE",
+        "title": "Making Of — El diablo viste de Prada (Parte 2/2)",
+        "description": "Asi se hizo EL DIABLO VISTE DE PRADA - PARTE 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "lzSnqq9ZWhE",
+        "title": "Making Of — El diablo viste de Prada (Escenas eliminadas)",
+        "description": "Tomas Falsas y Escenas Eliminadas de EL DIABLO VISTE DE PRADA (Subtituladas al español)"
+      },
+      {
+        "ytId": "bb3NblYZwQU",
+        "title": "El diablo viste de prada (trailer)"
+      },
+      {
+        "ytId": "t4isatjZ0BM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "-rDTRuCOs9g",
+        "title": "Miranda Priestly Educates Andy About Her Cerulean Sweater"
+      },
+      {
+        "ytId": "5UBpZCalhyU",
+        "title": "Andy Sachs Gets A Makeover"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "id": "tt0081398",
+    "type": "movie",
+    "name": "Toro salvaje",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uTrGbVJMcINTZaMW3J6PJ7kZlV6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tvNuhRlpRozDgsX1zR9gQ2aHv1X.jpg",
+    "releaseInfo": "1980",
+    "description": "Jake la Motta es un joven boxeador que se entrena duramente, ayudado por su hermano Joey, para convertirse en el número uno de los pesos medios. Pronto consigue ver hecho realidad tan ansiado sueño, pero el triunfo y el éxito convierten su vida en una pesadilla. Por un lado, su matrimonio cada vez marcha peor debido a sus salidas nocturnas con otras mujeres; por otro, la mafia le presiona para que amañe combates. En poco tiempo gasta todo el capital del que dispone, para volver nuevamente a pasar todo tipo de penurias.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0081398",
+    "trailers": [
+      {
+        "source": "0t1fRPwnfZo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Toro salvaje (Parte 1/4)",
+        "description": "Asi se hizo TORO SALVAJE Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "W2Pif8JNZDk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Toro salvaje (Parte 2/4)",
+        "description": "Asi se hizo TORO SALVAJE Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "lJawVrU4mgU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Toro salvaje (Parte 3/4)",
+        "description": "Asi se hizo TORO SALVAJE Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "rjPVycdxpYQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Toro salvaje (Parte 4/4)",
+        "description": "Asi se hizo TORO SALVAJE Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "G5RHRg6zEhY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Official Trailer"
+      },
+      {
+        "source": "F2UKuKxCJqc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "beogTxFhihI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sugar Ray Robinson Defeats Robert De Niro in the Boxing Ring | Raging Bull (1980) | TCM"
+      },
+      {
+        "source": "MSspmsYAOq0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hit Me in the Face"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0t1fRPwnfZo",
+        "title": "Making Of — Toro salvaje (Parte 1/4)",
+        "description": "Asi se hizo TORO SALVAJE Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "W2Pif8JNZDk",
+        "title": "Making Of — Toro salvaje (Parte 2/4)",
+        "description": "Asi se hizo TORO SALVAJE Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "lJawVrU4mgU",
+        "title": "Making Of — Toro salvaje (Parte 3/4)",
+        "description": "Asi se hizo TORO SALVAJE Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "rjPVycdxpYQ",
+        "title": "Making Of — Toro salvaje (Parte 4/4)",
+        "description": "Asi se hizo TORO SALVAJE Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "G5RHRg6zEhY",
+        "title": "4K Restoration Official Trailer"
+      },
+      {
+        "ytId": "F2UKuKxCJqc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "beogTxFhihI",
+        "title": "Sugar Ray Robinson Defeats Robert De Niro in the Boxing Ring | Raging Bull (1980) | TCM"
+      },
+      {
+        "ytId": "MSspmsYAOq0",
+        "title": "Hit Me in the Face"
+      }
+    ]
+  }
+}

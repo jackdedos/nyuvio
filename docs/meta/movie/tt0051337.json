@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0051337",
+    "type": "movie",
+    "name": "Simbad y la princesa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/53K55u9HiEgBl8janP05U6NAZGo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/w9dCUTGhfFr5igO1Ibl8ZV7KGUs.jpg",
+    "releaseInfo": "1958",
+    "description": "Simbad emprende un peligroso viaje lleno de aventuras hacia la misteriosa isla del Coloso, con la intención de romper el maleficio lanzado por un diabólico mago contra la princesa de la que está enamorado. Para salvarla, deberá luchar contra innumerables monstruos míticos como el Cíclope devorador de hombres, un esqueleto que maneja un sable, un feroz pájaro bicéfalo llamado el Roc y un dragón que lanza llamaradas de fuego por la boca.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0051337",
+    "trailers": [
+      {
+        "source": "5ZbmHYSg2LQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Simbad y la princesa",
+        "description": "Asi se hizo SIMBAD Y LA PRINCESA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "nP_cMRhvStU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The 7th Voyage of Sinbad ≣ 1958 ≣ Trailer #1"
+      },
+      {
+        "source": "uETP7gi6RiA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The 7th Voyage of Sinbad (1958) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5ZbmHYSg2LQ",
+        "title": "Making Of — Simbad y la princesa",
+        "description": "Asi se hizo SIMBAD Y LA PRINCESA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "nP_cMRhvStU",
+        "title": "The 7th Voyage of Sinbad ≣ 1958 ≣ Trailer #1"
+      },
+      {
+        "ytId": "uETP7gi6RiA",
+        "title": "The 7th Voyage of Sinbad (1958) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

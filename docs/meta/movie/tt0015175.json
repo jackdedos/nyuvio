@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0015175",
+    "type": "movie",
+    "name": "Los nibelungos: la muerte de Sigfrido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6fMB9ZU6EKXUXdMFuulDSZYWan0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/s7U6UG12M5K3XPuMCybt7cMRDzm.jpg",
+    "releaseInfo": "1924",
+    "description": "Siegfried, hijo del rey Siegmund de Xanten, viaja a Worms, capital del reino de los burgundios, para pedir al rey Gunther la mano de su hermana, la bella Kriemhild.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0015175",
+    "trailers": [
+      {
+        "source": "moZEQrxDgVo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los nibelungos: la muerte de Sigfrido",
+        "description": "Asi se hizo LOS NIBELUNGOS de FRITZ LANG (Making Of subtitulado en español)"
+      },
+      {
+        "source": "45-8eZViYOE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "DIE NIBELUNGEN Clip (Masters of Cinema)"
+      },
+      {
+        "source": "ljT4kjBkhM8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Siegfried (1924) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "moZEQrxDgVo",
+        "title": "Making Of — Los nibelungos: la muerte de Sigfrido",
+        "description": "Asi se hizo LOS NIBELUNGOS de FRITZ LANG (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "45-8eZViYOE",
+        "title": "DIE NIBELUNGEN Clip (Masters of Cinema)"
+      },
+      {
+        "ytId": "ljT4kjBkhM8",
+        "title": "Siegfried (1924) Trailer"
+      }
+    ]
+  }
+}

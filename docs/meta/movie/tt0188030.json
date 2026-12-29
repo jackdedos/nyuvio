@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0188030",
+    "type": "movie",
+    "name": "La lengua de las mariposas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aFvLUBVkOsrooUnikodoHEiQfco.jpg",
+    "releaseInfo": "1999",
+    "description": "Finales de invierno de 1936. En un pequeño pueblo gallego, Moncho, un niño de 8 años, se incorpora a la escuela tras una larga enfermedad. A partir de ese momento comienza su aprendizaje del saber y de la vida de la mano de su amigo Roque y de su peculiar maestro (Fernando Fernán-Gómez), que les inculca conocimientos tan variados como el origen de la patata o la necesidad de que las lenguas de las mariposas tengan forma de espiral. El 18 de Julio todo se romperá. En este nuevo marco, los valores y principios inculcados serán relegados, y la relación entre aprendiz y maestro se verá truncada.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0188030",
+    "trailers": [
+      {
+        "source": "vi0VSKEtUgs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La lengua de las mariposas",
+        "description": "Asi se hizo LA LENGUA DE LAS MARIPOSAS + Entrega premios en Donostia (Castellano)"
+      },
+      {
+        "source": "6omirGFawkc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La lengua de las mariposas (Extra)",
+        "description": "Coloquio LA LENGUA DE LAS MARIPOSAS - Mesa redonda con José Luis Cuerda y Fernando Fernan Gomez"
+      },
+      {
+        "source": "dg_We9Ahzqk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Butterfly Tongues Trailer (1999)"
+      },
+      {
+        "source": "IEzOxMriGTE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "La lengua de las Mariposas (1999) ORIGINAL TRAILER [HQ]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vi0VSKEtUgs",
+        "title": "Making Of — La lengua de las mariposas",
+        "description": "Asi se hizo LA LENGUA DE LAS MARIPOSAS + Entrega premios en Donostia (Castellano)"
+      },
+      {
+        "ytId": "6omirGFawkc",
+        "title": "Making Of — La lengua de las mariposas (Extra)",
+        "description": "Coloquio LA LENGUA DE LAS MARIPOSAS - Mesa redonda con José Luis Cuerda y Fernando Fernan Gomez"
+      },
+      {
+        "ytId": "dg_We9Ahzqk",
+        "title": "Butterfly Tongues Trailer (1999)"
+      },
+      {
+        "ytId": "IEzOxMriGTE",
+        "title": "La lengua de las Mariposas (1999) ORIGINAL TRAILER [HQ]"
+      }
+    ]
+  }
+}

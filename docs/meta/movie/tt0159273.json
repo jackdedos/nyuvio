@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0159273",
+    "type": "movie",
+    "name": "Tras la línea enemiga",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fO9RxmeCKwLV1nggbKd9uSw99ZR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lEdy2A62qCwJPffMLVyByRxUpfd.jpg",
+    "releaseInfo": "2001",
+    "description": "Se supone que la guerra en los Balcanes ha terminado, pero la batalla por la supervivencia apenas ha comenzado. Tras ser tiroteado durante una misión de reconocimiento en Bosnia, el piloto americano Chris Burnett (Owen Wilson) tendrá que luchar por sobrevivir y escapar de las tropas serbias. Con el tiempo en su contra, el jefe de Burnett (Gene Hackman) prepara una arriesgada misión de rescate -en contra de las directivas de la OTAN- para salvarlo.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0159273",
+    "trailers": [
+      {
+        "source": "Jr3RAWBcjQ8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tras la línea enemiga",
+        "description": "Asi se hizo TRAS LA LINEA ENEMIGA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "PUeWBp_kmuo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Behind Enemy Lines | #TBT Trailer | 20th Century FOX"
+      },
+      {
+        "source": "Ca5GkkEk0kI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Behind Enemy Lines ≣ 2001 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Jr3RAWBcjQ8",
+        "title": "Making Of — Tras la línea enemiga",
+        "description": "Asi se hizo TRAS LA LINEA ENEMIGA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "PUeWBp_kmuo",
+        "title": "Behind Enemy Lines | #TBT Trailer | 20th Century FOX"
+      },
+      {
+        "ytId": "Ca5GkkEk0kI",
+        "title": "Behind Enemy Lines ≣ 2001 ≣ Trailer"
+      }
+    ]
+  }
+}

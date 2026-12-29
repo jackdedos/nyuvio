@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt4550098",
+    "type": "movie",
+    "name": "Animales nocturnos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tRia5btRjsE9kOW2Zl3HgyFlqOn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5d6m8CIBQcHeiwr6R5ou4wxO9Vn.jpg",
+    "releaseInfo": "2016",
+    "description": "Susan Morrow es una galerista afincada en Los Ángeles que comparte una vida llena de lujos, aunque vacía, con Hutton Morrow, su segundo marido. Un día, Susan recibe una novela escrita por su exmarido Edward Sheffiel, del que lleva años sin tener noticias. En una nota le pide que lea la novela inédita y que se ponga en contacto con él, pues se quedará unos días en la ciudad. Es de noche. Susan, sola en la cama, empieza a leer, y es la historia de un matrimonio con una hija que conduciendo por Texas una noche, son perseguidos por otro vehículo...",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt4550098",
+    "trailers": [
+      {
+        "source": "pDhLWbeKY40",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Animales nocturnos",
+        "description": "Asi se hizo ANIMALES NOCTURNOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "N4LEU-wB8Os",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Animales Nocturnos Teaser Tráiler (Universal Pictures) HD"
+      },
+      {
+        "source": "SI45fDplBpw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "JOsEU5oYpTA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "juFmTNbFh8g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pDhLWbeKY40",
+        "title": "Making Of — Animales nocturnos",
+        "description": "Asi se hizo ANIMALES NOCTURNOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "N4LEU-wB8Os",
+        "title": "Animales Nocturnos Teaser Tráiler (Universal Pictures) HD"
+      },
+      {
+        "ytId": "SI45fDplBpw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "JOsEU5oYpTA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "juFmTNbFh8g",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

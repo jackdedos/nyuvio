@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0061578",
+    "type": "movie",
+    "name": "Doce del patíbulo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lXYSPzIqjQxKnI0YgAVHjp1t3wK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2hABgVIhalvUB30Z2kIPVv8YX9n.jpg",
+    "releaseInfo": "1967",
+    "description": "El comandante Reisman es un oficial estadounidense que se ha distinguido en la campaña de Italia, durante la Segunda Guerra Mundial. A pesar de ello, su mayor virtud no es la disciplina; de ahí que las relaciones con sus superiores sean más bien tensas. Sin embargo, debido a su brillante historial militar, no dudan en encargarle una misión suicida: asaltar una fortaleza nazi y matar a sus ocupantes, todos ellos altos mandos del régimen. Para ello debe someter a un duro entrenamiento a doce presidiarios.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Bélica"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0061578",
+    "trailers": [
+      {
+        "source": "vRs9iq7RvaY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Doce del patíbulo (Subtitulado)",
+        "description": "Asi se hizo LOS DOCE DEL PATIBULO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "BdnIcMppzgQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Doce del patíbulo (La historia real)",
+        "description": "LOS DOCE DEL PATIBULO - LA HISTORIA REAL (Subtitulada en español)"
+      },
+      {
+        "source": "ZT5xXkYQksk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "cWi6vekSZgA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "GzRbm39Uo60",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip - Fake General"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vRs9iq7RvaY",
+        "title": "Making Of — Doce del patíbulo (Subtitulado)",
+        "description": "Asi se hizo LOS DOCE DEL PATIBULO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "BdnIcMppzgQ",
+        "title": "Making Of — Doce del patíbulo (La historia real)",
+        "description": "LOS DOCE DEL PATIBULO - LA HISTORIA REAL (Subtitulada en español)"
+      },
+      {
+        "ytId": "ZT5xXkYQksk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "cWi6vekSZgA",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "GzRbm39Uo60",
+        "title": "Official Clip - Fake General"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0910970",
+    "type": "movie",
+    "name": "WALL·E: Batallón de limpieza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5CXpoYB2YAZRPBcv9pjkgR6tZ0X.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+    "releaseInfo": "2008",
+    "description": "En el año 2800, en un planeta Tierra devastado y sin vida, tras cientos de solitarios años haciendo aquello para lo que fue construido -limpiar el planeta de basura- el pequeño robot WALL•E descubre una nueva misión en su vida cuando se encuentra con una moderna y lustrosa robot exploradora llamada EVE. Ambos viajarán a lo largo de la galaxia y vivirán una emocionante e inolvidable aventura.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0910970",
+    "trailers": [
+      {
+        "source": "XuZMdTwDFf0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — WALL·E: Batallón de limpieza (Parte 1/3)",
+        "description": "Asi se hizo WALL-E de Pixar - PARTE 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "bhHbo9HU-zE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — WALL·E: Batallón de limpieza (Parte 2/3)",
+        "description": "Asi se hizo WALL-E de Pixar - PARTE 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "o6olBVGNUI0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — WALL·E: Batallón de limpieza (Parte 3/3)",
+        "description": "Asi se hizo WALL-E de Pixar - PARTE 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "4rDD3SccHxQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer"
+      },
+      {
+        "source": "geplBr2fcZc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "L3wi0o7HMC4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Celebrating Earth Month - Official Clip"
+      },
+      {
+        "source": "zrTy87bKgpI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Wall•E and the Challenges of Courtship & Dating"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XuZMdTwDFf0",
+        "title": "Making Of — WALL·E: Batallón de limpieza (Parte 1/3)",
+        "description": "Asi se hizo WALL-E de Pixar - PARTE 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "bhHbo9HU-zE",
+        "title": "Making Of — WALL·E: Batallón de limpieza (Parte 2/3)",
+        "description": "Asi se hizo WALL-E de Pixar - PARTE 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "o6olBVGNUI0",
+        "title": "Making Of — WALL·E: Batallón de limpieza (Parte 3/3)",
+        "description": "Asi se hizo WALL-E de Pixar - PARTE 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "4rDD3SccHxQ",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "geplBr2fcZc",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "L3wi0o7HMC4",
+        "title": "Celebrating Earth Month - Official Clip"
+      },
+      {
+        "ytId": "zrTy87bKgpI",
+        "title": "Wall•E and the Challenges of Courtship & Dating"
+      }
+    ]
+  }
+}

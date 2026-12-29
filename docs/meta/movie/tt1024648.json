@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1024648",
+    "type": "movie",
+    "name": "Argo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/j1sBm1fZUhlFW5Qe0238H1LjDwA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iVk4mVKwNE66JbBcoDwcYFvuUXM.jpg",
+    "releaseInfo": "2012",
+    "description": "Irán, año 1979. Cuando la embajada de los Estados Unidos en Teherán es ocupada por seguidores del Ayatolá Jomeini para pedir la extradición del Sha de Persia, la CIA y el gobierno canadiense organizaron una operación para rescatar a seis diplomáticos estadounidenses que se habían refugiado en la casa del embajador de Canadá. Con este fin se recurrió a un experto en rescatar rehenes y se preparó el escenario para el rodaje de una película de ciencia-ficción, de título \"Argo\", en la que participaba un equipo de cazatalentos de Hollywood. La misión: ir a Teherán y hacer pasar a los diplomáticos por un equipo de filmación canadiense para traerlos de vuelta a casa.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1024648",
+    "trailers": [
+      {
+        "source": "bHlYB-Gs7Mk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Argo",
+        "description": "ARGO : LO QUE OCURRIÓ EN REALIDAD (Testimonial subtitulado al español)"
+      },
+      {
+        "source": "Ou2JnNCys10",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "ARGO - Tráiler Oficial en español HD"
+      },
+      {
+        "source": "3RrtxIci4T0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "T29kIOXpj6o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 1"
+      },
+      {
+        "source": "bsIq1TtlP18",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "30 Second TV Spot - Own Argo February 19"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bHlYB-Gs7Mk",
+        "title": "Making Of — Argo",
+        "description": "ARGO : LO QUE OCURRIÓ EN REALIDAD (Testimonial subtitulado al español)"
+      },
+      {
+        "ytId": "Ou2JnNCys10",
+        "title": "ARGO - Tráiler Oficial en español HD"
+      },
+      {
+        "ytId": "3RrtxIci4T0",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "T29kIOXpj6o",
+        "title": "Official Trailer 1"
+      },
+      {
+        "ytId": "bsIq1TtlP18",
+        "title": "30 Second TV Spot - Own Argo February 19"
+      }
+    ]
+  }
+}

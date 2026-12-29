@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0816711",
+    "type": "movie",
+    "name": "Guerra Mundial Z",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/a8ogjWFd0QS6BzBkzfDMWukc26i.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kg2FOT2Oe5PSCgs3L4vLel6B7ck.jpg",
+    "releaseInfo": "2013",
+    "description": "Cuando el mundo comienza a ser invadido por una legión de muertos vivientes, Gerry Lane, un experto investigador de las Naciones Unidas, intentará evitar el fin de la civilización en una carrera contra el tiempo y el destino. La destrucción a la que se ve sometida la raza humana lo lleva a recorrer el mundo entero buscando la solución para frenar esa horrible epidemia.",
+    "genres": [
+      "Acción",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0816711",
+    "trailers": [
+      {
+        "source": "lZU-T4De6LM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guerra Mundial Z",
+        "description": "Asi se hizo GUERRA MUNDIAL Z (Making Of subtitulado al español)"
+      },
+      {
+        "source": "DR_0_v6CB_k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Guerra Mundial Z - Trailer 2 en español HD"
+      },
+      {
+        "source": "TvRCQM2HrXs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Movie Trailer 2"
+      },
+      {
+        "source": "slfrrjPndV4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Movie Trailer"
+      },
+      {
+        "source": "SkuxwLgds_U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Brad Pitt Escapes a Zombie Outbreak in New York City"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lZU-T4De6LM",
+        "title": "Making Of — Guerra Mundial Z",
+        "description": "Asi se hizo GUERRA MUNDIAL Z (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "DR_0_v6CB_k",
+        "title": "Guerra Mundial Z - Trailer 2 en español HD"
+      },
+      {
+        "ytId": "TvRCQM2HrXs",
+        "title": "Official Movie Trailer 2"
+      },
+      {
+        "ytId": "slfrrjPndV4",
+        "title": "Official Movie Trailer"
+      },
+      {
+        "ytId": "SkuxwLgds_U",
+        "title": "Brad Pitt Escapes a Zombie Outbreak in New York City"
+      }
+    ]
+  }
+}

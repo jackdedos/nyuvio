@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0098321",
+    "type": "movie",
+    "name": "Terminator 2 (Shocking Dark)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4zMpPuPnPHUbQdt53B8E7GlDW71.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/b4oyUTJzHQ4Q2CNoDYtvFJkm29q.jpg",
+    "releaseInfo": "1989",
+    "description": "Año 2020. En Venecia, la situación es crítica. Una nube tóxica se ha asentado sobre la ciudad y poco a poco está destruyendo cualquier forma de vida. El Gobierno ha ordenado la evacuación de los supervivientes. Ahora, Venecia es una ciudad muerta. La acción se traslada a los intrincados laberintos del subsuelo veneciano. El Refugio 65, encargado del estudio de nuevas formas de vida, ha sido atacado de forma misteriosa. La importancia de los estudios que allí se realizan provoca la inmediata preparación de un equipo de rescate, formado por un grupo de soldados de élite de la Fuerza MEGA.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Terror"
+    ],
+    "imdbRating": "4.5",
+    "imdb_id": "tt0098321",
+    "trailers": [
+      {
+        "source": "E4M7KrlLpQ8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Terminator 2 (Shocking Dark)",
+        "description": "Asi se hizo TERMINATOR 2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wds0vLq8i1E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Shocking Dark ≣ 1989 ≣ Trailer"
+      },
+      {
+        "source": "gI_hkwuYm5w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Shocking Dark - Trailer (HD Recreation)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "E4M7KrlLpQ8",
+        "title": "Making Of — Terminator 2 (Shocking Dark)",
+        "description": "Asi se hizo TERMINATOR 2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wds0vLq8i1E",
+        "title": "Shocking Dark ≣ 1989 ≣ Trailer"
+      },
+      {
+        "ytId": "gI_hkwuYm5w",
+        "title": "Shocking Dark - Trailer (HD Recreation)"
+      }
+    ]
+  }
+}

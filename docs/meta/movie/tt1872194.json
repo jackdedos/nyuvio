@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt1872194",
+    "type": "movie",
+    "name": "El juez",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jx7hoRR16VKitQLaDQc55YvmJ2D.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9W02KZYKLoINpqpJ2yv8ATxR1AK.jpg",
+    "releaseInfo": "2014",
+    "description": "Hank Palmer, un importante abogado, regresa a su hogar tras la muerte de su madre. Se entera entonces de que su padre, que es el juez del pueblo y de quien está distanciado, es sospechoso de haber cometido un crimen. Su decisión de investigar el caso lo lleva poco a poco a restablecer con los suyos una relación que estaba rota.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1872194",
+    "trailers": [
+      {
+        "source": "FM84LMxlpnc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El juez",
+        "description": "Asi se hizo EL JUEZ (2014) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "nxIKHBxQJ6w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El juez (2014) Trailer subtitulado - Robert Downey Jr., Robert Duvall, Billy Bob Thorton."
+      },
+      {
+        "source": "ZBvK6ni97W8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Judge - Official Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FM84LMxlpnc",
+        "title": "Making Of — El juez",
+        "description": "Asi se hizo EL JUEZ (2014) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "nxIKHBxQJ6w",
+        "title": "El juez (2014) Trailer subtitulado - Robert Downey Jr., Robert Duvall, Billy Bob Thorton."
+      },
+      {
+        "ytId": "ZBvK6ni97W8",
+        "title": "The Judge - Official Trailer [HD]"
+      }
+    ]
+  }
+}

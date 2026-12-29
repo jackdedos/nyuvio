@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0155776",
+    "type": "movie",
+    "name": "Caramelo asesino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yUdkn57AcZJCBiO74D9xQYq99Bm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kRsJiPpSgkU50dJOmXlF6daiJE8.jpg",
+    "releaseInfo": "1999",
+    "description": "Tres de las más populares estudiantes del Instituto Reagan matan accidentalmente a la reina del baile de graduación con un caramelo. La broma de cumpleaños se convierte en una tragedia que es descubierta por la empollona de la clase. Para evitar que les delate, la convertirán en la jefa del grupo. Comedia que parodia los filmes de terror ambientados en las High Schools americanas.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0155776",
+    "trailers": [
+      {
+        "source": "8MTlHm7s77U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Caramelo asesino",
+        "description": "Asi se hizo CARAMELO ASESINO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ascDz9SZ-uI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jawbreaker (1999) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8MTlHm7s77U",
+        "title": "Making Of — Caramelo asesino",
+        "description": "Asi se hizo CARAMELO ASESINO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ascDz9SZ-uI",
+        "title": "Jawbreaker (1999) Original Trailer [HD]"
+      }
+    ]
+  }
+}

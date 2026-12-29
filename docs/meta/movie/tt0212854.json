@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "id": "tt0212854",
+    "type": "movie",
+    "name": "Celos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rNAmBXFjXin4wW8C0jNrb899Rr8.jpg",
+    "releaseInfo": "1999",
+    "description": "Todo parece ir bien entre Carmen y Antonio, que estan a punto de contraer matrimonio, hasta que Antonio descubre accidentalmente una foto de su novia con otro hombre. Aunque ella y sus amigos quieran quitarle importancia, el desasosiego de Antonio se desata, desconfiando de cualquier acto, frase o gesto de Carmen. Abocado al enfrentamiento entre el amor que siente por ella y la necesidad de conocer su pasado, acabara dominado por la obsesion enfermiza que dominara todos sus actos: los celos.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0212854",
+    "trailers": [
+      {
+        "source": "i7PZBe6_MJs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Celos",
+        "description": "Asi se hizo CELOS de Vicente Aranda (Making Of en castellano)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "i7PZBe6_MJs",
+        "title": "Making Of — Celos",
+        "description": "Asi se hizo CELOS de Vicente Aranda (Making Of en castellano)"
+      }
+    ]
+  }
+}

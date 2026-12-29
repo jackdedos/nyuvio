@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt7321356",
+    "type": "movie",
+    "name": "Tiempo después",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9lg0IyG4MuvgJMFUEuw8cuIX1KR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xjuXNabmOUQwOMEDsMEiXkZY8Lm.jpg",
+    "releaseInfo": "2018",
+    "description": "Planeta Tierra, 9177. Los restos de la humanidad viven en un entorno postapocalíptico dividido en sólo dos clases sociales: el rey gobernante y los oligarcas que habitan el Edificio Representativo y los pobres del mundo que sobreviven a duras penas en los barrios marginales construidos a su alrededor.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt7321356",
+    "trailers": [
+      {
+        "source": "5gxAUYjnFfU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tiempo después",
+        "description": "Asi se hizo TIEMPO DESPUES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "FpM8qNeiFAc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial"
+      },
+      {
+        "source": "XWmt2YnlLEw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo tráiler oficial #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5gxAUYjnFfU",
+        "title": "Making Of — Tiempo después",
+        "description": "Asi se hizo TIEMPO DESPUES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "FpM8qNeiFAc",
+        "title": "Tráiler oficial"
+      },
+      {
+        "ytId": "XWmt2YnlLEw",
+        "title": "Nuevo tráiler oficial #2"
+      }
+    ]
+  }
+}

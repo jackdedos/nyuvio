@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1259528",
+    "type": "movie",
+    "name": "Juego de ladrones: El atraco perfecto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cCatppK0mMR7DBfnFJC7vF8kdut.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gQEfeFzEDhvz1YB3JXU2yUZspmH.jpg",
+    "releaseInfo": "2018",
+    "description": "Todos los días, el banco de la Reserva Federal de Los Ángeles saca de la circulación 120 millones de dólares en efectivo. Un grupo de experimentados ladrones planea su gran atraco final: robar esos 120 millones, pero el departamento del Sheriff de Los Ángeles, la brigada más temida de la ciudad liderada por 'El gran Nick', no está dispuesto a ponérselo fácil.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1259528",
+    "trailers": [
+      {
+        "source": "JFqxDKN2DCk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Juego de ladrones: El atraco perfecto",
+        "description": "Asi se hizo JUEGO DE LADRONES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "bEJfSCOTZiY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "JUEGO DE LADRONES - 6 DE ABRIL EN CINES - TV spot \"HEIST\""
+      },
+      {
+        "source": "CZkUlNwiEBY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Final Trailer"
+      },
+      {
+        "source": "HusPt_1-qto",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "DnCKpbUf1N8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Home Video Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JFqxDKN2DCk",
+        "title": "Making Of — Juego de ladrones: El atraco perfecto",
+        "description": "Asi se hizo JUEGO DE LADRONES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "bEJfSCOTZiY",
+        "title": "JUEGO DE LADRONES - 6 DE ABRIL EN CINES - TV spot \"HEIST\""
+      },
+      {
+        "ytId": "CZkUlNwiEBY",
+        "title": "Official Final Trailer"
+      },
+      {
+        "ytId": "HusPt_1-qto",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "DnCKpbUf1N8",
+        "title": "Home Video Trailer"
+      }
+    ]
+  }
+}

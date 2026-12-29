@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt3416742",
+    "type": "movie",
+    "name": "Lo que hacemos en las sombras",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zMpZYL0lVgLCYyOVGekaZC0bUtv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/utjThRtcnsj0GrDwNudjGdfmHfq.jpg",
+    "releaseInfo": "2014",
+    "description": "Viago, Deacon y Vladislav son tres vampiros que comparten piso en Nueva Zelanda. Hacen lo posible por adaptarse a la sociedad moderna: pagan el alquiler, se reparten las tareas domésticas e intentan que les inviten a entrar en los clubs. Una vida normal, salvo por una pequeña diferencia: son inmortales y tienen que alimentarse de sangre humana. Cuando su compañero del sótano, Petyr, convierte en vampiro a Nick, nuestros protagonistas deberán enseñarle como funciona todo en su recién estrenada vida eterna.",
+    "genres": [
+      "Comedia",
+      "Terror"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt3416742",
+    "trailers": [
+      {
+        "source": "DBN8s2-23EA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lo que hacemos en las sombras",
+        "description": "Asi se hizo LO QUE HACEMOS EN LAS SOMBRAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "WBly4AfHc3c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "What We Do in the Shadows Movie Trailer"
+      },
+      {
+        "source": "IAZEWtyhpes",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "MRdYtDSo8ME",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip - Cradle Snatcher"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DBN8s2-23EA",
+        "title": "Making Of — Lo que hacemos en las sombras",
+        "description": "Asi se hizo LO QUE HACEMOS EN LAS SOMBRAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "WBly4AfHc3c",
+        "title": "What We Do in the Shadows Movie Trailer"
+      },
+      {
+        "ytId": "IAZEWtyhpes",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "MRdYtDSo8ME",
+        "title": "Official Clip - Cradle Snatcher"
+      }
+    ]
+  }
+}

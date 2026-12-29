@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0347149",
+    "type": "movie",
+    "name": "El castillo ambulante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p8EARnEw8KPZzlZg3vkseYVMczu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
+    "releaseInfo": "2004",
+    "description": "Sophie, una joven sobre la que pesa una horrible maldición que le confiere el aspecto de una anciana, decide pedir ayuda al mago Howl, que vive en un castillo ambulante, pero tal vez sea Howl quien necesite la ayuda de Sophie.",
+    "genres": [
+      "Fantasía",
+      "Animación",
+      "Aventura"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt0347149",
+    "trailers": [
+      {
+        "source": "REY9b-1ARTY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El castillo ambulante",
+        "description": "Asi se hizo EL CASTILLO AMBULANTE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ARCQf2CEr8k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary Trailer"
+      },
+      {
+        "source": "2x5SejvTMeA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer [Subtitled]"
+      },
+      {
+        "source": "0YNhAf4qxLg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ghibli Fest 2023 Trailer"
+      },
+      {
+        "source": "x4vLJlWmIN8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ghibli Fest 2023 :30 Sec Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "REY9b-1ARTY",
+        "title": "Making Of — El castillo ambulante",
+        "description": "Asi se hizo EL CASTILLO AMBULANTE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ARCQf2CEr8k",
+        "title": "20th Anniversary Trailer"
+      },
+      {
+        "ytId": "2x5SejvTMeA",
+        "title": "Official Trailer [Subtitled]"
+      },
+      {
+        "ytId": "0YNhAf4qxLg",
+        "title": "Ghibli Fest 2023 Trailer"
+      },
+      {
+        "ytId": "x4vLJlWmIN8",
+        "title": "Ghibli Fest 2023 :30 Sec Trailer"
+      }
+    ]
+  }
+}

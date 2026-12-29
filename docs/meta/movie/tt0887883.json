@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0887883",
+    "type": "movie",
+    "name": "Quemar después de leer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hj9AXByN0BHlO2iGdJ8y3YwzYuV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dGaV9hfxztBIaCs0MsMlamRw9hC.jpg",
+    "releaseInfo": "2008",
+    "description": "Ozzie Cox es un agente de la CIA que está escribiendo sus memorias en un CD, pero su mujer se lo roba y va a parar a manos de los empleados de un gimnasio, que no son muy listos, pero que intentan chantajear a Cox. La CIA, naturalmente, interviene en el asunto, que se complica cuando el empleado del gimnasio (Pitt) se encuentra con el amante de la mujer de Cox. Basada en la novela \"Burn Before Reading: Presidents, CIA Directors, and Secret Intelligence\" del ex jefe de la CIA Stansfield Turner.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0887883",
+    "trailers": [
+      {
+        "source": "fu18TM6vivI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Quemar después de leer",
+        "description": "Kitustrailers : QUEMAR DESPUES DE LEER (Making Of Subtitulado en Español)"
+      },
+      {
+        "source": "mSO4EUYNWTs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Quemar despues de leer - Trailer Español HD"
+      },
+      {
+        "source": "jksnxStXol0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "yAZq6GinJ0k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Osborne Cox Finds an Intruder"
+      },
+      {
+        "source": "EhRfLPTWzBY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Online Dating Is Hard"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fu18TM6vivI",
+        "title": "Making Of — Quemar después de leer",
+        "description": "Kitustrailers : QUEMAR DESPUES DE LEER (Making Of Subtitulado en Español)"
+      },
+      {
+        "ytId": "mSO4EUYNWTs",
+        "title": "Quemar despues de leer - Trailer Español HD"
+      },
+      {
+        "ytId": "jksnxStXol0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "yAZq6GinJ0k",
+        "title": "Osborne Cox Finds an Intruder"
+      },
+      {
+        "ytId": "EhRfLPTWzBY",
+        "title": "Online Dating Is Hard"
+      }
+    ]
+  }
+}

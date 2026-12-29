@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0414982",
+    "type": "movie",
+    "name": "Destino final 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3PEVkIBOii1fxQxaQ0iKODGnBUp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nSV1NIAK0Sp5dM1oiobtqbJ8Jrv.jpg",
+    "releaseInfo": "2006",
+    "description": "Una estudiante del instituto tiene una premonición sobre una tragedia en un parque de atracciones local, por lo que decide no montarse en una montaña rusa que presiente va a descarrilar...",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0414982",
+    "trailers": [
+      {
+        "source": "HNDthXgd0sw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Destino final 3 (Parte 1/2)",
+        "description": "Asi se hizo DESTINO FINAL 3 - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "HQ034uw-JyU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Destino final 3 (Parte 2/2)",
+        "description": "Asi se hizo DESTINO FINAL 3 - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ttgUq963nFc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "MqFoZhjwy3Q",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Deadly Roller Coaster Malfunction"
+      },
+      {
+        "source": "xTnsoCWkLJs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Girls Vs. Tanning Beds"
+      },
+      {
+        "source": "9kEPEzUgVKE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Next stop, death..."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HNDthXgd0sw",
+        "title": "Making Of — Destino final 3 (Parte 1/2)",
+        "description": "Asi se hizo DESTINO FINAL 3 - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "HQ034uw-JyU",
+        "title": "Making Of — Destino final 3 (Parte 2/2)",
+        "description": "Asi se hizo DESTINO FINAL 3 - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ttgUq963nFc",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "MqFoZhjwy3Q",
+        "title": "Deadly Roller Coaster Malfunction"
+      },
+      {
+        "ytId": "xTnsoCWkLJs",
+        "title": "Girls Vs. Tanning Beds"
+      },
+      {
+        "ytId": "9kEPEzUgVKE",
+        "title": "Next stop, death..."
+      }
+    ]
+  }
+}

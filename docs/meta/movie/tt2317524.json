@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt2317524",
+    "type": "movie",
+    "name": "12 trampas 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9vPqEwaYU1uV94YXW1ejktuCpQc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uLFfEoBQGFYUUakNFHowddAArzV.jpg",
+    "releaseInfo": "2013",
+    "description": "Nick Malloy (Randy Orton) da vida a un técnico de emergencias médicas (EMT), que se ve envuelto en un vengativo juego compuesto por 12 peligrosas trampas. Con poco tiempo disponible, el paramédico deberá salvar la vida de su mujer en este peligroso juego. Secuela de la película protagonizada en el año 2009 por John Cena.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt2317524",
+    "trailers": [
+      {
+        "source": "dxB03Or6FpE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 12 trampas 2",
+        "description": "Asi se hizo 12 TRAMPAS 2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "4wJghQ_nq2I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "12 Rounds 2 (Reloaded) Official Full Trailer 2013 Starring Randy Orton - [HD720p]"
+      },
+      {
+        "source": "-rJ8yYQsJxo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "12 Rounds: Reloaded [Trailer 2013]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dxB03Or6FpE",
+        "title": "Making Of — 12 trampas 2",
+        "description": "Asi se hizo 12 TRAMPAS 2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "4wJghQ_nq2I",
+        "title": "12 Rounds 2 (Reloaded) Official Full Trailer 2013 Starring Randy Orton - [HD720p]"
+      },
+      {
+        "ytId": "-rJ8yYQsJxo",
+        "title": "12 Rounds: Reloaded [Trailer 2013]"
+      }
+    ]
+  }
+}

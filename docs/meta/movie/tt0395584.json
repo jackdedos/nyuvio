@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0395584",
+    "type": "movie",
+    "name": "Los renegados del diablo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lbh1bkZP5432dsgLAaBEH83Hz5i.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9KSHPqUqibjgxetBfHvpAYvPUnf.jpg",
+    "releaseInfo": "2005",
+    "description": "Continuación de \"la casa de los 1000 cadaveres\". Una historia de asesinatos, locura y venganza. Los Firefly, la familia de homicidas, emprenden una sangrienta huida escapando de un sheriff con sed de venganza.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Crimen"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0395584",
+    "trailers": [
+      {
+        "source": "g3lNDAGk7AM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los renegados del diablo (Diario de rodaje, Parte 1/4)",
+        "description": "Diario de rodaje de LOS RENEGADOS DEL DIABLO Parte 1/4 (Subtitulado al español)"
+      },
+      {
+        "source": "8YBZTC0qge4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los renegados del diablo (Diario de rodaje, Parte 2/4)",
+        "description": "Diario de rodaje de LOS RENEGADOS DEL DIABLO Parte 2/4 (Subtitulado al español)"
+      },
+      {
+        "source": "ZdXibwo_fH0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los renegados del diablo (Diario de rodaje, Parte 3/4)",
+        "description": "Diario de rodaje de LOS RENEGADOS DEL DIABLO Parte 3/4 (Subtitulado al español)"
+      },
+      {
+        "source": "Edv4ZH98AGU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los renegados del diablo (Diario de rodaje, Parte 4/4)",
+        "description": "Diario de rodaje de LOS RENEGADOS DEL DIABLO Parte 4/4 (Subtitulado al español)"
+      },
+      {
+        "source": "06I1NTQfkwk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los renegados del diablo (Subtitulado)",
+        "description": "Asi se hizo LOS RENEGADOS DEL DIABLO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "iWCKTCobH38",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "20th Anniversary Spot"
+      },
+      {
+        "source": "rK6HXh9zRdU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g3lNDAGk7AM",
+        "title": "Making Of — Los renegados del diablo (Diario de rodaje, Parte 1/4)",
+        "description": "Diario de rodaje de LOS RENEGADOS DEL DIABLO Parte 1/4 (Subtitulado al español)"
+      },
+      {
+        "ytId": "8YBZTC0qge4",
+        "title": "Making Of — Los renegados del diablo (Diario de rodaje, Parte 2/4)",
+        "description": "Diario de rodaje de LOS RENEGADOS DEL DIABLO Parte 2/4 (Subtitulado al español)"
+      },
+      {
+        "ytId": "ZdXibwo_fH0",
+        "title": "Making Of — Los renegados del diablo (Diario de rodaje, Parte 3/4)",
+        "description": "Diario de rodaje de LOS RENEGADOS DEL DIABLO Parte 3/4 (Subtitulado al español)"
+      },
+      {
+        "ytId": "Edv4ZH98AGU",
+        "title": "Making Of — Los renegados del diablo (Diario de rodaje, Parte 4/4)",
+        "description": "Diario de rodaje de LOS RENEGADOS DEL DIABLO Parte 4/4 (Subtitulado al español)"
+      },
+      {
+        "ytId": "06I1NTQfkwk",
+        "title": "Making Of — Los renegados del diablo (Subtitulado)",
+        "description": "Asi se hizo LOS RENEGADOS DEL DIABLO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "iWCKTCobH38",
+        "title": "20th Anniversary Spot"
+      },
+      {
+        "ytId": "rK6HXh9zRdU",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

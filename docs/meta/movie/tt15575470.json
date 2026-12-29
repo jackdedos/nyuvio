@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt15575470",
+    "type": "movie",
+    "name": "Project Wolf Hunting",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/op2y1gvqKhAh4yAPLwc4PlX3XRv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mIW7eFxHnNqlwKwKWb6dpVjmHao.jpg",
+    "releaseInfo": "2022",
+    "description": "Septiembre de 2021. Un grupo de peligrosos delincuentes coreanos tiene que ser trasladado en un buque de carga de Manila a Busán. Los acompañan a bordo el capitán de la policía coreana Suk-woo y otros 22 detectives experimentados, cada uno con al menos 10 años de experiencia investigando crímenes violentos. Pronto, la prisión flotante abandona el puerto y comienza su camino hacia Corea. Los prisioneros están fuertemente custodiados y todo está tranquilo a bordo hasta que los criminales inician un motín.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Terror",
+      "Crimen"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt15575470",
+    "trailers": [
+      {
+        "source": "ySw1pwKKdV4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Project Wolf Hunting (Featurette)",
+        "description": "Asi se hizo PROJECT WOLF HUNTING (Featurette subtitulada al español)"
+      },
+      {
+        "source": "IhBoGgwqC6E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Project Wolf Hunting - Tráiler español"
+      },
+      {
+        "source": "GQFBQavlYG0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      },
+      {
+        "source": "bl4N4s2sWhg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "woDdVZzRPWA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ySw1pwKKdV4",
+        "title": "Making Of — Project Wolf Hunting (Featurette)",
+        "description": "Asi se hizo PROJECT WOLF HUNTING (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "IhBoGgwqC6E",
+        "title": "Project Wolf Hunting - Tráiler español"
+      },
+      {
+        "ytId": "GQFBQavlYG0",
+        "title": "UK Trailer"
+      },
+      {
+        "ytId": "bl4N4s2sWhg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "woDdVZzRPWA",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

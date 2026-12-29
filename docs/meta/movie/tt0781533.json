@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0781533",
+    "type": "movie",
+    "name": "Yo soy la Juani",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vVXnFjjiboNHsN9aE7Qy7K1k9k.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lpQRURy8Jja7WMLiU2pwG3QwovF.jpg",
+    "releaseInfo": "2006",
+    "description": "Juani, una adolescente del extrarradio, tiene problemas en su casa y discute con su novio; no hay quien le aguante. Están juntos desde los quince años, sus celos y sus indecisiones son insoportables. Juani explota, lo deja y decide hacer todo lo que no ha hecho mientras ha estado perdiendo el tiempo con él. Harta de conformarse y de tanta tontería, lo que ella quiere es ir adelante y triunfar en esta vida. Va a ser actriz y que nadie lo dude porque lo conseguirá, que quede muy claro, ella es la Juani y la Juani es lo más.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0781533",
+    "trailers": [
+      {
+        "source": "rcwIjwjVhIg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Yo soy la Juani",
+        "description": "Asi se hizo YO SOY LA JUANI (Making Of)"
+      },
+      {
+        "source": "7JfSJo9Oc14",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Yo soy la Juani -Trailer-"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rcwIjwjVhIg",
+        "title": "Making Of — Yo soy la Juani",
+        "description": "Asi se hizo YO SOY LA JUANI (Making Of)"
+      },
+      {
+        "ytId": "7JfSJo9Oc14",
+        "title": "Yo soy la Juani -Trailer-"
+      }
+    ]
+  }
+}

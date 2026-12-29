@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0088323",
+    "type": "movie",
+    "name": "La historia interminable",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rXAJUv3QfGxIEo8pVAjRPS58paB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rKmOe5pb5a6P1HmQAzpRw20gORp.jpg",
+    "releaseInfo": "1984",
+    "description": "Bastián Baltasar Bux es un niño de once años que descubre en una antigua librería un libro titulado “La historia interminable”, el cual posee poderes mágicos. Esa magia hace que el mismo Bastián se convierta en un héroe de esa historia que parece no terminarse nunca, en la que se unirá a Atreyu, otro niño, con el objetivo de salvar al mundo de fantasía.Escondido en el desván de su colegio, Bastián devora durante las horas de clase este enigmático libro, que relata la destrucción de todo un mundo lleno de fantasía. Una especie de \"Nada\" misteriosa destruye todo el país y a todas las criaturas que lo habitan. A medida que avanza en su lectura, Bastián se da cuenta de que la salvación de Fantasía depende de él; de que consiga entrar en el libro.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Familia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0088323",
+    "trailers": [
+      {
+        "source": "w7c1pef14jI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La historia interminable (Parte 1/2)",
+        "description": "Asi se hizo LA HISTORIA INTERMINABLE - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1Vq0HmzT6KY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La historia interminable (Parte 2/2)",
+        "description": "Asi se hizo LA HISTORIA INTERMINABLE - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "uR39ff-jXMI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Historia Interminable (Trailer español)"
+      },
+      {
+        "source": "ToUgsvlsemo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "40th Anniversary Limited Edition 4K Trailer"
+      },
+      {
+        "source": "YKGYgFPAP14",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "p_ynN-rL4hI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "40th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "w7c1pef14jI",
+        "title": "Making Of — La historia interminable (Parte 1/2)",
+        "description": "Asi se hizo LA HISTORIA INTERMINABLE - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1Vq0HmzT6KY",
+        "title": "Making Of — La historia interminable (Parte 2/2)",
+        "description": "Asi se hizo LA HISTORIA INTERMINABLE - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "uR39ff-jXMI",
+        "title": "La Historia Interminable (Trailer español)"
+      },
+      {
+        "ytId": "ToUgsvlsemo",
+        "title": "40th Anniversary Limited Edition 4K Trailer"
+      },
+      {
+        "ytId": "YKGYgFPAP14",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "p_ynN-rL4hI",
+        "title": "40th Anniversary Spot"
+      }
+    ]
+  }
+}

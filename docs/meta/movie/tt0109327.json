@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0109327",
+    "type": "movie",
+    "name": "Juego mortal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qI1gk1pSWYKnQnlR8v6sC03hiQR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uu2AafsWp6sovE8OHYqXpudGRwU.jpg",
+    "releaseInfo": "1994",
+    "description": "Un joven de 16 años, de carácter fantasioso y muy aficionado a los videojuegos consigue un CD-ROM interactivo de realidad virtual que le promete dar la experiencia más terrorífica de su vida.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0109327",
+    "trailers": [
+      {
+        "source": "uOtt8x9412s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Juego mortal",
+        "description": "Asi se hizo JUEGO MORTAL (BRAINSCAN) (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "CJwuX3m1Bcs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Au9BrDtsMcY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      },
+      {
+        "source": "GYSFDcveyYo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Bargain Between Friends"
+      },
+      {
+        "source": "K0fQkEHkmus",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Trickster Enters"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uOtt8x9412s",
+        "title": "Making Of — Juego mortal",
+        "description": "Asi se hizo JUEGO MORTAL (BRAINSCAN) (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "CJwuX3m1Bcs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Au9BrDtsMcY",
+        "title": "TV Spot"
+      },
+      {
+        "ytId": "GYSFDcveyYo",
+        "title": "A Bargain Between Friends"
+      },
+      {
+        "ytId": "K0fQkEHkmus",
+        "title": "The Trickster Enters"
+      }
+    ]
+  }
+}

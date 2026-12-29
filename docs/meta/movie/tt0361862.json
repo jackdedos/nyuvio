@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0361862",
+    "type": "movie",
+    "name": "El maquinista",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2z6jtS2dVTbM73USNEewBh7kwX3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hi3lxLd93iKwCmVAfhMV9m1k2jr.jpg",
+    "releaseInfo": "2004",
+    "description": "Trevor Reznik, un empleado de una fábrica, padece desde hace tiempo un grave problema de insomnio, un mal que él esconde y que le provoca serias alucinaciones. Trevor no duerme desde hace un año. La fatiga le ha comportado un horrible deterioro de su condición física y su salud mental. Repelidos por su aspecto físico, sus compañeros de trabajo primero le evitan, y después se volverán contra él cuando uno de ellos pierde un brazo en un incidente en el que Trevor se ve involucrado.",
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0361862",
+    "trailers": [
+      {
+        "source": "8Fk0ncF_4M4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El maquinista",
+        "description": "Como CHRISTIAN BALE se adelgazó para EL MAQUINISTA (Making Of con doblaje en castellano)"
+      },
+      {
+        "source": "AGtIn8tkK2Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL MAQUINISTA (Trailer español)"
+      },
+      {
+        "source": "7HPT9006wT8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Machinist (2004) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8Fk0ncF_4M4",
+        "title": "Making Of — El maquinista",
+        "description": "Como CHRISTIAN BALE se adelgazó para EL MAQUINISTA (Making Of con doblaje en castellano)"
+      },
+      {
+        "ytId": "AGtIn8tkK2Q",
+        "title": "EL MAQUINISTA (Trailer español)"
+      },
+      {
+        "ytId": "7HPT9006wT8",
+        "title": "The Machinist (2004) Trailer"
+      }
+    ]
+  }
+}

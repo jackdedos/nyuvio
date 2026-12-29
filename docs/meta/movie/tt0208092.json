@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0208092",
+    "type": "movie",
+    "name": "Snatch. Cerdos y diamantes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ziWecvSRGjqeNKPx3kMqlYwssDo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/32V4uHVRU2fbDsQl1dsYsZm3uba.jpg",
+    "releaseInfo": "2000",
+    "description": "Franky es una ladrón de diamantes que tiene que entregar una enorme pieza a su jefe Avi, pero en el camino es tentado por Boris para apostar en un combate ilegal de boxeo. En realidad, es una trampa para atracarle por lo que, cuando Avi se entera, contrata a Tony para encontrar a Franky y el diamante. Pronto se descubre el triste destino de Franky, y la caza y captura de la gema desaparecida lleva a todo el mundo a un juego de locos que corre el riesgo de descontrolarse, donde el engaño, el chantaje y el fraude se mezclan de forma sangrienta con perros, diamantes, boxeadores y gran variedad de armas en una caótica merienda de negros.",
+    "genres": [
+      "Crimen",
+      "Comedia"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0208092",
+    "trailers": [
+      {
+        "source": "1vGeB5ZDsYk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Snatch. Cerdos y diamantes",
+        "description": "Asi se hizo SNATCH (CERDOS Y DIAMANTES) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "IXYy07RTMnI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Snatch Cerdos y Diamantes trailer español."
+      },
+      {
+        "source": "ni4tEtuTccc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Snatch (2000) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1vGeB5ZDsYk",
+        "title": "Making Of — Snatch. Cerdos y diamantes",
+        "description": "Asi se hizo SNATCH (CERDOS Y DIAMANTES) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "IXYy07RTMnI",
+        "title": "Snatch Cerdos y Diamantes trailer español."
+      },
+      {
+        "ytId": "ni4tEtuTccc",
+        "title": "Snatch (2000) - Trailer"
+      }
+    ]
+  }
+}

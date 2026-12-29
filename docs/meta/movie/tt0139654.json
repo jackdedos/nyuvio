@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0139654",
+    "type": "movie",
+    "name": "Training Day (Día de entrenamiento)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nagh5PjkfBnDf5SKXyHupWu4yod.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nuO8o9ltxhI7AZQxePavEZ4TyHa.jpg",
+    "releaseInfo": "2001",
+    "description": "Todos los días, en las calles de las zonas urbanas deprimidas de los Estados Unidos se libra una guerra; una guerra entre residentes, traficantes de droga y los que han jurado proteger a unos de los otros. Esta guerra tiene sus víctimas y sus verdugos, y una de sus figuras más importantes es el sargento Alonzo Harris, un agente de narcóticos con 13 años de experiencia cuyos discutibles métodos hacen difusa la línea entre la legalidad y la corrupción. Jake Hoyt, un joven policía recién asignado a narcóticos, comienza sus rondas a las órdenes de Alonzo para aprender de él.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0139654",
+    "trailers": [
+      {
+        "source": "KTFeKP5c1AI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Training Day (Día de entrenamiento)",
+        "description": "Asi se hizo TRAINING DAY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "VQ-SCoyUwfg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "CKxKB3IFdIs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "OaHSdpNirPc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "1-wOKy45o9o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KTFeKP5c1AI",
+        "title": "Making Of — Training Day (Día de entrenamiento)",
+        "description": "Asi se hizo TRAINING DAY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "VQ-SCoyUwfg",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "CKxKB3IFdIs",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "OaHSdpNirPc",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "1-wOKy45o9o",
+        "title": "Original Theatrical Trailer 2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0195685",
+    "type": "movie",
+    "name": "Erin Brockovich",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4WiaVbWcRhVItfJc5ZNQUwJwigZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3HmLKhahTxX2ALTWlagr92pZrU7.jpg",
+    "releaseInfo": "2000",
+    "description": "Erin Brockovich es una madre soltera que consigue un puesto de trabajo en un pequeño despacho de abogados. Su personalidad poco convencional hará que sus comienzos no sean demasiado alentadores, pero todo cambiará cuando decida investigar el extraño caso de unos clientes que padecen una sospechosa enfermedad.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0195685",
+    "trailers": [
+      {
+        "source": "NfPL_xsW6pE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Erin Brockovich",
+        "description": "Asi se hizo ERIN BROCKOVICH (Making Of subtitulado en castellano) INCLUYE LA VERDADERA HISTORIA"
+      },
+      {
+        "source": "RpuxO0EBa0o",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Life Changing Settlement"
+      },
+      {
+        "source": "jjqUUxIy_yk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Erin Brockovich (2000) Official Trailer - Steven Soderbergh, Julia Roberts"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NfPL_xsW6pE",
+        "title": "Making Of — Erin Brockovich",
+        "description": "Asi se hizo ERIN BROCKOVICH (Making Of subtitulado en castellano) INCLUYE LA VERDADERA HISTORIA"
+      },
+      {
+        "ytId": "RpuxO0EBa0o",
+        "title": "Life Changing Settlement"
+      },
+      {
+        "ytId": "jjqUUxIy_yk",
+        "title": "Erin Brockovich (2000) Official Trailer - Steven Soderbergh, Julia Roberts"
+      }
+    ]
+  }
+}

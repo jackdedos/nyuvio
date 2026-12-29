@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt1704573",
+    "type": "movie",
+    "name": "Bernie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rW5CetooG545jpkPNpD4FjFAXfe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gLr8DBGveOCJAS469GnWTRSXsP9.jpg",
+    "releaseInfo": "2012",
+    "description": "En Carthage, un pueblo de Texas, Bernie Tiede (Jack Black), un enterrador muy querido por toda la gente del pueblo, se hace amigo de una rica y malvada viuda (Shirley McLaine).",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1704573",
+    "trailers": [
+      {
+        "source": "3wMEX3oFbSc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bernie",
+        "description": "Asi se hizo BERNIE con Jack Black (Making Of subtitulado en español)"
+      },
+      {
+        "source": "pQ5YN5epsaw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "_cVC5k561GM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bernie - Trailer"
+      },
+      {
+        "source": "Ktvt1o1LKtE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Art Festival"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3wMEX3oFbSc",
+        "title": "Making Of — Bernie",
+        "description": "Asi se hizo BERNIE con Jack Black (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "pQ5YN5epsaw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "_cVC5k561GM",
+        "title": "Bernie - Trailer"
+      },
+      {
+        "ytId": "Ktvt1o1LKtE",
+        "title": "Art Festival"
+      }
+    ]
+  }
+}

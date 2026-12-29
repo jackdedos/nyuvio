@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0116095",
+    "type": "movie",
+    "name": "Diabólicas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7GmqubKL7ErKDGGYxQXMKTvMz33.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5QJyi6fG7YxxLao5HIdrOvwRHaj.jpg",
+    "releaseInfo": "1996",
+    "description": "Guy, el tiránico director de un colegio privado, es odiado por sus alumnos, por su esposa Mia, e incluso por su amante, Nicole. Hartas de sus abusos, ambas mujeres deciden asesinarlo. El plan parece salir bien, pero pronto, para su horror y perplejidad, diferentes personas del colegio aseguran haber hablado o visto a Guy. Para colmo de males, una tenaz detective decide investigar el caso.",
+    "genres": [
+      "Misterio",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0116095",
+    "trailers": [
+      {
+        "source": "FpI47jjAWG0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Diabólicas (Featurette)",
+        "description": "Asi se hizo DIABOLICAS (1996) (Featurette subtitulada al español)"
+      },
+      {
+        "source": "c9jTjZ89HVc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Diabolique (1996) Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FpI47jjAWG0",
+        "title": "Making Of — Diabólicas (Featurette)",
+        "description": "Asi se hizo DIABOLICAS (1996) (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "c9jTjZ89HVc",
+        "title": "Diabolique (1996) Official Trailer"
+      }
+    ]
+  }
+}

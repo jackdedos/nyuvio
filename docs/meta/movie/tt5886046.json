@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt5886046",
+    "type": "movie",
+    "name": "Escape Room",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q9caNLfcdLX0Q6HctTCEHGnWW5P.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mWLljCmpqlcYQh7uh51BBMwCZwN.jpg",
+    "releaseInfo": "2019",
+    "description": "Seis personas, sin ninguna relación entre sí, reciben un misterioso paquete. Su interior contiene un mensaje que promete al propietario una oportunidad para alejarse de su vida rutinaria: participar en un \"escape room\".",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt5886046",
+    "trailers": [
+      {
+        "source": "X4vZ53hOwx0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Escape Room (Parte 1/2)",
+        "description": "Asi se hizo ESCAPE ROOM (2019) - Parte 1/2(Making Of subtitulado en español)"
+      },
+      {
+        "source": "bfKm_6QUaJ0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Escape Room (Parte 2/2)",
+        "description": "Asi se hizo ESCAPE ROOM (2019) - Parte 2/2(Making Of subtitulado en español)"
+      },
+      {
+        "source": "9C1V8XPBlkw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "ESCAPE ROOM - Tráiler Oficial EN ESPAÑOL | Sony Pictures España"
+      },
+      {
+        "source": "6dSKUoV0SNI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "X4vZ53hOwx0",
+        "title": "Making Of — Escape Room (Parte 1/2)",
+        "description": "Asi se hizo ESCAPE ROOM (2019) - Parte 1/2(Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "bfKm_6QUaJ0",
+        "title": "Making Of — Escape Room (Parte 2/2)",
+        "description": "Asi se hizo ESCAPE ROOM (2019) - Parte 2/2(Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "9C1V8XPBlkw",
+        "title": "ESCAPE ROOM - Tráiler Oficial EN ESPAÑOL | Sony Pictures España"
+      },
+      {
+        "ytId": "6dSKUoV0SNI",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

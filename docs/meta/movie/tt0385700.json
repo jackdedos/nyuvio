@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0385700",
+    "type": "movie",
+    "name": "Final Fantasy VII: Advent Children",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4JSBRgxq7ezfkkeQCGo4wqXEmPv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lsXnU0zkJSianGyxnK3Jhx4vObM.jpg",
+    "releaseInfo": "2005",
+    "description": "Esta película generada íntegramente por ordenador, es la continuación del videojuego de Square Enix; Final Fantasy VII y forma parte de una estrategía de la propia compañía para completar la historia de la saga. El argumento nos sitúa dos años después de Final Fantasy VII. Cloud Strife, el protagonista, vive solo en la iglesia de Aeris y está afectado por una extraña enfermedad, el GeoStigma, un virus que lo está matando poco a poco dejándole sin energía...",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0385700",
+    "trailers": [
+      {
+        "source": "JJwzRSQSZZk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Final Fantasy VII: Advent Children",
+        "description": "Asi se hizo FINAL FANTASY VII ADVENT CHILDREN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "FUMxY-767OU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "tvAa9TpPE1w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Fantasy 7: Advent Children Complete 4K Remastered - Official Trailer (2021)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JJwzRSQSZZk",
+        "title": "Making Of — Final Fantasy VII: Advent Children",
+        "description": "Asi se hizo FINAL FANTASY VII ADVENT CHILDREN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "FUMxY-767OU",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "tvAa9TpPE1w",
+        "title": "Final Fantasy 7: Advent Children Complete 4K Remastered - Official Trailer (2021)"
+      }
+    ]
+  }
+}

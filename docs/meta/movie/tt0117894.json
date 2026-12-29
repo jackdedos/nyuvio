@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0117894",
+    "type": "movie",
+    "name": "Maleficio (Thinner)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fZ28lJg3SCMKCidQmctPBGnk4HQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3xLT29KkCwLqRgRRtaUHGG6OaZ5.jpg",
+    "releaseInfo": "1996",
+    "description": "Billy es un abogado obeso que no muestra demasiados escrúpulos a la hora de aceptar clientes. Un día, mientras vuelve en coche de una fiesta acompañado de su mujer, atropella a una anciana gitana. Ésta muere y el abogado es absuelto en el juicio.",
+    "genres": [
+      "Fantasía",
+      "Terror"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0117894",
+    "trailers": [
+      {
+        "source": "sH-XLZeBUjc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Maleficio (Thinner)",
+        "description": "Asi se hizo THINNER (MALEFICIO) de Stephen King (Making Of subtitulado al español)"
+      },
+      {
+        "source": "jN4NcET1R-k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sH-XLZeBUjc",
+        "title": "Making Of — Maleficio (Thinner)",
+        "description": "Asi se hizo THINNER (MALEFICIO) de Stephen King (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "jN4NcET1R-k",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0105391",
+    "type": "movie",
+    "name": "Resplandor en la oscuridad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5tsaJ0YuBzPF0dXf4Y8eLedi9gu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8rdRjdlQMYNdwDX38VkTH4BXorI.jpg",
+    "releaseInfo": "1992",
+    "description": "1940, Linda Voss (Melanie Griffith) es una mujer irlandesa, de origen judío-alemana que ama las películas, especialmente las películas sobre guerra y espías. Consigue un trabajo en un bufete de abogados de Nueva York, después de demostrar que puede hablar alemán con fluidez. Como secretaria y traductora de Ed Leland (Michael Douglas),  comienza a sospechar que su jefe está involucrado en trabajos de espionaje.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0105391",
+    "trailers": [
+      {
+        "source": "FwOYBeiPduw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Resplandor en la oscuridad",
+        "description": "Asi se hizo RESPLANDOR EN LA OSCURIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ChujSmX8KDU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Shining Through (1992) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FwOYBeiPduw",
+        "title": "Making Of — Resplandor en la oscuridad",
+        "description": "Asi se hizo RESPLANDOR EN LA OSCURIDAD (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ChujSmX8KDU",
+        "title": "Shining Through (1992) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

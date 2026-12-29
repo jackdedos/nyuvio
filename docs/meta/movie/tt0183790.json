@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0183790",
+    "type": "movie",
+    "name": "Destino de caballero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mfOXbEtFmKdPPFt4SC46M0yDKL8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/27KpxdMINiBotKvefTfncPsma0D.jpg",
+    "releaseInfo": "2001",
+    "description": "Edad Media, siglo XIV. William es un joven plebeyo extraordinariamente dotado para justas y torneos. Tras la repentina muerte de su maestro, en compañía de sus amigos y escuderos Roland y Wat, se lanza a la aventura y se hace pasar por un noble caballero. Durante sus viajes conocerá a Chaucer, un escritor que falsificará un árbol genealógico que justifique el título nobiliario del que se ha apropiado.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Romance",
+      "Acción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0183790",
+    "trailers": [
+      {
+        "source": "3SwZ2gQqUZE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Destino de caballero",
+        "description": "Asi se hizo DESTINO DE CABALLERO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "PVKVgkm-nkA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary 4K Restoration | Official Trailer"
+      },
+      {
+        "source": "QpfBSm_Mwlg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "William's Act Of Love"
+      },
+      {
+        "source": "3zDrb9_Iy8Q",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"How Can I Prove My Love To You?\""
+      },
+      {
+        "source": "Sv_E86eJELE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dance Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3SwZ2gQqUZE",
+        "title": "Making Of — Destino de caballero",
+        "description": "Asi se hizo DESTINO DE CABALLERO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "PVKVgkm-nkA",
+        "title": "25th Anniversary 4K Restoration | Official Trailer"
+      },
+      {
+        "ytId": "QpfBSm_Mwlg",
+        "title": "William's Act Of Love"
+      },
+      {
+        "ytId": "3zDrb9_Iy8Q",
+        "title": "\"How Can I Prove My Love To You?\""
+      },
+      {
+        "ytId": "Sv_E86eJELE",
+        "title": "Dance Scene"
+      }
+    ]
+  }
+}

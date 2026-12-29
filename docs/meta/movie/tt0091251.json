@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0091251",
+    "type": "movie",
+    "name": "Masacre (Ven y mira)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3trCyueh2CBTlRrpq7xElqSWHTh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
+    "releaseInfo": "1985",
+    "description": "Tras encontrar un viejo rifle, un joven se une a las fuerzas de la resistencia soviética, que lucha por expulsar a las fuerzas nazis del frente oriental. Allí, será testigo de algunos los mayores horrores cometidos en la Segunda Guerra Mundial.",
+    "genres": [
+      "Drama",
+      "Bélica",
+      "Historia",
+      "Terror"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0091251",
+    "trailers": [
+      {
+        "source": "Zs4FEcvFMQ8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Masacre (Ven y mira)",
+        "description": "Asi se hizo MASACRE : VEN Y MIRA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "38jQFZ00Cwo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "VEN Y MIRA (Idi i smotri, 1985). Tráiler oficial."
+      },
+      {
+        "source": "UHaSQU-4wss",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Zs4FEcvFMQ8",
+        "title": "Making Of — Masacre (Ven y mira)",
+        "description": "Asi se hizo MASACRE : VEN Y MIRA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "38jQFZ00Cwo",
+        "title": "VEN Y MIRA (Idi i smotri, 1985). Tráiler oficial."
+      },
+      {
+        "ytId": "UHaSQU-4wss",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

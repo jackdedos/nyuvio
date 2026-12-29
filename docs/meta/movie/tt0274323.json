@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt0274323",
+    "type": "movie",
+    "name": "A la revolución en un dos caballos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kgT40k9gx6hk3SkMsvBb0a3XQY3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sa5I1yqu7tod11T0c71cLFpyNIr.jpg",
+    "releaseInfo": "2002",
+    "description": "Amanece en la mañana del 25 de Abril de 1974, cuando Marco, un joven italiano veinteañero y su amigo portugués, Víctor, dejan París en un Citröen de color amarillo. Su destino es Lisboa que, esa misma noche, se ha liberado de una de las dictaduras más duraderas. El deseo de tomar parte en un acontecimiento histórico, que ocurre una vez en la vida, más el entusiasmo de hacer un viaje juntos y la curiosidad de conocer diferentes lugares y gentes, arrastran a estos dos jóvenes a su nueva aventura. Pero la aventura no es está completa sin Claire, que fue la novia de Víctor en sus años estudiantiles de París. Claire está deseando tomar unas pequeñas vacaciones lejos de su rutina, de su marido y de su hijo. El trío compartirá experiencias inolvidables. El mítico Citröen, los maravillosos paisajes que atraviesan, las fronteras que cruzan, los numerosos encuentros que surgen en la carretera, la banda sonora que ofrece la radio: éstos son los ingredientes de un viaje que nunca olvidarán",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "4.7",
+    "imdb_id": "tt0274323",
+    "trailers": [
+      {
+        "source": "sl3iPTK85Gg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — A la revolución en un dos caballos",
+        "description": "Asi se hizo A LA REVOLUCION EN UN DOS CABALLOS (Making Of en castellano)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sl3iPTK85Gg",
+        "title": "Making Of — A la revolución en un dos caballos",
+        "description": "Asi se hizo A LA REVOLUCION EN UN DOS CABALLOS (Making Of en castellano)"
+      }
+    ]
+  }
+}

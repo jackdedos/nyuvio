@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0055626",
+    "type": "movie",
+    "name": "The Young Ones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bVceeDimc6g2NsQpdzC82GB3Qy1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5xP6ZHSk4x2tBO7t8z2qStBf4y0.jpg",
+    "releaseInfo": "1961",
+    "description": "Nicky y sus amigos corren peligro de perder su club juvenil, porque va a ser derruido para construir un nuevo complejo de oficinas, a menos que paguen 1500 libras a su propietario, el despiadado magnate Hamilton Black. Para reunir el dinero, Nicky graba una canción, que sus amigos transmiten por una emisora pirata. Pero Nicky guarda un secreto que no puede confesar ni a su novia: Hamilton Black es su padre..",
+    "genres": [
+      "Comedia",
+      "Música"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0055626",
+    "trailers": [
+      {
+        "source": "keM8N5sh4E4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Young Ones",
+        "description": "Asi se hizo THE YOUNG ONES (ELS JOVES) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ef1KZ_Qavx8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE YOUNG ONES - Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "keM8N5sh4E4",
+        "title": "Making Of — The Young Ones",
+        "description": "Asi se hizo THE YOUNG ONES (ELS JOVES) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ef1KZ_Qavx8",
+        "title": "THE YOUNG ONES - Official Trailer"
+      }
+    ]
+  }
+}

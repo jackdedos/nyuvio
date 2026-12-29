@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0118880",
+    "type": "movie",
+    "name": "Con Air (Convictos en el aire)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2PJWxsghiGObMUmK4XXOJXquBVR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1pkFXLNHbP9ytuaNcLYKjaJSnxj.jpg",
+    "releaseInfo": "1997",
+    "description": "Un grupo de presos considerados muy peligrosos son trasladados a un nuevo centro penitenciario. En el avión viaja también Cameron Poe, que acaba de conseguir la libertad condicional y cuyo único deseo es reunirse de nuevo con su esposa y su hija. Sin embargo, durante el trayecto, Poe se ve envuelto en un secuestro aéreo urdido meticulosamente por Cyrus Grissom. Mientras que Cameron intenta evitar que Cyrus y sus secuaces masacren a toda la tripulacion y que el avión se estrelle contra la ciudad de Las Vegas, Vince Larkin, de la policia judicial, tiene que convencer a sus superiores para que no hagan explotar al avion con todos sus pasajeros.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0118880",
+    "trailers": [
+      {
+        "source": "sUvG7Q6Z_vs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Con Air (Convictos en el aire) (Featurette)",
+        "description": "Asi se hizo CON AIR (Featurette subtitulada al español)"
+      },
+      {
+        "source": "H8GfCfpUnQ0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Con Air - The Convicts"
+      },
+      {
+        "source": "Sm3AAG6JyL4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sUvG7Q6Z_vs",
+        "title": "Making Of — Con Air (Convictos en el aire) (Featurette)",
+        "description": "Asi se hizo CON AIR (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "H8GfCfpUnQ0",
+        "title": "Con Air - The Convicts"
+      },
+      {
+        "ytId": "Sm3AAG6JyL4",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0337103",
+    "type": "movie",
+    "name": "Los ríos de color púrpura 2: Los ángeles del apocalipsis",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/boOjdZuuUQuXG4nGkhhFqjBkw2L.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lgml5hKTsTGNqDKKm6UCtY7EqGM.jpg",
+    "releaseInfo": "2004",
+    "description": "Para Niemans (Jean Reno) el caso del hombre emparedado en un monasterio de Lorena no es un caso cualquiera, razón por la cual trata de buscar una explicación tanto del rito como de las marcas esotéricas que aparecen alrededor del cadáver. Al mismo tiempo, en la zona se multiplican los asesinatos; los responsabels son unos extraños monjes dotados de una fuerza sobrenatural que desaparecen sin dejar rastro. Niemans empieza a entender algo cuando cae en la cuenta de que todas las víctimas tienen el mismo nombre y el mismo oficio que los apóstoles.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0337103",
+    "trailers": [
+      {
+        "source": "c8HbabpQ1Bk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los ríos de color púrpura 2: Los ángeles del apocalipsis",
+        "description": "Asi se hizo RIOS DE COLOR PURPURA 2 - LOS ANGELES DEL APOCALIPSIS (Making Of subtitulado en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "c8HbabpQ1Bk",
+        "title": "Making Of — Los ríos de color púrpura 2: Los ángeles del apocalipsis",
+        "description": "Asi se hizo RIOS DE COLOR PURPURA 2 - LOS ANGELES DEL APOCALIPSIS (Making Of subtitulado en español)"
+      }
+    ]
+  }
+}

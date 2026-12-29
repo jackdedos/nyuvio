@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt3139086",
+    "type": "movie",
+    "name": "Batman: El asalto de Arkham",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6eCyJHdj6XiW0PVyj7WWPlgmQ9H.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9AciCs5rFHvFbCIqThfq281sUOw.jpg",
+    "releaseInfo": "2014",
+    "description": "Bienvenidos al oscuro corazón de Gotham. En el centro de la oscuridad se encuentra el manicomio de Arkham, infectadopor una población de peligrosos y desalmados malvados, cortesía del Caballero Oscuro. Pero cuando Batman frustra los planes de Enigma y una prueba necesita ser recuperada dentro de Arkham, la solución viene de una fuente inesperada: un equipo de asalto encubierto proveniente de lo más lóbrego de Gotham. El asesino Deadshot lidera el Escuadrón Suicida. Harley Quinn, Killer Frost, Capitán Boomerang, King Shark y Black Spider compone el resto del equipo; que conocen Arkham como si fuera su propio hogar.",
+    "genres": [
+      "Suspense",
+      "Animación",
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt3139086",
+    "trailers": [
+      {
+        "source": "Edb0qWv3Ga0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Batman: El asalto de Arkham",
+        "description": "Asi se hizo BATMAN : ATAQUE A ARKHAM (Making Of subtitulado en español)"
+      },
+      {
+        "source": "-6abltUcric",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "_zGLBkLcWEc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Harley Quinn Gets ARRESTED!"
+      },
+      {
+        "source": "KojC4WXKofw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "DC Super Scenes: Batman vs. The Suicide Squad"
+      },
+      {
+        "source": "y8IRXVcQaNo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Suicide Squad Attack Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Edb0qWv3Ga0",
+        "title": "Making Of — Batman: El asalto de Arkham",
+        "description": "Asi se hizo BATMAN : ATAQUE A ARKHAM (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "-6abltUcric",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "_zGLBkLcWEc",
+        "title": "Harley Quinn Gets ARRESTED!"
+      },
+      {
+        "ytId": "KojC4WXKofw",
+        "title": "DC Super Scenes: Batman vs. The Suicide Squad"
+      },
+      {
+        "ytId": "y8IRXVcQaNo",
+        "title": "Suicide Squad Attack Clip"
+      }
+    ]
+  }
+}

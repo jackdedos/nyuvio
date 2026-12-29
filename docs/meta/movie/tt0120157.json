@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0120157",
+    "type": "movie",
+    "name": "Soldier",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/honTRW4mwLRBoq3ZzYtlkpVqIY5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rSbzv7n3XWU17wJAILB5NgznUdO.jpg",
+    "releaseInfo": "1998",
+    "description": "Todd O-POS 3465 es un soldado del futuro, entrenado para el combate desde que nació. Él y su equipo son los mejores, hasta que el Coronel Mekum decide crear una raza de guerreros perfectos a través de la manipulación genética. Al ser considerado obsoleto, Todd es abandonado en un planeta utilizado como vertedero, en el que habita un grupo de colonos olvidados. Allí, rodeado de gente sencilla, empieza a descubrir los valores de la amistad y el amor. Pero su destino le perseguirá, y tendrá que volver a enfrentarse al Coronel Mekum y sus soldados para defender a esas personas y su estilo de vida.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0120157",
+    "trailers": [
+      {
+        "source": "wU4KtSqfW0c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Soldier",
+        "description": "Asi se hizo SOLDIER de PAUL WS ANDERSON (Making Of en español)"
+      },
+      {
+        "source": "tuER-MHKbQ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "N8BkBh24HdY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wU4KtSqfW0c",
+        "title": "Making Of — Soldier",
+        "description": "Asi se hizo SOLDIER de PAUL WS ANDERSON (Making Of en español)"
+      },
+      {
+        "ytId": "tuER-MHKbQ4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "N8BkBh24HdY",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

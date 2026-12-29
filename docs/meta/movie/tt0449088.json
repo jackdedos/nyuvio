@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0449088",
+    "type": "movie",
+    "name": "Piratas del Caribe: En el fin del mundo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xHcUMez2b1QiMGQYCuQTAlqwDEe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1jHxkVXMI5s3vRiyiZooUy1shB5.jpg",
+    "releaseInfo": "2007",
+    "description": "Siguiendo la estela de lo sucedido en “Piratas del caribe: el cofre del hombre muerto”, encontramos a nuestros héroes Will Turner y Elizabeth Swann aliados con el capitán Barbossa, en una búsqueda desesperada para liberar al capitán Jack Sparrow de las manos de Davy Jones. Mientras, el terrorífico barco fantasma, el Holandés Errante, bajo el control de la Compañía de las Indias Orientales, causa estragos a lo largo de los Siete Mares. Will y Elizabeth, navegando en medio de la traición, la felonía y mares salvajes, deben seguir adelante rumbo a Singapur y enfrentarse al astuto pirata chino Sao Feng. Ahora, en los mismísimos confines de la tierra, todos ellos deben elegir un bando en la batalla final, ya que no sólo sus vidas y fortunas, sino también el futuro de la piratería clásica, pende de un hilo...",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0449088",
+    "trailers": [
+      {
+        "source": "zh8lbU-M6U8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: En el fin del mundo (Tomas falsas)",
+        "description": "Tomas Falsas de PIRATAS DEL CARIBE 3 - EN EL FIN DEL MUNDO (Subtituladas al español)"
+      },
+      {
+        "source": "ogns5el9IWc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Flying Dutchman Has Arrived"
+      },
+      {
+        "source": "BsVn-sHLAcs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Elizabeth’s Battle Speech"
+      },
+      {
+        "source": "HKSZtp_OGHY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pirates of the Caribbean: At World's End (2007) Official Trailer #1 - Johnny Depp Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zh8lbU-M6U8",
+        "title": "Making Of — Piratas del Caribe: En el fin del mundo (Tomas falsas)",
+        "description": "Tomas Falsas de PIRATAS DEL CARIBE 3 - EN EL FIN DEL MUNDO (Subtituladas al español)"
+      },
+      {
+        "ytId": "ogns5el9IWc",
+        "title": "The Flying Dutchman Has Arrived"
+      },
+      {
+        "ytId": "BsVn-sHLAcs",
+        "title": "Elizabeth’s Battle Speech"
+      },
+      {
+        "ytId": "HKSZtp_OGHY",
+        "title": "Pirates of the Caribbean: At World's End (2007) Official Trailer #1 - Johnny Depp Movie HD"
+      }
+    ]
+  }
+}

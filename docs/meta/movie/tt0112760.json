@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0112760",
+    "type": "movie",
+    "name": "La isla de las cabezas cortadas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gtuJeNsG4Z15OLQViOzg5y2uHUu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hHoIQVAmTg4RM7PPNhNvMlJk3mg.jpg",
+    "releaseInfo": "1995",
+    "description": "Morgan Adams y su esclavo, William Shaw, se lanzarán a la búsqueda de los tres trozos de un mapa del tesoro. Por desgracia, el último trozo está en manos de su cruel tío Dawg. Su tripulación no cree mucho en sus dotes de liderazgo, así que antes deberá enfrentarse a un conato de motín contra ella. Todo se complicará aún más con los esfuerzos de la Corona Británica para terminar con sus incursiones piratas.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0112760",
+    "trailers": [
+      {
+        "source": "muARRZCEgQY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La isla de las cabezas cortadas (Entrevistas)",
+        "description": "Asi se hizo LA ISLA DE LAS CABEZAS CORTADAS (Featurette + Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "WFn7VVN3Wvk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "muARRZCEgQY",
+        "title": "Making Of — La isla de las cabezas cortadas (Entrevistas)",
+        "description": "Asi se hizo LA ISLA DE LAS CABEZAS CORTADAS (Featurette + Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "WFn7VVN3Wvk",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

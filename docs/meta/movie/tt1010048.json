@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1010048",
+    "type": "movie",
+    "name": "Slumdog Millionaire",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ub7iEniSi23Ms3RcF551Sozb1MH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1wZoVT9RJsZmNjg8CecXqSgFUd9.jpg",
+    "releaseInfo": "2008",
+    "description": "Jamal Malik es un adolescente pobre de Bombay que, por un motivo desconocido, está concursando en la versión hindú del programa \"¿Quién quiere ser millonario?\". A punto de conseguir los 20 millones de rupias como premio mayor del concurso, el joven es interrogado por la policía, bajo la sospecha de estar haciendo trampas. Pero para cada una de las preguntas, Jamal tiene una respuesta...",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt1010048",
+    "trailers": [
+      {
+        "source": "QHkuzAK0r7A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Slumdog Millionaire",
+        "description": "Asi se hizo SLUMDOG MILLIONAIRE (Making Of con doblaje al español)"
+      },
+      {
+        "source": "QygldUZhhO8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SLUMDOG MILLIONAIRE - Trailer español"
+      },
+      {
+        "source": "AIzbwV7on6Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Ak70AEHw1as",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Film Clip - Are You Nervous?"
+      },
+      {
+        "source": "QII_TAJ2BBY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Film Clip - I Will Never Forgive You"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QHkuzAK0r7A",
+        "title": "Making Of — Slumdog Millionaire",
+        "description": "Asi se hizo SLUMDOG MILLIONAIRE (Making Of con doblaje al español)"
+      },
+      {
+        "ytId": "QygldUZhhO8",
+        "title": "SLUMDOG MILLIONAIRE - Trailer español"
+      },
+      {
+        "ytId": "AIzbwV7on6Q",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Ak70AEHw1as",
+        "title": "Film Clip - Are You Nervous?"
+      },
+      {
+        "ytId": "QII_TAJ2BBY",
+        "title": "Film Clip - I Will Never Forgive You"
+      }
+    ]
+  }
+}

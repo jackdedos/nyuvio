@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt15398776",
+    "type": "movie",
+    "name": "Oppenheimer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+    "releaseInfo": "2023",
+    "description": "Película sobre el físico J. Robert Oppenheimer y su papel como desarrollador de la bomba atómica. Basada en el libro 'American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer' de Kai Bird y Martin J. Sherwin.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt15398776",
+    "trailers": [
+      {
+        "source": "NERi2oak0MA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Oppenheimer (Entrevistas)",
+        "description": "Asi se hizo OPPENHEIMER (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "JpUd4BS7yI0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler en español"
+      },
+      {
+        "source": "fSFoIyLKBSc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "qiuSBWVdgLI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Review"
+      },
+      {
+        "source": "uYPbbksJxIg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NERi2oak0MA",
+        "title": "Making Of — Oppenheimer (Entrevistas)",
+        "description": "Asi se hizo OPPENHEIMER (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "JpUd4BS7yI0",
+        "title": "Nuevo Tráiler en español"
+      },
+      {
+        "ytId": "fSFoIyLKBSc",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "qiuSBWVdgLI",
+        "title": "Review"
+      },
+      {
+        "ytId": "uYPbbksJxIg",
+        "title": "New Trailer"
+      }
+    ]
+  }
+}

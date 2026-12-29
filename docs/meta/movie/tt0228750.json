@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0228750",
+    "type": "movie",
+    "name": "Prueba de vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1YoW4LJpl559Bcs8ToyFRR249R1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iakEcGh4varespo3U8Cx0UtcNox.jpg",
+    "releaseInfo": "2000",
+    "description": "Mientras construye una presa en Tecala, en el corazón de los Andes, el ingeniero norteamericano Peter Bowman es capturado por fuerzas antigubernamentales durante una incursión en la capital. Cuando los rebeldes descubren su identidad exigen tres millones de dólares de rescate. El problema es que la empresa de Peter, con sede en Houston, está al borde de la bancarrota y ha cancelado la póliza de seguros contra secuestros, así que no dispone del dinero del rescate. Viéndose abandonada por la compañía, la esposa de Peter contrata los servicios de Terry Thorne, un negociador profesional que en los últimos años ha resuelto numerosos casos de secuestro.",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0228750",
+    "trailers": [
+      {
+        "source": "wCt3MtHh7RY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Prueba de vida",
+        "description": "Asi se hizo PRUEBA DE VIDA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "btRBnxFQvD0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer  F1"
+      },
+      {
+        "source": "BLH0JjhBe8g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Proof of Life - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wCt3MtHh7RY",
+        "title": "Making Of — Prueba de vida",
+        "description": "Asi se hizo PRUEBA DE VIDA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "btRBnxFQvD0",
+        "title": "Trailer  F1"
+      },
+      {
+        "ytId": "BLH0JjhBe8g",
+        "title": "Proof of Life - Trailer"
+      }
+    ]
+  }
+}

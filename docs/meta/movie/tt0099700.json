@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0099700",
+    "type": "movie",
+    "name": "Gremlins II. La nueva generación",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yskqXqp4qFUwfrInTleVCRfW1BS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iR3tV8NXFls4UKzPA60D4zrI7Jh.jpg",
+    "releaseInfo": "1990",
+    "description": "Tras la muerte de su cuidador, un simpático Gremlin es llevado a un laboratorio donde se encuentra con su antiguo dueño. Debido a un despiste, el animalillo se moja, multiplicándose en temibles duendecillos que se apoderarán del rascacielos más moderno de Nueva York.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0099700",
+    "trailers": [
+      {
+        "source": "ntlgSvlJIG8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gremlins II. La nueva generación (Featurette)",
+        "description": "Asi se hizo GREMLINS 2 (Featurette subtitulada al español)"
+      },
+      {
+        "source": "oD8zcT4-TsY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER gremlins 2 La Nueva Generacion (VIDEO)"
+      },
+      {
+        "source": "Aamzs_Wn91U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "UaEUYV3KAy4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Brain Hormone"
+      },
+      {
+        "source": "2sR5D7JlO3s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Gremlin In Cement"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ntlgSvlJIG8",
+        "title": "Making Of — Gremlins II. La nueva generación (Featurette)",
+        "description": "Asi se hizo GREMLINS 2 (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "oD8zcT4-TsY",
+        "title": "TRAILER gremlins 2 La Nueva Generacion (VIDEO)"
+      },
+      {
+        "ytId": "Aamzs_Wn91U",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "UaEUYV3KAy4",
+        "title": "Brain Hormone"
+      },
+      {
+        "ytId": "2sR5D7JlO3s",
+        "title": "Gremlin In Cement"
+      }
+    ]
+  }
+}

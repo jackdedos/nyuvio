@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "id": "tt0091203",
+    "type": "movie",
+    "name": "Los inmortales",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5ZxKote3fuIt8woDhVm8Gm51Blf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2EfbAWLq8s2f1LxTAIuLGYpKETV.jpg",
+    "releaseInfo": "1986",
+    "description": "Son Inmortales, destinados a vivir eternamente. Deben retarse a duelos a través de los tiempos hasta que sólo quede uno. Sólo decapitados por la hoja de una espada pueden liberarse de su eterna lucha y conseguir el Premio: un poder inimaginable. Desde las tierras altas de Escocia del siglo XVI hasta el Nueva York de nuestros días, los Inmortales luchan por su recompensa, mientras el destino de los mortales se sostiene en un frágil equilibrio.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Fantasía"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0091203",
+    "trailers": [
+      {
+        "source": "b1_-XxLklys",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los inmortales (Parte 1/4)",
+        "description": "Asi se hizo LOS INMORTALES - Parte 1/4 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ioT_QnuCSyE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los inmortales (Parte 2/4)",
+        "description": "Asi se hizo LOS INMORTALES - Parte 2/4 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wHWrikpLoKA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los inmortales (Parte 3/4)",
+        "description": "Asi se hizo LOS INMORTALES - Parte 3/4 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "MW3NsXWlmXE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los inmortales (Parte 4/4)",
+        "description": "Asi se hizo LOS INMORTALES - Parte 4/4 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "koTNFnABag0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "40 years. One legend."
+      },
+      {
+        "source": "vT13a8KzBRM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Trailer"
+      },
+      {
+        "source": "5tGgqyhCIXQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K Release Trailer"
+      },
+      {
+        "source": "vvARJukRFG0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K UHD Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "b1_-XxLklys",
+        "title": "Making Of — Los inmortales (Parte 1/4)",
+        "description": "Asi se hizo LOS INMORTALES - Parte 1/4 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ioT_QnuCSyE",
+        "title": "Making Of — Los inmortales (Parte 2/4)",
+        "description": "Asi se hizo LOS INMORTALES - Parte 2/4 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wHWrikpLoKA",
+        "title": "Making Of — Los inmortales (Parte 3/4)",
+        "description": "Asi se hizo LOS INMORTALES - Parte 3/4 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "MW3NsXWlmXE",
+        "title": "Making Of — Los inmortales (Parte 4/4)",
+        "description": "Asi se hizo LOS INMORTALES - Parte 4/4 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "koTNFnABag0",
+        "title": "40 years. One legend."
+      },
+      {
+        "ytId": "vT13a8KzBRM",
+        "title": "30th Anniversary Trailer"
+      },
+      {
+        "ytId": "5tGgqyhCIXQ",
+        "title": "4K Release Trailer"
+      },
+      {
+        "ytId": "vvARJukRFG0",
+        "title": "4K UHD Spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0449467",
+    "type": "movie",
+    "name": "Babel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/os6R4WX50SoOclBt0U9XjdyReaR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o2eG4ugPId4cY6gp2C1MBm33UG.jpg",
+    "releaseInfo": "2006",
+    "description": "Ambientada en Marruecos, Túnez, México y Japón. Armados con un Winchester, dos muchachos marroquíes salen en busca del rebaño de cabras de la familia. En medio del silencio del desierto, deciden probar el rifle, sin conocer el alcance de la bala. En un instante, entran en colisión las vidas de cuatro grupos de personas que viven en tres continentes distintos.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0449467",
+    "trailers": [
+      {
+        "source": "eIvHeFoaTtQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Babel (Diario de rodaje)",
+        "description": "Asi se hizo BABEL (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "source": "P5tSde59HJM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Babel - Trailer (Subtitulado)"
+      },
+      {
+        "source": "i3maaU-Pgf0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Babel Trailer"
+      },
+      {
+        "source": "yDNa6t-TDrQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Babel - Trailer"
+      },
+      {
+        "source": "PqPNksLZIAk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Babel [ Trailer 2006 ] [ ENG ] - 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eIvHeFoaTtQ",
+        "title": "Making Of — Babel (Diario de rodaje)",
+        "description": "Asi se hizo BABEL (Diario de rodaje subtitulado en español)"
+      },
+      {
+        "ytId": "P5tSde59HJM",
+        "title": "Babel - Trailer (Subtitulado)"
+      },
+      {
+        "ytId": "i3maaU-Pgf0",
+        "title": "Babel Trailer"
+      },
+      {
+        "ytId": "yDNa6t-TDrQ",
+        "title": "Babel - Trailer"
+      },
+      {
+        "ytId": "PqPNksLZIAk",
+        "title": "Babel [ Trailer 2006 ] [ ENG ] - 1080p"
+      }
+    ]
+  }
+}

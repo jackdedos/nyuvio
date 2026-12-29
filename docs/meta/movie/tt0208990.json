@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0208990",
+    "type": "movie",
+    "name": "La habitación del hijo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hudxnoYfL7lIbVOPkyBaRbrVQsn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fA7ptJVPbph8cZLVc1yaZIsTULk.jpg",
+    "releaseInfo": "2001",
+    "description": "En una pequeña ciudad del Norte de Italia, vive apaciblemente una familia formada por los padres (Giovanni y Paola) y dos hijos adolescentes: Irene, la mayor, y Andrea, el pequeño. Giovanni es psicoanalista. En su consulta, situada al lado de su apartamento, sus pacientes le confían sus neurosis, que contrastan con la calma de su propia existencia. Su vida se rige por una serie de costumbres o aficiones: leer, escuchar música, aislarse y agotarse haciendo largas carreras por la ciudad. Un domingo por la mañana, un paciente llama a Giovanni por una urgencia. No puede salir a correr con su hijo tal y como le había propuesto; Andrea sale a bucear con sus amigos, pero no volverá...",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0208990",
+    "trailers": [
+      {
+        "source": "2_VUnViJCT4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La habitación del hijo (Entrevistas)",
+        "description": "Asi se hizo LA HABITACION DEL HIJO (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "9WZQ5641lFs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer: La Habitación del Hijo"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2_VUnViJCT4",
+        "title": "Making Of — La habitación del hijo (Entrevistas)",
+        "description": "Asi se hizo LA HABITACION DEL HIJO (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "9WZQ5641lFs",
+        "title": "Trailer: La Habitación del Hijo"
+      }
+    ]
+  }
+}

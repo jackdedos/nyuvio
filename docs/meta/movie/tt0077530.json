@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0077530",
+    "type": "movie",
+    "name": "Los ojos de Laura Mars",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6sBmMPMlbEqvhAvU1SZYNrf9DlE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r9iKfHI18XDlJiG7HBRq8sR4ffC.jpg",
+    "releaseInfo": "1978",
+    "description": "Una polémica fotógrafa de moda, Laura Mars, está teniendo grandes dificultades para realizar su trabajo. A través del objetivo de su cámara, visualiza horribles asesinatos, en lugar de captar las sesiones de fotos.",
+    "genres": [
+      "Misterio",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0077530",
+    "trailers": [
+      {
+        "source": "e3HrS8QxbpM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los ojos de Laura Mars",
+        "description": "Asi se hizo LOS OJOS DE LAURA MARS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "KZEy46kUbzc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Eyes of Laura Mars (1978) C Files Trailer"
+      },
+      {
+        "source": "f_-4L-mssnQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Eyes of Laura Mars (1978) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "e3HrS8QxbpM",
+        "title": "Making Of — Los ojos de Laura Mars",
+        "description": "Asi se hizo LOS OJOS DE LAURA MARS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "KZEy46kUbzc",
+        "title": "The Eyes of Laura Mars (1978) C Files Trailer"
+      },
+      {
+        "ytId": "f_-4L-mssnQ",
+        "title": "Eyes of Laura Mars (1978) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

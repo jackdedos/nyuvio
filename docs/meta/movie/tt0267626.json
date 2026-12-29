@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0267626",
+    "type": "movie",
+    "name": "K-19: The Widowmaker",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tsnjybp9cj9VOeZyxSx2cLuETWf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vhGmRg0RyTwpoPsLpGHtqOcsGSI.jpg",
+    "releaseInfo": "2002",
+    "description": "Querido y de confianza para sus hombres, respetado como el capitán de submarinos con mayor experiencia de la Marina soviética, el Capitán Mikhail Polenin (Liam Neeson) es destituido del mando del K-19 cuando el liderazgo soviético decide que no está preparando su submarino insignia lo suficientemente rápido para su primera travesía. En su lugar, el Capitán Alexei Vostrikov (Harrison Ford), un oficial estrictamente \"orientado a la misión\" y con una voluntad de hierro, consigue sacar el K-19 al mar exactamente a la hora programada 16:00 horas del día 18 de Junio de 1961.",
+    "genres": [
+      "Historia",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0267626",
+    "trailers": [
+      {
+        "source": "43AvmN9m3UI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — K-19: The Widowmaker",
+        "description": "Asi se hizo K-19 THE WIDOWMAKER (Making Of con doblaje en español)"
+      },
+      {
+        "source": "BvHWH8xg0Rw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "K-19: The Widowmaker (2002) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "43AvmN9m3UI",
+        "title": "Making Of — K-19: The Widowmaker",
+        "description": "Asi se hizo K-19 THE WIDOWMAKER (Making Of con doblaje en español)"
+      },
+      {
+        "ytId": "BvHWH8xg0Rw",
+        "title": "K-19: The Widowmaker (2002) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

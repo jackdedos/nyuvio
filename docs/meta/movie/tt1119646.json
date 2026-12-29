@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt1119646",
+    "type": "movie",
+    "name": "Resacón en Las Vegas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rqeim09TdaflSvPNVnCTBjUHlKu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
+    "releaseInfo": "2009",
+    "description": "\"The Hangover\" es la historia de una desmadrada despedida de soltero en la que el futuro novio y sus tres amigos, dos días antes de la boda, se montan la juerga padre en Las Vegas. Doug viaja a la ciudad del juego con sus mejores amigos Phil y Stu, así como su futuro cuñado Alan. La juerga es de campeonato y, como era de esperar, a la mañana siguiente tienen una resaca monumental. El problema es que, siendo incapaces de recordar nada de lo ocurrido durante la noche anterior, se encuentran con que el prometido ha desaparecido, topándose en su lugar con otras dos sorpresas en la suite del hotel: un tigre y un bebé.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1119646",
+    "trailers": [
+      {
+        "source": "KmDbF0n26Yo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Resacón en Las Vegas",
+        "description": "Asi se hizo RESACON EN LAS VEGAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "TM8cc0gjvxo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "resacon en las vegas Trailer Alta Calidad"
+      },
+      {
+        "source": "tlize92ffnY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "jj6wcUes1no",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      },
+      {
+        "source": "JJAaggL_WLk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Alan's Sentimental Pregame Speech"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KmDbF0n26Yo",
+        "title": "Making Of — Resacón en Las Vegas",
+        "description": "Asi se hizo RESACON EN LAS VEGAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "TM8cc0gjvxo",
+        "title": "resacon en las vegas Trailer Alta Calidad"
+      },
+      {
+        "ytId": "tlize92ffnY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "jj6wcUes1no",
+        "title": "Trailer #2"
+      },
+      {
+        "ytId": "JJAaggL_WLk",
+        "title": "Alan's Sentimental Pregame Speech"
+      }
+    ]
+  }
+}

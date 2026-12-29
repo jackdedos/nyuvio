@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0211492",
+    "type": "movie",
+    "name": "La defensa Luzhin",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9QmSUBaVGZWoffTlaxC05WqkPHg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aTQQZCBNbJofoOu4TT26BUTUt1M.jpg",
+    "releaseInfo": "2000",
+    "description": "Finales de los años 20. Un tímido e ingenuo Gran Maestro de ajedrez (John Turturro) viaja al norte de Italia para jugar la partida de su vida. El talento del joven Luzhin se había desarrollado durante una infancia marcada por el tempestuoso matrimonio de sus padres; de ahí la obsesión por el ajedrez como único refugio, como tabla de salvación frente al mundo exterior. Por su parte, Natalia, a pesar de las presiones familiares para que entable relaciones con el potentado Conde de Stassard, se siente inmediatamente atraída por el errático pero portentoso talento de Luzhin. Ella logra abrir sus ojos hacia el mundo exterior,tan distinto de un tablero de ajedrez. El problema es que Luzhin carece de mecanismos de defensa contra las agresiones del mundo real.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0211492",
+    "trailers": [
+      {
+        "source": "5NRD5ykSCN0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La defensa Luzhin (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA DEFENSA DE LUZHIN (Entrevista y Detras de las Cámaras con DOBLAJE en español)"
+      },
+      {
+        "source": "yIDgfR653aI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Luzhin Defence"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5NRD5ykSCN0",
+        "title": "Making Of — La defensa Luzhin (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA DEFENSA DE LUZHIN (Entrevista y Detras de las Cámaras con DOBLAJE en español)"
+      },
+      {
+        "ytId": "yIDgfR653aI",
+        "title": "Luzhin Defence"
+      }
+    ]
+  }
+}

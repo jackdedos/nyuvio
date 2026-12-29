@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0463854",
+    "type": "movie",
+    "name": "28 semanas después",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8PJEQ63WebiLJ4vtuyXx68Jehmh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/83ownpZPvBHJD5UVNShzQfa3LaW.jpg",
+    "releaseInfo": "2007",
+    "description": "Seis meses después de que la propagación del virus haya aniquilado las Islas Británicas, el ejército de los Estados Unidos declara que ha ganado la guerra contra la infección y que puede comenzar la reconstrucción del país. Con la primera ola de refugiados que vuelve al país, una familia consigue reencontrarse. Pero uno de los miembros guarda un terrible secreto sin ser consciente de ello. El virus aún no ha sido destruido y en esta ocasión, es más peligroso que nunca.",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0463854",
+    "trailers": [
+      {
+        "source": "vGx-y3QSClg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 28 semanas después (Subtitulado)",
+        "description": "Asi se hizo 28 SEMANAS DESPUES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ddHnGqy8xN0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 28 semanas después (Featurette)",
+        "description": "Asi se hizo 28 SEMANAS DESPUES (Featurette subtitulada en español)"
+      },
+      {
+        "source": "gPOt4mAEfBE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "28 Weeks Later (2007) Trailer #1 | Idris Elba, Jeremy Renner"
+      },
+      {
+        "source": "cH-9OTWwjxM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vGx-y3QSClg",
+        "title": "Making Of — 28 semanas después (Subtitulado)",
+        "description": "Asi se hizo 28 SEMANAS DESPUES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ddHnGqy8xN0",
+        "title": "Making Of — 28 semanas después (Featurette)",
+        "description": "Asi se hizo 28 SEMANAS DESPUES (Featurette subtitulada en español)"
+      },
+      {
+        "ytId": "gPOt4mAEfBE",
+        "title": "28 Weeks Later (2007) Trailer #1 | Idris Elba, Jeremy Renner"
+      },
+      {
+        "ytId": "cH-9OTWwjxM",
+        "title": "Trailer #2"
+      }
+    ]
+  }
+}

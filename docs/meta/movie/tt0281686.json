@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0281686",
+    "type": "movie",
+    "name": "Bubba Ho-tep",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pKQBit5ZV7GEOTiMBSYC6xBn86K.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1TpUjiwMYtASIJYbtuyPkCe4kKw.jpg",
+    "releaseInfo": "2002",
+    "description": "Elvis Presley vive y reside en una vieja residencia al este de Texas. Años antes de su \"muerte\", Elvis cambió su identidad por un Elvis desconocido, pero perdió la oportunidad de dar marcha atrás al cambio. Elvis forma equipo con Jack, un compañero de la residencia que dice ser el presidente John F. Kennedy, y los dos valientes héroes lucharán contra una maligna entidad egipcia.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Suspense",
+      "Misterio",
+      "Fantasía"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0281686",
+    "trailers": [
+      {
+        "source": "SzZEZig9RJs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bubba Ho-tep",
+        "description": "Asi se hizo BUBBA HO-TEP (ELVIS vs LA MOMIA) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_AquaumGgzc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bubba Ho-Tep (2002) - TV Spot (HD)"
+      },
+      {
+        "source": "akGeWx7NTM8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bubba Ho-Tep (2002) - Official Trailer (HD)"
+      },
+      {
+        "source": "6tiaWwwCV_k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bubba Ho-tep Trailer: Bruce Campbell as Elvis"
+      },
+      {
+        "source": "X7Qo74_L3vo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bubba Ho-Tep trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SzZEZig9RJs",
+        "title": "Making Of — Bubba Ho-tep",
+        "description": "Asi se hizo BUBBA HO-TEP (ELVIS vs LA MOMIA) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_AquaumGgzc",
+        "title": "Bubba Ho-Tep (2002) - TV Spot (HD)"
+      },
+      {
+        "ytId": "akGeWx7NTM8",
+        "title": "Bubba Ho-Tep (2002) - Official Trailer (HD)"
+      },
+      {
+        "ytId": "6tiaWwwCV_k",
+        "title": "Bubba Ho-tep Trailer: Bruce Campbell as Elvis"
+      },
+      {
+        "ytId": "X7Qo74_L3vo",
+        "title": "Bubba Ho-Tep trailer"
+      }
+    ]
+  }
+}

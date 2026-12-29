@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0315850",
+    "type": "movie",
+    "name": "El bonaerense",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AeLZROGOpgJZS0HP6vuA9hj01Ju.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3FVxe8whMRvxVxDBOeJQ4poz7XU.jpg",
+    "releaseInfo": "2002",
+    "description": "El Zapa es cerrajero en un pueblo pequeño de la Provincia de Buenos Aires. El pueblo es tranquilo, trabajo de cerrajería hay muy poco y las horas de trabajo pasan lentamente. El Polaco, el dueño del local lo envía a abrir una caja fuerte en una oficina. Al día siguiente cae preso como responsable del robo al lugar. Su tío Ismael, policía Bonaerense retirado, lo saca de la comisaría y lo envía al Gran Buenos Aires con una carta de recomendación. Zapa se convierte en un joven aspirante a agente de la Policía Bonaerense. Zapa llega a su nueva ciudad. Toma el curso de preparación, trabaja en la comisaría, etc. Su vida se convierte en una extraña ficción con la que deberá convivir en el futuro.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0315850",
+    "trailers": [
+      {
+        "source": "SlV5IHcNkaI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El bonaerense",
+        "description": "Asi se hizo EL BONAERENSE (Making Of)"
+      },
+      {
+        "source": "nADus4wBFSA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"EL BONAERENSE\"   una pelicula de Pablo Trapero"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SlV5IHcNkaI",
+        "title": "Making Of — El bonaerense",
+        "description": "Asi se hizo EL BONAERENSE (Making Of)"
+      },
+      {
+        "ytId": "nADus4wBFSA",
+        "title": "\"EL BONAERENSE\"   una pelicula de Pablo Trapero"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1478964",
+    "type": "movie",
+    "name": "Attack the block",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d7eVbUOHSyBofZBMnUGBZ0nbg4b.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ncYrkutA6Yd1Gmh8fLyGieWlqLv.jpg",
+    "releaseInfo": "2011",
+    "description": "Divertida y aterradora película de aventuras que enfrenta a una banda de adolescentes contra una invasión de salvajes alienígenas, convirtiendo una zona marginal de Londres en una zona de peligrosos juegos de ciencia ficción. De la noche a la mañana, un bloque de pisos se convierte en una fortaleza sitiada y un grupo de adolescentes de la calle en héroes. El enfrentamiento entre el ghetto y el espacio exterior está servido.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1478964",
+    "trailers": [
+      {
+        "source": "w--xTcC6c6U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Attack the block",
+        "description": "Asi se hizo ATTACK THE BLOCK (Making Of subtitulado en español)"
+      },
+      {
+        "source": "A4mf86YPqjM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Attack the Block - trailer español"
+      },
+      {
+        "source": "m0ntk1o4V3k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Restricted US Trailer"
+      },
+      {
+        "source": "iXHdTnclrqE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "60 Sec Trailer"
+      },
+      {
+        "source": "cD0gm7dHKKc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "w--xTcC6c6U",
+        "title": "Making Of — Attack the block",
+        "description": "Asi se hizo ATTACK THE BLOCK (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "A4mf86YPqjM",
+        "title": "Attack the Block - trailer español"
+      },
+      {
+        "ytId": "m0ntk1o4V3k",
+        "title": "Official Restricted US Trailer"
+      },
+      {
+        "ytId": "iXHdTnclrqE",
+        "title": "60 Sec Trailer"
+      },
+      {
+        "ytId": "cD0gm7dHKKc",
+        "title": "UK Trailer"
+      }
+    ]
+  }
+}

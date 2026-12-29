@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0376181",
+    "type": "movie",
+    "name": "En un rincón de la Toscana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pWkmn2M3dOduAswYea4z9B6ruCs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qT04pLZst3z1HVRhpIzTVGc17wF.jpg",
+    "releaseInfo": "2005",
+    "description": "A Jeremy Taylor (Joshua Jackson), un joven aspirante a escritor que trabaja en una prestigiosa editorial londinense, le encargan un trabajo muy especial: visitar al escritor Weldon Parish (Harvey Keitel) y convencerlo para que escriba un libro para la editorial. Hace veinte años, Parish ha dejado de escribir y vive aislado en un pueblecito toscano con sus tres hijas.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0376181",
+    "trailers": [
+      {
+        "source": "6OQH4CO7CxE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — En un rincón de la Toscana",
+        "description": "Asi se hizo EN UN RINCON DE LA TOSCANA (Making Of subtitulado en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6OQH4CO7CxE",
+        "title": "Making Of — En un rincón de la Toscana",
+        "description": "Asi se hizo EN UN RINCON DE LA TOSCANA (Making Of subtitulado en español)"
+      }
+    ]
+  }
+}

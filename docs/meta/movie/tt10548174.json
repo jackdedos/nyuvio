@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt10548174",
+    "type": "movie",
+    "name": "28 años después",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rlqdMZRPK8IELWcI5cJXLoA18XW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2rIPm9RsSwlr3Zpf9uYY266pH1Q.jpg",
+    "releaseInfo": "2025",
+    "description": "Casi 30 años después de que el virus de la rabia asolara Inglaterra el joven Spike y su padre abandonan la seguridad de su fortaleza en una remota isla donde viven protegidos de los infectados, y emprenden un peligroso viaje de iniciación.",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt10548174",
+    "trailers": [
+      {
+        "source": "YpbuMh-ZVTw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 28 años después (Subtitulado)",
+        "description": "Asi se hizo 28 AÑOS DESPUES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "lVtI2EUA2h8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 28 años después (Subtitulado) (2)",
+        "description": "Propuestas para 28 AÑOS DESPUES (Subtitulado en español)"
+      },
+      {
+        "source": "d-4F7jJUoOE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial en español"
+      },
+      {
+        "source": "rTwMM-71PM8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial en español"
+      },
+      {
+        "source": "DZWyLa-UhY4",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "¡Los infectados han evolucionado!"
+      },
+      {
+        "source": "B24sFHLShRg",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "¿Qué va a ser de la humanidad?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YpbuMh-ZVTw",
+        "title": "Making Of — 28 años después (Subtitulado)",
+        "description": "Asi se hizo 28 AÑOS DESPUES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "lVtI2EUA2h8",
+        "title": "Making Of — 28 años después (Subtitulado) (2)",
+        "description": "Propuestas para 28 AÑOS DESPUES (Subtitulado en español)"
+      },
+      {
+        "ytId": "d-4F7jJUoOE",
+        "title": "Tráiler oficial en español"
+      },
+      {
+        "ytId": "rTwMM-71PM8",
+        "title": "Tráiler oficial en español"
+      },
+      {
+        "ytId": "DZWyLa-UhY4",
+        "title": "¡Los infectados han evolucionado!"
+      },
+      {
+        "ytId": "B24sFHLShRg",
+        "title": "¿Qué va a ser de la humanidad?"
+      }
+    ]
+  }
+}

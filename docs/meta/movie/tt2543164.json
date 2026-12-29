@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2543164",
+    "type": "movie",
+    "name": "La llegada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tbVITeytclB4JKx2LxxasrCCmZx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+    "releaseInfo": "2016",
+    "description": "Unas misteriosas naves espaciales aterrizan por todo el mundo. Un equipo, liderado por la lingüista Louise Banks, intenta descifrar el motivo de su visita. A medida que la humanidad se tambalea al borde de la guerra, Louise y su equipo luchan contra el tiempo, llegando a poner en peligro su vida y, muy posiblemente, la del resto de la humanidad.",
+    "genres": [
+      "Drama",
+      "Ciencia ficción",
+      "Misterio"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt2543164",
+    "trailers": [
+      {
+        "source": "YcZijH3Sg_w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La llegada",
+        "description": "Asi se hizo LA LLEGADA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "uWs5lsWXLbo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA LLEGADA (ARRIVAL). Tráiler oficial en español HD. Ya en cines."
+      },
+      {
+        "source": "7W1m5ER3I1Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "tFMo3UJ4B4g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "ipUAcZiwvEU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YcZijH3Sg_w",
+        "title": "Making Of — La llegada",
+        "description": "Asi se hizo LA LLEGADA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "uWs5lsWXLbo",
+        "title": "LA LLEGADA (ARRIVAL). Tráiler oficial en español HD. Ya en cines."
+      },
+      {
+        "ytId": "7W1m5ER3I1Y",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "tFMo3UJ4B4g",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "ipUAcZiwvEU",
+        "title": "Teaser"
+      }
+    ]
+  }
+}

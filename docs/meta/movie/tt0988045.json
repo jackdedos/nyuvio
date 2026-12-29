@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0988045",
+    "type": "movie",
+    "name": "Sherlock Holmes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gf4eNEw79XVbKYDBEQKgWPezQNY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/85g84VtSf9tu1A9JqqruXEHspb7.jpg",
+    "releaseInfo": "2009",
+    "description": "Mostrando unas habilidades para luchar tan letales como su legendaria agudeza intelectual, Holmes peleará como nunca para acabar con un nuevo enemigo y desenmarañar así un complot mortal que podría destruir el país.",
+    "genres": [
+      "Acción",
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0988045",
+    "trailers": [
+      {
+        "source": "xrgzuTHGZpI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sherlock Holmes",
+        "description": "Asi se hizo SHERLOCK HOLMES (2009) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "zBQfbc1t_I8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "iKUzhzustok",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer # 1"
+      },
+      {
+        "source": "xY36zeNBO1I",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot 5"
+      },
+      {
+        "source": "UKYhc22MHVs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot 4"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xrgzuTHGZpI",
+        "title": "Making Of — Sherlock Holmes",
+        "description": "Asi se hizo SHERLOCK HOLMES (2009) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "zBQfbc1t_I8",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "iKUzhzustok",
+        "title": "Trailer # 1"
+      },
+      {
+        "ytId": "xY36zeNBO1I",
+        "title": "TV Spot 5"
+      },
+      {
+        "ytId": "UKYhc22MHVs",
+        "title": "TV Spot 4"
+      }
+    ]
+  }
+}

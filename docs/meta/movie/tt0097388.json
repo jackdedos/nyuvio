@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0097388",
+    "type": "movie",
+    "name": "Viernes 13. Parte VIII: Jason vuelve... para siempre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sVvP2woMRNNXe70fqTCo78co96V.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6U5sEPgkf3nnQC51kUUKcKzNSyR.jpg",
+    "releaseInfo": "1989",
+    "description": "Jason ha escogido como víctimas a un grupo de escolares que se encuentra en Crystal Lake. Tras una primera masacre, decide ir a Manhattan para acabar con los supervivientes de su primera embestida",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "5.0",
+    "imdb_id": "tt0097388",
+    "trailers": [
+      {
+        "source": "iYniPMmgu8Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13. Parte VIII: Jason vuelve... para siempre (Parte 8, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 8 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "PkC417SQKao",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Rf8E0FnTNDc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "You're All Gonna Die"
+      },
+      {
+        "source": "_k4T-qxgU1A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "They're Just Stories"
+      },
+      {
+        "source": "RXSSro0A9Yk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jason In The City"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iYniPMmgu8Y",
+        "title": "Making Of — Viernes 13. Parte VIII: Jason vuelve... para siempre (Parte 8, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 8 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "PkC417SQKao",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Rf8E0FnTNDc",
+        "title": "You're All Gonna Die"
+      },
+      {
+        "ytId": "_k4T-qxgU1A",
+        "title": "They're Just Stories"
+      },
+      {
+        "ytId": "RXSSro0A9Yk",
+        "title": "Jason In The City"
+      }
+    ]
+  }
+}

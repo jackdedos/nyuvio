@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0480255",
+    "type": "movie",
+    "name": "Los perdedores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cOOShynQwunt8GZsDM6MD7GzyCP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hACMcim5NtMH3S62sQAWkdLVpIK.jpg",
+    "releaseInfo": "2010",
+    "description": "Una historia de caminos cruzados y venganza, centrada en un grupo de las Fuerzas Especiales, enviado a la jungla boliviana y traicionado por uno los suyos, del que sólo saben su nombre: Max. Dados por muertos, el grupo hace planes para igualar el marcador, cuando se les une la misteriosa Aisha, que tiene sus propios planes. Trabajan juntos en secreto para seguir la pista del bien custodiado Max, quien pretende involucrar al mundo en una guerra global de alta tecnología.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0480255",
+    "trailers": [
+      {
+        "source": "FhXEB2z7K_Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los perdedores",
+        "description": "Asi se hizo LOS PERDEDORES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "OmFTjvdrfyY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Losers - Trailer"
+      },
+      {
+        "source": "HvuFYc5ucgo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "h-ujxXYX_0M",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot # 1"
+      },
+      {
+        "source": "6SmJ4Ws7ccA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Betrayed And Captured"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FhXEB2z7K_Q",
+        "title": "Making Of — Los perdedores",
+        "description": "Asi se hizo LOS PERDEDORES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "OmFTjvdrfyY",
+        "title": "The Losers - Trailer"
+      },
+      {
+        "ytId": "HvuFYc5ucgo",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "h-ujxXYX_0M",
+        "title": "TV Spot # 1"
+      },
+      {
+        "ytId": "6SmJ4Ws7ccA",
+        "title": "Betrayed And Captured"
+      }
+    ]
+  }
+}

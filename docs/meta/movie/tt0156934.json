@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0156934",
+    "type": "movie",
+    "name": "Caprichos del destino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jBgDuD93et0VnB84zPAPUWcR1G6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/onOF95lPTacI4lKHGG9REPw3fHJ.jpg",
+    "releaseInfo": "1999",
+    "description": "Dutch Van Den Broek (Harrison Ford) es un policía de asuntos internos felizmente casado. Por su parte, Kay Chandler (Kristin Scott Thomas) es una importante congresista, también casada y madre de una hija adolescente. Debido a un accidente de avión, ambos descubrirán cuál era la verdadera situación de sus respectivos matrimonios. (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Suspense"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0156934",
+    "trailers": [
+      {
+        "source": "wyObCGEgA2g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Caprichos del destino",
+        "description": "Asi se hizo CAPRICHOS DEL DESTINO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "aLHMJZ5eKjs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Random Hearts (1999) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wyObCGEgA2g",
+        "title": "Making Of — Caprichos del destino",
+        "description": "Asi se hizo CAPRICHOS DEL DESTINO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "aLHMJZ5eKjs",
+        "title": "Random Hearts (1999) Original Trailer [HD]"
+      }
+    ]
+  }
+}

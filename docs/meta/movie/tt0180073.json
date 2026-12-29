@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0180073",
+    "type": "movie",
+    "name": "Quills",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hFj5IMooJrvO14CfxvB2seNvplT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vjnIe3WqdmBRdY0OAKgctFgmGUK.jpg",
+    "releaseInfo": "2000",
+    "description": "Francia siglo XVIII. El Marqués de Sade pasa los diez últimos años de su vida en el asilo Charenton. Allí entabla amistad con el abate Coulmier, con el que comparte el afecto de Madeleine, la lavandera del asilo. Cuando Napoleón envía a un médico para que cure su presunta locura, el temperamento rebelde del marqués se agudiza todavía más. Obtuvo tres nominaciones a los Oscar, incluyendo el de mejor actor (Geoffrey Rush).",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0180073",
+    "trailers": [
+      {
+        "source": "6MfP0S1-evo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Quills",
+        "description": "Asi se hizo QUILLS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "u--PYnIYewE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6MfP0S1-evo",
+        "title": "Making Of — Quills",
+        "description": "Asi se hizo QUILLS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "u--PYnIYewE",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

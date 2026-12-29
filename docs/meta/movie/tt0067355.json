@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0067355",
+    "type": "movie",
+    "name": "Le llamaban Trinidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/28kVOdftrAWAUm0qUChaj2s7xjq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/z2EYbXNON8bQDgE0YY1SdRe5C4j.jpg",
+    "releaseInfo": "1970",
+    "description": "Después de atravesar medio desierto, Trinidad, un tipo muy diestro con el revólver, descubre que su hermano mayor, otro granuja como él, es ahora el sheriff de un pequeño pueblo. Como no tiene nada urgente que hacer, decide quedarse a comer y descansar por algún tiempo.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Western"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0067355",
+    "trailers": [
+      {
+        "source": "8WAM2ivfHk0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Le llamaban Trinidad (Entrevistas)",
+        "description": "Asi se hizo LE LLAMABAN TRINIDAD (Entrevistas a BUD SPENCER y TERENCE HILL subtitulada al español)"
+      },
+      {
+        "source": "PbBQ1mPCG7Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "They Call Me Trinity (Trailer)"
+      },
+      {
+        "source": "pzNTQ-a_bUE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Le llamaban Trinidad  Trailer en ingles"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8WAM2ivfHk0",
+        "title": "Making Of — Le llamaban Trinidad (Entrevistas)",
+        "description": "Asi se hizo LE LLAMABAN TRINIDAD (Entrevistas a BUD SPENCER y TERENCE HILL subtitulada al español)"
+      },
+      {
+        "ytId": "PbBQ1mPCG7Q",
+        "title": "They Call Me Trinity (Trailer)"
+      },
+      {
+        "ytId": "pzNTQ-a_bUE",
+        "title": "Le llamaban Trinidad  Trailer en ingles"
+      }
+    ]
+  }
+}

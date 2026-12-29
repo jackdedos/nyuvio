@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt4633694",
+    "type": "movie",
+    "name": "Spider-Man: Un nuevo universo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+    "releaseInfo": "2018",
+    "description": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt4633694",
+    "trailers": [
+      {
+        "source": "RDdh9j3n2Zw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spider-Man: Un nuevo universo",
+        "description": "Asi se hizo SPIDER-MAN : UN NUEVO UNIVERSO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "qLObEn9IK20",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SPIDER-MAN: UN NUEVO UNIVERSO. Tráiler Oficial #2 HD en español. Ya en cines."
+      },
+      {
+        "source": "k-8ZFn1Askc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SPIDER-MAN: UN NUEVO UNIVERSO. Tráiler Oficial HD en español. Ya en cines."
+      },
+      {
+        "source": "eRNpNxy84Ik",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Spider-Man: Un Nuevo Universo. Teaser Tráiler Oficial. En cines Navidades 2018."
+      },
+      {
+        "source": "tg52up16eq0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RDdh9j3n2Zw",
+        "title": "Making Of — Spider-Man: Un nuevo universo",
+        "description": "Asi se hizo SPIDER-MAN : UN NUEVO UNIVERSO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "qLObEn9IK20",
+        "title": "SPIDER-MAN: UN NUEVO UNIVERSO. Tráiler Oficial #2 HD en español. Ya en cines."
+      },
+      {
+        "ytId": "k-8ZFn1Askc",
+        "title": "SPIDER-MAN: UN NUEVO UNIVERSO. Tráiler Oficial HD en español. Ya en cines."
+      },
+      {
+        "ytId": "eRNpNxy84Ik",
+        "title": "Spider-Man: Un Nuevo Universo. Teaser Tráiler Oficial. En cines Navidades 2018."
+      },
+      {
+        "ytId": "tg52up16eq0",
+        "title": "Official Trailer #2"
+      }
+    ]
+  }
+}

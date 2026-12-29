@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0844708",
+    "type": "movie",
+    "name": "La última casa a la izquierda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sujI52y4WsPHzmx1WXQAw7z3vya.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iiMR0RygNN3GTy8mjZOzXc5Q4jx.jpg",
+    "releaseInfo": "2009",
+    "description": "Remake de la película \"La última casa a la izquierda\", dirigida por Wes Craven en 1972. Mari Collingwood llega con sus padres a la casa que tienen junto al lago para pasar unos días. Esa misma tarde, saliendo por la zona con su amiga Paige, ambas son secuestradas por Krug, un psicópata que ha escapado de la cárcel, y sus compañeros, su perturbada novia Sadie, su sádico hermano Francis, y su anulado hijo Justin.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Terror",
+      "Drama"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0844708",
+    "trailers": [
+      {
+        "source": "rYrjJO6xoy8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La última casa a la izquierda (Featurette)",
+        "description": "Asi se hizo LA ULTIMA CASA A LA IZQUIERDA (2009) (Featurette subtitulado en español)"
+      },
+      {
+        "source": "Qx2khCbD3h0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Ultima Casa A La Izquierda: Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "ieAbq9MOihY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "30 Sec Trailer"
+      },
+      {
+        "source": "2EZyJxabVck",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Last House on the Left Official Trailer #1 - Sara Paxton, Aaron Paul Movie (2009) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rYrjJO6xoy8",
+        "title": "Making Of — La última casa a la izquierda (Featurette)",
+        "description": "Asi se hizo LA ULTIMA CASA A LA IZQUIERDA (2009) (Featurette subtitulado en español)"
+      },
+      {
+        "ytId": "Qx2khCbD3h0",
+        "title": "La Ultima Casa A La Izquierda: Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "ieAbq9MOihY",
+        "title": "30 Sec Trailer"
+      },
+      {
+        "ytId": "2EZyJxabVck",
+        "title": "The Last House on the Left Official Trailer #1 - Sara Paxton, Aaron Paul Movie (2009) HD"
+      }
+    ]
+  }
+}

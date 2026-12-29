@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0345032",
+    "type": "movie",
+    "name": "Las llaves de casa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/n7iKNrTtShQTma0j6q91ZOG5arJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9vgZTcALddJ49YOyiDFtO7MiU1b.jpg",
+    "releaseInfo": "2004",
+    "description": "Adaptación de la novela \"Nacido dos veces\" de Giuseppe Pontiggia (1934-2003), que trata sobre la relación del autor con su hijo discapacitado. La joven madre de Paolo muere durante el parto, y él nace afectado por diversas deficiencias. Gianni, su padre, se niega a verlo y, con el tiempo, se casa y tiene otro hijo. Sin embargo, pasados quince años, toma la decisión de acompañarlo a un hospital de Berlín, donde el chico debe someterse a diversas pruebas. El viaje y la estancia en Alemania constituye para ambos una ocasión de conocerse y quizá comprenderse.",
+    "genres": [
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0345032",
+    "trailers": [
+      {
+        "source": "MZBXcdxBHHo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las llaves de casa",
+        "description": "Asi se hizo LAS LLAVES DE CASA (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "A4Kfvfio75w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LE CHIAVI DI CASA"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MZBXcdxBHHo",
+        "title": "Making Of — Las llaves de casa",
+        "description": "Asi se hizo LAS LLAVES DE CASA (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "A4Kfvfio75w",
+        "title": "LE CHIAVI DI CASA"
+      }
+    ]
+  }
+}

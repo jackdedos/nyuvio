@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0366292",
+    "type": "movie",
+    "name": "Llamada perdida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kuW5jjYZ2rCIP82jWk6z9c2p8be.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/An28cWCkn3S9JPSFaf0FADFenUH.jpg",
+    "releaseInfo": "2003",
+    "description": "Una joven estudiante de universidad, Yumi Nakamura (Kou Shibasaki), ve cómo sus amigos mueren uno a uno víctimas de una extraña “maldición” que parece tener su origen en el teléfono móvil. Todo empieza cuando Yoko, la mejor amiga de la protagonista, recibe una llamada a su móvil con un extraño tono que no había oído antes. En la pantalla aparece un mensaje: “Tienes una llamada perdida”. Cuando lo escucha, no sólo parece venir de su propio número, sino que también contiene un terrible grito que suena exactamente igual que la voz de Yoko. Además, la llamada está fechada tres días después. Tres días más tarde, Yoko muere. Las coincidencias empiezan a acumularse mientras se amplia el círculo de avisos de muerte a través de los móviles. Hasta que un día, el móvil de Yumi comienza a sonar...",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Fantasía"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0366292",
+    "trailers": [
+      {
+        "source": "LABFd5_DkTY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Llamada perdida",
+        "description": "Asi se hizo LLAMADA PERDIDA (2003) de Takashi Miike (Making Of subtitulado en español)"
+      },
+      {
+        "source": "CsCaDfrYPI4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Llamada Perdida (Trailer)"
+      },
+      {
+        "source": "Qi2g9i015h0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "One Missed Call (2003) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LABFd5_DkTY",
+        "title": "Making Of — Llamada perdida",
+        "description": "Asi se hizo LLAMADA PERDIDA (2003) de Takashi Miike (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "CsCaDfrYPI4",
+        "title": "Llamada Perdida (Trailer)"
+      },
+      {
+        "ytId": "Qi2g9i015h0",
+        "title": "One Missed Call (2003) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

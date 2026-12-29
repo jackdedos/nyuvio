@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0416449",
+    "type": "movie",
+    "name": "300",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lgBZlJ1LHQel5nneNQMoesmvc7l.jpg",
+    "releaseInfo": "2007",
+    "description": "Adaptación del cómic de Frank Miller (autor del cómic 'Sin City') sobre la famosa batalla de las Termópilas (480 a.C.). El objetivo de Jerjes, emperador de Persia, era la conquista de Grecia, lo que desencadenó las Guerras Médicas. Dada la gravedad de la situación, el rey Leónidas de Esparta (Gerard Butler) y 300 espartanos se enfrentaron a un ejército persa que era inmensamente superior.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Bélica"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0416449",
+    "trailers": [
+      {
+        "source": "tQIwnKBPGGA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 300",
+        "description": "Asi se hizo 300 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_pYDMTwQUFA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer 300 HD castellano"
+      },
+      {
+        "source": "UrIbxk7idYA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "qTNcs3NSYWI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "This Is Where We Fight"
+      },
+      {
+        "source": "hjgff5UqOW8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "This Is Sparta!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tQIwnKBPGGA",
+        "title": "Making Of — 300",
+        "description": "Asi se hizo 300 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_pYDMTwQUFA",
+        "title": "Trailer 300 HD castellano"
+      },
+      {
+        "ytId": "UrIbxk7idYA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "qTNcs3NSYWI",
+        "title": "This Is Where We Fight"
+      },
+      {
+        "ytId": "hjgff5UqOW8",
+        "title": "This Is Sparta!"
+      }
+    ]
+  }
+}

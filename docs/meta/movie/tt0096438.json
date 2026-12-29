@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "tt0096438",
+    "type": "movie",
+    "name": "¿Quién engañó a Roger Rabbit?",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nXqhkF0tJ1K2fglVMgimVZd5kMH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/udIE8Cdon9wnYmVIOFYrBPfA2Mq.jpg",
+    "releaseInfo": "1988",
+    "description": "Año 10\n\nHollywood, 1947. Eddie Valiant, un detective de poca monta, ha sido contratado para encontrar pruebas que demuestren que Marvin Acme, magnate del negocio de los artículos de broma y dueño de Toontown, está rondando a Jessica Rabbit, mujer fatal y esposa de la superestrella del Marron Cartoon, Roger Rabbit. Cuando Acme aparece asesinado, todas las pruebas apuntan a Roger, y el siniestro y ambicioso Juez Doom está decidido a condenarlo como sea. Roger suplica a Valiant que le ayude a encontrar al verdadero culpable, pero el asunto se irá complicando a medida que Eddie va descubriendo, escándalo tras escándalo, que la propia existencia de Toontown corre peligro.",
+    "genres": [
+      "Fantasía",
+      "Animación",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0096438",
+    "trailers": [
+      {
+        "source": "LEOBaxBBHyU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — ¿Quién engañó a Roger Rabbit? (Parte 1/3)",
+        "description": "Asi se hizo QUIEN ENGAÑO A ROGER RABBIT - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "SR7b6pXtmyw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — ¿Quién engañó a Roger Rabbit? (Parte 2/3)",
+        "description": "Asi se hizo QUIEN ENGAÑO A ROGER RABBIT - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "XEIJpS26aAw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      },
+      {
+        "source": "_osSDnvnl8g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Who Framed Roger Rabbit - 2013 25th Anniversary Edition Blu-ray Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LEOBaxBBHyU",
+        "title": "Making Of — ¿Quién engañó a Roger Rabbit? (Parte 1/3)",
+        "description": "Asi se hizo QUIEN ENGAÑO A ROGER RABBIT - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "SR7b6pXtmyw",
+        "title": "Making Of — ¿Quién engañó a Roger Rabbit? (Parte 2/3)",
+        "description": "Asi se hizo QUIEN ENGAÑO A ROGER RABBIT - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "XEIJpS26aAw",
+        "title": "Trailer #1"
+      },
+      {
+        "ytId": "_osSDnvnl8g",
+        "title": "Who Framed Roger Rabbit - 2013 25th Anniversary Edition Blu-ray Trailer"
+      }
+    ]
+  }
+}

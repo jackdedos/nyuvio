@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2278388",
+    "type": "movie",
+    "name": "El gran hotel Budapest",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1wk0vpNCX5T40KsGQKjfoDAhmJw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+    "releaseInfo": "2014",
+    "description": "El Sr. Gustave H., un legendario conserje de un famoso hotel europeo de entreguerras, entabla amistad con Zero Moustafa, un joven empleado al que convierte en su protegido. La historia trata sobre el robo y la recuperación de una pintura renacentista de valor incalculable y sobre la batalla que enfrenta a los miembros de una familia por una inmensa fortuna. Como telón de fondo, los levantamientos que transformaron Europa durante la primera mitad del siglo XX.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt2278388",
+    "trailers": [
+      {
+        "source": "1utWS62gi7g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El gran hotel Budapest",
+        "description": "Asi se hizo GRAN HOTEL BUDAPEST (Making Of subtitulado al español)"
+      },
+      {
+        "source": "b7Dg35LBGBc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El gran hotel Budapest Trailer de pelicula 2014"
+      },
+      {
+        "source": "G1jG8HUY4zI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Red Band Trailer"
+      },
+      {
+        "source": "1Fg5iWmQjwk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Worldwide Trailer"
+      },
+      {
+        "source": "ZcmsxDhjDxs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Watch it now on Digital HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1utWS62gi7g",
+        "title": "Making Of — El gran hotel Budapest",
+        "description": "Asi se hizo GRAN HOTEL BUDAPEST (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "b7Dg35LBGBc",
+        "title": "El gran hotel Budapest Trailer de pelicula 2014"
+      },
+      {
+        "ytId": "G1jG8HUY4zI",
+        "title": "Official Red Band Trailer"
+      },
+      {
+        "ytId": "1Fg5iWmQjwk",
+        "title": "Official Worldwide Trailer"
+      },
+      {
+        "ytId": "ZcmsxDhjDxs",
+        "title": "Watch it now on Digital HD"
+      }
+    ]
+  }
+}

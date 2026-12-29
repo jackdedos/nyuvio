@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0405821",
+    "type": "movie",
+    "name": "Casshern",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7yXYh3h3cslP5tjbWKSAJIyfoDJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nOovQqWWrGRkEkefR19syGO5a9i.jpg",
+    "releaseInfo": "2004",
+    "description": "El futuro no pinta nada bien. Japón se ha impuesto a otras superpotencias pero su población se resiente: demasiada contaminación.  En un mundo agonizante sobrecargado de individuos desesperanzados surge la esperanza: las neocélulas, un descubrimiento reciente del que podría depender la supervivencia de la raza humana.  Como no todo puede ser tan fácil ni tan bonito, a raíz del estudio de las neocélulas, aparece una nueva raza humana: los neo-sapiens, quienes no terminarán de encajar entre los \"humanos normales\" y buscarán su destrucción ...pero surgirá un héroe dispuesto a interponerse entre los neo-sapiens y los humanos, alguien conocido como Casshern",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0405821",
+    "trailers": [
+      {
+        "source": "lq8_6nh4S1s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Casshern (Entrevistas)",
+        "description": "Asi se hizo CASSHERN (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "1xeis94QNB0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Casshern - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lq8_6nh4S1s",
+        "title": "Making Of — Casshern (Entrevistas)",
+        "description": "Asi se hizo CASSHERN (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "1xeis94QNB0",
+        "title": "Casshern - Trailer"
+      }
+    ]
+  }
+}

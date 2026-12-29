@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0388482",
+    "type": "movie",
+    "name": "Transporter II",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qBECR9naHoxuwK8b6pKM8QYyS9N.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lbs1ood36hzj0O0cqW2a8MqptOh.jpg",
+    "releaseInfo": "2005",
+    "description": "El exmercenario Frank Martin lleva una vida totalmente diferente en Miami (Estados Unidos), pero no le quedará más remedio que volver a la acción cuando una familia cercana es secuestrada.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0388482",
+    "trailers": [
+      {
+        "source": "ZkJXR3DZl_c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Transporter II",
+        "description": "Asi se hizo TRANSPORTER 2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "sYJ5LDoWRT4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Transporter 2  Official Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZkJXR3DZl_c",
+        "title": "Making Of — Transporter II",
+        "description": "Asi se hizo TRANSPORTER 2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "sYJ5LDoWRT4",
+        "title": "Transporter 2  Official Trailer [HD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2140479",
+    "type": "movie",
+    "name": "El contable",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1Bd9ItSLT13u8Na0PApQAMcW1Jw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dTGECn8He16tZeBHQTLf6rVydE8.jpg",
+    "releaseInfo": "2016",
+    "description": "Christian Wolff es un contable y genio matemático, un hombre obsesivo con el orden y con mucha más afinidad con los números que con las personas, que lleva una doble vida como asesino despiadado.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt2140479",
+    "trailers": [
+      {
+        "source": "5rC1g0si1gQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El contable",
+        "description": "Asi se hizo EL CONTABLE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "LPjKK1MH_GI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Contable - Tráiler teaser  en castellano HD"
+      },
+      {
+        "source": "0KHOVlEpMyY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "aNGhnNMSopI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Who Is The Accountant?\" Trailer"
+      },
+      {
+        "source": "ccnq2GNeXW8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Accountant - TV Spot - Warner Bros. UK"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5rC1g0si1gQ",
+        "title": "Making Of — El contable",
+        "description": "Asi se hizo EL CONTABLE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "LPjKK1MH_GI",
+        "title": "El Contable - Tráiler teaser  en castellano HD"
+      },
+      {
+        "ytId": "0KHOVlEpMyY",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "aNGhnNMSopI",
+        "title": "\"Who Is The Accountant?\" Trailer"
+      },
+      {
+        "ytId": "ccnq2GNeXW8",
+        "title": "The Accountant - TV Spot - Warner Bros. UK"
+      }
+    ]
+  }
+}

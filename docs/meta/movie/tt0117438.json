@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0117438",
+    "type": "movie",
+    "name": "Rescate",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eyN2bVnymFv9XeOd60fAYVqH1JY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vb6JwkHIcKiVvYrUFzuZbN7nUqN.jpg",
+    "releaseInfo": "1996",
+    "description": "Tom Mullen, multimillonario propietario de una empresa aérea, ve como su apacible y envidiable vida se viene abajo cuando secuestran a su hijo. A punto de hacer efectivo el rescate por la libertad del chico, una circunstancia inesperada lo hará cambiar de estrategia: decidirá usar en la negociación unos métodos poco ortodoxos, a pesar de la oposición del FBI y de su propia esposa.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0117438",
+    "trailers": [
+      {
+        "source": "PW7ndDN4b0Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rescate",
+        "description": "Asi se hizo RESCATE (RANSOM) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "fIo43xs25DQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ransom Trailer - 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PW7ndDN4b0Y",
+        "title": "Making Of — Rescate",
+        "description": "Asi se hizo RESCATE (RANSOM) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "fIo43xs25DQ",
+        "title": "Ransom Trailer - 1080p"
+      }
+    ]
+  }
+}

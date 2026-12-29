@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0114814",
+    "type": "movie",
+    "name": "Sospechosos habituales",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zI2ESVtVBJTo68aWuwCku78q4dZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hy0Hx9fMPk2fmw26Li60z1S2giU.jpg",
+    "releaseInfo": "1995",
+    "description": "Dave Kujan (Chazz Palminteri), un agente especial que trabaja para el servicio de aduanas de EEUU, está investigando las consecuencias de un incendio a bordo de un barco en el puerto de San Pedro de Los Ángeles, con un balance de 27 víctimas mortales -todas aparentemente asesinadas-. La única fuente de información de Kujan es Roger Kint (Kevin Spacey), un estafador lisiado que sobrevivió al incendio. En comisaría, Kint cuenta que todo comenzó 6 semanas atrás en Nueva York, cuando 5 delincuentes, 5 \"sospechosos habituales\", fueron detenidos para una rueda de reconocimiento referente al robo de un camión de armas...",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0114814",
+    "trailers": [
+      {
+        "source": "T6hIEeoMz4s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sospechosos habituales",
+        "description": "Asi se hizo SOSPECHOSOS HABITUALES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "jM3jrHGAsIE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "byMcINu1G5M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "x3t0Nc6fg7w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "T6hIEeoMz4s",
+        "title": "Making Of — Sospechosos habituales",
+        "description": "Asi se hizo SOSPECHOSOS HABITUALES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "jM3jrHGAsIE",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "byMcINu1G5M",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "x3t0Nc6fg7w",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0047834",
+    "type": "movie",
+    "name": "Rebelión en la granja",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qkwoN87Dbos41yPEC2QUwpRyu8R.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5MYD8Z76Bcbz55HzUTP4U6dH51V.jpg",
+    "releaseInfo": "1954",
+    "description": "Estamos en la Granja Manor, en la Inglaterra de los años cincuenta. Hartos de los maltratos que les da el brutal granjero Jones, todos los animales se unen en una violenta rebelión que excluye a todos los humanos: ha nacido la Granja Animal. Pero el entusiasmo se torna en decepción cuando los cerdos, con el dictatorial Napoleón a la cabeza, asuman el control de la revolución.",
+    "genres": [
+      "Animación",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0047834",
+    "trailers": [
+      {
+        "source": "g6k7xiIoThE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rebelión en la granja (Subtitulado)",
+        "description": "Asi se hizo REBELION EN LA GRANJA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "FTJpqfv7spc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rebelión en la granja (Subtitulado) (2)",
+        "description": "Bocetos de REBELION EN LA GRANJA (Subtitulado en español)"
+      },
+      {
+        "source": "qBsQkZ-rRM8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K restoration | UK Trailer"
+      },
+      {
+        "source": "YGCo5Tva39s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Animal Farm (1954)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g6k7xiIoThE",
+        "title": "Making Of — Rebelión en la granja (Subtitulado)",
+        "description": "Asi se hizo REBELION EN LA GRANJA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "FTJpqfv7spc",
+        "title": "Making Of — Rebelión en la granja (Subtitulado) (2)",
+        "description": "Bocetos de REBELION EN LA GRANJA (Subtitulado en español)"
+      },
+      {
+        "ytId": "qBsQkZ-rRM8",
+        "title": "4K restoration | UK Trailer"
+      },
+      {
+        "ytId": "YGCo5Tva39s",
+        "title": "Animal Farm (1954)"
+      }
+    ]
+  }
+}

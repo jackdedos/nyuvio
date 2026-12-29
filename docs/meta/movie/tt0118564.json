@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0118564",
+    "type": "movie",
+    "name": "Aflicción",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2DLZt1m2A6oCvOMVYoGsC4VZzR3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hNNlrvbqYqAPGRf4cCsrF3kBsM1.jpg",
+    "releaseInfo": "1998",
+    "description": "El sheriff Wade Whitehouse es un hombre gris y menospreciado por todos. Su vida cambia cuando se produce la muerte de un sindicalista en una partida de caza. Aunque la mayoría cree que se trata de un accidente, él está convencido de que se trata de un asesinato. Resolver el caso es la oportunidad que estaba esperando para demostrar su valía a su propio padre, un hombre dominante y alcohólico y a sus vecinos.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0118564",
+    "trailers": [
+      {
+        "source": "_dPfsN2NL5c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Aflicción",
+        "description": "Asi se hizo AFLICCION (Making Of subtitulado al español)"
+      },
+      {
+        "source": "yBvzSs2qo1c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer Affliction -1997-"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_dPfsN2NL5c",
+        "title": "Making Of — Aflicción",
+        "description": "Asi se hizo AFLICCION (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "yBvzSs2qo1c",
+        "title": "Trailer Affliction -1997-"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0092890",
+    "type": "movie",
+    "name": "Dirty Dancing",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4uGWtDrtPLoMiEjotQaqZTDnqUn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6iDQCBUSZKzY8Rnu8ECwl2gXcfG.jpg",
+    "releaseInfo": "1987",
+    "description": "Johnny Castle es un experto profesor de baile y un amante consumado. Por su parte, Baby Houseman es una aburrida e inocente adolescente de 17 años. Durante el transcurso de un verano, en un balneario para clases acomodadas, el encuentro entre ambos causará más de un recelo, a causa de sus distintos orígenes sociales. Entre ambos media un abismo pero, cuando la música suena, sus cuerpos se abrazan al ritmo del dirty dancing y todos esos detalles desaparecen de repente...",
+    "genres": [
+      "Drama",
+      "Música",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0092890",
+    "trailers": [
+      {
+        "source": "3_WPpqHP7as",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dirty Dancing",
+        "description": "Asi se hizo DIRTY DANCING (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "cFwFE_Rs_8I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer   DIRTY DANCING - El Videoclub de los 80s"
+      },
+      {
+        "source": "0rzsa_KEoKs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 35th Anniversary Trailer"
+      },
+      {
+        "source": "LvQi1xLQJ60",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "35th Anniversary Fathom Event"
+      },
+      {
+        "source": "yhkmMwiBFy0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dirty Dancing Outtakes"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3_WPpqHP7as",
+        "title": "Making Of — Dirty Dancing",
+        "description": "Asi se hizo DIRTY DANCING (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "cFwFE_Rs_8I",
+        "title": "Trailer   DIRTY DANCING - El Videoclub de los 80s"
+      },
+      {
+        "ytId": "0rzsa_KEoKs",
+        "title": "Official 35th Anniversary Trailer"
+      },
+      {
+        "ytId": "LvQi1xLQJ60",
+        "title": "35th Anniversary Fathom Event"
+      },
+      {
+        "ytId": "yhkmMwiBFy0",
+        "title": "Dirty Dancing Outtakes"
+      }
+    ]
+  }
+}

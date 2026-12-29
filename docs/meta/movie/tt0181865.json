@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0181865",
+    "type": "movie",
+    "name": "Traffic",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wcVdkwQbygfSIqOi2ec8jlq7x08.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nkMgY1XFLWr91najzfvwie8LyYF.jpg",
+    "releaseInfo": "2000",
+    "description": "El juez Robert Wakefield es nombrado por el Presidente de los Estados Unidos para supervisar los grupos de lucha contra la droga y su coordinación con las autoridades de México. Sin embargo su entusiasmo inicial por la posición de prestigio alcanzada se acabará cuando se dé cuenta de que su hija adolescente Caroline, de 16 años, se ha convertido en una drogadicta -hecho que le ocultaba su esposa Barbara-. Mientras tanto, al sur de la frontera, el agente mexicano Javier Rodriguez intenta librar su propia batalla contra la droga.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0181865",
+    "trailers": [
+      {
+        "source": "3IzGzc8qoMw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Traffic (Entrevistas + Rodaje)",
+        "description": "Así se hizo TRAFFIC (Entrevistas + Detras de la Cámaras subtituladas al español)"
+      },
+      {
+        "source": "sZnOWu68Vw4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "XNdZQB3Fqkk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Searching For His Missing Daughter"
+      },
+      {
+        "source": "nTa2x1KqGio",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Benicio Del Toro's Incredible Performance"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3IzGzc8qoMw",
+        "title": "Making Of — Traffic (Entrevistas + Rodaje)",
+        "description": "Así se hizo TRAFFIC (Entrevistas + Detras de la Cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "sZnOWu68Vw4",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "XNdZQB3Fqkk",
+        "title": "Searching For His Missing Daughter"
+      },
+      {
+        "ytId": "nTa2x1KqGio",
+        "title": "Benicio Del Toro's Incredible Performance"
+      }
+    ]
+  }
+}

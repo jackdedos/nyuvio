@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "id": "tt0061735",
+    "type": "movie",
+    "name": "Adivina quién viene esta noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7r92JSmLXlKhUTma0uSYEg4Cufz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yTKXKR9quKkH8N8szLjWLJ6TLBy.jpg",
+    "releaseInfo": "1967",
+    "description": "Una joven de familia acomodada lleva a casa a su novio, un médico negro con el que tiene la intención de casarse, para presentárselo a sus padres. A pesar de ser personas de ideas liberales, sus padres se sienten muy confundidos, especialmente el padre, que teme que un matrimonio semejante no traiga más que problemas a su hija.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0061735",
+    "trailers": [
+      {
+        "source": "7a6WPDSvaEQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Adivina quién viene esta noche (Parte 1/3)",
+        "description": "Asi se hizo ADIVINA QUIEN VIENE ESTA NOCHE - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "UELNZ9CgyhI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Adivina quién viene esta noche (Parte 2/3)",
+        "description": "Asi se hizo ADIVINA QUIEN VIENE ESTA NOCHE - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "-Dm4XXHYBPc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Adivina quién viene esta noche (Parte 3/3)",
+        "description": "Asi se hizo ADIVINA QUIEN VIENE ESTA NOCHE - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Rg1pnX3nYc8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "0kVnWaNuFJ8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "John Prentice's Father Disapproves of His Fiancée | Guess Who's Coming to Dinner (1967) | TCM"
+      },
+      {
+        "source": "8sbdktoKvec",
+        "type": "Clip",
+        "lang": "en",
+        "name": "First 10 Minutes"
+      },
+      {
+        "source": "5Z6Ud7q8Hmc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Guess Who's Coming to Dinner (1967, trailer) [Sidney Poitier, Spencer Tracy, Katharine Hepburn]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7a6WPDSvaEQ",
+        "title": "Making Of — Adivina quién viene esta noche (Parte 1/3)",
+        "description": "Asi se hizo ADIVINA QUIEN VIENE ESTA NOCHE - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "UELNZ9CgyhI",
+        "title": "Making Of — Adivina quién viene esta noche (Parte 2/3)",
+        "description": "Asi se hizo ADIVINA QUIEN VIENE ESTA NOCHE - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "-Dm4XXHYBPc",
+        "title": "Making Of — Adivina quién viene esta noche (Parte 3/3)",
+        "description": "Asi se hizo ADIVINA QUIEN VIENE ESTA NOCHE - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Rg1pnX3nYc8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "0kVnWaNuFJ8",
+        "title": "John Prentice's Father Disapproves of His Fiancée | Guess Who's Coming to Dinner (1967) | TCM"
+      },
+      {
+        "ytId": "8sbdktoKvec",
+        "title": "First 10 Minutes"
+      },
+      {
+        "ytId": "5Z6Ud7q8Hmc",
+        "title": "Guess Who's Coming to Dinner (1967, trailer) [Sidney Poitier, Spencer Tracy, Katharine Hepburn]"
+      }
+    ]
+  }
+}

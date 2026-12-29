@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0092796",
+    "type": "movie",
+    "name": "Creepshow 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bbanIymLuTYmQGis9nlCkFlT1eg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/w6RisE566EXIekhfLqIUprYtxbU.jpg",
+    "releaseInfo": "1987",
+    "description": "Un niño de trece años de edad llamado Billy, espera la llegada del último número de \"Creepshow\", junto con un espíritu macabro llamado Creep, que le cuenta sus últimos cuentos de terror. En \"El Viejo Cabeza de Madera\", tres delincuentes asesinan a los propietarios de una tienda en cuya puerta se encuentra el totem de un viejo jefe indio, estatua que será profanada durante el asalto.",
+    "genres": [
+      "Terror",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0092796",
+    "trailers": [
+      {
+        "source": "8nR3qW-R47w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Creepshow 2",
+        "description": "Asi se hizo CREEPSHOW 2 (Making of subtitulado en español)"
+      },
+      {
+        "source": "H8l077UCW-Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "or86vxRtXl4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Xem6527jVTM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Creepshow 2 (1987) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8nR3qW-R47w",
+        "title": "Making Of — Creepshow 2",
+        "description": "Asi se hizo CREEPSHOW 2 (Making of subtitulado en español)"
+      },
+      {
+        "ytId": "H8l077UCW-Q",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "or86vxRtXl4",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Xem6527jVTM",
+        "title": "Creepshow 2 (1987) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

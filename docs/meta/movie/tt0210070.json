@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0210070",
+    "type": "movie",
+    "name": "Ginger Snaps",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/s2qaOamcCvpH4BPTOFfhIZEGMs8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7GAgYVK29A4NADWhPbqC9c44X7P.jpg",
+    "releaseInfo": "2000",
+    "description": "Brigitte y su hermana Ginger son dos adolescentes muy unidas... y aburridas de su rutinaria vida. Pero cierta noche en que deciden gastar una broma a un chico, Ginger acaba siendo atacada por una extraña criatura. Aunque se recupera milagrosamente de las heridas, Ginger no está bien: comienzan a crecerle pelos en las cicatrices, una cola asoma por la base de su espina dorsal y siente un deseo irrefrenable de sangre humana... se está convirtiendo en una mujer-lobo. Brigitte tiene que ayudar a su hermana y recurre a Sam, un joven enigmático, con fama de chico malo y muy aficionado a la botánica... Y mientras Brigitte lucha por proteger a Ginger, se convierte en cómplice de sus crímenes violentos e incontrolables",
+    "genres": [
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0210070",
+    "trailers": [
+      {
+        "source": "-tH4ikAj04c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ginger Snaps (Entrevistas)",
+        "description": "Asi se hizo GINGER SNAPS (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "011YdVip2KM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "lRXT1J0kqdY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "OlxDCjCeDnE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Wolf Attacks Girl In Park"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-tH4ikAj04c",
+        "title": "Making Of — Ginger Snaps (Entrevistas)",
+        "description": "Asi se hizo GINGER SNAPS (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "011YdVip2KM",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "lRXT1J0kqdY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "OlxDCjCeDnE",
+        "title": "Wolf Attacks Girl In Park"
+      }
+    ]
+  }
+}

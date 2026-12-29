@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0444628",
+    "type": "movie",
+    "name": "Fay Grim",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/20C2aywxWMvkXRP7H1mIkpJvxS7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/trY2Y74EzQuz1WLRjIL3A9gDnS1.jpg",
+    "releaseInfo": "2007",
+    "description": "Continuación de \"Henry Fool\". La historia empieza ocho años después de que Henry abandonara el país dejando a su mujer, Fay Grim, y a su hijo Ned que ya tiene catorce años. Henry Fool había revolucionado la vida de Simon y de su hermana Fay. Con Fay tuvo una tormentosa relación sexual, con Simon un pacto de amistad. Un buen día, tal como llegó, se fue, pero Simon fue a parar a la cárcel por haberlo ayudado a escapar de la justicia. Simon ha tenido tiempo de sobra, en la soledad de su celda, para pensar que Henry no era en absoluto el hombre que aparentaba ser. Sus sospechas se ven confirmadas cuando Fay le cuenta que la CIA le ha pedido que viaje a París para recuperar ciertos objetos personales de Henry...",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Suspense"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0444628",
+    "trailers": [
+      {
+        "source": "Sj4kzj-hTUY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fay Grim",
+        "description": "Asi se hizo FAY GRIM (Making Of subtitulado en español)"
+      },
+      {
+        "source": "QDi-a-MYp3Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "osgaONx00us",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Henty Fool Trilogy Trailer"
+      },
+      {
+        "source": "A7JXBK2UYJ8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer (Digital Source)"
+      },
+      {
+        "source": "G4VbgDhIfx8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer (Film Source)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Sj4kzj-hTUY",
+        "title": "Making Of — Fay Grim",
+        "description": "Asi se hizo FAY GRIM (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "QDi-a-MYp3Q",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "osgaONx00us",
+        "title": "Henty Fool Trilogy Trailer"
+      },
+      {
+        "ytId": "A7JXBK2UYJ8",
+        "title": "International Trailer (Digital Source)"
+      },
+      {
+        "ytId": "G4VbgDhIfx8",
+        "title": "International Trailer (Film Source)"
+      }
+    ]
+  }
+}

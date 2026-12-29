@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt3682448",
+    "type": "movie",
+    "name": "El puente de los espías",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eEMHaQZGaFqvXa46cdywMDIY1Vg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/12M3SvYO4WMdlXCajWklz1zUAly.jpg",
+    "releaseInfo": "2015",
+    "description": "Década de los 60. Estados Unidos y la Unión Soviética se encuentran en plena Guerra Fría. El 1 de mayo de 1960 un avión espía americano fue derribado por el ejército enemigo cuando sobrevolaba territorio soviético. Sorprendentemente, el piloto, Francis Gary Powers, logra escapar gracias a su paracaídas. Cuando ya se creía a salvo, es capturado por los rusos. El abogado James B. Donovan es el encargado de negociar la liberación del soldado.",
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt3682448",
+    "trailers": [
+      {
+        "source": "TbsYSnmEC1Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El puente de los espías",
+        "description": "Asi se hizo EL PUENTE DE LOS ESPIAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "yDer_WR0c5s",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL PUENTE DE LOS ESPÍAS | Nuevo Tráiler"
+      },
+      {
+        "source": "owhBnicLZt4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer #1"
+      },
+      {
+        "source": "LxM6cLijaxY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TbsYSnmEC1Q",
+        "title": "Making Of — El puente de los espías",
+        "description": "Asi se hizo EL PUENTE DE LOS ESPIAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "yDer_WR0c5s",
+        "title": "EL PUENTE DE LOS ESPÍAS | Nuevo Tráiler"
+      },
+      {
+        "ytId": "owhBnicLZt4",
+        "title": "Theatrical Trailer #1"
+      },
+      {
+        "ytId": "LxM6cLijaxY",
+        "title": "Theatrical Trailer #2"
+      }
+    ]
+  }
+}

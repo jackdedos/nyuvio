@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1840309",
+    "type": "movie",
+    "name": "Divergente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ngZAyR0qlTjcQ2IxONBQ3krxNDm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bgkFOoXEQMRjKkCvgoj7smdGbuh.jpg",
+    "releaseInfo": "2014",
+    "description": "\"Divergente\" es la historia de una sociedad que se divide en cinco categorías: Verdad, Abnegación, Osadía, Cordialidad y Erudición. Todos los miembros de esta sociedad tienen que elegir a una edad temprana, los dieciséis años, a qué bando creen pertenecer, atendiendo a sus virtudes personales más destacadas. En este dilema se encuentra la protagonista, Beatrice, que sorprende a todos sus allegados y amigos con la decisión que toma. Beatrice, que pasa a llamarse más tarde Tris, tiene que buscar su lugar adecuado, pero ella no es como el resto. Guarda un secreto que podría ser definitivo para mantener el orden social descrito y también para salvar su propia vida.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1840309",
+    "trailers": [
+      {
+        "source": "0rxvO5S-osk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Divergente",
+        "description": "Asi se hizo DIVERGENTE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "WI1Jqx47Uw8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Divergent IMAX® Trailer #2"
+      },
+      {
+        "source": "ubLEkrnY9MI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Divergent IMAX® Trailer"
+      },
+      {
+        "source": "sutgWjz10sM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "DIVERGENT - Trailer - Official [HD] - 2014"
+      },
+      {
+        "source": "CS_OpveYcu4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Divergent IMAX® TV Spot #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0rxvO5S-osk",
+        "title": "Making Of — Divergente",
+        "description": "Asi se hizo DIVERGENTE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "WI1Jqx47Uw8",
+        "title": "Divergent IMAX® Trailer #2"
+      },
+      {
+        "ytId": "ubLEkrnY9MI",
+        "title": "Divergent IMAX® Trailer"
+      },
+      {
+        "ytId": "sutgWjz10sM",
+        "title": "DIVERGENT - Trailer - Official [HD] - 2014"
+      },
+      {
+        "ytId": "CS_OpveYcu4",
+        "title": "Divergent IMAX® TV Spot #2"
+      }
+    ]
+  }
+}

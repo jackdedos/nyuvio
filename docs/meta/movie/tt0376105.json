@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0376105",
+    "type": "movie",
+    "name": "Héroe a rayas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/swRD5z1PcRozs43e74xxWu2qHu3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/QpKBAkssvvKtJrJLJvbq5I4Ggg.jpg",
+    "releaseInfo": "2005",
+    "description": "Durante una terrible tormenta un circo pierde accidentalmente a una pequeña cebra. El criador de caballos Nolan Walsh rescata al desgarbado potrillo y se lo lleva a casa. Antes, Walsh entrenaba caballos de carreras con notable éxito, pero actualmente lleva una vida tranquila con su hija en su modesta granja de Kentucky. En cuanto Rayas ve la pista de carreras que hay al lado la de la granja sabe que ha encontrado su meta. Lo que no sabe es que no es exactamente un caballo... Rayas deberá demostrar que es lo suficientemente rápido y duro como para ganar a los grandes caballos si quiere acabar en el recinto del ganador de la legendaria carrera Kentucky Open.",
+    "genres": [
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0376105",
+    "trailers": [
+      {
+        "source": "nUKp3l_wwOU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Héroe a rayas",
+        "description": "Asi se hizo HEROE A RAYAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "PL64Q_JM5qw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Racing Stripes - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nUKp3l_wwOU",
+        "title": "Making Of — Héroe a rayas",
+        "description": "Asi se hizo HEROE A RAYAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "PL64Q_JM5qw",
+        "title": "Racing Stripes - Trailer"
+      }
+    ]
+  }
+}

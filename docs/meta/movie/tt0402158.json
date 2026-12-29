@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0402158",
+    "type": "movie",
+    "name": "El imperio de los lobos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ePyZzGlnEQIZj6fm8tYXVYJpHhZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1i8oz24NssaUplHdB8N7Od4Iqki.jpg",
+    "releaseInfo": "2005",
+    "description": "Anna Hermes, esposa de un alto cargo del Ministerio del Interior, sufre desde hace un mes alucinaciones terroríficas y periódicas crisis de amnesia, llegando a no reconocer siquiera el rostro de su marido e incluso comenzando a dudar de su honestidad. Al mismo tiempo, en el barrio turco de París, aparecen los cadáveres sádicamente mutilados de tres inmigrantes clandestinas. El carácter ritual que parecen tener los crímenes obliga a Paul Nerteaux, el inexperto policía encargado del caso, a recurrir a Schiffer, un veterano en el dique seco por su dudosa trayectoria moral, pero perspicaz y buen conocedor de la comunidad turca de París. La caza no ha hecho más que comenzar...",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Acción"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0402158",
+    "trailers": [
+      {
+        "source": "F02zGQ6Ll9Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El imperio de los lobos",
+        "description": "Asi se hizo EL IMPERIO DE LOS LOBOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "fEXHUtXA53g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Jean Reno, l'empire des loups"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "F02zGQ6Ll9Y",
+        "title": "Making Of — El imperio de los lobos",
+        "description": "Asi se hizo EL IMPERIO DE LOS LOBOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "fEXHUtXA53g",
+        "title": "Teaser Jean Reno, l'empire des loups"
+      }
+    ]
+  }
+}

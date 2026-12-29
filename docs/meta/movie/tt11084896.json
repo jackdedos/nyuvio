@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt11084896",
+    "type": "movie",
+    "name": "Spirit: Indomable",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bSkqrecf1g2d0h9z0oJlgxXVHwt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jtFy2m7CvOVTYoNTY9arN8DVHFi.jpg",
+    "releaseInfo": "2021",
+    "description": "La vida de Lucky Prescott cambia para siempre cuando se muda de su casa en la gran ciudad a un pequeño pueblo fronterizo en el que entabla amistad con un caballo salvaje llamado Spirit.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Familia",
+      "Western"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt11084896",
+    "trailers": [
+      {
+        "source": "EAeHH9Q3XbM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spirit: Indomable",
+        "description": "Asi se hizo SPIRIT : INDOMABLE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "onyorZZUC18",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SPIRIT - INDOMABLE - Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "source": "t6wCykq_bLo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "SPIRIT UNTAMED | Grammy Awards TV Spot Feat. “WILDEST DREAMS (TAYLOR’S VERSION)”"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EAeHH9Q3XbM",
+        "title": "Making Of — Spirit: Indomable",
+        "description": "Asi se hizo SPIRIT : INDOMABLE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "onyorZZUC18",
+        "title": "SPIRIT - INDOMABLE - Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "t6wCykq_bLo",
+        "title": "SPIRIT UNTAMED | Grammy Awards TV Spot Feat. “WILDEST DREAMS (TAYLOR’S VERSION)”"
+      }
+    ]
+  }
+}

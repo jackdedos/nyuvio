@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "id": "tt0306047",
+    "type": "movie",
+    "name": "Scary Movie 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7tMsPb5yEwmb4eHbXRAD6mURE5B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nF74HKjNe7X54XMcIc7ulK5InxR.jpg",
+    "releaseInfo": "2003",
+    "description": "Después de haberlo pasado fatal -eso siempre según se mire- en las dos anteriores entregas, Cindy Campbell (Anna Faris) está dispuesta a salir adelante. Ahora es una guapa periodista que se propone encontrar una historia con la que poder destacar en un mundo tan duro como el del periodismo televisivo, en el que predomina la basura. Pero en su búsqueda se encuentra con que la Tierra está siendo amenazada por varios casos teroríficos que ponen los pelos de punta a cualquiera.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0306047",
+    "trailers": [
+      {
+        "source": "_kwEYeLevEQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scary Movie 3 (Subtitulado)",
+        "description": "Asi se hizo SCARY MOVIE 3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "c1c8YzII4Dw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scary Movie 3 (Entrevistas)",
+        "description": "Asi se hizo SCARY MOVIE 3 y 4 (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "ficqfF525vk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Scary Movie 3 (Trailer español)"
+      },
+      {
+        "source": "pgUSkTRVYmQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Others"
+      },
+      {
+        "source": "JZkQ9pc3qy0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Oracle"
+      },
+      {
+        "source": "LNwBdygg7Go",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Architect"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_kwEYeLevEQ",
+        "title": "Making Of — Scary Movie 3 (Subtitulado)",
+        "description": "Asi se hizo SCARY MOVIE 3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "c1c8YzII4Dw",
+        "title": "Making Of — Scary Movie 3 (Entrevistas)",
+        "description": "Asi se hizo SCARY MOVIE 3 y 4 (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "ficqfF525vk",
+        "title": "Scary Movie 3 (Trailer español)"
+      },
+      {
+        "ytId": "pgUSkTRVYmQ",
+        "title": "The Others"
+      },
+      {
+        "ytId": "JZkQ9pc3qy0",
+        "title": "The Oracle"
+      },
+      {
+        "ytId": "LNwBdygg7Go",
+        "title": "The Architect"
+      }
+    ]
+  }
+}

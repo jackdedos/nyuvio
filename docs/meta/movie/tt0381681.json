@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0381681",
+    "type": "movie",
+    "name": "Antes del atardecer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dDEFh2y2ZjViOR2Hrx0fxtQgq5v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tcZi0LQc5iu2u6i5aOWyj9NBBvl.jpg",
+    "releaseInfo": "2004",
+    "description": "Año 31\n\nJesse y Celine se conocieron en un tren y pasaron juntos una noche inolvidable paseando por Viena. Aunque prometieron encontrarse de nuevo seis meses más tarde, esa cita nunca llegó a producirse. Diez años después, se vuelven a ver casualmente, pero esta vez en París. Jesse, que está de gira promocionando una novela, la ve entre la gente en una librería. Ella vive desde hace tiempo en París; él, en Nueva York. Jesse inmediatamente decide dejarlo todo para pasar el tiempo con Celine. Así pasan el día en los cafés, en los parques, recordando aquella tarde en la capital austriaca y hablando de sus vidas.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0381681",
+    "trailers": [
+      {
+        "source": "N9m3BXjYoM8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Antes del atardecer",
+        "description": "Asi se hizo ANTES DEL ATARDECER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "X57WUfsRcio",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Antes del atardecer - Tráiler español"
+      },
+      {
+        "source": "jx0UWbMMZOQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "dBEvWpLykFw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jesse Saw Celine At His Wedding"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N9m3BXjYoM8",
+        "title": "Making Of — Antes del atardecer",
+        "description": "Asi se hizo ANTES DEL ATARDECER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "X57WUfsRcio",
+        "title": "Antes del atardecer - Tráiler español"
+      },
+      {
+        "ytId": "jx0UWbMMZOQ",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "dBEvWpLykFw",
+        "title": "Jesse Saw Celine At His Wedding"
+      }
+    ]
+  }
+}

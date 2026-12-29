@@ -196,6 +196,8 @@ def fetch_playlist_videos(playlist_id: str) -> list[tuple[str, str]]:
                 added += 1
         if added > 0:
             next_tokens = _extract_continuation_from_list_section(chunk)
+            if not next_tokens:
+                _collect_videos_and_tokens(chunk, [], next_tokens)
             for nt in next_tokens:
                 if nt not in seen_tokens and nt not in pending_tokens:
                     pending_tokens.append(nt)

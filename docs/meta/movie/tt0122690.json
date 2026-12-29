@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "id": "tt0122690",
+    "type": "movie",
+    "name": "Ronin",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ukZ2Sv2gTqczszZ2FTWOo7O5JOO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/frqahc6v8wt0p2Zo3XKBu2dg73z.jpg",
+    "releaseInfo": "1998",
+    "description": "Cuando un equipo internacional de ex-agentes de inteligencia y ex-guerreros de la guerra fría se reunen en una bodega, su aventura de amor, amistad y traición apenas comienza. Al igual que el honorable e independiente samurai de hace cientos de años, estos ronin modernos se embarcan en su más peligrosa misión secreta: recobrar una misteriosa maleta y entregársela a su desconocido jefe y a la vez conservar sus vidas. Un criminal que se vende al mejor postor lidera un grupo de profesionales del crimen que busca un misterioso maletín, cuyo contenido es desconocido incluso para el espectador.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0122690",
+    "trailers": [
+      {
+        "source": "1HzDMCJK56U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ronin (Parte 1/4)",
+        "description": "Asi se hizo RONIN (1998) - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "BdvTl1598Jk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ronin (Parte 2/4)",
+        "description": "Asi se hizo RONIN (1998) - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "i-TJswvvUAw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ronin (Parte 3/4)",
+        "description": "Asi se hizo RONIN (1998) - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "SU7aHSHK5mg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ronin (Parte 4/4)",
+        "description": "Asi se hizo RONIN (1998) - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "FHrhOuz_QEk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "2ktin9S2ONk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Story of Ronin"
+      },
+      {
+        "source": "mQSJyF8u_2U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Heist Begins"
+      },
+      {
+        "source": "sB6PtIwi-IU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sam and Deirdre Go Undercover"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1HzDMCJK56U",
+        "title": "Making Of — Ronin (Parte 1/4)",
+        "description": "Asi se hizo RONIN (1998) - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "BdvTl1598Jk",
+        "title": "Making Of — Ronin (Parte 2/4)",
+        "description": "Asi se hizo RONIN (1998) - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "i-TJswvvUAw",
+        "title": "Making Of — Ronin (Parte 3/4)",
+        "description": "Asi se hizo RONIN (1998) - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "SU7aHSHK5mg",
+        "title": "Making Of — Ronin (Parte 4/4)",
+        "description": "Asi se hizo RONIN (1998) - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "FHrhOuz_QEk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "2ktin9S2ONk",
+        "title": "The Story of Ronin"
+      },
+      {
+        "ytId": "mQSJyF8u_2U",
+        "title": "The Heist Begins"
+      },
+      {
+        "ytId": "sB6PtIwi-IU",
+        "title": "Sam and Deirdre Go Undercover"
+      }
+    ]
+  }
+}

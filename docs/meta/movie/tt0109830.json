@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0109830",
+    "type": "movie",
+    "name": "Forrest Gump",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oiqKEhEfxl9knzWXvWecJKN3aj6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+    "releaseInfo": "1994",
+    "description": "Forrest Gump es un chico con deficiencias mentales no muy profundas y con alguna incapacidad motora que, a pesar de todo, llegará a convertirse, entre otras cosas, en un héroe durante la Guerra del Vietnam. Su persistencia y bondad le llevarán a conseguir una gran fortuna, ser objeto del clamor popular y a codearse con las más altas esferas sociales y políticas del país. Siempre sin olvidar a Jenny, su gran amor desde que era niño.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt0109830",
+    "trailers": [
+      {
+        "source": "25Yv-hBEcH0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Forrest Gump",
+        "description": "Asi se hizo FORREST GUMP (Making of subtitulado en español)"
+      },
+      {
+        "source": "aSEPD9w_dLM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Forrest Gump | Tráiler Anniversario | 2019|  Paramount Pictures España"
+      },
+      {
+        "source": "Mj9IA9tTfio",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 25th Anniversary Trailer"
+      },
+      {
+        "source": "bLvqoHBptjg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "P79DWE_GrCo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "25th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "25Yv-hBEcH0",
+        "title": "Making Of — Forrest Gump",
+        "description": "Asi se hizo FORREST GUMP (Making of subtitulado en español)"
+      },
+      {
+        "ytId": "aSEPD9w_dLM",
+        "title": "Forrest Gump | Tráiler Anniversario | 2019|  Paramount Pictures España"
+      },
+      {
+        "ytId": "Mj9IA9tTfio",
+        "title": "Official 25th Anniversary Trailer"
+      },
+      {
+        "ytId": "bLvqoHBptjg",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "P79DWE_GrCo",
+        "title": "25th Anniversary Spot"
+      }
+    ]
+  }
+}

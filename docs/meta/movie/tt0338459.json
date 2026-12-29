@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt0338459",
+    "type": "movie",
+    "name": "Spy Kids 3-D: Game Over",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/id7FzzvO4GnTCNvT74TjS1doxkb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bmuTrxbPcr1nKCsV5YWWJi73PGR.jpg",
+    "releaseInfo": "2003",
+    "description": "La tecnología HD/3-D entra en escena cuando los jóvenes agentes Juni y Carmen Cortez emprenden la misión más emocionante de sus vidas: un viaje al interior de la realidad virtual de un videojuego en 3D que ha sido especialmente diseñado para acabar con ellos. Un videojuego en el que cobran vida los gráficos y criaturas más sorprendentes que puedan imaginarse. Los Spy Kids tendrán que plantar cara a unos niveles del juego cada vez más difíciles con el humor, los dispositivos especiales, la valentía, el espíritu familiar y sus rápidos reflejos como armas. Entre los muchos desafíos a los que deberán enfrentarse se incluyen, por ejemplo, una carrera contra los guerreros de la carretera o practicar surf sobre lava candente, todo para salvar al mundo de un villano sediento de poder: El Fabricante de Juguetes.",
+    "genres": [
+      "Familia",
+      "Acción",
+      "Comedia",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0338459",
+    "trailers": [
+      {
+        "source": "QZA_UBKstf0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spy Kids 3-D: Game Over",
+        "description": "Asi se hizo SPY KIDS 3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "mx0lo-xCljA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Spy Kids 3-D - Game Over (2003) Teaser (VHS Capture)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QZA_UBKstf0",
+        "title": "Making Of — Spy Kids 3-D: Game Over",
+        "description": "Asi se hizo SPY KIDS 3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "mx0lo-xCljA",
+        "title": "Spy Kids 3-D - Game Over (2003) Teaser (VHS Capture)"
+      }
+    ]
+  }
+}

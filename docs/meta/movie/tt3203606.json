@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt3203606",
+    "type": "movie",
+    "name": "Trumbo: La lista negra de Hollywood",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3BTgYxluoT3ILr7YiLHjlWhkDC4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/saa1scU6UIBJi9bMEvLNzXXKnDD.jpg",
+    "releaseInfo": "2015",
+    "description": "Biopic del famoso guionista Dalton Trumbo. En los años 40, Trumbo, el guionista mejor pagado de Hollywood, disfruta de sus éxitos. Pero entonces comienza la caza de brujas: la Comisión de Actividades Antiamericanas inicia una campaña anticomunista y Trumbo, uno de los llamados 'Diez de Hollywood', entra en la lista negra por sus ideas políticas.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt3203606",
+    "trailers": [
+      {
+        "source": "CXbyLpW_SjA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Trumbo: La lista negra de Hollywood",
+        "description": "Asi se hizo TRUMBO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "cBzk3LxDY-8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trumbo - Trailer español (HD)"
+      },
+      {
+        "source": "jLuxQhdUqLY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "TRUMBO - OFFICIAL TRAILER [HD]"
+      },
+      {
+        "source": "af4Ua6DUpzg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "TRUMBO | Official HD Trailer"
+      },
+      {
+        "source": "7JCuGpxc9NM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TRUMBO | “Secret Hybrid” TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CXbyLpW_SjA",
+        "title": "Making Of — Trumbo: La lista negra de Hollywood",
+        "description": "Asi se hizo TRUMBO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "cBzk3LxDY-8",
+        "title": "Trumbo - Trailer español (HD)"
+      },
+      {
+        "ytId": "jLuxQhdUqLY",
+        "title": "TRUMBO - OFFICIAL TRAILER [HD]"
+      },
+      {
+        "ytId": "af4Ua6DUpzg",
+        "title": "TRUMBO | Official HD Trailer"
+      },
+      {
+        "ytId": "7JCuGpxc9NM",
+        "title": "TRUMBO | “Secret Hybrid” TV Spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0287717",
+    "type": "movie",
+    "name": "Spy Kids 2: La isla de los sueños perdidos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dYmLViA5AWUb5MGH2UzhUwEcN0m.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5rKa5UKXnTdLsgY0mJbjAEQX3gB.jpg",
+    "releaseInfo": "2002",
+    "description": "Nueva aventura de los hijos del matrimonio de espías internacionales Cortez. En esta entrega, toda la familia se encontrará en una misteriosa isla donde no funcionan sus aparatos de espionaje, y habitada por unos extraños seres a los que jamás habían visto antes.",
+    "genres": [
+      "Familia",
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0287717",
+    "trailers": [
+      {
+        "source": "-MmTBnN6hoM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spy Kids 2: La isla de los sueños perdidos",
+        "description": "Asi se hizo SPY KIDS 2 (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "s9al4BYuvRI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SPY KIDS 2: La Isla De Los Sueños Perdidos (Trailer español)"
+      },
+      {
+        "source": "RLkRbj8sv8E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Spy Kids 2 - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-MmTBnN6hoM",
+        "title": "Making Of — Spy Kids 2: La isla de los sueños perdidos",
+        "description": "Asi se hizo SPY KIDS 2 (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "s9al4BYuvRI",
+        "title": "SPY KIDS 2: La Isla De Los Sueños Perdidos (Trailer español)"
+      },
+      {
+        "ytId": "RLkRbj8sv8E",
+        "title": "Spy Kids 2 - Trailer"
+      }
+    ]
+  }
+}

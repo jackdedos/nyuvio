@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0040897",
+    "type": "movie",
+    "name": "El tesoro de Sierra Madre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6K9oljorPmH0UVxUdACazNBuAlg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/osytHgkv86CTFKxo46l9P7ACEjm.jpg",
+    "releaseInfo": "1948",
+    "description": "Fred C. Dobbs (Humphrey Bogart) decide ir a Tampico en busca de oro con la intención de dejar atrás la miseria. Emprende el viaje en compañía de otros dos vagabundos (Walter Huston y Tim Holt), pero la codicia y la envidia que surge entre ellos les creará poco a poco más problemas que cualquier otra dificultad del camino.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0040897",
+    "trailers": [
+      {
+        "source": "wTcYrhvxbw4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El tesoro de Sierra Madre",
+        "description": "Asi se hizo EL TESORO DE SIERRA MADRE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "1DwXNmorsa0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "07NGhi1qXFc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM Big Screen Classics Spot"
+      },
+      {
+        "source": "rtEu9Pe9jHc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "70th Anniversary Spot"
+      },
+      {
+        "source": "tGnX8BeUnRY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Collecting Money and Entering Bandit Country"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wTcYrhvxbw4",
+        "title": "Making Of — El tesoro de Sierra Madre",
+        "description": "Asi se hizo EL TESORO DE SIERRA MADRE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "1DwXNmorsa0",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "07NGhi1qXFc",
+        "title": "TCM Big Screen Classics Spot"
+      },
+      {
+        "ytId": "rtEu9Pe9jHc",
+        "title": "70th Anniversary Spot"
+      },
+      {
+        "ytId": "tGnX8BeUnRY",
+        "title": "Collecting Money and Entering Bandit Country"
+      }
+    ]
+  }
+}

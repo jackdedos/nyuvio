@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "id": "tt0046183",
+    "type": "movie",
+    "name": "Peter Pan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tDvGRWSdqT31ADijJf9OhbTbQ77.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vwcfvPzYO3Gz975yRXp6DYSSbzo.jpg",
+    "releaseInfo": "1953",
+    "description": "Uno de los grandes clásicos de la factoría Walt Disney, que relata las aventuras en el País de Nunca Jamás de Peter Pan, su compañera Campanilla, su amiga Wendy y los Niños Perdidos, en su lucha contra el malvado Capitán Garfio.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0046183",
+    "trailers": [
+      {
+        "source": "sgylOrimOlc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Peter Pan (Subtitulado)",
+        "description": "Asi se hizo PETER PAN de DISNEY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ZmdMhoWWp-g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Peter Pan (Extra)",
+        "description": "La Historia de PETER PAN (castellano)"
+      },
+      {
+        "source": "u9crctwuDLk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Peter Pan - 2012 Diamond Edition Blu-ray Trailer"
+      },
+      {
+        "source": "CEjZQ0sOrMk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Peter Pan - 2007 Platinum Edition DVD Trailer"
+      },
+      {
+        "source": "v2BMnZOdbbU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Peter Pan - 2002 Special Edition DVD/VHS Trailer"
+      },
+      {
+        "source": "8TYSIf1Ppcg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Peter Pan - 1998 VHS Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sgylOrimOlc",
+        "title": "Making Of — Peter Pan (Subtitulado)",
+        "description": "Asi se hizo PETER PAN de DISNEY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ZmdMhoWWp-g",
+        "title": "Making Of — Peter Pan (Extra)",
+        "description": "La Historia de PETER PAN (castellano)"
+      },
+      {
+        "ytId": "u9crctwuDLk",
+        "title": "Peter Pan - 2012 Diamond Edition Blu-ray Trailer"
+      },
+      {
+        "ytId": "CEjZQ0sOrMk",
+        "title": "Peter Pan - 2007 Platinum Edition DVD Trailer"
+      },
+      {
+        "ytId": "v2BMnZOdbbU",
+        "title": "Peter Pan - 2002 Special Edition DVD/VHS Trailer"
+      },
+      {
+        "ytId": "8TYSIf1Ppcg",
+        "title": "Peter Pan - 1998 VHS Trailer #1"
+      }
+    ]
+  }
+}

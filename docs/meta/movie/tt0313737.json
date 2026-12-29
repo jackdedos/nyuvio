@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0313737",
+    "type": "movie",
+    "name": "Amor con preaviso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ogCLQfR9yMcbbrCRn6LESt2p7iD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/owRq5hVmyLv8pNx3Kn1dmE6AQOm.jpg",
+    "releaseInfo": "2002",
+    "description": "El millonario George Wade no es capaz de hacer nada sin su asesora legal, Lucy Kelson. Las tareas de esta inteligente abogada son tantas que le han costado una úlcera y, además, no tiene tiempo ni para dormir. Lo que más la desespera es que el encantador George la trata casi como a una niñera. Tras un año a su servicio, Lucy ha decidido abandonar el trabajo. Aunque George trata de impedírselo, finalmente la deja ir con una condición: que encuentre una sustituta.",
+    "genres": [
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0313737",
+    "trailers": [
+      {
+        "source": "DOa6v1VfTgg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Amor con preaviso",
+        "description": "Asi se hizo AMOR CON PREAVISO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "_guQ-_EFmHU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Two weeks notice - Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DOa6v1VfTgg",
+        "title": "Making Of — Amor con preaviso",
+        "description": "Asi se hizo AMOR CON PREAVISO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "_guQ-_EFmHU",
+        "title": "Two weeks notice - Trailer HD"
+      }
+    ]
+  }
+}

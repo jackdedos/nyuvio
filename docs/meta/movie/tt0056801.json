@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0056801",
+    "type": "movie",
+    "name": "Fellini 8½",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nCbEu0JLfCIXLnFAxuTs5i5AYN9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y2FNZLHynsevBnVTocGW6c3pQpr.jpg",
+    "releaseInfo": "1963",
+    "description": "Después de obtener un éxito rotundo, un director de cine atraviesa una crisis de creatividad e intenta inútilmente hacer una nueva película. En esta situación, empieza a pasar revista a los hechos más importantes de su vida y a recordar a todas las mujeres a las que ha amado.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0056801",
+    "trailers": [
+      {
+        "source": "KgjE22D-upg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fellini 8½",
+        "description": "Asi se hizo 8 Y MEDIO (FELLINI 8 1/2) con Terry Gilliam (Making Of subtitulado en español)"
+      },
+      {
+        "source": "tL2AR4XivvQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Fellini 8 1/2"
+      },
+      {
+        "source": "yruJBocWfn4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "35mm Trailer [Subtitled]"
+      },
+      {
+        "source": "RmIC9pQ80Fk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Federico Fellini - 8 1/2 (New Trailer) - In UK cinemas 1 May 2015 | BFI Release"
+      },
+      {
+        "source": "QU6IWDPw20E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "8 and a Half Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KgjE22D-upg",
+        "title": "Making Of — Fellini 8½",
+        "description": "Asi se hizo 8 Y MEDIO (FELLINI 8 1/2) con Terry Gilliam (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "tL2AR4XivvQ",
+        "title": "Trailer Fellini 8 1/2"
+      },
+      {
+        "ytId": "yruJBocWfn4",
+        "title": "35mm Trailer [Subtitled]"
+      },
+      {
+        "ytId": "RmIC9pQ80Fk",
+        "title": "Federico Fellini - 8 1/2 (New Trailer) - In UK cinemas 1 May 2015 | BFI Release"
+      },
+      {
+        "ytId": "QU6IWDPw20E",
+        "title": "8 and a Half Trailer HD"
+      }
+    ]
+  }
+}

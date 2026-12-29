@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0160399",
+    "type": "movie",
+    "name": "Infiltrado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eKvq1padft5XxRiSj2MweCEybeX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dv4tLF2gISz3w1e9YK3rK1jxpLj.jpg",
+    "releaseInfo": "2001",
+    "description": "Año 2079. La Tierra está en guerra con fuerzas alienígenas desde hace más de una década. Spencer Olham es un premiado científico gubernamental cuyo último trabajo promete salvar el planeta. Pero, de repente, es acusado de ser un espía alienígena y perseguido por todo el país. Olham se ve enfrentado a un grave dilema, ¿Podrá demostrar a la policía secreta su verdadera identidad a tiempo para ayudar a la humanidad?¿Podrá demostrarse a sí mismo cuál es su propia identidad? (FILMAFFINITY)",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0160399",
+    "trailers": [
+      {
+        "source": "-ItvRh4THts",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Infiltrado",
+        "description": "Asi se hizo INFILTRADO (2001) de Philip K. Dick (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Vh6xFG7l8ss",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Impostor (2001) Official Trailer 1 - Gary Sinise Movie"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-ItvRh4THts",
+        "title": "Making Of — Infiltrado",
+        "description": "Asi se hizo INFILTRADO (2001) de Philip K. Dick (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Vh6xFG7l8ss",
+        "title": "Impostor (2001) Official Trailer 1 - Gary Sinise Movie"
+      }
+    ]
+  }
+}

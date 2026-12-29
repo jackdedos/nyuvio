@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0340163",
+    "type": "movie",
+    "name": "Hostage",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nzUE4EsngobPaDL9jvRLaYb2Tbs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aK1uB5c111DXSvPOrriizPoWwh9.jpg",
+    "releaseInfo": "2005",
+    "description": "Devastado por un fallo en una operación, el negociador de rehenes de la Policía de Los Ángeles Jeff Talley (Bruce Willis) se marcha de la ciudad y se va a vivir con su mujer e hija a una pequeña población en el tranquilo condado de Ventura. Un año después, se deberá volver a enfrentar a otro difícil caso de secuestro con rehenes...",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0340163",
+    "trailers": [
+      {
+        "source": "CFe-YNW4iYo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hostage",
+        "description": "Asi se hizo HOSTAGE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "nmO-GZCakMc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "HOSTAGE - Trailer Español HD"
+      },
+      {
+        "source": "HCt4L7RPweE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "wha2eQRDOFg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hostage | ‘I Hate It Here’ (HD) - Bruce Willis, Rumer Willis | MIRAMAX"
+      },
+      {
+        "source": "r_HMfKBJaJU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hostage | ‘Be Home Soon’ (HD) - Bruce Willis, Rumer Willis | MIRAMAX"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CFe-YNW4iYo",
+        "title": "Making Of — Hostage",
+        "description": "Asi se hizo HOSTAGE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "nmO-GZCakMc",
+        "title": "HOSTAGE - Trailer Español HD"
+      },
+      {
+        "ytId": "HCt4L7RPweE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "wha2eQRDOFg",
+        "title": "Hostage | ‘I Hate It Here’ (HD) - Bruce Willis, Rumer Willis | MIRAMAX"
+      },
+      {
+        "ytId": "r_HMfKBJaJU",
+        "title": "Hostage | ‘Be Home Soon’ (HD) - Bruce Willis, Rumer Willis | MIRAMAX"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0190332",
+    "type": "movie",
+    "name": "Tigre y dragón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cNHT7JrAzPMMSVmI9XBZpYkeocr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nSm9cij9VRrGDoZoS16CPnX0FqK.jpg",
+    "releaseInfo": "2000",
+    "description": "China del año 43 (1779) y ambientada en la historia de la Dinastía Quing. Li Mu Bai, un virtuoso de las artes marciales, tiene en su poder una espada mágica conocida como \"Destino Verde\". Éste no quiere seguir siendo un guerrero, por lo que decide darle la espada a su mejor amigo, Sir Te. Antes de que llegue el momento de entregarla, se la confía a su enamorada, la guerrera Yu Shu Lien, quien será la encargada de llevarla a la ciudad de Pekín, donde se encuentra su compañero. Sin embargo, una noche, un enmascarado entra en la casa de Sir Te y roba la espada. Así, Mu Bai y Shu Lien se lanzarán en la búsqueda de \"Destino Verde\", despertando, con ello, viejos fantasmas del pasado.",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0190332",
+    "trailers": [
+      {
+        "source": "ZYIFPLWNCmo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tigre y dragón",
+        "description": "Asi se hizo TIGRE Y DRAGON (Making Of subtitulado al español)"
+      },
+      {
+        "source": "q-HrIQLdaNE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZYIFPLWNCmo",
+        "title": "Making Of — Tigre y dragón",
+        "description": "Asi se hizo TIGRE Y DRAGON (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "q-HrIQLdaNE",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

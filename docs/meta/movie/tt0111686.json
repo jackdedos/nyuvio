@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0111686",
+    "type": "movie",
+    "name": "La nueva pesadilla de Wes Craven",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sLLYfNEruiG8OTdF4MOKHfU7udi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kolwCcefajS4OrNKfXsEBmQoor4.jpg",
+    "releaseInfo": "1994",
+    "description": "La actriz que protagonizó la primera «Pesadilla en Elm Street» se empieza a obsesionar con su personaje y con la presencia de Freddy Kruger. A la vez, recibe una oferta para hacer una nueva secuela de la serie, escrita por el propio Craven, que se inspira en los sueños de la chica.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Fantasía"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0111686",
+    "trailers": [
+      {
+        "source": "Fmwz2uvI0rA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La nueva pesadilla de Wes Craven (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 7 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "source": "TXm6iNM7Iio",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La nueva pesadilla de Wes Craven (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 7 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "GRlKEpNCiF0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pesadilla en Elm Street 7 La nueva pesadilla"
+      },
+      {
+        "source": "9dLQYxBYGTQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "mMJGH2Yoo8I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Freddy’s Coming - 4K Movie Clip"
+      },
+      {
+        "source": "RJIOoEHIr2Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Freddy Haunts Dylan - 4K Movie Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Fmwz2uvI0rA",
+        "title": "Making Of — La nueva pesadilla de Wes Craven (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 7 (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "ytId": "TXm6iNM7Iio",
+        "title": "Making Of — La nueva pesadilla de Wes Craven (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET 7 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "GRlKEpNCiF0",
+        "title": "Pesadilla en Elm Street 7 La nueva pesadilla"
+      },
+      {
+        "ytId": "9dLQYxBYGTQ",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "mMJGH2Yoo8I",
+        "title": "Freddy’s Coming - 4K Movie Clip"
+      },
+      {
+        "ytId": "RJIOoEHIr2Y",
+        "title": "Freddy Haunts Dylan - 4K Movie Clip"
+      }
+    ]
+  }
+}

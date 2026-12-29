@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0217505",
+    "type": "movie",
+    "name": "Gangs of New York",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wRkXgLRO7uraZJsjpcMhHYvYDZT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a2Aj5ksEo2HOUH3FbGyZCtaJM4C.jpg",
+    "releaseInfo": "2002",
+    "description": "New York City, 1863. Antes de la ciudad que conocemos hoy, llena de riqueza, poder y sueños infinitos, New York era un lugar diferente, una ciudad naciente donde el deseo por una vida mejor enfurecía a su gente y generaba violencia en las calles. Mientras la superviviencia del país se debatía en la Guerra Civil, un vasto y peligroso grupo de personas crecía en el bajo mundo. Pero en la joven y naciente ciudad, llegaba el momento de luchar contra los despiadados, contra la intolerancia y el miedo. Había llegado el momento del extraordinario valor de aquellos que impulsaron al borde de la lucha la libertad de futuras generaciones.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Crimen"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0217505",
+    "trailers": [
+      {
+        "source": "leTmHu-SIBY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gangs of New York (Subtitulado)",
+        "description": "Asi se hizo GANGS OF NEW YORK (Making of subtitulado en español)"
+      },
+      {
+        "source": "OYoSQ3smOk4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gangs of New York (Entrevistas + Rodaje)",
+        "description": "Asi se hizo GANGS OF NEW YORK (Entrevistas y Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "source": "1bjh979vVG0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "4s1vB_oPfpE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "This is a Night for Americans! (Knife Scene)"
+      },
+      {
+        "source": "KOpKZpc20eo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Notch 45"
+      },
+      {
+        "source": "UP4_uyK2kaM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Chiselers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "leTmHu-SIBY",
+        "title": "Making Of — Gangs of New York (Subtitulado)",
+        "description": "Asi se hizo GANGS OF NEW YORK (Making of subtitulado en español)"
+      },
+      {
+        "ytId": "OYoSQ3smOk4",
+        "title": "Making Of — Gangs of New York (Entrevistas + Rodaje)",
+        "description": "Asi se hizo GANGS OF NEW YORK (Entrevistas y Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "ytId": "1bjh979vVG0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "4s1vB_oPfpE",
+        "title": "This is a Night for Americans! (Knife Scene)"
+      },
+      {
+        "ytId": "KOpKZpc20eo",
+        "title": "Notch 45"
+      },
+      {
+        "ytId": "UP4_uyK2kaM",
+        "title": "Chiselers"
+      }
+    ]
+  }
+}

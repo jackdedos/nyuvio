@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1034415",
+    "type": "movie",
+    "name": "Suspiria",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6wkPtxXs8OgswEQSx0cgpMNSqiy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k4renoGJzagylgBYWbpjQLYGAfB.jpg",
+    "releaseInfo": "2018",
+    "description": "Susie Bannion (Dakota Johnson) es una joven estadounidense que viaja a Berlín para cursar sus estudios de danza en una de las escuelas más prestigiosas del mundo, dirigida por Madame Blanc (Tilda Swinton). El mismo día en el que ingresa en la escuela, una de las alumnas recientemente expulsada es asesinada. No se trata de un hecho aislado, lo que hace sospechar a la brillante estudiante sobre la implicación de la escuela en los homicidios. Su desconfianza aumenta cuando una compañera le cuenta que antes de que Pat muriera, ésta le confesó que conocía un terrorífico secreto. Remake del clásico giallo dirigido por Dario Argento en 1977, 'Suspiria'.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1034415",
+    "trailers": [
+      {
+        "source": "lit25l-EgKE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Suspiria (Entrevistas)",
+        "description": "Asi se hizo SUSPIRIA (2018) (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "knEhAxNU84E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SUSPIRIA Tráiler Español DOBLADO (2018) Dakota Johnson, Chloë Grace Moretz"
+      },
+      {
+        "source": "gh728YmlSFE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer #2"
+      },
+      {
+        "source": "wWPrzN6tTNE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      },
+      {
+        "source": "BY6QKRl56Ok",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lit25l-EgKE",
+        "title": "Making Of — Suspiria (Entrevistas)",
+        "description": "Asi se hizo SUSPIRIA (2018) (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "knEhAxNU84E",
+        "title": "SUSPIRIA Tráiler Español DOBLADO (2018) Dakota Johnson, Chloë Grace Moretz"
+      },
+      {
+        "ytId": "gh728YmlSFE",
+        "title": "Official UK Trailer #2"
+      },
+      {
+        "ytId": "wWPrzN6tTNE",
+        "title": "Official UK Trailer"
+      },
+      {
+        "ytId": "BY6QKRl56Ok",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

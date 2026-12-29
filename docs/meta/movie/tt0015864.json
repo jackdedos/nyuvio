@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0015864",
+    "type": "movie",
+    "name": "La quimera del oro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jU1KhFlRm7UTURXjW4vQNzQ4GQj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/66h0ReXG6DVOKtdVCRwMduAia9P.jpg",
+    "releaseInfo": "1925",
+    "description": "Aventuras de un solitario buscador de oro en Alaska, donde se topa con varios personajes rudos, y se enamora de la hermosa Georgia, a la que trata de conquistar.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0015864",
+    "trailers": [
+      {
+        "source": "BxV31JcR_lw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La quimera del oro",
+        "description": "Asi se hizo LA QUIMERA DE ORO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wXrGsMrDEzA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA QUIMERA DEL ORO - Tráiler Oficial ES (100 aniversario)"
+      },
+      {
+        "source": "DJwOpY84Oq4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New 100th Anniversary Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BxV31JcR_lw",
+        "title": "Making Of — La quimera del oro",
+        "description": "Asi se hizo LA QUIMERA DE ORO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wXrGsMrDEzA",
+        "title": "LA QUIMERA DEL ORO - Tráiler Oficial ES (100 aniversario)"
+      },
+      {
+        "ytId": "DJwOpY84Oq4",
+        "title": "New 100th Anniversary Trailer"
+      }
+    ]
+  }
+}

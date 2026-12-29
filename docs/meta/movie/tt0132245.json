@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0132245",
+    "type": "movie",
+    "name": "Driven",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AvsLqUxjyBBYXlbcUdIzt3hvhfh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rODTjAT8q1u4ZXIVTCwsBbZo3EE.jpg",
+    "releaseInfo": "2001",
+    "description": "Trepidante drama de acción ambientado en el peligroso y emocionante mundo de las carreras de coches. El genial pero impetuoso principiante Jimmy Bly pierde posiciones en el ránking al no poder soportar la presión a la que lo somete su ambicioso hermano y promotor. Pero hay otro asunto que le impide concentrarse: quiere conquistar a Sophia, la novia de su máximo rival. Así las cosas, el dueño de la escudería pide ayuda a Joe Tanto, una estrella del automovilismo cuya espléndida carrera se vio truncada por un trágico accidente. Pero para conseguir que Bly llegue a la cima, Joe tendrá que resolver antes no pocos problemas personales. (FILMAFFINITY)",
+    "genres": [
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0132245",
+    "trailers": [
+      {
+        "source": "valf8UyeNGc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Driven",
+        "description": "Asi se hizo DRIVEN de RENNY HARLIN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Hx5mVrXOddw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "DRIVEN - Tráiler VE"
+      },
+      {
+        "source": "O2QrywxknaM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "valf8UyeNGc",
+        "title": "Making Of — Driven",
+        "description": "Asi se hizo DRIVEN de RENNY HARLIN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Hx5mVrXOddw",
+        "title": "DRIVEN - Tráiler VE"
+      },
+      {
+        "ytId": "O2QrywxknaM",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

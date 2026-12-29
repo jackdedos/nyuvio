@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0443543",
+    "type": "movie",
+    "name": "El ilusionista",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/30Bo0pvLcKYDbIHNzduumAdbS7j.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8ScGUtKTupr5rVLiXRmffjKMRhH.jpg",
+    "releaseInfo": "2006",
+    "description": "En la Viena de 1900, el misterioso Eisenheim cautiva al público con sus espectáculos de magia e ilusionismo. Sus poderes sobrenaturales llegan a los oídos del príncipe heredero Leopold, un hombre pragmático que acude a su espectáculo con incredulidad, acompañado de su prometida, la bella y sofisticada Sophie. Sospechando un fraude por parte de Eisenheim, el príncipe encarga al perspicaz inspector de policía Uhl que le vigile de cerca.",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Suspense",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0443543",
+    "trailers": [
+      {
+        "source": "sq2kPb4ydeY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El ilusionista (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL ILUSIONISTA (2006) (Entrevistas + Detrás de las cámaras subtitulado al español)"
+      },
+      {
+        "source": "QngdF-55AGc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Illusionist (2006) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sq2kPb4ydeY",
+        "title": "Making Of — El ilusionista (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL ILUSIONISTA (2006) (Entrevistas + Detrás de las cámaras subtitulado al español)"
+      },
+      {
+        "ytId": "QngdF-55AGc",
+        "title": "The Illusionist (2006) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

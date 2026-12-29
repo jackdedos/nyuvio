@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0268978",
+    "type": "movie",
+    "name": "Una mente maravillosa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6zyZ6cauEgSbfii9I7gOvGNyPGv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hCJFWTPghXCwwSpvPpAoIB8318Q.jpg",
+    "releaseInfo": "2001",
+    "description": "Obsesionado con la búsqueda de una idea matemática original, el brillante estudiante John Forbes Nash llega a Princeton para realizar sus estudios de postgrado. Es un muchacho extraño y solitario, al que sólo comprende su compañero de cuarto. Por fin, Nash esboza una revolucionaria teoría y consigue una plaza de profesor en el MIT. Alicia Lardé, una de sus alumnas, lo deja fascinado al mostrarle que las leyes del amor están por encima de las de las matemáticas. Gracias a su prodigiosa habilidad para descifrar códigos es reclutado por Parcher William, del departamento de Defensa, para ayudar a los Estados Unidos en la Guerra Fría contra la Unión Soviética.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0268978",
+    "trailers": [
+      {
+        "source": "OfHeaD2Qt-E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Una mente maravillosa",
+        "description": "Asi se hizo UNA MENTE MARAVILLOSA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "bsz0Ptx1htE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Una mente brillante (subtitulado)"
+      },
+      {
+        "source": "WFJgUm7iOKw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "RtDkC1tROG0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "25th Anniversary"
+      },
+      {
+        "source": "jQxcW-0thXs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "John Nash Puts His Baby at Risk"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OfHeaD2Qt-E",
+        "title": "Making Of — Una mente maravillosa",
+        "description": "Asi se hizo UNA MENTE MARAVILLOSA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "bsz0Ptx1htE",
+        "title": "Una mente brillante (subtitulado)"
+      },
+      {
+        "ytId": "WFJgUm7iOKw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "RtDkC1tROG0",
+        "title": "25th Anniversary"
+      },
+      {
+        "ytId": "jQxcW-0thXs",
+        "title": "John Nash Puts His Baby at Risk"
+      }
+    ]
+  }
+}

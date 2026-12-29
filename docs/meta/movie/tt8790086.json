@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt8790086",
+    "type": "movie",
+    "name": "Kraven the Hunter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gz5w7GbX3phXLjmoJNqAlAO2Vrq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bGGjyPqtNc8hhGkPo8W8D8t90bW.jpg",
+    "releaseInfo": "2024",
+    "description": "Kraven, un hombre cuya compleja relación con su despiadado padre, Nikolai Kravinoff, le hace emprender un camino de venganza con brutales consecuencias, motivándole a convertirse no sólo en el mejor cazador del mundo, sino también en uno de los más temidos.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt8790086",
+    "trailers": [
+      {
+        "source": "g6ERBXmQtXU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Kraven the Hunter",
+        "description": "Asi se hizo KRAVEN THE HUNTER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Xy8-OQbl-oM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nuevo Tráiler oficial en español"
+      },
+      {
+        "source": "JoWdhvrkKjo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial en español"
+      },
+      {
+        "source": "iVF23xkV048",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Los villanos no nacen. Se hacen."
+      },
+      {
+        "source": "SDGciYeu6bs",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Se va a enfrentar a un enemigo imparable"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g6ERBXmQtXU",
+        "title": "Making Of — Kraven the Hunter",
+        "description": "Asi se hizo KRAVEN THE HUNTER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Xy8-OQbl-oM",
+        "title": "Nuevo Tráiler oficial en español"
+      },
+      {
+        "ytId": "JoWdhvrkKjo",
+        "title": "Tráiler oficial en español"
+      },
+      {
+        "ytId": "iVF23xkV048",
+        "title": "Los villanos no nacen. Se hacen."
+      },
+      {
+        "ytId": "SDGciYeu6bs",
+        "title": "Se va a enfrentar a un enemigo imparable"
+      }
+    ]
+  }
+}

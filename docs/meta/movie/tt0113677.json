@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0113677",
+    "type": "movie",
+    "name": "Vivir rodando",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/FP3ic4Hb52hqQSTbBZlJE8wLXL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6CwIvZzTtsHX9LQAySH03Vby5UV.jpg",
+    "releaseInfo": "1995",
+    "description": "Película acerca de la filmación de películas. Tiene lugar durante un día de filmación en el set de una película de bajo presupuesto. Es un tributo a todas los cineastas independientes.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0113677",
+    "trailers": [
+      {
+        "source": "rUv146gBflc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Vivir rodando (Entrevistas)",
+        "description": "Asi se hizo VIVIR RODANDO (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "QjoJjWvKiUY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Living in Oblivion Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rUv146gBflc",
+        "title": "Making Of — Vivir rodando (Entrevistas)",
+        "description": "Asi se hizo VIVIR RODANDO (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "QjoJjWvKiUY",
+        "title": "Living in Oblivion Trailer"
+      }
+    ]
+  }
+}

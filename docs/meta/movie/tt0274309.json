@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0274309",
+    "type": "movie",
+    "name": "24 Hour Party People",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qypP64i3zjplHGod8wfYc1N9Rkc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ucRD8UUr5tllltg3ZTWoXOyPXyJ.jpg",
+    "releaseInfo": "2002",
+    "description": "En 1976, Tony Wilson descubre que su verdadera vocación es la música. Funda un sello discográfico y se convierte en cazatalentos y promotor musical. Nace así la exitosa discográfica Factory Records de Manchester, de donde proceden grupos como Joy Division, New Order y Happy Mondays. Tony Wilson y sus amigos, tras asistir a un concierto de Sex Pistols, a finales de los años 70, elaboran un plan que cambia por completo el mundo de la música pop y convierte a Manchester en una ciudad famosa. Tras lanzar Factory Records, compran un local y ponen su propia discoteca (Hacienda), que se convierte en una de las más conocidas del mundo.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0274309",
+    "trailers": [
+      {
+        "source": "Hlyms3CnELc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 24 Hour Party People",
+        "description": "Asi se hizo 24 HOUR PARTY PEOPLE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "yGLF5g7pYsc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "A1Qz2x94q6A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "24 Hour Party People Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Hlyms3CnELc",
+        "title": "Making Of — 24 Hour Party People",
+        "description": "Asi se hizo 24 HOUR PARTY PEOPLE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "yGLF5g7pYsc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "A1Qz2x94q6A",
+        "title": "24 Hour Party People Trailer"
+      }
+    ]
+  }
+}

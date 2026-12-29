@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt8579674",
+    "type": "movie",
+    "name": "1917",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aeCHv2Cwmum1Wc8a4NiGogdDDoA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+    "releaseInfo": "2019",
+    "description": "En lo más crudo de la Primera Guerra Mundial, dos jóvenes soldados británicos, Schofield y Blake reciben una misión aparentemente imposible. En una carrera contrarreloj, deberán atravesar el territorio enemigo para entregar un mensaje que evitará un mortífero ataque contra cientos de soldados, entre ellos el propio hermano de Blake.",
+    "genres": [
+      "Bélica",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt8579674",
+    "trailers": [
+      {
+        "source": "h56CGuz0bFM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 1917",
+        "description": "Asi se hizo 1917 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6Ofc8Tp8lCE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "1917 - Trailer oficial- En cines 10 de enero"
+      },
+      {
+        "source": "W-6BynXy3Eo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "1917 - Teaser tráiler - Estreno: Enero 2020"
+      },
+      {
+        "source": "Gss5GiaoNR8",
+        "type": "Clip",
+        "lang": "es",
+        "name": "1917 - Clip \"No me gusta este sitio\" - Estreno 10 enero"
+      },
+      {
+        "source": "lb2uPqLIOdY",
+        "type": "Clip",
+        "lang": "es",
+        "name": "1917 - Clip \"Suspenda el ataque\" - Estreno 10 de enero"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "h56CGuz0bFM",
+        "title": "Making Of — 1917",
+        "description": "Asi se hizo 1917 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6Ofc8Tp8lCE",
+        "title": "1917 - Trailer oficial- En cines 10 de enero"
+      },
+      {
+        "ytId": "W-6BynXy3Eo",
+        "title": "1917 - Teaser tráiler - Estreno: Enero 2020"
+      },
+      {
+        "ytId": "Gss5GiaoNR8",
+        "title": "1917 - Clip \"No me gusta este sitio\" - Estreno 10 enero"
+      },
+      {
+        "ytId": "lb2uPqLIOdY",
+        "title": "1917 - Clip \"Suspenda el ataque\" - Estreno 10 de enero"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "id": "tt0113957",
+    "type": "movie",
+    "name": "La red",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9vmRmkVjMUME1QknZeklYkMcoEr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dDE6EIaFsPFJPLXHG1ghuPQc7ST.jpg",
+    "releaseInfo": "1995",
+    "description": "El primer día de sus vacaciones, una programadora de ordenadores recibe un extraño disquet para que lo investigue. Se lo guarda y descubre que posee una clave para acceder al control de las bases de datos protegidas de Estados Unidos. A la vez ve cómo todos los datos de su vida que figuran en archivos informáticos son suprimidos o tergiversados.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio",
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0113957",
+    "trailers": [
+      {
+        "source": "3cvJ_utDSzY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La red (Subtitulado)",
+        "description": "Asi se hizo LA RED (Making Of nº1 subtitulado al español)"
+      },
+      {
+        "source": "cJmJgRxz5FA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La red (Subtitulado) (2)",
+        "description": "Asi se hizo LA RED (Making Of nº2 subtitulado al español)"
+      },
+      {
+        "source": "DIMjVP0sJVQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La red (Trailer en castellano)"
+      },
+      {
+        "source": "46qKHq7REI4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1995 - The Net - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3cvJ_utDSzY",
+        "title": "Making Of — La red (Subtitulado)",
+        "description": "Asi se hizo LA RED (Making Of nº1 subtitulado al español)"
+      },
+      {
+        "ytId": "cJmJgRxz5FA",
+        "title": "Making Of — La red (Subtitulado) (2)",
+        "description": "Asi se hizo LA RED (Making Of nº2 subtitulado al español)"
+      },
+      {
+        "ytId": "DIMjVP0sJVQ",
+        "title": "La red (Trailer en castellano)"
+      },
+      {
+        "ytId": "46qKHq7REI4",
+        "title": "1995 - The Net - Trailer"
+      }
+    ]
+  }
+}

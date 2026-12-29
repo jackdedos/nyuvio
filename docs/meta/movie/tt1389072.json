@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1389072",
+    "type": "movie",
+    "name": "Una vida a lo grande",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hpOWb2nUHno4FBzpl6UWo0M1tFK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rtr0l61RxLPkmZHbZj0WFlGx5G5.jpg",
+    "releaseInfo": "2017",
+    "description": "Paul es un hombre que se da cuenta de que tendría una vida mucho mejor si encogiese, pues todo lo que necesita en la vida lo tendría igualmente pero en abundancia. Así que decide reducir enormemente su tamaño, ahora que la tecnología lo permite.",
+    "genres": [
+      "Drama",
+      "Ciencia ficción",
+      "Comedia"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt1389072",
+    "trailers": [
+      {
+        "source": "AdiNuWnm5co",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Una vida a lo grande",
+        "description": "Asi se hizo UNA VIDA A LO GRANDE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "3yXWdcjvE-s",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Una Vida a lo Grande | Tráiler A (Con Bumper)"
+      },
+      {
+        "source": "_POpCkJToEQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "UCrBICYM0yM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "70eu-QaSYhQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Have It All"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AdiNuWnm5co",
+        "title": "Making Of — Una vida a lo grande",
+        "description": "Asi se hizo UNA VIDA A LO GRANDE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "3yXWdcjvE-s",
+        "title": "Una Vida a lo Grande | Tráiler A (Con Bumper)"
+      },
+      {
+        "ytId": "_POpCkJToEQ",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "UCrBICYM0yM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "70eu-QaSYhQ",
+        "title": "Have It All"
+      }
+    ]
+  }
+}

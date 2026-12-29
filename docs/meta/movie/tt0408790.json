@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0408790",
+    "type": "movie",
+    "name": "Plan de vuelo: Desaparecida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xwcDq647KXWuLph8CN2FEneWR2v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/59vrJSluVcM4bs9nnGMYnXX569o.jpg",
+    "releaseInfo": "2005",
+    "description": "Kyle Pratt es una americana que, tras perder a su marido, decide regresar a casa con su hija de seis años. Pero, cuando la niña desaparece misteriosamente durante el vuelo, nadie de la tripulación o del pasaje recuerda haberla visto a bordo. A 12.000 metros de altura, Kyle se enfrentará a la peor pesadilla de su vida: su hija Julia ha desaparecido sin dejar rastro en medio de un vuelo Berlín-Nueva York. Kyle, que todavía no se ha recuperado de la inesperada muerte de su marido, intentará por todos los medios demostrar su cordura a la incrédula tripulación y a los pasajeros, pero también deberá afrontar la posibilidad de haber perdido la razón. A pesar de que tanto Rich, el capitán, como Gene Carson, el policía oficial de a bordo, querrían creer a la afligida viuda, todo parece indicar que su hija nunca subió al avión. Desesperadamente sola, Kyle sólo podrá contar con sus convicciones para resolver este misterio",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0408790",
+    "trailers": [
+      {
+        "source": "l3Cb1MFMu8M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Plan de vuelo: Desaparecida",
+        "description": "Asi se hizo PLAN DE VUELO : DESAPARECIDA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "uspPRaCMb4o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Plan de vuelo Desaparecida - Tráiler Español"
+      },
+      {
+        "source": "o_TUxNsMh30",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Flightplan"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "l3Cb1MFMu8M",
+        "title": "Making Of — Plan de vuelo: Desaparecida",
+        "description": "Asi se hizo PLAN DE VUELO : DESAPARECIDA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "uspPRaCMb4o",
+        "title": "Plan de vuelo Desaparecida - Tráiler Español"
+      },
+      {
+        "ytId": "o_TUxNsMh30",
+        "title": "Flightplan"
+      }
+    ]
+  }
+}

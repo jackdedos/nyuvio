@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0413267",
+    "type": "movie",
+    "name": "Shrek tercero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7sTwtmVPTX77CFOUXdwAM7lKtKL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wvXxKpFGXvQJRB0nvvfURhRD3C0.jpg",
+    "releaseInfo": "2007",
+    "description": "Shrek se casó con Fiona, pero lo que no tuvo en cuenta es que al casarse con una princesa... tarde o temprano uno termina siendo rey. Cuando su suegro, el Rey Harold, cae enfermo, Shrek se encuentra en riesgo de tener que abandonar su amado pantano por el trono. A menos claro que encuentre un heredero. Junto con Asno y el Gato con Botas, Shrek viaja para en busca del primo de Fiona, Arturo. Mientras, en Muy Muy Lejano, el Principe Encantador recluta un ejército de villanos de cuento para tomar el trono por la fuerza. Pero no cuentan con que Fiona y la Reina Lillian también han reunido su grupo de heroínas de cuento para hacerles frente...",
+    "genres": [
+      "Fantasía",
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0413267",
+    "trailers": [
+      {
+        "source": "o3O9iSr5V7k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Shrek tercero",
+        "description": "Asi se hizo SHREK 3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "F0xQYDWxSAQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Shrek 3 Tercero - Trailer en español"
+      },
+      {
+        "source": "InR865IDDjU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "nOY0TWWvynU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "An Ogre As King?! - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "o3O9iSr5V7k",
+        "title": "Making Of — Shrek tercero",
+        "description": "Asi se hizo SHREK 3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "F0xQYDWxSAQ",
+        "title": "Shrek 3 Tercero - Trailer en español"
+      },
+      {
+        "ytId": "InR865IDDjU",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "nOY0TWWvynU",
+        "title": "An Ogre As King?! - Extended Preview"
+      }
+    ]
+  }
+}

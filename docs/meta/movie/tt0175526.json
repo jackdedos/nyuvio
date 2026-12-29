@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0175526",
+    "type": "movie",
+    "name": "Cherry Falls",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ebFjFRUFafwWbhxzvUYWgcvPm8C.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/b8KbYr4ssvlT2k1dLvJxcL55WOu.jpg",
+    "releaseInfo": "2000",
+    "description": "Cherry Falls es una pequeña y pacífica ciudad hasta la noche en que un asesino en serie empieza a alimentarse de su juventud. Después de encontrar el cuerpo de la tercera víctima adolescente, el 'modus operandi' del asesino sale a la luz: todas las víctimas eren vírgenes. El Sheriff Brent Marken (Michael Biehn), preocupado por la seguridad de los adolescentes, incluyendo a su propia hija, Jody (Brittany Murphy), convoca a una reunión de emergencia a todos los ciudadanos. La reunión acaba en caos, y un cuarto adolescente es asesinado. El Sheriff alberga una terrible sospecha sobre la autoría de los asesinatos pero, cuando llegan a la ciudad los agentes del FBI, decide guardársela para sí. Cuando las estudiantes se dan cuenta de que para salvar sus vidas deberán perder su virginidad, deciden organizar una tremenda orgía.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt0175526",
+    "trailers": [
+      {
+        "source": "OpZEI7n3pV4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cherry Falls",
+        "description": "Asi se hizo CHERRY FALLS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "PGdlArQiXFo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OpZEI7n3pV4",
+        "title": "Making Of — Cherry Falls",
+        "description": "Asi se hizo CHERRY FALLS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "PGdlArQiXFo",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

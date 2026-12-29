@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0134273",
+    "type": "movie",
+    "name": "Asesinato en 8mm",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cZLRdAsxzxNKcAKBzSgVCIZ5YKX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eEP8pyCmldfbnml0SFMvPK7kE4x.jpg",
+    "releaseInfo": "1999",
+    "description": "Un detective privado consigue mantener dignamente a su familia ocupándose de resolver casos sencillos e irrelevantes. Pero, de repente, su vida cambia radicalmente cuando, durante la investigación de un caso, queda atrapado dentro de un sórdido mundo de espeluznantes snuff-movies.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0134273",
+    "trailers": [
+      {
+        "source": "492OMVPRG1o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Asesinato en 8mm",
+        "description": "Asi se hizo ASESINATO EN 8MM (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Qzgz7fn90cs",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Ocho Milimetros - Clip En Castellano"
+      },
+      {
+        "source": "mjIGbTTw3i8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "OXYrVPY6oQY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "8MM ≣ 1999 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "492OMVPRG1o",
+        "title": "Making Of — Asesinato en 8mm",
+        "description": "Asi se hizo ASESINATO EN 8MM (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Qzgz7fn90cs",
+        "title": "Ocho Milimetros - Clip En Castellano"
+      },
+      {
+        "ytId": "mjIGbTTw3i8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "OXYrVPY6oQY",
+        "title": "8MM ≣ 1999 ≣ Trailer"
+      }
+    ]
+  }
+}

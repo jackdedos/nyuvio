@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt2486630",
+    "type": "movie",
+    "name": "Noche de miedo 2: Sangre nueva",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ylTTfi4Zhp8siO4lorDd4ppDtnn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xEdeW2mif652Opusa6wXVvhFdVu.jpg",
+    "releaseInfo": "2013",
+    "description": "Charlie, su amigo Ed y su ex-novia Amy viajarán a Rumanía en un viaje de intercambio escolar. Allí descubrirán que su atractiva profesora Gerri es realmente una vampiro. Sin embargo, ninguno de sus amigos le creen. Gerri convertirá en vampiro a Ed, y Charlie pedirá ayuda a Peter Vincent, el famoso cazavampiros que se encuentra en Rumanía grabando un episodio especial de su show \"Fright Night\". Allí Peter le tendrá que ayudar antes de que Gerri convierta en una vampiro también a Amy.",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "5.0",
+    "imdb_id": "tt2486630",
+    "trailers": [
+      {
+        "source": "U4z1Vzlb-uA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Noche de miedo 2: Sangre nueva",
+        "description": "Asi se hizo NOCHE DE MIEDO 2 (2013) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "R-I9EXSnEgM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "EUcVvSNgG74",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "U4z1Vzlb-uA",
+        "title": "Making Of — Noche de miedo 2: Sangre nueva",
+        "description": "Asi se hizo NOCHE DE MIEDO 2 (2013) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "R-I9EXSnEgM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "EUcVvSNgG74",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

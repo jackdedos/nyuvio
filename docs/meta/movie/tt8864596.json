@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt8864596",
+    "type": "movie",
+    "name": "Transformers One",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1jzVCZxBmgvpGILuEU8icfX77Io.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+    "releaseInfo": "2024",
+    "description": "La historia jamás contada del origen de Optimus Prime y Megatron y de cómo pasaron de ser hermanos de armas que cambiaron el destino de Cybertron para siempre, a convertirse en enemigos acérrimos.",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Aventura",
+      "Familia"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt8864596",
+    "trailers": [
+      {
+        "source": "Ki7QvDcDic4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Transformers One",
+        "description": "Asi se hizo TRANSFORMERS ONE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Cn4yConEN_o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Oficial 2 en español"
+      },
+      {
+        "source": "pU_n6xi-Vrc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial 60\" en español"
+      },
+      {
+        "source": "tc65fp8aGS8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial en español"
+      },
+      {
+        "source": "F5kCfDyGSag",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Vive la experiencia"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ki7QvDcDic4",
+        "title": "Making Of — Transformers One",
+        "description": "Asi se hizo TRANSFORMERS ONE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Cn4yConEN_o",
+        "title": "Trailer Oficial 2 en español"
+      },
+      {
+        "ytId": "pU_n6xi-Vrc",
+        "title": "Tráiler Oficial 60\" en español"
+      },
+      {
+        "ytId": "tc65fp8aGS8",
+        "title": "Tráiler Oficial en español"
+      },
+      {
+        "ytId": "F5kCfDyGSag",
+        "title": "Vive la experiencia"
+      }
+    ]
+  }
+}

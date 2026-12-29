@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0296042",
+    "type": "movie",
+    "name": "Ichi the Killer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gwF9BGDVZfxvw0I1771avFu1XR8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j3P5wkyiigZW8aeogoZoiNIZySL.jpg",
+    "releaseInfo": "2001",
+    "description": "Año 23\n\nUn conocido jefe de la Yakuza (la mafia japonesa) desaparece junto con un botín de 100 millones de yenes. Su mano derecha, el sanguinario y masoquista Kakihara, y el resto del clan, emprenden su búsqueda, ya que no creen que se haya fugado. Para encontrarlo utilizarán todos los métodos que consideren oportunos, ya sea torturando o matando. Así, Kakihara consigue averiguar que lo que pensaban que era una desaparición, es en realidad un asesinato, cometido por un hombre llamado Ichi, un esquizofrénico que cuando pierde el control puede hacer picadillo, literalmente, a cualquiera. Con esto, quiere resarcirse de los traumas de la infancia, aunque lo que consigue es lo contrario. Pero Ichi no esta sólo en esta lucha, le acompañan unos repudiados del clan, destacando a Jijii, que es la cabeza del grupo y quien incita al caos que se organiza.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Terror"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0296042",
+    "trailers": [
+      {
+        "source": "_pMaGpkwadQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ichi the Killer (Subtitulado)",
+        "description": "Asi se hizo ICHI THE KILLER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "DWQOFJdPqPQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ichi the Killer (Entrevistas + Rodaje)",
+        "description": "Asi se hizo ICHI THE KILLER (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "haiSf60UsPQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Ichi the Killer Trailer"
+      },
+      {
+        "source": "YWnd581Ihgo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ichi The Killer | 殺手阿一 | Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_pMaGpkwadQ",
+        "title": "Making Of — Ichi the Killer (Subtitulado)",
+        "description": "Asi se hizo ICHI THE KILLER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "DWQOFJdPqPQ",
+        "title": "Making Of — Ichi the Killer (Entrevistas + Rodaje)",
+        "description": "Asi se hizo ICHI THE KILLER (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "haiSf60UsPQ",
+        "title": "Ichi the Killer Trailer"
+      },
+      {
+        "ytId": "YWnd581Ihgo",
+        "title": "Ichi The Killer | 殺手阿一 | Trailer"
+      }
+    ]
+  }
+}

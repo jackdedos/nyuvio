@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt2377322",
+    "type": "movie",
+    "name": "Líbranos del mal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uvhfvwbM39csF1RXdVUfgSuINRK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/JFQJDXEHnZmfJC1sWNbIrz0WS7.jpg",
+    "releaseInfo": "2014",
+    "description": "Ralph Sarchie (Eric Bana) es un agente de policía de Nueva York que se dedica a investigar una serie de asesinatos que parecen tener relación con posesiones demoníacas. Sus pesquisas lo llevarán a aliarse con un sacerdote muy poco convencional (Edgar Ramírez), experto en exorcismos.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Terror"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt2377322",
+    "trailers": [
+      {
+        "source": "lVib0gUuXhU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Líbranos del mal",
+        "description": "Asi se hizo LIBRANOS DEL MAL (Making Of subtitulado en español)"
+      },
+      {
+        "source": "2RR42oZX3-U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Deliver Us From Evil - Official Trailer 2 [HD]"
+      },
+      {
+        "source": "j1SDtKoTkzc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Deliver Us From Evil - Official International Trailer [HD]"
+      },
+      {
+        "source": "F1KY_pMBVXQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Deliver Us From Evil - Official Teaser Trailer - In Theaters this July"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lVib0gUuXhU",
+        "title": "Making Of — Líbranos del mal",
+        "description": "Asi se hizo LIBRANOS DEL MAL (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "2RR42oZX3-U",
+        "title": "Deliver Us From Evil - Official Trailer 2 [HD]"
+      },
+      {
+        "ytId": "j1SDtKoTkzc",
+        "title": "Deliver Us From Evil - Official International Trailer [HD]"
+      },
+      {
+        "ytId": "F1KY_pMBVXQ",
+        "title": "Deliver Us From Evil - Official Teaser Trailer - In Theaters this July"
+      }
+    ]
+  }
+}

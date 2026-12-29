@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0370263",
+    "type": "movie",
+    "name": "Alien vs. Predator",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vD2ZgJWQOkoVYv2cUs9LkZP2mGz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xvq1RLaiwSdHwPHe7WUhqZa1rCA.jpg",
+    "releaseInfo": "2004",
+    "description": "El descubrimiento de una antigua pirámide enterrada bajo los hielos de la Antártida hace acudir hasta el continente helado a un equipo de científicos y aventureros. Una vez allí, hacen un descubrimiento aún más aterrador: dos razas de extraterrestres en guerra. Gane quien gane, nosotros perdemos. La increíble y terrorífica aventura comienza cuando el millonario industrial Charles Bishop Weyland reúne a un equipo internacional de arqueólogos, científicos y expertos en seguridad, dirigidos por la especialista en medioambiente y aventurera Alexa ”Lex” Woods, para investigar unas misteriosas ”emanaciones de calor” que surgen desde las profundidades de la Antártida.",
+    "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Acción",
+      "Terror"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0370263",
+    "trailers": [
+      {
+        "source": "3FiaZ_KPQds",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alien vs. Predator (Featurette)",
+        "description": "Featurette ALIEN VS PREDATOR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "fQE62sQBkqA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Alien vs. Predator (2004) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "_kF_sV4-nV8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AVP: Alien vs. Predator ≣ 2004 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3FiaZ_KPQds",
+        "title": "Making Of — Alien vs. Predator (Featurette)",
+        "description": "Featurette ALIEN VS PREDATOR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "fQE62sQBkqA",
+        "title": "Alien vs. Predator (2004) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "_kF_sV4-nV8",
+        "title": "AVP: Alien vs. Predator ≣ 2004 ≣ Trailer"
+      }
+    ]
+  }
+}

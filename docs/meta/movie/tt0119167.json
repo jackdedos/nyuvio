@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0119167",
+    "type": "movie",
+    "name": "Funny Games",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xdqXXacYzPwVAS4AvZz87u23wyW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/79SBe1bU30Dy6QPwJ2KQ3LTr1lr.jpg",
+    "releaseInfo": "1997",
+    "description": "Anna, Georg y su hijo Georgie van a pasar las vacaciones a su bonita casa a orillas de un lago. Sus vecinos Fred y Eva han llegado antes que ellos. Las dos parejas quedan para jugar al golf al día siguiente. Mientras padre e hijo preparan el velero, Anna prepara la cena. De repente, Peter, un joven muy educado que se aloja en casa de los vecinos, se presenta para pedir que le presten algunos huevos porque a Eva no le queda ninguno. De repente, Anna se pregunta cómo ha podido entrar en la casa. El joven le explica que Fred le ha enseñado un agujero que hay en la cerca.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0119167",
+    "trailers": [
+      {
+        "source": "IiOHIqciVpI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Funny Games (Entrevistas)",
+        "description": "Asi se hizo FUNNY GAMES de Michael Haneke (Entrevista subtitulada al español)"
+      },
+      {
+        "source": "hgczUZXVKWA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Funny Games (1997) - Intro"
+      },
+      {
+        "source": "bH2HS6uWIhQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Funny Games (1997) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IiOHIqciVpI",
+        "title": "Making Of — Funny Games (Entrevistas)",
+        "description": "Asi se hizo FUNNY GAMES de Michael Haneke (Entrevista subtitulada al español)"
+      },
+      {
+        "ytId": "hgczUZXVKWA",
+        "title": "Funny Games (1997) - Intro"
+      },
+      {
+        "ytId": "bH2HS6uWIhQ",
+        "title": "Funny Games (1997) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0907676",
+    "type": "movie",
+    "name": "Colinas sangrientas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/llwP4XOyBfQSGXANuuCJJoQmtn5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/p715OynJLMeTR0N92guOvo3iJ3s.jpg",
+    "releaseInfo": "2009",
+    "description": "Tyler, un fanático de las películas deseoso de encontrar una copia completa de un slasher, se adentrará junto a dos amigos a los bosques donde fue rodada.  Pronto descubrirán el motivo por el que la película nunca se completó en aquel bosque cuando su aventura se convierta en una terrible pesadilla...",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0907676",
+    "trailers": [
+      {
+        "source": "hyZnMmPtZ6I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Colinas sangrientas",
+        "description": "Asi se hizo COLINAS SANGRIENTAS (THE HILLS RUN RED) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "u0lBy5oelAc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hyZnMmPtZ6I",
+        "title": "Making Of — Colinas sangrientas",
+        "description": "Asi se hizo COLINAS SANGRIENTAS (THE HILLS RUN RED) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "u0lBy5oelAc",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

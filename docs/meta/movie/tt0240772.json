@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0240772",
+    "type": "movie",
+    "name": "Ocean's Eleven. Hagan juego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rDWIeM3bOOxh0uP9wd9baGOtx2p.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ncoqdHs1poUaBqyKic9YI8ai7MP.jpg",
+    "releaseInfo": "2001",
+    "description": "Danny Ocean es un carismático ladrón que, tan sólo 24 horas después de cumplir una larga condena en prisión, ya está planeando su próximo delito. Su objetivo: realizar el mayor atraco de casinos de la historia. Para ello formará un equipo de once hombres, cada uno de ellos el mejor en su campo. Sin embargo surgirá un problema inesperado: el dueño de los locales, Terry Benedic, está saliendo con Tess, su ex-mujer.",
+    "genres": [
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0240772",
+    "trailers": [
+      {
+        "source": "ndS0oHyxmFI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ocean's Eleven. Hagan juego (Doblado)",
+        "description": "Viajando por los casinos de LA CUADRILLA DE LOS 11 (Subtitulado en castellano)"
+      },
+      {
+        "source": "05fLUQWvQ18",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ocean's Eleven. Hagan juego (Subtitulado)",
+        "description": "Asi se hizo OCEAN'S ELEVEN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "n3epi9hPbqQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "rHOO2B6oXI0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "25th Anniversary - June 21 & 24"
+      },
+      {
+        "source": "qCJFhiAIr-M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Danny Ocean's $160M Vault Heist - Movie Clip"
+      },
+      {
+        "source": "aImTvPQjr4I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Robbing The Casino"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ndS0oHyxmFI",
+        "title": "Making Of — Ocean's Eleven. Hagan juego (Doblado)",
+        "description": "Viajando por los casinos de LA CUADRILLA DE LOS 11 (Subtitulado en castellano)"
+      },
+      {
+        "ytId": "05fLUQWvQ18",
+        "title": "Making Of — Ocean's Eleven. Hagan juego (Subtitulado)",
+        "description": "Asi se hizo OCEAN'S ELEVEN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "n3epi9hPbqQ",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "rHOO2B6oXI0",
+        "title": "25th Anniversary - June 21 & 24"
+      },
+      {
+        "ytId": "qCJFhiAIr-M",
+        "title": "Danny Ocean's $160M Vault Heist - Movie Clip"
+      },
+      {
+        "ytId": "aImTvPQjr4I",
+        "title": "Robbing The Casino"
+      }
+    ]
+  }
+}

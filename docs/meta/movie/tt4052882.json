@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt4052882",
+    "type": "movie",
+    "name": "Infierno azul",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oL4IGFb1A8EQyOXZkxlRIVaRQhu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5W160Z6MGl6xB7QomSwfdsRKVJx.jpg",
+    "releaseInfo": "2016",
+    "description": "Nancy (Blake Lively) es una joven que trata de superar la pérdida de su madre. Un día, practicando surf en una solitaria playa mexicana se queda atrapada en un islote a sólo cien metros de la costa. El problema está en que un enorme tiburón blanco se interpone entre ella y la otra orilla.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt4052882",
+    "trailers": [
+      {
+        "source": "Ixcr2h8Ud9o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Infierno azul",
+        "description": "Asi se hizo INFIERNO AZUL (4K. Making Of subtitulado en español)"
+      },
+      {
+        "source": "x3yAjkB3-aY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "INFIERNO AZUL. Tráiler Oficial en español HD. Ya en cines"
+      },
+      {
+        "source": "EgdxIlSuB70",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ixcr2h8Ud9o",
+        "title": "Making Of — Infierno azul",
+        "description": "Asi se hizo INFIERNO AZUL (4K. Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "x3yAjkB3-aY",
+        "title": "INFIERNO AZUL. Tráiler Oficial en español HD. Ya en cines"
+      },
+      {
+        "ytId": "EgdxIlSuB70",
+        "title": "Official Trailer #2"
+      }
+    ]
+  }
+}

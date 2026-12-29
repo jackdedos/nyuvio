@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0264323",
+    "type": "movie",
+    "name": "2001 maniacos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5xKDZI6JqrXa3mpAhKBdqk0YJE2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8cHtECGEUaz6OI2Hq97HvlRtEGo.jpg",
+    "releaseInfo": "2005",
+    "description": "Un grupo de jóvenes viajeros en su viaje de primavera (Spring Break) toma un desvío equivocado y van a parar a un pequeño pueblo habitado por gente muy extraña. Este pueblo sureño aparece cada cien años (cosa que sus visitantes no saben) y sus habitantes aprovechan para asesinar de las formas más delirantes posibles a todos los visitantes del norte que se equivocan de camino y llegan aquí. Además éste es el año en que un nuevo alcalde (Robert Englund) asume a su cargo este particular pueblo... (FILMAFFINITY)",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0264323",
+    "trailers": [
+      {
+        "source": "lGjbBS9DUz8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 2001 maniacos",
+        "description": "Asi se hizo 2001 MANIACOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "dwMXQ-04g9g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2001 Maniacs Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lGjbBS9DUz8",
+        "title": "Making Of — 2001 maniacos",
+        "description": "Asi se hizo 2001 MANIACOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "dwMXQ-04g9g",
+        "title": "2001 Maniacs Trailer"
+      }
+    ]
+  }
+}

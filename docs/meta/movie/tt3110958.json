@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt3110958",
+    "type": "movie",
+    "name": "Ahora me ves 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pjGt13AXXTLxvkmdF6SpA1feFOw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oFQilRMEq6yQbtMPxIYWpXeQ5ZN.jpg",
+    "releaseInfo": "2016",
+    "description": "Un año después de despistar al FBI y conseguir la admiración del público con sus espectáculos mentales, los cuatro jinetes vuelven a la luz pública, pero un nuevo enemigo se propone arruinar su golpe más espectacular y peligroso hasta la fecha.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt3110958",
+    "trailers": [
+      {
+        "source": "e2GOrVLSBoc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ahora me ves 2 (Parte 1/2)",
+        "description": "Asi se hizo AHORA ME VES 2 - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "4B9b7HDdq_M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ahora me ves 2 (Parte 2/2)",
+        "description": "Asi se hizo AHORA ME VES 2 - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "KOzG9YQoE0c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Ahora Me Ves 2: Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "JzZh8kJJwe4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer – “Reappearing”"
+      },
+      {
+        "source": "AuEjHzOIgBE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "b306jk-C5rE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "e2GOrVLSBoc",
+        "title": "Making Of — Ahora me ves 2 (Parte 1/2)",
+        "description": "Asi se hizo AHORA ME VES 2 - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "4B9b7HDdq_M",
+        "title": "Making Of — Ahora me ves 2 (Parte 2/2)",
+        "description": "Asi se hizo AHORA ME VES 2 - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "KOzG9YQoE0c",
+        "title": "Ahora Me Ves 2: Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "JzZh8kJJwe4",
+        "title": "Official Trailer – “Reappearing”"
+      },
+      {
+        "ytId": "AuEjHzOIgBE",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "b306jk-C5rE",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

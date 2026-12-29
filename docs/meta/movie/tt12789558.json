@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt12789558",
+    "type": "movie",
+    "name": "Belfast",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fnpyr7ox62WQi4XgN0MoGLrQgOS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/l1Z9PLy8AXiqlZmFEgiGWeSFdSX.jpg",
+    "releaseInfo": "2021",
+    "description": "La película, un drama de madurez ambientado en los tumultos de la Irlanda del Norte de finales de los años 60, sigue al joven Buddy mientras navega por un paisaje de lucha obrera, cambios culturales radicales y violencia sectaria. Buddy sueña con un futuro glamuroso que lo aleje de los problemas, pero, mientras tanto, encuentra consuelo en su carismático padre y su madre, y en sus alegres abuelos.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt12789558",
+    "trailers": [
+      {
+        "source": "Qm0OvdrFOi8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Belfast",
+        "description": "Asi se hizo BELFAST (Making Of subtitulado en español)"
+      },
+      {
+        "source": "T-9FUND1K60",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Belfast - Trailer español"
+      },
+      {
+        "source": "C658p987SQI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "Ja3PPOnJQ2k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "5dOSxA5_pFU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Belfast - BAFTA Spot 30s- In Cinemas Now"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Qm0OvdrFOi8",
+        "title": "Making Of — Belfast",
+        "description": "Asi se hizo BELFAST (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "T-9FUND1K60",
+        "title": "Belfast - Trailer español"
+      },
+      {
+        "ytId": "C658p987SQI",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "Ja3PPOnJQ2k",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "5dOSxA5_pFU",
+        "title": "Belfast - BAFTA Spot 30s- In Cinemas Now"
+      }
+    ]
+  }
+}

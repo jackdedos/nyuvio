@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0465580",
+    "type": "movie",
+    "name": "Push",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xqbb0WXWxLQPtj8pLLRrgk2T5ag.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uQ5xARQz6BiKlppKCBnKmkfW76m.jpg",
+    "releaseInfo": "2009",
+    "description": "La División, una agencia gubernamental clandestina, tiene un oscuro fin: alterar genéticamente a personas normales para convertirlas en soldados con poderes psíquicos. Aquellos que no quieren participar o que están en contra, son eliminados. Nick Gant lleva escondiéndose de la División desde que, siendo un niño, asesinaron a su padre. Nick ha heredado sus poderes telequinéticos. Oculto en Hong Kong se siente seguro, pero se verá forzado a salir de su escondite cuando se cruce en su camino Cassie, una chica de 13 años que puede ver el futuro. Cassie le pide ayuda para encontrar a Kira, una joven que tiene la más poderosa de las habilidades psíquicas desarrollados por la División: puede implantar pensamientos en las mentes de los demás. Kira tiene la clave para acabar con la División, y Nick y Cassie tienen que encontrarla antes que ellos.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0465580",
+    "trailers": [
+      {
+        "source": "VmhGl1l5Ezs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Push",
+        "description": "Asi se hizo PUSH (2009) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "e9udEfuWj2k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Push - Trailer español"
+      },
+      {
+        "source": "Pl3KNqCEtQ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Push (2009) Official Trailer - Camilla Belle, Chris Evans Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VmhGl1l5Ezs",
+        "title": "Making Of — Push",
+        "description": "Asi se hizo PUSH (2009) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "e9udEfuWj2k",
+        "title": "Push - Trailer español"
+      },
+      {
+        "ytId": "Pl3KNqCEtQ4",
+        "title": "Push (2009) Official Trailer - Camilla Belle, Chris Evans Movie HD"
+      }
+    ]
+  }
+}

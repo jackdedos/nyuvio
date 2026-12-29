@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0261311",
+    "type": "movie",
+    "name": "Son de mar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/KAg8pDGj4crbR1X5w12ixgZwhz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hK6per38QqXr6oAtUosy1E1u1C5.jpg",
+    "releaseInfo": "2001",
+    "description": "A finales de verano, Ulises (Jordi Mollà) llega a una pequeña localidad levantina para trabajar como profesor de literatura en un colegio. Allí conoce a Martina, una bella y sensual muchacha (Leonor Watling), que trabaja con sus padres en la pensión en la que Ulises se ha instalado. Los jóvenes se casan y tienen un hijo, pero, poco después, Ulises desaparece en el mar mientras pescaba. Martina vuelve a casarse con Alberto Sierra (Eduard Fernández), un rico constructor.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0261311",
+    "trailers": [
+      {
+        "source": "Mti_oVfZIaY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Son de mar",
+        "description": "Asi se hizo SON DE MAR (Making Of subtitulado en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Mti_oVfZIaY",
+        "title": "Making Of — Son de mar",
+        "description": "Asi se hizo SON DE MAR (Making Of subtitulado en español)"
+      }
+    ]
+  }
+}

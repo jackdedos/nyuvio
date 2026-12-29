@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0100403",
+    "type": "movie",
+    "name": "Depredador 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/92Lqy293CqAExYXlqDc456eYCWp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8GGAXEXaTPMDGa0sCPyFcitvlD9.jpg",
+    "releaseInfo": "1990",
+    "description": "Un grupo de policías de Los Angeles se enfrenta a un misterioso asesino que descuartiza a sus víctimas con un salvajismo inusitado. Pronto, el jefe del grupo, el capitán Harrigan, descubrirá que su enemigo es un alienígena llegado a la Tierra con el único propósito de practicar la caza.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0100403",
+    "trailers": [
+      {
+        "source": "c_G_sq5c_pc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Depredador 2 (Parte 1/2)",
+        "description": "Asi se hizo DEPREDADOR 2 Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "1LpjXlKLuMk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Depredador 2 (Parte 2/2)",
+        "description": "Asi se hizo DEPREDADOR 2 Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "DCifBGu9NOA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER depredador 2"
+      },
+      {
+        "source": "po4MN1V75eU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Predator 2 1990 TV trailer"
+      },
+      {
+        "source": "ciuvNsG10_E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Predator 2 (1990) Theatrical Trailer #1"
+      },
+      {
+        "source": "Vhqt1ynaoq0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Predator 2 Theatrical Trailer A"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "c_G_sq5c_pc",
+        "title": "Making Of — Depredador 2 (Parte 1/2)",
+        "description": "Asi se hizo DEPREDADOR 2 Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "1LpjXlKLuMk",
+        "title": "Making Of — Depredador 2 (Parte 2/2)",
+        "description": "Asi se hizo DEPREDADOR 2 Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "DCifBGu9NOA",
+        "title": "TRAILER depredador 2"
+      },
+      {
+        "ytId": "po4MN1V75eU",
+        "title": "Predator 2 1990 TV trailer"
+      },
+      {
+        "ytId": "ciuvNsG10_E",
+        "title": "Predator 2 (1990) Theatrical Trailer #1"
+      },
+      {
+        "ytId": "Vhqt1ynaoq0",
+        "title": "Predator 2 Theatrical Trailer A"
+      }
+    ]
+  }
+}

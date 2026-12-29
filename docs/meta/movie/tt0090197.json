@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0090197",
+    "type": "movie",
+    "name": "Tras el cristal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6MiWKRTV5NVODjscjuJ3it2Ugg2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j3ARCHmsYDqjYRzkKMvDVd6ctLY.jpg",
+    "releaseInfo": "1986",
+    "description": "Un misterioso adolescente llamado Ángelo cuida de Klaus, un médico alemán de oscuro pasado que vive encerrado en un pulmón de acero.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0090197",
+    "trailers": [
+      {
+        "source": "dnSIbkfdM-I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tras el cristal (Entrevistas)",
+        "description": "Asi se hizo TRAS EL CRISTAL (Entrevista con Agustí Villaronga. En castellano)"
+      },
+      {
+        "source": "yKBupFkBY2Y",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "7M3s0969x5o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "In a Glass Cage (1987) | Trailer"
+      },
+      {
+        "source": "1Xgxr7q97MA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dnSIbkfdM-I",
+        "title": "Making Of — Tras el cristal (Entrevistas)",
+        "description": "Asi se hizo TRAS EL CRISTAL (Entrevista con Agustí Villaronga. En castellano)"
+      },
+      {
+        "ytId": "yKBupFkBY2Y",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "7M3s0969x5o",
+        "title": "In a Glass Cage (1987) | Trailer"
+      },
+      {
+        "ytId": "1Xgxr7q97MA",
+        "title": "Clip"
+      }
+    ]
+  }
+}

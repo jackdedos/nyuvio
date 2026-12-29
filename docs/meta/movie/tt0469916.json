@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0469916",
+    "type": "movie",
+    "name": "El hombre sin sombra 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5clhbAnvd9FUdZwSo9hSM1Ezcpq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nlfjdxHeMuGhMwjyP60DdM8OIxU.jpg",
+    "releaseInfo": "2006",
+    "description": "Michael Griffin es un asesino invisible que se convierte en un criminal perturbado a causa de un experimento con un suero que convierte en invisible a quien lo toma, y que a él le está volviendo loco y le está matando lenta y dolorosamente. Maggie Dalton, una bella bióloga que se dedica a la investigación, es la única persona que puede mantenerle con vida...",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "4.9",
+    "imdb_id": "tt0469916",
+    "trailers": [
+      {
+        "source": "fyR82b7dg2o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El hombre sin sombra 2",
+        "description": "Asi se hizo EL HOMBRE SIN SOMBRA 2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Wxh5zP_ILk4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Griffin’s Reign of Terror Ends"
+      },
+      {
+        "source": "elyGg3i6k0M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Griffin Abducts Maggie"
+      },
+      {
+        "source": "_MLBAHM9FAU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Operation Silent Knight Unveiled"
+      },
+      {
+        "source": "cpNYkcZ2YQM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Griffin Heals Up at Safe House"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fyR82b7dg2o",
+        "title": "Making Of — El hombre sin sombra 2",
+        "description": "Asi se hizo EL HOMBRE SIN SOMBRA 2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Wxh5zP_ILk4",
+        "title": "Griffin’s Reign of Terror Ends"
+      },
+      {
+        "ytId": "elyGg3i6k0M",
+        "title": "Griffin Abducts Maggie"
+      },
+      {
+        "ytId": "_MLBAHM9FAU",
+        "title": "Operation Silent Knight Unveiled"
+      },
+      {
+        "ytId": "cpNYkcZ2YQM",
+        "title": "Griffin Heals Up at Safe House"
+      }
+    ]
+  }
+}

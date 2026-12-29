@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0420609",
+    "type": "movie",
+    "name": "Historia de un crimen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eNt2wZLdV5xqPOnEZovd7viyuU9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kA28hzGAais4Rlk0RG6PsQzTqU4.jpg",
+    "releaseInfo": "2006",
+    "description": "Mientras hacía trabajo de investigación para escribir su libro \"A sangre fria\", Truman Capote entabla una estrecha amistad con Dick Hickock y Perry Smith, dos asesinos convictos.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0420609",
+    "trailers": [
+      {
+        "source": "KPJoUho7MOs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Historia de un crimen (Entrevistas + Rodaje)",
+        "description": "Asi se hizo HISTORIA DE UN CRIMEN (Entrevistas + Detras de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "jZw8ORyIbLI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Infamous Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KPJoUho7MOs",
+        "title": "Making Of — Historia de un crimen (Entrevistas + Rodaje)",
+        "description": "Asi se hizo HISTORIA DE UN CRIMEN (Entrevistas + Detras de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "jZw8ORyIbLI",
+        "title": "Infamous Trailer"
+      }
+    ]
+  }
+}

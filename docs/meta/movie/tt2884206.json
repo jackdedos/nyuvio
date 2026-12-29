@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2884206",
+    "type": "movie",
+    "name": "Orígenes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2VbIjTUfHNCIwLIkXn3IPUS8oBi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cr8pv3Iel9T5Z3WTJX5VqvdIpAm.jpg",
+    "releaseInfo": "2014",
+    "description": "Ian Gray, un estudiante de biología molecular especializado en la evolución del ojo humano, conoce a una misteriosa mujer cuyo iris es multicolor. Años después, su investigación lo conduce a un descubrimiento asombroso, que podría cambiar la forma en que percibimos nuestra existencia.",
+    "genres": [
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt2884206",
+    "trailers": [
+      {
+        "source": "R4b8yL8h4tg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Orígenes (Featurette)",
+        "description": "Asi se hizo ORIGENES : I ORIGINS (Featurette subtitulada al español)"
+      },
+      {
+        "source": "jzdT1x_h-K4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "ORÍGENES | Tráiler español HD"
+      },
+      {
+        "source": "sEGppIgwKf0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "I ORIGINS: Official HD Trailer"
+      },
+      {
+        "source": "2XCdbVWd-wE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "I ORIGINS - Windows"
+      },
+      {
+        "source": "mMRh4e5nO9E",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "I ORIGINS - Forever"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "R4b8yL8h4tg",
+        "title": "Making Of — Orígenes (Featurette)",
+        "description": "Asi se hizo ORIGENES : I ORIGINS (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "jzdT1x_h-K4",
+        "title": "ORÍGENES | Tráiler español HD"
+      },
+      {
+        "ytId": "sEGppIgwKf0",
+        "title": "I ORIGINS: Official HD Trailer"
+      },
+      {
+        "ytId": "2XCdbVWd-wE",
+        "title": "I ORIGINS - Windows"
+      },
+      {
+        "ytId": "mMRh4e5nO9E",
+        "title": "I ORIGINS - Forever"
+      }
+    ]
+  }
+}

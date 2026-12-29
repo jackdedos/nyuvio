@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0905372",
+    "type": "movie",
+    "name": "La cosa (The Thing)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p3ysBtfK6bPVLXRwsPzVdRlmkdI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qgSlGJurPzgSHKYlqBiDmr3vjrc.jpg",
+    "releaseInfo": "2011",
+    "description": "En una remota zona de la Antártida, un descubrimiento de gran relevancia científica se convierte en un problema de supervivencia. La paleontóloga Kate Lloyd (Mary Elizabeth Winstead) llega a esa inhóspita región para colaborar con un equipo científico noruego que ha encontrado una nave extraterrestre enterrada en el hielo, en cuyo interior hay un ser alienígena congelado pero cuyas células están vivas... Precuela de \"La Cosa\", película dirigida por John Carpenter y protagonizada por Kurt Russell, que se basaba en un clásico de serie B de los años 50.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Misterio"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0905372",
+    "trailers": [
+      {
+        "source": "K7OYhH7XnjE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La cosa (The Thing)",
+        "description": "Asi se hizo LA COSA (2011) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "eFSMJIS-aF0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Cosa (2011): Tráiler en español"
+      },
+      {
+        "source": "JIdw2B6zipc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "XcrlSQ3plZA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Restricted Trailer"
+      },
+      {
+        "source": "mg6tKVdMNdM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "K7OYhH7XnjE",
+        "title": "Making Of — La cosa (The Thing)",
+        "description": "Asi se hizo LA COSA (2011) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "eFSMJIS-aF0",
+        "title": "La Cosa (2011): Tráiler en español"
+      },
+      {
+        "ytId": "JIdw2B6zipc",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "XcrlSQ3plZA",
+        "title": "Restricted Trailer"
+      },
+      {
+        "ytId": "mg6tKVdMNdM",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

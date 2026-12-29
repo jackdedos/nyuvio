@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0315983",
+    "type": "movie",
+    "name": "Casa de arena y niebla",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vLQffRNSkl3HJ5x0mX6XKRSvTev.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jZ9lWWCnV5gBRe29PpzEXNgf8i8.jpg",
+    "releaseInfo": "2003",
+    "description": "Dos personas entran en conflicto a causa de la propiedad de una casa en el norte de California. Para Kathy Nicolo, es no sólo la casa de su infancia, sino también la última esperanza que le queda para reintegrarse a una vida que casi pierde por su adicción a las drogas. Cuando recibe una orden de desahucio por impago de impuestos, se queda en la calle y no puede impedir que la casa sea vendida a un precio irrisorio. Para el nuevo propietario, Massoud Amir Behrani, la casa es la plasmación del sueño americano que lleva persiguiendo desde que salió de Irán con toda su familia. Antiguo coronel de las Fuerzas Aéreas iraníes, Behrani se ha visto obligado a trabajar en empleos muy modestos para poder mantener las apariencias. Ahora ha invertido hasta el último céntimo en la compra de la casa que, por fin, devolverá a su familia su antigua prosperidad.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0315983",
+    "trailers": [
+      {
+        "source": "lwE2c1EPPzg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Casa de arena y niebla (Parte 1/2, Doblado)",
+        "description": "Asi se hizo CASA DE ARENA Y NIEBLA - Parte 1/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "8Y-0cSERrvE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "House of Sand and Fog Trailer (2021)"
+      },
+      {
+        "source": "Ev268GVGNIw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "House of Sand and Fog trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lwE2c1EPPzg",
+        "title": "Making Of — Casa de arena y niebla (Parte 1/2, Doblado)",
+        "description": "Asi se hizo CASA DE ARENA Y NIEBLA - Parte 1/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "8Y-0cSERrvE",
+        "title": "House of Sand and Fog Trailer (2021)"
+      },
+      {
+        "ytId": "Ev268GVGNIw",
+        "title": "House of Sand and Fog trailer"
+      }
+    ]
+  }
+}

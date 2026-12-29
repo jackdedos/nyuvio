@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0042546",
+    "type": "movie",
+    "name": "El invisible Harvey",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9pskEVgnoUWnEURqV7oNEn5sViX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/Ah7uiN6ws2QcBZhLdDfkiSJIX35.jpg",
+    "releaseInfo": "1950",
+    "description": "Elwood P. Dowd (James Stewart) es un hombre afable, cariñoso y siempre dispuesto a ayudar a los demás. Su único problema es que va a todas partes acompañado por un imaginario conejo gigante al que llama Harvey. La familia de Elwood no sabe qué hacer y opta por llevarlo a un psiquiátrico.",
+    "genres": [
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0042546",
+    "trailers": [
+      {
+        "source": "PMHoh2_ARF0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El invisible Harvey",
+        "description": "Asi se hizo EL INVISIBLE HARVEY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "OR9C821njTs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Will You Keep An Eye On Them Please?\""
+      },
+      {
+        "source": "FJLsnPndIEc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Harvey ≣ 1950 ≣ Trailer"
+      },
+      {
+        "source": "0iEwoJj3X58",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Harvey (1950) Trailer"
+      },
+      {
+        "source": "VvfXvW2wsuQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Harvey Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PMHoh2_ARF0",
+        "title": "Making Of — El invisible Harvey",
+        "description": "Asi se hizo EL INVISIBLE HARVEY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "OR9C821njTs",
+        "title": "\"Will You Keep An Eye On Them Please?\""
+      },
+      {
+        "ytId": "FJLsnPndIEc",
+        "title": "Harvey ≣ 1950 ≣ Trailer"
+      },
+      {
+        "ytId": "0iEwoJj3X58",
+        "title": "Harvey (1950) Trailer"
+      },
+      {
+        "ytId": "VvfXvW2wsuQ",
+        "title": "Harvey Trailer"
+      }
+    ]
+  }
+}

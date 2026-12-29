@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0231208",
+    "type": "movie",
+    "name": "Año Mariano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8d2Z6l7bw9vF4VcncsUBNh37kyA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a6jKPB41A7vGMD7ihady6M9eDKN.jpg",
+    "releaseInfo": "2000",
+    "description": "Mariano sobrevive como distribuidor de cassettes de ínfima calidad para bares de carretera. Una noche, conduciendo con alguna copa de más, termina con su coche en una plantación clandestina de marihuana que, en ese momento, la guardia civil se dispone a quemar. Con la confusión y los alucinógenos vapores, Mariano cree haber visto a la Virgen y así lo relata en un pueblo cercano a los participantes de una procesión rogativa para que llueva. Gracias a los cuidados de una monja y a los servicios de un avispado showman, Mariano se convertirá de la noche a la mañana en un santón iluminado.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "4.5",
+    "imdb_id": "tt0231208",
+    "trailers": [
+      {
+        "source": "vpptibBzTz0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Año Mariano",
+        "description": "Asi se hizo AÑO MARIANO"
+      },
+      {
+        "source": "9GOH30xTCZY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "trailer Año mariano"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vpptibBzTz0",
+        "title": "Making Of — Año Mariano",
+        "description": "Asi se hizo AÑO MARIANO"
+      },
+      {
+        "ytId": "9GOH30xTCZY",
+        "title": "trailer Año mariano"
+      }
+    ]
+  }
+}

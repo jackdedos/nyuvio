@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0038057",
+    "type": "movie",
+    "name": "Perversidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6tAsfGH6IaUokIqXyY52edw32am.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g0phljbAcccz7bkSZpFEPVLuIRP.jpg",
+    "releaseInfo": "1945",
+    "description": "Christopher Cross es un simple cajero infelizmente casado, pero tiene un raro talento para la pintura. En cierta ocasión, conoce a una aventurera de la que se enamora y le hace creer que es un pintor de éxito. La chica y su novio, un individuo sin escrúpulos, aprovechan la ocasión para explotar al pobre hombre, que llegará incluso a cometer un desfalco en su empresa para que ella siga creyendo que es un artista de éxito.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0038057",
+    "trailers": [
+      {
+        "source": "yQcHsrH7nfs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Perversidad",
+        "description": "Asi se hizo PERVERSIDAD de FRITZ LANG (Making Of subtitulado en español)"
+      },
+      {
+        "source": "RbeiCouDeMQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"Scarlet Street''"
+      },
+      {
+        "source": "9Z8QoTWAyP4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer | Masters of Cinema"
+      },
+      {
+        "source": "dGZj1mNo2vE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "6s4GORcdUzA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer | Masters of Cinema"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yQcHsrH7nfs",
+        "title": "Making Of — Perversidad",
+        "description": "Asi se hizo PERVERSIDAD de FRITZ LANG (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "RbeiCouDeMQ",
+        "title": "\"Scarlet Street''"
+      },
+      {
+        "ytId": "9Z8QoTWAyP4",
+        "title": "Official Trailer | Masters of Cinema"
+      },
+      {
+        "ytId": "dGZj1mNo2vE",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "6s4GORcdUzA",
+        "title": "Official Trailer | Masters of Cinema"
+      }
+    ]
+  }
+}

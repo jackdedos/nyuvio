@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0146984",
+    "type": "movie",
+    "name": "La leyenda de Bagger Vance",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/viKkEpIDAdqKTFKW4UKMwKiaHs6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bwS2YrIMJp7yAb8RhuLkNVMLeyY.jpg",
+    "releaseInfo": "2000",
+    "description": "Tras su heroico comportamiento en la Primera Guerra Mundial (1914-1918), Rannulph Junuh (Matt Damon) se hace muy popular. En 1931, lo invitan a enfrentarse a dos famosos jugadores en un torneo de golf, cuyo fin es inaugurar un nuevo campo y atraer la atención del público gracias a su presencia. Pero como Junuh no está al nivel de sus adversarios, decide contratar a un caddie muy especial, Bagger Vance (Will Smith), un misterioso joven negro que parece esconder más de un as en la manga.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Fantasía"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0146984",
+    "trailers": [
+      {
+        "source": "UhQ9ajEGgRM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La leyenda de Bagger Vance",
+        "description": "Asi se hizo LA LEYENDA DE BAGGER VANCE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "lpsF4MfeGlQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Legend of Bagger Vance - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UhQ9ajEGgRM",
+        "title": "Making Of — La leyenda de Bagger Vance",
+        "description": "Asi se hizo LA LEYENDA DE BAGGER VANCE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "lpsF4MfeGlQ",
+        "title": "The Legend of Bagger Vance - Trailer"
+      }
+    ]
+  }
+}

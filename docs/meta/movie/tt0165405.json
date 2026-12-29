@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0165405",
+    "type": "movie",
+    "name": "Novios",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mNHs4mpE7Zc4IyK6952rI7sHh2A.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hC9RB9hLC8b8KTUrfb3fl6YFPbM.jpg",
+    "releaseInfo": "1999",
+    "description": "Arturo (Puigcorbé) es el propietario del restaurante Camelot, especializado en banquetes de boda. Su esposa Paz (Barranco) es una mujer sumisa que se encarga de las cuentas del restaurante y de su hijo Arturito (Botto), del que se siente muy orgullosa, pues ha sido seleccionado para las olimpiadas de Sidney. Pero Arturo lleva una doble vida: está liado con Cristal (peña), su ayudante de cocina, la hija de un policía ((Elejalde), que es su mejor amigo. Un día, de repente, la vida de Arturo se complica: su matrimonio está a punto de romperse y, además, Cristal se enamora de Arturito.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0165405",
+    "trailers": [
+      {
+        "source": "sNcQO7P7QCk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Novios",
+        "description": "Asi se hizo NOVIOS (1999) (Making Of subtitulado al español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sNcQO7P7QCk",
+        "title": "Making Of — Novios",
+        "description": "Asi se hizo NOVIOS (1999) (Making Of subtitulado al español)"
+      }
+    ]
+  }
+}

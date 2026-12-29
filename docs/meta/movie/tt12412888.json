@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt12412888",
+    "type": "movie",
+    "name": "Sonic 2: La película",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kddCVXw7nV0Rs3Z40f0DVyxNqUJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
+    "releaseInfo": "2022",
+    "description": "Sonic disfruta de su nueva vida en Green Hills, pero está decidido a demostrar que puede convertirse en un auténtico héroe. Su oportunidad llega cuando el malvado Doctor Robotnik regresa acompañado de Knuckles, un poderoso guerrero que busca una misteriosa esmeralda capaz de destruir civilizaciones enteras. Para impedir que caiga en manos equivocadas, Sonic contará con la ayuda de su nuevo amigo Tails y juntos emprenderán una emocionante aventura alrededor del mundo. Entre peligros, desafíos y enfrentamientos, el erizo azul descubrirá el verdadero significado de la amistad, el valor y el trabajo en equipo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Familia",
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt12412888",
+    "trailers": [
+      {
+        "source": "xtP8MJlxg9A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sonic 2: La película",
+        "description": "Asi se hizo SONIC 2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "cF5uf8a2Xds",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Sonic 2 La Película | Tráiler oficial | Paramount Pictures"
+      },
+      {
+        "source": "47r8FXYZWNU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "G5kzUpWAusI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "JG8tl0I63JU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Never Stops\" Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xtP8MJlxg9A",
+        "title": "Making Of — Sonic 2: La película",
+        "description": "Asi se hizo SONIC 2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "cF5uf8a2Xds",
+        "title": "Sonic 2 La Película | Tráiler oficial | Paramount Pictures"
+      },
+      {
+        "ytId": "47r8FXYZWNU",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "G5kzUpWAusI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "JG8tl0I63JU",
+        "title": "\"Never Stops\" Spot"
+      }
+    ]
+  }
+}

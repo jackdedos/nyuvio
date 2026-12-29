@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0083630",
+    "type": "movie",
+    "name": "El señor de las bestias",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fUWmhKV3WysfPSXuwrlpBEYouKL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zHTnieWaWlObW2wLQO3ePkwHlom.jpg",
+    "releaseInfo": "1982",
+    "description": "En venganza por haber sido expulsado del reino, un hechicero intenta asesinar al hijo del monarca cuando todavía está en el vientre de su madre. Un campesino salva al chico y años después el muchacho descubre que posee cierto poder sobre los animales",
+    "genres": [
+      "Fantasía",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0083630",
+    "trailers": [
+      {
+        "source": "s2hLIippIPw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El señor de las bestias (Subtitulado)",
+        "description": "Asi se hizo EL SEÑOR DE LAS BESTIAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "m2RH2ZqanyI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El señor de las bestias (Subtitulado) (2)",
+        "description": "Dia a Dia en el rodaje de EL SEÑOR DE LAS BESTIAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "26Xa7S-9tu0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K UHD / Blu-ray Promo Trailer"
+      },
+      {
+        "source": "j3FCM5UVsKU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Beastmaster (1982) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "s2hLIippIPw",
+        "title": "Making Of — El señor de las bestias (Subtitulado)",
+        "description": "Asi se hizo EL SEÑOR DE LAS BESTIAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "m2RH2ZqanyI",
+        "title": "Making Of — El señor de las bestias (Subtitulado) (2)",
+        "description": "Dia a Dia en el rodaje de EL SEÑOR DE LAS BESTIAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "26Xa7S-9tu0",
+        "title": "4K UHD / Blu-ray Promo Trailer"
+      },
+      {
+        "ytId": "j3FCM5UVsKU",
+        "title": "The Beastmaster (1982) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

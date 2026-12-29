@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0014624",
+    "type": "movie",
+    "name": "Una mujer de París",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nprkZrZZnEPKdaEEZMKJDKP1IXD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oxhJn3vjqzzWrfwZpA2YgGkRpwi.jpg",
+    "releaseInfo": "1923",
+    "description": "Melodrama que denuncia la hipocresía y los prejuicios morales de la sociedad a través de la historia de Marie St. Clair, un sencilla joven de un pequeño pueblo francés enamorada de un pintor.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0014624",
+    "trailers": [
+      {
+        "source": "qq3d_uQ5ofQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Una mujer de París",
+        "description": "Asi se hizo UNA MUJER DE PARIS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "fKCfP1EBzY8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A WOMAN OF PARIS Trailer"
+      },
+      {
+        "source": "RCS7yVh4LhA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A women of paris trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qq3d_uQ5ofQ",
+        "title": "Making Of — Una mujer de París",
+        "description": "Asi se hizo UNA MUJER DE PARIS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "fKCfP1EBzY8",
+        "title": "A WOMAN OF PARIS Trailer"
+      },
+      {
+        "ytId": "RCS7yVh4LhA",
+        "title": "A women of paris trailer"
+      }
+    ]
+  }
+}

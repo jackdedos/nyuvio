@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0064115",
+    "type": "movie",
+    "name": "Dos hombres y un destino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2w6Ik8P1E20KOH5ykQlfTjawAIf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/C6jcUqld8M6hZQmzBxgwHuQ4qT.jpg",
+    "releaseInfo": "1969",
+    "description": "Un grupo de jóvenes pistoleros se dedica a asaltar los bancos del estado de Wyoming y el tren-correo de la Union Pacific. El jefe de la banda es el carismático Butch Cassidy, y Sundance Kid es su inseparable compañero. Un día, después de un atraco, el grupo se disuelve. Será entonces cuando Butch, Sundance y una joven maestra de Denver formen un trío de románticos forajidos que, huyendo de la ley, llegan hasta Bolivia.",
+    "genres": [
+      "Western",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0064115",
+    "trailers": [
+      {
+        "source": "T_WSG1X_ZHA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dos hombres y un destino (Parte 1/2)",
+        "description": "Asi se hizo DOS HOMBRES Y UN DESTINO - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "y_1g3JPPoVM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dos hombres y un destino (Parte 2/2)",
+        "description": "Asi se hizo DOS HOMBRES Y UN DESTINO - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "YdJW2UxvSFQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Butch Cassidy And The Sundance Kid | #TBT Trailer | 20th Century FOX"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "T_WSG1X_ZHA",
+        "title": "Making Of — Dos hombres y un destino (Parte 1/2)",
+        "description": "Asi se hizo DOS HOMBRES Y UN DESTINO - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "y_1g3JPPoVM",
+        "title": "Making Of — Dos hombres y un destino (Parte 2/2)",
+        "description": "Asi se hizo DOS HOMBRES Y UN DESTINO - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "YdJW2UxvSFQ",
+        "title": "Butch Cassidy And The Sundance Kid | #TBT Trailer | 20th Century FOX"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt2027140",
+    "type": "movie",
+    "name": "La espuma de los días",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/s045zac9WliGqYz9zGeT0ckk0QD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rqPehvtSbAbMQfYCy2spmPUGUNf.jpg",
+    "releaseInfo": "2013",
+    "description": "Adaptación de la novela \"La espuma de los días\" de Boris Vian. Cuenta la historia de una mujer con una enfermedad poco común causada por una flor que crece en sus pulmones. Cuando Colin, su chico, se entera de la enfermedad, comenzará a trabajar en París, mientras que su entorno comienza a fragmentarse y su vivienda está cada vez más deteriorada.",
+    "genres": [
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt2027140",
+    "trailers": [
+      {
+        "source": "QctCPWlgaz8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La espuma de los días",
+        "description": "Asi se hizo LA ESPUMA DE LOS DIAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "dh3V-dFlmyk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer [ENG SUB]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QctCPWlgaz8",
+        "title": "Making Of — La espuma de los días",
+        "description": "Asi se hizo LA ESPUMA DE LOS DIAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "dh3V-dFlmyk",
+        "title": "Official Trailer [ENG SUB]"
+      }
+    ]
+  }
+}

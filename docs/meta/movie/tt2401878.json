@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt2401878",
+    "type": "movie",
+    "name": "Anomalisa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iNu6kc0C99hP29JRmg1uDUGmtrw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7pL33Sl3gS6QqQkafhA3KVOBRJp.jpg",
+    "releaseInfo": "2015",
+    "description": "La película tiene por protagonista a un motivador profesional que, cuanto más ayuda a la gente, más monótona y anodina es su vida; todo el mundo le parece y le suena igual. Hasta que la voz de una chica le suena diferente y está dispuesto abandonarlo todo y a todos por alcanzar la felicidad con ella.",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt2401878",
+    "trailers": [
+      {
+        "source": "_ZT73T_Ar7c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Anomalisa",
+        "description": "Asi se hizo ANOMALISA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "WQkHA3fHk_0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ANOMALISA - Trailer (2015) - Paramount Pictures"
+      },
+      {
+        "source": "ndt_ggpwReE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "See the Oscar-nominated Anomalisa now in cinemas nationwide"
+      },
+      {
+        "source": "Viw3gosTazI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Anomalisa - \"Rolling Stone Review\" Spot (2015) - Paramount Pictures"
+      },
+      {
+        "source": "W1weZafjNgc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Anomalisa clip - Welcome to Cincinnati"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_ZT73T_Ar7c",
+        "title": "Making Of — Anomalisa",
+        "description": "Asi se hizo ANOMALISA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "WQkHA3fHk_0",
+        "title": "ANOMALISA - Trailer (2015) - Paramount Pictures"
+      },
+      {
+        "ytId": "ndt_ggpwReE",
+        "title": "See the Oscar-nominated Anomalisa now in cinemas nationwide"
+      },
+      {
+        "ytId": "Viw3gosTazI",
+        "title": "Anomalisa - \"Rolling Stone Review\" Spot (2015) - Paramount Pictures"
+      },
+      {
+        "ytId": "W1weZafjNgc",
+        "title": "Anomalisa clip - Welcome to Cincinnati"
+      }
+    ]
+  }
+}

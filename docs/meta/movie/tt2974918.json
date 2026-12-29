@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt2974918",
+    "type": "movie",
+    "name": "Alvin y las ardillas: Fiesta sobre ruedas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/isz4uh337srL6PIYiKXTS5Htssq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jUeUWPkq7rDIjrDsm0tWVuoTEwq.jpg",
+    "releaseInfo": "2015",
+    "description": "Tras una serie de malentendidos Alvin, Simon y Theodore piensan que Dave se va a declarar a su nueva novia en Nueva York... y por tanto se olvidará de ellos. Tienen tres días para llegar e intentar romper el \"compromiso\" y salvarse así de la pérdida de Dave.",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Aventura",
+      "Animación"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt2974918",
+    "trailers": [
+      {
+        "source": "jw3xow_zm3Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alvin y las ardillas: Fiesta sobre ruedas",
+        "description": "Asi se hizo ALVIN Y LAS ARDILLAS 4 : FIESTA SOBRE RUEDAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "4IMOvvpj3ss",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Alvin y las ardillas: Fiesta sobre ruedas - Trailer español (HD)"
+      },
+      {
+        "source": "V8_W5cZWLZY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "euZ-mj5aHvI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "iicSVwG3pO8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Saga\" TV Commercial"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jw3xow_zm3Q",
+        "title": "Making Of — Alvin y las ardillas: Fiesta sobre ruedas",
+        "description": "Asi se hizo ALVIN Y LAS ARDILLAS 4 : FIESTA SOBRE RUEDAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "4IMOvvpj3ss",
+        "title": "Alvin y las ardillas: Fiesta sobre ruedas - Trailer español (HD)"
+      },
+      {
+        "ytId": "V8_W5cZWLZY",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "euZ-mj5aHvI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "iicSVwG3pO8",
+        "title": "\"Saga\" TV Commercial"
+      }
+    ]
+  }
+}

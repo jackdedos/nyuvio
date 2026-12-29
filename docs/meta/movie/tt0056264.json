@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0056264",
+    "type": "movie",
+    "name": "Rebelión a bordo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lzwCtDrrxwxMGCJF8KgVwknjKEL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dZJpcnokyQ86wrUNooiRJGmDMHT.jpg",
+    "releaseInfo": "1962",
+    "description": "En 1787, el Bounty zarpa del puerto de Portsmouth con destino a Tahití para cargar el fruto del árbol del pan. El capitán Bligh, que desea llegar cuanto antes a la isla, impone una férrea disciplina a bordo. Cuando llegan, la tripulación se encuentra con un auténtico paraíso que nada tiene que ver con el infierno vivido durante el viaje.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0056264",
+    "trailers": [
+      {
+        "source": "XIz8rnwUPlw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rebelión a bordo (Subtitulado)",
+        "description": "REBELION A BORDO : Después de que las cámaras dejaran de rodar (Subtitulado al español)"
+      },
+      {
+        "source": "F20UUAjLw8w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rebelión a bordo (Extra)",
+        "description": "REBELIÓN A BORDO : Todo lo que usted quería saber sobre el HMS BOUNTY y nunca se atrevió a preguntar"
+      },
+      {
+        "source": "Ur25pXcI52o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XIz8rnwUPlw",
+        "title": "Making Of — Rebelión a bordo (Subtitulado)",
+        "description": "REBELION A BORDO : Después de que las cámaras dejaran de rodar (Subtitulado al español)"
+      },
+      {
+        "ytId": "F20UUAjLw8w",
+        "title": "Making Of — Rebelión a bordo (Extra)",
+        "description": "REBELIÓN A BORDO : Todo lo que usted quería saber sobre el HMS BOUNTY y nunca se atrevió a preguntar"
+      },
+      {
+        "ytId": "Ur25pXcI52o",
+        "title": "Original Theatrical Trailer"
+      }
+    ]
+  }
+}

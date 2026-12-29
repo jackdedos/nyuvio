@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0318202",
+    "type": "movie",
+    "name": "Ser y tener",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jeFkzoHlC56IJV9z8IvPOZ5uk63.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AorzxxnM7A0LLWJrgOBNF5JEyM7.jpg",
+    "releaseInfo": "2002",
+    "description": "Inspirado en el fenómeno francés de la clase única, \"Ser y Tener\" muestra la vida de una pequeña clase de un pueblo a lo largo de todo un curso, mostrándonos una cálida y serena mirada a la educación primaria en el corazón de la Landa francesa. Una docena de alumnos entre 4 y 10 años, reunidos en la misma clase, se forman en todas las materias bajo la tutoría de un solo profesor de extraordinaria dedicación. Maestro de la autoridad tranquila, el profesor Georges López conduce a los chicos hacia la adolescencia, mediando entre sus disputas y escuchando sus problemas.",
+    "genres": [
+      "Documental"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0318202",
+    "trailers": [
+      {
+        "source": "FrwZB77ezf4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ser y tener (Entrevistas)",
+        "description": "Asi se hizo SER Y TENER (Programa especial de Dias de Cine + Entrevista al director)"
+      },
+      {
+        "source": "uDcqQuoWnFI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "etre et avoir"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FrwZB77ezf4",
+        "title": "Making Of — Ser y tener (Entrevistas)",
+        "description": "Asi se hizo SER Y TENER (Programa especial de Dias de Cine + Entrevista al director)"
+      },
+      {
+        "ytId": "uDcqQuoWnFI",
+        "title": "etre et avoir"
+      }
+    ]
+  }
+}

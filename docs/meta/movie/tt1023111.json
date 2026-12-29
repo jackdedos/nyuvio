@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt1023111",
+    "type": "movie",
+    "name": "Rompiendo las reglas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zNB2nbkOaXYriSAKEQUoome5vgG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/friU3sWmplu7NbBEQBUFHyulsyY.jpg",
+    "releaseInfo": "2008",
+    "description": "En un intento por encajar en la nueva ciudad, Jack Tyler (Sean Faris) acepta la invitación de su compañera Baja (Amber Heard) para acudir a una fiesta, en la que acaba inmerso en una dura pelea. Después de ser vencido y humillado por Ryan McDonald (Cam Gigandet), un compañero le habla de un deporte conocido como Mixed Martial Arts (MMA) y le presenta a su mentor, Jean Roque (Djimon Hounsou) que lo acoge bajo su tutela. Con Jean aprenderá a ser disciplinado y paciente, claves que quizá le servirán para llegar a lo más alto y definirse a sí mismo.",
+    "genres": [
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt1023111",
+    "trailers": [
+      {
+        "source": "cEPNDiUzMBE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rompiendo las reglas",
+        "description": "Asi se hizo ROMPIENDO LAS REGLAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "7X8O-OBJY4g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Never Back Down (2008) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cEPNDiUzMBE",
+        "title": "Making Of — Rompiendo las reglas",
+        "description": "Asi se hizo ROMPIENDO LAS REGLAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "7X8O-OBJY4g",
+        "title": "Never Back Down (2008) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

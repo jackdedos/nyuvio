@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0111257",
+    "type": "movie",
+    "name": "Speed: Máxima potencia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k6JO7DnhELYBthkuURgI8qJ3ArE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lywmuPU5Hr1Mnpb9UGeDbILmkTx.jpg",
+    "releaseInfo": "1994",
+    "description": "Jack Traven es un intrépido policía de Los Angeles. La supervivencia en esta ciudad para un agente de la ley no es tarea fácil, pero Jack, además de disfrutar de una proverbial buena suerte, conoce perfectamente los trucos para sortear el peligro. Sin embargo, tendrá que afrontar una dura prueba cuando queda atrapado en un autobús urbano que lleva instalada una bomba programada para explotar si el vehículo disminuye su velocidad a menos de 50 millas por hora (80km/h). Empieza así una loca carrera por la ciudad.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0111257",
+    "trailers": [
+      {
+        "source": "Pqfvyyegpp0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Speed: Máxima potencia",
+        "description": "Asi se hizo SPEED - MAXIMA POTENCIA (1994) (Con Keanu Reeves) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "3q_4xiR3VJQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Pqfvyyegpp0",
+        "title": "Making Of — Speed: Máxima potencia",
+        "description": "Asi se hizo SPEED - MAXIMA POTENCIA (1994) (Con Keanu Reeves) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "3q_4xiR3VJQ",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0088944",
+    "type": "movie",
+    "name": "Comando",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cA6a4xW76bNZdXZKLCr4YkdpElK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gvao0WZchzudp2oMF5sjgzwHY0q.jpg",
+    "releaseInfo": "1985",
+    "description": "El coronel John Matrix, experto en artes marciales, es un comando sin igual; sin embargo, debido al número de operaciones especiales en las que ha intervenido, ha sido 'jubilado' para protegerlo de quienes desearían vengarse de él. Pero un dictador sudamericano despiadado y vengativo ha logrado localizarle y secuestrar a su hija. Para recuperarla, Matrix deberá volver a Sudamérica con una última misión: acabar con el presidente Velásquez.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0088944",
+    "trailers": [
+      {
+        "source": "BsLa-_rbpss",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Comando (Parte 1/2)",
+        "description": "Asi se hizo COMMANDO (Schwarzenegger) PARTE 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "YrSxZVPxCVI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Comando (Parte 2/2)",
+        "description": "Asi se hizo COMMANDO (Schwarzenegger) PARTE 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "mh-QUh69MCg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Commando - Trailer"
+      },
+      {
+        "source": "m264f4tfG2s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "#TBT Trailer"
+      },
+      {
+        "source": "VgDU6sOu334",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Commando (1985) - Trailer HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BsLa-_rbpss",
+        "title": "Making Of — Comando (Parte 1/2)",
+        "description": "Asi se hizo COMMANDO (Schwarzenegger) PARTE 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "YrSxZVPxCVI",
+        "title": "Making Of — Comando (Parte 2/2)",
+        "description": "Asi se hizo COMMANDO (Schwarzenegger) PARTE 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "mh-QUh69MCg",
+        "title": "Commando - Trailer"
+      },
+      {
+        "ytId": "m264f4tfG2s",
+        "title": "#TBT Trailer"
+      },
+      {
+        "ytId": "VgDU6sOu334",
+        "title": "Commando (1985) - Trailer HD 1080p"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0239949",
+    "type": "movie",
+    "name": "Dime que no es verdad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/g42HFWWlAYG5Of9wMOT3QShp57L.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fNb6NSwfv76je5MQp58rvJxvoMU.jpg",
+    "releaseInfo": "2001",
+    "description": "Gilly Noble (Chris Klein) es un tímido muchacho que trabaja en un albergue de animales de una pequeña localidad de Indiana y que se enamora de Jo Wingfield (Heather Graham), una atractiva peluquera. Al mismo tiempo, obsesionado con encontrar a su verdadera madre, contrata a un inepto detective. Todo se viene abajo cuando el detective privado les desvela que la auténtica madre de Gilly es Valdine Wingfield (Sally Field), la madre de Jo.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "4.8",
+    "imdb_id": "tt0239949",
+    "trailers": [
+      {
+        "source": "lrgQjH-3HoQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dime que no es verdad",
+        "description": "Asi se hizo DIME QUE NO ES VERDAD (Making Of subtitulado al español)"
+      },
+      {
+        "source": "MUNSzbk8Duw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Say It Isn't So (2001) Official Trailer # 1 - Chris Klein HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lrgQjH-3HoQ",
+        "title": "Making Of — Dime que no es verdad",
+        "description": "Asi se hizo DIME QUE NO ES VERDAD (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "MUNSzbk8Duw",
+        "title": "Say It Isn't So (2001) Official Trailer # 1 - Chris Klein HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt1028528",
+    "type": "movie",
+    "name": "Death Proof",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7AEMH73JTb0qqAZgMj5orBGLUrO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qbVCChwbGWDAgsCXKZxyjBrRiWx.jpg",
+    "releaseInfo": "2007",
+    "description": "\"Death Proof\", dirigida por Tarantino, gira en torno a un psicópata de la carretera llamado Especialista Mike, un asesino en serie que va aniquilando a sus víctimas, siempre chicas jóvenes, con su coche de especialista \"a prueba de muerte\".",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt1028528",
+    "trailers": [
+      {
+        "source": "JgtLwZwbABA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Death Proof",
+        "description": "Asi se hizo DEATH PROOF (Making Of subtitulado en español)"
+      },
+      {
+        "source": "YOBrMk1LaiE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Death Proof"
+      },
+      {
+        "source": "qXRJsPV9UUY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Well Pam, Which Way You Going"
+      },
+      {
+        "source": "EAPy76vxF5s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Death Proof (2007) TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JgtLwZwbABA",
+        "title": "Making Of — Death Proof",
+        "description": "Asi se hizo DEATH PROOF (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "YOBrMk1LaiE",
+        "title": "TRAILER Death Proof"
+      },
+      {
+        "ytId": "qXRJsPV9UUY",
+        "title": "Well Pam, Which Way You Going"
+      },
+      {
+        "ytId": "EAPy76vxF5s",
+        "title": "Death Proof (2007) TRAILER"
+      }
+    ]
+  }
+}

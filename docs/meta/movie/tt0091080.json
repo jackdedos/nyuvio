@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0091080",
+    "type": "movie",
+    "name": "Viernes 13. 6ª parte: Jason vive",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/l9RFv2Ulev2lpnQVDHEcTVFon7v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/93tvkTtV6tQQiYhxhij9tuODNOq.jpg",
+    "releaseInfo": "1986",
+    "description": "De pequeño logró hacer algo que supuso el fin de cuantos lo intentaron: mató a Jason Vorhees, el terrible criminal que aterrorizó a los habitantes de Cristal Lake. Y ahora, años más tarde, Tommy se siente atormentado por el miedo de que no esté realmente muerto. Así que Tommy y un amigo van al cementerio y excavan la tumba de Jason. Desgraciadamente para Tommy (y más aún para su amigo), en lugar de encontrar un cadáver descomponiéndose, descubren que Jason se ha conservado a la perfección",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0091080",
+    "trailers": [
+      {
+        "source": "TDY_h4IxHKA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13. 6ª parte: Jason vive (Parte 6, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 6 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "4ETsQHtUqcs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "NmhB0AbdiM0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Camp Blood"
+      },
+      {
+        "source": "KSNKBYvrsk4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Prayer"
+      },
+      {
+        "source": "pFJrR6OW3c4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jason Lives"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TDY_h4IxHKA",
+        "title": "Making Of — Viernes 13. 6ª parte: Jason vive (Parte 6, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 6 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "4ETsQHtUqcs",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "NmhB0AbdiM0",
+        "title": "Camp Blood"
+      },
+      {
+        "ytId": "KSNKBYvrsk4",
+        "title": "The Prayer"
+      },
+      {
+        "ytId": "pFJrR6OW3c4",
+        "title": "Jason Lives"
+      }
+    ]
+  }
+}

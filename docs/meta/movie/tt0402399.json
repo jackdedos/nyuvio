@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0402399",
+    "type": "movie",
+    "name": "El nuevo mundo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AloFW4KnDYNlH9WOFmJUZusSORh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o93a6StbLWPV3iV9ZO0pG4uO0gI.jpg",
+    "releaseInfo": "2005",
+    "description": "Ambientada en la América colonial, a principios de siglo XVII, \"El nuevo mundo\" es una aventura épica sobre el encuentro de las culturas europea y nativa americana durante la creación de la colonia Jamestown en 1607. Inspirada en la leyenda de John Smith y Pocahontas, un ambicioso colonizador y una apasionada nativa de alto linaje que se encuentran divididos entre sus deberes y sus sentimientos.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0402399",
+    "trailers": [
+      {
+        "source": "30TEP7SBT2Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El nuevo mundo",
+        "description": "Asi se hizo EL NUEVO MUNDO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "i2LdlqW26zc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The New World (2005) Official Trailer - Terrence Malick, Colin Farrell Movie HD"
+      },
+      {
+        "source": "wVUBBW4ALD0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The New World - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "30TEP7SBT2Y",
+        "title": "Making Of — El nuevo mundo",
+        "description": "Asi se hizo EL NUEVO MUNDO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "i2LdlqW26zc",
+        "title": "The New World (2005) Official Trailer - Terrence Malick, Colin Farrell Movie HD"
+      },
+      {
+        "ytId": "wVUBBW4ALD0",
+        "title": "The New World - Trailer"
+      }
+    ]
+  }
+}

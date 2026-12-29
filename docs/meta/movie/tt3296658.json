@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt3296658",
+    "type": "movie",
+    "name": "Rams (El valle de los carneros)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wKGl5eCjYqyIk817qvjT92NO0DI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eAgKvahrg6EY521kEA11GwGvjY2.jpg",
+    "releaseInfo": "2015",
+    "description": "En un remoto valle de Islandia, dos hermanos que no se hablan desde hace más de cuarenta años deberán unir fuerzas para salvar su bien más preciado: su rebaño de carneros.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt3296658",
+    "trailers": [
+      {
+        "source": "OPvIKkVlOIM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rams (El valle de los carneros) (Entrevistas)",
+        "description": "Asi se hizo RAMS : EL VALLE DE LOS CARNEROS (Entrevista subtitulada al español)"
+      },
+      {
+        "source": "SWOFWaltGRw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Rams / Hrútar by Grímur Hákonarson - Trailer - Un Cannes Certain Regard 2015 winner"
+      },
+      {
+        "source": "CNhvKi2fYbk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "SADRDD38zts",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rams Official Trailer 1 (2016) - Icelandic Drama HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OPvIKkVlOIM",
+        "title": "Making Of — Rams (El valle de los carneros) (Entrevistas)",
+        "description": "Asi se hizo RAMS : EL VALLE DE LOS CARNEROS (Entrevista subtitulada al español)"
+      },
+      {
+        "ytId": "SWOFWaltGRw",
+        "title": "Rams / Hrútar by Grímur Hákonarson - Trailer - Un Cannes Certain Regard 2015 winner"
+      },
+      {
+        "ytId": "CNhvKi2fYbk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "SADRDD38zts",
+        "title": "Rams Official Trailer 1 (2016) - Icelandic Drama HD"
+      }
+    ]
+  }
+}

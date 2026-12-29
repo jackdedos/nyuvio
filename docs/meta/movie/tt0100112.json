@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0100112",
+    "type": "movie",
+    "name": "El marido de la peluquera",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/trB1SKrR9xml9rUQqEguvvajO6w.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lN4P0OJTgVh4LC7zPkY2vie2jK8.jpg",
+    "releaseInfo": "1990",
+    "description": "Antonine (Jean Rochefort) ha crecido con una secreta pasión: casarse con una peluquera. Ya en la madurez su deseo se hace realidad: se une en matrimonio a una bellísima peluquera (Anna Galiena). La pareja comparte una felicidad perfecta, y su vida es un idilio permanente tan sólo comparable a un sueño.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0100112",
+    "trailers": [
+      {
+        "source": "BdUMhYYBJ_Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El marido de la peluquera (Entrevistas)",
+        "description": "Asi se hizo EL MARIDO DE LA PELUQUERA (Entrevista a Patrice Leconte subtitulada al español)"
+      },
+      {
+        "source": "NCeLfMsOy0Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Hairdresser's Husband"
+      },
+      {
+        "source": "iElqiJbqaIU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Hairdresser's Husband; Le mari de la coiffeuse Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BdUMhYYBJ_Q",
+        "title": "Making Of — El marido de la peluquera (Entrevistas)",
+        "description": "Asi se hizo EL MARIDO DE LA PELUQUERA (Entrevista a Patrice Leconte subtitulada al español)"
+      },
+      {
+        "ytId": "NCeLfMsOy0Y",
+        "title": "The Hairdresser's Husband"
+      },
+      {
+        "ytId": "iElqiJbqaIU",
+        "title": "The Hairdresser's Husband; Le mari de la coiffeuse Trailer HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0230030",
+    "type": "movie",
+    "name": "Al diablo con el diablo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5GJnnmOOCzbdxf2UN9bATM9ZFIg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aovcN2yyeWCymB6uAY3DMkVxZeY.jpg",
+    "releaseInfo": "2000",
+    "description": "Elliot es un asesor informático lleno de buenas intenciones, pero un auténtico desastre a la hora de hacer amigos, que cae perdidamente enamorado de Alison, una compañera de trabajo que ni siquiera sabe que él existe. Desesperado por conquistarla, vende su alma al Diablo a cambio de siete deseos.",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0230030",
+    "trailers": [
+      {
+        "source": "FLYZ41W_Uho",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Al diablo con el diablo",
+        "description": "Asi se hizo AL DIABLO CON EL DIABLO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "tjCUxFY01_A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "AL DIABLO CON EL DIABLO - Tráiler Español [VHS][2000]"
+      },
+      {
+        "source": "tDEfT9q07Ig",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bedazzled (2000), 35mm film trailer, flat 1.62 ratio"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FLYZ41W_Uho",
+        "title": "Making Of — Al diablo con el diablo",
+        "description": "Asi se hizo AL DIABLO CON EL DIABLO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "tjCUxFY01_A",
+        "title": "AL DIABLO CON EL DIABLO - Tráiler Español [VHS][2000]"
+      },
+      {
+        "ytId": "tDEfT9q07Ig",
+        "title": "Bedazzled (2000), 35mm film trailer, flat 1.62 ratio"
+      }
+    ]
+  }
+}

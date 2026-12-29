@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0078935",
+    "type": "movie",
+    "name": "Holocausto caníbal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r7JBDaxsU0Uw1liRjDpv3e4xpXF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fhPSg2a8tuGfTv3vohoOgRLFhQG.jpg",
+    "releaseInfo": "1980",
+    "description": "Cuatro jóvenes documentalistas se adentran en la selva amazónica (América del Sur) para realizar un reportaje sobre las tribus que habitan en esa región, de las que se dice que todavía practican el canibalismo. Debido a la desaparición de los reporteros, dos meses después un grupo de rescate es enviado para averiguar qué ha sido de ellos; lo único que encuentran es el material filmado sobre su terrible fin.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0078935",
+    "trailers": [
+      {
+        "source": "0FGTouvq4z0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Holocausto caníbal",
+        "description": "Asi se hizo HOLOCAUSTO CANIBAL (Making Of subtitulado en español)"
+      },
+      {
+        "source": "UeMM73ZTBGg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Invitation To Dinner"
+      },
+      {
+        "source": "cZ-Xp6VC7RQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Cannibal Holocaust (1980) - Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0FGTouvq4z0",
+        "title": "Making Of — Holocausto caníbal",
+        "description": "Asi se hizo HOLOCAUSTO CANIBAL (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "UeMM73ZTBGg",
+        "title": "Invitation To Dinner"
+      },
+      {
+        "ytId": "cZ-Xp6VC7RQ",
+        "title": "Cannibal Holocaust (1980) - Theatrical Trailer"
+      }
+    ]
+  }
+}

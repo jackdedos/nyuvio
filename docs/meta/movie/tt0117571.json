@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0117571",
+    "type": "movie",
+    "name": "Scream. Vigila quién llama",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pO39MWOrEmJYthKyWT79BYCVRrO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4w6nQYAY0eb7B0VVRDXilXcgAUV.jpg",
+    "releaseInfo": "1996",
+    "description": "Sidney Prescott, una adolescente de la pequeña comunidad de Woodsboro, se convierte en el objetivo de un misterioso asesino en serie. Una reportera de un canal de noticias, Gale Weathers, que cubrió el asesinato un año atrás de la madre de Sidney, cubre ahora estos asesinatos, además ha escrito un libro en el que defiende al supuesto asesino de Maureen, Cotton Weary, que va a ir a la cámara de gas, alegando que cayó en una trampa, lo que hace reavivar la polémica. Los crímenes dejan de ser aislados y continúan los asesinatos. Ahora Sidney, su novio y sus amigos están en peligro, ya que el asesino quiere revivir lo sucedido un año atrás con Maureen Prescott, pero esta vez con su hija.",
+    "genres": [
+      "Crimen",
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0117571",
+    "trailers": [
+      {
+        "source": "fEQ4a_iFDi4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scream. Vigila quién llama",
+        "description": "Asi se hizo SCREAM (Making Of subtitulado al español)"
+      },
+      {
+        "source": "0-zoiOxFA_M",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SCREAM   Tráiler Español videoclub"
+      },
+      {
+        "source": "U0LETmDvuXc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "i3J6ACKQ7K0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "xp2bBssSvJ4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "25th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fEQ4a_iFDi4",
+        "title": "Making Of — Scream. Vigila quién llama",
+        "description": "Asi se hizo SCREAM (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "0-zoiOxFA_M",
+        "title": "SCREAM   Tráiler Español videoclub"
+      },
+      {
+        "ytId": "U0LETmDvuXc",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "i3J6ACKQ7K0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "xp2bBssSvJ4",
+        "title": "25th Anniversary Spot"
+      }
+    ]
+  }
+}

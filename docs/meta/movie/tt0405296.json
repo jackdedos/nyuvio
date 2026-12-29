@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0405296",
+    "type": "movie",
+    "name": "A Scanner Darkly (Una mirada en la oscuridad)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xHB6cPkNYZyZtAIxmWA3PGgwxGh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8e6wpVNmlP2rIwJ1iGCYjicQz7T.jpg",
+    "releaseInfo": "2006",
+    "description": "En el Condado de Orange, en California, en un futuro donde América ha perdido la batalla contra las drogas, un policía de incógnito (Reeves) recibe la orden de espiar a sus amigos... Al igual que ya hizo en la aclamada \"Waking Life\", Richard Linklater mezcla animación y personajes reales, como en una novela gráfica, para llevar a cabo esta adaptación de la historia de Philip K. Dick.",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0405296",
+    "trailers": [
+      {
+        "source": "MO2yfqecRfc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — A Scanner Darkly (Una mirada en la oscuridad)",
+        "description": "Creando la rotoscopia de A SCANNER DARKLY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "l1-xKcf9Q4s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "VUB4s-bHHoQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MO2yfqecRfc",
+        "title": "Making Of — A Scanner Darkly (Una mirada en la oscuridad)",
+        "description": "Creando la rotoscopia de A SCANNER DARKLY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "l1-xKcf9Q4s",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "VUB4s-bHHoQ",
+        "title": "Original Theatrical Teaser Trailer"
+      }
+    ]
+  }
+}

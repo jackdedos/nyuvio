@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0352520",
+    "type": "movie",
+    "name": "Llámame Peter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5y0QcEx2lGUrlfm6FbTdPEUXE0O.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lD6JhXP1MGeRNdkdTpid1ClfiIS.jpg",
+    "releaseInfo": "2004",
+    "description": "La turbulenta vida personal y profesional del actor Peter Sellers (1925-1980), desde sus inicios como intérprete cómico en la radio hasta su gran éxito en el cine como uno de los mejores comediantes de todos los tiempos; un artista obsesivo tan dedicado a su trabajo que descuidó a sus seres queridos y sacrificó parte de su propia personalidad para crear de manera convincente la de sus muchos memorables personajes.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0352520",
+    "trailers": [
+      {
+        "source": "wscIVgVjwTA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Llámame Peter (Entrevistas)",
+        "description": "Asi se hizo LLAMAME PETER (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "m9pBWtZHV1o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "KTpYMnotp4k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Life And Death of Peter Sellers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wscIVgVjwTA",
+        "title": "Making Of — Llámame Peter (Entrevistas)",
+        "description": "Asi se hizo LLAMAME PETER (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "m9pBWtZHV1o",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "KTpYMnotp4k",
+        "title": "The Life And Death of Peter Sellers"
+      }
+    ]
+  }
+}

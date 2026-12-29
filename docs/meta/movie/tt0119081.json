@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "id": "tt0119081",
+    "type": "movie",
+    "name": "Horizonte Final",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p0TgEBfbOgWP6xZgSt2T7Ee78vx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nByMcYBhChTs2TF9fEFcTSsjme5.jpg",
+    "releaseInfo": "1997",
+    "description": "En el año 2047 una nave de rescate, la \"Lewis & Clark\", es enviada a investigar la misteriosa reaparición en la órbita de Neptuno de una nave experimental, la \"Horizonte Final\", desaparecida años antes junto a toda su tripulación. En el año 2040 la nave \"Horizonte Final\" fue lanzada al espacio para investigar los confines del universo, pero desapareció sin dejar rastro. Sucesos extraños comienzan a ocurrir a bordo mientras la misión de rescate intenta averiguar cuál ha sido el destino de los desaparecidos...",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Misterio"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0119081",
+    "trailers": [
+      {
+        "source": "00Grp7m9xSA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Horizonte Final (Parte 1/4)",
+        "description": "Asi se hizo HORIZONTE FINAL (EVENT HORIZON) (Making Of subtitulado al español) PARTE 1/4"
+      },
+      {
+        "source": "k_QwQfd75aY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Horizonte Final (Parte 2/4)",
+        "description": "Asi se hizo HORIZONTE FINAL (EVENT HORIZON) (Making Of subtitulado al español) PARTE 2/4"
+      },
+      {
+        "source": "d2cYsqk2OnI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Horizonte Final (Parte 3/4)",
+        "description": "Asi se hizo HORIZONTE FINAL (EVENT HORIZON) (Making Of subtitulado al español) PARTE 3/4"
+      },
+      {
+        "source": "XngL4lR1LTY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Horizonte Final (Parte 4/4)",
+        "description": "Asi se hizo HORIZONTE FINAL (EVENT HORIZON) (Making Of subtitulado al español) PARTE 4/4"
+      },
+      {
+        "source": "Ix9CHnOo94k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Event Horizon - Trailer"
+      },
+      {
+        "source": "akirNvE4EKQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Event Horizon ≣ 1997 ≣ Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "00Grp7m9xSA",
+        "title": "Making Of — Horizonte Final (Parte 1/4)",
+        "description": "Asi se hizo HORIZONTE FINAL (EVENT HORIZON) (Making Of subtitulado al español) PARTE 1/4"
+      },
+      {
+        "ytId": "k_QwQfd75aY",
+        "title": "Making Of — Horizonte Final (Parte 2/4)",
+        "description": "Asi se hizo HORIZONTE FINAL (EVENT HORIZON) (Making Of subtitulado al español) PARTE 2/4"
+      },
+      {
+        "ytId": "d2cYsqk2OnI",
+        "title": "Making Of — Horizonte Final (Parte 3/4)",
+        "description": "Asi se hizo HORIZONTE FINAL (EVENT HORIZON) (Making Of subtitulado al español) PARTE 3/4"
+      },
+      {
+        "ytId": "XngL4lR1LTY",
+        "title": "Making Of — Horizonte Final (Parte 4/4)",
+        "description": "Asi se hizo HORIZONTE FINAL (EVENT HORIZON) (Making Of subtitulado al español) PARTE 4/4"
+      },
+      {
+        "ytId": "Ix9CHnOo94k",
+        "title": "Event Horizon - Trailer"
+      },
+      {
+        "ytId": "akirNvE4EKQ",
+        "title": "Event Horizon ≣ 1997 ≣ Trailer #1"
+      }
+    ]
+  }
+}

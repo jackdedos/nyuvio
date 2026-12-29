@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt9812474",
+    "type": "movie",
+    "name": "Lamb",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dQ9TOgcTpVuhEwXEyS2OOaPZndG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/96uOMED23ZLBtb0HQQ5Urr3qMRp.jpg",
+    "releaseInfo": "2021",
+    "description": "Una pareja islandesa vive con su rebaño de ovejas en una hermosa pero remota granja. Cuando descubren un misterioso recién nacido en su tierra, deciden quedárselo y criarlo como propio. Este acontecimiento inesperado, y la perspectiva de una nueva familia, les trae mucha alegría antes de destruirlos en última instancia.",
+    "genres": [
+      "Drama",
+      "Fantasía",
+      "Terror"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt9812474",
+    "trailers": [
+      {
+        "source": "Y2ey_edrsAM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lamb",
+        "description": "Storyboard y bocetos de LAMB"
+      },
+      {
+        "source": "o7inbBuT6z8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "TJ_KwwNf-GE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "hnEwJKVWjFM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "3uX4OshOss0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "International Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Y2ey_edrsAM",
+        "title": "Making Of — Lamb",
+        "description": "Storyboard y bocetos de LAMB"
+      },
+      {
+        "ytId": "o7inbBuT6z8",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "TJ_KwwNf-GE",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "hnEwJKVWjFM",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "3uX4OshOss0",
+        "title": "International Teaser"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1125849",
+    "type": "movie",
+    "name": "El luchador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hQpBhEHCFNYgakxpP6pAVB2k3fp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wcJmFsz8RqIhozMwvU81hreTX4i.jpg",
+    "releaseInfo": "2008",
+    "description": "Randy \"The Ram\" Robinson (Mickey Rourke) es un luchador profesional de wrestling que, tras haber sido una estrella en la década de los ochenta, trata de continuar su carrera en el circuito independiente, combatiendo en cuadriláteros de tercera categoría. Cuando se da cuenta de que los brutales golpes que ha recibido a lo largo de su carrera le empiezan a pasar factura, decide poner un poco de orden en su vida: intenta acercarse a Stephanie, la hija que abandonó (Evan Rachel Wood) y trata de superar la soledad con su amor por Cassidy, una streaper (Marisa Tomei).",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt1125849",
+    "trailers": [
+      {
+        "source": "KZwcnqdJgyM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El luchador",
+        "description": "Asi se hizo EL LUCHADOR (THE WRESTLER) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "qjhGZhRJ3j0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      },
+      {
+        "source": "61-GFxjTyV0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "MZWoD9roSBA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "THE WRESTLER film clip #4-\"Just One Beer\""
+      },
+      {
+        "source": "x_y5Al_VX3s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "THE WRESTLER film clip #5-\"The Thrift Shop\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KZwcnqdJgyM",
+        "title": "Making Of — El luchador",
+        "description": "Asi se hizo EL LUCHADOR (THE WRESTLER) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "qjhGZhRJ3j0",
+        "title": "UK Trailer"
+      },
+      {
+        "ytId": "61-GFxjTyV0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "MZWoD9roSBA",
+        "title": "THE WRESTLER film clip #4-\"Just One Beer\""
+      },
+      {
+        "ytId": "x_y5Al_VX3s",
+        "title": "THE WRESTLER film clip #5-\"The Thrift Shop\""
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt1166810",
+    "type": "movie",
+    "name": "Gordos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/50PWvVJXnuZaOCthrdml01KPao.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/v0CBdiZ5riqcJjvaR8oEE4Zxi2v.jpg",
+    "releaseInfo": "2009",
+    "description": "Comedia dramática sobre los excesos y las carencias de la vida. Los complejos, las fobias, las obsesiones, los traumas, los errores, los miedos, la culpa, los deseos, las ilusiones, los retos, los compromisos, las metas, las relaciones, el amor, el sexo, la salud, la familia... La supervivencia, en el más amplio y orondo sentido de la palabra. \"Gordos\" es una historia coral que gira en torno a una terapia de grupo, de gente con problemas relacionados con la obesidad.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1166810",
+    "trailers": [
+      {
+        "source": "BJPITOSFNNk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gordos",
+        "description": "¿Cómo engordó Antonio de la Torre para hacer la pelicula GORDOS?"
+      },
+      {
+        "source": "Fa0NAfhSn14",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Gordos - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BJPITOSFNNk",
+        "title": "Making Of — Gordos",
+        "description": "¿Cómo engordó Antonio de la Torre para hacer la pelicula GORDOS?"
+      },
+      {
+        "ytId": "Fa0NAfhSn14",
+        "title": "Gordos - Trailer"
+      }
+    ]
+  }
+}

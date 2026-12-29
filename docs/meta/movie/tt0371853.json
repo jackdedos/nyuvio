@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0371853",
+    "type": "movie",
+    "name": "La monja",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pNJzVDTgr0ihebEaQU4xlxc2VT5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xh1Xjiu7Q0ORz3DbJjlwfC2KwVM.jpg",
+    "releaseInfo": "2005",
+    "description": "Narra la historia de seis jóvenes internas en un siniestro colegio que pasan sus días atemorizadas por una temible monja. Un horrible secreto que traumatizará a las jóvenes reaparecerá 17 años más tarde, tras una serie de asesinatos que las reunirá para revivir juntas su oscuro pasado.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0371853",
+    "trailers": [
+      {
+        "source": "tN_W1zUPpXc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La monja",
+        "description": "Asi se hizo LA MONJA (2005) de Fantastic Factory (Making Of subtitulado al español)"
+      },
+      {
+        "source": "hZEXyfKmYHg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Nun - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tN_W1zUPpXc",
+        "title": "Making Of — La monja",
+        "description": "Asi se hizo LA MONJA (2005) de Fantastic Factory (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "hZEXyfKmYHg",
+        "title": "The Nun - Trailer"
+      }
+    ]
+  }
+}

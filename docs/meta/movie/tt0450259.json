@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0450259",
+    "type": "movie",
+    "name": "Diamante de sangre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dBuTvhQgbsoWEOGh50Bkf5qB58g.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qrAwMckxNbnEdINi0aYU0608XMy.jpg",
+    "releaseInfo": "2006",
+    "description": "Con el caos y la guerra civil que en los años 90 envolvió Sierra Leona como telón de fondo, \"Diamante de sangre\" es la historia de Danny Archer, un ex mercenario sudafricano, y Solomon Vandy, un pescador de Mende. Ambos hombres son africanos, pero sus historias y sus circunstancias son completamente diferentes. Sus destinos se unen en la búsqueda conjunta para recuperar un diamante rosa, poco común, que puede transformar sus vidas. Mientras se halla en prisión por contrabando, Archer se entera de que Solomon, quien fue separado de su familia y obligado a trabajar en las minas de diamantes, ha encontrado y escondido la extraordinaria piedra sin pulir. Con la ayuda de Maddy Bowen, una periodista americana cuyo idealismo se ve atenuado por una profunda relación con Archer, los dos hombres emprenden un viaje por territorio rebelde.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0450259",
+    "trailers": [
+      {
+        "source": "o-rJyUya2d8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Diamante de sangre",
+        "description": "Asi se hizo DIAMANTE DE SANGRE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "q8r_IE386DU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler español de \"Diamante de sangre\" (Blood diamond)"
+      },
+      {
+        "source": "stEtrTrDlrw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blood Diamond (2006) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "o-rJyUya2d8",
+        "title": "Making Of — Diamante de sangre",
+        "description": "Asi se hizo DIAMANTE DE SANGRE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "q8r_IE386DU",
+        "title": "Tráiler español de \"Diamante de sangre\" (Blood diamond)"
+      },
+      {
+        "ytId": "stEtrTrDlrw",
+        "title": "Blood Diamond (2006) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

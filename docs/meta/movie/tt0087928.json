@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0087928",
+    "type": "movie",
+    "name": "Loca academia de policía",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wmphZLnqARmCvjFvYkBAMhlsmNl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6qAYgsvnH4wUS9fAcrxUvUtCM6x.jpg",
+    "releaseInfo": "1984",
+    "description": "En la academia de policía están a punto de finalizar sus pruebas preparatorias para el cuerpo un numeroso grupo de veteranos. Durante un tiempo, coinciden con los novatos de nuevo ingreso, que serán el centro de un montón de bromas que muchas veces se lo harán pasar muy mal.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0087928",
+    "trailers": [
+      {
+        "source": "QxFKfaJI1LA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Loca academia de policía (Parte 1/2)",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "kBh2k5HPrmQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Loca academia de policía (Parte 2/2)",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "725QU19eHWI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 1"
+      },
+      {
+        "source": "K_qhM2Ms5E8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Riot Begins"
+      },
+      {
+        "source": "x5XxEo-Vha0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Police Academy (1984) - Official Trailer | Classic Comedy"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QxFKfaJI1LA",
+        "title": "Making Of — Loca academia de policía (Parte 1/2)",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "kBh2k5HPrmQ",
+        "title": "Making Of — Loca academia de policía (Parte 2/2)",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "725QU19eHWI",
+        "title": "Trailer 1"
+      },
+      {
+        "ytId": "K_qhM2Ms5E8",
+        "title": "The Riot Begins"
+      },
+      {
+        "ytId": "x5XxEo-Vha0",
+        "title": "Police Academy (1984) - Official Trailer | Classic Comedy"
+      }
+    ]
+  }
+}

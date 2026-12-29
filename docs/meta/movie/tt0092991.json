@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0092991",
+    "type": "movie",
+    "name": "Terroríficamente muertos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d4o4F8n0brc2vrpZBTvVFgB2Kk8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j1CqN4ypo3lFJJA5C7mYJzBaXoL.jpg",
+    "releaseInfo": "1987",
+    "description": "El bueno de Ash se dispone a pasar un fin de semana en el bosque con su novia. Pero todo se va al traste cuando repoducen una cinta en la que un profesor había grabado varios pasajes del Necronomicom, el Libro de los Muertos. El hechizo convoca a una fuerza demoniaca que convierte a la compañera de Ash en un monstruo ávido de carne. Ahora él y varios compañeros se disponen a pasar una noche en una cabaña en medio del bosque, con un demonio en casa.",
+    "genres": [
+      "Terror",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0092991",
+    "trailers": [
+      {
+        "source": "qXioeuSVlJg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Terroríficamente muertos",
+        "description": "Asi se hizo EVIL DEAD 2 : TERRORIFICAMENTE MUERTOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "s7WNgzilRBw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Restoration Trailer"
+      },
+      {
+        "source": "cYAAez6kj3E",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ash Defeats The Kandarian Demon"
+      },
+      {
+        "source": "8aT434anspE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "5YXpxUF0Lzg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ash is Possessed Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qXioeuSVlJg",
+        "title": "Making Of — Terroríficamente muertos",
+        "description": "Asi se hizo EVIL DEAD 2 : TERRORIFICAMENTE MUERTOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "s7WNgzilRBw",
+        "title": "Restoration Trailer"
+      },
+      {
+        "ytId": "cYAAez6kj3E",
+        "title": "Ash Defeats The Kandarian Demon"
+      },
+      {
+        "ytId": "8aT434anspE",
+        "title": "Clip"
+      },
+      {
+        "ytId": "5YXpxUF0Lzg",
+        "title": "Ash is Possessed Clip"
+      }
+    ]
+  }
+}

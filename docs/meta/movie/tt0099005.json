@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0099005",
+    "type": "movie",
+    "name": "Air America",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wHWDwVlsk2y2FBEG0tyYtdMG5Zz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8Hxzj5RLOMpcb4IzAvCRCgrqXZX.jpg",
+    "releaseInfo": "1990",
+    "description": "En 1969, un grupo de pilotos de Air America, la línea aérea de la CIA durante la guerra de Vietnam, participa en misiones que llenarán los bolsillos de los militares subvienamitas. A cambio, el gobierno norteamericano recibirá ayuda para frenar el avance comunista.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0099005",
+    "trailers": [
+      {
+        "source": "P2lX63Gy6B0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Air America",
+        "description": "Asi se hizo AIR AMERICA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "spsxCrPDCi4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Restoration Trailer"
+      },
+      {
+        "source": "R7tu_nlXCcY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Goj3RGld4mI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Air America Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "P2lX63Gy6B0",
+        "title": "Making Of — Air America",
+        "description": "Asi se hizo AIR AMERICA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "spsxCrPDCi4",
+        "title": "Official 4K Restoration Trailer"
+      },
+      {
+        "ytId": "R7tu_nlXCcY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Goj3RGld4mI",
+        "title": "Air America Trailer"
+      }
+    ]
+  }
+}

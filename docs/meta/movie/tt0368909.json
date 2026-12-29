@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0368909",
+    "type": "movie",
+    "name": "Ong Bak: El guerrero Muay Thai",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/srhQeDr0n53IV5xAfee4xwJMSPr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/A7WpMBH6N1T0pPIEXsq9w4tu0oB.jpg",
+    "releaseInfo": "2003",
+    "description": "Ong Bak es una estatua legendaria de Buda que se halla en el templo de Nong Para-du, en la Tailandia rural. Los aldeanos creen que los poderes mágicos de Ong Bak les protegen de todo mal. Un despiadado gánster roba la cabeza del buda dejando al pueblo totalmente desprotegido. Sus habitantes buscarán a un guerrero para recuperar el buda y enfrentarse a la banda de gánsters, encontrando a Ting, un huérfano criado en el templo, y alumno de Pra Kru, un amable monje, experto en el ancestral arte del Muay Thai: “Las Nueve Armas Corporales\".",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0368909",
+    "trailers": [
+      {
+        "source": "2Y_cYqfhPac",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ong Bak: El guerrero Muay Thai (Parte 1/2, Doblado)",
+        "description": "Asi se hizo ONG BAK : EL GUERRERO MUAY THAI Parte 1/2 (Making Of con doblaje en castellano)"
+      },
+      {
+        "source": "kIb1wb7IIJU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ong Bak: El guerrero Muay Thai (Parte 2/2, Doblado)",
+        "description": "Asi se hizo ONG BAK : EL GUERRERO MUAY THAI Parte 2/2 (Making Of con doblaje en castellano)"
+      },
+      {
+        "source": "b0ce8X8v2ro",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Ong-Bak: El Guerrero Muay Thai - Tráiler VE"
+      },
+      {
+        "source": "nTBm1FGTBps",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ตัวอย่าง องค์บาก (Official Trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2Y_cYqfhPac",
+        "title": "Making Of — Ong Bak: El guerrero Muay Thai (Parte 1/2, Doblado)",
+        "description": "Asi se hizo ONG BAK : EL GUERRERO MUAY THAI Parte 1/2 (Making Of con doblaje en castellano)"
+      },
+      {
+        "ytId": "kIb1wb7IIJU",
+        "title": "Making Of — Ong Bak: El guerrero Muay Thai (Parte 2/2, Doblado)",
+        "description": "Asi se hizo ONG BAK : EL GUERRERO MUAY THAI Parte 2/2 (Making Of con doblaje en castellano)"
+      },
+      {
+        "ytId": "b0ce8X8v2ro",
+        "title": "Ong-Bak: El Guerrero Muay Thai - Tráiler VE"
+      },
+      {
+        "ytId": "nTBm1FGTBps",
+        "title": "ตัวอย่าง องค์บาก (Official Trailer)"
+      }
+    ]
+  }
+}

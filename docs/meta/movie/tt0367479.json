@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0367479",
+    "type": "movie",
+    "name": "El gran golpe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/WsRuXQxIUATdhHCyCJl7EvI4BT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4aPNUEIcXK7ISOV6qiQpTekGQez.jpg",
+    "releaseInfo": "2004",
+    "description": "Max Burdett (Pierce Brosnan) es un ladrón retirado que vive tranquilamente en una isla paradisíaca. Todo cambiará cuando un antiguo agente del FBI conocido suyo, le diga que hay rumores de que va a volver a su antiguo trabajo robando un gran diamante, lo que acabará complicándole su pacífica vida.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0367479",
+    "trailers": [
+      {
+        "source": "qwI91gUyllo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El gran golpe",
+        "description": "Dia a dia en el rodaje de EL GRAN GOLPE (2004) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ZLOwRK2rKJY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "After The Sunset Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qwI91gUyllo",
+        "title": "Making Of — El gran golpe",
+        "description": "Dia a dia en el rodaje de EL GRAN GOLPE (2004) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ZLOwRK2rKJY",
+        "title": "After The Sunset Trailer"
+      }
+    ]
+  }
+}

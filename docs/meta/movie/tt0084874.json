@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0084874",
+    "type": "movie",
+    "name": "Volver a empezar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v1KY4B6lEyos8Zh28hmr2NKNPMp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wf2DfT6vJ1VPGmNRCPbuBFlbZa2.jpg",
+    "releaseInfo": "1982",
+    "description": "En 1981 el famoso escritor Antonio Miguel Albajara (Antonio Ferrandis) llega a Gijón, su ciudad natal, procedente de Estocolmo, donde acaba de recibir el premio Nobel de literatura. Durante cuarenta años ha sido profesor de Literatura Medieval en la prestigiosa Universidad de Berkeley (California), donde ha alternado su labor docente con la producción literaria que le ha dado fama mundial.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0084874",
+    "trailers": [
+      {
+        "source": "q7BUf-twKx8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Volver a empezar",
+        "description": "20 años después de VOLVER A EMPEZAR (Making Of en castellano)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "q7BUf-twKx8",
+        "title": "Making Of — Volver a empezar",
+        "description": "20 años después de VOLVER A EMPEZAR (Making Of en castellano)"
+      }
+    ]
+  }
+}

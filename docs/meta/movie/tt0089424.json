@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0089424",
+    "type": "movie",
+    "name": "El beso de la mujer araña",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rHFlpEb1XxCsz5kHE59q8UAdknv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sQSKR3iDCtayRTN2Nr9LiRYy6TT.jpg",
+    "releaseInfo": "1985",
+    "description": "En una prisión sudamericana, Molina (William Hurt) y Valentín (Raúl Julia), dos compañeros de celda, se cuentan sus respectivas historias. Molina es un homosexual encarcelado por seducir a un menor. Valentín es un revolucionario que no ha olvidado las torturas a las que ha sido sometido durante los interrogatorios.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0089424",
+    "trailers": [
+      {
+        "source": "qKvru0MZi4Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El beso de la mujer araña (Parte 1/2)",
+        "description": "Asi se hizo EL BESO DE LA MUJER ARAÑA - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Mxf2f9oxIjQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El beso de la mujer araña (Parte 2/2)",
+        "description": "Asi se hizo EL BESO DE LA MUJER ARAÑA - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "faiLjJOR_YE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-release Trailer"
+      },
+      {
+        "source": "8ljMaR_hSaU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qKvru0MZi4Q",
+        "title": "Making Of — El beso de la mujer araña (Parte 1/2)",
+        "description": "Asi se hizo EL BESO DE LA MUJER ARAÑA - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Mxf2f9oxIjQ",
+        "title": "Making Of — El beso de la mujer araña (Parte 2/2)",
+        "description": "Asi se hizo EL BESO DE LA MUJER ARAÑA - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "faiLjJOR_YE",
+        "title": "Re-release Trailer"
+      },
+      {
+        "ytId": "8ljMaR_hSaU",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

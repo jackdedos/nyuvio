@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0118158",
+    "type": "movie",
+    "name": "Tormenta blanca",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pU1TIpZr2FrweppIWUPxWjZFaVr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kpVQHZrBLUsB35S1pTbP8apgT5W.jpg",
+    "releaseInfo": "1996",
+    "description": "Trece adolescentes parten durante ocho meses a bordo del \"Albatros\", dirigidos por el capitán Sheldon, un prudente aventurero. Este viaje va a transformarlos de desconocidos en amigos, de rivales en aliados, de chicos en hombres...",
+    "genres": [
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0118158",
+    "trailers": [
+      {
+        "source": "NMcNIO5x2jE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tormenta blanca",
+        "description": "Asi se hizo TORMENTA BLANCA (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "bQiKlj2qI5c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Re-Release Trailer"
+      },
+      {
+        "source": "tw0HN7XXU6M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "White Squall"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NMcNIO5x2jE",
+        "title": "Making Of — Tormenta blanca",
+        "description": "Asi se hizo TORMENTA BLANCA (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "bQiKlj2qI5c",
+        "title": "Official UK Re-Release Trailer"
+      },
+      {
+        "ytId": "tw0HN7XXU6M",
+        "title": "White Squall"
+      }
+    ]
+  }
+}

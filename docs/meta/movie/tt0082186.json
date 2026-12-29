@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0082186",
+    "type": "movie",
+    "name": "Furia de titanes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vYiLMNIuSjRdm9CC858n93TCO5x.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rX42FtLbTQC0936u12pYNeuRGyF.jpg",
+    "releaseInfo": "1981",
+    "description": "Cuando el rey de Argos decide sacrificar a su hija y a su nieto Perseo, Zeus decide salvarlos y arrasar la ciudad. Perseo crece feliz hasta que la diosa Thetis, para vengarse de Zeus, que ha castigado a su hijo Calibos con una horrible deformidad, lo secuestra y lo abandona a su suerte. Al conocer la noticia, Zeus ordena a los demás dioses que ofrezcan a su hijo regalos que le permitan defenderse. Así es como una mañana el héroe encuentra una espada capaz de cortar la piedra, un casco que lo vuelve invisible y un escudo que lo hace invulnerable. Con estas armas se dirige a la ciudad de Joppa, cuya princesa es víctima de una maldición.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0082186",
+    "trailers": [
+      {
+        "source": "fqUQMFWxXJo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Furia de titanes",
+        "description": "Como hizo RAY HARRYHAUSEN el stop-motion de FURIA DE TITANES"
+      },
+      {
+        "source": "uGphRIUYUjI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "IopYAEDa6uU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "WPSB2hghvQM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip - Dioskilos"
+      },
+      {
+        "source": "ojw1sau98Jg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Clash of the Titans (1981) Official Trailer - Laurence Olivier, Harry Hamlin Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fqUQMFWxXJo",
+        "title": "Making Of — Furia de titanes",
+        "description": "Como hizo RAY HARRYHAUSEN el stop-motion de FURIA DE TITANES"
+      },
+      {
+        "ytId": "uGphRIUYUjI",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "IopYAEDa6uU",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "WPSB2hghvQM",
+        "title": "Official Clip - Dioskilos"
+      },
+      {
+        "ytId": "ojw1sau98Jg",
+        "title": "Clash of the Titans (1981) Official Trailer - Laurence Olivier, Harry Hamlin Movie HD"
+      }
+    ]
+  }
+}

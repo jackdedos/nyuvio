@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0387131",
+    "type": "movie",
+    "name": "El jardinero fiel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xXvD4tPCbR5NbnbEMWctJ5ItEfZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ksT0nX66UpCVBdvXiXW1byaZtjo.jpg",
+    "releaseInfo": "2005",
+    "description": "Basada en el Best Seller de espionaje de John le Carré, cuenta la historia de Justin Quayle (Fiennes) un diplomático británico destinado en Kenya cuya mujer es asesinada junto a un hombre sospechoso de ser su amante, un activista defensor de los derechos humanos de la región. Quayle decide entonces investigar los asesinatos, y comienza a descubrir mucho más de lo que esperaba...",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0387131",
+    "trailers": [
+      {
+        "source": "MZZoJz0tepE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El jardinero fiel",
+        "description": "Asi se hizo EL JARDINERO FIEL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "9FycLyDTCWQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "s46ZVIWFVvA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Moment Dr. Lorbeer is Confronted at His Camp"
+      },
+      {
+        "source": "My6_G02JZYw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Justin Believes There Was a Conspiracy Against Tessa"
+      },
+      {
+        "source": "bnO4DATNh2A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tessa Believes That Doctor’s Testing on Patients is Killing Them"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MZZoJz0tepE",
+        "title": "Making Of — El jardinero fiel",
+        "description": "Asi se hizo EL JARDINERO FIEL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "9FycLyDTCWQ",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "s46ZVIWFVvA",
+        "title": "The Moment Dr. Lorbeer is Confronted at His Camp"
+      },
+      {
+        "ytId": "My6_G02JZYw",
+        "title": "Justin Believes There Was a Conspiracy Against Tessa"
+      },
+      {
+        "ytId": "bnO4DATNh2A",
+        "title": "Tessa Believes That Doctor’s Testing on Patients is Killing Them"
+      }
+    ]
+  }
+}

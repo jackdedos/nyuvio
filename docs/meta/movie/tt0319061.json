@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0319061",
+    "type": "movie",
+    "name": "Big Fish",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/m4gYCeV4GfGDw4PpMgU9kFIaNxP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bLqUd0tBvKezDr9MEla7k34i3rp.jpg",
+    "releaseInfo": "2003",
+    "description": "\"Big Fish\" cuenta la historia entre un padre moribundo, Edward Bloom (Albert Finney), y su hijo Will (Ewan McGregor), quien trata de aprender más acerca de su progenitor, reuniendo las distintas historias que este le ha contado. Así, Will recrea su vida en una serie de leyendas y mitos inspirados por los pocos hechos que conoce. Pero a partir del deseo de su madre Sandy, por reunir al padre con su hijo, este comienza a comprender la debacle de su padre. En sus relatos hay viajes alrededor del mundo, y delirios que incluyen gigantes, tornados y brujas.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0319061",
+    "trailers": [
+      {
+        "source": "y8PsYgs1o-Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Big Fish (Parte 1/2)",
+        "description": "Asi se hizo BIG FISH - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "5e9iLfq2CEo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Big Fish (Parte 2/2)",
+        "description": "Asi se hizo BIG FISH - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "T6M-jwyz28U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Big Fish (2003) Original Trailer [FHD]"
+      },
+      {
+        "source": "rX1Lwrt9Bj8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Big Fish ≣ 2003 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "y8PsYgs1o-Q",
+        "title": "Making Of — Big Fish (Parte 1/2)",
+        "description": "Asi se hizo BIG FISH - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "5e9iLfq2CEo",
+        "title": "Making Of — Big Fish (Parte 2/2)",
+        "description": "Asi se hizo BIG FISH - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "T6M-jwyz28U",
+        "title": "Big Fish (2003) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "rX1Lwrt9Bj8",
+        "title": "Big Fish ≣ 2003 ≣ Trailer"
+      }
+    ]
+  }
+}

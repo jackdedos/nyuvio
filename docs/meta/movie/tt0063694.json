@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0063694",
+    "type": "movie",
+    "name": "Thunderbird 6",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1zxO00ycylxZ8lFET5uXNOtBCcE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zuIqNx6rq9mJyMUnNgkO9ygXtW3.jpg",
+    "releaseInfo": "1968",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0063694",
+    "trailers": [
+      {
+        "source": "EDTCHwbbCQ0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Thunderbird 6 (Subtitulado)",
+        "description": "Asi se hizo THUNDERBIRDS 6 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "WD9U-ESWCQ0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Thunderbird 6 (Subtitulado) (2)",
+        "description": "Asi se hizo THUNDERBIRDS : LOS GUARDIANES DEL ESPACIO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "85RtcTzX18Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Thunderbird 6 Official Trailer #1 - Shane Rimmer Movie (1968) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EDTCHwbbCQ0",
+        "title": "Making Of — Thunderbird 6 (Subtitulado)",
+        "description": "Asi se hizo THUNDERBIRDS 6 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "WD9U-ESWCQ0",
+        "title": "Making Of — Thunderbird 6 (Subtitulado) (2)",
+        "description": "Asi se hizo THUNDERBIRDS : LOS GUARDIANES DEL ESPACIO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "85RtcTzX18Y",
+        "title": "Thunderbird 6 Official Trailer #1 - Shane Rimmer Movie (1968) HD"
+      }
+    ]
+  }
+}

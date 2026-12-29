@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0133385",
+    "type": "movie",
+    "name": "Astérix y Obélix contra César",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/16tATLAUhXi0mq7IaqEp2xur5zJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1FxwuCdaMmCEsl3hSlafKRHR8Th.jpg",
+    "releaseInfo": "1999",
+    "description": "La pequeña villa de Astérix y Obelix es el último lugar que queda fuera del control de Roma. Cuando el recaudador de impuestos Claudius Incorruptus no consigue el dinero de sus habitantes, el propio Julio César se acerca al lugar para ver qué hay de especial en ellos. El secreto es una poción mágica preparada por su druida Panoramix les da a todos una fuerza sobrehumana cuando la beben.",
+    "genres": [
+      "Familia",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0133385",
+    "trailers": [
+      {
+        "source": "d43oAcB3XTc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Astérix y Obélix contra César (Entrevistas)",
+        "description": "Entrevistas de ASTERIX Y OBELIX CONTRA EL CESAR + Especial Caiga Quien Caiga (DOBLAJE al español)"
+      },
+      {
+        "source": "ZZtqOvEWxYM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "ASTÉRIX  Y OBÉLIX CONTRA CÉSAR - Tráiler"
+      },
+      {
+        "source": "CdNgs_fl3rI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Asterix and Obelix Take On Caesar (1999 film) – Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d43oAcB3XTc",
+        "title": "Making Of — Astérix y Obélix contra César (Entrevistas)",
+        "description": "Entrevistas de ASTERIX Y OBELIX CONTRA EL CESAR + Especial Caiga Quien Caiga (DOBLAJE al español)"
+      },
+      {
+        "ytId": "ZZtqOvEWxYM",
+        "title": "ASTÉRIX  Y OBÉLIX CONTRA CÉSAR - Tráiler"
+      },
+      {
+        "ytId": "CdNgs_fl3rI",
+        "title": "Asterix and Obelix Take On Caesar (1999 film) – Trailer"
+      }
+    ]
+  }
+}

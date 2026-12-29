@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt2781516",
+    "type": "movie",
+    "name": "WolfCop",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kOhgErWiWKX2yg4xEXfG2yTFti5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hbSUc2PM1UWBP5wefqsms7hAwXA.jpg",
+    "releaseInfo": "2014",
+    "description": "No es extraño para un policía alcohólico como es Lou Garou perder el conocimiento y despertar al día siguiente en un lugar desconocido, pero últimamente los acontecimientos han tomado un giro extraño. Las escenas del crimen que visitan le resulta extrañamente familiares. Además sus sentidos se agudizan, y cuando la luna llena domina la noche, Lou se convierte en un poderoso hombre lobo.",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt2781516",
+    "trailers": [
+      {
+        "source": "spQnKM8gR_c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — WolfCop",
+        "description": "Asi se hizo WOLFCOP (Making Of subtitulado en español)"
+      },
+      {
+        "source": "f_P4C8x9S28",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "WolfCop Official Trailer 1 (2014) - Horror Comedy HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "spQnKM8gR_c",
+        "title": "Making Of — WolfCop",
+        "description": "Asi se hizo WOLFCOP (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "f_P4C8x9S28",
+        "title": "WolfCop Official Trailer 1 (2014) - Horror Comedy HD"
+      }
+    ]
+  }
+}

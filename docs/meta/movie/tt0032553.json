@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "id": "tt0032553",
+    "type": "movie",
+    "name": "El gran dictador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aM2fdyNhsa3UYYCtkm9pGXQ0Q1R.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c8Pi8F1FzpNebtgXcSjC9nWCdSW.jpg",
+    "releaseInfo": "1940",
+    "description": "Un humilde barbero judío tiene un parecido asombroso con el dictador de la nación Tomania, que promete sacar adelante y que culpa a los judíos de la situación del país. El dictador ataca al país fronterizo, pero es confundido con el barbero por sus propios guardias, siendo ingresado en un campo de concentración. Simultáneamente, el pobre barbero es confundido con el dictador...",
+    "genres": [
+      "Comedia",
+      "Bélica"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0032553",
+    "trailers": [
+      {
+        "source": "a8C1zykX1Hs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El gran dictador (Parte 1/3)",
+        "description": "Asi se hizo EL GRAN DICTADOR - Parte 1/3 (Narrador KENNETH BRANAGH) (Subtitulado al español)"
+      },
+      {
+        "source": "dQ5jTELhvdU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El gran dictador (Parte 2/3)",
+        "description": "Asi se hizo EL GRAN DICTADOR - Parte 2/3 (Narrador KENNETH BRANAGH) (Subtitulado al español)"
+      },
+      {
+        "source": "-DiubQQgw8k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El gran dictador (Parte 3/3)",
+        "description": "Asi se hizo EL GRAN DICTADOR - Parte 3/3 (Narrador KENNETH BRANAGH) (Subtitulado al español)"
+      },
+      {
+        "source": "ublghrrh8KA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El gran dictador (Detrás de las cámaras)",
+        "description": "Detrás de las cámaras de EL GRAN DICTADOR (Subtitulado al español)"
+      },
+      {
+        "source": "i1C6qZVeFtA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "k8bVG8XC-4I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE GREAT DICTATOR Trailer (1940) - The Criterion Collection"
+      },
+      {
+        "source": "J7GY1Xg6X20",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Charlie Chaplin - Final Speech from The Great Dictator"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "a8C1zykX1Hs",
+        "title": "Making Of — El gran dictador (Parte 1/3)",
+        "description": "Asi se hizo EL GRAN DICTADOR - Parte 1/3 (Narrador KENNETH BRANAGH) (Subtitulado al español)"
+      },
+      {
+        "ytId": "dQ5jTELhvdU",
+        "title": "Making Of — El gran dictador (Parte 2/3)",
+        "description": "Asi se hizo EL GRAN DICTADOR - Parte 2/3 (Narrador KENNETH BRANAGH) (Subtitulado al español)"
+      },
+      {
+        "ytId": "-DiubQQgw8k",
+        "title": "Making Of — El gran dictador (Parte 3/3)",
+        "description": "Asi se hizo EL GRAN DICTADOR - Parte 3/3 (Narrador KENNETH BRANAGH) (Subtitulado al español)"
+      },
+      {
+        "ytId": "ublghrrh8KA",
+        "title": "Making Of — El gran dictador (Detrás de las cámaras)",
+        "description": "Detrás de las cámaras de EL GRAN DICTADOR (Subtitulado al español)"
+      },
+      {
+        "ytId": "i1C6qZVeFtA",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "k8bVG8XC-4I",
+        "title": "THE GREAT DICTATOR Trailer (1940) - The Criterion Collection"
+      },
+      {
+        "ytId": "J7GY1Xg6X20",
+        "title": "Charlie Chaplin - Final Speech from The Great Dictator"
+      }
+    ]
+  }
+}

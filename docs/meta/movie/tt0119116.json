@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0119116",
+    "type": "movie",
+    "name": "El quinto elemento",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wnps5IL8YpeJpZvciDRXt7yZF8a.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jW21PoKwqs79wk6bfiYezox63mK.jpg",
+    "releaseInfo": "1997",
+    "description": "Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0119116",
+    "trailers": [
+      {
+        "source": "9qQbHAeeLC8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El quinto elemento (Parte 1/3)",
+        "description": "Asi se hizo EL QUINTO ELEMENTO - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "vUkzKWrk--I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El quinto elemento (Parte 2/3)",
+        "description": "Asi se hizo EL QUINTO ELEMENTO - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "fAjumFp1CY4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El quinto elemento (Parte 3/3)",
+        "description": "Asi se hizo EL QUINTO ELEMENTO - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "5Sg2RkdkSvk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Anniversary Trailer"
+      },
+      {
+        "source": "pqs9ycvKfD8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "StudioCanal Trailer"
+      },
+      {
+        "source": "FrEf8XHToGI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "9Crzl9uoNuo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9qQbHAeeLC8",
+        "title": "Making Of — El quinto elemento (Parte 1/3)",
+        "description": "Asi se hizo EL QUINTO ELEMENTO - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "vUkzKWrk--I",
+        "title": "Making Of — El quinto elemento (Parte 2/3)",
+        "description": "Asi se hizo EL QUINTO ELEMENTO - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "fAjumFp1CY4",
+        "title": "Making Of — El quinto elemento (Parte 3/3)",
+        "description": "Asi se hizo EL QUINTO ELEMENTO - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "5Sg2RkdkSvk",
+        "title": "Anniversary Trailer"
+      },
+      {
+        "ytId": "pqs9ycvKfD8",
+        "title": "StudioCanal Trailer"
+      },
+      {
+        "ytId": "FrEf8XHToGI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "9Crzl9uoNuo",
+        "title": "Fathom Events Spot"
+      }
+    ]
+  }
+}

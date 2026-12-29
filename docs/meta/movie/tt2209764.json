@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt2209764",
+    "type": "movie",
+    "name": "Transcendence",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8b7JZiej4iSNFVQtYIr0YPZx5Oz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ypuD6ZsupyVV1ElNSIPz2BooIlX.jpg",
+    "releaseInfo": "2014",
+    "description": "El Dr. Will Caster (Johnny Depp), prestigioso investigador en el campo de la Inteligencia Artificial, trabaja en la creación de una máquina sensitiva que combine la inteligencia colectiva con las emociones humanas. Sus controvertidos experimentos le han hecho famoso, pero también lo han convertido en el principal objetivo de extremistas anti-tecnológicos. Su mujer Evelyn (Rebecca Hall) y Max, su mejor amigo (Paul Bettany) son sus colaboradores, pero ellos se plantean la cuestión moral de si deben fabricar esa máquina. Cuando Will sufre un atentado, Evelyn y él deciden tomar una decisión radical de imprevisibles consecuencias.",
+    "genres": [
+      "Suspense",
+      "Ciencia ficción",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt2209764",
+    "trailers": [
+      {
+        "source": "6h9v0kBFWd8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Transcendence",
+        "description": "Asi se hizo TRANSCENDENCE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "MfMz2363exg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Transcendence - Trailer en español (HD)"
+      },
+      {
+        "source": "QheoYw1BKJ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Transcendence - Official Trailer 2 [HD]"
+      },
+      {
+        "source": "280qnrHpuc8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Transcendence - Official Trailer 1 [HD]"
+      },
+      {
+        "source": "AjB1E6XxbTw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Transcendence - TV Spot 3 [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6h9v0kBFWd8",
+        "title": "Making Of — Transcendence",
+        "description": "Asi se hizo TRANSCENDENCE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "MfMz2363exg",
+        "title": "Transcendence - Trailer en español (HD)"
+      },
+      {
+        "ytId": "QheoYw1BKJ4",
+        "title": "Transcendence - Official Trailer 2 [HD]"
+      },
+      {
+        "ytId": "280qnrHpuc8",
+        "title": "Transcendence - Official Trailer 1 [HD]"
+      },
+      {
+        "ytId": "AjB1E6XxbTw",
+        "title": "Transcendence - TV Spot 3 [HD]"
+      }
+    ]
+  }
+}

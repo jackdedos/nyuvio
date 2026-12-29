@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt8244784",
+    "type": "movie",
+    "name": "La caza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5WCuPRfa0h8jMT4Iu2jIIQXqllM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qfQ78ZKiouoM2yhAnfNblp9ijQE.jpg",
+    "releaseInfo": "2020",
+    "description": "Doce extraños se despiertan en el claro de un bosque con muchas preguntas sin respuesta. ¿Dónde están? ¿Cómo llegaron allí? ¿Y por qué o con qué propósito están ahí? La respuesta a todas esas preguntas es: La caza, un juego macabro ideado por miembros de las élites globales, que se reúnen en un punto remoto o una casa para cazar humanos por diversión. Ellos son las presas; el resto, los cazadores. Pero todo está a punto de cambiar cuando Crystal, una de las jóvenes que se encuentra entre los \"cazados\", le da la vuelta al juego y empieza a inclinar la balanza a su favor. Uno a uno, comienza a deshacerse de los miembros de la élite que pretende darles caza, con la intención de llegar hasta la misteriosa mujer (Hilary Swank) que mueve los hilos de todo aquello.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt8244784",
+    "trailers": [
+      {
+        "source": "RFAwCwBds7E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La caza",
+        "description": "Asi se hizo LA CAZA con Emma Roberts (Making Of subtitulado al español)"
+      },
+      {
+        "source": "XRFLBjwveC4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA CAZA Tráiler Español DOBLADO (Terror, 2020)"
+      },
+      {
+        "source": "xoWmwsPU5cQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "sowGYbxTPgU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "jIXnKNGMl-s",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Own it now Digital, Blu-ray & DVD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RFAwCwBds7E",
+        "title": "Making Of — La caza",
+        "description": "Asi se hizo LA CAZA con Emma Roberts (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "XRFLBjwveC4",
+        "title": "LA CAZA Tráiler Español DOBLADO (Terror, 2020)"
+      },
+      {
+        "ytId": "xoWmwsPU5cQ",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "sowGYbxTPgU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "jIXnKNGMl-s",
+        "title": "Own it now Digital, Blu-ray & DVD"
+      }
+    ]
+  }
+}

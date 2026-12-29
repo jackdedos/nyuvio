@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0164181",
+    "type": "movie",
+    "name": "El último escalón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oLqguFHQWvkN9Mn76tWe2c63Iu5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/puVlXLW2gVWQFKJsd9fjYWpdTgZ.jpg",
+    "releaseInfo": "1999",
+    "description": "Tom Witzky es un hombre normal que vive con su mujer y su hijo de siete años. A pesar de su escepticismo respecto a los fenómenos paranormales, accede a ser hipnotizado durante una fiesta en casa de unos vecinos. A partir de ese momento su vida se ve perturbada por extrañas voces y visiones inexplicables que parecen fragmentos de un rompecabezas que podrían servir para resolver un crimen.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0164181",
+    "trailers": [
+      {
+        "source": "cS-dSZb4ph0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El último escalón",
+        "description": "Asi se hizo EL ULTIMO ESCALON (Featture subtitulado al español)"
+      },
+      {
+        "source": "Daa5VOnUWsA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Stir of Echoes (1999) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cS-dSZb4ph0",
+        "title": "Making Of — El último escalón",
+        "description": "Asi se hizo EL ULTIMO ESCALON (Featture subtitulado al español)"
+      },
+      {
+        "ytId": "Daa5VOnUWsA",
+        "title": "Stir of Echoes (1999) - Trailer"
+      }
+    ]
+  }
+}

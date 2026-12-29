@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0084445",
+    "type": "movie",
+    "name": "Corazonada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pfSB1NZ13XXAqI5YnOPD32d3Ock.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5QEqz09x8tU3QS0VaNVhpZjuh8k.jpg",
+    "releaseInfo": "1982",
+    "description": "Tras cinco años de matrimonio, Frederic Forrest y Teri Garr se divorcian. Teri es cortejada por un camarero pianista (Raúl Juliá) que le promete llevarla de vacaciones muy lejos. Mientras tanto, Frederic conoce a una bella artista de circo (Kinski). El azar hace que las dos parejas se encuentren bailando por las calles de Las Vegas un 4 de Julio.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0084445",
+    "trailers": [
+      {
+        "source": "mA4jWEi9Xsc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Corazonada",
+        "description": "Kitustrailers : CORAZONADA (Making Of Subtitulado en Español)"
+      },
+      {
+        "source": "G8OdSGjOBR4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Reprise Official Trailer"
+      },
+      {
+        "source": "NiJYG-Dabgk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Blu-ray Spot"
+      },
+      {
+        "source": "oopDKH0UeIs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Bye Hank\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mA4jWEi9Xsc",
+        "title": "Making Of — Corazonada",
+        "description": "Kitustrailers : CORAZONADA (Making Of Subtitulado en Español)"
+      },
+      {
+        "ytId": "G8OdSGjOBR4",
+        "title": "Reprise Official Trailer"
+      },
+      {
+        "ytId": "NiJYG-Dabgk",
+        "title": "Blu-ray Spot"
+      },
+      {
+        "ytId": "oopDKH0UeIs",
+        "title": "\"Bye Hank\""
+      }
+    ]
+  }
+}

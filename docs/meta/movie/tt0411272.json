@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0411272",
+    "type": "movie",
+    "name": "Mesrine Parte 2. Enemigo público nº1",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AiL4pmpD6plmGUcmOZxCCXiu47B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/czLjLCZTie8Oaf9Bz9ANhsD705i.jpg",
+    "releaseInfo": "2008",
+    "description": "Nueva entrega sobre la vida de Jacques Mesrine entre 1973 y 1979, época en la que se le conoció como el enemigo público número 1. Todo comenzó cuando consiguió fugarse del tribunal de Compiègne, encañonando al juez hasta la calle, donde un compinche lo esperaba en un coche. La muerte de su padre, sus espectaculares atracos a sucursales bancarias, sus huidas trepidantes, o la publicación de su libro \"L'instinct de mort\", desde la cárcel, son algunos de los hechos más destacables de su biografía.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0411272",
+    "trailers": [
+      {
+        "source": "vT4CY-ApKBQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mesrine Parte 2. Enemigo público nº1",
+        "description": "Asi se hizo MESRINE PARTE II (Making Of subtitulado en español)"
+      },
+      {
+        "source": "XgYzDUhoah0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mesrine Public Enemy No. 1 Trailer 2010 HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vT4CY-ApKBQ",
+        "title": "Making Of — Mesrine Parte 2. Enemigo público nº1",
+        "description": "Asi se hizo MESRINE PARTE II (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "XgYzDUhoah0",
+        "title": "Mesrine Public Enemy No. 1 Trailer 2010 HD"
+      }
+    ]
+  }
+}

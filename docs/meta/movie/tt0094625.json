@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0094625",
+    "type": "movie",
+    "name": "Akira",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2WvrGAnKtHrb20nHLd38RyhIj0Q.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fK40VGYIm7hmKrLJ26fgPQU0qRG.jpg",
+    "releaseInfo": "1988",
+    "description": "Corre el año 2019. Un estado policial, políticos tramposos, sectas religiosas, revolucionarios y un proyecto científico secreto se combinan para causar una atmósfera explosiva en Neo-Tokyo. Todos los grupos rivales quieren controlar a Akira, un chico con extraños poderes psíquicos que ha sido mantenido bajo custodia criogénica por más de 30 años. En medio de esta tensa atmósfera, un joven psíquico llamado Tetsuo libera a Akira.",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0094625",
+    "trailers": [
+      {
+        "source": "LwBSAxrzIXM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Akira",
+        "description": "Asi se hizo AKIRA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "SQ_hhKhrABs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "AKIRA (Trailer español)"
+      },
+      {
+        "source": "Jq4ER-P6NCQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AKIRA returns in 4K to UK cinemas 17th April"
+      },
+      {
+        "source": "SyM8JyyUTjc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "In Cinemas October 22"
+      },
+      {
+        "source": "PQ3WfTBd17w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary Edition - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LwBSAxrzIXM",
+        "title": "Making Of — Akira",
+        "description": "Asi se hizo AKIRA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "SQ_hhKhrABs",
+        "title": "AKIRA (Trailer español)"
+      },
+      {
+        "ytId": "Jq4ER-P6NCQ",
+        "title": "AKIRA returns in 4K to UK cinemas 17th April"
+      },
+      {
+        "ytId": "SyM8JyyUTjc",
+        "title": "In Cinemas October 22"
+      },
+      {
+        "ytId": "PQ3WfTBd17w",
+        "title": "25th Anniversary Edition - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0289879",
+    "type": "movie",
+    "name": "El efecto mariposa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vtqJkVTvrxbk2BehGO6e6izsUBa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/75UPGUm2Zm6M60szq1gQisDF4g.jpg",
+    "releaseInfo": "2004",
+    "description": "Evan Treborn, un joven que se está esforzando por superar unos dolorosos recuerdos de su infancia, descubre una técnica que le permite viajar atrás en el tiempo y ocupar su cuerpo de niño para poder cambiar el curso de su dolorosa historia. Sin embargo también descubre que cualquier mínimo cambio en el pasado altera enormemente su futuro.",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0289879",
+    "trailers": [
+      {
+        "source": "6760WywQx6I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El efecto mariposa",
+        "description": "Asi se hizo EL EFECTO MARIPOSA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "7_p1y3GxNug",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Changing The Past"
+      },
+      {
+        "source": "KctopagSGJE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "https://fmovies.to/movie/the-butterfly-effect-48pk/1-full"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6760WywQx6I",
+        "title": "Making Of — El efecto mariposa",
+        "description": "Asi se hizo EL EFECTO MARIPOSA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "7_p1y3GxNug",
+        "title": "Changing The Past"
+      },
+      {
+        "ytId": "KctopagSGJE",
+        "title": "https://fmovies.to/movie/the-butterfly-effect-48pk/1-full"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0192071",
+    "type": "movie",
+    "name": "Así es el amor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8FhMnBviq2VwjsjKynf15S5e6ch.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/saQxwnIr4ftRmFpJeV9DQI1lsWd.jpg",
+    "releaseInfo": "2001",
+    "description": "Berke Landers (Ben Foster) es un joven que intentará cualquier cosa para recuperar a su ex-novia, Allison (Melissa Sagemiller), que le acaba de dejar; se apuntará a una academia, representará un musical, e intentará triunfar para conquistarla de nuevo.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0192071",
+    "trailers": [
+      {
+        "source": "6r5siaSgVQ4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Así es el amor (Entrevistas + Rodaje)",
+        "description": "Asi se hizo ASI ES EL AMOR (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "bhbGq3fxm4s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Get Over It (2001) Official Trailer - Kirsten Dunst, Mila Kunis Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6r5siaSgVQ4",
+        "title": "Making Of — Así es el amor (Entrevistas + Rodaje)",
+        "description": "Asi se hizo ASI ES EL AMOR (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "bhbGq3fxm4s",
+        "title": "Get Over It (2001) Official Trailer - Kirsten Dunst, Mila Kunis Movie HD"
+      }
+    ]
+  }
+}

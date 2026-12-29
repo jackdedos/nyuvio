@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0094606",
+    "type": "movie",
+    "name": "El turista accidental",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/t5zhio2XHAjkNYhyFpsJGxC1UtM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ucEgYBXB1N7iP7Zx8YEHXFVwOnd.jpg",
+    "releaseInfo": "1988",
+    "description": "Macon Leary (William Hurt), un escritor de guías de viajes para hombres de negocios, acaba de sufrir un terrible golpe al morir su hijo en un accidente. Su abatimiento y apatía son tales que su universo personal y familiar se desmorona, y su mujer decide abandonarlo. Un día conoce por casualidad a la extravagante Muriel (Geena Davis), una joven con un carácter, una educación y unas circunstancias personales que, a primera vista, la hacen diametralmente opuesta a él; sin embargo, a su lado, Macon va recuperando poco a poco las ganas de vivir.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0094606",
+    "trailers": [
+      {
+        "source": "PGd3j_Onz_M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El turista accidental",
+        "description": "Asi se hizo EL TURISTA ACCIDENTAL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "lRENOT13vBM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Accidental Tourist (1988) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PGd3j_Onz_M",
+        "title": "Making Of — El turista accidental",
+        "description": "Asi se hizo EL TURISTA ACCIDENTAL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "lRENOT13vBM",
+        "title": "The Accidental Tourist (1988) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

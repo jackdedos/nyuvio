@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0076001",
+    "type": "movie",
+    "name": "La escopeta nacional",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rIYrY2pML6JdKv7J1ugusFnuOHi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/b0F0k58AQmsqroqjBHQLFXhf00Y.jpg",
+    "releaseInfo": "1978",
+    "description": "Un fabricante catalán de porteros electrónicos viaja a Madrid, acompañado de su amante, para asistir a una cacería que él mismo ha organizado. Lo que pretende es relacionarse con gente de la alta sociedad para promocionar su negocio. En la finca del marqués de Leguineche conoce a diversos personajes y vive las situaciones más absurdas y disparatadas.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0076001",
+    "trailers": [
+      {
+        "source": "6HLwED7ZWGk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La escopeta nacional (Parte 1)",
+        "description": "Asi se hizo LA ESCOPETA NACIONAL - Parte 1 - Entrevista a Luis García Berlanga"
+      },
+      {
+        "source": "m5Z1jKhFrOc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La escopeta nacional (Parte 2)",
+        "description": "Asi se hizo LA ESCOPETA NACIONAL - Entrevista a Luis García Berlanga - PARTE 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6HLwED7ZWGk",
+        "title": "Making Of — La escopeta nacional (Parte 1)",
+        "description": "Asi se hizo LA ESCOPETA NACIONAL - Parte 1 - Entrevista a Luis García Berlanga"
+      },
+      {
+        "ytId": "m5Z1jKhFrOc",
+        "title": "Making Of — La escopeta nacional (Parte 2)",
+        "description": "Asi se hizo LA ESCOPETA NACIONAL - Entrevista a Luis García Berlanga - PARTE 2"
+      }
+    ]
+  }
+}

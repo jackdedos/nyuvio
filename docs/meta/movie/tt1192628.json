@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt1192628",
+    "type": "movie",
+    "name": "Rango",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/99Dpm7Ep8OelbNyEVBlln50EHGj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mOtKQlXdL5J4lwqcSFlkZmgmFeZ.jpg",
+    "releaseInfo": "2011",
+    "description": "El actor Rango es un solitario camaleón que vive en la inmensidad del desierto Mojave. Quiere ser un representante de la ley en un sediento pueblo llamado Dirt, pero enseguida se da cuenta de que hay una gran diferencia entre actuar y vivir la vida real, así que no tiene más remedio que enfrentarse a algunos aspectos de su identidad y aprender el significado y el valor de la amistad. Su misión consistirá en descubrir la conspiración que está detrás de la desaparición del agua en el pueblo. Film de animación del director de \"Piratas del Caribe\", con las voces originales de Johnny Depp (Rango), Abigail Breslin, Isla Fisher y Bill Nighy.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Western",
+      "Aventura"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1192628",
+    "trailers": [
+      {
+        "source": "cy_85tpYrao",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rango",
+        "description": "RANGO - Comparando todos los animales que aparecen en la película (Subtitulado al español)"
+      },
+      {
+        "source": "_gQys92pTqM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rango (2011) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cy_85tpYrao",
+        "title": "Making Of — Rango",
+        "description": "RANGO - Comparando todos los animales que aparecen en la película (Subtitulado al español)"
+      },
+      {
+        "ytId": "_gQys92pTqM",
+        "title": "Rango (2011) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

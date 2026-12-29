@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt14549466",
+    "type": "movie",
+    "name": "Crímenes del futuro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6UA0pEWBy9KpbVghhHoWRex7Wk2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sqdsuvy8X6Maila4IAc7deMtPAA.jpg",
+    "releaseInfo": "2022",
+    "description": "En un futuro no muy lejano la humanidad está aprendiendo a adaptarse a su entorno sintético, en un mundo donde no existe el dolor. Esta evolución lleva a los humanos más allá de su estado natural y hacia una metamorfosis, alterando su estructura biológica.",
+    "genres": [
+      "Ciencia ficción",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt14549466",
+    "trailers": [
+      {
+        "source": "hS1NV_M_6y4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Crímenes del futuro (Entrevistas + Rodaje)",
+        "description": "Asi se hizo CRIMENES DEL FUTURO (Entrevistas + Detrás de las cámaras subtituladas al español)"
+      },
+      {
+        "source": "kt4K32grhwg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Crímenes del futuro - Trailer español"
+      },
+      {
+        "source": "3NlKgKpKcgc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      },
+      {
+        "source": "982fq94eQS0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer #2"
+      },
+      {
+        "source": "Bw4wiiLv-VU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hS1NV_M_6y4",
+        "title": "Making Of — Crímenes del futuro (Entrevistas + Rodaje)",
+        "description": "Asi se hizo CRIMENES DEL FUTURO (Entrevistas + Detrás de las cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "kt4K32grhwg",
+        "title": "Crímenes del futuro - Trailer español"
+      },
+      {
+        "ytId": "3NlKgKpKcgc",
+        "title": "UK Trailer"
+      },
+      {
+        "ytId": "982fq94eQS0",
+        "title": "Official International Trailer #2"
+      },
+      {
+        "ytId": "Bw4wiiLv-VU",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

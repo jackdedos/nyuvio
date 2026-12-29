@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0369339",
+    "type": "movie",
+    "name": "Collateral",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cA7ul7L1kVzA9XJd11T0ln9E5iI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qVzmXKKOTtd3szkiCheCNrfa394.jpg",
+    "releaseInfo": "2004",
+    "description": "Vincent es un frío y calculador asesino a sueldo que siempre va a por todas. Max es un taxista con muchos sueños y sin grandes resultados. En aquella noche fatídica, Max ha de llevar a Vincent a su próximo trabajo: una noche, cinco paradas, cinco golpes y una salida. Juntos, con sus vidas en choque continuo, ninguno de los dos volverá a ser el mismo. Esta noche todo va a cambiar...",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0369339",
+    "trailers": [
+      {
+        "source": "7nQbuNtbOoo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Collateral (Parte 1/2)",
+        "description": "Asi se hizo COLLATERAL Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "0RtHGfSymTc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Collateral (Parte 2/2)",
+        "description": "Asi se hizo COLLATERAL Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "TLgIY_y0iQU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Collateral | Tráiler Oficial Español | Paramount Pictures Spain"
+      },
+      {
+        "source": "-JDf2zIFgO8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7nQbuNtbOoo",
+        "title": "Making Of — Collateral (Parte 1/2)",
+        "description": "Asi se hizo COLLATERAL Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "0RtHGfSymTc",
+        "title": "Making Of — Collateral (Parte 2/2)",
+        "description": "Asi se hizo COLLATERAL Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "TLgIY_y0iQU",
+        "title": "Collateral | Tráiler Oficial Español | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "-JDf2zIFgO8",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

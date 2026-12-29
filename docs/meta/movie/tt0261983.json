@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0261983",
+    "type": "movie",
+    "name": "Session 9",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/FQxPGP7BKt3bMTVkFGeHmZvi3Z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r2qGvnbZJrdzkrrdI3R3eNX37xn.jpg",
+    "releaseInfo": "2001",
+    "description": "Hace quince años que el Hospital Mental de Danvers (Massachussetts), que se levanta amenazador en medio de un bosque, ha sido cerrado, y los vecinos procuran mantenerse alejados del lugar. Gordon Fleming (Peter Mullan), un emigrante escocés que posee y dirige Hazmat Elimination Co., necesita urgentemente conseguir el contrato para retirar los peligrosos residuos de amianto del hospital. Con tal de cerrar el acuerdo, Gordon, imprudentemente, promete al ingeniero local Bill Griggs (Paul Guilfoyle) que el trabajo durará sólo una semana. Una vez firmado el contrato, los hombres de Hazmat se adentran en los vastos y espeluznantes salones y pasillos del hospital. A medida que pasa el tiempo, el equipo se siente cada vez más arrastrado por los misterios que rodean al hospital.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Drama"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0261983",
+    "trailers": [
+      {
+        "source": "37SI6mAH2NQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Session 9 (Entrevistas + Rodaje)",
+        "description": "Asi se hizo SESSION 9 (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "4s-5eJq47bY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "37SI6mAH2NQ",
+        "title": "Making Of — Session 9 (Entrevistas + Rodaje)",
+        "description": "Asi se hizo SESSION 9 (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "4s-5eJq47bY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

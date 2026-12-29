@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0097576",
+    "type": "movie",
+    "name": "Indiana Jones y la última cruzada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5h45gK147AAJpLLC7Cicr597urz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7KGdTzKux4fp5sW7hUM33NWqBU1.jpg",
+    "releaseInfo": "1989",
+    "description": "En 1938, dos años después de encontrar el Arca de la Alianza, Indiana Jones es convencido por un millonario para que lo ayude a encontrar el Santo Grial antes de que caiga en manos del ejército nazi. Sin embargo, el verdadero motivo para involucrarse es encontrar a su padre, el doctor Henry Jones, con quien ha mantenido una fría relación desde su juventud y que ha desaparecido mientras seguía la pista del tesoro bíblico.",
+    "genres": [
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0097576",
+    "trailers": [
+      {
+        "source": "cdmQ5470vqg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Indiana Jones y la última cruzada",
+        "description": "Asi se hizo INDIANA JONES Y LA ULTIMA CRUZADA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "5YbMpOOonJs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Indiana Jones y la última cruzada - Tráiler oficial en castellano"
+      },
+      {
+        "source": "DKg36LBVgfg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "xV7qk3nuoUU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "94jxRqCZL38",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cdmQ5470vqg",
+        "title": "Making Of — Indiana Jones y la última cruzada",
+        "description": "Asi se hizo INDIANA JONES Y LA ULTIMA CRUZADA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "5YbMpOOonJs",
+        "title": "Indiana Jones y la última cruzada - Tráiler oficial en castellano"
+      },
+      {
+        "ytId": "DKg36LBVgfg",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "xV7qk3nuoUU",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "94jxRqCZL38",
+        "title": "Fathom Events Spot"
+      }
+    ]
+  }
+}

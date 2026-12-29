@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt8850222",
+    "type": "movie",
+    "name": "Península",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nrGIZEhaTt5GrIYRvFW4cMWY8du.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/d2UxKyaJ5GgzuHaSsWinFfv3g6L.jpg",
+    "releaseInfo": "2020",
+    "description": "Cuatro años después de la epidemia zombie, Corea sigue infestada de monstruos y el soldado Jung-seok, que escapó del país, se ve obligado a regresar a Seúl para recuperar un objeto valioso. Allí descubre que hay, todavía, personas sanas en la ciudad. Continuación de la aclamada película de zombis \"Train to Busan\".",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Suspense",
+      "Aventura"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt8850222",
+    "trailers": [
+      {
+        "source": "UE7EvXp0vRU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Península",
+        "description": "Asi se hizo PENINSULA (TRAIN TO BUSAN 2) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "qCjVOT_PU28",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PENINSULA - Tráiler VE"
+      },
+      {
+        "source": "cRvHl1dThlg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "yVucSRLLeIM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UE7EvXp0vRU",
+        "title": "Making Of — Península",
+        "description": "Asi se hizo PENINSULA (TRAIN TO BUSAN 2) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "qCjVOT_PU28",
+        "title": "PENINSULA - Tráiler VE"
+      },
+      {
+        "ytId": "cRvHl1dThlg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "yVucSRLLeIM",
+        "title": "Official Teaser"
+      }
+    ]
+  }
+}

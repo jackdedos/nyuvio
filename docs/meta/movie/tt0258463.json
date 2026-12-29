@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0258463",
+    "type": "movie",
+    "name": "The Bourne Identity: El caso Bourne",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yYH7sqMQ1NJNd6scW44D1WjBmAw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kJaRWmy1BGq3pHyE94LOTteiHer.jpg",
+    "releaseInfo": "2002",
+    "description": "Un hombre amnésico es rescatado por la tripulación de un barco pesquero italiano cuando flota a la deriva en el mar. Carece de identidad y de pasado, pero posee unas serie de talentos extraordinarios en artes lingüísticas, marciales y de autodefensa que sugieren una profesión de riesgo. Confuso y desorientado, emprende una frenética búsqueda para descubrir quién es y por qué su vida ha tomado un giro tan peligroso.",
+    "genres": [
+      "Acción",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0258463",
+    "trailers": [
+      {
+        "source": "XaZIql_r1M0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Bourne Identity: El caso Bourne",
+        "description": "Asi se hizo EL CASO BOURNE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "PGKK5wACwrU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "4Wy3EHus2W4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bourne vs. Sniper"
+      },
+      {
+        "source": "imGD8Ney3-I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Haunted By His Past - Extended Preview"
+      },
+      {
+        "source": "vB8GRSaG5iw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "He Went Out the Window - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XaZIql_r1M0",
+        "title": "Making Of — The Bourne Identity: El caso Bourne",
+        "description": "Asi se hizo EL CASO BOURNE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "PGKK5wACwrU",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "4Wy3EHus2W4",
+        "title": "Bourne vs. Sniper"
+      },
+      {
+        "ytId": "imGD8Ney3-I",
+        "title": "Haunted By His Past - Extended Preview"
+      },
+      {
+        "ytId": "vB8GRSaG5iw",
+        "title": "He Went Out the Window - Extended Preview"
+      }
+    ]
+  }
+}

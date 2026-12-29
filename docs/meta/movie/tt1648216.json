@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt1648216",
+    "type": "movie",
+    "name": "Tres metros sobre el cielo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eRwcRuajlVfH0yK0awwvTT0qj7K.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2Mq10FWFbxoYgsZysWlw7T9wSNe.jpg",
+    "releaseInfo": "2010",
+    "description": "Babi y H pertenecen a dos mundos completamente opuestos. Ella es una joven de familia acomodada, educada y acostumbrada a una vida llena de comodidades. Él, en cambio, es un chico rebelde y apasionado por las motos, que vive al límite y desafía constantemente las normas. Cuando sus caminos se cruzan, surge entre ellos una atracción inesperada que pronto se convierte en una intensa historia de amor. A pesar de las diferencias sociales, los prejuicios familiares y los conflictos que amenazan con separarlos, ambos se dejarán llevar por una pasión difícil de controlar. Una historia de amor marcada por los celos, la rebeldía, las emociones intensas y el descubrimiento de que enamorarse puede cambiarlo todo.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt1648216",
+    "trailers": [
+      {
+        "source": "DqicycHwpxA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tres metros sobre el cielo",
+        "description": "Asi se hizo 3 METROS SOBRE EL CIELO (Making Of en castellano)"
+      },
+      {
+        "source": "heOcee5ZB9c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "3 metros sobre el cielo - Trailer"
+      },
+      {
+        "source": "Q9AtIdUd5-A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "3MSC - Trailer Oficial [HD] Español"
+      },
+      {
+        "source": "pfp-OyS9Djc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DqicycHwpxA",
+        "title": "Making Of — Tres metros sobre el cielo",
+        "description": "Asi se hizo 3 METROS SOBRE EL CIELO (Making Of en castellano)"
+      },
+      {
+        "ytId": "heOcee5ZB9c",
+        "title": "3 metros sobre el cielo - Trailer"
+      },
+      {
+        "ytId": "Q9AtIdUd5-A",
+        "title": "3MSC - Trailer Oficial [HD] Español"
+      },
+      {
+        "ytId": "pfp-OyS9Djc",
+        "title": "Trailer [Subtitled]"
+      }
+    ]
+  }
+}

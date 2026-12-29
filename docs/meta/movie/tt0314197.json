@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0314197",
+    "type": "movie",
+    "name": "Imagining Argentina",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dq0PSUvzC0ibUVM5ABoZ5ZrJj0v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pGFR6ueaa4pbzBawC7cpS8WPDC4.jpg",
+    "releaseInfo": "2003",
+    "description": "Argentina, finales de los años setenta. Durante la dictadura militar, un autor teatral (Banderas) descubre que posee un singular poder psíquico: es capaz de averiguar dónde se encuentran las personas desaparecidas simplemente mirando sus caras... (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Suspense"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0314197",
+    "trailers": [
+      {
+        "source": "AMyWsGc8ZfM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Imagining Argentina (Entrevistas + Rodaje)",
+        "description": "Asi se hizo IMAGINING ARGENTINA (Entrevistas + Detrás de las cámaras en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AMyWsGc8ZfM",
+        "title": "Making Of — Imagining Argentina (Entrevistas + Rodaje)",
+        "description": "Asi se hizo IMAGINING ARGENTINA (Entrevistas + Detrás de las cámaras en español)"
+      }
+    ]
+  }
+}

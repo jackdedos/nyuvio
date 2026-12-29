@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt9427166",
+    "type": "movie",
+    "name": "Padre no hay más que uno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eDLO2nr5xhjOfxDAj3gQao495kw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kZhAFnyPDdQxHzlWZHzBZOgwFgk.jpg",
+    "releaseInfo": "2019",
+    "description": "Javier es un hombre que cree saberlo todo, pero no mueve un dedo para ayudar a su mujer en el cuidado de la casa y de sus cinco hijos. Sin embargo, este padre de familia tiene que enfrentarse a la realidad cuando su mujer decide irse de viaje y dejarlo solo con sus hijos. Esta será una experiencia que cambiará las vidas de todos para siempre.",
+    "genres": [
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt9427166",
+    "trailers": [
+      {
+        "source": "d8ZTpPmoJzE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Padre no hay más que uno",
+        "description": "Asi se hizo PADRE NO HAY MAS QUE UNO (Making Of)"
+      },
+      {
+        "source": "0AaaGLhOtVQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PADRE NO HAY MÁS QUE UNO - Tráiler Oficial en ESPAÑOL | Sony Pictures España"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "d8ZTpPmoJzE",
+        "title": "Making Of — Padre no hay más que uno",
+        "description": "Asi se hizo PADRE NO HAY MAS QUE UNO (Making Of)"
+      },
+      {
+        "ytId": "0AaaGLhOtVQ",
+        "title": "PADRE NO HAY MÁS QUE UNO - Tráiler Oficial en ESPAÑOL | Sony Pictures España"
+      }
+    ]
+  }
+}

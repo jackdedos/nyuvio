@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0113253",
+    "type": "movie",
+    "name": "Halloween 6: La maldición de Michael Myers",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gZTdirlRJUAJz36ex46VF1kUrpJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mCEmGqqkdYXc7YMY5Bzwfanaodu.jpg",
+    "releaseInfo": "1995",
+    "description": "Cuando Michael Myers tenía seis años, apuñaló a su hermana hasta la muerte. Durante muchos años fue encerrado en el centro psiquiátrico Smiths Groves, pero logró escapar y, súbitamente, Halloween se convirtió en un sinónimo de locura. Uno a uno, cada miembro de su familia fue asesinado hasta que sólo quedó Jamie Lloyd, su sobrina de nueve años. En Haddonfield, la noche de Halloween no es una fiesta cualquiera porque siempre durante dicha celebración, Michael decide visitar su pueblo natal con un único objetivo; el asesinato premeditado. Ya han pasado seis años desde que Michael muriera, presumiblemente, consumido por las llamas. Haddonfield, por fin, puede celebrar Halloween... pero Michael Myers también está listo para la fiesta.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.1",
+    "imdb_id": "tt0113253",
+    "trailers": [
+      {
+        "source": "FpWvY_dI70c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Halloween 6: La maldición de Michael Myers (Featurette)",
+        "description": "Asi se hizo HALLOWEEN 6 : LA MALDICION DE MICHAEL MYERS (Featurette subtitulada al español)"
+      },
+      {
+        "source": "YZbc4LCDPsk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "qpdksXVyOpw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hospital Massacre"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FpWvY_dI70c",
+        "title": "Making Of — Halloween 6: La maldición de Michael Myers (Featurette)",
+        "description": "Asi se hizo HALLOWEEN 6 : LA MALDICION DE MICHAEL MYERS (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "YZbc4LCDPsk",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "qpdksXVyOpw",
+        "title": "Hospital Massacre"
+      }
+    ]
+  }
+}

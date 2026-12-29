@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0257044",
+    "type": "movie",
+    "name": "Camino a la perdición",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vnYLI3BFyaHX6XHSbE6mlcK4vbR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cDDyZ2qtBzNAepdTbgxKfFcxREl.jpg",
+    "releaseInfo": "2002",
+    "description": "En los oscuros años de la Gran Depresión, Michael Sullivan es un asesino a sueldo que profesa una lealtad inquebrantable a su jefe, el señor Rooney, y, al mismo tiempo, un buen padre de familia. Son tiempos duros en Rock Island, donde domina la mafia irlandesa, la Ley Seca sigue vigente y los gánsteres, especialmente Al Capone en Chicago, están en la cima del poder. Pero un día, inesperadamente, el hijo de doce años de este asesino a sueldo, Michael Jr., decide seguir a su padre para ver en qué consiste exactamente su trabajo.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0257044",
+    "trailers": [
+      {
+        "source": "cCyXxspHWbM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Camino a la perdición",
+        "description": "Asi se hizo CAMINO A LA PERDICION (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Tpj8mfOWB5M",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Camino a la perdición - Mejor escena (Me alegro de que seas tú)"
+      },
+      {
+        "source": "LFe6arz3NcY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "JzQZ6j-q-mU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Meeting Scene ft. Daniel Craig"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cCyXxspHWbM",
+        "title": "Making Of — Camino a la perdición",
+        "description": "Asi se hizo CAMINO A LA PERDICION (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Tpj8mfOWB5M",
+        "title": "Camino a la perdición - Mejor escena (Me alegro de que seas tú)"
+      },
+      {
+        "ytId": "LFe6arz3NcY",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "JzQZ6j-q-mU",
+        "title": "Meeting Scene ft. Daniel Craig"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0325980",
+    "type": "movie",
+    "name": "Piratas del Caribe: La maldición de la Perla Negra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bVG48kmXuLaZYgPfSCmhs6EYFbX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+    "releaseInfo": "2003",
+    "description": "El aventurero capitán Jack Sparrow recorre las aguas caribeñas. Pero su andanzas terminan cuando su enemigo, el capitán Barbossa le roba su barco, la Perla Negra, y ataca la ciudad de Port Royal, secuestrando a Elizabeth Swann, hija del gobernador. Will Turner, el amigo de la infancia de Elizabeth, se une a Jack para rescatarla y recuperar la Perla Negra. Pero el prometido de Elizabeth, comodoro Norrington, les persigue a bordo del HMS Impávido. Además, Barbossa y su tripulación son víctimas de un conjuro por el que están condenados a vivir eternamente, y a transformarse cada noche en esqueletos vivientes, en fantasmas guerreros.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0325980",
+    "trailers": [
+      {
+        "source": "Qw6_Pu3y7kQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Piratas del Caribe: La maldición de la Perla Negra",
+        "description": "Asi se hizo PIRATAS DEL CARIBE : LA MALDICION DE LA PERLA NEGRA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "5Itr2jHuJaw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer - Piratas de Caribe 1 - La Maldición de la Perla Negra"
+      },
+      {
+        "source": "Dtdv0p4eeo8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Skeleton Crew | Official Clip"
+      },
+      {
+        "source": "tts4yMuFSzI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Elizabeth Swann House Chase Scene"
+      },
+      {
+        "source": "Yj-6KoqAWBQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Young Elizabeth Swann Meets Will Turner"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Qw6_Pu3y7kQ",
+        "title": "Making Of — Piratas del Caribe: La maldición de la Perla Negra",
+        "description": "Asi se hizo PIRATAS DEL CARIBE : LA MALDICION DE LA PERLA NEGRA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "5Itr2jHuJaw",
+        "title": "Trailer - Piratas de Caribe 1 - La Maldición de la Perla Negra"
+      },
+      {
+        "ytId": "Dtdv0p4eeo8",
+        "title": "The Skeleton Crew | Official Clip"
+      },
+      {
+        "ytId": "tts4yMuFSzI",
+        "title": "Elizabeth Swann House Chase Scene"
+      },
+      {
+        "ytId": "Yj-6KoqAWBQ",
+        "title": "Young Elizabeth Swann Meets Will Turner"
+      }
+    ]
+  }
+}

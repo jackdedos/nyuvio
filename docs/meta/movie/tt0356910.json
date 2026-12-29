@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0356910",
+    "type": "movie",
+    "name": "Sr. y Sra. Smith",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wNi7Axc8U4cI9BgryeuF5tpi0I1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wBPxAlZF6ITQ6T5BMmVuVjeduTe.jpg",
+    "releaseInfo": "2005",
+    "description": "Jane y John Smith forman una pareja de vida acomodada dentro de un ordinario y monótono matrimonio suburbano. Además ambos ocultan algo por lo que su pareja mataría por saber: los dos son agentes secretos, asesinos increíblemente eficientes que trabajan para organizaciones que compiten entre sí. Además, un día el Sr. y la Sra. Smith descubren una nueva fuente de emoción en su matrimonio cuando se les contrata para asesinarse mutuamente, pues será entonces cuando comienza la verdadera diversión...",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0356910",
+    "trailers": [
+      {
+        "source": "S1tIqetDluc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sr. y Sra. Smith",
+        "description": "Asi se hizo SR Y SRA SMITH (Making Of subtitulado al español)"
+      },
+      {
+        "source": "KYizf53DqZw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Kitustrailers: SR Y SRA SMITH (Trailer en español)"
+      },
+      {
+        "source": "TWB_icm5M38",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mr And Mrs Smith Teaser [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "S1tIqetDluc",
+        "title": "Making Of — Sr. y Sra. Smith",
+        "description": "Asi se hizo SR Y SRA SMITH (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "KYizf53DqZw",
+        "title": "Kitustrailers: SR Y SRA SMITH (Trailer en español)"
+      },
+      {
+        "ytId": "TWB_icm5M38",
+        "title": "Mr And Mrs Smith Teaser [HD]"
+      }
+    ]
+  }
+}

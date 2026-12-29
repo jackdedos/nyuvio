@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0120201",
+    "type": "movie",
+    "name": "Starship Troopers: Las brigadas del espacio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rK7LafXBhHKjALYOT3jRUTlFdpk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7iEfnj3rfyunky6BzvnlwqfoEF0.jpg",
+    "releaseInfo": "1997",
+    "description": "Johnny, Carmen, Dizzy y Ace son cuatro jóvenes amigos que finalizan el instituto y hacen planes para el futuro. En él domina el espacio como el lugar más apetecible para aprender un oficio y trabajar. La Tierra se halla en guerra con una raza de insectos alienígenas gigantes, y los cuatro amigos estudiarán disciplinas para destruirlos. Pero cada uno irá a una unidad diferente, según sus capacidades. Johnny se ve separado de su novia, Carmen, ya que él tiene que ir a infantería. El día que Johnny decide marcharse del ejército, los insectos arrasan su ciudad natal. Es la guerra.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0120201",
+    "trailers": [
+      {
+        "source": "75AM5k5CQ1E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Starship Troopers: Las brigadas del espacio",
+        "description": "Asi se hizo STARSHIP TROOPERS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "zPYuV_jGk7M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "75AM5k5CQ1E",
+        "title": "Making Of — Starship Troopers: Las brigadas del espacio",
+        "description": "Asi se hizo STARSHIP TROOPERS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "zPYuV_jGk7M",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

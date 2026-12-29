@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0138510",
+    "type": "movie",
+    "name": "El diablo metió la mano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dTxy4Y6Ik4fMPi7dTyf7paGn5kB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aPdLqBzNo5rBfnZxy15VTc65lO2.jpg",
+    "releaseInfo": "1999",
+    "description": "Anton es un joven que la mañana siguiente a Halloween descubre los cadáveres decapitados de sus padres. Los crímenes se suman a una serie de muertes violentas que han ocurrido en el vecindario y de las que el muchacho no se había enterado. Ahora, atando cabos, empieza a ser consciente de que en realidad tiene mucho que ver con dichas muertes, y es que su mano derecha parece ser que actúa por su propia cuenta.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Fantasía"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0138510",
+    "trailers": [
+      {
+        "source": "tKglCx9xxck",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El diablo metió la mano",
+        "description": "Asi se hizo EL DIABLO METIO LA MANO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Gl8-Z3rVvTs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Diablo Metió la Mano (Trailer español)"
+      },
+      {
+        "source": "HcVrp--9UUc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "4HNUE5qiHsE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Attempting To Kill 'The Host Of Evil'"
+      },
+      {
+        "source": "4NoQ_MIdNd0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Saving Molly From The Demon Hand"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tKglCx9xxck",
+        "title": "Making Of — El diablo metió la mano",
+        "description": "Asi se hizo EL DIABLO METIO LA MANO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Gl8-Z3rVvTs",
+        "title": "El Diablo Metió la Mano (Trailer español)"
+      },
+      {
+        "ytId": "HcVrp--9UUc",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "4HNUE5qiHsE",
+        "title": "Attempting To Kill 'The Host Of Evil'"
+      },
+      {
+        "ytId": "4NoQ_MIdNd0",
+        "title": "Saving Molly From The Demon Hand"
+      }
+    ]
+  }
+}

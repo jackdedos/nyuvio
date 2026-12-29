@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1213641",
+    "type": "movie",
+    "name": "First Man (El primer hombre)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hLXDrsgBqdO0xJHoRlBBMMortWL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jrudoaXcoLyHRPdolyOGemXgPEs.jpg",
+    "releaseInfo": "2018",
+    "description": "Cuenta la historia de la misión de la NASA que llevó al primer hombre a la luna, centrada en Neil Armstrong y el periodo comprendido entre los años 1961 y 1969. Un relato en primera persona, basado en la novela de James R. Hansen, que explora el sacrificio y el precio que representó, tanto para Armstrong como para Estados Unidos, una de las misiones más peligrosas de la historia.",
+    "genres": [
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1213641",
+    "trailers": [
+      {
+        "source": "t0LEMkuA7vU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — First Man (El primer hombre)",
+        "description": "Asi se hizo FIRST MAN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "JnISFkVs4Q0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "FIRST MAN - EL PRIMER HOMBRE - Tráiler 1 (Universal Pictures) - HD"
+      },
+      {
+        "source": "TVowQ4LgwLk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #3"
+      },
+      {
+        "source": "w4GtJB5WAlQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "O9Y7DTCn7Cc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "t0LEMkuA7vU",
+        "title": "Making Of — First Man (El primer hombre)",
+        "description": "Asi se hizo FIRST MAN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "JnISFkVs4Q0",
+        "title": "FIRST MAN - EL PRIMER HOMBRE - Tráiler 1 (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "TVowQ4LgwLk",
+        "title": "Official Trailer #3"
+      },
+      {
+        "ytId": "w4GtJB5WAlQ",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "O9Y7DTCn7Cc",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

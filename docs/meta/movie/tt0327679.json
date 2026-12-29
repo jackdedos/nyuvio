@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0327679",
+    "type": "movie",
+    "name": "Hechizada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4toqLvFh6fNywsR9Y8JK1XTPZ0B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r4Q7GKzTiAzr1MGU1b13s9L12YZ.jpg",
+    "releaseInfo": "2004",
+    "description": "Ella es una joven que vive en un mundo mágico y de fantasía en el que a todos los niños al nacer se les concede un don por parte de una hada superiora. El don de Ella, más que don una maldición, es la obediencia. Como consecuencia de esta circunstancia, Ella no puede negarse a ninguna orden, lo que le traerá más de un problema. En un intento por recuperar el control de su vida, la joven tratará de librarse de la maldición que pesa sobre ella, entrando en un reino lleno de ogros, gigantes y malvadas hermanastras.",
+    "genres": [
+      "Familia",
+      "Fantasía",
+      "Comedia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0327679",
+    "trailers": [
+      {
+        "source": "pBJaowHWRQI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hechizada",
+        "description": "Asi se hizo HECHIZADA con Anne Hathaway (Making Of subtitulado al español)"
+      },
+      {
+        "source": "YQFCpr0iVBE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "HECHIZADA (Trailer español)"
+      },
+      {
+        "source": "OoSUHgs7hCs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "_zeJP7uWexU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Freeze!\" Market Theft Scene"
+      },
+      {
+        "source": "54wMH373xx4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ella Enchanted (2004) Official Trailer #1 - Anne Hathaway Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pBJaowHWRQI",
+        "title": "Making Of — Hechizada",
+        "description": "Asi se hizo HECHIZADA con Anne Hathaway (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "YQFCpr0iVBE",
+        "title": "HECHIZADA (Trailer español)"
+      },
+      {
+        "ytId": "OoSUHgs7hCs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "_zeJP7uWexU",
+        "title": "\"Freeze!\" Market Theft Scene"
+      },
+      {
+        "ytId": "54wMH373xx4",
+        "title": "Ella Enchanted (2004) Official Trailer #1 - Anne Hathaway Movie HD"
+      }
+    ]
+  }
+}

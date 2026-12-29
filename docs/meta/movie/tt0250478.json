@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0250478",
+    "type": "movie",
+    "name": "Krámpack",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/AjbyMOa7Oxyam7ENHz1hARwFJHp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g7J9ca14gehBg3fBhCPOJPCDhfB.jpg",
+    "releaseInfo": "2000",
+    "description": "Nico, un estudiante de dieciséis años, viaja hasta Barcelona para reunirse con su amigo Dani, cuyos padres están fuera. Los dos deciden plantearse un objetivo: perder la virginidad ese mismo verano. Cuando conocen a Berta y Elena, dos chicas de su edad, Dani comienza a descubrir que siente mucho más interés por su amigo que por las mujeres, poniendo en apuros su amistad con Nico.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0250478",
+    "trailers": [
+      {
+        "source": "ZCtjy1fAi_I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Krámpack",
+        "description": "Asi se hizo KRAMPACK (Making Of subtitulado en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZCtjy1fAi_I",
+        "title": "Making Of — Krámpack",
+        "description": "Asi se hizo KRAMPACK (Making Of subtitulado en español)"
+      }
+    ]
+  }
+}

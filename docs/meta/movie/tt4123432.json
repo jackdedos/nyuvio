@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt4123432",
+    "type": "movie",
+    "name": "Animales fantásticos III. Los secretos de Dumbledore",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yOeuJdwag4bAlnvgrdweRoiuXGC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
+    "releaseInfo": "2022",
+    "description": "El profesor Albus Dumbledore sabe que el poderoso mago oscuro Gellert Grindelwald está haciendo planes para apoderarse del mundo mágico. Incapaz de detenerlo él solo, confía en el Magizoólogo Newt Scamander para dirigir un intrépido equipo de magos, brujas y un valiente panadero Muggle en una misión peligrosa, donde se encuentran con antiguos y nuevos animales y se enfrentan a una legión cada vez más numerosa de seguidores de Grindelwald.",
+    "genres": [
+      "Fantasía",
+      "Aventura"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt4123432",
+    "trailers": [
+      {
+        "source": "8SHqhcb9e7c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Animales fantásticos III. Los secretos de Dumbledore",
+        "description": "Asi se hizo ANIMALES FANTASTICOS : LOS SECRETOS DE DUMBLEDORE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "oImEeiCiYTk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial 2 [Doblado]"
+      },
+      {
+        "source": "ZfPlsOgawWY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial [Doblado]"
+      },
+      {
+        "source": "ptROxMmGlXo",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Tráiler Oficial el lunes [Doblado]"
+      },
+      {
+        "source": "Fo6TfHkLW6Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8SHqhcb9e7c",
+        "title": "Making Of — Animales fantásticos III. Los secretos de Dumbledore",
+        "description": "Asi se hizo ANIMALES FANTASTICOS : LOS SECRETOS DE DUMBLEDORE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "oImEeiCiYTk",
+        "title": "Tráiler Oficial 2 [Doblado]"
+      },
+      {
+        "ytId": "ZfPlsOgawWY",
+        "title": "Tráiler Oficial [Doblado]"
+      },
+      {
+        "ytId": "ptROxMmGlXo",
+        "title": "Tráiler Oficial el lunes [Doblado]"
+      },
+      {
+        "ytId": "Fo6TfHkLW6Y",
+        "title": "Final Trailer"
+      }
+    ]
+  }
+}

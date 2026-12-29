@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0023245",
+    "type": "movie",
+    "name": "La momia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sOkKfiUGBGZIFyjG6jQ3mCprgYY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7LIbyeZwoeMPPfSaYuQ6VxrCi4T.jpg",
+    "releaseInfo": "1932",
+    "description": "Un grupo de arqueólogos británicos invaden la tumba de un cadáver momificado que resulta ser un sumo sacerdote del antiguo Egipto. La momia, que revivirá accidentalmente 3.700 años después de su muerte, intentará raptar a una joven de ascendencia egipcia que se parece a la princesa que amó en vida y que fue el motivo de su ejecución.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0023245",
+    "trailers": [
+      {
+        "source": "daeYO3iNCKs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La momia",
+        "description": "Asi se hizo LA MOMIA (1932) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Nzo_F-a_tLA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Imhotep Demands The Scroll"
+      },
+      {
+        "source": "Rq-3MdYM9Zk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Mummy has zero boundaries when it comes to personal space and reading time."
+      },
+      {
+        "source": "5eLN8ve_Eoc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "W2W6tXnd5nU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "daeYO3iNCKs",
+        "title": "Making Of — La momia",
+        "description": "Asi se hizo LA MOMIA (1932) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Nzo_F-a_tLA",
+        "title": "Imhotep Demands The Scroll"
+      },
+      {
+        "ytId": "Rq-3MdYM9Zk",
+        "title": "The Mummy has zero boundaries when it comes to personal space and reading time."
+      },
+      {
+        "ytId": "5eLN8ve_Eoc",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "W2W6tXnd5nU",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

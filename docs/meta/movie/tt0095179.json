@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0095179",
+    "type": "movie",
+    "name": "Viernes 13. 7ª parte: Sangre nueva",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4K4noCHKnAsxwFddhkYHbh4EBgz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/roHX6N0VkySKBlramHUw1zdMQHB.jpg",
+    "releaseInfo": "1988",
+    "description": "Desde que el maníaco homicida Jason Voorhees quedó atrapado en unas cadenas al fondo del lago Crystal, el campamento de verano más cercano no ha sufrido ningún altercado... ni asesinatos. Pero una de las campistas, Tina Shepherd, puede ver el futuro y hacer levitar objetos. Su médico conoce los peligros de la telequinesia, pero tiene más interés en aprovecharse de ella que en ayudarla. Y ahora es demasiado tarde. Sin querer, Tina ha liberado a Jason de su tumba acuosa, y el baño de sangre está a punto de empezar",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0095179",
+    "trailers": [
+      {
+        "source": "t5BB6VHOD8U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13. 7ª parte: Sangre nueva (Parte 7, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 7 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "KjL5u_8BlgY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Electrocution"
+      },
+      {
+        "source": "xfbTQDS4Ub4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jason's Resurrection"
+      },
+      {
+        "source": "AMx5hD_bA6s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "I'm Seeing Things"
+      },
+      {
+        "source": "s4aC9ow4m8E",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Staircase"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "t5BB6VHOD8U",
+        "title": "Making Of — Viernes 13. 7ª parte: Sangre nueva (Parte 7, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 7 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "KjL5u_8BlgY",
+        "title": "Electrocution"
+      },
+      {
+        "ytId": "xfbTQDS4Ub4",
+        "title": "Jason's Resurrection"
+      },
+      {
+        "ytId": "AMx5hD_bA6s",
+        "title": "I'm Seeing Things"
+      },
+      {
+        "ytId": "s4aC9ow4m8E",
+        "title": "The Staircase"
+      }
+    ]
+  }
+}

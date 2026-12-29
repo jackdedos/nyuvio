@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0285742",
+    "type": "movie",
+    "name": "Monster's Ball",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gjN2vt5sMqmJ6Vke58ClfOaOcBB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2lZYvShWuVThLM6Oo8zfakdBMqw.jpg",
+    "releaseInfo": "2001",
+    "description": "La familia Grotowski está formada por Hank, su hijo Sonny y su padre Buck. Forma una generación de hombre cuyos trabajo en la prisión federal del estado de Georgia consiste en ejecutar a los condenados a muerte. El patriarca de la familia, ya retirado, ha transmitido a su hijo el odio por la raza negra, pero su nieto Sonny parece apartarse de la tradición familiar. Cuando el gobernador da luz verde a la ejecución de Lawrence Musgrove, un hombre de color, sus últimas horas las pasa en compañía de una prostituta y de Sonny. Tras su muerte, se desencadenará la tragedia.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0285742",
+    "trailers": [
+      {
+        "source": "khxvcUQ1rSA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Monster's Ball",
+        "description": "Asi se hizo MONSTER'S BALL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "s7W-zEsFjMM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "IaTU6U10p5s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "khxvcUQ1rSA",
+        "title": "Making Of — Monster's Ball",
+        "description": "Asi se hizo MONSTER'S BALL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "s7W-zEsFjMM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "IaTU6U10p5s",
+        "title": "Clip"
+      }
+    ]
+  }
+}

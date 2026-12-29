@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt0409904",
+    "type": "movie",
+    "name": "Guardianes del día",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/s1g187Io0kgbMo8tYG2inRSQB45.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qV34mKEiF63iyfc0X3mdayAp6ap.jpg",
+    "releaseInfo": "2006",
+    "description": "Secuela del popular filme fantástico ruso \"Guardianes de la noche\" (2004). Ambientada en el Moscú de nuestros días, la historia gira en torno al conflicto y al equilibrio que vienen manteniendo las fuerzas de la luz y la oscuridad como consecuencia de una tregua establecida desde la Edad Media entre ambos bandos contrapuestos. Pero esta antigua guerra entre las fuerzas de la Luz y la Oscuridad está a punto de alcanzar un trágico resultado. Cada bando ha ganado para sí a un potente Gran Otro, el choque entre ambos se adivina inevitable y Anton Gorodetsky se ve envuelto una vez más en medio de todo este conflicto. Por un lado está el hijo de Anton, Egor, que se ha sumado a las filas de la Oscuridad, mientras que Svetlana, de la que Anton está enamorado, representa la esperanza de la Luz. Pero esto no es más que el comienzo de sus problemas...",
+    "genres": [
+      "Fantasía",
+      "Acción",
+      "Aventura",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0409904",
+    "trailers": [
+      {
+        "source": "j9i5Np3x1aM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guardianes del día",
+        "description": "Asi se hizo GUARDIANES DEL DIA (Making of subtitulado al español)"
+      },
+      {
+        "source": "FLY79X1VJj8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Day Watch (2006) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "j9i5Np3x1aM",
+        "title": "Making Of — Guardianes del día",
+        "description": "Asi se hizo GUARDIANES DEL DIA (Making of subtitulado al español)"
+      },
+      {
+        "ytId": "FLY79X1VJj8",
+        "title": "Day Watch (2006) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

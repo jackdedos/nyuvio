@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt2582498",
+    "type": "movie",
+    "name": "Sweet Virginia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sAnPLylg5OZdJhoiQRnFvG9hWtH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2gGug6mhhYn6sRrym91n3GAq88A.jpg",
+    "releaseInfo": "2017",
+    "description": "Sam es un antiguo campeón de rodeo, que ahora vive apartado en un pequeño pueblo de Alaska, donde regenta un motel. Un sangriento atraco acabado en homicidio lo introducirá en una espiral de secretos y violencia, en este thriller con aires de neowestern.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt2582498",
+    "trailers": [
+      {
+        "source": "rKODOY8D5F0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sweet Virginia (Entrevistas)",
+        "description": "Asi se hizo SWEET VIRGINIA (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "7HxauU_6WvE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Sweet Virginia - Tráiler"
+      },
+      {
+        "source": "Jz3E_CCaAXo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sweet Virginia - Official Trailer l HD l IFC Films"
+      },
+      {
+        "source": "_ZpYlWIaKcg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sweet Virginia Tribeca Film Festival Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rKODOY8D5F0",
+        "title": "Making Of — Sweet Virginia (Entrevistas)",
+        "description": "Asi se hizo SWEET VIRGINIA (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "7HxauU_6WvE",
+        "title": "Sweet Virginia - Tráiler"
+      },
+      {
+        "ytId": "Jz3E_CCaAXo",
+        "title": "Sweet Virginia - Official Trailer l HD l IFC Films"
+      },
+      {
+        "ytId": "_ZpYlWIaKcg",
+        "title": "Sweet Virginia Tribeca Film Festival Clip"
+      }
+    ]
+  }
+}

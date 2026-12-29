@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0076666",
+    "type": "movie",
+    "name": "Fiebre del sábado noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qgwWjfpgGvUPoWXdq5kPLii6AOr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iihMna17sTxP3zwlWBsKZbvDiGZ.jpg",
+    "releaseInfo": "1977",
+    "description": "En Nueva York, después de trabajar toda la semana en una tienda de pinturas de Brooklyn, Tony Manero (John Travolta) se prepara esmeradamente para disfrutar de la noche del sábado: se empapa en colonia Brut, se pone una camisa de flores ajustada, pantalones de tela de gabardina y zapatos de plataforma. En la discoteca de moda, Tony deslumbrará a todos con lo que mejor sabe hacer: bailar.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0076666",
+    "trailers": [
+      {
+        "source": "hIQAW1bnNkg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fiebre del sábado noche",
+        "description": "Asi se hizo FIEBRE DEL SABADO NOCHE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Ze5KdovxqUQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Fiebre del sábado noche (Saturday night fever) ORIGINAL TRAILER ᴴᴰ ESPAÑOL CASTELLANO"
+      },
+      {
+        "source": "lX2FffaLdks",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "L1BYS8HNDnw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "35mm Original Theatrical Trailer [4K] [FTD-0788]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hIQAW1bnNkg",
+        "title": "Making Of — Fiebre del sábado noche",
+        "description": "Asi se hizo FIEBRE DEL SABADO NOCHE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Ze5KdovxqUQ",
+        "title": "Fiebre del sábado noche (Saturday night fever) ORIGINAL TRAILER ᴴᴰ ESPAÑOL CASTELLANO"
+      },
+      {
+        "ytId": "lX2FffaLdks",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "L1BYS8HNDnw",
+        "title": "35mm Original Theatrical Trailer [4K] [FTD-0788]"
+      }
+    ]
+  }
+}

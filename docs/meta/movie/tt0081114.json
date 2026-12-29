@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0081114",
+    "type": "movie",
+    "name": "Maniaco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k5abkpMxYTYYuMahgVXF10h1s4Q.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f1csUYDRIdlqV8P77qsTAqNJQDh.jpg",
+    "releaseInfo": "1980",
+    "description": "Un asesino se mueve por las calles de Nueva York. Mata a mujeres brutalmente, se lleva sus cabelleras y las expone en maniquís en su asqueroso apartamento. Es su único contacto con el mundo fuera hasta que conoce a una guapa fotógrafa. Pero... ¿puede un maníaco formar simple amistad?",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0081114",
+    "trailers": [
+      {
+        "source": "Q_e-_QwGQmc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Maniaco",
+        "description": "Asi se hizo MANIAC de William Lustig (Making Of subtitulado en español)"
+      },
+      {
+        "source": "pupXI2Bl8-Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Restored Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Q_e-_QwGQmc",
+        "title": "Making Of — Maniaco",
+        "description": "Asi se hizo MANIAC de William Lustig (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "pupXI2Bl8-Y",
+        "title": "Restored Trailer"
+      }
+    ]
+  }
+}

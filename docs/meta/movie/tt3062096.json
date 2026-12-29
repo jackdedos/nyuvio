@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt3062096",
+    "type": "movie",
+    "name": "Inferno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lCGqpwsgjegq26fMiR54ugJtIc6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/y3w1fdR3QfYy22ryvhRl6YyHohs.jpg",
+    "releaseInfo": "2016",
+    "description": "Robert Langdon se despierta en una habitación de hospital en Florencia, Italia, sin memoria de lo que ha ocurrido en los últimos días. De repente se encuentra a sí mismo, una vez más, el blanco de una cacería humana importante. Pero con la ayuda de la Dra Sienna Brooks, y su conocimiento de la simbología, Langdon va a tratar de recuperar su libertad, y la pérdida de los recuerdos, todo al mismo tiempo que resuelve los más intrincados enigmas que ha enfrentado.",
+    "genres": [
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt3062096",
+    "trailers": [
+      {
+        "source": "xQ2dIYx8gb8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Inferno",
+        "description": "Asi se hizo EL CODIGO DA VINCI : INFERNO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "-_9ML-xA1Co",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "INFERNO. Tráiler Oficial en español HD. Ya en cines."
+      },
+      {
+        "source": "RH2BD49sEZI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "INFERNO - Official Trailer (HD)"
+      },
+      {
+        "source": "xbNBB1D37U8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "INFERNO - Teaser Trailer (HD)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xQ2dIYx8gb8",
+        "title": "Making Of — Inferno",
+        "description": "Asi se hizo EL CODIGO DA VINCI : INFERNO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "-_9ML-xA1Co",
+        "title": "INFERNO. Tráiler Oficial en español HD. Ya en cines."
+      },
+      {
+        "ytId": "RH2BD49sEZI",
+        "title": "INFERNO - Official Trailer (HD)"
+      },
+      {
+        "ytId": "xbNBB1D37U8",
+        "title": "INFERNO - Teaser Trailer (HD)"
+      }
+    ]
+  }
+}

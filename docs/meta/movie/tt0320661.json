@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0320661",
+    "type": "movie",
+    "name": "El reino de los cielos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pIrjgBmZYnwKvx4WoTkhyhKSHTp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kP8rK9dGS1pr0HrnmXfIi2heWjo.jpg",
+    "releaseInfo": "2005",
+    "description": "Balián de Ibelín viaja a Jerusalén durante las cruzadas del siglo XII, donde será el defensor de su pueblo.",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Aventura",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0320661",
+    "trailers": [
+      {
+        "source": "wx9AnZEKRec",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El reino de los cielos (Parte 1/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 1/5 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "fosfNW2mLVI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El reino de los cielos (Parte 2/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 2/5 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "o_r1oOv3-J8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El reino de los cielos (Parte 3/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 3/5 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "I0uSPTZqldw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El reino de los cielos (Parte 4/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 4/5 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ZJe3wfoYd7g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El reino de los cielos (Parte 5/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 5/5 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6Z2wGCZ2fSM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Kingdom of Heaven (2005) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wx9AnZEKRec",
+        "title": "Making Of — El reino de los cielos (Parte 1/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 1/5 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "fosfNW2mLVI",
+        "title": "Making Of — El reino de los cielos (Parte 2/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 2/5 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "o_r1oOv3-J8",
+        "title": "Making Of — El reino de los cielos (Parte 3/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 3/5 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "I0uSPTZqldw",
+        "title": "Making Of — El reino de los cielos (Parte 4/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 4/5 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ZJe3wfoYd7g",
+        "title": "Making Of — El reino de los cielos (Parte 5/5)",
+        "description": "Asi se hizo EL REINO DE LOS CIELOS - Parte 5/5 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6Z2wGCZ2fSM",
+        "title": "Kingdom of Heaven (2005) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

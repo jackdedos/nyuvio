@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0365748",
+    "type": "movie",
+    "name": "Zombies Party",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7TDWZVx599M0LVMAnvT3L2K0cCU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wb34q3VgzHgL8frVMywrN3wXmqx.jpg",
+    "releaseInfo": "2004",
+    "description": "Año 93\n\nLa vida de Shaun es un callejón sin salida. Se pasa la vida en la taberna local con su amigo íntimo Ed, discute con su madre y descuida a su novia, Liz. Cuando Liz le deja plantado. Shaun decide, finalmente, poner su vida en orden. Tiene que reconquistar el corazón de su novia, enmendar sus relaciones con su madre y enfrentarse a las responsabilidades de un adulto.",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0365748",
+    "trailers": [
+      {
+        "source": "spXfM0qyrK0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Zombies Party",
+        "description": "Asi se hizo SHAUN OF THE DEAD (ZOMBIES PARTY) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "12Ok6bbV7rQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Shaun of the Dead - International Trailer (2004)"
+      },
+      {
+        "source": "_QuY93B2FS0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary Release Official Trailer"
+      },
+      {
+        "source": "cqDy3dXLBO8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "aVim4dvAiqM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shaun Distracts the Zombies"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "spXfM0qyrK0",
+        "title": "Making Of — Zombies Party",
+        "description": "Asi se hizo SHAUN OF THE DEAD (ZOMBIES PARTY) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "12Ok6bbV7rQ",
+        "title": "Shaun of the Dead - International Trailer (2004)"
+      },
+      {
+        "ytId": "_QuY93B2FS0",
+        "title": "20th Anniversary Release Official Trailer"
+      },
+      {
+        "ytId": "cqDy3dXLBO8",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "aVim4dvAiqM",
+        "title": "Shaun Distracts the Zombies"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt1029234",
+    "type": "movie",
+    "name": "Mártires",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9NtdiwKhQkUtEtV9ckzKjaYRtVX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fO1hwjlUqDe1ixO7eMfxTby62Ut.jpg",
+    "releaseInfo": "2008",
+    "description": "La búsqueda de una joven por venganza contra las personas que la secuestraron y atormentaron cuando era niña, la lleva a ella y a una amiga, que también es víctima de maltrato infantil, en un viaje aterrador a un infierno de depravación.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1029234",
+    "trailers": [
+      {
+        "source": "1pFjrjD9HR0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mártires (Subtitulado)",
+        "description": "Asi se hizo MARTYRS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "dRXAA3n24IM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mártires (Entrevistas)",
+        "description": "Asi se hizo MARTYRS (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "PjMdcg48UFI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MARTYRS Tráiler | HD Lanzamiento en Blu-Ray y DVD en España."
+      },
+      {
+        "source": "1a9AgSIpobc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Masters of Cinema Trailer [Subtitled]"
+      },
+      {
+        "source": "pllsL5vvmZI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "V8xnh3TuDwk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Lucie wakes screaming, convinced something is in the room"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1pFjrjD9HR0",
+        "title": "Making Of — Mártires (Subtitulado)",
+        "description": "Asi se hizo MARTYRS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "dRXAA3n24IM",
+        "title": "Making Of — Mártires (Entrevistas)",
+        "description": "Asi se hizo MARTYRS (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "PjMdcg48UFI",
+        "title": "MARTYRS Tráiler | HD Lanzamiento en Blu-Ray y DVD en España."
+      },
+      {
+        "ytId": "1a9AgSIpobc",
+        "title": "Masters of Cinema Trailer [Subtitled]"
+      },
+      {
+        "ytId": "pllsL5vvmZI",
+        "title": "Clip"
+      },
+      {
+        "ytId": "V8xnh3TuDwk",
+        "title": "Lucie wakes screaming, convinced something is in the room"
+      }
+    ]
+  }
+}

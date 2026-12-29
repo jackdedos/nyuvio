@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0045883",
+    "type": "movie",
+    "name": "Hondo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7ID1Zl2TIflgd5yVErroaT3Podg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zZWFQH8Sh5g3FsljHEZJVa9Lgwg.jpg",
+    "releaseInfo": "1953",
+    "description": "Los tambores de guerra apaches representan una clara y siniestra advertencia para Angie Lowe (Geraldine Page), una mujer que vive con su hijo Johnny en una granja aislada. Hondo Lane (John Wayne), un correo de la caballería, se convierte en protector de la testaruda mujer y en una figura paternal para su hijo. Angie, decidida a esperar el regreso de su marido, rehúsa dejar su hacienda a pesar de que el ataque de los indios es inminente. Al mismo tiempo, se siente cada vez más atraída por Hondo, un hombre endurecido por la vida, pero todavía capacitado para la simpatía, la amabilidad y el amor.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0045883",
+    "trailers": [
+      {
+        "source": "z1q4nlFhl3s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hondo",
+        "description": "Asi se hizo HONDO (Con John Wayne) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "zIlTK68TUOE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hondo (1953) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "z1q4nlFhl3s",
+        "title": "Making Of — Hondo",
+        "description": "Asi se hizo HONDO (Con John Wayne) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "zIlTK68TUOE",
+        "title": "Hondo (1953) Original Trailer [HD]"
+      }
+    ]
+  }
+}

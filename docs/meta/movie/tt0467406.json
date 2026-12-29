@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0467406",
+    "type": "movie",
+    "name": "Juno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jMn8zYdy02C6LtaYx4I2B8Wa346.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sRXMmeNHTSWRYdDz3zaHNyyPJ0u.jpg",
+    "releaseInfo": "2007",
+    "description": "Juno Macguff tiene 16 años y es, según los adultos que la rodean, más inteligente de lo que le conviene. Y sí, es cierto, es ingeniosa, culta, rápida en las respuestas, observadora y, sobre todo, sarcástica. Ese sarcasmo es su particular trinchera para esconder sus miedos y las dudas. La relación que mantiene con un compañero de clase, Bleeker, acaba de dejar fruto: está embarazada. A él le interesa poco el asunto, o más bien nada. Juno está sola con su problema pero ya ha tomado una decisión: tendrá el niño y lo dará en adopción. Su padre y su madrastra están de acuerdo. Ahora hay que encontrar padres adoptivos adecuados. Son Mark y Vanessa, y son ideales. Sólo que Mark comparte demasiado con Juno, demasiadas aficiones comunes y un entendimiento a primera vista...",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0467406",
+    "trailers": [
+      {
+        "source": "ZJietNab3OE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Juno",
+        "description": "Asi se hizo JUNO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Nj0gq4LiSHY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"Juno: Embarazada por Accidente\" - Trailer"
+      },
+      {
+        "source": "miy1fE-8Z0U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "#TBT Trailer"
+      },
+      {
+        "source": "K0SKf0K3bxg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "JUNO Trailer"
+      },
+      {
+        "source": "20PQBtyfNZY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"All I Want Is You\"  Video"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZJietNab3OE",
+        "title": "Making Of — Juno",
+        "description": "Asi se hizo JUNO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Nj0gq4LiSHY",
+        "title": "\"Juno: Embarazada por Accidente\" - Trailer"
+      },
+      {
+        "ytId": "miy1fE-8Z0U",
+        "title": "#TBT Trailer"
+      },
+      {
+        "ytId": "K0SKf0K3bxg",
+        "title": "JUNO Trailer"
+      },
+      {
+        "ytId": "20PQBtyfNZY",
+        "title": "\"All I Want Is You\"  Video"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0454065",
+    "type": "movie",
+    "name": "La antena",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hHe7E6zHtSnqa0iI7EO54jrHySE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xy7lAlRJh3aQCoqjdc5UpOQhaPt.jpg",
+    "releaseInfo": "2007",
+    "description": "En una ciudad futurista, los residentes han perdido sus voces ante el omnipotente Señor TV y la corporación sin nombre que manda la metrópoli.",
+    "genres": [
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0454065",
+    "trailers": [
+      {
+        "source": "4btHO4q_UJY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La antena",
+        "description": "Asi se hizo LA ANTENA (2007) (Making Of en español)"
+      },
+      {
+        "source": "dMs0n0qUMUY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4btHO4q_UJY",
+        "title": "Making Of — La antena",
+        "description": "Asi se hizo LA ANTENA (2007) (Making Of en español)"
+      },
+      {
+        "ytId": "dMs0n0qUMUY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

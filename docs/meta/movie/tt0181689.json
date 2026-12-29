@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0181689",
+    "type": "movie",
+    "name": "Minority Report",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q5qipy536mgsejg6AWPP9lmkGkG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
+    "releaseInfo": "2002",
+    "description": "Washington DC, año 2054. La policía utiliza tecnología psíquica para arrestar y enjuiciar a los asesinos antes de que cometan un crimen. El futuro se puede predecir y los culpables son detenidos por la unidad de élite Precrime antes de que puedan delinquir. Las pruebas se basan en los \"precogs\", tres seres psíquicos cuyas visiones sobre los asesinatos nunca han fallado.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0181689",
+    "trailers": [
+      {
+        "source": "2JdWZK2OI60",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Minority Report (Parte 1/2)",
+        "description": "Asi se hizo MINORITY REPORT --Parte 1/2-- (Making Of subtitulado al español)"
+      },
+      {
+        "source": "bBlTyhIGgB8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Minority Report (Parte 2/2)",
+        "description": "Asi se hizo MINORITY REPORT --Parte 2/2-- (Making Of subtitulado al español)"
+      },
+      {
+        "source": "3JNsNp2DVSE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #3"
+      },
+      {
+        "source": "qHcCzIgHwV0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      },
+      {
+        "source": "aGWQYgZZEEQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2JdWZK2OI60",
+        "title": "Making Of — Minority Report (Parte 1/2)",
+        "description": "Asi se hizo MINORITY REPORT --Parte 1/2-- (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "bBlTyhIGgB8",
+        "title": "Making Of — Minority Report (Parte 2/2)",
+        "description": "Asi se hizo MINORITY REPORT --Parte 2/2-- (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "3JNsNp2DVSE",
+        "title": "Trailer #3"
+      },
+      {
+        "ytId": "qHcCzIgHwV0",
+        "title": "Trailer #2"
+      },
+      {
+        "ytId": "aGWQYgZZEEQ",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

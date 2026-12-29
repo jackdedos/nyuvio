@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt2490326",
+    "type": "movie",
+    "name": "Dulces criaturas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gC0oXJ2DcePLBcH5lQ33sxR0SpV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ctmEbssNFywTiwekSl4LJw1s1jq.jpg",
+    "releaseInfo": "2014",
+    "description": "El film empieza cuando un misterioso virus ataca una escuela aislada, transformando a los niños preadolescentes en un enjambre de salvajes estúpidos. El menos esperado de todos deberá liderar a los profesores en una lucha por sus vidas contra estos monstruosos alumnos.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Acción",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt2490326",
+    "trailers": [
+      {
+        "source": "vVU9g0Rb1qc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dulces criaturas (Entrevistas)",
+        "description": "Asi se hizo COOTIES (DULCES CRIATURAS) (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "S8xQLN181kY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "jR3JlEXdBIo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cooties (2/10) Movie CLIP - Oh Look, Carnage (2014) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vVU9g0Rb1qc",
+        "title": "Making Of — Dulces criaturas (Entrevistas)",
+        "description": "Asi se hizo COOTIES (DULCES CRIATURAS) (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "S8xQLN181kY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "jR3JlEXdBIo",
+        "title": "Cooties (2/10) Movie CLIP - Oh Look, Carnage (2014) HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0406375",
+    "type": "movie",
+    "name": "Zathura: Una aventura espacial",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/svCwqsP9UDr14fYDLawJfDgEsSD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/s9Bn7Mx4U9cWOR1WdFZjU1DTAkh.jpg",
+    "releaseInfo": "2005",
+    "description": "Cuando su padre se va a trabajar y quedan al cuidado de su hermana mayor, Danny, de seis años, y Walter, de diez, o riñen o se aburren soberanamente. Durante una pelea, Danny se esconde en un pequeño montacargas, y Walter lo hace bajar hasta el oscuro y temido sótano. Allí descubre el antiguo tablero de metal de un juego de mesa llamado “Zathura”; después de intentar, sin éxito, que su hermano juegue con él, Danny empieza a jugar solo. Desde la primera jugada, Danny se da cuenta de que no es un juego de mesa normal. La ficha de la nave espacial se mueve sola y, cuando aterriza en un espacio, expulsa una tarjeta que dice: “Lluvia de meteoritos, adopta tácticas evasivas”; inmediatamente, sobre la casa, empiezan a caer meteoritos fundidos y calientes. Cuando Danny y Walter miran a través del gran agujero abierto en el techo, descubren con horror que han sido lanzados al espacio sideral.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Familia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0406375",
+    "trailers": [
+      {
+        "source": "Gq7kC91AEfY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Zathura: Una aventura espacial",
+        "description": "Asi se hizo ZATHURA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "hxrF-X1yn6Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Gq7kC91AEfY",
+        "title": "Making Of — Zathura: Una aventura espacial",
+        "description": "Asi se hizo ZATHURA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "hxrF-X1yn6Q",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

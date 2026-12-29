@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0268695",
+    "type": "movie",
+    "name": "La máquina del tiempo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/etqDF1zxjegHcVei2T9sKLaZ5s2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/i0eOILDW8HipIkOUSKhB1dvZzNJ.jpg",
+    "releaseInfo": "2002",
+    "description": "El científico e inventor Alexander Hartdegen ha tomado la decisión de probar que los viajes a través del tiempo son posibles. Una tragedia personal que lo ha sumido en la desesperación es la razón de su deseo de volver al pasado. Pero la máquina de su invención, en contra de sus deseos, lo lleva al futuro (800.000 después), donde descubre que la humanidad se ha dividido en dos bandos: perseguidores y perseguidos.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0268695",
+    "trailers": [
+      {
+        "source": "OvQiYWIkZto",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La máquina del tiempo",
+        "description": "Asi se hizo LA MAQUINA DEL TIEMPO (2002) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "TgQSRR2yxR0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La máquina del tiempo (Trailer en castellano)"
+      },
+      {
+        "source": "pC6Z6MGQr14",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "5zckzIWvygY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "vMJbKHUO93Q",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OvQiYWIkZto",
+        "title": "Making Of — La máquina del tiempo",
+        "description": "Asi se hizo LA MAQUINA DEL TIEMPO (2002) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "TgQSRR2yxR0",
+        "title": "La máquina del tiempo (Trailer en castellano)"
+      },
+      {
+        "ytId": "pC6Z6MGQr14",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "5zckzIWvygY",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "vMJbKHUO93Q",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

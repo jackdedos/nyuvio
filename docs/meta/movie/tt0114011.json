@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0114011",
+    "type": "movie",
+    "name": "Amigas para siempre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r44pwYqAQOzMfoiu9pYWMUqwCbl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ic529Vlnxmp2ArVSYr5vBLoNFEK.jpg",
+    "releaseInfo": "1995",
+    "description": "Cuatro íntimas amigas de la infancia, cuyas vidas han seguido caminos muy diversos, deciden reunirse tras veinte años de separación, para celebrar el embarazo de una de ellas. Juntas recordarán maravillosos momentos, peripecias y travesuras de un verano de los 70 en el que una gran promesa marcó y unió sus vidas.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0114011",
+    "trailers": [
+      {
+        "source": "JI9LpQyDl0g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Amigas para siempre",
+        "description": "Asi se hizo AMIGAS PARA SIEMPRE (1995) (Making Of doblado al español)"
+      },
+      {
+        "source": "SQIJVjjaoWA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Amigas para siempre -  Now and Then-  1995 trailer CASTELLANO"
+      },
+      {
+        "source": "RQLVzTtt2Ws",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Now and Then (1995) Official Trailer 1 - Christina Ricci, Rosie O'Donnell Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JI9LpQyDl0g",
+        "title": "Making Of — Amigas para siempre",
+        "description": "Asi se hizo AMIGAS PARA SIEMPRE (1995) (Making Of doblado al español)"
+      },
+      {
+        "ytId": "SQIJVjjaoWA",
+        "title": "Amigas para siempre -  Now and Then-  1995 trailer CASTELLANO"
+      },
+      {
+        "ytId": "RQLVzTtt2Ws",
+        "title": "Now and Then (1995) Official Trailer 1 - Christina Ricci, Rosie O'Donnell Movie HD"
+      }
+    ]
+  }
+}

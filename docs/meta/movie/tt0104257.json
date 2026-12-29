@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "id": "tt0104257",
+    "type": "movie",
+    "name": "Algunos hombres buenos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fPDeGYYHN3Un7xK3qrpXMSOp1t8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8UOdqhVP28OcnzNL6DnQf0GDLvR.jpg",
+    "releaseInfo": "1992",
+    "description": "El teniente Daniel Kaffee es un joven y prometedor abogado de la Marina que tiene una excelente reputación. Sus superiores le confían la defensa de dos marines acusados de asesinato. A primera vista, el caso no parece complicado. Pero cuando tenga que vérselas con el Coronel Nathan R. Jessup, comandante en jefe de la base de Guantánamo, saldrán a la luz nuevas pistas que harán que el caso adquiera dimensiones insospechadas.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0104257",
+    "trailers": [
+      {
+        "source": "t0CYJB5lB5Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Algunos hombres buenos (Parte 1/2)",
+        "description": "Asi se hizo ALGUNOS HOMBRES BUENOS - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "FVVWSfqW2Ng",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Algunos hombres buenos (Parte 2/2)",
+        "description": "Asi se hizo ALGUNOS HOMBRES BUENOS - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "oYd-IIWFEL4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Algunos hombres buenos (1992) Trailer español HD"
+      },
+      {
+        "source": "WIupxAWMNdU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"Algunos hombres buenos\" (A Few Good Men) - Trailer (VO)"
+      },
+      {
+        "source": "2T2pyqrr8UM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "uTE592ryZx4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Few Good Men ≣ 1992 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "t0CYJB5lB5Y",
+        "title": "Making Of — Algunos hombres buenos (Parte 1/2)",
+        "description": "Asi se hizo ALGUNOS HOMBRES BUENOS - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "FVVWSfqW2Ng",
+        "title": "Making Of — Algunos hombres buenos (Parte 2/2)",
+        "description": "Asi se hizo ALGUNOS HOMBRES BUENOS - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "oYd-IIWFEL4",
+        "title": "Algunos hombres buenos (1992) Trailer español HD"
+      },
+      {
+        "ytId": "WIupxAWMNdU",
+        "title": "\"Algunos hombres buenos\" (A Few Good Men) - Trailer (VO)"
+      },
+      {
+        "ytId": "2T2pyqrr8UM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "uTE592ryZx4",
+        "title": "A Few Good Men ≣ 1992 ≣ Trailer"
+      }
+    ]
+  }
+}

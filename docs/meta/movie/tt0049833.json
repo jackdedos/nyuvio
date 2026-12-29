@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0049833",
+    "type": "movie",
+    "name": "Los Diez Mandamientos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kUfNxdftpiADE92Ch2Z0IRZjwwm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3e3dVaVrla2GH6CWKbNRjTvk3s8.jpg",
+    "releaseInfo": "1956",
+    "description": "Drama bíblico ambientado en el Antiguo Egipto que narra la historia de Moisés, favorito de la familia del faraón, el cual decide renunciar a su vida de privilegios para conducir a su pueblo, los hebreos esclavizados en Egipto, hacia la libertad.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0049833",
+    "trailers": [
+      {
+        "source": "j5NXJhfslMM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Diez Mandamientos",
+        "description": "Asi se hizo LOS DIEZ MANDAMIENTOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "wRBV8OHLC4Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los Diez Mandamientos trailer original - español"
+      },
+      {
+        "source": "KBzbyIPWVT4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "TwPwRyF9RH0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Parting the Red Sea Clip"
+      },
+      {
+        "source": "_vHnxV_C9XA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1966 Re-Release Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "j5NXJhfslMM",
+        "title": "Making Of — Los Diez Mandamientos",
+        "description": "Asi se hizo LOS DIEZ MANDAMIENTOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "wRBV8OHLC4Q",
+        "title": "Los Diez Mandamientos trailer original - español"
+      },
+      {
+        "ytId": "KBzbyIPWVT4",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "TwPwRyF9RH0",
+        "title": "Parting the Red Sea Clip"
+      },
+      {
+        "ytId": "_vHnxV_C9XA",
+        "title": "1966 Re-Release Trailer"
+      }
+    ]
+  }
+}

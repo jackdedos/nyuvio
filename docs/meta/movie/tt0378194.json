@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0378194",
+    "type": "movie",
+    "name": "Kill Bill: Volumen 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oEbYyyl3w2dptDZCfXr8NHEHFkl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pgG6tzJzC8mjGqhaT8IWwEk00xf.jpg",
+    "releaseInfo": "2004",
+    "description": "Tras eliminar a algunos de los miembros de la banda que intentó asesinarla el día de su boda, \"Mamba Negra\" prosigue su venganza e intenta acabar con el resto de la banda, en especial con su antiguo jefe, Bill, que la dio por muerta dejándola en coma.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0378194",
+    "trailers": [
+      {
+        "source": "OYBScd6L60E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Kill Bill: Volumen 2",
+        "description": "Asi se hizo KILL BILL VOL.2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "cOmJ-koXwIA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Master Pai Trains Beatrix"
+      },
+      {
+        "source": "q2h6EFk36kI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "NoD1oT6MByI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Theatrical Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OYBScd6L60E",
+        "title": "Making Of — Kill Bill: Volumen 2",
+        "description": "Asi se hizo KILL BILL VOL.2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "cOmJ-koXwIA",
+        "title": "Master Pai Trains Beatrix"
+      },
+      {
+        "ytId": "q2h6EFk36kI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "NoD1oT6MByI",
+        "title": "Theatrical Teaser Trailer"
+      }
+    ]
+  }
+}

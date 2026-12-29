@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0088247",
+    "type": "movie",
+    "name": "Terminator",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9KI49SBnwAOzGcMw1onIki7vd2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+    "releaseInfo": "1984",
+    "description": "Un cyborg ha sido enviado desde el futuro en una misión mortal: eliminar a Sarah Connor, una joven cuya vida tendrá una gran importancia en los próximos años. Sarah tiene sólo un protector —Kyle Reese— también enviado desde el futuro. El Terminator utiliza su inteligencia excepcional y fuerza para encontrar a Sarah, pero ¿hay alguna forma de detener al cyborg aparentemente indestructible?",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0088247",
+    "trailers": [
+      {
+        "source": "1mv7jfWXAVY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Terminator (Parte 1/3)",
+        "description": "Asi se hizo TERMINATOR - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "9PCZCt1kJ2g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Terminator (Parte 2/3)",
+        "description": "Asi se hizo TERMINATOR - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "MFDyIz0rDBM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Terminator (Parte 3/3)",
+        "description": "Asi se hizo TERMINATOR - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "alLxdt9PLMc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Terminator"
+      },
+      {
+        "source": "nGrW-OR2uDk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "hdHH0dEqMQ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-release Teaser Trailer"
+      },
+      {
+        "source": "ZuFkEzwi58o",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Highway Chase Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1mv7jfWXAVY",
+        "title": "Making Of — Terminator (Parte 1/3)",
+        "description": "Asi se hizo TERMINATOR - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "9PCZCt1kJ2g",
+        "title": "Making Of — Terminator (Parte 2/3)",
+        "description": "Asi se hizo TERMINATOR - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "MFDyIz0rDBM",
+        "title": "Making Of — Terminator (Parte 3/3)",
+        "description": "Asi se hizo TERMINATOR - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "alLxdt9PLMc",
+        "title": "Terminator"
+      },
+      {
+        "ytId": "nGrW-OR2uDk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "hdHH0dEqMQ4",
+        "title": "Re-release Teaser Trailer"
+      },
+      {
+        "ytId": "ZuFkEzwi58o",
+        "title": "Highway Chase Scene"
+      }
+    ]
+  }
+}

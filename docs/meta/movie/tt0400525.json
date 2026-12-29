@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0400525",
+    "type": "movie",
+    "name": "La cosecha de hielo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/36DEW0DVgZrd0zy4vXMEuHZUFkr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qDEU8UwN07cz689uErkWtMlok0m.jpg",
+    "releaseInfo": "2005",
+    "description": "Es la víspera de Navidad en Wichita (Kansas). Charlie Arglist (John Cusack), un picapleitos experto en asuntos más bien turbios, y su compinche Vic Cavanaugh (Billy Bob Thornton) acaban de estafarle más de dos millones de dólares a Bill Guerrard (Randy Quaid), el capo de Kansas City. Pero lo que Charlie realmente desea es fugarse con la espectacular Renata (Connie Nielsen), que dirige un club de strip-tease.",
+    "genres": [
+      "Crimen",
+      "Comedia",
+      "Suspense"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0400525",
+    "trailers": [
+      {
+        "source": "9fBcdSmAbWc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La cosecha de hielo",
+        "description": "Asi se hizo LA COSECHA DE HIELO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "LJ3RRfGWHVE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ice Harvest (2005) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9fBcdSmAbWc",
+        "title": "Making Of — La cosecha de hielo",
+        "description": "Asi se hizo LA COSECHA DE HIELO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "LJ3RRfGWHVE",
+        "title": "The Ice Harvest (2005) Trailer"
+      }
+    ]
+  }
+}

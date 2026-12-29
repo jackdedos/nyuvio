@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0089173",
+    "type": "movie",
+    "name": "Viernes 13. Parte V: Un nuevo comienzo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5i3dGT3pD3tRsqRiIsMY29YAg1A.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/s24BnEjgnDFZrUHaL3IYhGTcBZ0.jpg",
+    "releaseInfo": "1985",
+    "description": "Jason ha regresado, con su máscara de hockey y dispuesto a poner de nuevo en práctica todas sus viejas costumbres y trucos en esta nueva entrega. Esta vez parece que ha puesto sus ojos en los jóvenes residentes de una retirada mansión, a medio camino del pueblo. Algunos de estos adolescentes acabarán en mitades, cuartos... Jason es capaz de convertir en realidad los peores sueños.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0089173",
+    "trailers": [
+      {
+        "source": "pJpZ4FUV8UY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13. Parte V: Un nuevo comienzo (Parte 5, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 5 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "cZ5cMK-3Z_I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Friday the 13th: A New Beginning (1985) Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pJpZ4FUV8UY",
+        "title": "Making Of — Viernes 13. Parte V: Un nuevo comienzo (Parte 5, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 5 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "cZ5cMK-3Z_I",
+        "title": "Friday the 13th: A New Beginning (1985) Trailer #1"
+      }
+    ]
+  }
+}

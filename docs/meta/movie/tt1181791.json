@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1181791",
+    "type": "movie",
+    "name": "Black Death",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8RfeSQHqffrGj8JirFYbA6rK4wJ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dQhVu7ZSgvgAuYAEoD9mXvqpp1.jpg",
+    "releaseInfo": "2010",
+    "description": "A mediados del siglo XIV, Inglaterra se ve asolada por la terrible Peste Negra. En un mundo apocalíptico, dominado por las supersticiones, el joven monje Osmund recibe el encargo de conducir a Ulric, un temible caballero, y a su grupo de mercenarios a un pueblo próximo a un pantano, en el que, según los rumores, los muertos vuelven a la vida.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Terror"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt1181791",
+    "trailers": [
+      {
+        "source": "y7UIcRcsb_I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Black Death",
+        "description": "Asi se hizo BLACK DEATH (Making Of subtitulado al español)"
+      },
+      {
+        "source": "JkOwLCib1Tk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "mC-isQpbJoo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Redband Trailer"
+      },
+      {
+        "source": "iv6KNhFhYmM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "US Trailer"
+      },
+      {
+        "source": "cIICmsJtrUI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "y7UIcRcsb_I",
+        "title": "Making Of — Black Death",
+        "description": "Asi se hizo BLACK DEATH (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "JkOwLCib1Tk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "mC-isQpbJoo",
+        "title": "Official US Redband Trailer"
+      },
+      {
+        "ytId": "iv6KNhFhYmM",
+        "title": "US Trailer"
+      },
+      {
+        "ytId": "cIICmsJtrUI",
+        "title": "Teaser"
+      }
+    ]
+  }
+}

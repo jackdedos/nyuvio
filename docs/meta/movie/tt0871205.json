@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "id": "tt0871205",
+    "type": "movie",
+    "name": "Mr. Bean: Police Station",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qJhVPkjV2YlNrtv4NWnhlD7CczB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/e95zyU2MsoU5OMCxP2hoT7ZFhW3.jpg",
+    "releaseInfo": "1991",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0871205",
+    "trailers": [
+      {
+        "source": "KcTQgO4rR8g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mr. Bean: Police Station",
+        "description": "Asi se hizo MR BEAN (Making Of subtitulado en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KcTQgO4rR8g",
+        "title": "Making Of — Mr. Bean: Police Station",
+        "description": "Asi se hizo MR BEAN (Making Of subtitulado en español)"
+      }
+    ]
+  }
+}

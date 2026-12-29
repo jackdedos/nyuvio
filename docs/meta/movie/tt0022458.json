@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0022458",
+    "type": "movie",
+    "name": "Tabú",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2z881OOYbgpOEO1H7qpsRn0DDqn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jLtiBuYhQoqAEACLyyhO3mo4JHx.jpg",
+    "releaseInfo": "1931",
+    "description": "Última película de Murnau, que empezó como una colaboración para escribir y dirigir conjuntamente con el famoso documentalista Robert J. Flaherty, aunque por diversos problemas sólo la firmó Murnau. Rodada en Tahití y Bora-Bora retrata en forma casi de documental, al igual que \"Nanook of the North\" hacía con los esquimales, las costumbres y modo de vida de la gente del pacífico sur.",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0022458",
+    "trailers": [
+      {
+        "source": "K7uO0r9waIE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tabú",
+        "description": "Asi se hizo TABU de FW MURNAU (Making Of subtitulado en español)"
+      },
+      {
+        "source": "BmHQjE_YCGw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Murnau's TABU (Story of the South Seas) Masters of Cinema Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "K7uO0r9waIE",
+        "title": "Making Of — Tabú",
+        "description": "Asi se hizo TABU de FW MURNAU (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "BmHQjE_YCGw",
+        "title": "Murnau's TABU (Story of the South Seas) Masters of Cinema Trailer"
+      }
+    ]
+  }
+}

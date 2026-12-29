@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0300556",
+    "type": "movie",
+    "name": "Timeline",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tbXvsBTsi7NmjCVnzgrEZSsPSj3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lEmO4jnwfU2tifXQZDsbjSJLJTq.jpg",
+    "releaseInfo": "2003",
+    "description": "El arqueólogo Edward Johnston y su equipo llevan meses excavando las ruinas de la antigua villa medieval de Castelgard, en Francia. Cuando Johnston regresa a Estados Unidos para reunirse con su patrocinador, deja la investigación en manos de su hijo y varios alumnos. Durante las excavaciones, el grupo descubre una lente de tecnología avanzada y una misteriosa carta fechada en 1357 que contiene un mensaje de auxilio del propio profesor. Pronto descubren que Johnston ha viajado en el tiempo hasta la Edad Media, quedando atrapado en plena guerra entre franceses e ingleses. Decididos a rescatarlo, sus alumnos deberán utilizar sus conocimientos y enfrentarse a los peligros de una época marcada por la violencia, las traiciones y las batallas. Una aventura contrarreloj donde el pasado se convierte en una amenaza muy real.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0300556",
+    "trailers": [
+      {
+        "source": "WGa7qHxpdY8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Timeline",
+        "description": "Asi se hizo TIMELINE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "il33PcutO_w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Timeline (2003) movie trailer"
+      },
+      {
+        "source": "9RKOhYWj8J4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Timeline (2003) Trailer 1"
+      },
+      {
+        "source": "6GLVsHZ9J1I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Timeline (2003) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WGa7qHxpdY8",
+        "title": "Making Of — Timeline",
+        "description": "Asi se hizo TIMELINE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "il33PcutO_w",
+        "title": "Timeline (2003) movie trailer"
+      },
+      {
+        "ytId": "9RKOhYWj8J4",
+        "title": "Timeline (2003) Trailer 1"
+      },
+      {
+        "ytId": "6GLVsHZ9J1I",
+        "title": "Timeline (2003) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3811906",
+    "type": "movie",
+    "name": "Maligno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3Lq3VTrxyMjIMiI91rI6RPqScsu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xnyGhzrfqENfFoiNZ9z4oy63Z9F.jpg",
+    "releaseInfo": "2021",
+    "description": "Madison es una mujer que tiene unas macabras pesadillas que la dejan completamente paralizada. Aterrada por lo que ve en ellas, Madison no consigue dormir por las noches ni vivir por el día. Pero el terror cada vez se irá apoderando de ella cuando descubra que esas pesadillas no son sueños, sino que son hechos de la vida real.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Acción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt3811906",
+    "trailers": [
+      {
+        "source": "QXdUKWTEatk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Maligno",
+        "description": "Asi se hizo MALIGNO (MALIGNANT) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "MaarPZzuq_M",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MALIGNO - Tráiler Oficial"
+      },
+      {
+        "source": "IGP7AB776CQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "uRrlAk9kChA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "JEylhW8Kx84",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Full Bleed"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QXdUKWTEatk",
+        "title": "Making Of — Maligno",
+        "description": "Asi se hizo MALIGNO (MALIGNANT) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "MaarPZzuq_M",
+        "title": "MALIGNO - Tráiler Oficial"
+      },
+      {
+        "ytId": "IGP7AB776CQ",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "uRrlAk9kChA",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "JEylhW8Kx84",
+        "title": "Full Bleed"
+      }
+    ]
+  }
+}

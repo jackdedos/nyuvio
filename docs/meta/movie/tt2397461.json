@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt2397461",
+    "type": "movie",
+    "name": "Clifford, el gran perro rojo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5rWT1jJD5NJmbt0bJXDb3vKOQsh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zBkHCpLmHjW2uVURs5uZkaVmgKR.jpg",
+    "releaseInfo": "2021",
+    "description": "Cuando Emily Elizabeth conoce a un rescatador mágico de animales que le regala un pequeño cachorro rojo, nunca se hubiera imaginado que al despertarse se encontraría un sabueso gigante de tres metros en su pequeño apartamento de Nueva York. Mientras su madre soltera se encuentra de viaje de negocios, Emily y su divertido pero impulsivo tío Casey se embarcan en una gran aventura.",
+    "genres": [
+      "Familia",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt2397461",
+    "trailers": [
+      {
+        "source": "ZB8Z8GVQTwk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Clifford, el gran perro rojo",
+        "description": "Asi se hizo CLIFFORD EL GRAN PERRO ROJO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "GGpVvQiXIgI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Clifford, el Gran Perro Rojo | Tráiler oficial | Fun | Paramount Pictures"
+      },
+      {
+        "source": "PsE3aHTkQYk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "4zH5iYM4wJo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Qe4PKewYQbw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "First Look"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZB8Z8GVQTwk",
+        "title": "Making Of — Clifford, el gran perro rojo",
+        "description": "Asi se hizo CLIFFORD EL GRAN PERRO ROJO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "GGpVvQiXIgI",
+        "title": "Clifford, el Gran Perro Rojo | Tráiler oficial | Fun | Paramount Pictures"
+      },
+      {
+        "ytId": "PsE3aHTkQYk",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "4zH5iYM4wJo",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Qe4PKewYQbw",
+        "title": "First Look"
+      }
+    ]
+  }
+}

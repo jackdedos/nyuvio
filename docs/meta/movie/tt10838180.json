@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt10838180",
+    "type": "movie",
+    "name": "Matrix Resurrections",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dLIwpCTf4QoW01pp85KP9jcfTpu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+    "releaseInfo": "2021",
+    "description": "En un mundo compuesto por dos realidades, lo cotidiano y lo oculto tras ella, Thomas Anderson se ve obligado de nuevo a ir tras el conejo blanco. Dicha elección continúa siendo la vía de acceso a Matrix, que esta vez es más poderosa e intrincada que en ocasiones anteriores.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt10838180",
+    "trailers": [
+      {
+        "source": "JAbR1fjS2Rw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Matrix Resurrections (Featurette)",
+        "description": "Asi se hizo MATRIX RESURRECTIONS (Featurette subtitulada al español)"
+      },
+      {
+        "source": "JT6pn9KHMh4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Matrix Resurrections – Tráiler Oficial 1"
+      },
+      {
+        "source": "nNpvWBuTfrc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "9ix7TUGVYIo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 1"
+      },
+      {
+        "source": "aH6ZzDZglS4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Back To Life\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JAbR1fjS2Rw",
+        "title": "Making Of — Matrix Resurrections (Featurette)",
+        "description": "Asi se hizo MATRIX RESURRECTIONS (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "JT6pn9KHMh4",
+        "title": "Matrix Resurrections – Tráiler Oficial 1"
+      },
+      {
+        "ytId": "nNpvWBuTfrc",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "9ix7TUGVYIo",
+        "title": "Official Trailer 1"
+      },
+      {
+        "ytId": "aH6ZzDZglS4",
+        "title": "\"Back To Life\""
+      }
+    ]
+  }
+}

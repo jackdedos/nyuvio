@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "id": "tt0353261",
+    "type": "movie",
+    "name": "BraveStarr: La leyenda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kqnfaWZLr2y3dJMmQ9rhPlgUjft.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eHgPwO7hOb3JJocdHvgGd3CTEoT.jpg",
+    "releaseInfo": "1988",
+    "description": "Película que continua la historia de la serie \"BraveStarr\"",
+    "genres": [
+      "Animación",
+      "Western",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0353261",
+    "trailers": [
+      {
+        "source": "gT9Fwp9cXrM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — BraveStarr: La leyenda",
+        "description": "Asi se hizo BRAVESTARR LA LEYENDA (Making Of subtitulado en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gT9Fwp9cXrM",
+        "title": "Making Of — BraveStarr: La leyenda",
+        "description": "Asi se hizo BRAVESTARR LA LEYENDA (Making Of subtitulado en español)"
+      }
+    ]
+  }
+}

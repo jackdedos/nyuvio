@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0952640",
+    "type": "movie",
+    "name": "Alvin y las ardillas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xpInKihOnJZ9QePD5letvwDV9W8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lKkkogTlIQT8o83GFQZZ3CA9MzB.jpg",
+    "releaseInfo": "2007",
+    "description": "La vida de Dave Seville, un compositor sin éxito, es monótona y frustrante, hasta que encuentra con tres ardillas (Alvin, Simon y Theodore) que vienen del bosque. Dave las expulsa de su casa al no encontrar natural que las ardillas hablen, pero cambia de opinión cuando las oye cantar y los invita a cantar sus letras. Dave acude a su discográfica para mostrar las ardillas a su jefe, pero este las engaña para que se queden con él.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Fantasía",
+      "Animación"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0952640",
+    "trailers": [
+      {
+        "source": "CGmj_DY5BcY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alvin y las ardillas",
+        "description": "Asi se hizo ALVIN Y LAS ARDILLAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "lX2dFTRMVvQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Alvin y las ardillas (Trailer español)"
+      },
+      {
+        "source": "sc-C8uumMkw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Alvin And The Chipmunks (2007) Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CGmj_DY5BcY",
+        "title": "Making Of — Alvin y las ardillas",
+        "description": "Asi se hizo ALVIN Y LAS ARDILLAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "lX2dFTRMVvQ",
+        "title": "Alvin y las ardillas (Trailer español)"
+      },
+      {
+        "ytId": "sc-C8uumMkw",
+        "title": "Alvin And The Chipmunks (2007) Official Trailer"
+      }
+    ]
+  }
+}

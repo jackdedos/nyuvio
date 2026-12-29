@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0368447",
+    "type": "movie",
+    "name": "El bosque",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2urZW6YNuWHLwY63Q5d6RfCzOdx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/orwHXcN5NLqEG03oQlOigUXSZvE.jpg",
+    "releaseInfo": "2004",
+    "description": "Los vecinos de una pequeña población rural de Pennsylvania viven atemorizados por culpa de unos extraños seres que habitan en los bosques circundantes. Saben perfectamente que para salvarse deben cumplir escrupulosamente ciertas reglas: evitar que vean el color rojo porque los atrae, mantenerse alejados del bosque, donde esperan agazapados la llegada de alguien, y obedecer la campana de alerta, que indica que se acercan a la aldea.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0368447",
+    "trailers": [
+      {
+        "source": "MD5bJ0cba2c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El bosque",
+        "description": "Asi se hizo EL BOSQUE (THE VILLAGE) de M. Night Shyamalan (Making Of subtitulado al español)"
+      },
+      {
+        "source": "TpyU0hOqJUI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Bosque (The Village) - Trailer"
+      },
+      {
+        "source": "c7TL1BZegLo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Village (2004) - Check Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MD5bJ0cba2c",
+        "title": "Making Of — El bosque",
+        "description": "Asi se hizo EL BOSQUE (THE VILLAGE) de M. Night Shyamalan (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "TpyU0hOqJUI",
+        "title": "El Bosque (The Village) - Trailer"
+      },
+      {
+        "ytId": "c7TL1BZegLo",
+        "title": "The Village (2004) - Check Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt1912398",
+    "type": "movie",
+    "name": "Armados y cabreados",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jEyiGve8BLOCvi8R2tL8H52aLp4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/55A2d6rWj0SYb52xKzx6DweiuEM.jpg",
+    "releaseInfo": "2012",
+    "description": "Sin amor, sin trabajo y quizá con una enfermedad terminal, Frank ya no cree en el sueño americano. Sin nada que perder, coge su pistola decidido a terminar con lo peor de la sociedad. Cuenta para ello con un cómplice inusual: una chica de 16 años que comparte su rabia e insatisfacción. Hilarante ataque a todo lo que es sagrado en los Estados Unidos de América.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1912398",
+    "trailers": [
+      {
+        "source": "fjwNpB9-x08",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Armados y cabreados",
+        "description": "Asi se hizo ARMADOS Y CABREADOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "2QWrVnfu6uA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Armados y cabreados - Tráiler"
+      },
+      {
+        "source": "yruArw21EGA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "God Bless America - Official RED BAND Trailer (2012)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fjwNpB9-x08",
+        "title": "Making Of — Armados y cabreados",
+        "description": "Asi se hizo ARMADOS Y CABREADOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "2QWrVnfu6uA",
+        "title": "Armados y cabreados - Tráiler"
+      },
+      {
+        "ytId": "yruArw21EGA",
+        "title": "God Bless America - Official RED BAND Trailer (2012)"
+      }
+    ]
+  }
+}

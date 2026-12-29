@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt1132626",
+    "type": "movie",
+    "name": "Saw V",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/435mQx8rWvmtdZTPRj8GYA15JjR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jIjVPKDow5ai8dbs4PgWmtqg9Ol.jpg",
+    "releaseInfo": "2008",
+    "description": "Hoffman (Costas Mandylor) es la última persona viva para heredar el legado de Jigsaw (Tobin Bell). Pero cuando su secreto se ve amenazado, Hoffman debe iniciar la caza para eliminar todos los cabos sueltos. Nueva entrega de la saga dirigida por el mismo productor de diseño de las tres entregas anteriores.",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1132626",
+    "trailers": [
+      {
+        "source": "Wx8r_sazlvI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Saw V",
+        "description": "Como se hicieron todas las muertes de SAW 5 (Subtitulado al castellano)"
+      },
+      {
+        "source": "88pB8m-ZxrM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SAW 5 (Trailer español)"
+      },
+      {
+        "source": "J9TpHotLQk8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "WljWVrvGXAE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Wx8r_sazlvI",
+        "title": "Making Of — Saw V",
+        "description": "Como se hicieron todas las muertes de SAW 5 (Subtitulado al castellano)"
+      },
+      {
+        "ytId": "88pB8m-ZxrM",
+        "title": "SAW 5 (Trailer español)"
+      },
+      {
+        "ytId": "J9TpHotLQk8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "WljWVrvGXAE",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

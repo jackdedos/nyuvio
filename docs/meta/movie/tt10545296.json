@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt10545296",
+    "type": "movie",
+    "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
+    "releaseInfo": "2023",
+    "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt10545296",
+    "trailers": [
+      {
+        "source": "yYDR6tuwQro",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Juegos del Hambre: Balada de pájaros cantores y serpientes (Entrevistas)",
+        "description": "Asi se hizo LOS JUEGOS DEL HAMBRE - BALADA DE PAJAROS CANTORES Y SERPIENTES (Entrevista sub español)"
+      },
+      {
+        "source": "mKlSMLPzn7Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LOS JUEGOS DEL HAMBRE:BALADA DE PÁJAROS CANTORES Y SERPIENTES - Tráiler oficial"
+      },
+      {
+        "source": "ZMFd5JSV3lM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LOS JUEGOS DEL HAMBRE: BALADA DE PÁJAROS CANTORES Y SERPIENTES - Tráiler oficial en español"
+      },
+      {
+        "source": "4Nk-8LO2vMM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LOS JUEGOS DEL HAMBRE: BALADA DE PÁJAROS CANTORES Y SERPIENTES - Tráiler oficial en español"
+      },
+      {
+        "source": "nai7ED8mCxw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler VOSE - LOS JUEGOS DEL HAMBRE: BALADA DE PÁJAROS CANTORES Y SERPIENTES"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yYDR6tuwQro",
+        "title": "Making Of — Los Juegos del Hambre: Balada de pájaros cantores y serpientes (Entrevistas)",
+        "description": "Asi se hizo LOS JUEGOS DEL HAMBRE - BALADA DE PAJAROS CANTORES Y SERPIENTES (Entrevista sub español)"
+      },
+      {
+        "ytId": "mKlSMLPzn7Q",
+        "title": "LOS JUEGOS DEL HAMBRE:BALADA DE PÁJAROS CANTORES Y SERPIENTES - Tráiler oficial"
+      },
+      {
+        "ytId": "ZMFd5JSV3lM",
+        "title": "LOS JUEGOS DEL HAMBRE: BALADA DE PÁJAROS CANTORES Y SERPIENTES - Tráiler oficial en español"
+      },
+      {
+        "ytId": "4Nk-8LO2vMM",
+        "title": "LOS JUEGOS DEL HAMBRE: BALADA DE PÁJAROS CANTORES Y SERPIENTES - Tráiler oficial en español"
+      },
+      {
+        "ytId": "nai7ED8mCxw",
+        "title": "Tráiler VOSE - LOS JUEGOS DEL HAMBRE: BALADA DE PÁJAROS CANTORES Y SERPIENTES"
+      }
+    ]
+  }
+}

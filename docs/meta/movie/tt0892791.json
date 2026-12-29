@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0892791",
+    "type": "movie",
+    "name": "Shrek, felices para siempre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/11K03KebrdD8nUlGFJX3rSL3KHK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
+    "releaseInfo": "2010",
+    "description": "En lugar de espantar a los aldeanos como él solía hacerlo, un recluido Shrek ahora accede a autografiar horquillas para siembra. Anhelando los días cuando se sentía un \"ogro real\", Shrek es embaucado al firmar un pacto con el afable negociador Rumpelstiltskin. De pronto Shrek se encuentra en una retorcida versión alterna de Muy Muy Lejano, donde Fiona es un ogro de caza, Rumpelstiltskin es el rey, Burro nunca ha conocido a Shrek, el Gato con Botas es obeso y perezoso, y Shrek y Fiona no se conocían. Ahora, está en las manos de Shrek deshacer todo lo que hizo con la esperanza de salvar a sus amigos, restaurar su mundo y recuperar a su único y verdadero amor.",
+    "genres": [
+      "Comedia",
+      "Aventura",
+      "Fantasía",
+      "Animación",
+      "Familia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0892791",
+    "trailers": [
+      {
+        "source": "sZmubKK_-u8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Shrek, felices para siempre",
+        "description": "Asi se hizo SHREK 4 : FELICES PARA SIEMPRE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "xTAWc9JqgKA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer 2 - Shrek (Felices para siempre) HD 1080p Español"
+      },
+      {
+        "source": "WV8bbMxPBdc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer"
+      },
+      {
+        "source": "5HoDvEkxwZo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shrek’s Having a Shrek-istential Crisis - Extended Preview"
+      },
+      {
+        "source": "xEGNEqZRg94",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shrek's Biggest Surprise - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sZmubKK_-u8",
+        "title": "Making Of — Shrek, felices para siempre",
+        "description": "Asi se hizo SHREK 4 : FELICES PARA SIEMPRE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "xTAWc9JqgKA",
+        "title": "Trailer 2 - Shrek (Felices para siempre) HD 1080p Español"
+      },
+      {
+        "ytId": "WV8bbMxPBdc",
+        "title": "New Trailer"
+      },
+      {
+        "ytId": "5HoDvEkxwZo",
+        "title": "Shrek’s Having a Shrek-istential Crisis - Extended Preview"
+      },
+      {
+        "ytId": "xEGNEqZRg94",
+        "title": "Shrek's Biggest Surprise - Extended Preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0118694",
+    "type": "movie",
+    "name": "Deseando amar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r1kobz0ceeNdxzCntkSL5Rzkevi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+    "releaseInfo": "2000",
+    "description": "Año 39\n\nHong Kong, 1962. Chow, redactor jefe de un diario local, se muda con su mujer a un edificio habitado principalmente por gentes de Shanghai. Allí conoce a Li-zhen, una joven que acaba de instalarse en el mismo edificio con su esposo. Ella es secretaria de una empresa de exportación y su marido está continuamente de viaje de negocios. Como la mujer de Chow también está casi siempre fuera de casa, Li-zhen y Chow pasan cada vez más tiempo juntos y se hacen muy amigos. Un día, ambos descubrirán que sus respectivos cónyuges los están traicionando.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0118694",
+    "trailers": [
+      {
+        "source": "xDJ6luxGWhM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Deseando amar (Entrevistas)",
+        "description": "Asi se hizo IN THE MOOD FOR LOVE (DESEANDO AMAR) (Entrevista + B. Scenes subtituladas al español)"
+      },
+      {
+        "source": "f3dBlMEsF9I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Deseando Amar"
+      },
+      {
+        "source": "rc3QleuaQMw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-release Trailer"
+      },
+      {
+        "source": "m8GuedsQnWQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Restoration Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xDJ6luxGWhM",
+        "title": "Making Of — Deseando amar (Entrevistas)",
+        "description": "Asi se hizo IN THE MOOD FOR LOVE (DESEANDO AMAR) (Entrevista + B. Scenes subtituladas al español)"
+      },
+      {
+        "ytId": "f3dBlMEsF9I",
+        "title": "Trailer Deseando Amar"
+      },
+      {
+        "ytId": "rc3QleuaQMw",
+        "title": "Re-release Trailer"
+      },
+      {
+        "ytId": "m8GuedsQnWQ",
+        "title": "Official Restoration Trailer"
+      }
+    ]
+  }
+}

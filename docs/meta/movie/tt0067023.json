@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0067023",
+    "type": "movie",
+    "name": "El diablo sobre ruedas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pwGsxfMNLx3RUQGyl23419CC1RO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AoGLKkPvBcZP27jwSA85fY8emvJ.jpg",
+    "releaseInfo": "1971",
+    "description": "Cuando David intenta adelantar a un camión cisterna no se imagina que el conductor se lo tomará como una ofensa personal. A partir de ese momento, el diabólico camionero someterá a David a una persecución mortal...",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Película de TV"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0067023",
+    "trailers": [
+      {
+        "source": "nexIiuMvY9c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El diablo sobre ruedas",
+        "description": "Asi se hizo EL DIABLO SOBRE RUEDAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "NSM2lKMxHyw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "David Mann vs The Truck"
+      },
+      {
+        "source": "IyGqTZju2dA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Gdk1Igqu05Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Duel (1971) Original Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nexIiuMvY9c",
+        "title": "Making Of — El diablo sobre ruedas",
+        "description": "Asi se hizo EL DIABLO SOBRE RUEDAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "NSM2lKMxHyw",
+        "title": "David Mann vs The Truck"
+      },
+      {
+        "ytId": "IyGqTZju2dA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Gdk1Igqu05Y",
+        "title": "Duel (1971) Original Trailer HD"
+      }
+    ]
+  }
+}

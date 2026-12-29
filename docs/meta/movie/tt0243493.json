@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0243493",
+    "type": "movie",
+    "name": "Salir del armario",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ruuYpeENSQYJgJKqRgLXuWWTxUf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mrqrAmf19tgHGopeM6rLbsqJcZP.jpg",
+    "releaseInfo": "2001",
+    "description": "Un trabajador de una empresa de preservativos se entera de que va a ser despedido. Aconsejado por un amigo, se hace pasar por homosexual para demandar a la empresa alegando discriminación sexual. Sin embargo, la representación de su nuevo papel sólo le traerá quebraderos de cabeza y dará lugar a más de un malentendido.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0243493",
+    "trailers": [
+      {
+        "source": "MqzzB_DsSyA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Salir del armario",
+        "description": "Asi se hizo SALIR DEL ARMARIO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ou9YG0fUztA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Le placard"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MqzzB_DsSyA",
+        "title": "Making Of — Salir del armario",
+        "description": "Asi se hizo SALIR DEL ARMARIO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ou9YG0fUztA",
+        "title": "Le placard"
+      }
+    ]
+  }
+}

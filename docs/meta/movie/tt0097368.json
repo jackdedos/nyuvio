@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0097368",
+    "type": "movie",
+    "name": "La mosca 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mGrE2MNOjEQvHVqZSXUzdUboKcc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vj8ZmAqj6QZMQ6K12VXoLaPOagr.jpg",
+    "releaseInfo": "1989",
+    "description": "Tras la muerte del científico Seth Brundle a consecuencia de sus experimentos sobre la transmisión de la materia, una empresa de investigación genética, que estaba al tanto de sus descubrimientos, consigue que su compañera sentimental tenga el bebé que esperaba. El pequeño, debido a los genes de su padre, padece una alteración cromosomática que acelera de manera vertiginosa su crecimiento",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0097368",
+    "trailers": [
+      {
+        "source": "ux46hvDcQF8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La mosca 2 (Subtitulado)",
+        "description": "Asi se hizo LA MOSCA II (Making Of subtitulado al español)"
+      },
+      {
+        "source": "oxPlswf5t8g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La mosca 2 (Subtitulado) (2)",
+        "description": "LA MOSCA II - Los Efectos Especiales - (subtitulado al español)"
+      },
+      {
+        "source": "PzY31QnKtsM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer   La mosca 2"
+      },
+      {
+        "source": "CCOOoxPateQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Fly Collection - The Fly II (1989) - Clip: Healing (HD)"
+      },
+      {
+        "source": "8le4x7GmSr8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Fly II ≣ 1989 ≣ Trailer"
+      },
+      {
+        "source": "-yS6E2EXlnI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Fly II (1989) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ux46hvDcQF8",
+        "title": "Making Of — La mosca 2 (Subtitulado)",
+        "description": "Asi se hizo LA MOSCA II (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "oxPlswf5t8g",
+        "title": "Making Of — La mosca 2 (Subtitulado) (2)",
+        "description": "LA MOSCA II - Los Efectos Especiales - (subtitulado al español)"
+      },
+      {
+        "ytId": "PzY31QnKtsM",
+        "title": "Trailer   La mosca 2"
+      },
+      {
+        "ytId": "CCOOoxPateQ",
+        "title": "The Fly Collection - The Fly II (1989) - Clip: Healing (HD)"
+      },
+      {
+        "ytId": "8le4x7GmSr8",
+        "title": "The Fly II ≣ 1989 ≣ Trailer"
+      },
+      {
+        "ytId": "-yS6E2EXlnI",
+        "title": "The Fly II (1989) - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0400497",
+    "type": "movie",
+    "name": "Herbie: A tope",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3fGR6XeSLh9fdwG1OYE1hlcQ7YA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u6qrMY2PIzXwmydmKNHmVDFbjaV.jpg",
+    "releaseInfo": "2005",
+    "description": "Maggie Peyton (Lindsay Lohan), la nueva propietaria del Número 53, el desenfrenado Herbie (el Volkswagen que piensa por su cuenta), decide competir en la categoría ASCAR. Con los nuevos trucos que esconde Herbie bajo el capó, intentará entrar en el libro de los récords.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Aventura",
+      "Fantasía",
+      "Romance"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0400497",
+    "trailers": [
+      {
+        "source": "hpeGzlp1gBw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Herbie: A tope",
+        "description": "Asi se hizo HERBIE : AHI VA ESE BOLIDO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "SlfpQCG4r9U",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Herbie: A tope (Trailer español)"
+      },
+      {
+        "source": "K0aTcuB9IPw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Herbie: Fully Loaded"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hpeGzlp1gBw",
+        "title": "Making Of — Herbie: A tope",
+        "description": "Asi se hizo HERBIE : AHI VA ESE BOLIDO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "SlfpQCG4r9U",
+        "title": "Herbie: A tope (Trailer español)"
+      },
+      {
+        "ytId": "K0aTcuB9IPw",
+        "title": "Herbie: Fully Loaded"
+      }
+    ]
+  }
+}

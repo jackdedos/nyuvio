@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "id": "tt0119654",
+    "type": "movie",
+    "name": "Hombres de negro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8HHIw2ZCyFp26EpZC8BW5jGP7kd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aJMhYOP80cVBtq5ku3uyqASF3Ol.jpg",
+    "releaseInfo": "1997",
+    "description": "Los hombres de negro son agentes especiales cuya misión consiste en controlar a los alienígenas, aquí deberán hacer frente al extraterrestre Edgar el Insecto para que no se apropie de la galaxia de otra especie.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0119654",
+    "trailers": [
+      {
+        "source": "kTiraKDhsSE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hombres de negro (Parte 1/2)",
+        "description": "Asi se hizo MEN IN BLACK - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "vSsBgzAact4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hombres de negro (Parte 2/2)",
+        "description": "Asi se hizo MEN IN BLACK - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "j9ReysSdQzc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler de la película Hombres de Negro en español"
+      },
+      {
+        "source": "HYUd7AOw_lk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "yJKQ2K7w9bE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "4wdZuGzLQgI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Worm Guys"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kTiraKDhsSE",
+        "title": "Making Of — Hombres de negro (Parte 1/2)",
+        "description": "Asi se hizo MEN IN BLACK - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "vSsBgzAact4",
+        "title": "Making Of — Hombres de negro (Parte 2/2)",
+        "description": "Asi se hizo MEN IN BLACK - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "j9ReysSdQzc",
+        "title": "Tráiler de la película Hombres de Negro en español"
+      },
+      {
+        "ytId": "HYUd7AOw_lk",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "yJKQ2K7w9bE",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "4wdZuGzLQgI",
+        "title": "Worm Guys"
+      }
+    ]
+  }
+}

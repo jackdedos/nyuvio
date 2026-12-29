@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0297284",
+    "type": "movie",
+    "name": "Cazadores de mentes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zSEcvqYMfQCTyUFPLTBwdxfK4o1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m9lgsATmrHxCC4BPbi5fjLmKlXe.jpg",
+    "releaseInfo": "2004",
+    "description": "El FBI tiene un programa de entrenamiento para los agentes de la unidad de perfiles psicológicos (Mindhunters) para enseñarles a seguir la pista a los asesinos en serie. Un grupo de agentes está a punto de terminar el duro curso de instrucción. Sólo les queda una última prueba: pasar un fin de semana en una isla remota resolviendo un crimen ficticio, pero lo que ninguno sabe es que entre ellos hay un asesino en serie, entrenado en las técnicas más modernas de asesinato y acostumbrado a pensar a mayor velocidad que ellos. Lentamente, metódicamente, el asesino los va eliminando uno a uno. A medida que se producen los crímenes, los agentes empiezan a desconfiar los unos de los otros, de manera que todos están bajo sospecha y en peligro mortal.",
+    "genres": [
+      "Misterio",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0297284",
+    "trailers": [
+      {
+        "source": "uzMkCNsnbCQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cazadores de mentes (Entrevistas + Rodaje)",
+        "description": "Asi se hizo CAZADORES DE MENTES (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "source": "ZTLaj8JuIsc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mindhunters Official Trailer!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uzMkCNsnbCQ",
+        "title": "Making Of — Cazadores de mentes (Entrevistas + Rodaje)",
+        "description": "Asi se hizo CAZADORES DE MENTES (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "ZTLaj8JuIsc",
+        "title": "Mindhunters Official Trailer!"
+      }
+    ]
+  }
+}

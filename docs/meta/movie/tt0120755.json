@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0120755",
+    "type": "movie",
+    "name": "Misión imposible II",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mskE3W88cjMRrnKQye8pjmJu3O1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/24DZfupDlhXeTchmcOkoGRhP5Vg.jpg",
+    "releaseInfo": "2000",
+    "description": "El agente especial Ethan Hunt tiene una nueva misión: evitar que un despiadado ex-agente y ahora terrorista internacional se haga con un virus mortal que podría soltar sobre Australia causando millones de víctimas. Para evitarlo, contará otra vez con la inestimable ayuda del genio informático Luther Stickell, del experto conductor Billy Baird y de la presencia de la sensual y exótica ladrona internacional Nhye, que en el pasado mantuvo una relación sentimental con el criminal y que ahora se siente atraída por Hunt.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0120755",
+    "trailers": [
+      {
+        "source": "F8kMv0R32no",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Misión imposible II",
+        "description": "Asi se hizo MISION IMPOSIBLE 2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "hSPtsCQq52k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "F8kMv0R32no",
+        "title": "Making Of — Misión imposible II",
+        "description": "Asi se hizo MISION IMPOSIBLE 2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "hSPtsCQq52k",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

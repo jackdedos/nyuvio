@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0363163",
+    "type": "movie",
+    "name": "El hundimiento",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wQRPfXAB0ORHECs589voFy71ilm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xgAEfHByamMdRCA31oERQrsiutF.jpg",
+    "releaseInfo": "2004",
+    "description": "Berlín, abril de 1945. En las calles de Berlín se libra una encarnizada batalla. Hitler y sus fieles se han atrincherado en un búnker. Entre ellos se encuentra Traudl Junge, la secretaria personal del Führer. En el exterior, la situación se recrudece. A pesar de que Berlín ya no puede resistir más, Hitler se niega a abandonar la ciudad y, acompañado de Eva Braun, prepara su despedida.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0363163",
+    "trailers": [
+      {
+        "source": "mdmg3HCy8Mc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El hundimiento (Subtitulado)",
+        "description": "Asi se hizo EL HUNDIMIENTO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "-S_vjBtSC_w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El hundimiento (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL HUNDIMIENTO (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "Fb0Fb31LECY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El hundimiento - Tráiler español"
+      },
+      {
+        "source": "TfH_VwEDq5o",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K UHD + Blu-ray Limited Edition Hardbox Release Trailer"
+      },
+      {
+        "source": "Bp1RXmM1-60",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Downfall trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mdmg3HCy8Mc",
+        "title": "Making Of — El hundimiento (Subtitulado)",
+        "description": "Asi se hizo EL HUNDIMIENTO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "-S_vjBtSC_w",
+        "title": "Making Of — El hundimiento (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL HUNDIMIENTO (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "Fb0Fb31LECY",
+        "title": "El hundimiento - Tráiler español"
+      },
+      {
+        "ytId": "TfH_VwEDq5o",
+        "title": "4K UHD + Blu-ray Limited Edition Hardbox Release Trailer"
+      },
+      {
+        "ytId": "Bp1RXmM1-60",
+        "title": "Downfall trailer"
+      }
+    ]
+  }
+}

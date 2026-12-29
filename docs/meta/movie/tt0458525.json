@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0458525",
+    "type": "movie",
+    "name": "X-Men orígenes: Lobezno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k2wFS6LAYDjOdSAtRc1Ey7roB4G.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/p4GzAzjlL7lXIVGvayg7zvzGTSi.jpg",
+    "releaseInfo": "2009",
+    "description": "Narra los inicios del arma X y la forma en la que Wolverine se convirtió en mutante. Logan, convertido en un mutante que se hace llamar Lobezno, y que es capaz de sacar unas afiladas garras y de una fuerza y agilidad sobrehumana, ultima su venganza contra Victor Creed, culpable de la muerte de su novia. Mientras tanto, otros mutantes se acogen al programa X para unir sus fuerzas.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0458525",
+    "trailers": [
+      {
+        "source": "JFiS66ebJwk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — X-Men orígenes: Lobezno",
+        "description": "Asi se hizo X-MEN ORIGENES : LOBEZNO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "lAd9dtKN7fk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "X-men: Origenes Lobezno: Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "8TQ-gD4UCmI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Ooh! Shiny.\" Trailer"
+      },
+      {
+        "source": "kd6zYnHwQWA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Witness the Origin\" Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JFiS66ebJwk",
+        "title": "Making Of — X-Men orígenes: Lobezno",
+        "description": "Asi se hizo X-MEN ORIGENES : LOBEZNO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "lAd9dtKN7fk",
+        "title": "X-men: Origenes Lobezno: Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "8TQ-gD4UCmI",
+        "title": "\"Ooh! Shiny.\" Trailer"
+      },
+      {
+        "ytId": "kd6zYnHwQWA",
+        "title": "\"Witness the Origin\" Trailer"
+      }
+    ]
+  }
+}

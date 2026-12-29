@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0091042",
+    "type": "movie",
+    "name": "Todo en un día",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aKUOSTR0WeghsBHHDUlgdluFjNl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jehzP4JKiFzgTWIaASLFOJocJke.jpg",
+    "releaseInfo": "1986",
+    "description": "Un joven de 17 años decide disfrutar de unas vacaciones anticipadas aprovechando la ausencia de sus padres. Prepara minuciosamente un día dedicado enteramente a hacer todo lo que normalmente no puede hacer. Para ello contará, por supuesto, con la compañía de su mejor amigo y de su novia.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0091042",
+    "trailers": [
+      {
+        "source": "dR4rwpKxqYA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Todo en un día",
+        "description": "Asi se hizo TODO EN UN DIA (Ferris Bueller's Day Off) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "tx9micq-Ge0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Todo en un dia"
+      },
+      {
+        "source": "0ZDbKhkLxTs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "iqyxxMFOFa0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "oAmj7lLl8TQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ferris and His Friends Ditch School For a Baseball Game"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dR4rwpKxqYA",
+        "title": "Making Of — Todo en un día",
+        "description": "Asi se hizo TODO EN UN DIA (Ferris Bueller's Day Off) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "tx9micq-Ge0",
+        "title": "Todo en un dia"
+      },
+      {
+        "ytId": "0ZDbKhkLxTs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "iqyxxMFOFa0",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "oAmj7lLl8TQ",
+        "title": "Ferris and His Friends Ditch School For a Baseball Game"
+      }
+    ]
+  }
+}

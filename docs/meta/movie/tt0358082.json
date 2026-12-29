@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0358082",
+    "type": "movie",
+    "name": "Robots",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e5GTdGwZAvaPgO8kOEsGltzgIUX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8p4gCdDT55PMY3UMDvo6ybzMrai.jpg",
+    "releaseInfo": "2005",
+    "description": "Rodney Hojalata es un joven y genial inventor que sueña con hacer del mundo un lugar mejor. Cappy es una atractiva ejecutiva robot de la que Rodney se queda prendado al instante. Ratchet es el tirano corporativo; y luego está el Gran Soldador, un magistral inventor que ha perdido el norte … hasta que tropieza con el irreprimible soñador de Rodney. Además está un grupo de robots inadaptados conocidos como los Oxidados liderados por Manivela.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0358082",
+    "trailers": [
+      {
+        "source": "8KXRElvxLBU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Robots",
+        "description": "Asi se hizo el doblaje de ROBOTS (2005). Con Florentino Fernandez, Alejo Sauras y Elsa Pataky"
+      },
+      {
+        "source": "HWz297wjsjU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "\"Robots\" (Robots) - Trailer VO"
+      },
+      {
+        "source": "zyLI71Z0RF4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Robots (2005) Trailer #1 | Movieclips Classics Trailer"
+      },
+      {
+        "source": "MwTUHhUenWw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Robots (2005) Trailer"
+      },
+      {
+        "source": "N8u2L-CqHX8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Robots trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8KXRElvxLBU",
+        "title": "Making Of — Robots",
+        "description": "Asi se hizo el doblaje de ROBOTS (2005). Con Florentino Fernandez, Alejo Sauras y Elsa Pataky"
+      },
+      {
+        "ytId": "HWz297wjsjU",
+        "title": "\"Robots\" (Robots) - Trailer VO"
+      },
+      {
+        "ytId": "zyLI71Z0RF4",
+        "title": "Robots (2005) Trailer #1 | Movieclips Classics Trailer"
+      },
+      {
+        "ytId": "MwTUHhUenWw",
+        "title": "Robots (2005) Trailer"
+      },
+      {
+        "ytId": "N8u2L-CqHX8",
+        "title": "Robots trailer"
+      }
+    ]
+  }
+}

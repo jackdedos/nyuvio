@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0106965",
+    "type": "movie",
+    "name": "Liberad a Willy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vD6DxzGLxudNukkfe0A6EuyhyVr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mXkUfzJfdWx9y4Zlm7wsvQ0uvYo.jpg",
+    "releaseInfo": "1993",
+    "description": "Willy es una impresionante orca confinada en un pequeño parque acuático en el Pacífico Norte, lejos de su hábitat natural y separada de toda su familia y hogar. Nadie en el parque entiende el comportamiento y los sentimentos de Willy, excepto un muchacho de 12 años, quien al igual que Willy sabe muy bien lo que significa estar lejos de su familia.",
+    "genres": [
+      "Familia",
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0106965",
+    "trailers": [
+      {
+        "source": "-hrXjf4UtaU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Liberad a Willy",
+        "description": "Asi se hizo LIBERAD A WILLY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "PQZES1EtZ2w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "sAot4v4yCRk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-hrXjf4UtaU",
+        "title": "Making Of — Liberad a Willy",
+        "description": "Asi se hizo LIBERAD A WILLY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "PQZES1EtZ2w",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "sAot4v4yCRk",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

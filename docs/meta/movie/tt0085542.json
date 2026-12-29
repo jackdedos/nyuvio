@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt0085542",
+    "type": "movie",
+    "name": "Tygra: Hielo y fuego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/29hCkISoumn59dXTltAx2INNpE0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4yFQG3MSIAriY02pMg0BpgZjUA5.jpg",
+    "releaseInfo": "1983",
+    "description": "En el futuro, el mundo ha sufrido grandes cambios. Una edad de hielo amenaza al planeta. La humanidad se ha refugiado en los volcanes para enfrentarse al despiadado frío. Pero los glaciares que avanzan no son un fenómeno natural. Son el arma y la casa de Nekron, el Señor de Hielo, y de sus infrahumanos. Son enemigos del buen Rey Jarol, que vive en las tierras cálidas de los volcanes, en la fortaleza Fire Keep. El volcán y el glaciar, el fuego y el hielo, van camino del enfrentamiento. Sólo les separa una jungla ecuatorial y un llano dorado, los Barrier Marches...",
+    "genres": [
+      "Animación",
+      "Fantasía",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0085542",
+    "trailers": [
+      {
+        "source": "pvaeAtDxFPw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tygra: Hielo y fuego",
+        "description": "Asi se hizo TYGRA - HIELO Y FUEGO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "fLmQI1kZ2J0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tygra   Hielo y Fuego"
+      },
+      {
+        "source": "0u64CLs_yb4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New 4K Restoration Trailer"
+      },
+      {
+        "source": "suUwhCh4oPw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "FIRE AND ICE (William Kraft - 1983) : \"Spoils of War - On the Run\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pvaeAtDxFPw",
+        "title": "Making Of — Tygra: Hielo y fuego",
+        "description": "Asi se hizo TYGRA - HIELO Y FUEGO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "fLmQI1kZ2J0",
+        "title": "Tygra   Hielo y Fuego"
+      },
+      {
+        "ytId": "0u64CLs_yb4",
+        "title": "New 4K Restoration Trailer"
+      },
+      {
+        "ytId": "suUwhCh4oPw",
+        "title": "FIRE AND ICE (William Kraft - 1983) : \"Spoils of War - On the Run\""
+      }
+    ]
+  }
+}

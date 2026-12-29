@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0119051",
+    "type": "movie",
+    "name": "El desafío",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fg78XEpvW3EsA4kHOj0zonJ13hO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zyYxVdrxguNQHNJDc51NPX3Q3K5.jpg",
+    "releaseInfo": "1997",
+    "description": "Tras un accidente de avión en las boscosas, frías y hostiles tierras de Alaska, el multimillonario e intelectual Charles Morse, acompañado de su escultural y joven esposa Mickey, y el cotizado fotógrafo de moda Bob Green, se ven envueltos en una desesperada lucha por la supervivencia en medio de las montañas. Pronto descubrirán que el mayor peligro no proviene de la Naturaleza, sino del miedo y de la traición de los hombres.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0119051",
+    "trailers": [
+      {
+        "source": "z1Kb5qm3ErE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El desafío",
+        "description": "Asi se hizo EL DESAFIO (THE EDGE) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "iqkcX_I5MMU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Edge (1997) - Trailer - HD"
+      },
+      {
+        "source": "8vx9hmri6H0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Edge (1997) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "hb7IWVVG7zA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Edge ≣ 1997 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "z1Kb5qm3ErE",
+        "title": "Making Of — El desafío",
+        "description": "Asi se hizo EL DESAFIO (THE EDGE) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "iqkcX_I5MMU",
+        "title": "The Edge (1997) - Trailer - HD"
+      },
+      {
+        "ytId": "8vx9hmri6H0",
+        "title": "The Edge (1997) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "hb7IWVVG7zA",
+        "title": "The Edge ≣ 1997 ≣ Trailer"
+      }
+    ]
+  }
+}

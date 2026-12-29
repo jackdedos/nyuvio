@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt1656190",
+    "type": "movie",
+    "name": "Safe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nLqtvwAsgGl7QQTkBrGmHI1LzFA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gc150q5RMjq5vXJddBk90dXFvlr.jpg",
+    "releaseInfo": "2012",
+    "description": "Mei, una niña china que vive en los bajos fondos de Nueva York, tiene una mente prodigiosa para las matemáticas. Las triadas chinas, la mafia rusa e incluso la policía de NY la persiguen porque en su memoria guarda un código secreto de alta importancia para todos ellos. El destino hace que se cruce con Luke, un exagente de élite que ha tocado fondo y se ha convertido en un fracasado. Juntos trazarán un plan para librarse de los perseguidores de la niña.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1656190",
+    "trailers": [
+      {
+        "source": "yYOUoSiA9UI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Safe",
+        "description": "Asi se hizo SAFE con Jason Statham (Making Of subtitulado al español)"
+      },
+      {
+        "source": "s3kTkk4k_5Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "gU-wjVD_58c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yYOUoSiA9UI",
+        "title": "Making Of — Safe",
+        "description": "Asi se hizo SAFE con Jason Statham (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "s3kTkk4k_5Q",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "gU-wjVD_58c",
+        "title": "Official Trailer 1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0055277",
+    "type": "movie",
+    "name": "Tú a Boston y yo a California",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8kdwj24A220LMHO1PXRGSpUK8vz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wl7imDwEkYt1HnlsdEcUDXuxnRw.jpg",
+    "releaseInfo": "1961",
+    "description": "Dos niñas gemelas, separadas por el divorcio de sus padres, se encuentran en un campamento de verano. Inicialmente no se percatan de su origen común, pero tras ser ambas castigadas a compartir la misma habitación, se dan cuenta de que son gemelas. Ahí también se prometen un objetivo: volver a juntar a sus padres. Para ello deciden intercambiarse.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0055277",
+    "trailers": [
+      {
+        "source": "YifEsUjQEGU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tú a Boston y yo a California",
+        "description": "Asi se hizo TU A BOSTON Y YO A CALIFORNIA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "E0HVZHMGXsM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Parent Trap Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YifEsUjQEGU",
+        "title": "Making Of — Tú a Boston y yo a California",
+        "description": "Asi se hizo TU A BOSTON Y YO A CALIFORNIA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "E0HVZHMGXsM",
+        "title": "The Parent Trap Trailer"
+      }
+    ]
+  }
+}

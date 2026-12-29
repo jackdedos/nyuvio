@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt1160368",
+    "type": "movie",
+    "name": "12 trampas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gybSP8ZNUCoVPFD7d5t0U69zOu2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c2EpOiIhpMtGCnG6HyHgbpyryPd.jpg",
+    "releaseInfo": "2009",
+    "description": "El detective Danny Baxter (John Cena) está a punto de tener el peor día de su vida cuando un criminal y terrorista, Miles Jackson (Aiden Gillen), que se ha escapado de prisión tras haber sido detenido por Baxter, secuestra a su novia (Ashley Scott) y lo reta a 12 pruebas para salvarla en las calles de Nueva Orleans.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt1160368",
+    "trailers": [
+      {
+        "source": "zvoVqQfnywM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 12 trampas",
+        "description": "Asi se hizo 12 TRAMPAS de Renny Harlin (Making Of subtitulado al español)"
+      },
+      {
+        "source": "2NvznP_gp_A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "3-F6GUQo5HQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "WWE Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zvoVqQfnywM",
+        "title": "Making Of — 12 trampas",
+        "description": "Asi se hizo 12 TRAMPAS de Renny Harlin (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "2NvznP_gp_A",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "3-F6GUQo5HQ",
+        "title": "WWE Trailer"
+      }
+    ]
+  }
+}

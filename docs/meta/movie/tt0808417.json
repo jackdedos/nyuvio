@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0808417",
+    "type": "movie",
+    "name": "Persépolis",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1XSTjORhsqSQgdYTzHrAuPDVC2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4pfb85bv0rKkmslTp2hzAqA7RT4.jpg",
+    "releaseInfo": "2007",
+    "description": "Marjane Satrapi (Gabrielle Lopes) es una niña iraní de 8 años que sueña con ser profeta para salvar el mundo. Querida por sus padres y adorada por su abuela, Marjane sigue atenta los acontecimientos que provocan la caída del Shah y de su régimen brutal para dejar paso a una República Islámica que controla la manera de vestir y de actuar de la gente. Ésto provoca que Marjane se vea obligada a llevar velo, lo que la anima a convertirse en una revolucionaria.",
+    "genres": [
+      "Animación",
+      "Drama"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0808417",
+    "trailers": [
+      {
+        "source": "7Z5CIa-yvxU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Persépolis",
+        "description": "Asi se hizo PERSEPOLIS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "FGjcfGgVm64",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PERSÉPOLIS - Tráiler #2 Español"
+      },
+      {
+        "source": "pr-ffssDVgI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer [Dubbed]"
+      },
+      {
+        "source": "NZ22VyjJ6n8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer [Dubbed]"
+      },
+      {
+        "source": "3PXHeKuBzPY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7Z5CIa-yvxU",
+        "title": "Making Of — Persépolis",
+        "description": "Asi se hizo PERSEPOLIS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "FGjcfGgVm64",
+        "title": "PERSÉPOLIS - Tráiler #2 Español"
+      },
+      {
+        "ytId": "pr-ffssDVgI",
+        "title": "Official Trailer [Dubbed]"
+      },
+      {
+        "ytId": "NZ22VyjJ6n8",
+        "title": "UK Trailer [Dubbed]"
+      },
+      {
+        "ytId": "3PXHeKuBzPY",
+        "title": "Official US Trailer [Subtitled]"
+      }
+    ]
+  }
+}

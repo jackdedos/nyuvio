@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt27850647",
+    "type": "movie",
+    "name": "Mi vida a lo grande",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/a9nrn55Kyah9Efx6bUuvpCOs8Xy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5ldLiJ42RzspBuAhZ6rFz001Lyl.jpg",
+    "releaseInfo": "2024",
+    "description": "Un niño de 12 años sufre acoso escolar por su peso e intenta darle la vuelta a la situación haciendo dieta e intentando conquistar a la chica de sus sueños.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt27850647",
+    "trailers": [
+      {
+        "source": "9jeDYuP_pdg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mi vida a lo grande",
+        "description": "Asi se hizo MI VIDA A LO GRANDE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "pR0UWwR05fY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mi vida a lo grande - Tráiler español"
+      },
+      {
+        "source": "QLI2hWtgAOo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Living Large Animated Movie Trailer HD (2024)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9jeDYuP_pdg",
+        "title": "Making Of — Mi vida a lo grande",
+        "description": "Asi se hizo MI VIDA A LO GRANDE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "pR0UWwR05fY",
+        "title": "Mi vida a lo grande - Tráiler español"
+      },
+      {
+        "ytId": "QLI2hWtgAOo",
+        "title": "Living Large Animated Movie Trailer HD (2024)"
+      }
+    ]
+  }
+}

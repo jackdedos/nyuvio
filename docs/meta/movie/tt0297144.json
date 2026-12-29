@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0297144",
+    "type": "movie",
+    "name": "Misterios del Titanic",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9DBqh4fuXo7l5RaWE9ZcHCoTvwo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/us2aG5buhsLUYz4Npcx8i8HvSDs.jpg",
+    "releaseInfo": "2003",
+    "description": "Documental (realizado en 3D para las pantallas IMAX) sobre el legendario trasatlántico hundido en 1912 que muestra las inmersiones submarinas gracias a las cuales se descubrió su estado actual",
+    "genres": [
+      "Documental"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0297144",
+    "trailers": [
+      {
+        "source": "Cem-amw-rgA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Misterios del Titanic",
+        "description": "Asi se hizo MISTERIOS DEL TITANIC (Making Of subtitulado en español)"
+      },
+      {
+        "source": "aEGQS7Ex_QY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ghosts of the Abyss (2003) Official Trailer # 1- Documentary HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Cem-amw-rgA",
+        "title": "Making Of — Misterios del Titanic",
+        "description": "Asi se hizo MISTERIOS DEL TITANIC (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "aEGQS7Ex_QY",
+        "title": "Ghosts of the Abyss (2003) Official Trailer # 1- Documentary HD"
+      }
+    ]
+  }
+}

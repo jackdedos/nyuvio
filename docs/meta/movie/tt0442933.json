@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0442933",
+    "type": "movie",
+    "name": "Beowulf",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e801F1XlmcybgiaBKV26y3zObrn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lIruQxRCxw5ZI3CmBL6VxwpKtUe.jpg",
+    "releaseInfo": "2007",
+    "description": "El guerrero Beowulf debe luchar y derrotar al monstruo Grendel, quien está aterrorizando a Dinamarca, y más tarde a la Madre de Grendel, que busca venganza.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Animación"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0442933",
+    "trailers": [
+      {
+        "source": "RKR-tzkFD1Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Beowulf",
+        "description": "Asi se hizo BEOWULF (Making Of subtitulado en español)"
+      },
+      {
+        "source": "1m59_fBn6RQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Beowulf en español"
+      },
+      {
+        "source": "DaShOr5AeKA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Beowulf (2007) - HD Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RKR-tzkFD1Y",
+        "title": "Making Of — Beowulf",
+        "description": "Asi se hizo BEOWULF (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "1m59_fBn6RQ",
+        "title": "Trailer Beowulf en español"
+      },
+      {
+        "ytId": "DaShOr5AeKA",
+        "title": "Beowulf (2007) - HD Trailer"
+      }
+    ]
+  }
+}

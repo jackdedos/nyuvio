@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt10954652",
+    "type": "movie",
+    "name": "Tiempo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hwZ0d29xTh7BvJZfolLffRR6iVr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/32yqxyLlWcO81UCx51Jfq9aeJdA.jpg",
+    "releaseInfo": "2021",
+    "description": "Thriller sobre una familia que, estando de vacaciones en un paraíso tropical, descubre que la recóndita playa elegida para relajarse unas horas está haciéndoles envejecer rápidamente... reduciendo toda su vida a un único día.",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Terror"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt10954652",
+    "trailers": [
+      {
+        "source": "J1_yVDQXe9s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tiempo",
+        "description": "Asi se hizo TIEMPO (OLD) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "CFwD3ZqtT3I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TIEMPO - Tráiler Oficial (Universal Pictures) – HD"
+      },
+      {
+        "source": "A4U2pMRV9_k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "qEfYEqgMjGY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "OLD TV Spot - Place - In Cinemas July 23"
+      },
+      {
+        "source": "djA3BVKAqGc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "OLD TV Spot -  Twinkle - In Cinemas July 23"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "J1_yVDQXe9s",
+        "title": "Making Of — Tiempo",
+        "description": "Asi se hizo TIEMPO (OLD) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "CFwD3ZqtT3I",
+        "title": "TIEMPO - Tráiler Oficial (Universal Pictures) – HD"
+      },
+      {
+        "ytId": "A4U2pMRV9_k",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "qEfYEqgMjGY",
+        "title": "OLD TV Spot - Place - In Cinemas July 23"
+      },
+      {
+        "ytId": "djA3BVKAqGc",
+        "title": "OLD TV Spot -  Twinkle - In Cinemas July 23"
+      }
+    ]
+  }
+}

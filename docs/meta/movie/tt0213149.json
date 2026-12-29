@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0213149",
+    "type": "movie",
+    "name": "Pearl Harbor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ftkKVbk4sQEcekuaGJvpvXcNs32.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zv1xOEQzebKyku349qDZ085FZlO.jpg",
+    "releaseInfo": "2001",
+    "description": "Rafe y Danny crecieron juntos en una zona rural estadounidense y su amistad se ha prolongado a lo largo de los años hasta las filas del ejercito del aire, donde los dos son pilotos de combate. Rafe encontró en Evelyn, una valiente enfermera, al amor de su vida, pero pronto es llamado a servir en la fuerza aérea británica para combatir a los nazis como representante del ejército estadounidense. Mientras tanto, Danny y Evelyn son enviados a la base aérea de Pearl Harbor en Hawai. Una vez allí, ambos se enamoran mientras Rafe es derribado en combate. Para sorpresa de ambos, Rafe sobrevive y regresa a Pearl Harbor pero todo se complica cuando se produce un mortal bombardeo por parte del ejercito japonés.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0213149",
+    "trailers": [
+      {
+        "source": "YCIuCu_083g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pearl Harbor",
+        "description": "Asi se hizo PEARL HARBOR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "lSTHpTsO6ts",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PEARL HARBOR Trailer Español HD"
+      },
+      {
+        "source": "oGYcxjywx0o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YCIuCu_083g",
+        "title": "Making Of — Pearl Harbor",
+        "description": "Asi se hizo PEARL HARBOR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "lSTHpTsO6ts",
+        "title": "PEARL HARBOR Trailer Español HD"
+      },
+      {
+        "ytId": "oGYcxjywx0o",
+        "title": "Official Trailer #1"
+      }
+    ]
+  }
+}

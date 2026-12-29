@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0298845",
+    "type": "movie",
+    "name": "En América",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cUhMjWQyyApA0pFinogCsE2wy8g.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uJHm54Z8Y6WSTSDvhqGSeKjP88v.jpg",
+    "releaseInfo": "2003",
+    "description": "Una familia irlandesa emigra a Nueva York, donde el padre sueña con triunfar como actor en el mundo del espectáculo. Llenos de ilusión, se alojan en un destartalado apartamento de Manhattan, en un barrio lleno de yonquis y travestis; pero, mientras intentan adaptarse a su nueva vida, la familia no puede evitar el recuerdo de la pérdida de uno de sus hijos.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0298845",
+    "trailers": [
+      {
+        "source": "udLh0GLYqAk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — En América",
+        "description": "Asi se hizo EN AMERICA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "CK4sLTF0MPA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "In America - Trailer - (2002) - HQ"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "udLh0GLYqAk",
+        "title": "Making Of — En América",
+        "description": "Asi se hizo EN AMERICA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "CK4sLTF0MPA",
+        "title": "In America - Trailer - (2002) - HQ"
+      }
+    ]
+  }
+}

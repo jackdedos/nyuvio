@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt4515762",
+    "type": "movie",
+    "name": "Another WolfCop",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/amvOMZgMGCg7sxScBJZOFdirlqD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k2EaHqkJB5u40akY8EG2Prf7ZbE.jpg",
+    "releaseInfo": "2017",
+    "description": "Lau Garou es un hombre lobo alcohólico y policía, se enfrentará a un empresario malvado quien seduce a los residentes de Woodhaven con una cervecería y un nuevo equipo de hockey.",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt4515762",
+    "trailers": [
+      {
+        "source": "IrPPWrVM8hg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Another WolfCop",
+        "description": "Asi se hizo ANOTHER WOLFCOP (Making Of subtitulado en español)"
+      },
+      {
+        "source": "PQSWV1psH2c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Another WolfCop Trailer #1 (2017) | Movieclips Indie"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IrPPWrVM8hg",
+        "title": "Making Of — Another WolfCop",
+        "description": "Asi se hizo ANOTHER WOLFCOP (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "PQSWV1psH2c",
+        "title": "Another WolfCop Trailer #1 (2017) | Movieclips Indie"
+      }
+    ]
+  }
+}

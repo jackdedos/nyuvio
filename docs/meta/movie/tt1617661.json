@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1617661",
+    "type": "movie",
+    "name": "El destino de Júpiter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jBzPlhGrrSgQozGMzyoDPXUWdMt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/w4hk4QG05nDuSgimpa7XAM6OyPX.jpg",
+    "releaseInfo": "2015",
+    "description": "La película se centra en formas superiores de vida que nos vigilan desde otros mundos. Júpiter Jones, una inmigrante rusa que se dedica a fregar retretes para ganarse la vida, posee la misma composición genética que la Reina del Universo, por lo que será considerada como una amenaza para estos seres inmortales, que enviarán a un cazador exmilitar, Caine, para dar con ella.",
+    "genres": [
+      "Ciencia ficción",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt1617661",
+    "trailers": [
+      {
+        "source": "978LqKnrq-c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El destino de Júpiter",
+        "description": "Asi se hizo EL DESTINO DE JUPITER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "z_9WN9lgjow",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Destino de Júpiter - Tráiler Final HD"
+      },
+      {
+        "source": "qkzEXP0rACM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El destino de Jupiter - Trailer en español (HD)"
+      },
+      {
+        "source": "gQHKolIqBGs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jupiter Ascending - Official Trailer 3 [HD]"
+      },
+      {
+        "source": "TLyk00gFPdQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jupiter Ascending - Official Trailer 2 [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "978LqKnrq-c",
+        "title": "Making Of — El destino de Júpiter",
+        "description": "Asi se hizo EL DESTINO DE JUPITER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "z_9WN9lgjow",
+        "title": "El Destino de Júpiter - Tráiler Final HD"
+      },
+      {
+        "ytId": "qkzEXP0rACM",
+        "title": "El destino de Jupiter - Trailer en español (HD)"
+      },
+      {
+        "ytId": "gQHKolIqBGs",
+        "title": "Jupiter Ascending - Official Trailer 3 [HD]"
+      },
+      {
+        "ytId": "TLyk00gFPdQ",
+        "title": "Jupiter Ascending - Official Trailer 2 [HD]"
+      }
+    ]
+  }
+}

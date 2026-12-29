@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0430357",
+    "type": "movie",
+    "name": "Corrupción en Miami",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nvS3fyzSBVDMP6wjQKo0Z8GVWo3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jYhMlpOJMIiDTGcwZsKikZ7FShq.jpg",
+    "releaseInfo": "2006",
+    "description": "En Miami, ciudad en la que los barones de la droga procedentes del Tercer Mundo se codean con industrias corporativas de miles de millones de dólares, “Sonny” Crockett y Ricardo Tubbs, se enteran de que un soplo en las altas esferas ha causado la muerte de dos agentes federales y la masacre de una familia. La investigación de los dos detectives no tarda en llevarlos ante la puerta de los brutales asesinos de la Hermandad Aria y de una sofisticada red de traficantes globalizados protegidos internacionalmente.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0430357",
+    "trailers": [
+      {
+        "source": "0n6wsvj3M9A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Corrupción en Miami",
+        "description": "Asi se hizo MIAMI VICE (CORRUPCION EN MIAMI) de Michael Mann (Making Of subtitulado al español)"
+      },
+      {
+        "source": "z54CddJ1GSA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Corrupcion en Miami La Pelicula Trailer HD Spanish DVDRip Y Montaje by CrockettMadrid Miami Vice 30"
+      },
+      {
+        "source": "trwuXwnR61A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Segundo trailer de Corrupción en Miami en castellano"
+      },
+      {
+        "source": "rxv9ck8Xrio",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "lvTCw3bIoqE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Colin Farrell and Jamie Foxx Go Undercover - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0n6wsvj3M9A",
+        "title": "Making Of — Corrupción en Miami",
+        "description": "Asi se hizo MIAMI VICE (CORRUPCION EN MIAMI) de Michael Mann (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "z54CddJ1GSA",
+        "title": "Corrupcion en Miami La Pelicula Trailer HD Spanish DVDRip Y Montaje by CrockettMadrid Miami Vice 30"
+      },
+      {
+        "ytId": "trwuXwnR61A",
+        "title": "Segundo trailer de Corrupción en Miami en castellano"
+      },
+      {
+        "ytId": "rxv9ck8Xrio",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "lvTCw3bIoqE",
+        "title": "Colin Farrell and Jamie Foxx Go Undercover - Extended Preview"
+      }
+    ]
+  }
+}

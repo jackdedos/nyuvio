@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt5439796",
+    "type": "movie",
+    "name": "La suerte de los Logan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6oRcVB1iFwfFkbL6qSgZYTxxpI7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eszmHIWJHAKdnJcE3KcvVzOb6Jd.jpg",
+    "releaseInfo": "2017",
+    "description": "Jimmy está desempleado, divorciado y no tiene un duro, Clyde perdió un brazo en la guerra de Irak y ahora trabaja de camarero en un antro, y Mellie es una peluquera obsesionada con los coches, los tres son hermanos y están empeñados en burlar una supuesta maldición familiar. Para ello van a robar la cámara acorazada del circuito de carreras Charlotte Motor Speedway, durante la celebración de la carrera Coca-Cola 600 en Carolina del Norte. Para poder llevar a cabo el plan necesitarán a un experto en demoliciones, Joe Bang. El único pequeño inconveniente es que está en la cárcel.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt5439796",
+    "trailers": [
+      {
+        "source": "r4diP5cuxFo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La suerte de los Logan (Entrevistas)",
+        "description": "Asi se hizo LA SUERTE DE LOS LOGAN (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "ti46sNeNkBU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LOGAN LUCKY - 60\" Trailer - Starring: Channing Tatum, Seth MacFarlane, Daniel Craig"
+      },
+      {
+        "source": "kJdWjUCTDAg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LOGAN LUCKY – UK Trailer – Starring: Channing Tatum, Adam Driver & Daniel Craig"
+      },
+      {
+        "source": "aPzvKH8AVf0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LOGAN LUCKY | Official HD Trailer"
+      },
+      {
+        "source": "DY_shnjQtMs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "LOGAN LUCKY - Joe Bang - TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "r4diP5cuxFo",
+        "title": "Making Of — La suerte de los Logan (Entrevistas)",
+        "description": "Asi se hizo LA SUERTE DE LOS LOGAN (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "ti46sNeNkBU",
+        "title": "LOGAN LUCKY - 60\" Trailer - Starring: Channing Tatum, Seth MacFarlane, Daniel Craig"
+      },
+      {
+        "ytId": "kJdWjUCTDAg",
+        "title": "LOGAN LUCKY – UK Trailer – Starring: Channing Tatum, Adam Driver & Daniel Craig"
+      },
+      {
+        "ytId": "aPzvKH8AVf0",
+        "title": "LOGAN LUCKY | Official HD Trailer"
+      },
+      {
+        "ytId": "DY_shnjQtMs",
+        "title": "LOGAN LUCKY - Joe Bang - TV Spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0460897",
+    "type": "movie",
+    "name": "Regreso a Moira - Películas para no dormir",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aFkPbECgO9pGwLjodSBJd4pqfEE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jeYwTSlbR24UyKPIAW6tJjfeD4i.jpg",
+    "releaseInfo": "2006",
+    "description": "Tomás, un escritor de éxito de edad avanzada, ha pasado fuera de España los últimos cuarenta años. Tras la súbita y violenta muerte de su esposa, recibe, inesperadamente, una vieja carta del tarot: la carta del “Enamorado”, que parece tener para él un inquietante significado.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0460897",
+    "trailers": [
+      {
+        "source": "4XZGtc6uLIs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Regreso a Moira - Películas para no dormir",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - REGRESO A MOIRA (Making Of en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4XZGtc6uLIs",
+        "title": "Making Of — Regreso a Moira - Películas para no dormir",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - REGRESO A MOIRA (Making Of en español)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt4555426",
+    "type": "movie",
+    "name": "El instante más oscuro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pROgBIY53avDaU2lwky1zs6hSoh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6prkTmEEsB3f9hhKBzUePLe27b2.jpg",
+    "releaseInfo": "2017",
+    "description": "En mayo de 1940 el destino de Europa occidental depende del primer ministro británico Winston Churchill, quien debe decidir si negociar con Adolf Hitler o luchar sabiendo que podría significar una derrota humillante para Gran Bretaña y su imperio.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt4555426",
+    "trailers": [
+      {
+        "source": "NK0TZy1MjA8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El instante más oscuro",
+        "description": "Asi se hizo EL INSTANTE MAS OSCURO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "oKM4Qxg9G7U",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL INSTANTE MÁS OSCURO - Tráiler HD"
+      },
+      {
+        "source": "JQAYFbcgf60",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "eFFj2gS9UWs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "BgFSi1XgMPU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Churchill's \"Never Surrender\" Speech to Parliament"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NK0TZy1MjA8",
+        "title": "Making Of — El instante más oscuro",
+        "description": "Asi se hizo EL INSTANTE MAS OSCURO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "oKM4Qxg9G7U",
+        "title": "EL INSTANTE MÁS OSCURO - Tráiler HD"
+      },
+      {
+        "ytId": "JQAYFbcgf60",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "eFFj2gS9UWs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "BgFSi1XgMPU",
+        "title": "Churchill's \"Never Surrender\" Speech to Parliament"
+      }
+    ]
+  }
+}

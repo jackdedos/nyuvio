@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0057546",
+    "type": "movie",
+    "name": "Merlín el encantador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hMAVsdyj0O13AJF4HK15WxaFsBm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uMe6McFXAPEhkasGVlaLTOuhfnl.jpg",
+    "releaseInfo": "1963",
+    "description": "Encantador relato de dibujos animados para los más pequeños sobre la leyenda del rey Arturo (aquí siendo todavía joven), el mago Merlín y la espada Excalibur. Aventuras mil, magia y fantasía para otro gran éxito de la Disney.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0057546",
+    "trailers": [
+      {
+        "source": "8dvLMTV-HvQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Merlín el encantador",
+        "description": "Asi se hizo MERLIN EL ENCANTADOR (Español)"
+      },
+      {
+        "source": "ThOtoGV6ylU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sword in the Stone"
+      },
+      {
+        "source": "UI57RCDMgVM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sword in the Stone - 1963 Theatrical Trailer (35mm 4K)"
+      },
+      {
+        "source": "Y7jL2j7TiLY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sword in the Stone - 2008 45th Anniversary Edition DVD Trailer"
+      },
+      {
+        "source": "UMOVOmW3nZU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sword in the Stone - 1985 Reissue Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8dvLMTV-HvQ",
+        "title": "Making Of — Merlín el encantador",
+        "description": "Asi se hizo MERLIN EL ENCANTADOR (Español)"
+      },
+      {
+        "ytId": "ThOtoGV6ylU",
+        "title": "The Sword in the Stone"
+      },
+      {
+        "ytId": "UI57RCDMgVM",
+        "title": "The Sword in the Stone - 1963 Theatrical Trailer (35mm 4K)"
+      },
+      {
+        "ytId": "Y7jL2j7TiLY",
+        "title": "The Sword in the Stone - 2008 45th Anniversary Edition DVD Trailer"
+      },
+      {
+        "ytId": "UMOVOmW3nZU",
+        "title": "The Sword in the Stone - 1985 Reissue Trailer"
+      }
+    ]
+  }
+}

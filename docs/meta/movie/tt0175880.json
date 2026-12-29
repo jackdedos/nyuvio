@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0175880",
+    "type": "movie",
+    "name": "Magnolia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wzy5ssxNL5OlPjITaY1OeOeeFyR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mFfyE5DPFDqoes4HIcElHc2a15y.jpg",
+    "releaseInfo": "1999",
+    "description": "La película consta de nueve tramas paralelas que tienen lugar en el Valle de San Fernando, en Los Angeles: un niño prodigio, el presentador de un concurso de televisión, un ex-niño prodigio, un moribundo, su hijo perdido, la mujer y el enfermero del moribundo. Son historias aparentemente independientes, pero que guardan entre sí una extraña relación. Magnolia es el retrato de la vida americana visto a través de una serie de viñetas cómicas y conmovedoras.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0175880",
+    "trailers": [
+      {
+        "source": "glCCfaJJQns",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Magnolia",
+        "description": "Dia a dia en el rodaje de MAGNOLIA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "cxcegktcxSM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "glCCfaJJQns",
+        "title": "Making Of — Magnolia",
+        "description": "Dia a dia en el rodaje de MAGNOLIA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "cxcegktcxSM",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

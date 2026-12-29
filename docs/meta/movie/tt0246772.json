@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0246772",
+    "type": "movie",
+    "name": "Deliciosa Martha",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sqYWcsrzFWarGurZQpJJcD8qkDz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8o2RxrXLrfE9KnBA3Jgay7bAgF8.jpg",
+    "releaseInfo": "2001",
+    "description": "Martha es una encantadora cocinera que realiza verdaderas obras de arte en un pequeño restaurante de Hamburgo. Aún así su vida es bastante monótona. Es introvertida, casi no tiene vida social y se dedica con pasión a su trabajo. Pero su vida cambiará de repente cuando su hermana, una mujer soltera que vivía sola con su hija de ocho años, muere en un accidente. Martha se hace cargo de su sobrina Lina, que sufre mucho por la muerte de su madre. Sólo la presencia de Mario, un compañero italiano de Martha, pondrá un poco de alegría y de pasta en sus vidas. Mario deja de ser un rival para convertirse en un buen amigo. Pero un día aparece el padre de Lina, al que Martha había intentado localizar, con la intención de llevarse a su hija a Italia. Martha tendrá entonces que tomar una decisión.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0246772",
+    "trailers": [
+      {
+        "source": "mBGrl7-DgC8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Deliciosa Martha",
+        "description": "Asi se hizo DELICIOSA MARTHA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "q-jlmaYX2n0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mostly Martha - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mBGrl7-DgC8",
+        "title": "Making Of — Deliciosa Martha",
+        "description": "Asi se hizo DELICIOSA MARTHA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "q-jlmaYX2n0",
+        "title": "Mostly Martha - Trailer"
+      }
+    ]
+  }
+}

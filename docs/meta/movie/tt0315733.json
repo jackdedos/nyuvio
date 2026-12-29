@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0315733",
+    "type": "movie",
+    "name": "21 gramos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/beMWVLE8ggT2DYNc4QUMsmcAKpG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5SgrtPH6kBmmHao0PofxpvOYfWC.jpg",
+    "releaseInfo": "2003",
+    "description": "Paul Rivers es un brillante profesor universitario que está casado con Mary. Su relación no es demasiado buena, sobre todo desde que a Paul le diagnosticaron una enfermedad mortal. Si no recibe pronto un transplante de corazón, morirá irremediablemente. Por su parte Christina Peck ha encontrado la tranquilidad después de un pasado auténticamente turbulento, marcado por las drogas y el alcohol.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0315733",
+    "trailers": [
+      {
+        "source": "5179oFvtwkE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 21 gramos",
+        "description": "Asi se hizo 21 GRAMOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "bRnhcxnvdTQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Resumen 21 gramos"
+      },
+      {
+        "source": "Sjc4AN7vTIY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "21 gramos.... trailer"
+      },
+      {
+        "source": "RzSezaVedDA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Moment Paul Confronts Jack For the Torment He has Brought"
+      },
+      {
+        "source": "-J3gxhvSwZU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Paul Loses his Cool at the Doctor’s"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5179oFvtwkE",
+        "title": "Making Of — 21 gramos",
+        "description": "Asi se hizo 21 GRAMOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "bRnhcxnvdTQ",
+        "title": "Resumen 21 gramos"
+      },
+      {
+        "ytId": "Sjc4AN7vTIY",
+        "title": "21 gramos.... trailer"
+      },
+      {
+        "ytId": "RzSezaVedDA",
+        "title": "The Moment Paul Confronts Jack For the Torment He has Brought"
+      },
+      {
+        "ytId": "-J3gxhvSwZU",
+        "title": "Paul Loses his Cool at the Doctor’s"
+      }
+    ]
+  }
+}

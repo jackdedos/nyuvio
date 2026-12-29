@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0166485",
+    "type": "movie",
+    "name": "Ana y el rey",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yXpEWiFJHsrzRJBXadCpus6acGG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jW1HUCofeIYSpLLbVqVSsm7nMdN.jpg",
+    "releaseInfo": "1999",
+    "description": "Thailandia, finales del siglo XIX. La vida de la institutriz británica Anna Leonowens, contratada por el Rey de Siam para que educara a sus cincuenta y ocho vástagos. Nada más llegar a estas desconocidas y exóticas tierras, Anna se ve inmersa en una lucha de ingenio con el obstinado soberano. Basada en hechos reales.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Historia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0166485",
+    "trailers": [
+      {
+        "source": "GVnuAcZrV1w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ana y el rey",
+        "description": "Asi se hizo ANA Y EL REY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "xHPoKOi1XcM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ANNA AND THE KING MOVIE TRAILER  \"English\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GVnuAcZrV1w",
+        "title": "Making Of — Ana y el rey",
+        "description": "Asi se hizo ANA Y EL REY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "xHPoKOi1XcM",
+        "title": "ANNA AND THE KING MOVIE TRAILER  \"English\""
+      }
+    ]
+  }
+}

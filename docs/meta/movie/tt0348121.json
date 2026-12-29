@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0348121",
+    "type": "movie",
+    "name": "Steamboy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gkxyymylJejDXBgYZ8K0rYWznEf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eu7qPQljYrB5rDuXL2MDopA95g3.jpg",
+    "releaseInfo": "2004",
+    "description": "Ambientada en la Inglaterra victoriana, esta aventura de acción épica trata de un joven inventor llamado Ray. Un día Ray recibe una misteriosa bola metálica de su abuelo científico, Lloyd. Desde ese momento, Ray se ve empujado a un mundo de aventuras e intrigas increíbles. La bola metálica es, de hecho, una “bola de vapor”, el corazón de un misterioso y siniestro “castillo de vapor”, y la clave secreta de una fuerza de poder incomparable…",
+    "genres": [
+      "Animación",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0348121",
+    "trailers": [
+      {
+        "source": "Re4OmtYju-Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Steamboy (Entrevistas)",
+        "description": "El Doblaje de STEAMBOY - Entrevista a PATRICK STEWART (Subtitulada al español)"
+      },
+      {
+        "source": "A-Avtc3oRuA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Steamboy (Trailer - HD)"
+      },
+      {
+        "source": "KWIMo0EQKTo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ray Tries to Escape a Sticky Situation on His Bike (Scene)"
+      },
+      {
+        "source": "rQpbBwA0r14",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Steamboy - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Re4OmtYju-Y",
+        "title": "Making Of — Steamboy (Entrevistas)",
+        "description": "El Doblaje de STEAMBOY - Entrevista a PATRICK STEWART (Subtitulada al español)"
+      },
+      {
+        "ytId": "A-Avtc3oRuA",
+        "title": "Steamboy (Trailer - HD)"
+      },
+      {
+        "ytId": "KWIMo0EQKTo",
+        "title": "Ray Tries to Escape a Sticky Situation on His Bike (Scene)"
+      },
+      {
+        "ytId": "rQpbBwA0r14",
+        "title": "Steamboy - Trailer"
+      }
+    ]
+  }
+}

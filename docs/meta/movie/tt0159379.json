@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "tt0159379",
+    "type": "movie",
+    "name": "The Criminal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z6byjYcxQX63Bri99u1CXFZPvlS.jpg",
+    "releaseInfo": "1999",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0159379",
+    "trailers": [
+      {
+        "source": "QbN7-HBE3h4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Criminal (Entrevistas + Rodaje)",
+        "description": "Asi se hizo THE CRIMINAL (1999) (Entrevistas + Detrás de las camaras con DOBLAJE al español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QbN7-HBE3h4",
+        "title": "Making Of — The Criminal (Entrevistas + Rodaje)",
+        "description": "Asi se hizo THE CRIMINAL (1999) (Entrevistas + Detrás de las camaras con DOBLAJE al español)"
+      }
+    ]
+  }
+}

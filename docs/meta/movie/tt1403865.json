@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1403865",
+    "type": "movie",
+    "name": "Valor de ley",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3O16Iq2v8FbTI6B2H91CsrKi4q1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5dwlH8Krm2bsuc2Pubw2cBb03g5.jpg",
+    "releaseInfo": "2010",
+    "description": "Después del asesinato de su padre por Tom Chaney, Mattie Ross, una chica de catorce años firmemente decidida a hacer justicia, contrata los servicios del veterano sheriff Rooster Cogburn, un borracho de gatillo fácil. Ambos perseguirán al criminal hasta territorio indio e intentarán atraparlo antes de que lo haga LaBoeuf, un ranger de Texas, cuya misión es llevarlo consigo para que sea juzgado por el asesinato de otro hombre... Nueva adaptación de la novela de Charles Portis, que ya había llevado al cine Henry Hathaway (True Grit, 1969) con John Wayne como protagonista",
+    "genres": [
+      "Drama",
+      "Aventura",
+      "Western"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1403865",
+    "trailers": [
+      {
+        "source": "6n1LNBV6gQc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Valor de ley",
+        "description": "Asi se hizo VALOR DE LEY (2010) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "EWsvjikSh68",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Valor de Ley (True Grit) - Trailer HD en Español.mp4"
+      },
+      {
+        "source": "bT6al71VRp0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Valor de ley - Trailer en español"
+      },
+      {
+        "source": "Q5fEgKj9QNs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "366_kp5zQJg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ambush"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6n1LNBV6gQc",
+        "title": "Making Of — Valor de ley",
+        "description": "Asi se hizo VALOR DE LEY (2010) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "EWsvjikSh68",
+        "title": "Valor de Ley (True Grit) - Trailer HD en Español.mp4"
+      },
+      {
+        "ytId": "bT6al71VRp0",
+        "title": "Valor de ley - Trailer en español"
+      },
+      {
+        "ytId": "Q5fEgKj9QNs",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "366_kp5zQJg",
+        "title": "Ambush"
+      }
+    ]
+  }
+}

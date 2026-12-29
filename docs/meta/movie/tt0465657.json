@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0465657",
+    "type": "movie",
+    "name": "Los Inmortales. En busca de la venganza",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fsSVdl9kxXJ0pZ2bHEFM6axFnES.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/K7hP2K921lnIr7MPoviMY0LfNP.jpg",
+    "releaseInfo": "2007",
+    "description": "Colin, un guerrero solitario, viaja junto a un fantasma bromista llamado Amergón a través de tierras desoladas en busca del déspota inmortal Marcus Octavius, que asesinó a su amada Moya en las planicies celtas siglos atrás. Durante su búsqueda, Colin descubre que Nueva York está en ruinas devastada por un virus mortal que parece provenir de una fortaleza monolítica que domina la ciudad y se verá en la coyuntura de o bien salvar a los pocos supervivientes que quedan o seguir su camino hacia su venganza. Mientras esto sucede Colin conoce a una hermosa pero implacable mujer, Dahlia, una guerrera de la libertad que tiene una misteriosa relación con Moya.",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0465657",
+    "trailers": [
+      {
+        "source": "BtmQIz5rQdA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Inmortales. En busca de la venganza",
+        "description": "Asi se hizo LOS INMORTALES : EN BUSCA DE LA VENGANZA (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "wvrT9boajOQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Highlander: The Search for Vengeance - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BtmQIz5rQdA",
+        "title": "Making Of — Los Inmortales. En busca de la venganza",
+        "description": "Asi se hizo LOS INMORTALES : EN BUSCA DE LA VENGANZA (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "wvrT9boajOQ",
+        "title": "Highlander: The Search for Vengeance - Trailer"
+      }
+    ]
+  }
+}

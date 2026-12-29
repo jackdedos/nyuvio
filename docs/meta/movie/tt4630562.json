@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt4630562",
+    "type": "movie",
+    "name": "Fast & Furious 8",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5b1zDwWxoDG8p8aHoRYfzOd7Lvy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3IJ8kG8i84PncXkSovu0PaZQfjM.jpg",
+    "releaseInfo": "2017",
+    "description": "La carrera ha comenzado. Dom Toretto y su equipo volverán en esta ocasión con más ganas de guerra que nunca. No faltarán los excesos de velocidad y la adrenalina a raudales para un filme del que se espera que sea la entrega con más acción de esta saga callejera por excelencia.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt4630562",
+    "trailers": [
+      {
+        "source": "ZGthNXIi7Yw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fast & Furious 8",
+        "description": "Asi se hizo FAST & FURIOUS 8 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "BLKaI3D9P2E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Fast & Furious 8 Tráiler Oficial 2 (Universal Pictures) HD"
+      },
+      {
+        "source": "HPegOXvd1NE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Fast & Furious 8 Tráiler Oficial 1 (Universal Pictures) HD"
+      },
+      {
+        "source": "iVdIiOKBPkg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Legacy Trailer"
+      },
+      {
+        "source": "jeKBMdYaM3U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZGthNXIi7Yw",
+        "title": "Making Of — Fast & Furious 8",
+        "description": "Asi se hizo FAST & FURIOUS 8 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "BLKaI3D9P2E",
+        "title": "Fast & Furious 8 Tráiler Oficial 2 (Universal Pictures) HD"
+      },
+      {
+        "ytId": "HPegOXvd1NE",
+        "title": "Fast & Furious 8 Tráiler Oficial 1 (Universal Pictures) HD"
+      },
+      {
+        "ytId": "iVdIiOKBPkg",
+        "title": "Legacy Trailer"
+      },
+      {
+        "ytId": "jeKBMdYaM3U",
+        "title": "Official Trailer #2"
+      }
+    ]
+  }
+}

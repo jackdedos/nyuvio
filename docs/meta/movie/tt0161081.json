@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0161081",
+    "type": "movie",
+    "name": "Lo que la verdad esconde",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4Afh34QDRlEIRrpbATJossJcxqT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dN0Y9PpPjW8pX4ZcdxarzswI2K6.jpg",
+    "releaseInfo": "2000",
+    "description": "Norman y Claire parecen ser una pareja muy normal; él es profesor de genética y ella ama de casa. El vacío que deja en Claire la marcha de su hija a la universidad se va convirtiendo en un asunto secundario para ésta, cuando misteriosamente comienzan a ocurrir extraños eventos en la casa. Objetos que se caen, puertas que se abren solas, radios que se encienden sin que nadie las toque..... Claire piensa que la casa está encantada por un espíritu, y decide profundizar en este extraño suceso.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0161081",
+    "trailers": [
+      {
+        "source": "aIqy_KhCZTk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lo que la verdad esconde",
+        "description": "Asi se hizo LO QUE LA VERDAD ESCONDE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "s6nTJMdrGVU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aIqy_KhCZTk",
+        "title": "Making Of — Lo que la verdad esconde",
+        "description": "Asi se hizo LO QUE LA VERDAD ESCONDE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "s6nTJMdrGVU",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0257076",
+    "type": "movie",
+    "name": "S.W.A.T.: Los hombres de Harrelson",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mBv6FzdqYnXpoosz3yyuCa2ifJS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dfSAFTqNLfB3YAs9Ppy13EUaNYI.jpg",
+    "releaseInfo": "2003",
+    "description": "Basada en la popular serie de televisión de los años setenta \"Los hombres de Harrelson\". En su versión cinematográfica Jim Street (Colin Farrell) es un agente de policía de Los Ángeles que busca desesperadamente una oportunidad para vestir el uniforme del cuerpo de élite S.W.A.T. (Special Weapons and Tacticts Unit). La ocasión llega cuando Hondo (Jackson), el jefe del comando, recibe la orden de reclutar a cinco policías para el cuerpo. Tras semanas de riguroso entrenamiento, el nuevo equipo entra inmediatamente en acción: un notorio capo de la droga (Olivier Martinez) ofrece cien millones de dólares a quien lo libere del control policial. Mientras custodia al detenido, el equipo S.W.A.T. es perseguido por una implacable y bien armada banda de mercenarios.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0257076",
+    "trailers": [
+      {
+        "source": "LtvHHotH9vA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — S.W.A.T.: Los hombres de Harrelson",
+        "description": "Asi se hizo SWAT (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Q-4MvX9zNgU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "S.W.A.T. (2003) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LtvHHotH9vA",
+        "title": "Making Of — S.W.A.T.: Los hombres de Harrelson",
+        "description": "Asi se hizo SWAT (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Q-4MvX9zNgU",
+        "title": "S.W.A.T. (2003) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

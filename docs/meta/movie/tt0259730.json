@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0259730",
+    "type": "movie",
+    "name": "La voz de su amo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e9xKFx4lRgRT0teDMxYHpCsDsAE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xm5DNCbhrIa4AAzUZgx5qzYKIAq.jpg",
+    "releaseInfo": "2001",
+    "description": "País Vasco, España, años ochenta. En Bilbao, una ciudad gris dominada por la corrupción política y el terrorismo nacionalista, Charli trabaja como chófer de Oliveira, un empresario dedicado a negocios poco claros. Alarmado por una serie de amenazas y atentados, Oliveira decide confiar a Charli la protección de su hija Marta.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0259730",
+    "trailers": [
+      {
+        "source": "Mco3vqYurYE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La voz de su amo (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA VOZ DE SU AMO (Entrevistas + Detras de las cámaras en castellano)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Mco3vqYurYE",
+        "title": "Making Of — La voz de su amo (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA VOZ DE SU AMO (Entrevistas + Detras de las cámaras en castellano)"
+      }
+    ]
+  }
+}

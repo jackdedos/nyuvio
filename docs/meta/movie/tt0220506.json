@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0220506",
+    "type": "movie",
+    "name": "Halloween: Resurrection",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oY7zaqkuiO7uVvKzl1yL7iIHauR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jnSB3v76tGte9lzHS1XLGu75oaT.jpg",
+    "releaseInfo": "2002",
+    "description": "Un grupo de adolescentes gana un concurso para pasar una noche en la casa donde nació Michael Myers. Pero el juego se convierte en una lucha para conseguir salir con vida de la casa",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "4.6",
+    "imdb_id": "tt0220506",
+    "trailers": [
+      {
+        "source": "pQ14BGfXo00",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Halloween: Resurrection",
+        "description": "Asi se hizo HALLOWEEN RESURRECTION (Making Of subtitulado al español)"
+      },
+      {
+        "source": "FyvbHlMcuyA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pQ14BGfXo00",
+        "title": "Making Of — Halloween: Resurrection",
+        "description": "Asi se hizo HALLOWEEN RESURRECTION (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "FyvbHlMcuyA",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

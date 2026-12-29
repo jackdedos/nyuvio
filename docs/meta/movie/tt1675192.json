@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt1675192",
+    "type": "movie",
+    "name": "Take Shelter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/abuaMihWIeFhFt7USzWh2x0MpPC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7HtE5hLVTEvFKQC33wK7XAnIdFk.jpg",
+    "releaseInfo": "2011",
+    "description": "Curtis LaForche vive en un pequeño pueblo de Ohio con su mujer, Samantha, y su hija Ana, una niña sorda de seis años. Curtis empieza a sufrir fuertes alucinaciones apocalípticas. Unas alucinaciones que no sabe si son consecuencia de una enfermedad mental o se trata de premoniciones reales...",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1675192",
+    "trailers": [
+      {
+        "source": "DUYmUR24iMM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Take Shelter",
+        "description": "Asi se hizo TAKE SHELTER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Puyf88oLLgg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Take shelter - Trailer en español HD"
+      },
+      {
+        "source": "hUraDx3oFVg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DUYmUR24iMM",
+        "title": "Making Of — Take Shelter",
+        "description": "Asi se hizo TAKE SHELTER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Puyf88oLLgg",
+        "title": "Take shelter - Trailer en español HD"
+      },
+      {
+        "ytId": "hUraDx3oFVg",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

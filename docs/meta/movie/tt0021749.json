@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0021749",
+    "type": "movie",
+    "name": "Luces de la ciudad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/15bnFY02iqWB6jN0sjxsxMNrmWS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/Ma7mQsldFCaQpsZbm8zolgLfmV.jpg",
+    "releaseInfo": "1931",
+    "description": "Un pobre vagabundo (Charles Chaplin) pasa mil y un avatares para conseguir dinero y ayudar a una pobre chica ciega (Virginia Cherill) de la que se ha enamorado.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0021749",
+    "trailers": [
+      {
+        "source": "uX_EjZxBvz4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Luces de la ciudad (Parte 1/2)",
+        "description": "Asi se hizo LUCES DE LA CIUDAD - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "2thj1_koDvs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Luces de la ciudad (Parte 2/2)",
+        "description": "Asi se hizo LUCES DE LA CIUDAD - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "7vl7F8S4cpQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "City Lights (1931) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uX_EjZxBvz4",
+        "title": "Making Of — Luces de la ciudad (Parte 1/2)",
+        "description": "Asi se hizo LUCES DE LA CIUDAD - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "2thj1_koDvs",
+        "title": "Making Of — Luces de la ciudad (Parte 2/2)",
+        "description": "Asi se hizo LUCES DE LA CIUDAD - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "7vl7F8S4cpQ",
+        "title": "City Lights (1931) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

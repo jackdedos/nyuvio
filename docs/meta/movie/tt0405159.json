@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0405159",
+    "type": "movie",
+    "name": "Million Dollar Baby",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3mNb5EaO5HfgrxZGx917c8kNp6E.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
+    "releaseInfo": "2004",
+    "description": "Frankie Dunn, después de haber entrenado y representado a los mejores púgiles, regenta un gimnasio con la ayuda de Scrap, un ex-boxeador que, además, es su único amigo. Frankie es un hombre solitario y adusto que se refugia desde hace años en la religión buscando una redención que no llega. Un día, entra en su gimnasio Maggie Fitzgerald, una voluntariosa chica que quiere boxear y que está dispuesta a luchar denodadamente para conseguirlo. Pero lo que más desea y necesita es que alguien crea en ella. Frankie la rechaza alegando que es demasiado mayor y que, además, él no entrena a chicas. Pero Maggie no se rinde y se machaca cada día en el gimnasio, con el único apoyo de Scrap. Finalmente, convencido de la inquebrantable determinación de Maggie, Frankie decide entrenarla.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0405159",
+    "trailers": [
+      {
+        "source": "ilQckPrV-Us",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Million Dollar Baby (Subtitulado)",
+        "description": "Asi se hizo MILLION DOLLAR BABY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "3q6_0pd-oFU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Million Dollar Baby (Entrevistas + Rodaje)",
+        "description": "Asi se hizo MILLION DOLLAR BABY (Entrevistas + Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "source": "5_RsHRmIRBY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Million Dollar Baby (2004) Official Trailer - Hilary Swank, Clint Eastwood Movie HD"
+      },
+      {
+        "source": "shbZOZmoyF0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Million Dollar Baby Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ilQckPrV-Us",
+        "title": "Making Of — Million Dollar Baby (Subtitulado)",
+        "description": "Asi se hizo MILLION DOLLAR BABY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "3q6_0pd-oFU",
+        "title": "Making Of — Million Dollar Baby (Entrevistas + Rodaje)",
+        "description": "Asi se hizo MILLION DOLLAR BABY (Entrevistas + Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "ytId": "5_RsHRmIRBY",
+        "title": "Million Dollar Baby (2004) Official Trailer - Hilary Swank, Clint Eastwood Movie HD"
+      },
+      {
+        "ytId": "shbZOZmoyF0",
+        "title": "Million Dollar Baby Trailer"
+      }
+    ]
+  }
+}

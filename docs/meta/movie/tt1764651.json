@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt1764651",
+    "type": "movie",
+    "name": "Los mercenarios 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nnx0puR1AvuYH4iAg0WHH1QcYzE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ihKsZZYMbyHXC1L7s90WDLITdC5.jpg",
+    "releaseInfo": "2012",
+    "description": "Barney Ross, Lee Christmas, Yin Yang, Gunner Jensen, Toll Road, Hale Caesar y Billy, un nuevo colega, se vuelven a reunir cuando el señor Church les encarga un trabajo aparentemente sencillo y muy lucrativo. Sin embargo, el plan se tuerce cuando un peligroso terrorista llamado Villain les tiende una emboscada. Entonces su único deseo será vengarse. Así es como van sembrando a su paso la destrucción y el caos entre sus enemigos hasta que se encuentran con una amenaza inesperada: cinco toneladas de plutonio apto para uso militar, una cantidad más que suficiente para cambiar el equilibrio de poder en el mundo.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt1764651",
+    "trailers": [
+      {
+        "source": "g6igJ-QFCcE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los mercenarios 2",
+        "description": "Asi se hizo LOS MERCENARIOS 2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "OkF6KFG_Bmw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LOS MERCENARIOS - 2º TRAILER HD - ESTRENO 24 DE AGOSTO"
+      },
+      {
+        "source": "ip_CYHdyUBs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Expendables 2 (2012) - Official Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g6igJ-QFCcE",
+        "title": "Making Of — Los mercenarios 2",
+        "description": "Asi se hizo LOS MERCENARIOS 2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "OkF6KFG_Bmw",
+        "title": "LOS MERCENARIOS - 2º TRAILER HD - ESTRENO 24 DE AGOSTO"
+      },
+      {
+        "ytId": "ip_CYHdyUBs",
+        "title": "The Expendables 2 (2012) - Official Trailer #1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0110475",
+    "type": "movie",
+    "name": "La máscara",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wPgEFEJ8OYmG5s6dAmd37d60mo2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bQlw59HncOXX9alFlOYKHAvSnm.jpg",
+    "releaseInfo": "1994",
+    "description": "Stanley es un ingenuo empleado de banca incapaz de enterarse de cuándo se aprovechan de él, al que su jefe mangonea, al que su casera humilla, y al que solamente su perro parece ser capaz de aguantar. Su amigo Charlie le invita a ir al cabaret Coco Bongo para intentar estimularle y conseguir que espabile, pero antes de que eso ocurra, aparece la bella Tina Carlyle, que entra en el banco para hablar con Stanley y de paso fotografiar la caja fuerte con una mini cámara. Es entonces cuando Stanley encuentra una máscara que le da grandes poderes y que también le quita todos sus miedos: ahora es libre de actuar como quiera.",
+    "genres": [
+      "Comedia",
+      "Fantasía",
+      "Crimen",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0110475",
+    "trailers": [
+      {
+        "source": "3dBFC7IbNiU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La máscara",
+        "description": "Asi se hizo LA MASCARA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "uPrUiKgQVQk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "hOqVRwGVUkA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "UjtY95Lwhx8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Spitting Bullets Out of Mouth"
+      },
+      {
+        "source": "OkiuBNLX53s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Where's my money?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3dBFC7IbNiU",
+        "title": "Making Of — La máscara",
+        "description": "Asi se hizo LA MASCARA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "uPrUiKgQVQk",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "hOqVRwGVUkA",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "UjtY95Lwhx8",
+        "title": "Spitting Bullets Out of Mouth"
+      },
+      {
+        "ytId": "OkiuBNLX53s",
+        "title": "Where's my money?"
+      }
+    ]
+  }
+}

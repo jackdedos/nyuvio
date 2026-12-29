@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt6320628",
+    "type": "movie",
+    "name": "Spider-Man: Lejos de Casa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vcNJAiJCD1VVpyVgjwlHXUM5sIy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/34jW8LvjRplM8Pv06cBFDpLlenR.jpg",
+    "releaseInfo": "2019",
+    "description": "Peter Parker decide tomarse un descanso de su vida como Spider-Man y disfrutar de unas vacaciones por Europa junto a sus amigos del instituto. Sin embargo, sus planes se ven interrumpidos cuando Nick Furia aparece para pedirle ayuda ante una misteriosa amenaza: los Elementales, unas poderosas criaturas capaces de controlar los elementos naturales que están sembrando el caos por todo el continente. Con la ayuda de Mysterio, un misterioso héroe llegado de otra dimensión, Peter deberá enfrentarse a nuevos peligros mientras intenta proteger a sus amigos. Además, tendrá que asumir la responsabilidad de ocupar el vacío dejado por Tony Stark y demostrar que está preparado para convertirse en el héroe que el mundo necesita.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt6320628",
+    "trailers": [
+      {
+        "source": "v69FM6uG5tw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spider-Man: Lejos de Casa",
+        "description": "Asi se hizo SPIDERMAN : LEJOS DE CASA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Sz-CfAthSVk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "⚠️¡CUIDADO SPOILERS!⚠️ Spider-Man: Lejos de Casa | Tráiler Oficial en Español | HD"
+      },
+      {
+        "source": "gg45gpYdwlo",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spider-Man: Lejos de Casa | Teaser tráiler oficial en español | HD"
+      },
+      {
+        "source": "LFoz8ZJWmPs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "V38cLTYYXNw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "v69FM6uG5tw",
+        "title": "Making Of — Spider-Man: Lejos de Casa",
+        "description": "Asi se hizo SPIDERMAN : LEJOS DE CASA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Sz-CfAthSVk",
+        "title": "⚠️¡CUIDADO SPOILERS!⚠️ Spider-Man: Lejos de Casa | Tráiler Oficial en Español | HD"
+      },
+      {
+        "ytId": "gg45gpYdwlo",
+        "title": "Spider-Man: Lejos de Casa | Teaser tráiler oficial en español | HD"
+      },
+      {
+        "ytId": "LFoz8ZJWmPs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "V38cLTYYXNw",
+        "title": "International Teaser Trailer"
+      }
+    ]
+  }
+}

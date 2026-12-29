@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2326554",
+    "type": "movie",
+    "name": "Una chica vuelve a casa sola de noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cd2rCE1nun7CESjBI8PGNEof1tb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5mUTmmBFbsXlJE66XOumJSzYK7M.jpg",
+    "releaseInfo": "2014",
+    "description": "En la ciudad iraní de Bad City puede pasar cualquier cosa. En medio de un abanico de personajes marginales, un vampiro vaga en busca de sangre.",
+    "genres": [
+      "Terror",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt2326554",
+    "trailers": [
+      {
+        "source": "pf_A-69iY9c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Una chica vuelve a casa sola de noche",
+        "description": "Asi se hizo UNA CHICA VUELVE A CASA SOLA DE NOCHE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "dLg3B-AsmbY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "#35Foro - Una chica regresa sola a casa de noche"
+      },
+      {
+        "source": "2zyGQuEkDT8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      },
+      {
+        "source": "YG1NL1TQbCs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Teaser"
+      },
+      {
+        "source": "_YGmTdo3vuY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Girl Walks Home Alone at Night (2014) - Official Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pf_A-69iY9c",
+        "title": "Making Of — Una chica vuelve a casa sola de noche",
+        "description": "Asi se hizo UNA CHICA VUELVE A CASA SOLA DE NOCHE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "dLg3B-AsmbY",
+        "title": "#35Foro - Una chica regresa sola a casa de noche"
+      },
+      {
+        "ytId": "2zyGQuEkDT8",
+        "title": "Official UK Trailer"
+      },
+      {
+        "ytId": "YG1NL1TQbCs",
+        "title": "Official Teaser"
+      },
+      {
+        "ytId": "_YGmTdo3vuY",
+        "title": "A Girl Walks Home Alone at Night (2014) - Official Trailer [HD]"
+      }
+    ]
+  }
+}

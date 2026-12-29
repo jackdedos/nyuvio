@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0275847",
+    "type": "movie",
+    "name": "Lilo & Stitch",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dTYyAszU6NWbmWGvhqLZpZTdS5T.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AcxbOWUbwtIEDisfuhNGHQNfnMK.jpg",
+    "releaseInfo": "2002",
+    "description": "Lilo es una niña hawaiana que se siente sola y decide adoptar un \"perro\" muy feo al que llama Stitch. Stitch sería la mascota perfecta... si no fuera en realidad un experimento genético que ha escapado de un planeta alienígena y que ha aterrizado por casualidad en la tierra.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0275847",
+    "trailers": [
+      {
+        "source": "6kYWAuRiS3A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lilo & Stitch",
+        "description": "Asi se hizo LILO & STITCH (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "wAtaSKQ4-T0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lilo & Stitch - Trailer"
+      },
+      {
+        "source": "ZH_tipiS7hQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Lilo Adopts Stitch"
+      },
+      {
+        "source": "qDBlBjU6tdw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Lilo & Stitch (2002) \"The Little Mermaid\" Teaser"
+      },
+      {
+        "source": "4u9zGWw6loA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Lilo & Stitch (2002) \"Beauty and the Beast\" Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6kYWAuRiS3A",
+        "title": "Making Of — Lilo & Stitch",
+        "description": "Asi se hizo LILO & STITCH (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "wAtaSKQ4-T0",
+        "title": "Lilo & Stitch - Trailer"
+      },
+      {
+        "ytId": "ZH_tipiS7hQ",
+        "title": "Lilo Adopts Stitch"
+      },
+      {
+        "ytId": "qDBlBjU6tdw",
+        "title": "Lilo & Stitch (2002) \"The Little Mermaid\" Teaser"
+      },
+      {
+        "ytId": "4u9zGWw6loA",
+        "title": "Lilo & Stitch (2002) \"Beauty and the Beast\" Teaser"
+      }
+    ]
+  }
+}

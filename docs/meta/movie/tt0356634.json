@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0356634",
+    "type": "movie",
+    "name": "Garfield: La película",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pMQKL3Dx40au9e172ARVUWsT4qH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r8Vk1PJ7eDwRKDZJOS4AKC7puK3.jpg",
+    "releaseInfo": "2004",
+    "description": "La vida no podría ser más dulce para Garfield, el gato al que todos adoran. Apalancado es un confortable sofá delante de la televisión, zampándose un buen trozo de lasaña (su comida favorita) y lanzando pullas a su angustiado dueño, Jon, Garfield se siente el dueño de su mundo. Cuando Jon lleva a Garfield a la consulta de la guapa veterinaria Liz Wilson, ésta le endosa a Jon una entusiasta y jadeante criatura que menea animosamente la cola, y representa todo lo que Garfield odia en la vida. Garfield conoce así a Odie, un perro adorable y no demasiado inteligente.",
+    "genres": [
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0356634",
+    "trailers": [
+      {
+        "source": "kyUQMbgog_E",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Garfield: La película",
+        "description": "Asi se hizo GARFIELD (2004) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "UlvKV6K5Pz4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "GARFIELD: la película (Trailer español)"
+      },
+      {
+        "source": "5g1SLGRM6qU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Garfield The Movie 2004   Official  Trailer"
+      },
+      {
+        "source": "ekqT15ggufg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Garfield (2004) - trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kyUQMbgog_E",
+        "title": "Making Of — Garfield: La película",
+        "description": "Asi se hizo GARFIELD (2004) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "UlvKV6K5Pz4",
+        "title": "GARFIELD: la película (Trailer español)"
+      },
+      {
+        "ytId": "5g1SLGRM6qU",
+        "title": "Garfield The Movie 2004   Official  Trailer"
+      },
+      {
+        "ytId": "ekqT15ggufg",
+        "title": "Garfield (2004) - trailer"
+      }
+    ]
+  }
+}

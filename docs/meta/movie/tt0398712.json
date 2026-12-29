@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0398712",
+    "type": "movie",
+    "name": "Asalto al Distrito 13",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rrqPsoHby7lhcbGpCYrxS9ZvA3r.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pNP0IjfJbrheUkR10GlWyyRpIv0.jpg",
+    "releaseInfo": "2005",
+    "description": "Quedan pocas horas para que el año toque a su fin y en la comisaría del distrito 13, sólo queda un puñado de policías encabezado por el sargento Jake Roenick (Ethan Hawke), un buen oficial que no consigue olvidar una operación fallida que tuvo lugar la primavera pasada. Pero es que, además, ese mismo día por la mañana, un policía de paisano había intentado arrestar al mafioso Marion Bishop (Laurence Fishburne), el cual consiguió matar al agente antes de ser capturado por la Unidad contra el Crimen Organizado encabezada por Marcus Duvall (Gabriel Byrne). Bishop es trasladado en autobús a la cárcel, pero la tormenta de nieve arrecia y el autobús, ante la imposibilidad de llegar a la cárcel de máxima seguridad, se dirige provisionalmente a la comisaría del distrito 13.",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Aventura",
+      "Crimen"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0398712",
+    "trailers": [
+      {
+        "source": "GizmJC4mPDI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Asalto al Distrito 13",
+        "description": "Asi se hizo ASALTO AL DISTRITO 13 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Tcoi_b1hMc0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Assault on Precinct 13 Trailer"
+      },
+      {
+        "source": "bvBVGeNY1W4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Assault on Precinct 13 trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GizmJC4mPDI",
+        "title": "Making Of — Asalto al Distrito 13",
+        "description": "Asi se hizo ASALTO AL DISTRITO 13 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Tcoi_b1hMc0",
+        "title": "Assault on Precinct 13 Trailer"
+      },
+      {
+        "ytId": "bvBVGeNY1W4",
+        "title": "Assault on Precinct 13 trailer"
+      }
+    ]
+  }
+}

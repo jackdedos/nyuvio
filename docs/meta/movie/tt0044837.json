@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0044837",
+    "type": "movie",
+    "name": "Candilejas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/j9fgSe6FwmCmWfYKqpPFgYj2dZN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/q5vgDhmDS4EoYWrk9f9nqYZGDOw.jpg",
+    "releaseInfo": "1952",
+    "description": "La última película americana de Chaplin narra la historia de un payaso que evita el suicidio de una bailarina, y le enseña todo lo que sabe sobre el mundo del espectáculo para ayudarla a triunfar. Destaca un dueto con Buster Keaton, el eterno rival de Chaplin",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0044837",
+    "trailers": [
+      {
+        "source": "SOq_Sp6dGkk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Candilejas (Parte 1/2)",
+        "description": "Asi se hizo CANDILEJAS - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "source": "6tfEMc2BbtQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Candilejas (Parte 2/2)",
+        "description": "Asi se hizo CANDILEJAS - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "source": "dkvb6aGl6nA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Limelight (1952) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SOq_Sp6dGkk",
+        "title": "Making Of — Candilejas (Parte 1/2)",
+        "description": "Asi se hizo CANDILEJAS - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "6tfEMc2BbtQ",
+        "title": "Making Of — Candilejas (Parte 2/2)",
+        "description": "Asi se hizo CANDILEJAS - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "dkvb6aGl6nA",
+        "title": "Limelight (1952) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0316654",
+    "type": "movie",
+    "name": "Spider-Man 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tGYrkVuskQKyRZ9WRS6wPTPBJpm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6al048Lat3eLVQOuKtc9h6Tu94d.jpg",
+    "releaseInfo": "2004",
+    "description": "Peter Parker intenta compaginar su vida personal con sus responsabilidades como Spider-Man, pero cada vez le resulta más complicado. Sus problemas económicos, los conflictos con su mejor amigo Harry y el amor imposible que siente por Mary Jane lo llevan a cuestionarse si puede seguir siendo un superhéroe. Mientras tanto, el brillante científico Otto Octavius sufre un accidente durante un experimento que provoca que sus brazos mecánicos cobren vida propia y terminen controlando su mente, convirtiéndolo en el peligroso Doctor Octopus. Cuando sus acciones amenazan a las personas que más quiere, Peter deberá recuperar la confianza en sí mismo y asumir una vez más la responsabilidad de proteger a los inocentes.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0316654",
+    "trailers": [
+      {
+        "source": "OzGscOST_G8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spider-Man 2",
+        "description": "SPIDERMAN 2 : Del GUION a la COMIC CON (Subtitulado al español)"
+      },
+      {
+        "source": "0EhKGAfNBBw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler en Castellano"
+      },
+      {
+        "source": "CA5vsCnLm34",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "3jBFwltrxJw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "sczbArdxReo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Web's in my Business"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OzGscOST_G8",
+        "title": "Making Of — Spider-Man 2",
+        "description": "SPIDERMAN 2 : Del GUION a la COMIC CON (Subtitulado al español)"
+      },
+      {
+        "ytId": "0EhKGAfNBBw",
+        "title": "Tráiler en Castellano"
+      },
+      {
+        "ytId": "CA5vsCnLm34",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "3jBFwltrxJw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "sczbArdxReo",
+        "title": "Web's in my Business"
+      }
+    ]
+  }
+}

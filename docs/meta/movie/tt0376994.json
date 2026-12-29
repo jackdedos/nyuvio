@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0376994",
+    "type": "movie",
+    "name": "X-Men III: La decisión final",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6FnWDI3mKZhfWv7NznKUFlvSdo0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nLMXULCGLnzRxz11txPzPqbOHSz.jpg",
+    "releaseInfo": "2006",
+    "description": "Hay una cura para los mutantes que amenaza con alterar el curso de la historia. Por primera vez, los mutantes pueden elegir: seguir con su singularidad, aunque eso les aísle y les separe, o renunciar a sus poderes y convertirse en seres humanos normales. Los opuestos puntos de vista de los líderes mutantes, Charles Xavier, que aboga por la tolerancia, y Magneto, que cree en la supervivencia de los más aptos, se ven sometidos a la prueba definitiva: desencadenar la guerra que pondrá fin a todas las guerras.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0376994",
+    "trailers": [
+      {
+        "source": "uBHKFRC52OU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — X-Men III: La decisión final",
+        "description": "Asi se hizo X-MEN 3 : LA DECISION FINAL (Featture subtitulado al español)"
+      },
+      {
+        "source": "X8ozc_dQprk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "X-Men: The Last Stand (2006) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uBHKFRC52OU",
+        "title": "Making Of — X-Men III: La decisión final",
+        "description": "Asi se hizo X-MEN 3 : LA DECISION FINAL (Featture subtitulado al español)"
+      },
+      {
+        "ytId": "X8ozc_dQprk",
+        "title": "X-Men: The Last Stand (2006) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

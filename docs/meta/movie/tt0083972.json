@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0083972",
+    "type": "movie",
+    "name": "Viernes 13, parte III",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/keD179G5uTT5da60sPZXzf4MZBg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/21kHIyAoQRy3BEsKRBrd818esEF.jpg",
+    "releaseInfo": "1982",
+    "description": "Un idílico verano va a convertirse en la peor de las pesadillas para otro grupo de despreocupados jóvenes de vacaciones. Ignorando el legado de sangre del campamento de Crystal Lake, uno por uno van siendo víctimas del maníaco Jason, que los acecha en cada momento.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0083972",
+    "trailers": [
+      {
+        "source": "gULZYS-63-w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13, parte III (Parte 3, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 3 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "SDdBhDJ7wdA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "4iY9uKiJ2hk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Friday the 13th Part III (1982) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "yjfKAxl180c",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Friday the 13th Part 3-D (1983) (TV Spot B)"
+      },
+      {
+        "source": "bSQWGng6iJc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Friday the 13th Part 3-D (1983) (TV Spot)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gULZYS-63-w",
+        "title": "Making Of — Viernes 13, parte III (Parte 3, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 3 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "SDdBhDJ7wdA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "4iY9uKiJ2hk",
+        "title": "Friday the 13th Part III (1982) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "yjfKAxl180c",
+        "title": "Friday the 13th Part 3-D (1983) (TV Spot B)"
+      },
+      {
+        "ytId": "bSQWGng6iJc",
+        "title": "Friday the 13th Part 3-D (1983) (TV Spot)"
+      }
+    ]
+  }
+}

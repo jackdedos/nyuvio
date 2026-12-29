@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0114694",
+    "type": "movie",
+    "name": "Tommy Boy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jeEM8v1OA9u6F5NC2lzXD04Ls1U.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/chJF1c4coUtVkQdv5u1YUn6H1Wm.jpg",
+    "releaseInfo": "1995",
+    "description": "Tommy Callahan Jr. nunca ha sido un gran estudiante, más bien un auténtico desastre más interesado en las juergas universitarias que en los libros. Después de siete años de retraso consigue graduarse y debe regresar a Ohio, donde trabajará en el negocio familiar. Al llegar se encuentra con una serie de cambios, entre ellos la nueva y explosiva mujer de su padre, Beverly, y el hijo de ésta, ambos muy ambiciosos. Su padre sufre un ataque al corazón y muere, y todo parece que va a desmoronarse. Sin embargo, Tommy se pone al frente de la empresa.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0114694",
+    "trailers": [
+      {
+        "source": "UUfXSW0c8WQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tommy Boy",
+        "description": "Asi se hizo TOMMY BOY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "A2Albcpyaiw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tommy Boy (1995) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UUfXSW0c8WQ",
+        "title": "Making Of — Tommy Boy",
+        "description": "Asi se hizo TOMMY BOY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "A2Albcpyaiw",
+        "title": "Tommy Boy (1995) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0096787",
+    "type": "movie",
+    "name": "Todos los perros van al cielo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hcSKNTeA1bS80arklFHnqqwpseG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/haJ6SsjxfhSRG61LMy4QJWxCNAb.jpg",
+    "releaseInfo": "1989",
+    "description": "Todos los perros van al cielo... o al menos hasta ahora. A las puertas del cielo es donde se encuentra Charlie, un pastor alemán granuja y estafador, asesinado por su antiguo socio, el malvado Carafea, para hacerse con el control del negocio de apuestas ilegales más importante de Nueva Orleans. Con la inestimable ayuda de su fiel amigo Richie y de María, una niña huérfana que puede hablar con los animales, Charlie tendrá una oportunidad para demostrar que merece su entrada en el cielo.",
+    "genres": [
+      "Drama",
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0096787",
+    "trailers": [
+      {
+        "source": "8nypIVMzTT0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Todos los perros van al cielo",
+        "description": "Asi se hizo TODOS LOS PERROS VAN AL CIELO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "aPVyonxi8II",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "_FYmn0rHYKI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "All Dogs Go to Heaven (1989) | What's Mine is Yours | MGM Studios"
+      },
+      {
+        "source": "fhRvSKLbM-0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "All Dogs Go to Heaven (1989) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8nypIVMzTT0",
+        "title": "Making Of — Todos los perros van al cielo",
+        "description": "Asi se hizo TODOS LOS PERROS VAN AL CIELO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "aPVyonxi8II",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "_FYmn0rHYKI",
+        "title": "All Dogs Go to Heaven (1989) | What's Mine is Yours | MGM Studios"
+      },
+      {
+        "ytId": "fhRvSKLbM-0",
+        "title": "All Dogs Go to Heaven (1989) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

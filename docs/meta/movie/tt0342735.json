@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0342735",
+    "type": "movie",
+    "name": "Manderlay",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4eIyGROpT7bZfGRLDpuWrCSWEqh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dbAAQhptC6FyxBJx91IQv9zRiki.jpg",
+    "releaseInfo": "2005",
+    "description": "Continuación de \"Dogville\". Grace acaba de dejar Dogville y, en compañía de su padre, se dirige a Manderlay, una plantación de Alabama, donde ambos son testigos de los horrores de la esclavitud y la segregación. Segunda parte de la trilogía \"Visiones de América\", donde von Trier ofrece su visión sobre un país que nunca ha visitado.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0342735",
+    "trailers": [
+      {
+        "source": "Eq_4HD2hyiw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Manderlay",
+        "description": "Asi se hizo MANDERLAY (Making Of subtitulado en español)"
+      },
+      {
+        "source": "vFk2Vy1bWHQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Manderlay (2005) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Eq_4HD2hyiw",
+        "title": "Making Of — Manderlay",
+        "description": "Asi se hizo MANDERLAY (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "vFk2Vy1bWHQ",
+        "title": "Manderlay (2005) Trailer"
+      }
+    ]
+  }
+}

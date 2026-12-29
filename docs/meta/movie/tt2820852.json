@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2820852",
+    "type": "movie",
+    "name": "Fast & Furious 7",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oweL9ZQxxfcXWdhtF5fqJyjOML3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ehzI1mVcnHqB58NqPyQwpMqcVoz.jpg",
+    "releaseInfo": "2015",
+    "description": "Después de haber derrotado al conductor mercenario Owen Shaw en Londres, Dominic Toretto, Brian O'Conner y el resto del equipo regresan a Estados Unidos para llevar una vida normal, como siempre habían querido. Pero Deckard Shaw, el hermano mayor de Owen, busca a Toretto para vengar el estado en el que dejaron a su hermano, poniendo en peligro a todo el equipo. Al enterarse del asesinato de Han Lue, la familia se propone dar con el responsable antes de que él los encuentre primero.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt2820852",
+    "trailers": [
+      {
+        "source": "34olkAN8rpk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fast & Furious 7",
+        "description": "Asi se hizo FAST & FURIOUS 7 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "tX0MGnC41nk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "FAST & FURIOUS 7 - Tráiler Mundial 2"
+      },
+      {
+        "source": "_kOED5CCKKc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "FAST & FURIOUS 7 - Tráiler HD"
+      },
+      {
+        "source": "B3Ms2yFvus0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Legacy Trailer"
+      },
+      {
+        "source": "yISKeT6sDOg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "34olkAN8rpk",
+        "title": "Making Of — Fast & Furious 7",
+        "description": "Asi se hizo FAST & FURIOUS 7 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "tX0MGnC41nk",
+        "title": "FAST & FURIOUS 7 - Tráiler Mundial 2"
+      },
+      {
+        "ytId": "_kOED5CCKKc",
+        "title": "FAST & FURIOUS 7 - Tráiler HD"
+      },
+      {
+        "ytId": "B3Ms2yFvus0",
+        "title": "Legacy Trailer"
+      },
+      {
+        "ytId": "yISKeT6sDOg",
+        "title": "Official Theatrical Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0486655",
+    "type": "movie",
+    "name": "Stardust",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/73JmdwtJyFQyKem7QHlDzmadNef.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x2LTysjFSpeK0d40zHw6Lqd4oAH.jpg",
+    "releaseInfo": "2007",
+    "description": "Tristan un joven trabajador y poco adaptado a la sociedad, siempre ha soñado con salir de Muro, pero más ha soñado con Victoria, la muchacha más linda del pueblo, y a quién él corteja incansablemente sin llegar a la fría joven y siendo pasado a llevar por su rival. A pesar de todo, cuando Victoria le comenta que cosas la harían cambiar de opinión de casarse con otro, Tristan no duda en prometerle ir en busca de la primera estrella fugaz que ve pasar, y así lo hace.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Romance",
+      "Familia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0486655",
+    "trailers": [
+      {
+        "source": "AREphkHwiX4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Stardust",
+        "description": "Asi se hizo STARDUST (Making Of subtitulado en español)"
+      },
+      {
+        "source": "e7GGUOoi4As",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Stardust - Trailer en castellano"
+      },
+      {
+        "source": "VfYBKDyF-Dk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Stardust - Trailer"
+      },
+      {
+        "source": "hkbt2yiquy0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Twinkle Toes\" Full Scene"
+      },
+      {
+        "source": "8fsi_QqU5j8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Stardust (2007) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AREphkHwiX4",
+        "title": "Making Of — Stardust",
+        "description": "Asi se hizo STARDUST (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "e7GGUOoi4As",
+        "title": "Stardust - Trailer en castellano"
+      },
+      {
+        "ytId": "VfYBKDyF-Dk",
+        "title": "Stardust - Trailer"
+      },
+      {
+        "ytId": "hkbt2yiquy0",
+        "title": "\"Twinkle Toes\" Full Scene"
+      },
+      {
+        "ytId": "8fsi_QqU5j8",
+        "title": "Stardust (2007) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

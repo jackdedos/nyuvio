@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0172495",
+    "type": "movie",
+    "name": "Gladiator",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/90QFOG5zSN4cbrIVs4DL4ePAuA5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+    "releaseInfo": "2000",
+    "description": "En el año 180, el Imperio Romano domina todo el mundo conocido. Tras una gran victoria sobre los bárbaros del norte, el anciano emperador Marco Aurelio decide transferir el poder a Máximo, bravo general de sus ejércitos y hombre de inquebrantable lealtad al imperio. Pero su hijo Cómodo, que aspiraba al trono, no lo acepta y trata de asesinar a Máximo.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0172495",
+    "trailers": [
+      {
+        "source": "pRcrkM7_2gE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gladiator",
+        "description": "La Historia detrás de GLADIATOR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "W3xjHIdaGww",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Gladiator Trailer en Castellano"
+      },
+      {
+        "source": "P5ieIbInFpg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "TcYIqlBihW4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "mtGvNfvR3UY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Maximus Reveals His Identity to the Emperor"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pRcrkM7_2gE",
+        "title": "Making Of — Gladiator",
+        "description": "La Historia detrás de GLADIATOR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "W3xjHIdaGww",
+        "title": "Gladiator Trailer en Castellano"
+      },
+      {
+        "ytId": "P5ieIbInFpg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "TcYIqlBihW4",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "mtGvNfvR3UY",
+        "title": "Maximus Reveals His Identity to the Emperor"
+      }
+    ]
+  }
+}

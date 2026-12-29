@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0111280",
+    "type": "movie",
+    "name": "Star Trek. La próxima generación",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jPq2exR55lDKbgNOK1EZYJe1G1S.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mNdsbVuRdsyo8eitW2IBW2BWRkU.jpg",
+    "releaseInfo": "1994",
+    "description": "James T. Kirk, Montgomery Scott y Pavel Chekov asisten al viaje inaugural del USS Enterprise-B, que es requerido para ayudar a un convoy de naves que se hallan atrapadas en un cinturón de energía. Debido a la inexperiencia del capitán, Kirk decide ayudar pero cuando la cubierta donde se hallaba es destruida por una ráfaga de energía, es dado por muerto.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0111280",
+    "trailers": [
+      {
+        "source": "EtjMB_sBC5s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek. La próxima generación",
+        "description": "Asi se hizo STAR TREK 7 - LA PROXIMA GENERACION (Making Of subtitulado al español)"
+      },
+      {
+        "source": "MUieGh1fHSI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek VII: Generations - Trailer"
+      },
+      {
+        "source": "IcSgqjqOOIM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek: Generations (1994) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EtjMB_sBC5s",
+        "title": "Making Of — Star Trek. La próxima generación",
+        "description": "Asi se hizo STAR TREK 7 - LA PROXIMA GENERACION (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "MUieGh1fHSI",
+        "title": "Star Trek VII: Generations - Trailer"
+      },
+      {
+        "ytId": "IcSgqjqOOIM",
+        "title": "Star Trek: Generations (1994) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

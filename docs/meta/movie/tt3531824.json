@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3531824",
+    "type": "movie",
+    "name": "Nerve, un juego sin reglas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bdKOmmHz0PvXISiAeBIWDFHw2WV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fg04CQyJzuDJ82jm2meY37n9XyE.jpg",
+    "releaseInfo": "2016",
+    "description": "Vee Delmonico (Emma Roberts) es una joven y tímida estudiante de secundaria que decide apuntarse a Nerve, un provocativo juego online de 'verdad o acción' en el que la audiencia observa todo, vota y además comenta. Al principio logra mucho éxito y disfruta la situación, sobre todo gracias a los premios que ofrece el juego. Así, empieza a competir junto a un misterioso extraño (Dave Franco), que será su compañero de equipo. Pero, a medida que sube niveles, Nerve evoluciona y Vee se verá envuelta en un juego cada vez mas peligroso...",
+    "genres": [
+      "Misterio",
+      "Aventura",
+      "Crimen"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt3531824",
+    "trailers": [
+      {
+        "source": "c3HO-zMaTYo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Nerve, un juego sin reglas",
+        "description": "Asi se hizo NERVE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "z6khd6myjT0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Un Juego Sin Reglas: Nerve - Tráiler Oficial Español"
+      },
+      {
+        "source": "2PR9MOPTI7g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Nerve (2016 Movie) - Official Trailer – ‘Watcher or Player?’"
+      },
+      {
+        "source": "woYHFcMVtlw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Nerve (2016 Movie) Official TV Spot – ‘Watchers’"
+      },
+      {
+        "source": "HIUPvWjdmWw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Nerve (2016 Movie) Official TV Spot – ‘Control’"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "c3HO-zMaTYo",
+        "title": "Making Of — Nerve, un juego sin reglas",
+        "description": "Asi se hizo NERVE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "z6khd6myjT0",
+        "title": "Un Juego Sin Reglas: Nerve - Tráiler Oficial Español"
+      },
+      {
+        "ytId": "2PR9MOPTI7g",
+        "title": "Nerve (2016 Movie) - Official Trailer – ‘Watcher or Player?’"
+      },
+      {
+        "ytId": "woYHFcMVtlw",
+        "title": "Nerve (2016 Movie) Official TV Spot – ‘Watchers’"
+      },
+      {
+        "ytId": "HIUPvWjdmWw",
+        "title": "Nerve (2016 Movie) Official TV Spot – ‘Control’"
+      }
+    ]
+  }
+}

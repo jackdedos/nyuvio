@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0831887",
+    "type": "movie",
+    "name": "The Spirit",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iod00lNL9V9p24GGngR6jVoHqiu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xqgSXgSIkTvyU9vfUcBOd6GYflJ.jpg",
+    "releaseInfo": "2008",
+    "description": "The Spirit es la historia de Denny Colt, un policía que fue asesinado y que misteriosamente vuelve a la vida como el enmascarado luchador contra el crimen llamado Spirit. Determinado a mantener a su amada Central City a salvo, Spirit persigue a los villanos de Central City desde las sombras y busca terminar con el peor de todos ellos: el psicótico megalómano conocido como Octopus. A pesar de lo ocupado que lo mantiene esta misión, el deslumbrante guerrero siempre se las arregla para tener tiempo para las bellas mujeres, aunque nunca está seguro de si ellas quieren seducirlo, amarlo o matarlo. Pero hay una dama que nunca lo traicionará y a la que siempre será fiel: Central City, la vieja y orgullosa metrópoli donde nació… dos veces.",
+    "genres": [
+      "Acción",
+      "Fantasía",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "4.8",
+    "imdb_id": "tt0831887",
+    "trailers": [
+      {
+        "source": "GAWxMSJNUSc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Spirit",
+        "description": "Asi se hizo THE SPIRIT (2008) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "1CPyav6hQlI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #3"
+      },
+      {
+        "source": "C_TOa7RdqNg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "egvFBZFi0vY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      },
+      {
+        "source": "zL5ipXgiEXs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GAWxMSJNUSc",
+        "title": "Making Of — The Spirit",
+        "description": "Asi se hizo THE SPIRIT (2008) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "1CPyav6hQlI",
+        "title": "Official Trailer #3"
+      },
+      {
+        "ytId": "C_TOa7RdqNg",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "egvFBZFi0vY",
+        "title": "Official Trailer #1"
+      },
+      {
+        "ytId": "zL5ipXgiEXs",
+        "title": "International Trailer"
+      }
+    ]
+  }
+}

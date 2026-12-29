@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1315981",
+    "type": "movie",
+    "name": "Un hombre soltero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aLXjlR9Jp8paqR8AJ1j2ZgEFbbK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4rHZyoFxGxvkMNiLFEqwm19HCtc.jpg",
+    "releaseInfo": "2009",
+    "description": "Los Ángeles, 1962, crisis de los misiles cubanos. George Falconer (Colin Firth) es un profesor universitario británico y homosexual de 52 años que lucha por encontrarle sentido a su vida tras la muerte de su compañero sentimental, Jim (Matthew Goode). George recibe consuelo de su amiga más íntima, Charley (Julianne Moore), una belleza de 48 años que también lucha con sus propias dudas acerca del futuro. Un joven estudiante, Kenny (Nicholas Hoult), que está intentando aceptar su auténtica naturaleza, acecha a George porque ve en él a un espíritu afín.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1315981",
+    "trailers": [
+      {
+        "source": "GmkIdGnsDXU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un hombre soltero",
+        "description": "Asi se hizo UN HOMBRE SOLTERO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "0Eoe58Vd8R0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "UN HOMBRE SOLTERO Trailer oficial. ESTRENO 12 FEBRERO"
+      },
+      {
+        "source": "UdX3-5qBlQQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Single Man | Trailer"
+      },
+      {
+        "source": "KTQT6hGp96g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Single Man (2009) - Trailer"
+      },
+      {
+        "source": "wfIfey_8QsI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Single Man - Official UK Trailer (2009)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GmkIdGnsDXU",
+        "title": "Making Of — Un hombre soltero",
+        "description": "Asi se hizo UN HOMBRE SOLTERO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "0Eoe58Vd8R0",
+        "title": "UN HOMBRE SOLTERO Trailer oficial. ESTRENO 12 FEBRERO"
+      },
+      {
+        "ytId": "UdX3-5qBlQQ",
+        "title": "A Single Man | Trailer"
+      },
+      {
+        "ytId": "KTQT6hGp96g",
+        "title": "A Single Man (2009) - Trailer"
+      },
+      {
+        "ytId": "wfIfey_8QsI",
+        "title": "A Single Man - Official UK Trailer (2009)"
+      }
+    ]
+  }
+}

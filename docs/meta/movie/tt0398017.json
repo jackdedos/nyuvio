@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0398017",
+    "type": "movie",
+    "name": "Sin control",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4Fzo3C3tawlO4eLDHDjhOFpqmPO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yhx8DtHySbvIm19wurVttyXCTTe.jpg",
+    "releaseInfo": "2005",
+    "description": "Charles Schine (Clive Owen), un ejecutivo casado, coge el metro-tranvía de todas las mañanas, en el que viaja una atractiva mujer, Lucinda Harris (Jennifer Aniston). Ese día él no tiene dinero para el billete, y ella se ofrece a pagárselo. A partir de este pequeño suceso, su cotidianeidad sufrirá un inesperado giro.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0398017",
+    "trailers": [
+      {
+        "source": "-iqoPn2CoC4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sin control",
+        "description": "Asi se hizo SIN CONTROL (2005) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "P8uXNdX_ccc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Derailed (2005) Trailer [HD]"
+      },
+      {
+        "source": "84mGKTTv5Gc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Derailed (2005) Official Trailer #1 - Jennifer Aniston Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-iqoPn2CoC4",
+        "title": "Making Of — Sin control",
+        "description": "Asi se hizo SIN CONTROL (2005) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "P8uXNdX_ccc",
+        "title": "Derailed (2005) Trailer [HD]"
+      },
+      {
+        "ytId": "84mGKTTv5Gc",
+        "title": "Derailed (2005) Official Trailer #1 - Jennifer Aniston Movie HD"
+      }
+    ]
+  }
+}

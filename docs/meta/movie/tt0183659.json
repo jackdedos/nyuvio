@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0183659",
+    "type": "movie",
+    "name": "Pollock. La vida de un creador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/azsBSw2zw2uNHiCjTnbe9TJVEDB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/38rvhF78pgNpIGRzhGEUJLFhT1d.jpg",
+    "releaseInfo": "2000",
+    "description": "Nueva York, años 40. Jackson Pollock y Lee Krasner, pintores y amantes, se encuentran en el centro del mundo artístico neoyorquino. Cuando contraen matrimonio, se trasladan al campo; ella abandona su trabajo para entregarse en cuerpo y alma al arte de Pollock, que empieza a crear una obra extraordinariamente original que lo convierte en el primer pintor moderno de los Estados Unidos. Pero la fama y la fortuna llegan acompañadas de dudas existenciales y episodios violentos.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0183659",
+    "trailers": [
+      {
+        "source": "e2iKPhQV_DU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pollock. La vida de un creador",
+        "description": "Asi se hizo POLLOCK (Making Of subtitulado al español)"
+      },
+      {
+        "source": "-EvqaHos7Oo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "e2iKPhQV_DU",
+        "title": "Making Of — Pollock. La vida de un creador",
+        "description": "Asi se hizo POLLOCK (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "-EvqaHos7Oo",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

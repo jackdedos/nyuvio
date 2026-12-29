@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0296572",
+    "type": "movie",
+    "name": "Las crónicas de Riddick",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tOOskqjivQo5cJjtLxLWfpPVxkf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lt3NqorBMWn786m9bzqM0OLdMS8.jpg",
+    "releaseInfo": "2004",
+    "description": "Riddick se ha pasado los últimos cinco años vagando por la galaxia, tratando de huir de los mercenarios que lo buscan. Ahora se encuentra en el planeta Helion, hogar de una sociedad progresista y multicultural que ha sido invadida por Lord Marshal, un déspota que tiene sometidos a los seres humanos gracias a su ejército de guerreros, los Necróferos.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0296572",
+    "trailers": [
+      {
+        "source": "g-QeRRYnTOk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las crónicas de Riddick",
+        "description": "Asi se hizo LAS CRONICAS DE RIDDICK (Making Of subtitulado al español)"
+      },
+      {
+        "source": "OLe29-e0JCQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "fBjClIDH510",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Galaxy's Most Wanted Survivor Returns - Extended Preview"
+      },
+      {
+        "source": "p-9dJna2GDA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Just Passing Through Extended Preview"
+      },
+      {
+        "source": "6kVvQ1Rtb9k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Chronicles of Riddick (2004) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g-QeRRYnTOk",
+        "title": "Making Of — Las crónicas de Riddick",
+        "description": "Asi se hizo LAS CRONICAS DE RIDDICK (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "OLe29-e0JCQ",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "fBjClIDH510",
+        "title": "The Galaxy's Most Wanted Survivor Returns - Extended Preview"
+      },
+      {
+        "ytId": "p-9dJna2GDA",
+        "title": "Just Passing Through Extended Preview"
+      },
+      {
+        "ytId": "6kVvQ1Rtb9k",
+        "title": "The Chronicles of Riddick (2004) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

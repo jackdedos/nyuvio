@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0465494",
+    "type": "movie",
+    "name": "Hitman",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/swNGiyindNZaZdJfOKFcFX9TvdC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sFAqIqo3ZvsXXLdwXYUEjB6owZu.jpg",
+    "releaseInfo": "2007",
+    "description": "Basada en el famoso videojuego del mismo nombre. El agente 47 (Olyphant) es contratado por una misteriosa organización conocida como 'La Agencia' para matar por dinero. El cazador se convertirá en la presa tras un cambio de régimen político. Tanto la Interpol como el ejército ruso perseguirá al asesino por toda Europa del Este, mientras él intenta averiguar quién le tendió la trampa y por qué.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0465494",
+    "trailers": [
+      {
+        "source": "sRcIHYyi5cg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hitman",
+        "description": "HITMAN : Las diferencias entre el videojuego y la película (Making Of subtitulado al español)"
+      },
+      {
+        "source": "n7Q4sIADfZo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Hitman 30/11/07 Español"
+      },
+      {
+        "source": "7A0DuqGfXqw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hitman (2007) Original Trailer [FHD]"
+      },
+      {
+        "source": "OjIh7FHeH8c",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hitman (1/5) Movie CLIP - A Gut Bomb (2007) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sRcIHYyi5cg",
+        "title": "Making Of — Hitman",
+        "description": "HITMAN : Las diferencias entre el videojuego y la película (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "n7Q4sIADfZo",
+        "title": "Trailer Hitman 30/11/07 Español"
+      },
+      {
+        "ytId": "7A0DuqGfXqw",
+        "title": "Hitman (2007) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "OjIh7FHeH8c",
+        "title": "Hitman (1/5) Movie CLIP - A Gut Bomb (2007) HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt8333746",
+    "type": "movie",
+    "name": "Pinocho",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6kKrB0HNe7hRFFpB3QCWEd1ilY8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c4pO6YmyuUexu6WVlMjfXg2e4Zp.jpg",
+    "releaseInfo": "2019",
+    "description": "En esta adaptación en vivo del amado cuento de hadas, el viejo tallador de madera Geppetto da forma a un títere de madera, Pinocho, que mágicamente cobra vida. Pinocho anhela la aventura y se extravía fácilmente, encontrándose con bestias mágicas, espectáculos fantásticos, mientras hace amigos y enemigos a lo largo de su viaje. Sin embargo, su sueño es convertirse en un niño de verdad, lo que solo puede hacerse realidad si finalmente cambia de rumbo.",
+    "genres": [
+      "Drama",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt8333746",
+    "trailers": [
+      {
+        "source": "kGkCWdwR4tY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pinocho",
+        "description": "Asi se hizo PINOCHO (con Roberto Benigni) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "oGqZAacYGsA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pinocho - Tráiler Oficial"
+      },
+      {
+        "source": "H4YgkUDVDhE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer [Dubbed]"
+      },
+      {
+        "source": "yxqws07xGxg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer [Dubbed]"
+      },
+      {
+        "source": "v1VH-8ezqTw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pinocchio | Trailer | Berlinale Special 2020"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kGkCWdwR4tY",
+        "title": "Making Of — Pinocho",
+        "description": "Asi se hizo PINOCHO (con Roberto Benigni) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "oGqZAacYGsA",
+        "title": "Pinocho - Tráiler Oficial"
+      },
+      {
+        "ytId": "H4YgkUDVDhE",
+        "title": "Official US Trailer [Dubbed]"
+      },
+      {
+        "ytId": "yxqws07xGxg",
+        "title": "Official UK Trailer [Dubbed]"
+      },
+      {
+        "ytId": "v1VH-8ezqTw",
+        "title": "Pinocchio | Trailer | Berlinale Special 2020"
+      }
+    ]
+  }
+}

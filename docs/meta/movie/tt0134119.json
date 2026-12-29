@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0134119",
+    "type": "movie",
+    "name": "El talento de Mr. Ripley",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/idVOOIQGbf22TF58amdYvHBL9Ua.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/51UDa3IuGyiKGe2MgMcLGvJE2Fm.jpg",
+    "releaseInfo": "1999",
+    "description": "Ser joven y despreocupado en medio de un paisaje idílico de la Italia bañada por el sol de finales de los 50: esa es la dolce vita que Tom Ripley (Matt Damon) anhela, y que Dickie Greeleaf (Jude Law) disfruta. Cuando el padre de Dickie, un adinerado constructor de barcos, pide a Tom que traiga de vuelta a casa, a América, a su hijo, éste y su bella y expatriada compañera, Marge Sherwood (Gwyneth Paltrow), nunca hubieran sospechado a qué peligrosos extremos llegaría Ripley con tal de convertir el estilo de vida de la pareja en el suyo propio. Al fin y al cabo, es mejor ser una falsa persona importante que un don nadie auténtico.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0134119",
+    "trailers": [
+      {
+        "source": "HicjuLGKsgI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El talento de Mr. Ripley",
+        "description": "Asi se hizo EL TALENTO DE MR RIPLEY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Ylc5ToQoLg0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Talented Mr. Ripley - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HicjuLGKsgI",
+        "title": "Making Of — El talento de Mr. Ripley",
+        "description": "Asi se hizo EL TALENTO DE MR RIPLEY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Ylc5ToQoLg0",
+        "title": "The Talented Mr. Ripley - Trailer"
+      }
+    ]
+  }
+}

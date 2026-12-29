@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0089881",
+    "type": "movie",
+    "name": "Ran",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/feChXPgGQhhRfvkzhzoKVp8RLpQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vxEfLEdPbUJW8ZD9ymGQ6ZJzuyf.jpg",
+    "releaseInfo": "1985",
+    "description": "En el Japón medieval, el poderoso señor Hidetora decide abdicar y repartir sus dominios entre sus tres hijos. El menor considera que la idea es absurda y sólo servirá para causar problemas. Su padre, enfurecido, lo deshereda. Muy pronto descubrirá su error: la ambición hará que sus hijos mayores se enfrenten por el poder en una cruenta guerra. Se inspira en el drama de Shakespeare \"El rey Lear\".",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0089881",
+    "trailers": [
+      {
+        "source": "QqRQbIbfCag",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ran (Parte 1/2)",
+        "description": "Asi se hizo RAN - Parte 1/2 (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "Qd9jGpgtDVQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ran (Parte 2/2)",
+        "description": "Asi se hizo RAN - Parte 2/2 (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "YwP_kXyd-Rw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "29ukiH4_GvQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ran (1985) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QqRQbIbfCag",
+        "title": "Making Of — Ran (Parte 1/2)",
+        "description": "Asi se hizo RAN - Parte 1/2 (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "Qd9jGpgtDVQ",
+        "title": "Making Of — Ran (Parte 2/2)",
+        "description": "Asi se hizo RAN - Parte 2/2 (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "YwP_kXyd-Rw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "29ukiH4_GvQ",
+        "title": "Ran (1985) Original Trailer [HD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0427340",
+    "type": "movie",
+    "name": "He-Man y los Masters del Universo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/A6kqScyPEsn6akDS5HyPf9jE4Od.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
+    "releaseInfo": "2026",
+    "description": "En las regiones más lejanas del espacio, el reino de Eternia está amenazado por el villano Skeletor y sus traviesos ejércitos de oscuridad. Para salvar el reino de su padre y proteger las vidas de sus seres queridos, el joven príncipe Adam tiene que recuperar una espada mítica y convertirse en el legendario guerrero conocido como He-Man.",
+    "genres": [
+      "Acción",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0427340",
+    "trailers": [
+      {
+        "source": "fPqfgt6PS_g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — He-Man y los Masters del Universo (Parte 1/2)",
+        "description": "Asi se hizo HE-MAN Y LOS MASTERS DEL UNIVERSO - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "source": "_ZiSTLe7zs0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — He-Man y los Masters del Universo (Parte 2/2)",
+        "description": "Asi se hizo HE-MAN Y LOS MASTERS DEL UNIVERSO - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "source": "4rOpBWhlh88",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — He-Man y los Masters del Universo (Subtitulado)",
+        "description": "Asi se hizo SHE-RA - LA PRINCESA DEL PODER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "G9h_pOtmkEg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "He-Man y Los Masters Del Universo | Tráiler Final en español HD. 5 de junio en cines."
+      },
+      {
+        "source": "rJSmz-zhDxE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Final Trailer"
+      },
+      {
+        "source": "RZ4dblwZ2TY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "X21JsHLHnY8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fPqfgt6PS_g",
+        "title": "Making Of — He-Man y los Masters del Universo (Parte 1/2)",
+        "description": "Asi se hizo HE-MAN Y LOS MASTERS DEL UNIVERSO - Parte 1/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "_ZiSTLe7zs0",
+        "title": "Making Of — He-Man y los Masters del Universo (Parte 2/2)",
+        "description": "Asi se hizo HE-MAN Y LOS MASTERS DEL UNIVERSO - Parte 2/2 (Subtitulado al español)"
+      },
+      {
+        "ytId": "4rOpBWhlh88",
+        "title": "Making Of — He-Man y los Masters del Universo (Subtitulado)",
+        "description": "Asi se hizo SHE-RA - LA PRINCESA DEL PODER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "G9h_pOtmkEg",
+        "title": "He-Man y Los Masters Del Universo | Tráiler Final en español HD. 5 de junio en cines."
+      },
+      {
+        "ytId": "rJSmz-zhDxE",
+        "title": "Official Final Trailer"
+      },
+      {
+        "ytId": "RZ4dblwZ2TY",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "X21JsHLHnY8",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

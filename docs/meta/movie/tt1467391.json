@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt1467391",
+    "type": "movie",
+    "name": "Spanish Movie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u0ZFnRRWrVIWFS3nWUwykZ7QGAN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cmz40N9zZWsmCJ2vSlDaCKWeqlt.jpg",
+    "releaseInfo": "2009",
+    "description": "En la línea de Scary Movie, \"Spanish Movie\" parodia películas españolas como 'Los otros', 'El Orfanato', 'Mar adentro', 'Alatriste', 'El laberinto de Fauno' o 'Volver'.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.0",
+    "imdb_id": "tt1467391",
+    "trailers": [
+      {
+        "source": "xMB7iIDd4RE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spanish Movie",
+        "description": "Asi se hizo SPANISH MOVIE (Making Of)"
+      },
+      {
+        "source": "3iuVljmXkRk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SPANISH MOVIE (Trailer español)"
+      },
+      {
+        "source": "AjdwN1CzmlA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Spanish Movie. Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xMB7iIDd4RE",
+        "title": "Making Of — Spanish Movie",
+        "description": "Asi se hizo SPANISH MOVIE (Making Of)"
+      },
+      {
+        "ytId": "3iuVljmXkRk",
+        "title": "SPANISH MOVIE (Trailer español)"
+      },
+      {
+        "ytId": "AjdwN1CzmlA",
+        "title": "Spanish Movie. Trailer"
+      }
+    ]
+  }
+}

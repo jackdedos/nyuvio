@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0371572",
+    "type": "movie",
+    "name": "Bajo aguas tranquilas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/goQ9jqqEvjBAltJ5nV7FcbfU21O.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7qJmjEVASCtXSkINsyCIXkzxNMi.jpg",
+    "releaseInfo": "2005",
+    "description": "Un Mal de origen sobrenatural está infectando el pueblo de Marinbad y a sus gentes, amenazando con extenderse más allá de sus límites geográficos. Algunos hombres del lugar consiguen que las autoridades construyan una presa que inundará para siempre el pueblo, sellando el Mal bajo las aguas. Pero algo quedó allí abajo cuando las aguas cubrieron Marinbad... Cuarenta años después, en la actualidad, varias desapariciones y muertes en circunstancias misteriosas asolan Debaria, el pueblo creado junto al lago artificial que cubre Marinbad. El Mal que habita en el pueblo sumergido está emergiendo de nuevo.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "4.1",
+    "imdb_id": "tt0371572",
+    "trailers": [
+      {
+        "source": "EDWXyjcpEOg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bajo aguas tranquilas",
+        "description": "Asi se hizo BAJO AGUAS TRANQUILAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "RUOniGuuPX8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Beneath Still Waters (2005) ORIGINAL TRAILER [HQ]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EDWXyjcpEOg",
+        "title": "Making Of — Bajo aguas tranquilas",
+        "description": "Asi se hizo BAJO AGUAS TRANQUILAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "RUOniGuuPX8",
+        "title": "Beneath Still Waters (2005) ORIGINAL TRAILER [HQ]"
+      }
+    ]
+  }
+}

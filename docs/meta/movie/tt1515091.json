@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1515091",
+    "type": "movie",
+    "name": "Sherlock Holmes: Juego de sombras",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cDu2Ti4uwF1yq6jgjsybe7UzZDI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lWNASscWXn32Asr9vkB1wq6cKvD.jpg",
+    "releaseInfo": "2011",
+    "description": "Sherlock Holmes siempre ha sido el tipo más listo de la habitación… hasta ahora. El Profesor Moriarty, un genio del crimen, hace acto de aparición, y no sólo es el símil intelectual de Holmes, pero su capacidad para el mal, junto con una falta total de conciencia, en realidad puede darle una ventaja sobre el reconocido detective. Cuando encuentran muerto al príncipe heredero de Austria, la evidencia, según lo interpretado por el Inspector Lestrade, apunta al suicidio. Pero Sherlock Holmes deduce que el príncipe ha sido víctima de un asesinato, un crimen que sólo es una pieza de un rompecabezas mucho más grande y portentoso diseñado por Moriarty. Mezclando los negocios con el placer, las pistas conducen a Holmes a un club de caballeros donde él y su hermano, Mycroft Holmes brindan por la despedida de soltero del Dr. Watson.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Misterio"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt1515091",
+    "trailers": [
+      {
+        "source": "x6uHy2v5wb0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sherlock Holmes: Juego de sombras",
+        "description": "Asi se hizo SHERLOCK HOLMES : JUEGO DE SOMBRAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6t7qm0ycQNk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial"
+      },
+      {
+        "source": "amE1MxxRUFI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "9FozQnaEZl8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "DzPHzAR9GYw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "x6uHy2v5wb0",
+        "title": "Making Of — Sherlock Holmes: Juego de sombras",
+        "description": "Asi se hizo SHERLOCK HOLMES : JUEGO DE SOMBRAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6t7qm0ycQNk",
+        "title": "Tráiler oficial"
+      },
+      {
+        "ytId": "amE1MxxRUFI",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "9FozQnaEZl8",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "DzPHzAR9GYw",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

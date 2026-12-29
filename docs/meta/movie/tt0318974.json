@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0318974",
+    "type": "movie",
+    "name": "El Álamo - La leyenda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/poe01z0cFoURk7BsRKKPhSojvMb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fy8E5sF1Phf5aihA3nxx4Qqxotl.jpg",
+    "releaseInfo": "2004",
+    "description": "En la primavera de 1836, cerca de San Antonio de Béjar, en la vieja misión de El Álamo, unos 200 tejanos resistieron trece días el asedio del General Antonio López de Santa Anna, presidente de México y comandante del ejército. Al mando de los tejanos estaban el joven y temerario Coronel William Travis, el violento y apasionado James Bowie y el legendario David Crockett. Los que no murieron peleando fueron ejecutados por orden de Santa Anna. \"Recordad El Álamo\" se convirtió en el grito de guerra de las tropas del general Sam Houston, que consiguió, finalmente, que Texas se independizara de México y se convirtiera en un estado más de la Unión.",
+    "genres": [
+      "Historia",
+      "Bélica",
+      "Drama"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0318974",
+    "trailers": [
+      {
+        "source": "u9Un7gjd_ns",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El Álamo - La leyenda",
+        "description": "Asi se hizo EL ALAMO : LA LEYENDA (2004) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "rgxqXW3BREM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Alamo, la leyenda (VE) - Tráiler"
+      },
+      {
+        "source": "u9T5HMtr0WA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Alamo"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u9Un7gjd_ns",
+        "title": "Making Of — El Álamo - La leyenda",
+        "description": "Asi se hizo EL ALAMO : LA LEYENDA (2004) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "rgxqXW3BREM",
+        "title": "El Alamo, la leyenda (VE) - Tráiler"
+      },
+      {
+        "ytId": "u9T5HMtr0WA",
+        "title": "The Alamo"
+      }
+    ]
+  }
+}

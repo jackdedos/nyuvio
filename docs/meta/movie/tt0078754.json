@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0078754",
+    "type": "movie",
+    "name": "All That Jazz (Empieza el espectáculo)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/culCEdj4srLljefgn4XKd6k3C5t.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wQVkhFgKiej4XdEnTsrXU3isoK0.jpg",
+    "releaseInfo": "1979",
+    "description": "Año 60\n\nJoe Gideon, un famoso coreógrafo y director de Broadway y Hollywood, vive una vida marcada por los excesos de todas clases. Su corazón le da un primer aviso en forma de infarto y los doctores le previenen de que si no cambia de actitud su cuerpo no aguantará más. Pero Joe solo sabe vivir de una manera.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0078754",
+    "trailers": [
+      {
+        "source": "_DqPhVI-dfc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — All That Jazz (Empieza el espectáculo)",
+        "description": "Asi se hizo ALL THAT JAZZ (EMPIEZA EL ESPECTACULO) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "8_aIhkKlrwk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "#TBT Trailer"
+      },
+      {
+        "source": "L2e9acreKmQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Opening"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_DqPhVI-dfc",
+        "title": "Making Of — All That Jazz (Empieza el espectáculo)",
+        "description": "Asi se hizo ALL THAT JAZZ (EMPIEZA EL ESPECTACULO) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "8_aIhkKlrwk",
+        "title": "#TBT Trailer"
+      },
+      {
+        "ytId": "L2e9acreKmQ",
+        "title": "The Opening"
+      }
+    ]
+  }
+}

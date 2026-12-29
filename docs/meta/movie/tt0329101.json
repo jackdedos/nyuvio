@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "id": "tt0329101",
+    "type": "movie",
+    "name": "Freddy contra Jason",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yrLcECj5TI7AADVO33d7EG1Kk7t.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hCAOQTMRop2fHjsl8n7yNwpkMJn.jpg",
+    "releaseInfo": "2003",
+    "description": "Freddy Krueger necesita el miedo de la gente para regresar, por lo que decide resucitar al temible Jason. Pero el protagonista de \"Viernes 13\" no está dispuesto a dejarle el camino libre.  Este formato que enfrenta a dos personajes míticos del celuloide no es nada nuevo en el cine: Frankenstein ya se encaró al hombre lobo en 1943 y 28 años más tarde resucitó para luchar contra Drácula. También, a lo largo del siglo XX, llegó el gigantesco Godzilla dispuesto a terminar con King Kong y una serie de mutantes que iban sembrando el pánico por Japón. En esta ocasión, fueron dos de los asesinos estrella de las películas de la década de 1980 los que se unieron. El resultado, el esperado: muertes, descuartizamientos y chicas ligeras de ropa.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0329101",
+    "trailers": [
+      {
+        "source": "dgynF9qO72w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Freddy contra Jason (Parte 2/2, Doblado)",
+        "description": "Asi se hizo FREDDY vs JASON - Parte 2/2 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "B9RyuK1jd5c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Freddy contra Jason (Doblado)",
+        "description": "Asi se hizo FREDDY vs JASON (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "xlOvO8UadR4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Freddy contra Jason (Subtitulado)",
+        "description": "Los Efectos Especiales de FREDDY vs JASON (Subtitulado al castellano)"
+      },
+      {
+        "source": "UE0RK26CVFo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Freddy contra Jason (Subtitulado) (2)",
+        "description": "Todo lo que siempre quiso saber sobre FREDDY VS JASON (Subtitulado al español)"
+      },
+      {
+        "source": "Z3_UqWIAJck",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pesadilla en Elm Street 8 FREDDY contra JASON"
+      },
+      {
+        "source": "dgjK-K8ANRc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "When Killers Collide"
+      },
+      {
+        "source": "N08IT5mZ08g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Freddie Krueger torments Jason Voorhees"
+      },
+      {
+        "source": "5DHsH5oIgkA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Battle of the Killers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dgynF9qO72w",
+        "title": "Making Of — Freddy contra Jason (Parte 2/2, Doblado)",
+        "description": "Asi se hizo FREDDY vs JASON - Parte 2/2 (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "B9RyuK1jd5c",
+        "title": "Making Of — Freddy contra Jason (Doblado)",
+        "description": "Asi se hizo FREDDY vs JASON (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "xlOvO8UadR4",
+        "title": "Making Of — Freddy contra Jason (Subtitulado)",
+        "description": "Los Efectos Especiales de FREDDY vs JASON (Subtitulado al castellano)"
+      },
+      {
+        "ytId": "UE0RK26CVFo",
+        "title": "Making Of — Freddy contra Jason (Subtitulado) (2)",
+        "description": "Todo lo que siempre quiso saber sobre FREDDY VS JASON (Subtitulado al español)"
+      },
+      {
+        "ytId": "Z3_UqWIAJck",
+        "title": "Pesadilla en Elm Street 8 FREDDY contra JASON"
+      },
+      {
+        "ytId": "dgjK-K8ANRc",
+        "title": "When Killers Collide"
+      },
+      {
+        "ytId": "N08IT5mZ08g",
+        "title": "Freddie Krueger torments Jason Voorhees"
+      },
+      {
+        "ytId": "5DHsH5oIgkA",
+        "title": "Battle of the Killers"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0105698",
+    "type": "movie",
+    "name": "Soldado universal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/f0Z5q8HMksgmNkAtNEaY7h7c1lx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/505LZxTJd2o7BqpispO427M9bPI.jpg",
+    "releaseInfo": "1992",
+    "description": "Siguiendo un programa altamente secreto, el ejército está trabajando con cadáveres a los que transforma en soldados invencibles. Una pareja de reporteros se aproxima a la base en la que se realiza el experimento y toma fotografías del lugar.",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0105698",
+    "trailers": [
+      {
+        "source": "UTHuwHT_3-0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Soldado universal",
+        "description": "Asi se hizo SOLDADO UNIVERSAL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "EhXJHHzphdM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Official Trailer"
+      },
+      {
+        "source": "OYQVr1PamlY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "2bqYFPjoOuU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "A secret project designed to create the perfect soldier. What could go wrong?"
+      },
+      {
+        "source": "Js7hhxN5kHs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hotel Attack Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UTHuwHT_3-0",
+        "title": "Making Of — Soldado universal",
+        "description": "Asi se hizo SOLDADO UNIVERSAL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "EhXJHHzphdM",
+        "title": "4K Restoration Official Trailer"
+      },
+      {
+        "ytId": "OYQVr1PamlY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "2bqYFPjoOuU",
+        "title": "A secret project designed to create the perfect soldier. What could go wrong?"
+      },
+      {
+        "ytId": "Js7hhxN5kHs",
+        "title": "Hotel Attack Clip"
+      }
+    ]
+  }
+}

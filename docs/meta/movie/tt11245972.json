@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt11245972",
+    "type": "movie",
+    "name": "Scream",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/85euDQpOU7YNMVMdPZY1KuMe3q5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ifUfE79O1raUwbaQRIB7XnFz5ZC.jpg",
+    "releaseInfo": "2022",
+    "description": "Una nueva entrega de la saga de terror 'Scream' que seguirá a una mujer que regresa a su ciudad natal para intentar descubrir quién ha estado cometiendo una serie de crímenes atroces.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt11245972",
+    "trailers": [
+      {
+        "source": "9X0yqLlWp0A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scream",
+        "description": "Asi se hizo SCREAM 5 (2022) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6zlZOQr1_hg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SCREAM 5 Trailer español"
+      },
+      {
+        "source": "nRwLyKIBNU8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "beToTslH17s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "YaUqgol526c",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Now Streaming"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9X0yqLlWp0A",
+        "title": "Making Of — Scream",
+        "description": "Asi se hizo SCREAM 5 (2022) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6zlZOQr1_hg",
+        "title": "SCREAM 5 Trailer español"
+      },
+      {
+        "ytId": "nRwLyKIBNU8",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "beToTslH17s",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "YaUqgol526c",
+        "title": "Now Streaming"
+      }
+    ]
+  }
+}

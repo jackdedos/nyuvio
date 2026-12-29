@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt1245526",
+    "type": "movie",
+    "name": "Red",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/98L63uVsv71kFWeM4ECdQ0Ko44a.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5tqBeCUaNHptScH3rBixjE5z2NV.jpg",
+    "releaseInfo": "2010",
+    "description": "Frank, Joe, Marvin y Victoria son agentes especiales ya retirados, a los que la nueva administración de Washington desea ver muertos. El motivo: eran los mejores agentes de la CIA, pero saben demasiado. Adaptación del cómic de Warren Ellis.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1245526",
+    "trailers": [
+      {
+        "source": "BAUGx1xIxaM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Red",
+        "description": "Asi se hizo RED (2010) - Con Bruce Willis (Making Of subtitulado en español)"
+      },
+      {
+        "source": "eAOWle-mjkw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "RED - Trailer Español HD"
+      },
+      {
+        "source": "r7eA0QYSxpc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Red - Trailer en español"
+      },
+      {
+        "source": "JlFkRY9xLmc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      },
+      {
+        "source": "0afmt1jsi-I",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BAUGx1xIxaM",
+        "title": "Making Of — Red",
+        "description": "Asi se hizo RED (2010) - Con Bruce Willis (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "eAOWle-mjkw",
+        "title": "RED - Trailer Español HD"
+      },
+      {
+        "ytId": "r7eA0QYSxpc",
+        "title": "Red - Trailer en español"
+      },
+      {
+        "ytId": "JlFkRY9xLmc",
+        "title": "UK Trailer"
+      },
+      {
+        "ytId": "0afmt1jsi-I",
+        "title": "TV Spot"
+      }
+    ]
+  }
+}

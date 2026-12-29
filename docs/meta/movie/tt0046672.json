@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0046672",
+    "type": "movie",
+    "name": "20.000 leguas de viaje submarino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fD8N9bFnnoXFP9hUqOdAkOxQkBR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6kN5rkADuRtVw7kLD08JyQHZ5OB.jpg",
+    "releaseInfo": "1954",
+    "description": "Adaptación de la novela homónima de Julio Verne. En 1870, debido a los relatos de marineros que aseguran haber visto un monstruo marino al sur del Pacífico, los Estados Unidos fletan un buque de guerra para destruir a la bestia que altera la tranquilidad de los mares. Pero, cuando el monstruo los ataca, de nada sirve todo su poderío bélico para evitar el desastre. Tras el hundimiento del buque, los tripulantes son rescatados por el propio \"monstruo\", que resulta ser un buque capaz de sumergirse en el mar, algo inédito hasta entonces.",
+    "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Fantasía"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0046672",
+    "trailers": [
+      {
+        "source": "RUoOGiNMesI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 20.000 leguas de viaje submarino",
+        "description": "Asi se hizo 20000 LEGUAS DE VIAJE SUBMARINO (1954) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "tfUnRQNgOj0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "20.000 leguas de viaje submarino (1954) de Richard Fleischer (El Despotricador Cinéfilo)"
+      },
+      {
+        "source": "BdHWQOhs1x4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20,000 Leagues Under the Sea (1954) Movie Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RUoOGiNMesI",
+        "title": "Making Of — 20.000 leguas de viaje submarino",
+        "description": "Asi se hizo 20000 LEGUAS DE VIAJE SUBMARINO (1954) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "tfUnRQNgOj0",
+        "title": "20.000 leguas de viaje submarino (1954) de Richard Fleischer (El Despotricador Cinéfilo)"
+      },
+      {
+        "ytId": "BdHWQOhs1x4",
+        "title": "20,000 Leagues Under the Sea (1954) Movie Trailer"
+      }
+    ]
+  }
+}

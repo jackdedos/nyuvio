@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0323944",
+    "type": "movie",
+    "name": "El precio de la verdad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iKY8ftuMyk3h71OVB0rH1WNcGNx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u4OUSKeFwuP1z42dL58Mi0LYwIg.jpg",
+    "releaseInfo": "2003",
+    "description": "Basada en hechos reales, narra la historia de Stephen Glass, un joven y prometedor periodista de Washington que en 1998 cae en desgracia cuando se descubre que se ha inventado la mitad de sus reportajes. Pocos meses después de ser nombrado director de The New Republic, Charles Lane despidió a Stephen Glass, el más joven de sus reporteros, por inventarse un artículo que apareció en la revista con el título \"Hack Heayen\". Este intrigante artículo, de rabiosa actualidad empresarial, describía con detalle las andanzas de un pirata informático menor de edad, cuyo representante lograba un lucrativo negocio extorsionando a una compañía de software que había sido una de las víctimas del pirata.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0323944",
+    "trailers": [
+      {
+        "source": "x0lW-4Hc6bE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El precio de la verdad (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL PRECIO DE LA VERDAD (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "source": "Hrol_9rcBPs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Shattered Glass - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "x0lW-4Hc6bE",
+        "title": "Making Of — El precio de la verdad (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL PRECIO DE LA VERDAD (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "Hrol_9rcBPs",
+        "title": "Shattered Glass - Trailer"
+      }
+    ]
+  }
+}

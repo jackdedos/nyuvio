@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2239822",
+    "type": "movie",
+    "name": "Valerian y la ciudad de los mil planetas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2LCXydoQK4dRE0jT2RHTQfWVBcx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
+    "releaseInfo": "2017",
+    "description": "Una fuerza oscura amenaza a Alpha, una vasta metrópolis y hogar de especies de mil planetas. Los agentes especiales Valerian y Laureline deben correr para identificar la amenaza y salvaguardar no solo a Alpha, sino al futuro del universo.",
+    "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt2239822",
+    "trailers": [
+      {
+        "source": "UrnqtffXWpI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Valerian y la ciudad de los mil planetas",
+        "description": "Asi se hizo VALERIAN Y LA CIUDAD DE LOS MIL PLANETAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "O-ZfU8QfqgE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "VALERIAN Y LA CIUDAD DE LOS MIL PLANETAS - Tráiler final - Estreno 18 de agosto"
+      },
+      {
+        "source": "E3AXU32eO_0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "VALERIAN Y LA CIUDAD DE LOS MIL PLANETAS - Teaser tráiler 2 - Estreno 18 de agosto"
+      },
+      {
+        "source": "0c01NXzdwIg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "VALERIAN - Teaser Trailer - Estreno 18 de agosto"
+      },
+      {
+        "source": "_shrCoqWh9k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Valerian and the City of a Thousand Planets Trailer #1 (2017) | Movieclips Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UrnqtffXWpI",
+        "title": "Making Of — Valerian y la ciudad de los mil planetas",
+        "description": "Asi se hizo VALERIAN Y LA CIUDAD DE LOS MIL PLANETAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "O-ZfU8QfqgE",
+        "title": "VALERIAN Y LA CIUDAD DE LOS MIL PLANETAS - Tráiler final - Estreno 18 de agosto"
+      },
+      {
+        "ytId": "E3AXU32eO_0",
+        "title": "VALERIAN Y LA CIUDAD DE LOS MIL PLANETAS - Teaser tráiler 2 - Estreno 18 de agosto"
+      },
+      {
+        "ytId": "0c01NXzdwIg",
+        "title": "VALERIAN - Teaser Trailer - Estreno 18 de agosto"
+      },
+      {
+        "ytId": "_shrCoqWh9k",
+        "title": "Valerian and the City of a Thousand Planets Trailer #1 (2017) | Movieclips Trailers"
+      }
+    ]
+  }
+}

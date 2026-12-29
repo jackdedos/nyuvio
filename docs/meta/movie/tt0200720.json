@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0200720",
+    "type": "movie",
+    "name": "La casa de la alegría",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/88FqbKA6Twuld5DA1KXtLIlJGlk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u85zf9uh1W92aGP8u8TwafiHGed.jpg",
+    "releaseInfo": "2000",
+    "description": "Lily Bart es una conocida belleza que hace furor entre los caballeros de la alta sociedad, pero acaba dándose cuenta de la precariedad de su posición cuando sus encantos empiezan a provocar la envidia ajena. Indecisa entre sus sentimientos y lo que le dicta la razón, Lily siempre hace lo que debe en los peores momentos. La búsqueda de un marido rico que cumpla con las expectativas sociales, no sólo le hará perder la posibilidad de un amor verdadero con Lawrence Selden, sino que la llevará a ser acusada falsamente de mantener una relación con un hombre casado. El escándalo hará que sus amigos y la sociedad la repudien.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0200720",
+    "trailers": [
+      {
+        "source": "flwOsAnAwnI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La casa de la alegría",
+        "description": "Asi se hizo LA CASA DE LA ALEGRIA (Making Of con doblaje en español)"
+      },
+      {
+        "source": "szwAoiYTflk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary Trailer"
+      },
+      {
+        "source": "uOs1TR_gBkA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Lily Bart and Lawrence Selden"
+      },
+      {
+        "source": "h3iuIfNS1kM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The House Of Mirth (2000) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "flwOsAnAwnI",
+        "title": "Making Of — La casa de la alegría",
+        "description": "Asi se hizo LA CASA DE LA ALEGRIA (Making Of con doblaje en español)"
+      },
+      {
+        "ytId": "szwAoiYTflk",
+        "title": "25th Anniversary Trailer"
+      },
+      {
+        "ytId": "uOs1TR_gBkA",
+        "title": "Lily Bart and Lawrence Selden"
+      },
+      {
+        "ytId": "h3iuIfNS1kM",
+        "title": "The House Of Mirth (2000) Trailer"
+      }
+    ]
+  }
+}

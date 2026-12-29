@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt3553976",
+    "type": "movie",
+    "name": "Captain Fantastic",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3thX29LhgABdfkpvUb9YOJjRIu4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/d84M69u6Q202dm6EvhVxbiqrK9f.jpg",
+    "releaseInfo": "2016",
+    "description": "Ben es un padre que ha pasado diez años viviendo en los remotos bosques situados al noroeste del Pacífico criando a sus seis hijos. Sin embargo un día la familia debe abandonar su modo de vida en la naturaleza y volver a la civilización. Asimilar su nueva situación y adaptarse de nuevo a la sociedad moderna no les va a resultar nada sencillo.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt3553976",
+    "trailers": [
+      {
+        "source": "CJNjKE596xQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Captain Fantastic (Featurette)",
+        "description": "Asi se hizo CAPTAIN FANTASTIC (Featurette subtitulada en español)"
+      },
+      {
+        "source": "w5jeBvjcJe4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CJNjKE596xQ",
+        "title": "Making Of — Captain Fantastic (Featurette)",
+        "description": "Asi se hizo CAPTAIN FANTASTIC (Featurette subtitulada en español)"
+      },
+      {
+        "ytId": "w5jeBvjcJe4",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

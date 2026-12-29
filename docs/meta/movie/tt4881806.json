@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt4881806",
+    "type": "movie",
+    "name": "Jurassic World: El reino caído",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yHa2I7qxZvZUASLHrIR8vQLmZ4B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gBmrsugfWpiXRh13Vo3j0WW55qD.jpg",
+    "releaseInfo": "2018",
+    "description": "Tras cuatro años de abandono del complejo turístico Jurassic World, la isla Nublar sólo está habitada por los dinosaurios supervivientes. Cuando el volcán inactivo de la isla comienza a cobrar vida, Owen y Claire montan una campaña para rescatar a los dinosaurios restantes en la isla.",
+    "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt4881806",
+    "trailers": [
+      {
+        "source": "hzzcZSiZb08",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jurassic World: El reino caído",
+        "description": "Asi se hizo JURASSIC WORLD : EL REINO CAIDO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Pbxxz5uytCo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "JURASSIC WORLD: EL REINO CAÍDO - Tráiler Final (Universal) - HD"
+      },
+      {
+        "source": "qd3KBXrAWyU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "JURASSIC WORLD: EL REINO CAÍDO - TRÁILER 2 (UNIVERSAL) - HD"
+      },
+      {
+        "source": "nU99UBjYrmY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "JURASSIC WORLD: EL REINO CAÍDO - Tráiler 1 (Universal Pictures) HD"
+      },
+      {
+        "source": "1FJD7jZqZEk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hzzcZSiZb08",
+        "title": "Making Of — Jurassic World: El reino caído",
+        "description": "Asi se hizo JURASSIC WORLD : EL REINO CAIDO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Pbxxz5uytCo",
+        "title": "JURASSIC WORLD: EL REINO CAÍDO - Tráiler Final (Universal) - HD"
+      },
+      {
+        "ytId": "qd3KBXrAWyU",
+        "title": "JURASSIC WORLD: EL REINO CAÍDO - TRÁILER 2 (UNIVERSAL) - HD"
+      },
+      {
+        "ytId": "nU99UBjYrmY",
+        "title": "JURASSIC WORLD: EL REINO CAÍDO - Tráiler 1 (Universal Pictures) HD"
+      },
+      {
+        "ytId": "1FJD7jZqZEk",
+        "title": "Final Trailer"
+      }
+    ]
+  }
+}

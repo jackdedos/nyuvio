@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0113855",
+    "type": "movie",
+    "name": "Mortal Kombat",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cFUmccohbDHEYvXtMCxVwWH0pVQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dfU9xyEEyLxvZ5unTn05Whm9Lce.jpg",
+    "releaseInfo": "1995",
+    "description": "Durante nueve generaciones, Shang Tsung, un brujo malvado, ha llevado a un poderoso príncipe a la victoria contra sus mortales enemigos. Si vence el décimo torneo Mortal Kombat, la desolación y el mal que han florecido en el mundo exterior reinarán la Tierra por siempre.",
+    "genres": [
+      "Acción",
+      "Fantasía"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0113855",
+    "trailers": [
+      {
+        "source": "GfriZgUgM_8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mortal Kombat",
+        "description": "Asi se hizo MORTAL KOMBAT (1995) (Making Of con DOBLAJE al español)"
+      },
+      {
+        "source": "qGRCg9Tz7Ig",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mortal Kombat (1995)"
+      },
+      {
+        "source": "a1P1j6MP920",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "gscqagF0_SE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "dkXJiFCsXnI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Meet Scorpion & Sub Zero"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GfriZgUgM_8",
+        "title": "Making Of — Mortal Kombat",
+        "description": "Asi se hizo MORTAL KOMBAT (1995) (Making Of con DOBLAJE al español)"
+      },
+      {
+        "ytId": "qGRCg9Tz7Ig",
+        "title": "Mortal Kombat (1995)"
+      },
+      {
+        "ytId": "a1P1j6MP920",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "gscqagF0_SE",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "dkXJiFCsXnI",
+        "title": "Meet Scorpion & Sub Zero"
+      }
+    ]
+  }
+}

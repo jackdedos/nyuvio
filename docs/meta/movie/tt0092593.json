@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0092593",
+    "type": "movie",
+    "name": "Adiós, muchachos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kRaOBKedKZjl9hPFwR7QmkjQH9N.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aC0lMaQyeq6iKFeyQATxRlP0cKU.jpg",
+    "releaseInfo": "1987",
+    "description": "Au revoir les enfants cuenta una historia desgarradora de amistad y pérdida devastadora de dos niños que viven en la Francia ocupada por los nazis. En un internado católico provincial, los jóvenes precoces disfrutan de una verdadera camaradería, hasta que se revela un secreto. Basada en eventos de la propia infancia del escritor y director Malle, la película es una historia sutil, observada con precisión, de coraje, cobardía y trágico despertar.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0092593",
+    "trailers": [
+      {
+        "source": "zS0R3qlCKGk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Adiós, muchachos",
+        "description": "La inocencia perdida: Guy Magen sobre ADIÓS MUCHACHOS (subtitulado en español)"
+      },
+      {
+        "source": "qIaTVS7iQQk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Louis Malle’s Au revoir les enfants - BFI release - english subtitle"
+      },
+      {
+        "source": "IXDLcrRb0X4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Criterion Trailer 330: Au Revoir Les Enfants"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zS0R3qlCKGk",
+        "title": "Making Of — Adiós, muchachos",
+        "description": "La inocencia perdida: Guy Magen sobre ADIÓS MUCHACHOS (subtitulado en español)"
+      },
+      {
+        "ytId": "qIaTVS7iQQk",
+        "title": "Louis Malle’s Au revoir les enfants - BFI release - english subtitle"
+      },
+      {
+        "ytId": "IXDLcrRb0X4",
+        "title": "Criterion Trailer 330: Au Revoir Les Enfants"
+      }
+    ]
+  }
+}

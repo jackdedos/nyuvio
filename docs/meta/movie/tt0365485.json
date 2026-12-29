@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt0365485",
+    "type": "movie",
+    "name": "Matador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oJnlAGmrhsg4QrlVKGgP91J6WPu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jBxIfffFWY69oAx6CLQtKZ3xtYO.jpg",
+    "releaseInfo": "2005",
+    "description": "Julian Noble (Pierce Brosnan) es un asesino a sueldo que vive una profunda crisis existencial. Estando en Ciudad de México para cumplir un encargo conoce a Danny Wright, que se encuentra allí para resolver un negocio. Danny vive en Denver con su esposa Bean y, aunque tengan algunos problemas económicos, parecen felices después de diez años de matrimonio. Lo que Danny se propone es conseguir un importante contrato: si consigue que acepten su proyecto podrá resolver todos sus problemas financieros, si, por el contrario, lo rechazan se verá condenado a vivir en una situación muy precaria. Julian y Danny caen pronto en la cuenta de que, pese a que no tienen nada en común, se necesitan mutuamente.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0365485",
+    "trailers": [
+      {
+        "source": "N3BpylDJzAo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Matador",
+        "description": "Asi se hizo MATADOR (2005) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "k3qUl2i9lVA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Matador Movie Trailer (2005)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N3BpylDJzAo",
+        "title": "Making Of — Matador",
+        "description": "Asi se hizo MATADOR (2005) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "k3qUl2i9lVA",
+        "title": "The Matador Movie Trailer (2005)"
+      }
+    ]
+  }
+}

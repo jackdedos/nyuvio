@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3348730",
+    "type": "movie",
+    "name": "Saw VIII",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/90T0Cjx2yl6RaFhxas1eKnCphh5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ucLGZ3zBRFDhdlRNhvXdkjXkNyd.jpg",
+    "releaseInfo": "2017",
+    "description": "Están apareciendo cuerpos por la ciudad, cada uno con signos de un espantoso final. Conforme avanza la investigación, la evidencia apunta a un sospechoso: John Kramer, el hombre conocido como Jigsaw, que fue dado por muerto durante diez años.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt3348730",
+    "trailers": [
+      {
+        "source": "c_HKcmzsA9M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Saw VIII (Entrevistas)",
+        "description": "Asi se hizo SAW 8 (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "oiKjzFfX44Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Saw VIII - Trailer español (HD)"
+      },
+      {
+        "source": "vPP6aIw1vgY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "nmX0O7wdOzM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official TV Spot – ‘Number 1 Movie’"
+      },
+      {
+        "source": "sv8mruJ1HE0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official TV Spot – ‘Time To Play’"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "c_HKcmzsA9M",
+        "title": "Making Of — Saw VIII (Entrevistas)",
+        "description": "Asi se hizo SAW 8 (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "oiKjzFfX44Q",
+        "title": "Saw VIII - Trailer español (HD)"
+      },
+      {
+        "ytId": "vPP6aIw1vgY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "nmX0O7wdOzM",
+        "title": "Official TV Spot – ‘Number 1 Movie’"
+      },
+      {
+        "ytId": "sv8mruJ1HE0",
+        "title": "Official TV Spot – ‘Time To Play’"
+      }
+    ]
+  }
+}

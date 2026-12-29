@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1034389",
+    "type": "movie",
+    "name": "La legión del águila",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2YiuJ1XEaVC1PCXwgvOXs64vrPC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vSQd7eW6fMrmI1vUFi0QoQ783a5.jpg",
+    "releaseInfo": "2011",
+    "description": "Siglo II d.C. Adaptación de una novela juvenil de Rosemary Sutcliff (1954). Un legionario romano (Channing Tatum) y su esclavo celta Esca (Jamie Bell) emprenden la búsqueda de la Legión Novena, que desapareció veinte años antes en alguna parte del norte de Escocia y a cuyo frente se encontraba un general que resulta ser el padre del legionario en cuestión.",
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1034389",
+    "trailers": [
+      {
+        "source": "GZ81yPs77-k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La legión del águila",
+        "description": "Asi se hizo LA LEGION DEL AGUILA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "SItBFjaLArU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "be9f2wAlkBw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Marcus Aquila is Ambushed at the End of the World"
+      },
+      {
+        "source": "1iZBmaxKMbg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Marcus Aquila and his Uncle Watch some Gladiators Fight"
+      },
+      {
+        "source": "BTg6lglf7Sc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Barbarians Attack the Romans at Night"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GZ81yPs77-k",
+        "title": "Making Of — La legión del águila",
+        "description": "Asi se hizo LA LEGION DEL AGUILA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "SItBFjaLArU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "be9f2wAlkBw",
+        "title": "Marcus Aquila is Ambushed at the End of the World"
+      },
+      {
+        "ytId": "1iZBmaxKMbg",
+        "title": "Marcus Aquila and his Uncle Watch some Gladiators Fight"
+      },
+      {
+        "ytId": "BTg6lglf7Sc",
+        "title": "The Barbarians Attack the Romans at Night"
+      }
+    ]
+  }
+}

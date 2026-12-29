@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt1134629",
+    "type": "movie",
+    "name": "La vida privada de Pippa Lee",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4rJofFlcr6PJYSuzaYZPyNUyjB8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ayEMwa3URnwQEG7LXhzRBHkfOGA.jpg",
+    "releaseInfo": "2009",
+    "description": "Pippa Lee (Robin Wright Penn) es una mujer en la plenitud de la vida. Casada con Herb Lee (Alan Arkin), un exitoso editor 30 años mayor que ella, madre de dos hijos ya crecidos, es una generosa anfitriona y una excelente cocinera, además de una gran amiga y confidente de todos los que entran en su vida. Sus problemas comienzan cuando sigue lealmente a su marido para comenzar una nueva vida en una comunidad de jubilados. Entonces el idílico mundo y la personalidad de Pippa entrarán en crisis; porque, por dentro, Pippa está muy lejos de ser plenamente feliz...",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt1134629",
+    "trailers": [
+      {
+        "source": "3M-HdG8LRbk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La vida privada de Pippa Lee (Entrevistas)",
+        "description": "Asi se hizo LA VIDA PRIVADA DE PIPPA LEE (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "JU_FTUQ1iLI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Private Lives of Pippa Lee - Official UK Trailer (2009)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3M-HdG8LRbk",
+        "title": "Making Of — La vida privada de Pippa Lee (Entrevistas)",
+        "description": "Asi se hizo LA VIDA PRIVADA DE PIPPA LEE (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "JU_FTUQ1iLI",
+        "title": "The Private Lives of Pippa Lee - Official UK Trailer (2009)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0416315",
+    "type": "movie",
+    "name": "Wolf Creek",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dlYvWs7mihNuactKLRIFQEbgg6L.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/315xehapBIRk5XCHbcTxjgUmvdx.jpg",
+    "releaseInfo": "2005",
+    "description": "Kristy, Ben y Liz son tres jóvenes excursionistas que se adentran en el Parque Nacional de Wolf Creek en Australia. Los problemas empiezan cuando su coche no arranca. Mientras buscan ayuda, se cruzan con Mick Taylor, un agradable habitante de la zona que les promete reparar el vehículo. Los jóvenes acceden a acompañarle a su campamento, sin saber que su viaje se convertirá en una encrucijada terrorífica...",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0416315",
+    "trailers": [
+      {
+        "source": "CJ8LhUcBA9Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Wolf Creek",
+        "description": "Asi se hizo WOLF CREEK (Making Of subtitulado en español)"
+      },
+      {
+        "source": "li1fEtgDveA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Wolf Creek (Trailer español)"
+      },
+      {
+        "source": "eMaEkGjm4dM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K UHD Trailer"
+      },
+      {
+        "source": "pJYMZH_bafg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CJ8LhUcBA9Q",
+        "title": "Making Of — Wolf Creek",
+        "description": "Asi se hizo WOLF CREEK (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "li1fEtgDveA",
+        "title": "Wolf Creek (Trailer español)"
+      },
+      {
+        "ytId": "eMaEkGjm4dM",
+        "title": "4K UHD Trailer"
+      },
+      {
+        "ytId": "pJYMZH_bafg",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

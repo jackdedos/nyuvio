@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0190865",
+    "type": "movie",
+    "name": "Límite vertical",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5YH7kCWyJCLSwWBreggNmxvRxzn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gPMYhwogEWMeUWqL0JJkSuwcafk.jpg",
+    "releaseInfo": "2000",
+    "description": "Peter Garret es un joven fotógrafo deportivo que vive atormentado por el recuerdo de su padre, que sacrificó su vida durante una escalada para salvarlo a él y a su hermana Annie. Con los años, Annie se ha convertido en una experta escaladora que forma parte de un equipo de ascensión al K-2. Sin embargo, cuando un error en la previsión meteorológica provoca un grave accidente en el que se ve implicada, Peter decide arriesgar su vida junto a otros voluntarios para rescatarla.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0190865",
+    "trailers": [
+      {
+        "source": "HUZOlwHn_ww",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Límite vertical",
+        "description": "Como grabar a 5000 km de altura : Making of de LIMITE VERTICAL (subt. en castellano)"
+      },
+      {
+        "source": "pRdFuZSW4-Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Vertical Limit (2000) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HUZOlwHn_ww",
+        "title": "Making Of — Límite vertical",
+        "description": "Como grabar a 5000 km de altura : Making of de LIMITE VERTICAL (subt. en castellano)"
+      },
+      {
+        "ytId": "pRdFuZSW4-Y",
+        "title": "Vertical Limit (2000) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

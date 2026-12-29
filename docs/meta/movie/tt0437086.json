@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0437086",
+    "type": "movie",
+    "name": "Alita: Ángel de combate",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gn2OqceeLGLrPy5Abz2dceB0po8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jXDselREPq8TOVGM4dzBBUM7xVk.jpg",
+    "releaseInfo": "2019",
+    "description": "Ido, un compasivo médico de cíborgs, encuentra a Alita abandonada en el desguace de Iron City. Cuando Alita despierta, no sabe quién es, ni reconoce el mundo en el que se encuentra, todo es nuevo para ella. Ido intentará proteger a Alita de su misterioso pasado, mientras que su nuevo amigo Hugo le ayudará a despertar sus recuerdos. En ese momento, Alita descubre que posee habilidades de combate extraordinarias, que podría usar para salvar a su nueva familia y amigos. Decidida a encontrar la verdad tras sus orígenes, Alita comienza un viaje que le enfrentará a las injusticias de un mundo oscuro y corrupto, descubriendo que sólo ella puede cambiarlo.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0437086",
+    "trailers": [
+      {
+        "source": "tLwv6PNmrUE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alita: Ángel de combate (Subtitulado)",
+        "description": "Asi se hizo ALITA : ANGEL DE COMBATE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "90YGlh9GpuM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alita: Ángel de combate (Subtitulado) (2)",
+        "description": "El ARTE detrás de ALITA : ANGEL DE COMBATE (Subtitulado al español)"
+      },
+      {
+        "source": "MjIdm3Qzbc4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "puKWa8hrvA8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #4: “Rise”"
+      },
+      {
+        "source": "U3D2vmWD88w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer: “Battle Ready”"
+      },
+      {
+        "source": "w7pYhpJaJW8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tLwv6PNmrUE",
+        "title": "Making Of — Alita: Ángel de combate (Subtitulado)",
+        "description": "Asi se hizo ALITA : ANGEL DE COMBATE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "90YGlh9GpuM",
+        "title": "Making Of — Alita: Ángel de combate (Subtitulado) (2)",
+        "description": "El ARTE detrás de ALITA : ANGEL DE COMBATE (Subtitulado al español)"
+      },
+      {
+        "ytId": "MjIdm3Qzbc4",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "puKWa8hrvA8",
+        "title": "Official Trailer #4: “Rise”"
+      },
+      {
+        "ytId": "U3D2vmWD88w",
+        "title": "Official Trailer: “Battle Ready”"
+      },
+      {
+        "ytId": "w7pYhpJaJW8",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

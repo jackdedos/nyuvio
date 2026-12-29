@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0119174",
+    "type": "movie",
+    "name": "The Game",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hvEEVdC8VdT3JpwAGiSHO5sEmDH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k7GM13qRYSour3lk90Dq1EwdpoW.jpg",
+    "releaseInfo": "1997",
+    "description": "Nicholas Van Orton es un perspicaz e influyente hombre de negocios acostumbrado a controlar absolutamente todas las facetas de su existencia. Sin embargo, su perfecta vida sufre un dramático cambio cuando su hermano Conrad le hace un original regalo de cumpleaños que pronto tendrá consecuencias devastadoras. Se trata del acceso a una misteriosa y nueva forma de entretenimiento en la que todo puede perderse, y con una sola regla: no hay reglas.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0119174",
+    "trailers": [
+      {
+        "source": "ml6Xcemert8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Game (Detrás de las cámaras)",
+        "description": "Asi se hizo THE GAME (Detrás de las cámaras subtitulado al español)"
+      },
+      {
+        "source": "DnhDqMJcKZ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "cM8Vrbz92ew",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Michael Douglas Tries To Uncover Clues About the Game"
+      },
+      {
+        "source": "9KXxG-KjfUc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ml6Xcemert8",
+        "title": "Making Of — The Game (Detrás de las cámaras)",
+        "description": "Asi se hizo THE GAME (Detrás de las cámaras subtitulado al español)"
+      },
+      {
+        "ytId": "DnhDqMJcKZ4",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "cM8Vrbz92ew",
+        "title": "Michael Douglas Tries To Uncover Clues About the Game"
+      },
+      {
+        "ytId": "9KXxG-KjfUc",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

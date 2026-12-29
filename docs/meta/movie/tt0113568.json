@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0113568",
+    "type": "movie",
+    "name": "Ghost in the Shell",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mo4PUj0SWiX33uQMgxyzE2ZOPBK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gTRXgigmgKpeJjW07iq686HZyBD.jpg",
+    "releaseInfo": "1995",
+    "description": "En un futuro no muy lejano, un grupo de agentes especiales se disponen a encontrar a un hacker misterioso conocido como \"Puppet Master\". En la búsqueda descubrirán alarmantes secretos acerca de la evolución de la inteligencia artificial. La película fue una gran inspiración para la trilogía de Matrix.",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0113568",
+    "trailers": [
+      {
+        "source": "hwInkaTG2iM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ghost in the Shell",
+        "description": "Asi se hizo GHOST IN THE SHELL (1995) de Mamoru Oshii (Making Of subtitulado al español)"
+      },
+      {
+        "source": "R1K__7QhLaA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Re-Release Trailer [Subtitled]"
+      },
+      {
+        "source": "8RF09G8Ymqg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official IMAX Trailer [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hwInkaTG2iM",
+        "title": "Making Of — Ghost in the Shell",
+        "description": "Asi se hizo GHOST IN THE SHELL (1995) de Mamoru Oshii (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "R1K__7QhLaA",
+        "title": "Official 4K Re-Release Trailer [Subtitled]"
+      },
+      {
+        "ytId": "8RF09G8Ymqg",
+        "title": "Official IMAX Trailer [Subtitled]"
+      }
+    ]
+  }
+}

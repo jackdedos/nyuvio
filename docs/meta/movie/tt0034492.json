@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0034492",
+    "type": "movie",
+    "name": "Bambi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/q9LI5Uloz1WRqaJjr8Tq2aOeSeH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rKgqYwlpU32ZO9UTCuXNdhdnU4B.jpg",
+    "releaseInfo": "1942",
+    "description": "Con los primeros rayos del sol iluminando la pradera, un nuevo príncipe ha nacido en el bosque. Tan pronto como Bambi aprende a dar sus primeros pasos, comienza a jugar con sus nuevos amigos, Tambor, el conejo juguetón, y Flor, la tímida y adorable mofeta. Pero la diversión de patinar sobre el lago helado, de mordisquear las florecillas y de juguetear entre los árboles del bosque será sólo el principio de un largo aprendizaje.",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0034492",
+    "trailers": [
+      {
+        "source": "3ldLS8OTnJ4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bambi (Parte 1/2)",
+        "description": "Asi se hizo BAMBI - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "dY3c8QHr2S8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bambi (Parte 2/2)",
+        "description": "Asi se hizo BAMBI - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "-jXX-EYTAis",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bambi - 1982 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "source": "Ic4t5IsUw6E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bambi - 2005 Platinum Edition DVD Trailer #2"
+      },
+      {
+        "source": "_bo8tJkrZWQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bambi - 1988 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "source": "Wg4qdsv5MfU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bambi - 1942 Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3ldLS8OTnJ4",
+        "title": "Making Of — Bambi (Parte 1/2)",
+        "description": "Asi se hizo BAMBI - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "dY3c8QHr2S8",
+        "title": "Making Of — Bambi (Parte 2/2)",
+        "description": "Asi se hizo BAMBI - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "-jXX-EYTAis",
+        "title": "Bambi - 1982 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "ytId": "Ic4t5IsUw6E",
+        "title": "Bambi - 2005 Platinum Edition DVD Trailer #2"
+      },
+      {
+        "ytId": "_bo8tJkrZWQ",
+        "title": "Bambi - 1988 Reissue Trailer (35mm 4K)"
+      },
+      {
+        "ytId": "Wg4qdsv5MfU",
+        "title": "Bambi - 1942 Original Theatrical Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0419749",
+    "type": "movie",
+    "name": "Declaradme culpable",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tF1P2wvzHgGu14h1pRkVMv6iN2J.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4aAmGZrR15CnVU0VjVuzMHNQ2eZ.jpg",
+    "releaseInfo": "2006",
+    "description": "Tras años de investigación, el proceso criminal más largo de la historia de Estados Unidos sentó en el banquillo a veinte miembros de la familia Lucchese, conocida por sus conexiones con la mafia; se les acusaba de 76 delitos. El Gobierno de Estados Unidos se había propuesto acabar con uno de los clanes mafiosos más importantes del país. Uno de los acusados (Giacomo “Jackie Dee” Di Norscio), un conocido miembro de la Mafia de Nueva Jersey, decidió hacer algo insólito: defenderse a sí mismo.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0419749",
+    "trailers": [
+      {
+        "source": "eeSbNt8maPs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Declaradme culpable (Entrevistas)",
+        "description": "Asi se hizo DECLARADME CULPABLE (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "tjlkibbkK6w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Find Me Guilty (2006) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eeSbNt8maPs",
+        "title": "Making Of — Declaradme culpable (Entrevistas)",
+        "description": "Asi se hizo DECLARADME CULPABLE (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "tjlkibbkK6w",
+        "title": "Find Me Guilty (2006) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

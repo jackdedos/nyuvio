@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0443453",
+    "type": "movie",
+    "name": "Borat",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9QeXM3HcShCD1qDyBkSn5algCz8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mEagEZkyUp18shDqX05w4zxTnEM.jpg",
+    "releaseInfo": "2006",
+    "description": "Borat, un excéntrico reportero Kazajo, es ordenado por su gobierno a viajar a Estados Unidos para rodar un documental pedagógico, que debe recoger las mejores enseñanzas de los USA para que su país las aproveche. Pero el trabajo no será tan fácil como parece…",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0443453",
+    "trailers": [
+      {
+        "source": "9WNlrsW1PRs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Borat",
+        "description": "Asi se promocionó BORAT (Subtitulado al español)"
+      },
+      {
+        "source": "feU2-Br4cMs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "BORAT (Trailer español)"
+      },
+      {
+        "source": "vlnUa_dNsRQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9WNlrsW1PRs",
+        "title": "Making Of — Borat",
+        "description": "Asi se promocionó BORAT (Subtitulado al español)"
+      },
+      {
+        "ytId": "feU2-Br4cMs",
+        "title": "BORAT (Trailer español)"
+      },
+      {
+        "ytId": "vlnUa_dNsRQ",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

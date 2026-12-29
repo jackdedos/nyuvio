@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0116683",
+    "type": "movie",
+    "name": "James y el melocotón gigante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mArShSmLgt8YQQEyX2V5qLVSoGR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6kTLm7zfwKAgAcGnaVU0uT4QYug.jpg",
+    "releaseInfo": "1996",
+    "description": "Tras la muerte de sus padres, el pequeño James se ve obligado a vivir con sus dos crueles y repulsivas tías. La visita de un extraño personaje, una araña a la que salva, le proporciona un medio para escapar: un melocotón gigante que comienza a crecer desmesuradamente en su jardín. Cuando se introduzca dentro de él conocerá a otros pintorescos personajes.",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0116683",
+    "trailers": [
+      {
+        "source": "Rhh_YhafMhA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — James y el melocotón gigante",
+        "description": "Asi se hizo JAMES Y EL MELOCOTON GIGANTE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "7OKQVzOO-DM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "James and the Giant Peach - 2010 Special Edition Blu-ray Trailer"
+      },
+      {
+        "source": "iqrGesf2xbg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "James and the Giant Peach (1996) Trailer (VHS Capture)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Rhh_YhafMhA",
+        "title": "Making Of — James y el melocotón gigante",
+        "description": "Asi se hizo JAMES Y EL MELOCOTON GIGANTE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "7OKQVzOO-DM",
+        "title": "James and the Giant Peach - 2010 Special Edition Blu-ray Trailer"
+      },
+      {
+        "ytId": "iqrGesf2xbg",
+        "title": "James and the Giant Peach (1996) Trailer (VHS Capture)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt2582782",
+    "type": "movie",
+    "name": "Comanchería",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rGihwoxhAjPrnrjpTPowuIOU3jy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rmPx82V79OetmdWDkyw1gyED6OE.jpg",
+    "releaseInfo": "2016",
+    "description": "Un padre divorciado y su hermano, un ex presidiario recién salido de la cárcel, se dirigen al Oeste de Texas con el objetivo realizar una serie de robos en una serie de sucursales bancarias, con el fin de poder conseguir el dinero suficiente como para poder salvar la granja familiar.",
+    "genres": [
+      "Western",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt2582782",
+    "trailers": [
+      {
+        "source": "uuIlxWkQoJQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Comanchería (Featurette)",
+        "description": "Asi se hizo COMANCHERIA (Featurette subtitulada en español)"
+      },
+      {
+        "source": "M9sMmG2RA9A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Comanchería (Entrevistas + Rodaje)",
+        "description": "Asi se hizo COMANCHERIA (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "t1aVMl9LLsw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Comanchería - Trailer español (HD)"
+      },
+      {
+        "source": "igD-fXiHRRY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 3 - David and Goliath"
+      },
+      {
+        "source": "SEJuBrGzPZ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2 - Texas"
+      },
+      {
+        "source": "JQoqsKoJVDw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uuIlxWkQoJQ",
+        "title": "Making Of — Comanchería (Featurette)",
+        "description": "Asi se hizo COMANCHERIA (Featurette subtitulada en español)"
+      },
+      {
+        "ytId": "M9sMmG2RA9A",
+        "title": "Making Of — Comanchería (Entrevistas + Rodaje)",
+        "description": "Asi se hizo COMANCHERIA (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "t1aVMl9LLsw",
+        "title": "Comanchería - Trailer español (HD)"
+      },
+      {
+        "ytId": "igD-fXiHRRY",
+        "title": "Trailer 3 - David and Goliath"
+      },
+      {
+        "ytId": "SEJuBrGzPZ4",
+        "title": "Trailer 2 - Texas"
+      },
+      {
+        "ytId": "JQoqsKoJVDw",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

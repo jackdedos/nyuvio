@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0120917",
+    "type": "movie",
+    "name": "El emperador y sus locuras",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/X9jChoAotaGU81lEraUVi8RHOe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mZj8EUr6F1x2PWZjKPxaeYd5WRw.jpg",
+    "releaseInfo": "2000",
+    "description": "El arrogante y egoísta emperador Cuzco es traicionado y convertido en llama por la ambiciosa Yzma y su guardaespaldas Kronk. El emperador, que una vez lo tuvo todo, se verá abocado a confiar en un llano y simpático campesino llamado Pacha, para encontrarse a sí mismo.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0120917",
+    "trailers": [
+      {
+        "source": "nqI0THdsKNE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El emperador y sus locuras",
+        "description": "Asi se hizo EL EMPERADOR Y SUS LOCURAS (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "ZrCWAQaMNdQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Emperador y sus Locuras (Tráiler Original 2000 Castellano)"
+      },
+      {
+        "source": "jWJRt5ZJBPA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Emperador y Sus Locuras (Trailer español)"
+      },
+      {
+        "source": "Hjvy8vc39kw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "qqX05L6T0HA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Pull the Lever Kronk! | Official Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nqI0THdsKNE",
+        "title": "Making Of — El emperador y sus locuras",
+        "description": "Asi se hizo EL EMPERADOR Y SUS LOCURAS (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "ZrCWAQaMNdQ",
+        "title": "El Emperador y sus Locuras (Tráiler Original 2000 Castellano)"
+      },
+      {
+        "ytId": "jWJRt5ZJBPA",
+        "title": "El Emperador y Sus Locuras (Trailer español)"
+      },
+      {
+        "ytId": "Hjvy8vc39kw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "qqX05L6T0HA",
+        "title": "Pull the Lever Kronk! | Official Clip"
+      }
+    ]
+  }
+}

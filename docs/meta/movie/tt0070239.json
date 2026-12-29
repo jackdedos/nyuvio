@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0070239",
+    "type": "movie",
+    "name": "Jesucristo Superstar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9HXCuCoeWx3jktWHU2Cw4OkrexT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xQRh7hSPdtEE0aUmuY8EdifrXPK.jpg",
+    "releaseInfo": "1973",
+    "description": "Famoso musical de rock, basado en una exitosa obra de Broadway, que relata la historia de Jesús de Nazaret por medio de canciones. Se vendieron millones de discos de su banda sonora en todo el mundo.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0070239",
+    "trailers": [
+      {
+        "source": "N9fwAT3lVYk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jesucristo Superstar",
+        "description": "Asi se hizo JESUCRISTO SUPERSTAR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "HRITwP871l8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jesus Christ Is Crucified | Jesus Christ Superstar (1973) | TCM"
+      },
+      {
+        "source": "CEUDcqYGK74",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jesus Christ Superstar Original Trailer (1973)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N9fwAT3lVYk",
+        "title": "Making Of — Jesucristo Superstar",
+        "description": "Asi se hizo JESUCRISTO SUPERSTAR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "HRITwP871l8",
+        "title": "Jesus Christ Is Crucified | Jesus Christ Superstar (1973) | TCM"
+      },
+      {
+        "ytId": "CEUDcqYGK74",
+        "title": "Jesus Christ Superstar Original Trailer (1973)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0338526",
+    "type": "movie",
+    "name": "Van Helsing",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fqorDWIwBBwMvLTZXxUWgrEyGWy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nhBm8ttcoo1Q5mtLNvgsqxHL5Cn.jpg",
+    "releaseInfo": "2004",
+    "description": "Siglo XIX. En medio de los montes de los Cárpatos está la misteriosa y mítica Transilvania, donde el mal siempre está presente, el peligro aparece cuando el sol se pone... y donde toman forma los monstruos que habitan las pesadillas de los hombres.",
+    "genres": [
+      "Terror",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0338526",
+    "trailers": [
+      {
+        "source": "oFTqqYXXLR4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Van Helsing (Parte 1/3)",
+        "description": "Asi se hizo VAN HELSING Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "qh7tnpNMIuk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Van Helsing (Parte 2/3)",
+        "description": "Asi se hizo VAN HELSING Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "-zeYdAj5zD0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Van Helsing (Parte 3/3)",
+        "description": "Asi se hizo VAN HELSING Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "HvFQv-0p0B0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Van Helsing: Tráiler En Español HD 1080P"
+      },
+      {
+        "source": "W6C6qcCW2JE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "PODIwksHz98",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Vampire Brides Hunt Hugh Jackman - Extended Preview"
+      },
+      {
+        "source": "X0rnH9zvLDw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Hugh Jackman's New Supernatural Assignment - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oFTqqYXXLR4",
+        "title": "Making Of — Van Helsing (Parte 1/3)",
+        "description": "Asi se hizo VAN HELSING Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "qh7tnpNMIuk",
+        "title": "Making Of — Van Helsing (Parte 2/3)",
+        "description": "Asi se hizo VAN HELSING Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "-zeYdAj5zD0",
+        "title": "Making Of — Van Helsing (Parte 3/3)",
+        "description": "Asi se hizo VAN HELSING Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "HvFQv-0p0B0",
+        "title": "Van Helsing: Tráiler En Español HD 1080P"
+      },
+      {
+        "ytId": "W6C6qcCW2JE",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "PODIwksHz98",
+        "title": "Vampire Brides Hunt Hugh Jackman - Extended Preview"
+      },
+      {
+        "ytId": "X0rnH9zvLDw",
+        "title": "Hugh Jackman's New Supernatural Assignment - Extended Preview"
+      }
+    ]
+  }
+}

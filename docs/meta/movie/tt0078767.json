@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0078767",
+    "type": "movie",
+    "name": "Terror en Amityville",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kwjfJYfDKCu2qXnmey7yEMYzXfI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gN5OCSeJTJcsYWlQBjJVKwV3zBS.jpg",
+    "releaseInfo": "1979",
+    "description": "Una familia americana se instala en una mansión sin saber que allí, unos años antes, tuvo lugar una sangrienta tragedia. Sin embargo, pronto detectan la presencia de unos seres maléficos. Horrorizados e impotentes ante tal situación, acaban buscando la ayuda de un peculiar exorcista.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0078767",
+    "trailers": [
+      {
+        "source": "Zca5EUn8HNU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Terror en Amityville",
+        "description": "Asi se hizo TERROR EN AMITYVILLE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "75irzlk2HyU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "OpyDwqaXiKY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ghost Outside the Window"
+      },
+      {
+        "source": "Sum_dbMBESY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Ghost Attacks The Babysitter"
+      },
+      {
+        "source": "kuyQdybNfJQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Priest Visits The House"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Zca5EUn8HNU",
+        "title": "Making Of — Terror en Amityville",
+        "description": "Asi se hizo TERROR EN AMITYVILLE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "75irzlk2HyU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "OpyDwqaXiKY",
+        "title": "Ghost Outside the Window"
+      },
+      {
+        "ytId": "Sum_dbMBESY",
+        "title": "A Ghost Attacks The Babysitter"
+      },
+      {
+        "ytId": "kuyQdybNfJQ",
+        "title": "Priest Visits The House"
+      }
+    ]
+  }
+}

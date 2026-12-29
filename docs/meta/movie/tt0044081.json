@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0044081",
+    "type": "movie",
+    "name": "Un tranvía llamado deseo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/21aAQ59swa68yYuI7XYyLTn0jqQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/or90vNrOVnYwi07fYYpQ3pbnjxP.jpg",
+    "releaseInfo": "1951",
+    "description": "Blanche, que pertenece a una rancia pero arruinada familia sureña, es una mujer madura y decadente que vive anclada en el pasado. Ciertas circunstancias la obligan a ir a vivir a Nueva Orleáns con su hermana Stella y su cuñado Stanley (Marlon Brando), un hombre rudo y violento. A pesar de su actitud remilgada y arrogante, Blanche oculta un escabroso pasado que la ha conducido al desequilibrio mental. Su inestable conducta provoca conflictos que alteran la vida de la joven pareja.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0044081",
+    "trailers": [
+      {
+        "source": "aLRqUM_F0Rc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un tranvía llamado deseo (Parte 1/3)",
+        "description": "Asi se hizo UN TRANVIA LLAMADO DESEO - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "aYfJnI5nQ50",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un tranvía llamado deseo (Parte 2/3)",
+        "description": "Asi se hizo UN TRANVIA LLAMADO DESEO - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "k_mcfy1gOTA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un tranvía llamado deseo (Parte 3/3)",
+        "description": "Asi se hizo UN TRANVIA LLAMADO DESEO - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "U3CXLHLFvyM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New trailer - back in cinemas 7 February"
+      },
+      {
+        "source": "uTihPWLvNqI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Stella! Stella!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aLRqUM_F0Rc",
+        "title": "Making Of — Un tranvía llamado deseo (Parte 1/3)",
+        "description": "Asi se hizo UN TRANVIA LLAMADO DESEO - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "aYfJnI5nQ50",
+        "title": "Making Of — Un tranvía llamado deseo (Parte 2/3)",
+        "description": "Asi se hizo UN TRANVIA LLAMADO DESEO - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "k_mcfy1gOTA",
+        "title": "Making Of — Un tranvía llamado deseo (Parte 3/3)",
+        "description": "Asi se hizo UN TRANVIA LLAMADO DESEO - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "U3CXLHLFvyM",
+        "title": "New trailer - back in cinemas 7 February"
+      },
+      {
+        "ytId": "uTihPWLvNqI",
+        "title": "Stella! Stella!"
+      }
+    ]
+  }
+}

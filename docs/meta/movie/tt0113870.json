@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0113870",
+    "type": "movie",
+    "name": "Homicidio en primer grado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uwyX6fRPdd892ZVR1byC1aOClCi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8uw6OCa4ofQ6A9xz5ldtgnEVPDr.jpg",
+    "releaseInfo": "1995",
+    "description": "Inspirado en una historia real. Un delincuente de poca monta enviado a Alcatraz en la década de 1930 es sorprendido tratando de escapar. Como castigo, se le pone en régimen de confinamiento. La estancia máxima se supone que es de 19 días, pero Henri pasa años solo, frío y en completa oscuridad, sólo para salir de ahí completamente loco. Pronto cometerá un asesinato en la propia cárcel. La historia cuenta cómo un abogado novato trata de demostrar que Alcatraz, y no Henri, es el culpable.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0113870",
+    "trailers": [
+      {
+        "source": "w37dgHTAokU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Homicidio en primer grado",
+        "description": "Asi se hizo HOMICIDIO EN PRIMER GRADO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ORrOMqs2Qw4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Homicidio en Primer Grado Trailer"
+      },
+      {
+        "source": "8X9HG1W-23Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer"
+      },
+      {
+        "source": "oMbMwdPwnYE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "w37dgHTAokU",
+        "title": "Making Of — Homicidio en primer grado",
+        "description": "Asi se hizo HOMICIDIO EN PRIMER GRADO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ORrOMqs2Qw4",
+        "title": "Homicidio en Primer Grado Trailer"
+      },
+      {
+        "ytId": "8X9HG1W-23Y",
+        "title": "New Trailer"
+      },
+      {
+        "ytId": "oMbMwdPwnYE",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

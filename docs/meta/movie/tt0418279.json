@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0418279",
+    "type": "movie",
+    "name": "Transformers",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qJum5ArxWCquaDmK0OXDKecRIeq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iCDMBi6WLjUBnt24dNwHqqF81UL.jpg",
+    "releaseInfo": "2007",
+    "description": "Dos razas de robots extraterrestres transformables (los villanos \"decepticons\" y los amistosos \"autobots\") llegan a la Tierra en busca de una misteriosa fuente de poder. En la guerra que estalla entre las dos razas, los hombres toman partido por los \"autobots\". Sam Witwicky (Shia LaBeouf), un avispado adolescente, que sólo desea conquistar a la bella Mikaela (Megan Fox), se convierte en la clave de una guerra que puede destruir a la humanidad.",
+    "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0418279",
+    "trailers": [
+      {
+        "source": "HOCCGKnuMJM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Transformers",
+        "description": "Asi se hizo TRANSFORMERS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ahYjx0rQvqQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "CbX_SIz_9fk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "e6-b3_pDiuQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HOCCGKnuMJM",
+        "title": "Making Of — Transformers",
+        "description": "Asi se hizo TRANSFORMERS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ahYjx0rQvqQ",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "CbX_SIz_9fk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "e6-b3_pDiuQ",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

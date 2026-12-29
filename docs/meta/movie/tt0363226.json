@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0363226",
+    "type": "movie",
+    "name": "Zatoichi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eYq0CnAuR4L6slAcJG8VrUed4wf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kP6WiYHQUUXo6ZaXI06enkMsxkF.jpg",
+    "releaseInfo": "2003",
+    "description": "Japón, siglo XIX. Zatoichi es un vagabundo ciego que vive del juego y de dar masajes. Pero además es un maestro con la espada, rápido y preciso como el mejor samurai. En una ciudad en las montañas, a merced de la banda de Ginzo, Zatoichi y su fiel amigo Shinkichi conocen a un par de geishas, bellas y peligrosas. Okinu y su hermana Osei han llegado a la ciudad a vengar el asesinato de sus padres, y su única pista es el misterioso nombre de Kuchinawa",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0363226",
+    "trailers": [
+      {
+        "source": "k18vf63zl9M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Zatoichi",
+        "description": "Asi se hizo ZATOICHI (Making Of subtitulado al español)"
+      },
+      {
+        "source": "jupScjUQelo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "ZATOICHI de Takeshi Kitano | Trailer español"
+      },
+      {
+        "source": "hfMSfvmUPH8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Zatōichi (2003) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "k18vf63zl9M",
+        "title": "Making Of — Zatoichi",
+        "description": "Asi se hizo ZATOICHI (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "jupScjUQelo",
+        "title": "ZATOICHI de Takeshi Kitano | Trailer español"
+      },
+      {
+        "ytId": "hfMSfvmUPH8",
+        "title": "Zatōichi (2003) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

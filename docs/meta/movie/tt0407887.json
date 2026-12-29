@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0407887",
+    "type": "movie",
+    "name": "Infiltrados",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hf0Hgw1snmBwinkHYLCxGIs6DgO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6WRrGYalXXveItfpnipYdayFkQB.jpg",
+    "releaseInfo": "2006",
+    "description": "El Departamento de Policía de Massachussets se enfrenta a la mayor banda de crimen organizado de la ciudad de Boston. La estrategia consiste en acabar desde dentro con Frank Costello, el poderoso jefe de la mafia irlandesa. El encargado de infiltrarse en la banda es un joven novato, Billy Costigan. Mientras Billy intenta ganarse la confianza de Costello, otro joven policía, Colin Sullivan, sube rápidamente de categoría y ocupa un puesto en la unidad de Investigaciones Especiales, grupo de élite cuya misión también es acabar con Costello. Lo que nadie sabe es que Colin es un topo infiltrado en la policía por el propio Costello.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0407887",
+    "trailers": [
+      {
+        "source": "rTxMu98lmJg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Infiltrados",
+        "description": "Asi se hizo INFILTRADOS de Martin Scorsese (Making Of subtitulado al español)"
+      },
+      {
+        "source": "pAOo96KghRY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Infiltrados"
+      },
+      {
+        "source": "r-MiSNsCdQ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Ultra HD Official Trailer"
+      },
+      {
+        "source": "ggs6Ip97vRU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "n4O3x5BH18E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rTxMu98lmJg",
+        "title": "Making Of — Infiltrados",
+        "description": "Asi se hizo INFILTRADOS de Martin Scorsese (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "pAOo96KghRY",
+        "title": "Trailer Infiltrados"
+      },
+      {
+        "ytId": "r-MiSNsCdQ4",
+        "title": "4K Ultra HD Official Trailer"
+      },
+      {
+        "ytId": "ggs6Ip97vRU",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "n4O3x5BH18E",
+        "title": "Trailer #2"
+      }
+    ]
+  }
+}

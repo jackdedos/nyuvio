@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0387575",
+    "type": "movie",
+    "name": "La semilla de Chucky",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5KFnfRzXmn0QNzMZGNWMoW4iSKD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eZOt0qAmxwCXyJHLgEIEKdjQVM8.jpg",
+    "releaseInfo": "2004",
+    "description": "Seed of Chucky presenta a Glen, el hijo huérfano del irresistible Chucky y de su retorcida esposa Tiffany. En Hollywood se prepara una película acerca de la leyenda urbana de sus sanguinarios padres y Glen aprovecha para resucitarlos. Pero las relaciones familiares son todo menos perfectas cuando Glen descubre que Chucky y su deliciosa Tiffany se han lanzado a una carrera tan infernal como criminal. Chucky no acaba de creerse que su retoño no quiera seguir sus sangrientos pasos. Tiffany, totalmente colgada de las estrellas de Hollywood, tampoco acaba de creerse que el director haya escogido a Jennifer Tilly para protagonizar la película. La actriz no tarda en convertirse, muy a pesar suyo, en anfitriona de la temible familia.",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0387575",
+    "trailers": [
+      {
+        "source": "NccLljvF2gA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La semilla de Chucky",
+        "description": "Asi se hizo LA SEMILLA DE CHUCKY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "-g4TZOoXC1E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Hijo de Chucky (2004) | Matar es una Adicción Escena"
+      },
+      {
+        "source": "U18RvBCCGEg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "CTTQHPnCyLQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Chucky Ends His Own Family - Full Scene"
+      },
+      {
+        "source": "6oZ_D68RmCE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Glen Meets Chucky & Tiffany For The First Time"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NccLljvF2gA",
+        "title": "Making Of — La semilla de Chucky",
+        "description": "Asi se hizo LA SEMILLA DE CHUCKY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "-g4TZOoXC1E",
+        "title": "El Hijo de Chucky (2004) | Matar es una Adicción Escena"
+      },
+      {
+        "ytId": "U18RvBCCGEg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "CTTQHPnCyLQ",
+        "title": "Chucky Ends His Own Family - Full Scene"
+      },
+      {
+        "ytId": "6oZ_D68RmCE",
+        "title": "Glen Meets Chucky & Tiffany For The First Time"
+      }
+    ]
+  }
+}

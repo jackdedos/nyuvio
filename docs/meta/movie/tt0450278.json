@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0450278",
+    "type": "movie",
+    "name": "Hostel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iBKRKu3srnTqiEITXOUSLperhKP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dF6GNQ0TnZkr1t4wBt36Xc0Pccd.jpg",
+    "releaseInfo": "2006",
+    "description": "Paxton y Josh, dos jóvenes norteamericanos amigos de la universidad, recorren Europa con sus mochilas junto con Oli, un islandés que conocen en el camino. En Eslovaquia conocen a Natalya y Svetlan, dos exóticas bellezas con las que se distraen.... para aparecer atrapados en un siniestro y lúgubre sitio. Su angustiosa situación, como descubrirán más tarde, es tan profunda como el más oscuro y enfermizo recoveco de la propia naturaleza humana... si sobreviven.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0450278",
+    "trailers": [
+      {
+        "source": "0kyMOVq6fjs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hostel",
+        "description": "Dia a dia en el rodaje de HOSTEL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "U8U7qkreU0g",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Hostel (2005) Trailer Subtitulado"
+      },
+      {
+        "source": "R0ShE0EbcCA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hostel (2005) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0kyMOVq6fjs",
+        "title": "Making Of — Hostel",
+        "description": "Dia a dia en el rodaje de HOSTEL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "U8U7qkreU0g",
+        "title": "Hostel (2005) Trailer Subtitulado"
+      },
+      {
+        "ytId": "R0ShE0EbcCA",
+        "title": "Hostel (2005) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

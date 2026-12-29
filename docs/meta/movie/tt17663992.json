@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt17663992",
+    "type": "movie",
+    "name": "Scream VI",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zh0JffFtxcWEJBLKayH3d34WnNT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k6ANeyxAfMRi5xhxIXv1Scn9vc2.jpg",
+    "releaseInfo": "2023",
+    "description": "Tras los últimos asesinatos de Ghostface, los cuatro supervivientes abandonan Woodsboro para dar comienzo a un nuevo capítulo.",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt17663992",
+    "trailers": [
+      {
+        "source": "33sZba9EYMo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scream VI",
+        "description": "Asi se hizo SCREAM 6 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ECc_KdCZ8-I",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      },
+      {
+        "source": "rQtXB08tkoY",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot: Escalofriante"
+      },
+      {
+        "source": "QYIic29Yvh4",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Spot: Terrorífica"
+      },
+      {
+        "source": "u_5YqFea1EM",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Una semana"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "33sZba9EYMo",
+        "title": "Making Of — Scream VI",
+        "description": "Asi se hizo SCREAM 6 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ECc_KdCZ8-I",
+        "title": "Tráiler Oficial"
+      },
+      {
+        "ytId": "rQtXB08tkoY",
+        "title": "Spot: Escalofriante"
+      },
+      {
+        "ytId": "QYIic29Yvh4",
+        "title": "Spot: Terrorífica"
+      },
+      {
+        "ytId": "u_5YqFea1EM",
+        "title": "Una semana"
+      }
+    ]
+  }
+}

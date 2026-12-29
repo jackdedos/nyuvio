@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0284491",
+    "type": "movie",
+    "name": "Sin noticias de Dios",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2sRclQz5aGokXcprvlEnSVQlcTH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jow0NRZPRSPrwQWRnbgFzOvlBcR.jpg",
+    "releaseInfo": "2001",
+    "description": "En el Cielo la preocupación es grande, pues, en los últimos años, muy pocas almas han superado los exámenes de entrada. En el Infierno ocurre justamente lo contrario: la avalancha de condenados está empezando a crear problemas de espacio. La batalla entre el Bien y el Mal parece haberla ganado definitivamente el Diablo. En tales circunstancias, en el cielo se recibe una petición: una madre ruega que intenten salvar el alma de su hijo, Many Chaves, un boxeador con un pasado turbulento. El cielo decide entonces mandar a la Tierra a uno de sus mejores ángeles: Lola Nevado. Lola, se hace pasar por la mujer del boxeador e intenta comnquistar el alma de Many. Cuando los servicios de información del infierno detectan la presencia de Lola en la Tierra, para contrarrestar sus acciones envían a una experta agente: Carmen Ramos",
+    "genres": [
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0284491",
+    "trailers": [
+      {
+        "source": "XyVqMk_k7AM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sin noticias de Dios",
+        "description": "Asi se hizo SIN NOTICIAS DE DIOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "08VC7J8iIB0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Don't Tempt Me Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XyVqMk_k7AM",
+        "title": "Making Of — Sin noticias de Dios",
+        "description": "Asi se hizo SIN NOTICIAS DE DIOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "08VC7J8iIB0",
+        "title": "Don't Tempt Me Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0095159",
+    "type": "movie",
+    "name": "Un pez llamado Wanda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/urEkjQEOH3MgvdgQDaJIZHMaMzu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nNLOEK9HGhhZIOgdVUO9F7ndTIw.jpg",
+    "releaseInfo": "1988",
+    "description": "Un grupo de delincuentes organizan un plan para robar una valiosa colección de diamantes en la joyería Hatton Gardens de Londres. Entre ellas se encuentra la encantadora Wanda, que va a intentar un doble juego para quedarse ella con el botín. Lo malo es que sólo George, el jefe de la banda, sabe dónde están escondidas las joyas, pero ha sido encarcelado.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0095159",
+    "trailers": [
+      {
+        "source": "ZOBnw7j_G_k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un pez llamado Wanda",
+        "description": "Asi se hizo UN PEZ LLAMADO WANDA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "0WTwVpEEMps",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "9b_bvbWJpso",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A FISH CALLED WANDA (1988) | Don't Call Me Stupid | MGM"
+      },
+      {
+        "source": "eRCQs-nqoYo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Fish Called Wanda HD Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZOBnw7j_G_k",
+        "title": "Making Of — Un pez llamado Wanda",
+        "description": "Asi se hizo UN PEZ LLAMADO WANDA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "0WTwVpEEMps",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "9b_bvbWJpso",
+        "title": "A FISH CALLED WANDA (1988) | Don't Call Me Stupid | MGM"
+      },
+      {
+        "ytId": "eRCQs-nqoYo",
+        "title": "A Fish Called Wanda HD Trailer"
+      }
+    ]
+  }
+}

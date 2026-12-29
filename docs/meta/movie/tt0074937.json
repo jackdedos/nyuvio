@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0074937",
+    "type": "movie",
+    "name": "Un cadáver a los postres",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2WorCi0bFhQBsYPWdztKZQYlvTN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/frM7pCS0vWnT1Utb81YyErmohmg.jpg",
+    "releaseInfo": "1976",
+    "description": "El excéntrico multimillonario Lionel Twain invita a cenar a su castillo a los cinco detectives más importantes de la historia: el chino Sidney Wang, el neoyorquino Dick Charleston, la inglesa Jessica Marbles, el belga Milo Perrier y Sam Diamond, residente en San Francisco. Después de ser recibidos por un mayordomo ciego, Twain les explica durante la cena el motivo de la reunión: a medianoche se producirá un asesinato y el que sea capaz de resolverlo se llevará un millón de dólares.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0074937",
+    "trailers": [
+      {
+        "source": "yic4qj7zxfU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un cadáver a los postres",
+        "description": "Asi se hizo UN CADAVER A LOS POSTRES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "zKdmSdUrsCg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "trailer  Un cadaver a los postres"
+      },
+      {
+        "source": "mXn8CsQU1-U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Murder by Death - Trailer"
+      },
+      {
+        "source": "BqJaaQ1ts_U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Murder By Death ≣ 1976 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yic4qj7zxfU",
+        "title": "Making Of — Un cadáver a los postres",
+        "description": "Asi se hizo UN CADAVER A LOS POSTRES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "zKdmSdUrsCg",
+        "title": "trailer  Un cadaver a los postres"
+      },
+      {
+        "ytId": "mXn8CsQU1-U",
+        "title": "Murder by Death - Trailer"
+      },
+      {
+        "ytId": "BqJaaQ1ts_U",
+        "title": "Murder By Death ≣ 1976 ≣ Trailer"
+      }
+    ]
+  }
+}

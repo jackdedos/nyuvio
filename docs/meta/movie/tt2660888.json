@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2660888",
+    "type": "movie",
+    "name": "Star Trek III. Más allá",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2yfbpstJY4Fan8DSfPFDl05jx9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nkr43pY7ZzUt9b0kDFwJLVuDP8G.jpg",
+    "releaseInfo": "2016",
+    "description": "El USS Enterprise, la nave insignia de la Flota Estelar, liderada por el capitán James T. Kirk, vuelve a surcar el universo, para proteger la Tierra y el resto de planetas aliados. Pero la tranquilidad durará poco y el peligro acecha. La primera etapa de su misión les llevará a un territorio desconocido, y su travesía pronto se convertirá en una carrera por la supervivencia, cuando se enfrenten a un nuevo y fiero enemigo, Krall, de una especie alienígena avanzada. A la vez que intentan encontrar el modo de volver a la Tierra, su objetivo será proteger el futuro de la raza humana y preservar la armonía entre especies...",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt2660888",
+    "trailers": [
+      {
+        "source": "tBHqIUcug0c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek III. Más allá",
+        "description": "Asi se hizo STAR TREK : MAS ALLA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "t0jgLoLAr-E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Star Trek Más Allá | Tráiler #1 | Paramount Pictures Spain"
+      },
+      {
+        "source": "NwpvjQKdpvI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek Beyond Trailer #4 (2016) - Paramount Pictures"
+      },
+      {
+        "source": "3MBXBMkcUNo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek Beyond Trailer #3 (2016) - Featuring \"Sledgehammer\" by Rihanna - Paramount Pictures"
+      },
+      {
+        "source": "bzD8H6o1awQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek Beyond Trailer #2 (2016) - Paramount Pictures"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tBHqIUcug0c",
+        "title": "Making Of — Star Trek III. Más allá",
+        "description": "Asi se hizo STAR TREK : MAS ALLA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "t0jgLoLAr-E",
+        "title": "Star Trek Más Allá | Tráiler #1 | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "NwpvjQKdpvI",
+        "title": "Star Trek Beyond Trailer #4 (2016) - Paramount Pictures"
+      },
+      {
+        "ytId": "3MBXBMkcUNo",
+        "title": "Star Trek Beyond Trailer #3 (2016) - Featuring \"Sledgehammer\" by Rihanna - Paramount Pictures"
+      },
+      {
+        "ytId": "bzD8H6o1awQ",
+        "title": "Star Trek Beyond Trailer #2 (2016) - Paramount Pictures"
+      }
+    ]
+  }
+}

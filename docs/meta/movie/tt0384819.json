@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0384819",
+    "type": "movie",
+    "name": "Azumi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bW3mZc0RGRWn6atA4196FKDwGuv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oKGaTHGcveMKUalGLmEIt5CUgNj.jpg",
+    "releaseInfo": "2003",
+    "description": "Azumi, joven huérfana, es acogida por un anciano guerrero del Japón feudal, maestro de artes marciales, que la entrenará junto a otros nueve jóvenes en el dominio de las mejores técnicas del combate de sable. Tras muchos años de perfeccionamiento, los diez compañeros, convertidos en guerreros asesinos, tendrán que enfrentarse a la prueba definitiva: derrotar a un ejército de despiadados tiranos feudales. Premios:",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Acción",
+      "Suspense",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0384819",
+    "trailers": [
+      {
+        "source": "qVaM_JlEazQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Azumi",
+        "description": "Asi se hizo AZUMI (Making Of subtitulado al español)"
+      },
+      {
+        "source": "r2BXcmv8qxw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "AZUMI (Tráiler en castellano)"
+      },
+      {
+        "source": "XmI86tMnNmY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Azumi Trailer HD (2003)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qVaM_JlEazQ",
+        "title": "Making Of — Azumi",
+        "description": "Asi se hizo AZUMI (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "r2BXcmv8qxw",
+        "title": "AZUMI (Tráiler en castellano)"
+      },
+      {
+        "ytId": "XmI86tMnNmY",
+        "title": "Azumi Trailer HD (2003)"
+      }
+    ]
+  }
+}

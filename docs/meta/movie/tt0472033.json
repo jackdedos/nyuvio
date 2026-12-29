@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0472033",
+    "type": "movie",
+    "name": "Número 9",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hRzsKmr3NxRIbKwr4myGKylMaXB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bxgbXWG7dBgNpaFw4BLwzNS7qLk.jpg",
+    "releaseInfo": "2009",
+    "description": "Aventura post-apocalíptica protagonizada por nueve muñecos de trapo que deberán enfrentarse a unas máquinas gigantes si quieren preservar el futuro de la civilización. La historia transcurre en un futuro muy próximo. El invento conocido como la Gran Máquina activa y aporta energía a las máquinas que se han alzado contra la raza humana, diezmando a la población, antes de empezar a apagarse. El mundo pronto quedará destruido, pero un grupo de pequeños seres intenta salvar lo poco que queda de la civilización.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Animación",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0472033",
+    "trailers": [
+      {
+        "source": "n0qXNWR4toY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Número 9",
+        "description": "Asi se hizo NUMERO 9 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wp6oMu9fRBA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "NUMERO 9 - Trailer"
+      },
+      {
+        "source": "_qApXdc1WPY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n0qXNWR4toY",
+        "title": "Making Of — Número 9",
+        "description": "Asi se hizo NUMERO 9 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wp6oMu9fRBA",
+        "title": "NUMERO 9 - Trailer"
+      },
+      {
+        "ytId": "_qApXdc1WPY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

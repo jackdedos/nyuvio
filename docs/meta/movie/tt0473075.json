@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0473075",
+    "type": "movie",
+    "name": "Prince of Persia: Las arenas del tiempo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vhATwS2BVbVvu5ltv8F1aodLTPE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iP0capCU4w5nxCDl398CH7yR1r9.jpg",
+    "releaseInfo": "2010",
+    "description": "Una aventura que tiene lugar en la mítica tierra de Persia. Un príncipe algo granuja (Jake Gyllenhaal) se ve forzado a unirse a una misteriosa princesa (Gemma Arterton) para enfrentarse a fuerzas oscuras con el fin de salvaguardar una antigua daga capaz de liberar las Arenas del Tiempo -un regalo de los dioses que puede volver atrás el tiempo y otorga a su dueño el poder sobre el mundo.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0473075",
+    "trailers": [
+      {
+        "source": "DGiOq3YtuSc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Prince of Persia: Las arenas del tiempo",
+        "description": "Asi se hizo PRINCE OF PERSIA : LAS ARENAS DEL TIEMPO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "9xaKIiZjh8c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney España | Trailer Español Oficial Prince of Persia Las arenas del tiempo"
+      },
+      {
+        "source": "m--uWEyMbrY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Prince Of Persia: The Sands Of Time - New Official Video Trailer"
+      },
+      {
+        "source": "9qXlAls2Gv0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Prince Of Persia: The Sands Of Time  - Official Trailer #2"
+      },
+      {
+        "source": "MWLA67jtHHQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Prince of Persia: The Sands of Time - Brotherly Plan Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DGiOq3YtuSc",
+        "title": "Making Of — Prince of Persia: Las arenas del tiempo",
+        "description": "Asi se hizo PRINCE OF PERSIA : LAS ARENAS DEL TIEMPO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "9xaKIiZjh8c",
+        "title": "Disney España | Trailer Español Oficial Prince of Persia Las arenas del tiempo"
+      },
+      {
+        "ytId": "m--uWEyMbrY",
+        "title": "Prince Of Persia: The Sands Of Time - New Official Video Trailer"
+      },
+      {
+        "ytId": "9qXlAls2Gv0",
+        "title": "Prince Of Persia: The Sands Of Time  - Official Trailer #2"
+      },
+      {
+        "ytId": "MWLA67jtHHQ",
+        "title": "Prince of Persia: The Sands of Time - Brotherly Plan Clip"
+      }
+    ]
+  }
+}

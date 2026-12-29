@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "id": "tt0032138",
+    "type": "movie",
+    "name": "El mago de Oz",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ymUY2iIm8IuSYuIX1SsABgPyB48.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+    "releaseInfo": "1939",
+    "description": "La huérfana Dorothy Gale vive una vida sencilla en Kansas con su tía Emma Clara Blandick, su tío Henry y tres pintorescos peones: Hunk, Zeke y Hickory. Un día la severa vecina Miss Gulch es mordida por el perro de Dorothy, Toto. Miss Gulch se lo lleva, por orden del sheriff, a pesar de las apasionadas protestas de tía Emma y el tío Henry. Toto escapa y regresa junto a Dorothy, la cual se alegra momentáneamente, pero pronto se da cuenta de que Miss Gulch regresará. Decide llevarse a Toto y fugarse en busca de una vida mejor 'en algún lugar sobre el arco iris'.",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Familia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0032138",
+    "trailers": [
+      {
+        "source": "b_dWjWFcd_8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El mago de Oz (Parte 1/3)",
+        "description": "Asi se hizo EL MAGO DE OZ - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Wy0xYXCft-A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El mago de Oz (Parte 2/3)",
+        "description": "Asi se hizo EL MAGO DE OZ - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "9aC02VklIjQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El mago de Oz (Parte 3/3)",
+        "description": "Asi se hizo EL MAGO DE OZ - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "74CwS7XkCwo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El mago de Oz (Subtitulado)",
+        "description": "Asi se hizo EL MAGO DE OZ - Narrado por ANGELA LANSBURY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "b_A2twyZevo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "FfpF8UUVTeM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "90s Re-Issue Trailer"
+      },
+      {
+        "source": "nk8pDLHf-a0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "85th Anniversary Spot"
+      },
+      {
+        "source": "QDZkGMyhSEE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Judy Garland 100 Years Over the Rainbow Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "b_dWjWFcd_8",
+        "title": "Making Of — El mago de Oz (Parte 1/3)",
+        "description": "Asi se hizo EL MAGO DE OZ - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Wy0xYXCft-A",
+        "title": "Making Of — El mago de Oz (Parte 2/3)",
+        "description": "Asi se hizo EL MAGO DE OZ - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "9aC02VklIjQ",
+        "title": "Making Of — El mago de Oz (Parte 3/3)",
+        "description": "Asi se hizo EL MAGO DE OZ - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "74CwS7XkCwo",
+        "title": "Making Of — El mago de Oz (Subtitulado)",
+        "description": "Asi se hizo EL MAGO DE OZ - Narrado por ANGELA LANSBURY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "b_A2twyZevo",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "FfpF8UUVTeM",
+        "title": "90s Re-Issue Trailer"
+      },
+      {
+        "ytId": "nk8pDLHf-a0",
+        "title": "85th Anniversary Spot"
+      },
+      {
+        "ytId": "QDZkGMyhSEE",
+        "title": "Judy Garland 100 Years Over the Rainbow Spot"
+      }
+    ]
+  }
+}

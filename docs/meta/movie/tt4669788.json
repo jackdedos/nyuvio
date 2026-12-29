@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt4669788",
+    "type": "movie",
+    "name": "Una cuestión de género",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eXbt9oUWzWAVVzxOb8HP1g8S9c.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iRl2k4TMhfESV2W3ygu3OmIVVwh.jpg",
+    "releaseInfo": "2018",
+    "description": "Biopic sobre la jueza del Tribunal Supremo de los EE. UU. Ruth Bader Ginsburg, la segunda mujer en la historia (tras Sandra Day O'Connor) que sirvió en este alto órgano judicial. Ginsburg fue nombrada para el alto tribunal en 1993 por el Presidente Bill Clinton. Ruth, junto a su marido el abogado Martin Ginsburg, cambió el curso de la historia con un singular caso sobre discriminación de género que abrió el camino para la igualdad en los Tribunales.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt4669788",
+    "trailers": [
+      {
+        "source": "A7WCJ5kEJTw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Una cuestión de género",
+        "description": "Asi se hizo UNA CUESTION DE GENERO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "UepKPBffPtM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Una cuestión de género - Trailer español (HD)"
+      },
+      {
+        "source": "6f9n_mDR3QE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "BgvBT-IO4lY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "28dHbIR_NB4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "A7WCJ5kEJTw",
+        "title": "Making Of — Una cuestión de género",
+        "description": "Asi se hizo UNA CUESTION DE GENERO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "UepKPBffPtM",
+        "title": "Una cuestión de género - Trailer español (HD)"
+      },
+      {
+        "ytId": "6f9n_mDR3QE",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "BgvBT-IO4lY",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "28dHbIR_NB4",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

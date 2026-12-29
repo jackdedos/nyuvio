@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt18925334",
+    "type": "movie",
+    "name": "Pearl",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/orYlKu8i5NRdbdhSXWg1cbRn3eB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fdzpbJ0xdyjMUY4DqN6cOpESA1X.jpg",
+    "releaseInfo": "2022",
+    "description": "Atrapada en la granja aislada de su familia, Pearl debe atender a su padre enfermo bajo la amarga y dominante vigilancia de su devota madre. Deseosa de una vida glamorosa como la que ha visto en las películas, las ambiciones, tentaciones y represiones de Pearl chocan.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt18925334",
+    "trailers": [
+      {
+        "source": "_rfc1w9wcKQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pearl",
+        "description": "Asi se hizo PEARL de Ti West (Making Of subtitulado al español)"
+      },
+      {
+        "source": "SWXwh4x9jRs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pearl  TRAILER ESPAÑOL CASTELLANO"
+      },
+      {
+        "source": "L5PW5r3pEOg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Lhmqr9csEFk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dance Number - Official Clip"
+      },
+      {
+        "source": "-UTIPS4Rnc4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip - David Corenswet"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_rfc1w9wcKQ",
+        "title": "Making Of — Pearl",
+        "description": "Asi se hizo PEARL de Ti West (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "SWXwh4x9jRs",
+        "title": "Pearl  TRAILER ESPAÑOL CASTELLANO"
+      },
+      {
+        "ytId": "L5PW5r3pEOg",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Lhmqr9csEFk",
+        "title": "Dance Number - Official Clip"
+      },
+      {
+        "ytId": "-UTIPS4Rnc4",
+        "title": "Official Clip - David Corenswet"
+      }
+    ]
+  }
+}

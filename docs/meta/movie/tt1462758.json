@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt1462758",
+    "type": "movie",
+    "name": "Buried (Enterrado)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ju2i7Is6T4d6u4abdgXsHYkcg2d.jpg",
+    "releaseInfo": "2010",
+    "description": "Después de ser secuestrado, Paul Conroy (Ryan Reynolds), contratista civil en Irak, se despierta enterrado vivo en un viejo ataúd de madera, sin más recursos que un teléfono móvil y un mechero. El teléfono podría ser el único medio que lo salvara de esa mortal pesadilla, pero la precariedad de la cobertura y la escasa batería parecen obstáculos insuperables en su lucha contra el tiempo: sólo dispone de 90 minutos para ser rescatado antes de que se le agote el oxígeno.",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1462758",
+    "trailers": [
+      {
+        "source": "2cNW-BI93b0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Buried (Enterrado)",
+        "description": "Asi se hizo BURIED (ENTERRADO) (Making Of en español)"
+      },
+      {
+        "source": "BR0AY08kb7M",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Buried (Enterrado) - Trailer final en español"
+      },
+      {
+        "source": "d8KBYAvYpO4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2cNW-BI93b0",
+        "title": "Making Of — Buried (Enterrado)",
+        "description": "Asi se hizo BURIED (ENTERRADO) (Making Of en español)"
+      },
+      {
+        "ytId": "BR0AY08kb7M",
+        "title": "Buried (Enterrado) - Trailer final en español"
+      },
+      {
+        "ytId": "d8KBYAvYpO4",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

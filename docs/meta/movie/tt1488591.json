@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt1488591",
+    "type": "movie",
+    "name": "El profesor Layton y la diva eterna",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wD5nTPmrWG0nzUbw1Smk6wAMdpt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aB80Rzlz0R9D1FzguFgwwnzZJqL.jpg",
+    "releaseInfo": "2009",
+    "description": "Adaptación anime de la saga de videojuegos del mismo nombre. El Profesor Layton y Luke reciben una invitación para asistir a la ópera de Londres enviada por la cantante Jenice Kaitly. Por lo visto, la mujer se encontró con una antigua amiga que había vuelto a convertirse en una niña pequeña y que le aseguraba que había encontrado una forma de conseguir la vida eterna.",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Misterio"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt1488591",
+    "trailers": [
+      {
+        "source": "VsqauMJfkng",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El profesor Layton y la diva eterna",
+        "description": "Asi se hizo EL PROFESOR LAYTON Y LA DIVA ETERNA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "2KLhbO0bxtc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "[Official Movie Trailer] Professor Layton and the Eternal Diva"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VsqauMJfkng",
+        "title": "Making Of — El profesor Layton y la diva eterna",
+        "description": "Asi se hizo EL PROFESOR LAYTON Y LA DIVA ETERNA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "2KLhbO0bxtc",
+        "title": "[Official Movie Trailer] Professor Layton and the Eternal Diva"
+      }
+    ]
+  }
+}

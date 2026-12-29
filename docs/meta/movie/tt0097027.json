@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0097027",
+    "type": "movie",
+    "name": "Corazones de hierro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b9Wdy0xkSgToQpPHMOQNrXt4fZw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/asg9dWAGNVjgztjOIhbaWQIYqrr.jpg",
+    "releaseInfo": "1989",
+    "description": "Durante la guerra de Vietnam, unos soldados americanos secuestran, violan y asesinan a una joven campesina inocente. El único soldado del pelotón que no ha participado en los hechos se siente, sin embargo, cómplice del crimen, y amenaza con denunciarlo a sus superiores. Por eso se convierte en el objetivo de sus propios compañeros, liderados por un psicopático sargento.  Basada en una historia real, aparecida en un periódico americano, la película reflexiona sobre el horror de la guerra y la vida de los combatientes, así como también de la propia naturaleza humana ante situaciones límite. La cinta se beneficia, además, de un inesperado duelo interpretativo entre el siempre espléndido Sean Penn y Michael J. Fox, en uno de los papeles más dramáticos de su carrera.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0097027",
+    "trailers": [
+      {
+        "source": "Cbc8iaSPJsk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Corazones de hierro",
+        "description": "Kitustrailers : CORAZONES DE HIERRO (Making Of Subtitulado en Español)"
+      },
+      {
+        "source": "2S5uKG0uCLo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Casualties of War (1989) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Cbc8iaSPJsk",
+        "title": "Making Of — Corazones de hierro",
+        "description": "Kitustrailers : CORAZONES DE HIERRO (Making Of Subtitulado en Español)"
+      },
+      {
+        "ytId": "2S5uKG0uCLo",
+        "title": "Casualties of War (1989) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

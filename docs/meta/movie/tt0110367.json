@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0110367",
+    "type": "movie",
+    "name": "Mujercitas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mN6LVgAQNegLZE2oxHf7ASXBiNZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lmMVUuu2hHX6qrpcusiuSGU8HaC.jpg",
+    "releaseInfo": "1994",
+    "description": "Con su marido en la guerra civil americana, Marmee se queda sola con sus cuatro hijas; sus “mujercitas”: Jo, un torbellino de energía; Meg, más formal; la frágil Beth y la romántica Amy. A medida que pasan los años, las hermanas comparten algunos de sus recuerdos más queridos y dolorosos, mientras Marmee y la tía March les orientan sobre cuestiones como la independencia, el amor y la importancia de la familia.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0110367",
+    "trailers": [
+      {
+        "source": "T-kbZwb5Sjc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mujercitas",
+        "description": "Asi se hizo MUJERCITAS 1994 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "sET83nlk1NU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "T-kbZwb5Sjc",
+        "title": "Making Of — Mujercitas",
+        "description": "Asi se hizo MUJERCITAS 1994 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "sET83nlk1NU",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

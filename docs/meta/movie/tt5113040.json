@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt5113040",
+    "type": "movie",
+    "name": "Mascotas 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dqGsG2uNV9JGgrfODbTafPUukci.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zDIievPXqjfjLogXFqnnopU0OkK.jpg",
+    "releaseInfo": "2019",
+    "description": "Los perros Duque y Max se acostumbran al nuevo miembro de la familia y a la vida en el campo mientras sus amigos sortean varias crisis en la ciudad.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt5113040",
+    "trailers": [
+      {
+        "source": "UQNcHlAORKM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mascotas 2",
+        "description": "Asi se hizo y Aprende a hacer cosas con MASCOTAS 2 (Subtitulado en español)"
+      },
+      {
+        "source": "Nj550d7hFME",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MASCOTAS 2 - Tráiler 4 (Universal Pictures) - HD"
+      },
+      {
+        "source": "oM4KG_ju9FE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MASCOTAS 2 - Tráiler 3 (Universal Pictures) - HD"
+      },
+      {
+        "source": "dFbLaUiBCdY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MASCOTAS 2 - Tráiler 2 (Universal Pictures) - HD"
+      },
+      {
+        "source": "nBe1-0XtcvQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MASCOTAS 2 - Tráiler 1 (Universal Pictures) - HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UQNcHlAORKM",
+        "title": "Making Of — Mascotas 2",
+        "description": "Asi se hizo y Aprende a hacer cosas con MASCOTAS 2 (Subtitulado en español)"
+      },
+      {
+        "ytId": "Nj550d7hFME",
+        "title": "MASCOTAS 2 - Tráiler 4 (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "oM4KG_ju9FE",
+        "title": "MASCOTAS 2 - Tráiler 3 (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "dFbLaUiBCdY",
+        "title": "MASCOTAS 2 - Tráiler 2 (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "nBe1-0XtcvQ",
+        "title": "MASCOTAS 2 - Tráiler 1 (Universal Pictures) - HD"
+      }
+    ]
+  }
+}

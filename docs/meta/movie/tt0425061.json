@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0425061",
+    "type": "movie",
+    "name": "Superagente 86 de película",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lKSOh8Sm0iFLeT5zmf2HyhBwfiF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u0yaNgikY92zkI0t3fiEGZP3UWq.jpg",
+    "releaseInfo": "2008",
+    "description": "Adaptación de la serie de televisión de los años 60 \"Superagente 86\" interpretada por Don Adams y Barbara Feldon. Steve Carell interpreta al despistado y atolondrado Superagente 86 de la agencia de inteligencia gubernamental CONTROL, que lucha contra las fuerzas del mal encarnadas en KAOS, la agencia rival. Dicho agente siempre va acompañado de su compañera, la agente 99.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0425061",
+    "trailers": [
+      {
+        "source": "G5t0wKp6ki4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Superagente 86 de película (Subtitulado)",
+        "description": "Asi se hizo SUPERAGENTE 86 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "6WlZEiIoaI8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Superagente 86 de película (Entrevistas)",
+        "description": "Asi se hizo SUPERAGENTE 86 (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "-fYuByCXniA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "_nra20yHxqA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "JGMsMhp7q0c",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original Theatrical Teaser"
+      },
+      {
+        "source": "Ir-NhVUt5zY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "High Stakes Spy Skills"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "G5t0wKp6ki4",
+        "title": "Making Of — Superagente 86 de película (Subtitulado)",
+        "description": "Asi se hizo SUPERAGENTE 86 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "6WlZEiIoaI8",
+        "title": "Making Of — Superagente 86 de película (Entrevistas)",
+        "description": "Asi se hizo SUPERAGENTE 86 (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "-fYuByCXniA",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "_nra20yHxqA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "JGMsMhp7q0c",
+        "title": "Original Theatrical Teaser"
+      },
+      {
+        "ytId": "Ir-NhVUt5zY",
+        "title": "High Stakes Spy Skills"
+      }
+    ]
+  }
+}

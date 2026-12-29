@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0057298",
+    "type": "movie",
+    "name": "El gran McLintock",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uP1DCqbdq9ZOzSPz809OhTELuF3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cPAabDXqphKbEa8uCNb4uqATGwP.jpg",
+    "releaseInfo": "1963",
+    "description": "El señor McLintock (John Wayne), un gran terrateniente gruñón pero generoso, recibe la visita de su esposa (Maureen O'Hara), una mujer de fuerte temperamento, que se fue a vivir a Nueva York, porque no podía soportar el estilo de vida de su marido.",
+    "genres": [
+      "Western",
+      "Comedia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0057298",
+    "trailers": [
+      {
+        "source": "9A_EhJKe67Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El gran McLintock",
+        "description": "Asi se hizo EL GRAN MACLINTOCK (Making Of subtitulado en español)"
+      },
+      {
+        "source": "8Cbh2UqXk-s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mclintock! - Trailer"
+      },
+      {
+        "source": "PSp-MqZN1wo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "McLintock! (1963) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9A_EhJKe67Q",
+        "title": "Making Of — El gran McLintock",
+        "description": "Asi se hizo EL GRAN MACLINTOCK (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "8Cbh2UqXk-s",
+        "title": "Mclintock! - Trailer"
+      },
+      {
+        "ytId": "PSp-MqZN1wo",
+        "title": "McLintock! (1963) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

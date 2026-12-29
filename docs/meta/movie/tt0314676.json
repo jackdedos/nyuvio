@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0314676",
+    "type": "movie",
+    "name": "El detective cantante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fayXWjEwSFd1jk81EflQsJOoNLE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hU74yMO9p7UzVvpfCl7rEqA4XPw.jpg",
+    "releaseInfo": "2003",
+    "description": "El escritor de novelas policiacas Dan Dark se encuentra postrado en la cama de un hospital con una tremenda psoriasis, ocupando su tiempo planificando un guión en su cabeza en el que un cínico investigador privado también es cantante en una banda. Su personaje poco a poco se verá implicado en la intriga de una investigación de una prostituta en Los Ángeles de los años cincuenta. Muy medicado, pronto la cabeza de Dan confundirá realidad y ficción.",
+    "genres": [
+      "Comedia",
+      "Música",
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "5.1",
+    "imdb_id": "tt0314676",
+    "trailers": [
+      {
+        "source": "sK4wvV41qHQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El detective cantante (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL DETECTIVE CANTANTE (Entrevistas + Detras de las cámaras con DOBLAJE al español)"
+      },
+      {
+        "source": "wRbWvJqOc24",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sK4wvV41qHQ",
+        "title": "Making Of — El detective cantante (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL DETECTIVE CANTANTE (Entrevistas + Detras de las cámaras con DOBLAJE al español)"
+      },
+      {
+        "ytId": "wRbWvJqOc24",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

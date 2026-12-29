@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2400463",
+    "type": "movie",
+    "name": "La invitación",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u8Wl9AFc5HlziMjoiR2SiqtCcDq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/UT0FaX3djSmvphvDopomPNWXIQ.jpg",
+    "releaseInfo": "2016",
+    "description": "Will y Eden perdieron a su hijo años atrás. La tragedia afectó su relación de forma irreversible, hasta el punto de que ella desapareció de la noche a la mañana. Un día, Eden regresa a la ciudad; se ha vuelto a casar y en ella parece haber cambiado algo, convirtiéndola en una presencia inquietante e irreconocible incluso para Will.",
+    "genres": [
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt2400463",
+    "trailers": [
+      {
+        "source": "ZQsY13UmrO0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La invitación",
+        "description": "Asi se hizo LA INVITACION (2015) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6AoDnFGrWxM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA INVITACIÓN (Trailer español)"
+      },
+      {
+        "source": "wcFaLtnx43w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE INVITATION [Trailer] In theaters & On Demand 4/8!"
+      },
+      {
+        "source": "ul7kA785jdQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "THE INVITATION [Teaser] In theaters & On Demand 4/8!"
+      },
+      {
+        "source": "v_Qun742Ebw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "THE INVITATION [Clip] Bars on the Windows - In theaters and On Demand 4/8!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZQsY13UmrO0",
+        "title": "Making Of — La invitación",
+        "description": "Asi se hizo LA INVITACION (2015) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6AoDnFGrWxM",
+        "title": "LA INVITACIÓN (Trailer español)"
+      },
+      {
+        "ytId": "wcFaLtnx43w",
+        "title": "THE INVITATION [Trailer] In theaters & On Demand 4/8!"
+      },
+      {
+        "ytId": "ul7kA785jdQ",
+        "title": "THE INVITATION [Teaser] In theaters & On Demand 4/8!"
+      },
+      {
+        "ytId": "v_Qun742Ebw",
+        "title": "THE INVITATION [Clip] Bars on the Windows - In theaters and On Demand 4/8!"
+      }
+    ]
+  }
+}

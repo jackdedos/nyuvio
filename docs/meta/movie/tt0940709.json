@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0940709",
+    "type": "movie",
+    "name": "CJ7",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vTTBbhYB8C8BZb1xRFNEAJVNT3R.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7y0ol1zsvs0GbYR0BdTvWdOIDHo.jpg",
+    "releaseInfo": "2008",
+    "description": "Ti es un padre que, al no tener dinero para comprarle juguetes a su hijo, se acerca al vertedero a ver si encuentra algo decente y en buen estado. Finalmente, se lleva un juguete, que resulta ser un objeto alienígena.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Familia",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0940709",
+    "trailers": [
+      {
+        "source": "8H2ro2_CBnM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — CJ7",
+        "description": "Asi se hizo CJ7 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "pMELrGHqKSo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "CJ7 - Trailer"
+      },
+      {
+        "source": "UzhA3cBTmpU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "CJ7 (2008) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8H2ro2_CBnM",
+        "title": "Making Of — CJ7",
+        "description": "Asi se hizo CJ7 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "pMELrGHqKSo",
+        "title": "CJ7 - Trailer"
+      },
+      {
+        "ytId": "UzhA3cBTmpU",
+        "title": "CJ7 (2008) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt1446483",
+    "type": "movie",
+    "name": "Luna caliente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ny3YpezC0xgxN4mr7CG9yWRkWwo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ArGsN1btpIKcnachfd8hAYmCKfR.jpg",
+    "releaseInfo": "2009",
+    "description": "Un poeta (Eduard Fernández) autoexiliado de la España franquista regresa a España coincidiendo con el proceso de Burgos, en otoño de 1970, en el que se enjuicia a varias personas relacionadas con la banda terrorista ETA. El poeta visitará a un opositor político, uno de los miembros de la resistencia, y se sentirá inmediatamente atraído por su joven hija (Thaïs Blume)... Adaptación libre de la novela del argentino Mempo Giardinelli. (FILMAFFINITY)",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "4.7",
+    "imdb_id": "tt1446483",
+    "trailers": [
+      {
+        "source": "oJmFKT7nEhQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Luna caliente",
+        "description": "Asi se hizo LUNA CALIENTE"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oJmFKT7nEhQ",
+        "title": "Making Of — Luna caliente",
+        "description": "Asi se hizo LUNA CALIENTE"
+      }
+    ]
+  }
+}

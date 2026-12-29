@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0062952",
+    "type": "movie",
+    "name": "Rostros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jWxJaFkn2qUblUKniC0yUqIzvso.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wVpZAFqzcXKlHw3Dx85EpnG9vvW.jpg",
+    "releaseInfo": "1968",
+    "description": "Richard Forst, un hombre de negocios de mediana edad y casado, tiene una aventura con una joven llamada Jeannie Rapp, y acto seguido le pide el divorcio a su mujer, María. Después de que Richard se haya ido de casa para irse con Jeannie, María conoce a un tipo en un bar y pasa la noche con él. A la mañana siguiente, Richard vuelve a su casa...",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0062952",
+    "trailers": [
+      {
+        "source": "YbcxWAQmVIU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rostros (Entrevistas)",
+        "description": "Asi se hizo FACES (ROSTROS) de John Cassavetes (Entrevista a AL RUBAN. Subtitulada)"
+      },
+      {
+        "source": "l_53iJ6JF68",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Faces (Dir. John Cassavetes, 1968) [TRAILER]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YbcxWAQmVIU",
+        "title": "Making Of — Rostros (Entrevistas)",
+        "description": "Asi se hizo FACES (ROSTROS) de John Cassavetes (Entrevista a AL RUBAN. Subtitulada)"
+      },
+      {
+        "ytId": "l_53iJ6JF68",
+        "title": "Faces (Dir. John Cassavetes, 1968) [TRAILER]"
+      }
+    ]
+  }
+}

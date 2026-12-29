@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt0119605",
+    "type": "movie",
+    "name": "Mamá es boba",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jkzvL5G3XKDcDZToV3nYkgU7dco.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/q0FErtC8WpqQWeXEZcGJkrv24Zk.jpg",
+    "releaseInfo": "1997",
+    "description": "Palencia, España, a finales de los años noventa. Mientras Gema y Toribio, que viven en su propia nube de precaria felicidad, sonríen siempre estúpidamente como si tuvieran que disculparse por algo que en realidad no han hecho, su pequeño hijo Martín sufre, cada día en el colegio, un calvario insoportable, trágico pero también cómico, del que ellos, una pareja de simplones soñadores, no son conscientes.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "4.5",
+    "imdb_id": "tt0119605",
+    "trailers": [
+      {
+        "source": "k81CQ1no3eo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mamá es boba (Entrevistas)",
+        "description": "Asi se hizo MAMA ES BOBA (Entrevistas)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "k81CQ1no3eo",
+        "title": "Making Of — Mamá es boba (Entrevistas)",
+        "description": "Asi se hizo MAMA ES BOBA (Entrevistas)"
+      }
+    ]
+  }
+}

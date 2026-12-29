@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt9786512",
+    "type": "movie",
+    "name": "Adiós",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tzr7XZNEq6zwgBVQzrrEHieOUI2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h0XmnSBcXD6hBaJdOp5Yrd0QOjy.jpg",
+    "releaseInfo": "2019",
+    "description": "Sevilla, España. Juan Santos, un delincuente de poca monta que cumple condena, sale de prisión por un día para celebrar con Triana, su mujer, la primera comunión de su hija Estrella.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt9786512",
+    "trailers": [
+      {
+        "source": "4zM3caqRlEQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Adiós",
+        "description": "Asi se hizo ADIÓS con Mario Casas (Making Of en castellano)"
+      },
+      {
+        "source": "9XEEQtH81H8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial"
+      },
+      {
+        "source": "OhrOZ_Rcjjw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4zM3caqRlEQ",
+        "title": "Making Of — Adiós",
+        "description": "Asi se hizo ADIÓS con Mario Casas (Making Of en castellano)"
+      },
+      {
+        "ytId": "9XEEQtH81H8",
+        "title": "Tráiler oficial"
+      },
+      {
+        "ytId": "OhrOZ_Rcjjw",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

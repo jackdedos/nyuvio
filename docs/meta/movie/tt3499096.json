@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt3499096",
+    "type": "movie",
+    "name": "El héroe de Berlín",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dBwAaSpLJ2m5UhD0ob2mDqlM7RE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eWUJTW9HFDmlIACchS6Ohnk5Aom.jpg",
+    "releaseInfo": "2016",
+    "description": "Narra la historia del mítico atleta Jesse Owens, el coloso de la velocidad que saltó a la fama en los Juegos Olímpicos de Berlín de 1936, cuando dejó al mundo boquiabierto con sus espectaculares marcas que echaron por tierra la teoría de Hitler sobre la supremacía de la raza aria.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt3499096",
+    "trailers": [
+      {
+        "source": "Jc2bC5A1ogc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El héroe de Berlín (Entrevistas)",
+        "description": "Asi se hizo EL HEROE DE BERLIN (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "qzDi9GwIr0w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El héroe de Berlín - Trailer español"
+      },
+      {
+        "source": "UZTexap1KtU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RACE - Official Trailer [HD] - In Theaters February 19"
+      },
+      {
+        "source": "OIUAx0BargE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RACE - Official Trailer [HD] - In Theaters February 19"
+      },
+      {
+        "source": "Ho9KA_JF0sE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RACE - Official Trailer - In Theaters February 19, 2016"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Jc2bC5A1ogc",
+        "title": "Making Of — El héroe de Berlín (Entrevistas)",
+        "description": "Asi se hizo EL HEROE DE BERLIN (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "qzDi9GwIr0w",
+        "title": "El héroe de Berlín - Trailer español"
+      },
+      {
+        "ytId": "UZTexap1KtU",
+        "title": "RACE - Official Trailer [HD] - In Theaters February 19"
+      },
+      {
+        "ytId": "OIUAx0BargE",
+        "title": "RACE - Official Trailer [HD] - In Theaters February 19"
+      },
+      {
+        "ytId": "Ho9KA_JF0sE",
+        "title": "RACE - Official Trailer - In Theaters February 19, 2016"
+      }
+    ]
+  }
+}

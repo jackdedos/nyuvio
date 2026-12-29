@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0242445",
+    "type": "movie",
+    "name": "Herida abierta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zMVZg2YjZPcReT3My43w3e1ooUw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4oYN6hr7AjMhmgaZ0tWjVOkfX75.jpg",
+    "releaseInfo": "2001",
+    "description": "Tras salvar al vicepresidente de los Estados Unidos de un intento de rapto a costa de protagonizar un espectacular tiroteo y de terminar lanzándose al río con el político, el policía de Detroit Orin Boyd es destinado al peor distrito de la ciudad. Pronto descubrirá una red de agentes corruptos que se dedican a traficar con la droga que decomisan. Irónicamente, para detenerlos sólo podrá confiar en Latrell Walker, un gánster que tiene sus propios motivos.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0242445",
+    "trailers": [
+      {
+        "source": "xmbgXc7edqk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Herida abierta (Subtitulado)",
+        "description": "Asi se hizo HERIDA ABIERTA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "wsT5JZCx8Ig",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Herida abierta (Diario de rodaje)",
+        "description": "Diario de rodaje de HERIDA ABIERTA (Subtitulado al español)"
+      },
+      {
+        "source": "ZYvSK-xBAMU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Exit Wounds - Trailer"
+      },
+      {
+        "source": "fSb0HVnJf-M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cop Fights In Therapy"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xmbgXc7edqk",
+        "title": "Making Of — Herida abierta (Subtitulado)",
+        "description": "Asi se hizo HERIDA ABIERTA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "wsT5JZCx8Ig",
+        "title": "Making Of — Herida abierta (Diario de rodaje)",
+        "description": "Diario de rodaje de HERIDA ABIERTA (Subtitulado al español)"
+      },
+      {
+        "ytId": "ZYvSK-xBAMU",
+        "title": "Exit Wounds - Trailer"
+      },
+      {
+        "ytId": "fSb0HVnJf-M",
+        "title": "Cop Fights In Therapy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0452608",
+    "type": "movie",
+    "name": "Death Race: La carrera de la muerte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bPvd43SWgCh6AED73XRsFoBVPwi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5mbFEJStH59cNFcF7VkRgsSxMqK.jpg",
+    "releaseInfo": "2008",
+    "description": "En un futuro próximo. Una penitenciaría atestada de presos inspiró a los carceleros para crear un pasatiempo tan cruel como lucrativo. Presos capaces de todo, un público global hambriento de violencia televisada y un ruedo espectacular se unen en DEATH RACE. El tricampeón de velocidad Jensen Ames (Jason Statham) es todo un experto a la hora de sobrevivir en el desértico paisaje en el que se ha convertido el país. Cree haber cambiado de vida, pero el ex convicto es acusado de un terrible crimen que no ha cometido. La directora de Terminal Island (Joan Allen) le obliga a ponerse la máscara de Frankenstein, un favorito del público al que parece imposible matar, y le da dos opciones: competir o pudrirse en una celda. Con el rostro escondido detrás de la máscara metálica, el preso deberá sobrevivir a los tres días más terribles de su vida, enfrentándose a los peores criminales procedentes de las cárceles más duras del país si quiere salir libre.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0452608",
+    "trailers": [
+      {
+        "source": "6wqxBMABBd4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Death Race: La carrera de la muerte",
+        "description": "Asi se hizo DEATH RACE : LA CARRERA DE LA MUERTE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Gv19dbjcC-k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "DEATH RACE: LA CARRERA DE LA MUERTE - Trailer Español HD"
+      },
+      {
+        "source": "k3haaW1sBSU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jenson's First Monster Race"
+      },
+      {
+        "source": "3O6Y3WtaBvE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Ultimate Race for a Prison Escape - Extended Preview"
+      },
+      {
+        "source": "pZBcVl5so4M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jason Statham's Full Battle with the Dreadnought"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6wqxBMABBd4",
+        "title": "Making Of — Death Race: La carrera de la muerte",
+        "description": "Asi se hizo DEATH RACE : LA CARRERA DE LA MUERTE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Gv19dbjcC-k",
+        "title": "DEATH RACE: LA CARRERA DE LA MUERTE - Trailer Español HD"
+      },
+      {
+        "ytId": "k3haaW1sBSU",
+        "title": "Jenson's First Monster Race"
+      },
+      {
+        "ytId": "3O6Y3WtaBvE",
+        "title": "The Ultimate Race for a Prison Escape - Extended Preview"
+      },
+      {
+        "ytId": "pZBcVl5so4M",
+        "title": "Jason Statham's Full Battle with the Dreadnought"
+      }
+    ]
+  }
+}

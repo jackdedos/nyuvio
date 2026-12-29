@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1355644",
+    "type": "movie",
+    "name": "Passengers",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iLMtX4MGl8WjKCPfMgCdDuceOth.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gHz4ZQytRs8YGrqFMwB3Vrr8pig.jpg",
+    "releaseInfo": "2016",
+    "description": "Una nave espacial, que viaja a un planeta lejano transportando a miles de personas, tiene una avería en una de las cápsulas de hibernación tras el impacto con un gran meteorito. Como resultado, un pasajero se despierta noventa años antes del final del viaje.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1355644",
+    "trailers": [
+      {
+        "source": "j5GEpgPglgI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Passengers",
+        "description": "Asi se hizo PASSENGERS (2016) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "8JuGv5xI52w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PASSENGERS. Tráiler Oficial en español HD. Ya en cines."
+      },
+      {
+        "source": "sipflRaq2vg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "PASSENGERS - Official \"Event\" Trailer (In Theaters Wednesday)"
+      },
+      {
+        "source": "7BWWWQzTpNU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "PASSENGERS - Official Trailer (HD)"
+      },
+      {
+        "source": "8Up53jOaS-k",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "PASSENGERS - SOS (In Theaters Wednesday)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "j5GEpgPglgI",
+        "title": "Making Of — Passengers",
+        "description": "Asi se hizo PASSENGERS (2016) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "8JuGv5xI52w",
+        "title": "PASSENGERS. Tráiler Oficial en español HD. Ya en cines."
+      },
+      {
+        "ytId": "sipflRaq2vg",
+        "title": "PASSENGERS - Official \"Event\" Trailer (In Theaters Wednesday)"
+      },
+      {
+        "ytId": "7BWWWQzTpNU",
+        "title": "PASSENGERS - Official Trailer (HD)"
+      },
+      {
+        "ytId": "8Up53jOaS-k",
+        "title": "PASSENGERS - SOS (In Theaters Wednesday)"
+      }
+    ]
+  }
+}

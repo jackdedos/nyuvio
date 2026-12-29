@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt1401152",
+    "type": "movie",
+    "name": "Sin identidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uEzoH65RjqPYBcpSFu4gLstNoo5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f2d419xzKDbtVpToJorTxlKMvgQ.jpg",
+    "releaseInfo": "2011",
+    "description": "El Dr. Martin Harris (Liam Neeson) tiene un accidente de coche en Berlín. Al despertar descubre que, de repente, su mujer (January Jones) no le reconoce y que otro hombre (Aidan Quinn) ha adquirido su identidad. Las autoridades le ignoran porque no le creen y unos asesinos le persiguen. Martin se encuentra solo y cansado y se ve obligado a huir. Sin nadie a quien acudir, en un país desconocido, Martin le pide ayuda a una reticente desconocida (Diana Kruger) al sumergirse en un terrible misterio que le hará dudar de su cordura y de su identidad. ¿Hasta dónde estará dispuesto a llegar para descubrir la verdad?.",
+    "genres": [
+      "Acción",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1401152",
+    "trailers": [
+      {
+        "source": "NOeTeUyi4aM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sin identidad (Featurette)",
+        "description": "Asi se hizo SIN IDENTIDAD (2011) (Featurette subtitulada en español)"
+      },
+      {
+        "source": "Ei3OCEhAiLE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Sin identidad - Trailer en español"
+      },
+      {
+        "source": "vSXUgkCjdBM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Unknown - Trailer"
+      },
+      {
+        "source": "lQj-Xzr29VM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Unknown Official Trailer #1 - (2011) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NOeTeUyi4aM",
+        "title": "Making Of — Sin identidad (Featurette)",
+        "description": "Asi se hizo SIN IDENTIDAD (2011) (Featurette subtitulada en español)"
+      },
+      {
+        "ytId": "Ei3OCEhAiLE",
+        "title": "Sin identidad - Trailer en español"
+      },
+      {
+        "ytId": "vSXUgkCjdBM",
+        "title": "Unknown - Trailer"
+      },
+      {
+        "ytId": "lQj-Xzr29VM",
+        "title": "Unknown Official Trailer #1 - (2011) HD"
+      }
+    ]
+  }
+}

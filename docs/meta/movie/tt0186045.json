@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0186045",
+    "type": "movie",
+    "name": "Todos la querían muerta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pPbZ8uRq0NhMGn5aMdiCZjeo1Q0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a7dYlan85gcc8fyMGpPQugsTFXd.jpg",
+    "releaseInfo": "2000",
+    "description": "La muerte, aparentemente accidental, de Mona Dearley, no resulta tan evidente para el comisario Rash. De sus pesquisas deduce que la mujer no era muy querida entre sus vecinos. Reza su leyenda: Un asesinato. 460 sospechosos. No es tanto saber \"quién lo hizo\".. sino \"quién no lo hizo\".",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0186045",
+    "trailers": [
+      {
+        "source": "D0X_r9BOo5Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Todos la querían muerta",
+        "description": "Asi se hizo TODOS LA QUERIAN MUERTA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "spkXO4-iQgE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Drowning Mona (Theatrical Trailer)"
+      },
+      {
+        "source": "WUapG9Ma3uw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Drowning Mona (2000) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "D0X_r9BOo5Q",
+        "title": "Making Of — Todos la querían muerta",
+        "description": "Asi se hizo TODOS LA QUERIAN MUERTA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "spkXO4-iQgE",
+        "title": "Drowning Mona (Theatrical Trailer)"
+      },
+      {
+        "ytId": "WUapG9Ma3uw",
+        "title": "Drowning Mona (2000) Trailer"
+      }
+    ]
+  }
+}

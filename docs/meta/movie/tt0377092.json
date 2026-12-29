@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0377092",
+    "type": "movie",
+    "name": "Chicas malas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fVHCoj809sonJJDvOF9hqCVZPRx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nP3y0TkR6XniFs9J53qQkg4Bnnk.jpg",
+    "releaseInfo": "2004",
+    "description": "Una joven adolescente, Cady, acostumbrada a vivir en África con sus padres, zoólogos, se encuentra una nueva jungla cuando se muda a Illinois. Allí acude a la escuela pública, donde se enamorará del ex-novio de la chica más popular del colegio. Las chicas comenzarán a hacer la vida imposible a Cady, y ésta no tendrá otro remedio que usar sus mismas tácticas para mantenerse a flote.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0377092",
+    "trailers": [
+      {
+        "source": "L3M4cXIgcLM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Chicas malas",
+        "description": "Asi se hizo CHICAS MALAS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "i56p4yA70Qs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Chicas Pesadas - Jingle Bell Rock"
+      },
+      {
+        "source": "EMzEmGfTuM4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "Ar5u4T15e6U",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom's Big Screen Classics: 20th Anniversary"
+      },
+      {
+        "source": "99JUI_DnTFs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cady Wins The Mathletes State Championship"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "L3M4cXIgcLM",
+        "title": "Making Of — Chicas malas",
+        "description": "Asi se hizo CHICAS MALAS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "i56p4yA70Qs",
+        "title": "Chicas Pesadas - Jingle Bell Rock"
+      },
+      {
+        "ytId": "EMzEmGfTuM4",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "Ar5u4T15e6U",
+        "title": "Fathom's Big Screen Classics: 20th Anniversary"
+      },
+      {
+        "ytId": "99JUI_DnTFs",
+        "title": "Cady Wins The Mathletes State Championship"
+      }
+    ]
+  }
+}

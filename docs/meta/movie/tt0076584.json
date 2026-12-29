@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0076584",
+    "type": "movie",
+    "name": "Aquel maldito tren blindado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bJvgfNqhwrE7BUjAh8ZXQfF2JEj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jGUjRAKKjtN46GsJsGJhSO5PIrS.jpg",
+    "releaseInfo": "1978",
+    "description": "Segunda Guerra Mundial (1939-1945). Un grupo de soldados americanos son arrestados tras matar por accidente a unos compatriotas. Aprovechando un ataque alemán, logran escapar mientras son trasladados. En 2009, Quentin Tarantino estrenó una película (Malditos bastardos) que recoge su título americano, \"Inglorious Bastards\", a modo de homenaje, si bien la trama y las situaciones son totalmente diferentes.",
+    "genres": [
+      "Acción",
+      "Bélica",
+      "Aventura"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0076584",
+    "trailers": [
+      {
+        "source": "54030iMMH0Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Aquel maldito tren blindado (Parte 1/2)",
+        "description": "Asi se hizo AQUEL MALDITO TREN BLINDADO (INGLORIOUS BASTARDS) Parte 1/2 (Making Of subt. al español)"
+      },
+      {
+        "source": "9NyE9ZwEWiU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Aquel maldito tren blindado (Parte 2/2)",
+        "description": "Asi se hizo AQUEL MALDITO TREN BLINDADO (INGLORIOUS BASTARDS) Parte 2/2 (Making Of subt. al español)"
+      },
+      {
+        "source": "qH2PeTVIpfs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Inglorious Bastards (1978) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "54030iMMH0Q",
+        "title": "Making Of — Aquel maldito tren blindado (Parte 1/2)",
+        "description": "Asi se hizo AQUEL MALDITO TREN BLINDADO (INGLORIOUS BASTARDS) Parte 1/2 (Making Of subt. al español)"
+      },
+      {
+        "ytId": "9NyE9ZwEWiU",
+        "title": "Making Of — Aquel maldito tren blindado (Parte 2/2)",
+        "description": "Asi se hizo AQUEL MALDITO TREN BLINDADO (INGLORIOUS BASTARDS) Parte 2/2 (Making Of subt. al español)"
+      },
+      {
+        "ytId": "qH2PeTVIpfs",
+        "title": "The Inglorious Bastards (1978) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

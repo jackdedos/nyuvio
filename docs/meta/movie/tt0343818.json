@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0343818",
+    "type": "movie",
+    "name": "Yo, robot",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u0tUxQQxrbKX3GIfsCYeHrrYPzV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jpFcZH2eyh6gcoxCa637TrGe4bT.jpg",
+    "releaseInfo": "2004",
+    "description": "En el año 2035, los robots son unos dispositivos que usamos todos los días y en quienes confiamos, excepto un detective paranoico, investigando lo que solo él cree que es un crimen perpetrado por un robot. El caso lo lleva a descubrir algo aún peor que amenaza la raza humana.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0343818",
+    "trailers": [
+      {
+        "source": "ehqSFcdm750",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Yo, robot",
+        "description": "Asi se hizo YO ROBOT (Making Of subtitulado al español)"
+      },
+      {
+        "source": "xR3TT0nSORc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Yo robot Trailer Español"
+      },
+      {
+        "source": "ry1N9lrzt7A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "15th Anniversary Trailer"
+      },
+      {
+        "source": "J1NZJXo-Lso",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "I, Robot (2004) Trailer"
+      },
+      {
+        "source": "IfX5bUDQJVg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "I, Robot (2003) Original theatrical Teaser #1 [4K] [FTD-766]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ehqSFcdm750",
+        "title": "Making Of — Yo, robot",
+        "description": "Asi se hizo YO ROBOT (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "xR3TT0nSORc",
+        "title": "Yo robot Trailer Español"
+      },
+      {
+        "ytId": "ry1N9lrzt7A",
+        "title": "15th Anniversary Trailer"
+      },
+      {
+        "ytId": "J1NZJXo-Lso",
+        "title": "I, Robot (2004) Trailer"
+      },
+      {
+        "ytId": "IfX5bUDQJVg",
+        "title": "I, Robot (2003) Original theatrical Teaser #1 [4K] [FTD-766]"
+      }
+    ]
+  }
+}

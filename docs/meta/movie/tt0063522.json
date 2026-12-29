@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0063522",
+    "type": "movie",
+    "name": "La semilla del diablo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1PbbUmtP8SnGRCTvTzqfj5aj0xK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qszuXKhzYR24oRpsmh7eZaPbvL8.jpg",
+    "releaseInfo": "1968",
+    "description": "Una joven pareja, Rosemary y Guy, se muda a un infame edificio de apartamentos de Nueva York, conocido por aterradoras leyendas y misteriosos sucesos, con el propósito de formar una familia.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0063522",
+    "trailers": [
+      {
+        "source": "AoI42Ozpqww",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La semilla del diablo",
+        "description": "Asi se hizo LA SEMILLA DEL DIABLO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "pwLKIcB0zDw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "50th Anniversary Edition Trailer"
+      },
+      {
+        "source": "1r-5ODZxghc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Party Planning\" Clip"
+      },
+      {
+        "source": "gR1RjWHmZRU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Scrabble\" Clip"
+      },
+      {
+        "source": "yJ7cpxfTadQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Patsy Kelly in Rosemary's Baby"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AoI42Ozpqww",
+        "title": "Making Of — La semilla del diablo",
+        "description": "Asi se hizo LA SEMILLA DEL DIABLO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "pwLKIcB0zDw",
+        "title": "50th Anniversary Edition Trailer"
+      },
+      {
+        "ytId": "1r-5ODZxghc",
+        "title": "\"Party Planning\" Clip"
+      },
+      {
+        "ytId": "gR1RjWHmZRU",
+        "title": "\"Scrabble\" Clip"
+      },
+      {
+        "ytId": "yJ7cpxfTadQ",
+        "title": "Patsy Kelly in Rosemary's Baby"
+      }
+    ]
+  }
+}

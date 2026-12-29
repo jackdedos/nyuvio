@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0033563",
+    "type": "movie",
+    "name": "Dumbo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xXBX2G5dc2WUZslcWuAXYKvYKoI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eEKpOowAkVAF3sKJKqY2h4h12GV.jpg",
+    "releaseInfo": "1941",
+    "description": "Las cigüeñas llegan, como todos los años, hasta un pintoresco circo para repartir los bebés a sus respectivas mamás. La señora Dumbo, una elefanta, descubre que su bebé tiene unas orejas enormes; todas sus compañeras se ríen de él, pero la señora Dumbo lo defiende siempre, hasta el punto de ser encerrada por enfrentarse a todo aquel que se mofe de su retoño. El pequeño Dumbo, maltratado y ridiculizado por todos sus compañeros, sólo cuenta con la ayuda de un minúsculo ratoncito llamado Timothy, que decide hacer de él una estrella del circo.",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0033563",
+    "trailers": [
+      {
+        "source": "rc_xOFuHRA0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dumbo",
+        "description": "Asi se hizo DUMBO de WALT DISNEY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "sie0ataCDHg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Dumbo 1941 -   Trailer español"
+      },
+      {
+        "source": "GPY-g86tcS4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "DVD Trailer"
+      },
+      {
+        "source": "s7EVIayqgHg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Reissue Trailer"
+      },
+      {
+        "source": "OFNRmu2xRKU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rc_xOFuHRA0",
+        "title": "Making Of — Dumbo",
+        "description": "Asi se hizo DUMBO de WALT DISNEY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "sie0ataCDHg",
+        "title": "Dumbo 1941 -   Trailer español"
+      },
+      {
+        "ytId": "GPY-g86tcS4",
+        "title": "DVD Trailer"
+      },
+      {
+        "ytId": "s7EVIayqgHg",
+        "title": "Reissue Trailer"
+      },
+      {
+        "ytId": "OFNRmu2xRKU",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

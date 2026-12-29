@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0775539",
+    "type": "movie",
+    "name": "Stomp the Yard: Ritmo salvaje",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xoNkCaqnBmy6G6C6PhOGka9EDst.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8QBkWWXiOvNZdPbvzR8j0amw4Yy.jpg",
+    "releaseInfo": "2007",
+    "description": "Cuando DJ, un joven con problemas de Los Ángeles, se traslada a Atlanta, Georgia, a asistir a la universidad Truth, descubre el “stepping”, el antiguo estilo de baile que se practicaba tradicionalmente en las fraternidades afroamericanas, donde los equipos exhiben complejos movimientos y crean sonidos rítmicos utilizando sus cuerpos. El talento natural de DJ y los movimientos inspirados en el hip hop rápidamente le colocan en medio de una fiera rivalidad entre dos fraternidades, donde el ganador se determinará en un estadio hasta arriba de gente ansiosa por ver el campeonato anual de stepping. Pero antes de poder ayudar a sus compañeros DJ deberá empezar a descubrirse a sí mismo, a luchar contra sus propios demonios y a aprender el verdadero significado de la hermandad...",
+    "genres": [
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0775539",
+    "trailers": [
+      {
+        "source": "pNxS0B5EU0c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Stomp the Yard: Ritmo salvaje",
+        "description": "Asi se hizo STOMP THE YARD (RITMO SALVAJE) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "jA6RTM9NE8s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "eT0foeL5OPQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Unforgettable First Kiss"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pNxS0B5EU0c",
+        "title": "Making Of — Stomp the Yard: Ritmo salvaje",
+        "description": "Asi se hizo STOMP THE YARD (RITMO SALVAJE) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "jA6RTM9NE8s",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "eT0foeL5OPQ",
+        "title": "The Unforgettable First Kiss"
+      }
+    ]
+  }
+}

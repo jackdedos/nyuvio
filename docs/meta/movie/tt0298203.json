@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0298203",
+    "type": "movie",
+    "name": "8 millas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bRSMRkf06aUeZcmr5Cyxuv5vk4T.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jNG7pl0DkN1nzxnbZj4MCGf2VEG.jpg",
+    "releaseInfo": "2002",
+    "description": "La película narra la historia de Jimmy Smith Jr. (Eminem), un joven rapero que vive en un barrio pobre de Detroit y que sueña con triunfar en el mundo de la música. Jimmy tiene que enfrentarse a varios problemas, como su trabajo precario, su relación con su madre alcohólica y su hija pequeña, su novia infiel y sus rivales en el rap. Jimmy participa en unas batallas de rap donde tiene que demostrar su talento y su ingenio frente a otros raperos. Su objetivo es ganar el concurso que se celebra en el club 8 Mile, el límite entre el barrio blanco y el negro, y así conseguir el respeto y la fama que desea.",
+    "genres": [
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0298203",
+    "trailers": [
+      {
+        "source": "nMBpQ_ry39c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 8 millas",
+        "description": "Asi se hizo 8 MILLAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "QOxVKvfex1E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "8 Millas - Trailer"
+      },
+      {
+        "source": "awv90meEQSs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Eminem Proves He Can Rap"
+      },
+      {
+        "source": "Ge81HrOjuAg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Eminem's Food Truck Rap Battle"
+      },
+      {
+        "source": "xh1ROLEDyP4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Eminem's Final Rap Battles"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nMBpQ_ry39c",
+        "title": "Making Of — 8 millas",
+        "description": "Asi se hizo 8 MILLAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "QOxVKvfex1E",
+        "title": "8 Millas - Trailer"
+      },
+      {
+        "ytId": "awv90meEQSs",
+        "title": "Eminem Proves He Can Rap"
+      },
+      {
+        "ytId": "Ge81HrOjuAg",
+        "title": "Eminem's Food Truck Rap Battle"
+      },
+      {
+        "ytId": "xh1ROLEDyP4",
+        "title": "Eminem's Final Rap Battles"
+      }
+    ]
+  }
+}

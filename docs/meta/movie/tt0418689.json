@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0418689",
+    "type": "movie",
+    "name": "Banderas de nuestros padres",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bfRxWQh9cxl1xRBhqeUElKAJf2V.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vscsDExaKK0oKqrYBze9Tm2oitf.jpg",
+    "releaseInfo": "2006",
+    "description": "Segunda Guerra Mundial (1939-1945). La batalla de Iwo Jima (1945), el episodio más cruento de la guerra del Pacífico, quedó inmortalizada en la foto de unos soldados que izaban una bandera norteamericana. El objetivo de esta batalla era la toma de un islote insignificante, pero de gran valor estratégico, pues desde allí los japoneses defendían su territorio. En la contienda cayeron más de 20.000 japoneses y 7.000 estadounidenses. Mientras tanto, en los Estados Unidos la célebre foto en la que seis soldados izaban la bandera americana fue un instrumento propagandístico para conseguir fondos que permitieran seguir sufragando los gastos de la guerra. El mismo año el propio Eastwood dirigió \"Cartas desde Iwo Jima\", que narra la misma batalla desde el punto de vista japonés.",
+    "genres": [
+      "Bélica",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0418689",
+    "trailers": [
+      {
+        "source": "7wNx_mpdqWw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Banderas de nuestros padres",
+        "description": "Asi se hizo BANDERAS DE NUESTROS PADRES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "XK7ZGi7td2s",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Banderas de nuestros padres Trailer"
+      },
+      {
+        "source": "2GdDPaT2nEo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "JoOZjSHYsro",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "lvbSsLrF4ts",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Brutal Battle Of Iwo Jima"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7wNx_mpdqWw",
+        "title": "Making Of — Banderas de nuestros padres",
+        "description": "Asi se hizo BANDERAS DE NUESTROS PADRES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "XK7ZGi7td2s",
+        "title": "Banderas de nuestros padres Trailer"
+      },
+      {
+        "ytId": "2GdDPaT2nEo",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "JoOZjSHYsro",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "lvbSsLrF4ts",
+        "title": "Brutal Battle Of Iwo Jima"
+      }
+    ]
+  }
+}

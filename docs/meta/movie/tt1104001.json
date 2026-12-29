@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1104001",
+    "type": "movie",
+    "name": "TRON: Legacy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/m3tkTgatN1IuwKGAFnsiLakRQLh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uUa6jgSr5BQpcBhhaz1PV1JhSa4.jpg",
+    "releaseInfo": "2010",
+    "description": "Cuando Sam Flynn, programador experto en tecnología de 27 años e hijo de Kevin Flynn, investiga la desaparición de su padre, se encuentra de repente inmerso en un peligroso y salvaje mundo surreal donde existen feroces luchas a muerte, un lugar paralelo donde su padre ha estado viviendo durante 25 años. Con la ayuda de una joven, padre e hijo se embarcarán en un viaje a vida o muerte a través de un universo cibernético, que con el tiempo se ha convertido en mucho más avanzado y peligroso.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1104001",
+    "trailers": [
+      {
+        "source": "Mc2kmhcxzzo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — TRON: Legacy",
+        "description": "Asi se hizo TRON LEGACY (Making Of subtitulado al español)"
+      },
+      {
+        "source": "pqCgsk2Li_4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Disney España | Tron Legacy Trailer español definitivo"
+      },
+      {
+        "source": "m9CTGwEZiPk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Extended Trailer"
+      },
+      {
+        "source": "L9szn1QQfas",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "P78pl1FUXfA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Mc2kmhcxzzo",
+        "title": "Making Of — TRON: Legacy",
+        "description": "Asi se hizo TRON LEGACY (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "pqCgsk2Li_4",
+        "title": "Disney España | Tron Legacy Trailer español definitivo"
+      },
+      {
+        "ytId": "m9CTGwEZiPk",
+        "title": "Official Extended Trailer"
+      },
+      {
+        "ytId": "L9szn1QQfas",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "P78pl1FUXfA",
+        "title": "Official UK Trailer"
+      }
+    ]
+  }
+}

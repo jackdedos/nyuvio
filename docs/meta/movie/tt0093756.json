@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0093756",
+    "type": "movie",
+    "name": "Loca academia de policía 4: Los ciudadanos se defienden",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1zOZuFnzn6x7MR10i9DFCgrR4uD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9KzNVjbXdt7qufCpRObIkERCE0M.jpg",
+    "releaseInfo": "1987",
+    "description": "Reclutado por el comandante Lassard, un grupo de voluntarios llega a la Academia para ser formados en un programa de patrullas civiles.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0093756",
+    "trailers": [
+      {
+        "source": "E_s8eMXwmyI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Loca academia de policía 4: Los ciudadanos se defienden",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "VMc2efsEFgQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Police Academy 4: Citizens on Patrol (1987) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "E_s8eMXwmyI",
+        "title": "Making Of — Loca academia de policía 4: Los ciudadanos se defienden",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "VMc2efsEFgQ",
+        "title": "Police Academy 4: Citizens on Patrol (1987) - Trailer"
+      }
+    ]
+  }
+}

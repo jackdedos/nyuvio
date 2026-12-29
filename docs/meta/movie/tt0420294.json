@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0420294",
+    "type": "movie",
+    "name": "La matanza de Texas: El origen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/w80rzkSFn8kJiXJvKAHnjOxzi1v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bkuCWDEVAp97j7XHftziO9ROYDu.jpg",
+    "releaseInfo": "2006",
+    "description": "1969. En Estados Unidos, los efectos de la guerra de Vietnam son catastróficos: las bajas son innumerables, pero el reclutamiento continúa. Dean Hill, que acaba de cumplir 18 años, es llamado a filas. Su hermano Eric, que acaba de regresar de Vietnam, contra los deseos de su novia decide volver a alistarse en la Marina para proteger a su hermano. Pero los planes de Eric no coinciden con los de Dean, que ha planeado huir a México con su novia para evitar la guerra. Pero antes de ejecutar sus planes, las dos parejas deciden ir a Texas para pasar un último fin de semana de diversión.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0420294",
+    "trailers": [
+      {
+        "source": "zkfdP-W4zfw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La matanza de Texas: El origen",
+        "description": "Asi se hizo LA MATANZA DE TEXAS : EL ORIGEN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "h2ImQed8lvw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Matanza de Texas: El Origen (Trailer español)"
+      },
+      {
+        "source": "lU-j7yER67Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "2OKXd2j6Fmo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Texas Chainsaw Massacre: The Beginning - Trailer"
+      },
+      {
+        "source": "0_ikKlAVyd0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "R. Lee Ermey is somehow scarier after Vietnam"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zkfdP-W4zfw",
+        "title": "Making Of — La matanza de Texas: El origen",
+        "description": "Asi se hizo LA MATANZA DE TEXAS : EL ORIGEN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "h2ImQed8lvw",
+        "title": "La Matanza de Texas: El Origen (Trailer español)"
+      },
+      {
+        "ytId": "lU-j7yER67Y",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "2OKXd2j6Fmo",
+        "title": "Texas Chainsaw Massacre: The Beginning - Trailer"
+      },
+      {
+        "ytId": "0_ikKlAVyd0",
+        "title": "R. Lee Ermey is somehow scarier after Vietnam"
+      }
+    ]
+  }
+}

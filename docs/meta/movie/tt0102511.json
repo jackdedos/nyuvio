@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0102511",
+    "type": "movie",
+    "name": "El almuerzo desnudo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/HzpDsHbgJWqBlmN5bpnHAhCDMF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mBteXONDhdVyXRNxj54eMNGNqyT.jpg",
+    "releaseInfo": "1991",
+    "description": "Después del trágico accidente sufrido por su mujer, un escritor que cae en la adicción a ciertas drogas, empieza a sufrir horribles alucinaciones que lo transportan a un mundo de pesadilla absolutamente kafkiano.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0102511",
+    "trailers": [
+      {
+        "source": "oTwbm6atcFM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El almuerzo desnudo",
+        "description": "Asi se hizo NAKED LUNCH (EL ALMUERZO DESNUDO) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_bgrNm7rdeo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "nj04OcONu2s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oTwbm6atcFM",
+        "title": "Making Of — El almuerzo desnudo",
+        "description": "Asi se hizo NAKED LUNCH (EL ALMUERZO DESNUDO) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_bgrNm7rdeo",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "nj04OcONu2s",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

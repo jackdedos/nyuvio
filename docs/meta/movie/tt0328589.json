@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0328589",
+    "type": "movie",
+    "name": "Bajo el sol de la Toscana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/psphTsxk581co1HLjEzpHdK8atK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dy516GsG7lvszB47FiotNjLARDY.jpg",
+    "releaseInfo": "2003",
+    "description": "Frances Mayes (Diane Lane) es una escritora americana de 35 años que vive en San Francisco y cuya perfecta vida acaba de dar un giro de 180 grados. Su reciente divorcio le ha causado una profunda depresión y un bloqueo creativo. Patti (Sandra Oh), su mejor amiga, empieza a preocuparse y decide regalarle una estancia de diez días en la Toscana (Italia). Una vez allí, Frances se encapricha de una villa llamada \"Bramasole\" (“que anhela el sol”) y decide comprarla. La casa necesita muchas reformas pero Frances está dispuesta a acometerlas. A medida que se va adaptando a su nuevo estilo de vida hará amistades entre sus vecinos.",
+    "genres": [
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0328589",
+    "trailers": [
+      {
+        "source": "NgiA9N_zTeI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bajo el sol de la Toscana",
+        "description": "Asi se hizo BAJO EL SOL DE LA TOSCANA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "aURoPYu_29w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Under the Tuscan Sun 2003 Trailer | Diane Lane | Sandra Oh"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NgiA9N_zTeI",
+        "title": "Making Of — Bajo el sol de la Toscana",
+        "description": "Asi se hizo BAJO EL SOL DE LA TOSCANA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "aURoPYu_29w",
+        "title": "Under the Tuscan Sun 2003 Trailer | Diane Lane | Sandra Oh"
+      }
+    ]
+  }
+}

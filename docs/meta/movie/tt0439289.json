@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0439289",
+    "type": "movie",
+    "name": "Recortes de mi vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/w704sZIs2HzmhTQ3IuC50eGpG6V.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8pkD8os8efLv2qYWc9xSjMvlaCU.jpg",
+    "releaseInfo": "2006",
+    "description": "Años setenta. El joven Augusten Burroughs (Joseph Cross) pertenece a una conflictiva familia de clase media compuesta por un padre alcohólico (Alec Baldwin) y una madre desequilibrada y narcisista (Annette Benning), una poetisa que no ha publicado nada, pero que vive obsesionada con la idea de hacerse famosa. Cuando sus padres se divorcian, la madre envía a Augusten a vivir con el doctor Finch (Brian Cox), un psiquiatra muy poco ortodoxo, y su excéntrica familia... (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0439289",
+    "trailers": [
+      {
+        "source": "6CXM1qGgHuc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Recortes de mi vida",
+        "description": "Kitustrailers : RECORTES DE MI VIDA (Making Of Subtitulado en Español)"
+      },
+      {
+        "source": "vYOzcty_81M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Running With Scissors - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6CXM1qGgHuc",
+        "title": "Making Of — Recortes de mi vida",
+        "description": "Kitustrailers : RECORTES DE MI VIDA (Making Of Subtitulado en Español)"
+      },
+      {
+        "ytId": "vYOzcty_81M",
+        "title": "Running With Scissors - Trailer"
+      }
+    ]
+  }
+}

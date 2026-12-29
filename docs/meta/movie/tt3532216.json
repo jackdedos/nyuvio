@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3532216",
+    "type": "movie",
+    "name": "Barry Seal: el traficante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i9jahD3uR2B4CPmJAsfeRvmzV0U.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5TKGbYKEwGrJlHFfTQzaz1FC5AJ.jpg",
+    "releaseInfo": "2017",
+    "description": "Basada en la vida real de Barry Seal, un expiloto que se convirtió en un importante narcotraficante en el cartel de Medellín y que acabó siendo reclutado por la CIA y el departamento de inteligencia de la DEA.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt3532216",
+    "trailers": [
+      {
+        "source": "rYBh7oWJW1Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Barry Seal: el traficante",
+        "description": "Asi se hizo BARRY SEAL EL TRAFICANTE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "q7XZk91GpuE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Barry Seal: El Traficante Tráiler Oficial 1 (Universal Pictures) HD"
+      },
+      {
+        "source": "AEBIJRAkujM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "owjuJKPC1BY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Barry’s Wild Suburban Landing"
+      },
+      {
+        "source": "0q_BUfwTvvs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Tom Cruise is Found by the CIA - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rYBh7oWJW1Y",
+        "title": "Making Of — Barry Seal: el traficante",
+        "description": "Asi se hizo BARRY SEAL EL TRAFICANTE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "q7XZk91GpuE",
+        "title": "Barry Seal: El Traficante Tráiler Oficial 1 (Universal Pictures) HD"
+      },
+      {
+        "ytId": "AEBIJRAkujM",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "owjuJKPC1BY",
+        "title": "Barry’s Wild Suburban Landing"
+      },
+      {
+        "ytId": "0q_BUfwTvvs",
+        "title": "Tom Cruise is Found by the CIA - Extended Preview"
+      }
+    ]
+  }
+}

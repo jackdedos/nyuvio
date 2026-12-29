@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0091419",
+    "type": "movie",
+    "name": "La tienda de los horrores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cS7gOIENg0loAwRDvqAVbMghqdT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fsXEz8TgthCawuOe7JMZSGMjaSZ.jpg",
+    "releaseInfo": "1986",
+    "description": "Seymour, un joven dependiente de una floristería, está enamorado de su compañera Audrie, pero ella sale con un sádico dentista. Un día, justo después de un extraño eclipse, compra una pequeña planta, a la que bautiza como Audrie II. La planta comenzará a moverse e incluso a hablar con Seymour, de forma que se convierte en una atracción para la ciudad. Poco pueden imaginar todos que realmente es un ser abominable, que Seymour casualmente ha descubierto que se alimenta de sangre humana.",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0091419",
+    "trailers": [
+      {
+        "source": "vVs2We__s1o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La tienda de los horrores",
+        "description": "Asi se hizo LA TIENDA DE LOS HORRORES (1986) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "HqX9g3Qwb5A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 62"
+      },
+      {
+        "source": "BNRUV3TuExQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "The Director's Cut Promo"
+      },
+      {
+        "source": "IW_3HGrcxps",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Seymour’s TV Interview Goes Horribly Wrong"
+      },
+      {
+        "source": "WlZOXoprXX0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Opening Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vVs2We__s1o",
+        "title": "Making Of — La tienda de los horrores",
+        "description": "Asi se hizo LA TIENDA DE LOS HORRORES (1986) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "HqX9g3Qwb5A",
+        "title": "Trailer 62"
+      },
+      {
+        "ytId": "BNRUV3TuExQ",
+        "title": "The Director's Cut Promo"
+      },
+      {
+        "ytId": "IW_3HGrcxps",
+        "title": "Seymour’s TV Interview Goes Horribly Wrong"
+      },
+      {
+        "ytId": "WlZOXoprXX0",
+        "title": "Opening Scene"
+      }
+    ]
+  }
+}

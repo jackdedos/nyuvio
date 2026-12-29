@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0057345",
+    "type": "movie",
+    "name": "El desprecio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1sEmVmmQhPfFFdoZWZaMDehCZZ5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/afxEiYxANGG88xXVYpNtAHFzTIV.jpg",
+    "releaseInfo": "1963",
+    "description": "Año 81\n\nPaul Javal (Michel Piccoli), un autor dramático francés, acepta reescribir algunas escenas para \"La Odisea\", una película que se va a rodar en Capri bajo la dirección del renombrado director alemán Fritz Lang (Fritz Lang). En un primer encuentro con el productor, el arrogante norteamericano Prokosch (Jack Palance), el escritor deja que su mujer, la bella Camille (Brigitte Bardot), se vaya en el coche con el productor a la finca de éste, lo cual da lugar a un grave mal entendido entre el escritor y su esposa, que cree que la ha ofrecido como moneda de cambio para obtener un mejor pago. Como consecuencia de esta situación, el escritor se verá inmerso en una dolorosa crisis matrimonial.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0057345",
+    "trailers": [
+      {
+        "source": "9T_KwqJVvFQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El desprecio",
+        "description": "Asi se hizo EL DESPRECIO (LE MÉPRIS) De Jean-Luc Godard (Making Of subtitulado al español)"
+      },
+      {
+        "source": "y-zc8r3F_QY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "60th Anniversary Trailer [Subtitled]"
+      },
+      {
+        "source": "rF0Ju0ONwGU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BFI Trailer [Subtitled]"
+      },
+      {
+        "source": "do7ULPlH0jM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Contempt"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9T_KwqJVvFQ",
+        "title": "Making Of — El desprecio",
+        "description": "Asi se hizo EL DESPRECIO (LE MÉPRIS) De Jean-Luc Godard (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "y-zc8r3F_QY",
+        "title": "60th Anniversary Trailer [Subtitled]"
+      },
+      {
+        "ytId": "rF0Ju0ONwGU",
+        "title": "BFI Trailer [Subtitled]"
+      },
+      {
+        "ytId": "do7ULPlH0jM",
+        "title": "Contempt"
+      }
+    ]
+  }
+}

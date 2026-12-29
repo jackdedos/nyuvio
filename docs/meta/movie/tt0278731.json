@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0278731",
+    "type": "movie",
+    "name": "Spider",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3ucKhlKQjbmVVCHvMvmJMtwna9a.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zVVYFN9OjiSn43RVYrzgCOu7y6r.jpg",
+    "releaseInfo": "2002",
+    "description": "Ambientada en el East End londinense durante los años sesenta. Spider, un hombre de mente frágil e inestable, después de ser dado de alta en un psiquiátrico, es ingresado en un asilo. Allí su mente va reproduciendo una parte fundamental de su infancia.",
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0278731",
+    "trailers": [
+      {
+        "source": "RowYofET-q4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Spider (Entrevistas)",
+        "description": "Entrevistas al equipo de SPIDER de David Cronenberg (Dobladas al Castellano)"
+      },
+      {
+        "source": "GUqn4vn6ZZw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Kitustrailers: SPIDER de DAVID CRONENBERG (Trailer en español)"
+      },
+      {
+        "source": "JJwNpld762E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Spider (2002) ORIGINAL TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "RowYofET-q4",
+        "title": "Making Of — Spider (Entrevistas)",
+        "description": "Entrevistas al equipo de SPIDER de David Cronenberg (Dobladas al Castellano)"
+      },
+      {
+        "ytId": "GUqn4vn6ZZw",
+        "title": "Kitustrailers: SPIDER de DAVID CRONENBERG (Trailer en español)"
+      },
+      {
+        "ytId": "JJwNpld762E",
+        "title": "Spider (2002) ORIGINAL TRAILER [HD]"
+      }
+    ]
+  }
+}

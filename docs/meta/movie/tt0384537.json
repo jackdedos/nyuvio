@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0384537",
+    "type": "movie",
+    "name": "Silent Hill",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5tOcZpqnY8tOGXMleCtOyWBSHq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xQKUQC0e32rkbeiwz4UARJMx2Di.jpg",
+    "releaseInfo": "2006",
+    "description": "Rose, desesperada por encontrar una cura para la misteriosa enfermedad de su hija Sharon, rehúsa ingresar a la niña en una institución psiquiátrica a pesar de las recomendaciones de los médicos, y decide huir a Silent Hill, un pueblo del que su hija habla constantemente en sueños. A pesar de que su marido Christopher se opone al viaje, Rose está convencida de que la respuesta se encuentra en este misterioso lugar. Al aproximarse al pueblo, una misteriosa figura se alza en medio de la carretera. Rose, para no atropellarla, tiene un accidente. Cuando vuelve en sí, Sharon ha desaparecido. A partir de ese momento, acompañada por una agente de policía, empieza una búsqueda desesperada en Silent Hill para encontrar a su hija. Las dos mujeres no tardan en darse cuenta de que el pueblo, que quedó desierto después de ser devastado por unos terribles incendios, no se parece a ningún otro.",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0384537",
+    "trailers": [
+      {
+        "source": "WoV9Y1TTsYk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Silent Hill",
+        "description": "Asi se hizo SILENT HILL (Making Of subtitulado en español)"
+      },
+      {
+        "source": "hy6nmlTESd8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "SILENT HILL (2006) - Trailer HD español"
+      },
+      {
+        "source": "ixWjtoYSUMM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Silent Hill (2006) - Trailer Subtitulado Español [HD]"
+      },
+      {
+        "source": "1mfnhu8sO5k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "JFi0_1Stmjw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Running for Cover Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WoV9Y1TTsYk",
+        "title": "Making Of — Silent Hill",
+        "description": "Asi se hizo SILENT HILL (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "hy6nmlTESd8",
+        "title": "SILENT HILL (2006) - Trailer HD español"
+      },
+      {
+        "ytId": "ixWjtoYSUMM",
+        "title": "Silent Hill (2006) - Trailer Subtitulado Español [HD]"
+      },
+      {
+        "ytId": "1mfnhu8sO5k",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "JFi0_1Stmjw",
+        "title": "Running for Cover Scene"
+      }
+    ]
+  }
+}

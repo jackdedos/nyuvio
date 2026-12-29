@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt1745862",
+    "type": "movie",
+    "name": "Phil Spector",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vGLqUtMmZPEes7q59GoNusNNtjY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t6d3Zw4hTkaPoQ75dRvnxCrN8Ms.jpg",
+    "releaseInfo": "2013",
+    "description": "Biopic del famoso productor discografico (entre otros de los Beatles) Phil Spector, que acabo en prisión tras matar en su casa a Lana Clarkson, una actriz de serie B. Spector fue condenado a 19 años de cárcel y sigue encerrado. El telefilm se centra en la relación entre el productor musical (Al Pacino) y su abogada defensora Linda Kenney Baden, papel que intrepreta Helen Mirren. (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Película de TV",
+      "Crimen",
+      "Historia",
+      "Música"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt1745862",
+    "trailers": [
+      {
+        "source": "Brc3u6E_CwI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Phil Spector",
+        "description": "Asi se hizo PHIL SPECTOR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "P2Mqjdlh9Yg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "HBO's Phil Spector Movie Trailer (HD): Al Pacino and Helen Mirren"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Brc3u6E_CwI",
+        "title": "Making Of — Phil Spector",
+        "description": "Asi se hizo PHIL SPECTOR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "P2Mqjdlh9Yg",
+        "title": "HBO's Phil Spector Movie Trailer (HD): Al Pacino and Helen Mirren"
+      }
+    ]
+  }
+}

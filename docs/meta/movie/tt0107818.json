@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0107818",
+    "type": "movie",
+    "name": "Philadelphia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/s3QaAaIkuLRpy0QF1vwTurKPgFN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nWO4sGqH950N2fij8X0Pwumqe9k.jpg",
+    "releaseInfo": "1993",
+    "description": "Andrew Beckett, un joven y prometedor abogado de Philadelphia, es despedido del prestigioso bufete en el que trabaja cuando sus jefes se enteran de que ha contraído el sida. Decide entonces demandar a la empresa por despido improcedente, pero en un principio ningún abogado acepta defender su caso.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0107818",
+    "trailers": [
+      {
+        "source": "V-nX036sY5A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Philadelphia",
+        "description": "Asi se hizo PHILADELPHIA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "qf49UApA88s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "qUC1zxlfKgI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"What Is This Case About\""
+      },
+      {
+        "source": "n6nWVYcj9R8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V-nX036sY5A",
+        "title": "Making Of — Philadelphia",
+        "description": "Asi se hizo PHILADELPHIA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "qf49UApA88s",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "qUC1zxlfKgI",
+        "title": "\"What Is This Case About\""
+      },
+      {
+        "ytId": "n6nWVYcj9R8",
+        "title": "Clip"
+      }
+    ]
+  }
+}

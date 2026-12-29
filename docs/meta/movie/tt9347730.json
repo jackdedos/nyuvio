@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt9347730",
+    "type": "movie",
+    "name": "Candyman",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/40FuQAiHjCvh9fYFigGAVWJ6Czu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xENKhotB6aYBlnDH2lE0m2y22v1.jpg",
+    "releaseInfo": "2021",
+    "description": "Desde tiempos inmemoriales, los proyectos residenciales del barrio de Cabrini Green en Chicago se han visto amenazados por la historia de un supuesto asesino en serie con un gancho por mano al que se invoca fácilmente repitiendo su nombre cinco veces frente a un espejo. Hoy, una década después de que la última torre de Cabrini fuese derruída, el artista visual Anthony McCoy (Yahya Abdul-Mateen) y su novia Brianna Cartwright (Teyonah Parris), se mudan a un apartamento de lujo de un barrio ahora irreconocible, repleto de millennials y de personas que, por lo general, desconocen su oscuro pasado.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt9347730",
+    "trailers": [
+      {
+        "source": "tiJBAj4pYzg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Candyman",
+        "description": "Asi se hizo CANDYMAN (2021) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "S5rfKQXpEWA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "CANDYMAN – Nuevo Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "source": "TPBH3XO8YEU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "TfojH6WldGk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      },
+      {
+        "source": "tlwzuZ9kOQU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tiJBAj4pYzg",
+        "title": "Making Of — Candyman",
+        "description": "Asi se hizo CANDYMAN (2021) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "S5rfKQXpEWA",
+        "title": "CANDYMAN – Nuevo Tráiler Oficial (Universal Pictures) - HD"
+      },
+      {
+        "ytId": "TPBH3XO8YEU",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "TfojH6WldGk",
+        "title": "Official UK Trailer"
+      },
+      {
+        "ytId": "tlwzuZ9kOQU",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

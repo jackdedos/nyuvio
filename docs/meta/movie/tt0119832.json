@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0119832",
+    "type": "movie",
+    "name": "Después de una noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oNP8bM6PrKfeRAn76tqeJPbhupT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7zrjfBsYSOfWXBWpAlc7BLwHd2R.jpg",
+    "releaseInfo": "1997",
+    "description": "A Max (Wesley Snipes) las cosas le van muy bien: es un director comercial de éxito, tiene un matrimonio feliz y dos hijos estupendos. Cuando se entera de que su amigo Charlie (Robert Downey Jr.) se está muriendo de SIDA, va a Nueva York a verlo, pero pierde el avión de vuelta a Los Ángeles. Durante la espera conoce a Karen (Nastassia Kinski), una hermosa mujer con la que pasa una noche.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0119832",
+    "trailers": [
+      {
+        "source": "p4FCcFYPezw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Después de una noche",
+        "description": "Asi se hizo DESPUES DE UNA NOCHE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "EjCSBgN2vRY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "One Night Stand - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "p4FCcFYPezw",
+        "title": "Making Of — Después de una noche",
+        "description": "Asi se hizo DESPUES DE UNA NOCHE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "EjCSBgN2vRY",
+        "title": "One Night Stand - Trailer"
+      }
+    ]
+  }
+}

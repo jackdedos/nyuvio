@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "id": "tt0056869",
+    "type": "movie",
+    "name": "Los pájaros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aqMiK53QEC5UyGePN5KmgL7DLNg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/98qofsLB8HwPsmlq0HczQTt8BcS.jpg",
+    "releaseInfo": "1963",
+    "description": "Melanie, una joven rica y snob de la alta sociedad de San Francisco, conoce casualmente en una pajarería al abogado Mitch Brenner, que ha ido a comprar un regalo de cumpleaños para Kathy, su hermana pequeña. Mitch, que conoce por la prensa la alocada vida de Melanie, la trata despectivamente y se va de la tienda dejándola bastante irritada. Ella, que no está acostumbrada a que la traten así, encarga unos periquitos y los lleva a casa del abogado, pero Mitch se ha ido a pasar el fin de semana a casa de su madre. Entonces, Melanie decide ir a Bodega Bay y presentarse en casa de los Brenner con el pretexto de regalar los periquitos a Kathy. En cuanto ella llega, los pájaros, enloquecidos, empiezan a atacar salvajemente a los habitantes del lugar. La situación se agrava a medida que avanzan las horas.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0056869",
+    "trailers": [
+      {
+        "source": "7jILxjlSn7k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los pájaros (Parte 1/2)",
+        "description": "Todo sobre LOS PÁJAROS de Alfred Hitchcock --- Parte 1/2 (subtitulado al español)"
+      },
+      {
+        "source": "1cgmVNVlEnM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los pájaros (Parte 2/2)",
+        "description": "Todo sobre LOS PÁJAROS de Alfred Hitchcock --- Parte 2/2 (subtitulado al español)"
+      },
+      {
+        "source": "HsuPpjAm7Cw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los pájaros (Subtitulado)",
+        "description": "Hitchcock presenta LOS PÁJAROS a los medios (subtitulado al español)"
+      },
+      {
+        "source": "KXzuzisvhIU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "60th Anniversary Spot"
+      },
+      {
+        "source": "ESLSnDmvAYc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Alfred Hitchcock: The Masterpiece Collection \"The Birds\" Now on Blu-ray"
+      },
+      {
+        "source": "MXAWBB4nKq8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Crows Attack the School - Scene | The Birds (1963) | Hitchcock Presents"
+      },
+      {
+        "source": "vnzBiG8C8hk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Birds | Attack on Bodega Bay"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7jILxjlSn7k",
+        "title": "Making Of — Los pájaros (Parte 1/2)",
+        "description": "Todo sobre LOS PÁJAROS de Alfred Hitchcock --- Parte 1/2 (subtitulado al español)"
+      },
+      {
+        "ytId": "1cgmVNVlEnM",
+        "title": "Making Of — Los pájaros (Parte 2/2)",
+        "description": "Todo sobre LOS PÁJAROS de Alfred Hitchcock --- Parte 2/2 (subtitulado al español)"
+      },
+      {
+        "ytId": "HsuPpjAm7Cw",
+        "title": "Making Of — Los pájaros (Subtitulado)",
+        "description": "Hitchcock presenta LOS PÁJAROS a los medios (subtitulado al español)"
+      },
+      {
+        "ytId": "KXzuzisvhIU",
+        "title": "60th Anniversary Spot"
+      },
+      {
+        "ytId": "ESLSnDmvAYc",
+        "title": "Alfred Hitchcock: The Masterpiece Collection \"The Birds\" Now on Blu-ray"
+      },
+      {
+        "ytId": "MXAWBB4nKq8",
+        "title": "The Crows Attack the School - Scene | The Birds (1963) | Hitchcock Presents"
+      },
+      {
+        "ytId": "vnzBiG8C8hk",
+        "title": "The Birds | Attack on Bodega Bay"
+      }
+    ]
+  }
+}

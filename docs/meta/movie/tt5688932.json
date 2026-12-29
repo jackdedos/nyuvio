@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt5688932",
+    "type": "movie",
+    "name": "Perdona que te moleste",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wUAfgGWAzIl6l4DRMvGfsecT17Z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/htbWYT0oQDsttfs8LLmz8I2pbve.jpg",
+    "releaseInfo": "2018",
+    "description": "Un vendedor telefónico con problemas de autoestima descubre la clave para el éxito en el negocio. Pero cuando empieza a subir escalones en la compañía, sus amigos activistas denuncian prácticas laborales injustas.",
+    "genres": [
+      "Fantasía",
+      "Ciencia ficción",
+      "Comedia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt5688932",
+    "trailers": [
+      {
+        "source": "kqB9DUe--_A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Perdona que te moleste",
+        "description": "Asi se hizo SORRY TO BOTHER YOU (PERDONA QUE TE MOLESTE) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "XeISaoQDh2g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Red Band Trailer"
+      },
+      {
+        "source": "enH3xA4mYcY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kqB9DUe--_A",
+        "title": "Making Of — Perdona que te moleste",
+        "description": "Asi se hizo SORRY TO BOTHER YOU (PERDONA QUE TE MOLESTE) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "XeISaoQDh2g",
+        "title": "Red Band Trailer"
+      },
+      {
+        "ytId": "enH3xA4mYcY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "id": "tt0258000",
+    "type": "movie",
+    "name": "La habitación del pánico",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/a4RVuYE53xDV8zlppZMVP2Z27gp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gJfd2SzUsvY1q1iszthJ3ryuvEA.jpg",
+    "releaseInfo": "2002",
+    "description": "La recién separada Meg Altman y su hija Sarah se mudan a una lujosa mansión en Nueva York. Pero cuando tres intrusos invaden brutalmente su hogar, las dos se encierran en \"la habitación del antipánico\", una cámara oculta construida como refugio, con cuatro muros de hormigón, línea de teléfono independiente, un conjunto de monitores que controlan todos los rincones de la casa y una impenetrable puerta de acero.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0258000",
+    "trailers": [
+      {
+        "source": "WWG2KJobRus",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La habitación del pánico (Parte 1/4)",
+        "description": "Asi se hizo LA HABITACION DEL PANICO - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "mHVL_qfPdac",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La habitación del pánico (Parte 2/4)",
+        "description": "Asi se hizo LA HABITACION DEL PANICO - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "yWMwPfEUoLU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La habitación del pánico (Parte 3/4)",
+        "description": "Asi se hizo LA HABITACION DEL PANICO - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "WnaRVpHwA8s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La habitación del pánico (Parte 4/4)",
+        "description": "Asi se hizo LA HABITACION DEL PANICO - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "RC5MMetR3LE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Habitación del Pánico (Trailer español)"
+      },
+      {
+        "source": "yCMKOqL94BQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WWG2KJobRus",
+        "title": "Making Of — La habitación del pánico (Parte 1/4)",
+        "description": "Asi se hizo LA HABITACION DEL PANICO - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "mHVL_qfPdac",
+        "title": "Making Of — La habitación del pánico (Parte 2/4)",
+        "description": "Asi se hizo LA HABITACION DEL PANICO - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "yWMwPfEUoLU",
+        "title": "Making Of — La habitación del pánico (Parte 3/4)",
+        "description": "Asi se hizo LA HABITACION DEL PANICO - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "WnaRVpHwA8s",
+        "title": "Making Of — La habitación del pánico (Parte 4/4)",
+        "description": "Asi se hizo LA HABITACION DEL PANICO - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "RC5MMetR3LE",
+        "title": "La Habitación del Pánico (Trailer español)"
+      },
+      {
+        "ytId": "yCMKOqL94BQ",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

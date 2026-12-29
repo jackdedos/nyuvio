@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0059616",
+    "type": "movie",
+    "name": "El proceso de Juana de Arco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/acbrwEkFiWzISTYNoFkPRM2Zm86.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kpjWEZvoMhiinhDArNJ31VXvgh5.jpg",
+    "releaseInfo": "1963",
+    "description": "Ruan, Normandía, 1431, durante la guerra de los Cien Años. Después de ser capturada por soldados franceses pertenecientes a una facción contraria, Juana de Arco, la Doncella de Orleans, es juzgada injustamente por un tribunal eclesiástico supervisado por sus enemigos ingleses.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0059616",
+    "trailers": [
+      {
+        "source": "YgJuNtYlkcM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El proceso de Juana de Arco (Entrevistas)",
+        "description": "Asi se hizo EL PROCESO DE JUANA DE ARCO (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "hVMMVtUx4xs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "ao5DJLd-3IA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "hr0anFEyP2U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YgJuNtYlkcM",
+        "title": "Making Of — El proceso de Juana de Arco (Entrevistas)",
+        "description": "Asi se hizo EL PROCESO DE JUANA DE ARCO (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "hVMMVtUx4xs",
+        "title": "Clip"
+      },
+      {
+        "ytId": "ao5DJLd-3IA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "hr0anFEyP2U",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

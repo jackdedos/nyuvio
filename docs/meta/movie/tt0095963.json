@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0095963",
+    "type": "movie",
+    "name": "Danko: Calor rojo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zryS52ge0fk7NMt1koH9YcMaooA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ziva4O2Zcur37MPkvwyKTVWEgrO.jpg",
+    "releaseInfo": "1988",
+    "description": "Danko, un duro policía soviético, recibe la orden de viajar a los Estados Unidos en busca de unos delincuentes de su país que están introduciendo droga en la URSS. Cuando llega a Chicago descubre que debe trabajar junto a un agente americano de la brigada de narcóticos.",
+    "genres": [
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0095963",
+    "trailers": [
+      {
+        "source": "s1PC-Iwsjrs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Danko: Calor rojo",
+        "description": "Asi se hizo DANKO CALOR ROJO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "qIzVcJXnrQM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Danko: Calor Rojo"
+      },
+      {
+        "source": "wX_UeU9loXk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lionsgate Trailer"
+      },
+      {
+        "source": "HgdjK2y7ehQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Red Heat | Best Scenes | Starring Arnold Schwarzenegger"
+      },
+      {
+        "source": "3tTXnR7hGEE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Apartment Shoot Out | Red Heat with Arnold Schwarzenegger & Jim Belushi"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "s1PC-Iwsjrs",
+        "title": "Making Of — Danko: Calor rojo",
+        "description": "Asi se hizo DANKO CALOR ROJO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "qIzVcJXnrQM",
+        "title": "Danko: Calor Rojo"
+      },
+      {
+        "ytId": "wX_UeU9loXk",
+        "title": "Lionsgate Trailer"
+      },
+      {
+        "ytId": "HgdjK2y7ehQ",
+        "title": "Red Heat | Best Scenes | Starring Arnold Schwarzenegger"
+      },
+      {
+        "ytId": "3tTXnR7hGEE",
+        "title": "The Apartment Shoot Out | Red Heat with Arnold Schwarzenegger & Jim Belushi"
+      }
+    ]
+  }
+}

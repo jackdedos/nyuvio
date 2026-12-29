@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0389557",
+    "type": "movie",
+    "name": "El libro negro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vFXu9BYpCQQCKMH8U23mnIvUQ80.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vT39NcxIWHL5XVNQGRMbS8NxXs0.jpg",
+    "releaseInfo": "2006",
+    "description": "Segunda Guerra Mundial (1939-1945). Tras la ejecución de su familia, una joven judía se une a los grupos de Resistencia que luchan contra la ocupación de Holanda por las tropas alemanas. Su misión será infiltrarse en el Cuartel General Nazi para seducir a un alto oficial alemán a fin de obtener información que permita liberar a un grupo de combatientes que han sido capturados...",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0389557",
+    "trailers": [
+      {
+        "source": "gTnnL80By1g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El libro negro",
+        "description": "Asi se hizo EL LIBRO NEGRO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "DIklvGsU7bM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gTnnL80By1g",
+        "title": "Making Of — El libro negro",
+        "description": "Asi se hizo EL LIBRO NEGRO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "DIklvGsU7bM",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

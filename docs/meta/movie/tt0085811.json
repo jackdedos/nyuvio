@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0085811",
+    "type": "movie",
+    "name": "Krull",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jPDKgKDlhcmDvd3alaK9t0hucrz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/92C1qvCfarT0GVNtRujJywONi39.jpg",
+    "releaseInfo": "1983",
+    "description": "El planeta Krull es atacado por un monstruo y todo un ejército de alienígenas asesinos. Para hacerles frente, dos naciones enemigas deciden juntar sus fuerzas uniendo en matrimonio al príncipe Colwyn y a la princesa Lyssa, pero el día de la ceremonia el palacio es asaltado, la princesa secuestrada y Colwyn herido. Lo primero que debe hacer el príncipe es encontrar una espada voladora con poderes extraordinarios que le servirá para encontrar a la princesa y librar al planeta de la amenaza de la bestia.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0085811",
+    "trailers": [
+      {
+        "source": "gnLhmZBQ45M",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Krull",
+        "description": "Asi se hizo KRULL (Making Of subtitulado al español)"
+      },
+      {
+        "source": "JtJZ3exJ3Jk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Krull (1983) (TV Spot)"
+      },
+      {
+        "source": "uXrRN01BFSY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Krull Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gnLhmZBQ45M",
+        "title": "Making Of — Krull",
+        "description": "Asi se hizo KRULL (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "JtJZ3exJ3Jk",
+        "title": "Krull (1983) (TV Spot)"
+      },
+      {
+        "ytId": "uXrRN01BFSY",
+        "title": "Krull Theatrical Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "id": "tt0435091",
+    "type": "movie",
+    "name": "Jóvenes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7piKeQEn5F3MPkqqZ7U4te7UKgX.jpg",
+    "releaseInfo": "2004",
+    "description": "Jordi (Roger Coma), un joven broker, quiere triunfar en la Bolsa cueste lo que cueste. Cristina (Aina Clotet), sólo quiere divertirse, y en la noche de su cumpleaños combina sin control drogas, alcohol y sexo. Pau (Pau Roca), no tiene ningún plan, y en su fallida búsqueda de emociones fuertes adopta actitudes xenófobas y violentas. Tres jóvenes en una huida a ninguna parte persiguiendo una felicidad que resulta ilusoria. \"Jóvenes\" es una película atrevida y valiente que nos habla de la ambición, de la diversión efímera y de la falta de motivaciones. Tres historias entrecruzadas en las que los personajes manifiestan sus de-seos, sus frustraciones, su visión de la vida y la relación con su entorno.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "5.0",
+    "imdb_id": "tt0435091",
+    "trailers": [
+      {
+        "source": "lWf32A2IeYk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jóvenes",
+        "description": "Asi se hizo JOVENES (JOVES) (Making Of subtitulado en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lWf32A2IeYk",
+        "title": "Making Of — Jóvenes",
+        "description": "Asi se hizo JOVENES (JOVES) (Making Of subtitulado en español)"
+      }
+    ]
+  }
+}

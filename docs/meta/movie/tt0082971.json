@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0082971",
+    "type": "movie",
+    "name": "En busca del arca perdida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tECLVwLCMexSkls33RTCwedRZ6d.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+    "releaseInfo": "1981",
+    "description": "Año 1936, Indiana Jones es un profesor de arqueología, dispuesto a correr peligrosas aventuras con tal de conseguir valiosas reliquias históricas. Después de una infructuosa misión en Sudamérica, el gobierno estadounidense le encarga la búsqueda del Arca de la Alianza, donde se conservan las Tablas de la Ley que Dios entregó a Moisés. Según la leyenda, quien las posea tendrá un poder absoluto, razón por la cual también la buscan los nazis.",
+    "genres": [
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0082971",
+    "trailers": [
+      {
+        "source": "QbcXIoql7A4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — En busca del arca perdida",
+        "description": "Asi se hizo INDIANA JONES : EN BUSCA DEL ARCA PERDIDA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ep1d88NWhVY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer en castellano de Indiana Jones En busca del arca perdida 1981"
+      },
+      {
+        "source": "0xQSIdSRlAk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      },
+      {
+        "source": "w9YcGbOupgw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      },
+      {
+        "source": "ZQ88PWesydk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Truck Chase"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QbcXIoql7A4",
+        "title": "Making Of — En busca del arca perdida",
+        "description": "Asi se hizo INDIANA JONES : EN BUSCA DEL ARCA PERDIDA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ep1d88NWhVY",
+        "title": "Trailer en castellano de Indiana Jones En busca del arca perdida 1981"
+      },
+      {
+        "ytId": "0xQSIdSRlAk",
+        "title": "Paramount Movies Trailer"
+      },
+      {
+        "ytId": "w9YcGbOupgw",
+        "title": "Fathom Events Spot"
+      },
+      {
+        "ytId": "ZQ88PWesydk",
+        "title": "Truck Chase"
+      }
+    ]
+  }
+}

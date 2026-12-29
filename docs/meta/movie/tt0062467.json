@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0062467",
+    "type": "movie",
+    "name": "Sola en la oscuridad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oor6lU8mPHVN3ZyYwSKzvBTnmUt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3PYjmY1OiOq2LQ8ZvvLxzwbqIq.jpg",
+    "releaseInfo": "1967",
+    "description": "El fotógrafo Sam Hendrix conoce en un avión a una modelo. La joven lleva consigo una muñeca llena de droga y la cambia por una muñeca de regalo que lleva Sam sin que éste se dé cuenta. Más tarde, en Greenwich Village, dos delincuentes que tratan de recuperar la droga se encuentran en el apartamento del fotógrafo con Roat (Alan Arkin), un despiadado criminal que ha asesinado a la modelo porque intentaba traicionarlo. Su conversación se ve interrumpida por la llegada de Susy (Audrey Hepburn), la esposa de Sam, que es ciega.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Terror"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0062467",
+    "trailers": [
+      {
+        "source": "M1Xa88vLquc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sola en la oscuridad",
+        "description": "Asi se hizo SOLA EN LA OSCURIDAD (Making Of subtitulado en español)"
+      },
+      {
+        "source": "WnDJ7tywTVI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Wait Until Dark (1967) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "M1Xa88vLquc",
+        "title": "Making Of — Sola en la oscuridad",
+        "description": "Asi se hizo SOLA EN LA OSCURIDAD (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "WnDJ7tywTVI",
+        "title": "Wait Until Dark (1967) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

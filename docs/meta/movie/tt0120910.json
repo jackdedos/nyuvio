@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0120910",
+    "type": "movie",
+    "name": "Fantasía 2000",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2uTZzBQsmJqTY7JuHwTcYNN4WsX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wBQ2tSdXgAOAdH14VgXtN9qD0Ol.jpg",
+    "releaseInfo": "2000",
+    "description": "Sesenta años después de que Walt Disney creara \"Fantasía\", se rueda \"Fantasía 2000\", que une la animación más espectacular con una música de ensueño. La obra se divide en ocho partes. Una de ellas es una nueva versión de \"El aprendiz de Brujo\", de P. Dukas, protagonizada por Mickey Mouse. Pero hay mucho más: desde las divertidas travesuras de unos flamencos a la moderna ciudad en armonioso movimiento, un derroche de imaginación con música de fondo.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Música"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0120910",
+    "trailers": [
+      {
+        "source": "XK7I-SXTkPI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fantasía 2000",
+        "description": "La Historia detrás de FANTASIA 2000 (Subtitulada al español)"
+      },
+      {
+        "source": "KnDD8gOKkLg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "FANTASÍA 2000 (Trailer español)"
+      },
+      {
+        "source": "4ML9DUd8bZE",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Disney Fantasia 2000 Trailer Castellano"
+      },
+      {
+        "source": "z9d8jFOLRUA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fantasia 2000 - Trailer #3 - General Release Trailer (35mm 4K)"
+      },
+      {
+        "source": "xPS9C7S1Z7c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fantasia 2000 - IMAX Theatrical Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XK7I-SXTkPI",
+        "title": "Making Of — Fantasía 2000",
+        "description": "La Historia detrás de FANTASIA 2000 (Subtitulada al español)"
+      },
+      {
+        "ytId": "KnDD8gOKkLg",
+        "title": "FANTASÍA 2000 (Trailer español)"
+      },
+      {
+        "ytId": "4ML9DUd8bZE",
+        "title": "Disney Fantasia 2000 Trailer Castellano"
+      },
+      {
+        "ytId": "z9d8jFOLRUA",
+        "title": "Fantasia 2000 - Trailer #3 - General Release Trailer (35mm 4K)"
+      },
+      {
+        "ytId": "xPS9C7S1Z7c",
+        "title": "Fantasia 2000 - IMAX Theatrical Trailer #1"
+      }
+    ]
+  }
+}

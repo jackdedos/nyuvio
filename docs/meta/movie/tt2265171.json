@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2265171",
+    "type": "movie",
+    "name": "Redada Asesina 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2P2RZgQ24NoL6IgtmpHHZWqfTZu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wJD1VaO6XMkOSAacUGLkzOKAd4D.jpg",
+    "releaseInfo": "2014",
+    "description": "Poco después de finalizar la sangrienta redada, el inspector Rama se ve obligado a infiltrarse en las filas del sindicato del crimen de Yakarta con el fin de proteger a su familia y descubrir la corrupción en el seno de su propia fuerza policial.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt2265171",
+    "trailers": [
+      {
+        "source": "rnvpsQfbyMU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Redada Asesina 2",
+        "description": "Asi se hizo THE RAID 2 (REDADA ASESINA 2) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "7VuBSopwyO4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Internet Only Trailer"
+      },
+      {
+        "source": "sZvkV-0jruA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "PQ6yUHHfZ04",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ESyYHtD8Uak",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rnvpsQfbyMU",
+        "title": "Making Of — Redada Asesina 2",
+        "description": "Asi se hizo THE RAID 2 (REDADA ASESINA 2) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "7VuBSopwyO4",
+        "title": "Internet Only Trailer"
+      },
+      {
+        "ytId": "sZvkV-0jruA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "PQ6yUHHfZ04",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ESyYHtD8Uak",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

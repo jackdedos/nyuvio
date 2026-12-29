@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0219699",
+    "type": "movie",
+    "name": "Premonición",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uDIjHJvpA1MThn4YMXdCTuldTT9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r3NNl7chgkT8pUgvozi4PlaBH6P.jpg",
+    "releaseInfo": "2000",
+    "description": "Desde el cuarto trasero de su pequeña casa en Georgia, Annie Wilson usa sus talentos telepáticos para adivinar la suerte de sus vecinos. Viuda y con tres hijos que mantener, Annie soporta la pesada carga de tener que acarrear con los problemas de todo el pueblo sobre sus hombros mientras lucha con los suyos propios. Unos días más tarde desaparece Jessica, novia de Wayne, el director de la escuela de los hijos de Annie. Habiendo agotado todas las posibilidades e intuyendo que su “don” puede servir de algo, Wayne y el padre de Jessica, acompañados de las autoridades locales, le piden a Annie que les ayude a solucionar el caso. Al principio Annie no puede proporcionar ninguna pista. A medida que pasa el tiempo se ve atormentada por horribles pesadillas y visiones.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0219699",
+    "trailers": [
+      {
+        "source": "YTpmTNwcLQ8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Premonición",
+        "description": "Asi se hizo PREMONICION de Sam Raimi (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "wz9-H7oTIJ0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "K1ee3-G-Spw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "-vuK4nus6Gs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Use your instinct"
+      },
+      {
+        "source": "jx-z3CIONAQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Voodoo doll"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YTpmTNwcLQ8",
+        "title": "Making Of — Premonición",
+        "description": "Asi se hizo PREMONICION de Sam Raimi (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "wz9-H7oTIJ0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "K1ee3-G-Spw",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "-vuK4nus6Gs",
+        "title": "Use your instinct"
+      },
+      {
+        "ytId": "jx-z3CIONAQ",
+        "title": "Voodoo doll"
+      }
+    ]
+  }
+}

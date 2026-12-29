@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0110598",
+    "type": "movie",
+    "name": "La boda de Muriel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ubKKOEaBHdmGWqAObbTjryKT1EX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x4sqnmV2nAKIG6cmt9WAF9xRA2M.jpg",
+    "releaseInfo": "1994",
+    "description": "Muriel es una chica con sobrepeso que vive en un mundo de fantasía, canciones de ABBA y catálogos nupciales. Sueña con un príncipe azul que algún día la liberará de su odiosa familia y de sus burlonas amigas. Cansada de esperar su llegada, decide irse a la ciudad y buscarlo. Uno de los mayores éxitos del cine australiano de los noventa.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0110598",
+    "trailers": [
+      {
+        "source": "-xsEFzGiAJM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La boda de Muriel (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA BODA DE MURIEL (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "JJVWXHRDqec",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Trailer"
+      },
+      {
+        "source": "PLDcevp5w5o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Australian Trailer"
+      },
+      {
+        "source": "eTFCFThbwbo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Muriel's Wedding - Trailer"
+      },
+      {
+        "source": "laHqRJeXeVU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'You Embarrass Us'"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-xsEFzGiAJM",
+        "title": "Making Of — La boda de Muriel (Entrevistas + Rodaje)",
+        "description": "Asi se hizo LA BODA DE MURIEL (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "JJVWXHRDqec",
+        "title": "30th Anniversary Trailer"
+      },
+      {
+        "ytId": "PLDcevp5w5o",
+        "title": "Australian Trailer"
+      },
+      {
+        "ytId": "eTFCFThbwbo",
+        "title": "Muriel's Wedding - Trailer"
+      },
+      {
+        "ytId": "laHqRJeXeVU",
+        "title": "'You Embarrass Us'"
+      }
+    ]
+  }
+}

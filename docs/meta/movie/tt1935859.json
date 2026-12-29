@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1935859",
+    "type": "movie",
+    "name": "El hogar de Miss Peregrine para niños peculiares",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b4585PS4VZEqvwvVZiqeYZkpxhC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ld7V9BjMk2xtiBNcR8savyyk5ca.jpg",
+    "releaseInfo": "2016",
+    "description": "Una horrible tragedia familiar lleva a Jacob, de 16 años, a viajar por la costa de Gales, donde descubre las ruinas del hogar para niños especiales de Miss Peregrine. Mientras explora los destartalados cuartos y pasillos, se da cuenta que los niños que vivieron allí (uno de los cuales fue su abuelo) eran excepcionales. Quizá eran peligrosos, quizá había una buena razón para ponerlos en cuarentena en una isla desierta; incluso podría ocurrir que todavía estuvieran vivos.",
+    "genres": [
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt1935859",
+    "trailers": [
+      {
+        "source": "JJ2A6rCRves",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El hogar de Miss Peregrine para niños peculiares",
+        "description": "Asi se hizo EL HOGAR DE MISS PEREGRINE PARA NIÑOS PECULIARES (Making Of subtitulado al español)"
+      },
+      {
+        "source": "6WgCZWiCkOg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL HOGAR DE MISS PEREGRINE PARA NIÑOS PECULIARES | Tráiler"
+      },
+      {
+        "source": "EMNeogzc_bs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teen Choice Awards TV Commercial"
+      },
+      {
+        "source": "DN1uhnnKscY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "tV_IhWE4LP0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JJ2A6rCRves",
+        "title": "Making Of — El hogar de Miss Peregrine para niños peculiares",
+        "description": "Asi se hizo EL HOGAR DE MISS PEREGRINE PARA NIÑOS PECULIARES (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "6WgCZWiCkOg",
+        "title": "EL HOGAR DE MISS PEREGRINE PARA NIÑOS PECULIARES | Tráiler"
+      },
+      {
+        "ytId": "EMNeogzc_bs",
+        "title": "Teen Choice Awards TV Commercial"
+      },
+      {
+        "ytId": "DN1uhnnKscY",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "tV_IhWE4LP0",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

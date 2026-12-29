@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0318034",
+    "type": "movie",
+    "name": "El arca rusa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b7qPeDecDZ9XUCXRQ6Ybml3SHl3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lLQgQy1nX3qocg83BLTCz1911R4.jpg",
+    "releaseInfo": "2002",
+    "description": "El Marqués de Coustine, un diplomático francés del siglo XVIII con una relación de amor/odio hacia Rusia se encuentra en un viaje en el tiempo en el Palacio de Invierno de San Petersburgo -desde los tiempos de Pedro el Grande hasta nuestros días. Con él, un invisible realizador ruso (en off), que está confuso sobre la posición de Rusia en Europa.",
+    "genres": [
+      "Drama",
+      "Fantasía",
+      "Historia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0318034",
+    "trailers": [
+      {
+        "source": "P6LD6TqktYQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El arca rusa",
+        "description": "Asi se hizo EL ARCA RUSA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ZV1kphEEXn8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Russian Ark - Official Trailer"
+      },
+      {
+        "source": "hafub802VOw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Russian Ark | Official Trailer | Klassiki"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "P6LD6TqktYQ",
+        "title": "Making Of — El arca rusa",
+        "description": "Asi se hizo EL ARCA RUSA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ZV1kphEEXn8",
+        "title": "Russian Ark - Official Trailer"
+      },
+      {
+        "ytId": "hafub802VOw",
+        "title": "Russian Ark | Official Trailer | Klassiki"
+      }
+    ]
+  }
+}

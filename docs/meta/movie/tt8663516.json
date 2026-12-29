@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt8663516",
+    "type": "movie",
+    "name": "Muñeco diabólico",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fkrT2a2zJmhyp0sYu1OOAEz8ZE0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vHse4QK31Vc3X7BKKU5GOQhYxv6.jpg",
+    "releaseInfo": "2019",
+    "description": "Karen es una madre soltera que busca el regalo perfecto de cumpleaños para Andy, su hijo. Después de encontrar un muñeco y regalárselo a su hijo, será cuando ambos descubran la naturaleza maligna que esconde en su interior este juguete.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt8663516",
+    "trailers": [
+      {
+        "source": "rjB0d-xMSw4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Muñeco diabólico",
+        "description": "Asi se hizo MUÑECO DIABOLICO (2019) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "j77FnWu4mhU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MUÑECO DIABÓLICO (Child's Play) - Tráiler #1 Español | HD"
+      },
+      {
+        "source": "PeHNLikDiVw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "ZFy8ZgLd574",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "OZxn7x-40cQ",
+        "type": "Teaser",
+        "lang": "en",
+        "name": ":15 Spot - \"Review\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rjB0d-xMSw4",
+        "title": "Making Of — Muñeco diabólico",
+        "description": "Asi se hizo MUÑECO DIABOLICO (2019) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "j77FnWu4mhU",
+        "title": "MUÑECO DIABÓLICO (Child's Play) - Tráiler #1 Español | HD"
+      },
+      {
+        "ytId": "PeHNLikDiVw",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "ZFy8ZgLd574",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "OZxn7x-40cQ",
+        "title": ":15 Spot - \"Review\""
+      }
+    ]
+  }
+}

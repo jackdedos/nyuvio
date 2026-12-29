@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0090728",
+    "type": "movie",
+    "name": "Golpe en la pequeña China",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5uriF7cQQzfcgwWblJD80tIE7gu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mAxA5ltgqNXLXlm7PO5XrWSo9U1.jpg",
+    "releaseInfo": "1986",
+    "description": "Jack Burton es un camionero que, en una de sus paradas en el barrio de Chinatown, en San Francisco, le gana una gran cantidad de dinero a Wang Chi. Este le convence para que le lleve al aeropuerto a recoger a su prometida Miao Yin, tras lo cual le entregará el dinero que le debe. Cuando Miao Yin es secuestrada por unos gángsters chinos, Jack se verá envuelto en una gran aventura para rescatarla, entrando en un tenebroso mundo gobernado por Lo Pan, un mago de 2.000 años que gobierna sin piedad el mundo de los espíritus. Esquivando demonios y haciendo frente a temores incomprensibles, Jack lucha a su manera en los oscuros dominios de Lo Pan en una loca carrera para salvar a la chica.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0090728",
+    "trailers": [
+      {
+        "source": "sc7Z6YAHrHk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Golpe en la pequeña China",
+        "description": "Asi se hizo GOLPE EN LA PEQUEÑA CHINA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "QDjf9qjqPhA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Golpe en la pequeña China"
+      },
+      {
+        "source": "AXsBBqPb5YE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "92kCIrkClno",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip: Mortal Kombat"
+      },
+      {
+        "source": "dLp-2i61l3A",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Big Trouble in Little China 1986 TV trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sc7Z6YAHrHk",
+        "title": "Making Of — Golpe en la pequeña China",
+        "description": "Asi se hizo GOLPE EN LA PEQUEÑA CHINA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "QDjf9qjqPhA",
+        "title": "Golpe en la pequeña China"
+      },
+      {
+        "ytId": "AXsBBqPb5YE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "92kCIrkClno",
+        "title": "Clip: Mortal Kombat"
+      },
+      {
+        "ytId": "dLp-2i61l3A",
+        "title": "Big Trouble in Little China 1986 TV trailer #2"
+      }
+    ]
+  }
+}

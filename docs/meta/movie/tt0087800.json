@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "id": "tt0087800",
+    "type": "movie",
+    "name": "Pesadilla en Elm Street",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qDmeYxsfNA68Bn7aW8HSkAuVmWf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nzSjTiecdosBfwMGAdpt9CxltCI.jpg",
+    "releaseInfo": "1984",
+    "description": "Varios jóvenes de una pequeña localidad tienen habitualmente pesadillas en las que son perseguidos por un hombre deformado por el fuego y que usa un guante terminado en afiladas cuchillas. Algunos de ellos comienzan a ser asesinados mientras duermen por este ser, que resulta ser un asesino al que los padres de estos jóvenes quemaron vivo hace varios años tras descubrir que había asesinado a varios niños.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0087800",
+    "trailers": [
+      {
+        "source": "wZuzosOTySU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla en Elm Street (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "source": "rQaxSHDseOc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pesadilla en Elm Street (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "X2qRCfXzc7g",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pesadilla en Elm Street"
+      },
+      {
+        "source": "CBcVZcornjI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 4K Ultra HD"
+      },
+      {
+        "source": "kPpmJ7azGSY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "-kQegK3bCiQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-Release Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wZuzosOTySU",
+        "title": "Making Of — Pesadilla en Elm Street (Making Of + Extras)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET (Making of y mucho más subtitulado en español)"
+      },
+      {
+        "ytId": "rQaxSHDseOc",
+        "title": "Making Of — Pesadilla en Elm Street (Doblado)",
+        "description": "Asi se hizo PESADILLA EN ELM STREET (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "X2qRCfXzc7g",
+        "title": "Pesadilla en Elm Street"
+      },
+      {
+        "ytId": "CBcVZcornjI",
+        "title": "Official Trailer 4K Ultra HD"
+      },
+      {
+        "ytId": "kPpmJ7azGSY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "-kQegK3bCiQ",
+        "title": "Re-Release Trailer"
+      }
+    ]
+  }
+}

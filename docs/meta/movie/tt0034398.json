@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0034398",
+    "type": "movie",
+    "name": "El hombre lobo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3g8NALLvHFeN9yGXoRKrrhVp6RW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hwMWJ8G5173SGCHzrm0mVjvESaY.jpg",
+    "releaseInfo": "1941",
+    "description": "Tras varios años en Estados Unidos, el hijo de un noble inglés regresa a la mansión de su padre en Gales. Una noche que asiste a una feria zíngara es mordido por un lobo y su vida comienza a cambiar cuando teme ser el responsable de las muertes que se están produciendo en la localidad.",
+    "genres": [
+      "Terror",
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0034398",
+    "trailers": [
+      {
+        "source": "aqzFe-v7-sg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El hombre lobo",
+        "description": "Asi se hizo EL HOMBRE LOBO (1941) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "GeKQL7ddgMo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "ygxp1XdX9Rw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Dangerous Beast On The Prowl - Extended Preview"
+      },
+      {
+        "source": "TCS1wy-oNG4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Something Evil? - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aqzFe-v7-sg",
+        "title": "Making Of — El hombre lobo",
+        "description": "Asi se hizo EL HOMBRE LOBO (1941) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "GeKQL7ddgMo",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "ygxp1XdX9Rw",
+        "title": "A Dangerous Beast On The Prowl - Extended Preview"
+      },
+      {
+        "ytId": "TCS1wy-oNG4",
+        "title": "Something Evil? - Extended Preview"
+      }
+    ]
+  }
+}

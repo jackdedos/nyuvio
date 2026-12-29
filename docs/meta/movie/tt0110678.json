@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0110678",
+    "type": "movie",
+    "name": "Escape de Absolom",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jhBmqNRZEpfQfs900JJ8WUWhfRq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jVgQzfKgJ7kCvviscQXpSPD208X.jpg",
+    "releaseInfo": "1994",
+    "description": "En el año 2022 el capitán John Robbins es conducido a Absolom, una isla selvática donde los presos más conflictivos son abandonados a su suerte. Robbins se enfrenta a una situación límite: la lucha contra una sociedad salvaje y primitiva, los presos más terribles y los demonios de su pasado. Para Robbins sólo existe una salida: escapar a toda costa de Absolom.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0110678",
+    "trailers": [
+      {
+        "source": "94VWzemqt3c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Escape de Absolom",
+        "description": "Asi se hizo ESCAPE DE ABSOLOM (Making Of subtitulado al español)"
+      },
+      {
+        "source": "J_1OWBKKSbw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "wHSwdSTETXA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "No Escape (1994) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "94VWzemqt3c",
+        "title": "Making Of — Escape de Absolom",
+        "description": "Asi se hizo ESCAPE DE ABSOLOM (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "J_1OWBKKSbw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "wHSwdSTETXA",
+        "title": "No Escape (1994) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

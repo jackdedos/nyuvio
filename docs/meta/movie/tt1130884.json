@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1130884",
+    "type": "movie",
+    "name": "Shutter Island",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/56utveUWJwmG12YU7c2zKw6pbRZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rbZvGN1A1QyZuoKzhCw8QPmf2q0.jpg",
+    "releaseInfo": "2010",
+    "description": "Verano de 1954. Los agentes judiciales Teddy Daniels y Chuck Aule son destinados a una remota isla del puerto de Boston para investigar la desaparición de una peligrosa asesina recluida en el hospital psiquiátrico Ashecliffe, un centro penitenciario para criminales perturbados dirigido por el siniestro doctor John Cawley. Pronto descubrirán que el centro guarda muchos secretos, y que la isla esconde algo más peligroso que los pacientes.",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt1130884",
+    "trailers": [
+      {
+        "source": "QwQ5R88CiSs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Shutter Island",
+        "description": "Asi se hizo SHUTTER ISLAND (Making Of subtitulado al español)"
+      },
+      {
+        "source": "vmvDCDC9Ylc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Shutter Island (2010) trailer español"
+      },
+      {
+        "source": "x9lGthLqe3E",
+        "type": "Clip",
+        "lang": "en",
+        "name": "End Scene"
+      },
+      {
+        "source": "lhX-IJS82JU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Catch Not Kill Clip"
+      },
+      {
+        "source": "qdPw9x9h5CY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QwQ5R88CiSs",
+        "title": "Making Of — Shutter Island",
+        "description": "Asi se hizo SHUTTER ISLAND (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "vmvDCDC9Ylc",
+        "title": "Shutter Island (2010) trailer español"
+      },
+      {
+        "ytId": "x9lGthLqe3E",
+        "title": "End Scene"
+      },
+      {
+        "ytId": "lhX-IJS82JU",
+        "title": "Catch Not Kill Clip"
+      },
+      {
+        "ytId": "qdPw9x9h5CY",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

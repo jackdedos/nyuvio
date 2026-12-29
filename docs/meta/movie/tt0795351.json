@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0795351",
+    "type": "movie",
+    "name": "Expediente 39",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qT3IxgoA8aDZyKPIFLEWqshwLLR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1i1Jfc9e15uRM3fGp7Detsjsapw.jpg",
+    "releaseInfo": "2009",
+    "description": "Emily Jenkins es trabajadora de servicios sociales. Emily piensa que en su campo lo ha visto todo... hasta que un día conoce a su nuevo y más misterioso caso, el que hace el número 39: una problemática niña maltratada de 10 años llamada Lilith Sullivan. Confirma sus peores miedos cuando los padres de Lilith intentan matar a la niña, su única hija. Emily la salva y decide llevársela con ella, hasta que otra familia llegue para acogerla. Pero pronto decubrirá que Lilith no es tan inocente como aparenta.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0795351",
+    "trailers": [
+      {
+        "source": "0IOCY963s2w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Expediente 39",
+        "description": "Asi se hizo EXPEDIENTE 39 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "eVrOSywB1cc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EXPEDIENTE 39 (Trailer español)"
+      },
+      {
+        "source": "oTXOxLI0kVQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "CASE 39 Trailer HD allhorrornews.blogspot.com"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0IOCY963s2w",
+        "title": "Making Of — Expediente 39",
+        "description": "Asi se hizo EXPEDIENTE 39 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "eVrOSywB1cc",
+        "title": "EXPEDIENTE 39 (Trailer español)"
+      },
+      {
+        "ytId": "oTXOxLI0kVQ",
+        "title": "CASE 39 Trailer HD allhorrornews.blogspot.com"
+      }
+    ]
+  }
+}

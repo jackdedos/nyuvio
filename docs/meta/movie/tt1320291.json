@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt1320291",
+    "type": "movie",
+    "name": "El arrecife",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wjmlaHPMZjBqAwnPr1KwWvrwxnS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x4bo1wEOcgmvrFftalSKeeFsGoL.jpg",
+    "releaseInfo": "2010",
+    "description": "Un grupo de amigos se encuentra navegando por la gran barrera de coral \"Great Barrier Reef\", el arrecife de corales más grande de todo el mundo en Australia, pero su embarcación vuelca y deciden nadar hasta la costa todos juntos... cuando un tiburón blanco les empieza a perseguir.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt1320291",
+    "trailers": [
+      {
+        "source": "o3-6pA8yQvk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El arrecife",
+        "description": "COMO RODAR UNA PELICULA DE TIBURONES DE VERDAD --- Asi se hizo EL ARRECIFE (THE REEF)"
+      },
+      {
+        "source": "Q7Sy8KEyUms",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "RAFE93b2HhI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "o3-6pA8yQvk",
+        "title": "Making Of — El arrecife",
+        "description": "COMO RODAR UNA PELICULA DE TIBURONES DE VERDAD --- Asi se hizo EL ARRECIFE (THE REEF)"
+      },
+      {
+        "ytId": "Q7Sy8KEyUms",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "RAFE93b2HhI",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

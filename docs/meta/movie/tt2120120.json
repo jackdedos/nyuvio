@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2120120",
+    "type": "movie",
+    "name": "Pixels",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d45faoiDeZsrdIdYpLy34vtYf3S.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6UFnKzVzFqKDjs4iCVLJdneK3ch.jpg",
+    "releaseInfo": "2015",
+    "description": "Pixels cuenta como unos extraterrestres malinterpretan las imágenes de las máquinas recreativas como una declaración de guerra y deciden atacar la tierra, empleando dichos juegos como modelos para el asalto. El presidente de EEUU, Will Cooper (Kevin James), recurre entonces a su gran amigo de la infancia y campeón de las maquinitas de los años 80, Sam Brenner (Adam Sandler), quien actualmente trabaja como instalador de sistemas de home cinema, para encabezar un equipo de expertos jugadores de su época (Dinklage y Gad) cuya misión será derrotar a los extraterrestres y salvar al planeta. Monaghan interpreta al experto en armas del equipo.",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt2120120",
+    "trailers": [
+      {
+        "source": "02hTAVatxKM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pixels",
+        "description": "Asi se hizo PIXELS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Lo9IWjUnMeo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PIXELS. Tráiler Final Oficial HD en español. Ya en cines."
+      },
+      {
+        "source": "v5kTR1MGBuw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Now on Blu-ray and Digital HD!"
+      },
+      {
+        "source": "eIOcWZOQL5M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "XAHprLW48no",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "02hTAVatxKM",
+        "title": "Making Of — Pixels",
+        "description": "Asi se hizo PIXELS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Lo9IWjUnMeo",
+        "title": "PIXELS. Tráiler Final Oficial HD en español. Ya en cines."
+      },
+      {
+        "ytId": "v5kTR1MGBuw",
+        "title": "Now on Blu-ray and Digital HD!"
+      },
+      {
+        "ytId": "eIOcWZOQL5M",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "XAHprLW48no",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

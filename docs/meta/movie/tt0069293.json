@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0069293",
+    "type": "movie",
+    "name": "Solaris",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/69J6Hplvaw5o5lfCRqFRd4nmuH7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jZv1u7uzpOE5JOc2MmrvPUZWoyb.jpg",
+    "releaseInfo": "1972",
+    "description": "Un científico es enviado a la estación espacial de un remoto planeta cubierto de agua para investigar la misteriosa muerte de un médico. Adaptación del clásico de ciencia-ficción del escritor polaco Stanislaw Lem.",
+    "genres": [
+      "Drama",
+      "Ciencia ficción",
+      "Misterio"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0069293",
+    "trailers": [
+      {
+        "source": "gXRMcLEGcTM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Solaris",
+        "description": "Asi se hizo SOLARIS de Andrei Tartovsky (Making Of subtitulado al español)"
+      },
+      {
+        "source": "BBYJH6UAAfw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tarkovsky's SOLARIS (Trailer) - coming Nov. 30 | Austin Film Society"
+      },
+      {
+        "source": "jfzGX6266Vo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Solaris (Modern Trailer)"
+      },
+      {
+        "source": "xXa6XpaxBS0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Solaris. Part 2 (fantasy, dir.Andrey Tarkovsky, 1972)"
+      },
+      {
+        "source": "6-4KydP92ss",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Solaris. Part 1 (fantasy, dir.Andrey Tarkovsky, 1972)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gXRMcLEGcTM",
+        "title": "Making Of — Solaris",
+        "description": "Asi se hizo SOLARIS de Andrei Tartovsky (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "BBYJH6UAAfw",
+        "title": "Tarkovsky's SOLARIS (Trailer) - coming Nov. 30 | Austin Film Society"
+      },
+      {
+        "ytId": "jfzGX6266Vo",
+        "title": "Solaris (Modern Trailer)"
+      },
+      {
+        "ytId": "xXa6XpaxBS0",
+        "title": "Solaris. Part 2 (fantasy, dir.Andrey Tarkovsky, 1972)"
+      },
+      {
+        "ytId": "6-4KydP92ss",
+        "title": "Solaris. Part 1 (fantasy, dir.Andrey Tarkovsky, 1972)"
+      }
+    ]
+  }
+}

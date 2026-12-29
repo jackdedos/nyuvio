@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0047086",
+    "type": "movie",
+    "name": "Escrito en el cielo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ffOgOJ0EfT03BAUkI1AS6lwVGWk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xgzMiezZQ3NEVXxlb2nlBTPKYg4.jpg",
+    "releaseInfo": "1954",
+    "description": "Dan Roman, un veterano piloto con un trágico pasado, se tendrá que hacer cargo de un avión de pasajeros que atraviesa el Pacífico y se encuentra en graves dificultades.",
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0047086",
+    "trailers": [
+      {
+        "source": "18MGc_qZeQs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Escrito en el cielo",
+        "description": "Asi se hizo ESCRITO EN EL CIELO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "64BarFD6Mso",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The High and the Mighty - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "18MGc_qZeQs",
+        "title": "Making Of — Escrito en el cielo",
+        "description": "Asi se hizo ESCRITO EN EL CIELO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "64BarFD6Mso",
+        "title": "The High and the Mighty - Trailer"
+      }
+    ]
+  }
+}

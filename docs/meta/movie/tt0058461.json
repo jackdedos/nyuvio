@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0058461",
+    "type": "movie",
+    "name": "Por un puñado de dólares",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/la1A6gknPnZd0bZgL6C7poN11v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+    "releaseInfo": "1964",
+    "description": "Tras la muerte de Juárez, en México dominan la injusticia y el terror. Joe, un pistolero vagabundo, llega al pueblo fronterizo de San Miguel, donde dos familias se disputan el control del territorio, y entra al servicio del clan Rojo. Una noche, Joe es testigo del intercambio de oro por armas entre mexicanos y soldados de la Unión...",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0058461",
+    "trailers": [
+      {
+        "source": "f0AIuKd1oZw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Por un puñado de dólares",
+        "description": "Asi se hizo POR UN PUÑADO DE DOLARES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "f_oZUWAdEe8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "aEkjT5A9iKc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "RFWYI5buWlY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Official Trailer"
+      },
+      {
+        "source": "uHfvXu_Hv1s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ramón Meets The Stranger"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f0AIuKd1oZw",
+        "title": "Making Of — Por un puñado de dólares",
+        "description": "Asi se hizo POR UN PUÑADO DE DOLARES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "f_oZUWAdEe8",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "aEkjT5A9iKc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "RFWYI5buWlY",
+        "title": "4K Restoration Official Trailer"
+      },
+      {
+        "ytId": "uHfvXu_Hv1s",
+        "title": "Ramón Meets The Stranger"
+      }
+    ]
+  }
+}

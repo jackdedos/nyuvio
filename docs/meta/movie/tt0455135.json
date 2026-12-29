@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0455135",
+    "type": "movie",
+    "name": "The Eye... Infinity",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d3JNxLRAL8lxbqxZckGQQ9l1tgX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3r6LQd458zAcMJij4uvi2GDT36I.jpg",
+    "releaseInfo": "2005",
+    "description": "Algunos creen que nuestro mundo es uno de tantos; que nuestra existencia es meramente una intersección entre varias dimensiones, conocidas y desconocidas. Nos cruzamos con extraños a los que no vemos, se tararean canciones que no oímos. La mayoría de nosotros nunca permanecemos ignorantes a estos hechos. Entre los muchos ritos y prácticas existentes hay uno, el rito del Ocho, que es el más poderoso método para contactar con el mundo espiritual. Nadie parece conocer su origen pero nadie duda de su autenticidad, porque como cualquier otro mito insondable, aquellos que lo han probado nunca han regresado para explicarlo.",
+    "genres": [
+      "Comedia",
+      "Terror"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0455135",
+    "trailers": [
+      {
+        "source": "fpUi1PExBww",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Eye... Infinity",
+        "description": "Asi se hizo THE EYE INFINITY (THE EYE 3) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "SHp8GUAf59k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE EYE 3 (2008) Trailer Remastered HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fpUi1PExBww",
+        "title": "Making Of — The Eye... Infinity",
+        "description": "Asi se hizo THE EYE INFINITY (THE EYE 3) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "SHp8GUAf59k",
+        "title": "THE EYE 3 (2008) Trailer Remastered HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1655420",
+    "type": "movie",
+    "name": "Mi semana con Marilyn",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oOdCpQa0sulVMsknNF22J52aRzi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hcd6fUy5Tzt7rg6DZkgBX9xBusm.jpg",
+    "releaseInfo": "2011",
+    "description": "Londres, 1956. El genial actor y director de cine Laurence Olivier está a punto de comenzar el rodaje de su próxima película, estrenada en 1957 como «El príncipe y la corista», protagonizada por Marilyn Monroe. El joven Colin Clark, que sueña con hacer carrera en el mundo del cine, consigue un trabajo en el plató como tercer ayudante de dirección.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1655420",
+    "trailers": [
+      {
+        "source": "CIyhi-cAQU0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mi semana con Marilyn (Entrevistas + Rodaje)",
+        "description": "Asi se hizo MI SEMANA CON MARILYN (Entrevistas + Detrás de las cámaras subtituladas al español)"
+      },
+      {
+        "source": "K7pCmFzrejQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "NeHDZODFKNw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CIyhi-cAQU0",
+        "title": "Making Of — Mi semana con Marilyn (Entrevistas + Rodaje)",
+        "description": "Asi se hizo MI SEMANA CON MARILYN (Entrevistas + Detrás de las cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "K7pCmFzrejQ",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "NeHDZODFKNw",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

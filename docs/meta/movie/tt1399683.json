@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1399683",
+    "type": "movie",
+    "name": "Winter's Bone",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zhucKonJPtPUSVmBhwlkteMamlh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wW4dZWEfUIXWVKhKsPFBokndJbI.jpg",
+    "releaseInfo": "2010",
+    "description": "Ree Dolly (Jennifer Lawrence) es una joven de 17 años que tiene que hacerse cargo de su familia en una situación de extrema precariedad económica. Pero lo peor es que su padre, tras salir de la cárcel en libertad condicional, desaparece misteriosamente, lo que agrava todavía más los problemas de la familia. Encontrarlo se convierte para Ree Dolly en una cuestión vital.",
+    "genres": [
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt1399683",
+    "trailers": [
+      {
+        "source": "AFTA8ezmuIw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Winter's Bone",
+        "description": "Asi se hizo WINTER'S BONE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "XfG2GLvjaU0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Winter's Bone - Trailer HD en Español"
+      },
+      {
+        "source": "bE_X2pDRXyY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AFTA8ezmuIw",
+        "title": "Making Of — Winter's Bone",
+        "description": "Asi se hizo WINTER'S BONE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "XfG2GLvjaU0",
+        "title": "Winter's Bone - Trailer HD en Español"
+      },
+      {
+        "ytId": "bE_X2pDRXyY",
+        "title": "Official US Theatrical Trailer"
+      }
+    ]
+  }
+}

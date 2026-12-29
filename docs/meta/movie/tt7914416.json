@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt7914416",
+    "type": "movie",
+    "name": "One Cut of the Dead",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/n6tXUFMRHDGRcVXRF1SErjtobrX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oslUsPw3PUhDVK7a5soTvCAuaO7.jpg",
+    "releaseInfo": "2017",
+    "description": "El rodaje de una película de zombies en un almacén abandonado en el que se habían realizado experimentos militares se ve torpedeado por la irrupción de… ¡zombies! Estamos en el terreno del cliché, pero nada en One Cut of the Dead es lo que parece a primera vista. Con un plano secuencia de más de media hora y con un tono de humor desmadrado, esta adorable zomedia da una nueva vida al cine de no-muertos.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt7914416",
+    "trailers": [
+      {
+        "source": "6ZpWGgTZik4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — One Cut of the Dead",
+        "description": "Asi se hizo ONE CUT OF THE DEAD (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Du2XfUDfjN0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"One Cut of the Dead\" English subtitled Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6ZpWGgTZik4",
+        "title": "Making Of — One Cut of the Dead",
+        "description": "Asi se hizo ONE CUT OF THE DEAD (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Du2XfUDfjN0",
+        "title": "\"One Cut of the Dead\" English subtitled Trailer"
+      }
+    ]
+  }
+}

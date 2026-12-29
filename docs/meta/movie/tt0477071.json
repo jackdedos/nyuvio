@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0477071",
+    "type": "movie",
+    "name": "Premonition (7 días)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4moBOPqMFXP3n78YobuJ9c4IokH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/esXYvlivZ8j0HGqob949CIjqnGi.jpg",
+    "releaseInfo": "2007",
+    "description": "Linda Hanson (Sandra Bullock) tiene una casa preciosa, un marido que la quiere y dos hijas adorables. Su vida es perfecta, hasta que recibe una devastadora noticia: su esposo Jim (Julian McMahon) ha fallecido en un accidente de coche. Al despertarse a la mañana siguiente, Linda descubre que su marido sigue vivo. En un principio, Linda cree que el accidente ha debido de ser una pesadilla... hasta que ocurre de nuevo. Algunos días Jim sigue a su lado cuando se despierta, pero otros debe enfrentarse a la realidad de haberse quedado viuda. Por alguna razón inexplicable, los días están desordenados. La traumática premonición de Linda desencadena una serie de extraños sucesos que alteran el tiempo. En un intento desesperado por salvar a su familia, Linda lucha furiosamente contra el tiempo y el destino para intentar conservar todo lo que ella y Jim han construido juntos.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0477071",
+    "trailers": [
+      {
+        "source": "t9MnqgvHWU4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Premonition (7 días) (Entrevistas + Rodaje)",
+        "description": "Asi se hizo PREMONITION de Norio Tsuruta (Entrevista + Detrás de las Cámaras con Doblaje al español)"
+      },
+      {
+        "source": "Y0P1eFoln-A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler español \"Premonition: Siete días\""
+      },
+      {
+        "source": "2ALLgKiE4gU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Premonition (2007) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "t9MnqgvHWU4",
+        "title": "Making Of — Premonition (7 días) (Entrevistas + Rodaje)",
+        "description": "Asi se hizo PREMONITION de Norio Tsuruta (Entrevista + Detrás de las Cámaras con Doblaje al español)"
+      },
+      {
+        "ytId": "Y0P1eFoln-A",
+        "title": "Tráiler español \"Premonition: Siete días\""
+      },
+      {
+        "ytId": "2ALLgKiE4gU",
+        "title": "Premonition (2007) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0120689",
+    "type": "movie",
+    "name": "La milla verde",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aBQiJRxGRrX0mXFMjxyzWYFtEnf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+    "releaseInfo": "1999",
+    "description": "En el sur de los Estados Unidos, en plena Depresión, Paul Edgecomb es un vigilante penitenciario a cargo de la Milla Verde, un pasillo que separa las celdas de los reclusos condenados a la silla eléctrica. Esperando su ejecución está John Coffey, un gigantesco negro acusado de asesinar brutalmente a dos hermanas de nueve años. Tras una personalidad ingenua, Coffey esconde un don sobrenatural prodigioso. A medida que transcurre la historia, Paul Edgecomb aprende que los milagros ocurren... incluso en los lugares más insospechados.",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt0120689",
+    "trailers": [
+      {
+        "source": "yD-uZdxl1qM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La milla verde",
+        "description": "Asi se hizo LA MILLA VERDE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "hBtSF4-cnzk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler \"La milla verde\""
+      },
+      {
+        "source": "Bg7epsq0OIQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "waxUFd7Hi6s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Del's Execution is Sabotaged"
+      },
+      {
+        "source": "YVUz6xZXSzI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "10 Minute Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yD-uZdxl1qM",
+        "title": "Making Of — La milla verde",
+        "description": "Asi se hizo LA MILLA VERDE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "hBtSF4-cnzk",
+        "title": "Tráiler \"La milla verde\""
+      },
+      {
+        "ytId": "Bg7epsq0OIQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "waxUFd7Hi6s",
+        "title": "Del's Execution is Sabotaged"
+      },
+      {
+        "ytId": "YVUz6xZXSzI",
+        "title": "10 Minute Preview"
+      }
+    ]
+  }
+}

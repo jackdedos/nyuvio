@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0064276",
+    "type": "movie",
+    "name": "Easy Rider (Buscando mi destino)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aj7TJr1A2QzlAjx5fBxM4NLSObE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qvTmYyYsv71qTq5syAq24k1kGk.jpg",
+    "releaseInfo": "1969",
+    "description": "Dos jóvenes motoristas de Los Ángeles emprenden un viaje hacia Nueva Orleáns. Cruzan todo el país con la intención de descubrir América. Después de vender cocaína a un hombre de Los Ángeles, Billy y Wiatt (alias Capitán América) asisten a la fiesta del Mardî Gras. Pronto reanudan el viaje y se van encontrando con personajes de lo más estrafalario, entre ellos un ranchero y su familia, o un autoestopista de una comuna hippie, antes de ser arrestados en un pueblecito por parar sin un permiso. Su compañero de celda, un abogado borracho, les hace un gran favor sacándoles de la cárcel y luego decide unirse a ellos.",
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0064276",
+    "trailers": [
+      {
+        "source": "3eBDatEg_BA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Easy Rider (Buscando mi destino) (Parte 1/2)",
+        "description": "Asi se hizo EASY RIDER (Parte 1/2) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "81aigO_cjqk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Easy Rider (Buscando mi destino) (Parte 2/2)",
+        "description": "Asi se hizo EASY RIDER (Parte 2/2) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "IlfpTppsR0U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3eBDatEg_BA",
+        "title": "Making Of — Easy Rider (Buscando mi destino) (Parte 1/2)",
+        "description": "Asi se hizo EASY RIDER (Parte 1/2) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "81aigO_cjqk",
+        "title": "Making Of — Easy Rider (Buscando mi destino) (Parte 2/2)",
+        "description": "Asi se hizo EASY RIDER (Parte 2/2) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "IlfpTppsR0U",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

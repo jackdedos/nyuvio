@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0482599",
+    "type": "movie",
+    "name": "Retratos del más allá",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/llLDEE5fEEtW8zQwnwzjSVPtGXN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nzievM20bSwmUMV6ELFA3w2uKtz.jpg",
+    "releaseInfo": "2008",
+    "description": "Cabía suponer que para el fotógrafo Ben y su reciente esposa Jane, el nuevo encargo que aquél recibe -una lucrativa sesión fotográfica de modas en Tokio- sería una mezcla de luna de miel y trabajo. Cargados con tan exótica oportunidad profesional y las ilimitadas posibilidades de un nuevo matrimonio, Ben y Jane llegan al Japón. Pero mientras circulan por una carretera de montaña que conduce al Monte Fuji, su automóvil arrolla a una joven que estaba en medio de la carretera y que se había materializado de no se sabe dónde. Al recuperar la consciencia después del accidente, Ben y Jane son incapaces de hallar rastro alguno de la muchacha que Jane cree haber golpeado con el coche... Remake de una película tailandesa de mismo título de 2005.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0482599",
+    "trailers": [
+      {
+        "source": "O-wfWP9d660",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Retratos del más allá",
+        "description": "Asi se hizo RETRATOS DEL MAS ALLÁ (SHUTTER) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "BSNg47ntpt8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Shutter (2008) Official Trailer - Shutter (2008) Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "O-wfWP9d660",
+        "title": "Making Of — Retratos del más allá",
+        "description": "Asi se hizo RETRATOS DEL MAS ALLÁ (SHUTTER) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "BSNg47ntpt8",
+        "title": "Shutter (2008) Official Trailer - Shutter (2008) Official Trailer"
+      }
+    ]
+  }
+}

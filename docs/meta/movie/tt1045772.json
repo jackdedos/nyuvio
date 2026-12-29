@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt1045772",
+    "type": "movie",
+    "name": "Phillip Morris ¡Te quiero!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7pdyFaA3E8VfqOcKnhYPdIDrvGA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sGelj98GTvGgx9yq2vNdvRoyXH4.jpg",
+    "releaseInfo": "2010",
+    "description": "La historia se centra en Steven Russell, un modélico y convencional padre de familia que tras sufrir un accidente de tráfico decide dejar atrás la farsa que estaba viviendo: es gay y además lo sabe desde niño. Así, Steven comienza una nueva y disipada vida, viéndose obligado a cometer una serie de fraudes para poder costearse sus gastos. Sus acciones lo conducirán a la cárcel, donde se enamora de su compañero de celda, Phillip Morris, con quien inicia una relación. Sin embargo, el sistema penitenciario separará a la pareja, y Russell perpetrará varios intentos de fuga para reunirse de nuevo con su amado.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt1045772",
+    "trailers": [
+      {
+        "source": "Ec-dZRfufvM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Phillip Morris ¡Te quiero!",
+        "description": "Asi se hizo PHILLIP MORRIS TE QUIERO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "01dljIcgiMw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "'I Love You Phillip Morris' Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ec-dZRfufvM",
+        "title": "Making Of — Phillip Morris ¡Te quiero!",
+        "description": "Asi se hizo PHILLIP MORRIS TE QUIERO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "01dljIcgiMw",
+        "title": "'I Love You Phillip Morris' Trailer HD"
+      }
+    ]
+  }
+}

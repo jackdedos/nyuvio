@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt2378507",
+    "type": "movie",
+    "name": "El castillo de cristal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/m2i9EzAPzqADQDD5YfSICkyUQK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lBDOPBbmI0mKqBAakiLZ0BdgzET.jpg",
+    "releaseInfo": "2017",
+    "description": "Una joven crece en una familia disfuncional de nómadas inconformistas, con una madre excéntrica y un padre alcohólico que distrae a los niños con su imaginación para que ignoren su pobreza. Basada en las memorias de Jeanette Walls.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt2378507",
+    "trailers": [
+      {
+        "source": "xXLy3RStpM4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El castillo de cristal",
+        "description": "Asi se hizo EL CASTILLO DE CRISTAL (Making Of subtitulado en español)"
+      },
+      {
+        "source": "56yUSB2UH30",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El castillo de cristal - Trailer español (HD)"
+      },
+      {
+        "source": "pJUuhCMbWyg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer “Dream”"
+      },
+      {
+        "source": "VJFRjL8_Dvs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "OVZiXFOUZKI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip “Lifestyle”"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xXLy3RStpM4",
+        "title": "Making Of — El castillo de cristal",
+        "description": "Asi se hizo EL CASTILLO DE CRISTAL (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "56yUSB2UH30",
+        "title": "El castillo de cristal - Trailer español (HD)"
+      },
+      {
+        "ytId": "pJUuhCMbWyg",
+        "title": "Official Trailer “Dream”"
+      },
+      {
+        "ytId": "VJFRjL8_Dvs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "OVZiXFOUZKI",
+        "title": "Official Clip “Lifestyle”"
+      }
+    ]
+  }
+}

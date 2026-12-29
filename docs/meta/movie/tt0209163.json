@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0209163",
+    "type": "movie",
+    "name": "El regreso de la momia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/t6u4IhUnFE6Po9XQWKjFsl1dAwH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7s7WkAFPBsMTprYMbqbgKoppQsR.jpg",
+    "releaseInfo": "2001",
+    "description": "Han pasado diez años, Rick O'Connell se ha casado con Evelyn, y ambos son padres del pequeño Alex, de ocho años. Cuando, tras una serie de acontecimientos, la momia del antiguo sacerdote egipcio Im-Ho-Tep es resucitada por una extraña secta en el British Museum, y la maldición milenaria del Rey Escorpión -que seis mil años atrás traicionó al dios Anubis- lo devuelve a la vida, el choque entre ambas fuerzas malignas desencadenará el caos en el mundo... si Rick y Evelyn no consiguen evitarlo.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Fantasía"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0209163",
+    "trailers": [
+      {
+        "source": "_DYWmspe8wM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El regreso de la momia (Subtitulado)",
+        "description": "Asi se hizo EL REGRESO DE LA MOMIA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "voKgcq-uMd4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El regreso de la momia (Entrevistas)",
+        "description": "Entrevista a THE ROCK Dwayne Johnson para EL REGRESO DE LA MOMIA (Subtitulado al español)"
+      },
+      {
+        "source": "ptmLrNpmcBo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "BOh3mbolnfA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "25th Anniversary Trailer"
+      },
+      {
+        "source": "xD1zK8Plib0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Evelyn O’Connell Fights to Save Her Son"
+      },
+      {
+        "source": "_fTtdWbpLvM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Invasion in 4K HDR"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_DYWmspe8wM",
+        "title": "Making Of — El regreso de la momia (Subtitulado)",
+        "description": "Asi se hizo EL REGRESO DE LA MOMIA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "voKgcq-uMd4",
+        "title": "Making Of — El regreso de la momia (Entrevistas)",
+        "description": "Entrevista a THE ROCK Dwayne Johnson para EL REGRESO DE LA MOMIA (Subtitulado al español)"
+      },
+      {
+        "ytId": "ptmLrNpmcBo",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "BOh3mbolnfA",
+        "title": "25th Anniversary Trailer"
+      },
+      {
+        "ytId": "xD1zK8Plib0",
+        "title": "Evelyn O’Connell Fights to Save Her Son"
+      },
+      {
+        "ytId": "_fTtdWbpLvM",
+        "title": "The Invasion in 4K HDR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0047296",
+    "type": "movie",
+    "name": "La ley del silencio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rf342b70NdNhZIIQWFKa8sSDyf6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j0qTehcyVVV1VEzrJ7YYtoFmWNw.jpg",
+    "releaseInfo": "1954",
+    "description": "El exboxeador Terry Malloy podría haber sido un serio aspirante al título, pero se ve obligado a ganarse la vida trabajando para Johnny Friendly, el jefe de la conflictiva banda de gánsteres de la ciudad. Cuando dos de los matones de Friendly asesinan brutalmente a un hombre, Terry comienza a sentirse culpable con la vida que lleva, iniciando una peligrosa lucha para derrocar el imperio del hampa",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0047296",
+    "trailers": [
+      {
+        "source": "YIXSlolPqRU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La ley del silencio",
+        "description": "Asi se hizo LA LEY DEL SILENCIO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "CeRET_AATic",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Terry Malloy and Edie Argue Over The Right Thing To Do | On the Waterfront (1954) | TCM"
+      },
+      {
+        "source": "-lbQ3hReaJI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Terry Malloy Could've Been a Contender | On the Waterfront (1954) | TCM"
+      },
+      {
+        "source": "boekTHsOIY8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "On the Waterfront (1954) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YIXSlolPqRU",
+        "title": "Making Of — La ley del silencio",
+        "description": "Asi se hizo LA LEY DEL SILENCIO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "CeRET_AATic",
+        "title": "Terry Malloy and Edie Argue Over The Right Thing To Do | On the Waterfront (1954) | TCM"
+      },
+      {
+        "ytId": "-lbQ3hReaJI",
+        "title": "Terry Malloy Could've Been a Contender | On the Waterfront (1954) | TCM"
+      },
+      {
+        "ytId": "boekTHsOIY8",
+        "title": "On the Waterfront (1954) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

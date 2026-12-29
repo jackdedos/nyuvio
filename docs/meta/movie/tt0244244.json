@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0244244",
+    "type": "movie",
+    "name": "Operación Swordfish",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4m5vfDOCELjqA12KbuxS9ucDEnO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eSxvC0Qw0A9AfI355MF9dSItrfR.jpg",
+    "releaseInfo": "2001",
+    "description": "Stanley Jobson (Hugh Jackman), un experto en informática que acaba de salir de prisión, es requerido por el terrorista Gabriel Shear (John Travolta) para que le ayude a decodificar un complicado código de seguridad de una cuenta secreta. Sólo unos pocos hackers en el mundo son capaces de realizar dicho trabajo, y él es uno de ellos. Pese a que no puede tocar un ordenador, los métodos de Shear obligarán a Jobson a ayudarle en su misión... Un thriller de acción que fue Nº1 de taquilla en USA.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0244244",
+    "trailers": [
+      {
+        "source": "XNOA-_MN6V0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Operación Swordfish",
+        "description": "Asi se hizo OPERACION SWORDFISH (Making Of subtitulado al español)"
+      },
+      {
+        "source": "BgYPMc070w8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Swordfish - Trailer"
+      },
+      {
+        "source": "MTWGd-63sIM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XNOA-_MN6V0",
+        "title": "Making Of — Operación Swordfish",
+        "description": "Asi se hizo OPERACION SWORDFISH (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "BgYPMc070w8",
+        "title": "Swordfish - Trailer"
+      },
+      {
+        "ytId": "MTWGd-63sIM",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

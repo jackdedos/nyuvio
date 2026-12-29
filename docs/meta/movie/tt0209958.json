@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0209958",
+    "type": "movie",
+    "name": "La celda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vBJuude7Wgb2h9VJvid7ExZigsU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iFJ7GEIjIysbEJ36TohH28x6Nyu.jpg",
+    "releaseInfo": "2000",
+    "description": "Catherine Deane es una psicoterapeuta que forma parte de un revolucionario tratamiento que le permite literalmente introducir su mente en la de sus pacientes. Sus experiencias con este método cobran un giro inesperado cuando un agente del FBI le llega con una petición desesperada: introducirse en la mente de un asesino en serie, Carl Stargher, que se encuentra en coma tras haber secuestrado y atrapado a una mujer cuya vida está en serio peligro si no consiguen descubrir su paradero.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0209958",
+    "trailers": [
+      {
+        "source": "vc89TvGw3sE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La celda",
+        "description": "Asi se hizo LA CELDA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ZhH3CHunglk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "zcd1bXixhBA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "TjXbpXzMirU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vc89TvGw3sE",
+        "title": "Making Of — La celda",
+        "description": "Asi se hizo LA CELDA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ZhH3CHunglk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "zcd1bXixhBA",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "TjXbpXzMirU",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

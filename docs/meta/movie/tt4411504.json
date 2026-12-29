@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt4411504",
+    "type": "movie",
+    "name": "El clan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mhFKzAvuBb87fwygkcLvhiJ0bbS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wbA13Xns8EtbIubDOPLl7kCYYA4.jpg",
+    "releaseInfo": "2015",
+    "description": "La historia se basa en el caso policial del Clan Puccio, que conmocionó a la sociedad argentina a principios de los 80. Tras la aparente normalidad de los Puccio se oculta un siniestro clan dedicado al secuestro y al asesinato. Arquímedes, el patriarca, lidera y planifica las operaciones. Alejandro, el hijo mayor, estrella de un club de rugby, se sirve de su popularidad para no levantar sospechas. Los demás miembros de la familia son cómplices en mayor o menor grado de los crímenes del clan y viven de los beneficios obtenidos de los rescates que pagan los familiares de los secuestrados.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Crimen"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt4411504",
+    "trailers": [
+      {
+        "source": "3EZAbHKW0M0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El clan (Featurette)",
+        "description": "Asi se hizo EL CLAN (2015) (Featurette subtitulada en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3EZAbHKW0M0",
+        "title": "Making Of — El clan (Featurette)",
+        "description": "Asi se hizo EL CLAN (2015) (Featurette subtitulada en español)"
+      }
+    ]
+  }
+}

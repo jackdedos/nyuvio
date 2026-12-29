@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt1964624",
+    "type": "movie",
+    "name": "En la casa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qJVwaH4t7Rlhw9g02sS2VpUYyp5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rSlu3MWZzOVBy6e6UEw9mPLMzUO.jpg",
+    "releaseInfo": "2012",
+    "description": "Un profesor de literatura francesa, desalentado y hastiado por las insulsas y torpes redacciones de sus nuevos alumnos, descubre entusiasmado que, por el contrario, el chico que se sienta al fondo de la clase, muestra en sus trabajos un agudo y sutil sentido de la observación. Este chico, que se siente extrañamente fascinado por la familia de uno de sus compañeros, escribirá, animado por el profesor, una especie de novela sobre esa familia (y también sobre el profesor), en la que es difícil distinguir entre realidad y ficción.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt1964624",
+    "trailers": [
+      {
+        "source": "yJf64q1U-_Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — En la casa",
+        "description": "Asi se hizo EN LA CASA de François Ozon (Making Of subtitulado en español)"
+      },
+      {
+        "source": "oxbWP_oYLGQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "In the House / Dans la maison (2012) - Trailer English Subs"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yJf64q1U-_Q",
+        "title": "Making Of — En la casa",
+        "description": "Asi se hizo EN LA CASA de François Ozon (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "oxbWP_oYLGQ",
+        "title": "In the House / Dans la maison (2012) - Trailer English Subs"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0486946",
+    "type": "movie",
+    "name": "Cerdos salvajes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zNaG2RXgp6DFYmkojMPtW0ZpC0B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/es74vwJqbT6cwMdJmTeSIcjJjoo.jpg",
+    "releaseInfo": "2007",
+    "description": "Cuatro amigos de mediana edad (Travolta, Allen, Lawrence y H. Macy), entusiastas de las motos, deciden huir de la rutina de la gran ciudad y emprender un viaje liberador recorriendo Estados Unidos en sus motos.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0486946",
+    "trailers": [
+      {
+        "source": "ug-tmcsSEsA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cerdos salvajes",
+        "description": "Asi se hizo CERDOS SALVAJES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "HUHKB5UZHI8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Cerdos Salvajes Español - Meveo.es"
+      },
+      {
+        "source": "r6SSpOJ_aS4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Wild Hogs (2007) ORIGINAL TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ug-tmcsSEsA",
+        "title": "Making Of — Cerdos salvajes",
+        "description": "Asi se hizo CERDOS SALVAJES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "HUHKB5UZHI8",
+        "title": "Trailer Cerdos Salvajes Español - Meveo.es"
+      },
+      {
+        "ytId": "r6SSpOJ_aS4",
+        "title": "Wild Hogs (2007) ORIGINAL TRAILER [HD]"
+      }
+    ]
+  }
+}

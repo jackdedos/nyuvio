@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "id": "tt0083987",
+    "type": "movie",
+    "name": "Gandhi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xkB9dSy7WlQOsOinevVuebXiXvU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gum3tuO1zKHBdElSQPS08PJ1w67.jpg",
+    "releaseInfo": "1982",
+    "description": "Después de defender los derechos de los ciudadanos africanos en Sudáfrica, Gandhi, considerando que también los hindúes son ciudadanos de segunda clase en su propia tierra, los incita a sublevarse contra el Imperio Británico mediante la doctrina de la no-violencia.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0083987",
+    "trailers": [
+      {
+        "source": "oB0cK2W-9lE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gandhi (Parte 1/4)",
+        "description": "Asi se hizo GANDHI - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "aYMjWF3ht14",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gandhi (Parte 2/4)",
+        "description": "Asi se hizo GANDHI - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "oYfDS6sj70w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gandhi (Parte 3/4)",
+        "description": "Asi se hizo GANDHI - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "bqZZxHlwB-I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Gandhi (Parte 4/4)",
+        "description": "Asi se hizo GANDHI - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "vziq3CA_C30",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oB0cK2W-9lE",
+        "title": "Making Of — Gandhi (Parte 1/4)",
+        "description": "Asi se hizo GANDHI - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "aYMjWF3ht14",
+        "title": "Making Of — Gandhi (Parte 2/4)",
+        "description": "Asi se hizo GANDHI - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "oYfDS6sj70w",
+        "title": "Making Of — Gandhi (Parte 3/4)",
+        "description": "Asi se hizo GANDHI - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "bqZZxHlwB-I",
+        "title": "Making Of — Gandhi (Parte 4/4)",
+        "description": "Asi se hizo GANDHI - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "vziq3CA_C30",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt0432021",
+    "type": "movie",
+    "name": "Resident Evil III. Extinción",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lP0cconRQqe6O4c6L2mVADDvFyt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mcEMCgoTCr7EGv64y2CyUSTlRlA.jpg",
+    "releaseInfo": "2007",
+    "description": "Tercera entrega de la saga basada en los famosos videojuegos. En esta ocasión, nuestra heroína, Milla Jovovich, junto con los supervivientes de la catástrofe acontecida en la ciudad de Raccoon deben atravesar el desierto de Nevada con la esperanza de llegar a Alaska, antes de que los de la Corporación Umbrella les alcancen.",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0432021",
+    "trailers": [
+      {
+        "source": "Pfvwjvwdf04",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Resident Evil III. Extinción (Parte 1/2)",
+        "description": "Asi se hizo RESIDENT EVIL 3 : EXTINCION - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "3Hxd3U9rAnE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Resident Evil III. Extinción (Parte 2/2)",
+        "description": "Asi se hizo RESIDENT EVIL 3 : EXTINCION - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "KNim-rMiabI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Resident Evil 3: Extinction - Tráiler español"
+      },
+      {
+        "source": "eDMjVARsCOk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "vojji6tla-A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Resident Evil Extinction ~ Behind the Scenes Footage"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Pfvwjvwdf04",
+        "title": "Making Of — Resident Evil III. Extinción (Parte 1/2)",
+        "description": "Asi se hizo RESIDENT EVIL 3 : EXTINCION - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "3Hxd3U9rAnE",
+        "title": "Making Of — Resident Evil III. Extinción (Parte 2/2)",
+        "description": "Asi se hizo RESIDENT EVIL 3 : EXTINCION - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "KNim-rMiabI",
+        "title": "Resident Evil 3: Extinction - Tráiler español"
+      },
+      {
+        "ytId": "eDMjVARsCOk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "vojji6tla-A",
+        "title": "Resident Evil Extinction ~ Behind the Scenes Footage"
+      }
+    ]
+  }
+}

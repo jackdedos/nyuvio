@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1951264",
+    "type": "movie",
+    "name": "Los Juegos del Hambre: En llamas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+    "releaseInfo": "2013",
+    "description": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1951264",
+    "trailers": [
+      {
+        "source": "NsQqK2nXaK8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los Juegos del Hambre: En llamas",
+        "description": "Así se hizo LOS JUEGOS DEL HAMBRE : EN LLAMAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "0KKwAWsh9TQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los Juegos del Hambre: En llamas - Trailer final en español (HD)"
+      },
+      {
+        "source": "wTwabD43r2w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los Juegos del Hambre: En llamas - Trailer en español HD"
+      },
+      {
+        "source": "zoKj7TdJk98",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Exclusive Final Trailer"
+      },
+      {
+        "source": "MkvUNfySGQU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NsQqK2nXaK8",
+        "title": "Making Of — Los Juegos del Hambre: En llamas",
+        "description": "Así se hizo LOS JUEGOS DEL HAMBRE : EN LLAMAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "0KKwAWsh9TQ",
+        "title": "Los Juegos del Hambre: En llamas - Trailer final en español (HD)"
+      },
+      {
+        "ytId": "wTwabD43r2w",
+        "title": "Los Juegos del Hambre: En llamas - Trailer en español HD"
+      },
+      {
+        "ytId": "zoKj7TdJk98",
+        "title": "Exclusive Final Trailer"
+      },
+      {
+        "ytId": "MkvUNfySGQU",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

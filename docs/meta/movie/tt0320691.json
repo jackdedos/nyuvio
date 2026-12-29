@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0320691",
+    "type": "movie",
+    "name": "Underworld",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6mq3OSMsmcTtoRLXiYOp8VZGOdw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pvVkWJZYsUoCgnvpkd62pgnet7r.jpg",
+    "releaseInfo": "2003",
+    "description": "Durante siglos, dos razas han ido evolucionando en las profundidades de la Tierra: los aristocráticos y sofisticados vampiros y los brutales hombres-lobo (Lycans), cuya existencia siempre había formado parte del mundo de los mitos y las leyendas. Estas razas nocturnas son enemigas mortales y están condenadas a vivir en perpetua guerra hasta que sólo una de ellas sobreviva. En medio de este conflicto ancestral, una Guerrera Vampiro, Selene, descubre una conspiración de los Lycan para secuestrar a Michael, un joven médico. Después de seguirlo por toda la ciudad, Selene entabla una insólita relación con él, y cuando los Lycans se deciden a atacar, se interpone entre ellos y el médico. Mientras intenta salvar a Michael, descubre un plan de los Lycans para crear nuevas criaturas que combinen los poderes de ambas razas y carezcan de sus debilidades. Este proyecto, de hacerse realidad, favorecería a los Hombres-lobo.",
+    "genres": [
+      "Fantasía",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0320691",
+    "trailers": [
+      {
+        "source": "zztg7Q4wCBQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Underworld",
+        "description": "Asi se hizo UNDERWORLD (Making Of doblado y subtitulado al español)"
+      },
+      {
+        "source": "Komxc6yFhv8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "UNDERWORLD (Trailer español)"
+      },
+      {
+        "source": "gvzQGXGFD14",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Underworld Trailer"
+      },
+      {
+        "source": "wdTXigcCREY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Underworld (2003) ORIGINAL TRAILER [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zztg7Q4wCBQ",
+        "title": "Making Of — Underworld",
+        "description": "Asi se hizo UNDERWORLD (Making Of doblado y subtitulado al español)"
+      },
+      {
+        "ytId": "Komxc6yFhv8",
+        "title": "UNDERWORLD (Trailer español)"
+      },
+      {
+        "ytId": "gvzQGXGFD14",
+        "title": "Underworld Trailer"
+      },
+      {
+        "ytId": "wdTXigcCREY",
+        "title": "Underworld (2003) ORIGINAL TRAILER [FHD]"
+      }
+    ]
+  }
+}

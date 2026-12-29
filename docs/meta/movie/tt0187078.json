@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt0187078",
+    "type": "movie",
+    "name": "60 segundos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/48a89gSBAu52u6VpcAdRyV5sNJI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4GsvnaGqBGA78ccZusXvCH7zzun.jpg",
+    "releaseInfo": "2000",
+    "description": "Hace ya tiempo que Randall \"Memphis\" Raines ha dejado atrás su pasado delictivo. Pero cuando se entera de que su hermano está en peligro, para salvarlo se ve obligado a hacer lo que mejor sabe hacer: robar coches: 50 coches y un contrato. Fanático del automovilismo, Memphis es una leyenda en el negocio de robo de coches. No se le resiste ninguna cerradura, ninguna alarma.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0187078",
+    "trailers": [
+      {
+        "source": "OXTof0YbTac",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 60 segundos (Parte 1/2)",
+        "description": "Asi se hizo 60 SEGUNDOS - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "p_4JOsMoQic",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 60 segundos (Parte 2/2)",
+        "description": "Asi se hizo 60 SEGUNDOS - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "LDafYNLmNPE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "60 Segundos Tráiler Español"
+      },
+      {
+        "source": "cxCE9gDm1vo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Gone in Sixty Seconds Trailer HD (2000)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OXTof0YbTac",
+        "title": "Making Of — 60 segundos (Parte 1/2)",
+        "description": "Asi se hizo 60 SEGUNDOS - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "p_4JOsMoQic",
+        "title": "Making Of — 60 segundos (Parte 2/2)",
+        "description": "Asi se hizo 60 SEGUNDOS - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "LDafYNLmNPE",
+        "title": "60 Segundos Tráiler Español"
+      },
+      {
+        "ytId": "cxCE9gDm1vo",
+        "title": "Gone in Sixty Seconds Trailer HD (2000)"
+      }
+    ]
+  }
+}

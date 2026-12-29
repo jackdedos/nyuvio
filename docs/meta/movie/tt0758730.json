@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "id": "tt0758730",
+    "type": "movie",
+    "name": "Aliens vs. Predator 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3U0JSDmyqXlCOlXeCcPD5PQmp9Q.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jXntuh47VtKLeoyBQ268rv24Igw.jpg",
+    "releaseInfo": "2007",
+    "description": "Cuando una nave exploradora Predator se estrella, aparece en un pueblo de Colorado. Los Aliens a bordo escapan y matan a todos los Predators excepto a uno. El último Predator superviviente debe ahora acabar con todos los Aliens, así como con el terrorífico Pred-Alien que fue engendrado en la anterior entrega. Mientras tanto, los habitantes del pueblo están siendo inutilmente atrapados en medio del último enfrentamiento entre estas dos criaturas míticas.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0758730",
+    "trailers": [
+      {
+        "source": "B-2PvznrwKk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Aliens vs. Predator 2 (Parte 1/3)",
+        "description": "Asi se hizo ALIEN VS PREDATOR 2 - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "fLmPGWUmKCM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Aliens vs. Predator 2 (Parte 2/3)",
+        "description": "Asi se hizo ALIEN VS PREDATOR 2 - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "A0tL6BloS-g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Aliens vs. Predator 2 (Parte 3/3)",
+        "description": "Asi se hizo ALIEN VS PREDATOR 2 - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "JtydkHQeBFM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Aliens vs Depredador 2 - Trailer Subtitulado"
+      },
+      {
+        "source": "XbTWLrZLYmU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Aliens vs. Predator: Requiem (2007) Original Trailer [FHD]"
+      },
+      {
+        "source": "LWD2Ichgat4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AVPR: Aliens vs Predator - Requiem ≣ 2007 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "B-2PvznrwKk",
+        "title": "Making Of — Aliens vs. Predator 2 (Parte 1/3)",
+        "description": "Asi se hizo ALIEN VS PREDATOR 2 - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "fLmPGWUmKCM",
+        "title": "Making Of — Aliens vs. Predator 2 (Parte 2/3)",
+        "description": "Asi se hizo ALIEN VS PREDATOR 2 - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "A0tL6BloS-g",
+        "title": "Making Of — Aliens vs. Predator 2 (Parte 3/3)",
+        "description": "Asi se hizo ALIEN VS PREDATOR 2 - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "JtydkHQeBFM",
+        "title": "Aliens vs Depredador 2 - Trailer Subtitulado"
+      },
+      {
+        "ytId": "XbTWLrZLYmU",
+        "title": "Aliens vs. Predator: Requiem (2007) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "LWD2Ichgat4",
+        "title": "AVPR: Aliens vs Predator - Requiem ≣ 2007 ≣ Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1740707",
+    "type": "movie",
+    "name": "Troll Hunter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bb4CfzDqyKkvrGzRlXovYHtKMDN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8dI1r7qh7sT79ZkkvhTKFwAIuV1.jpg",
+    "releaseInfo": "2010",
+    "description": "Falso documental noruego que narra la historia de un grupo de estudiantes que trata de destapar una conspiración del gobierno que implica a Trolls gigantes que viven en Noruega. Lo que nos propone el film es que el gobierno noruego ha estado ocultando el hecho de que existe una población secreta de Trolls viviendo en cotos de caza en la zona del polo norte del país, manteniéndolos seguros y alejando la atención pública del lugar y la posibilidad de que se desate el pánico masivo si la gente se entera de que estas criaturas son reales.",
+    "genres": [
+      "Fantasía",
+      "Terror"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1740707",
+    "trailers": [
+      {
+        "source": "p1KgEpc9dsk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Troll Hunter",
+        "description": "Asi se hizo TROLLHUNTER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "hau1pqoCNX0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TROLL HUNTER (Trailer español)"
+      },
+      {
+        "source": "uvwEyHeRSvE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Troll Hunter - Official Trailer"
+      },
+      {
+        "source": "vy2nAOdBUlw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Troll Hunter Official trailer ENGLISH version!"
+      },
+      {
+        "source": "yPyU0ePmI5M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "TROLLHUNTER \"Turn to Stone\" Clip (2010) André Øvredal"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "p1KgEpc9dsk",
+        "title": "Making Of — Troll Hunter",
+        "description": "Asi se hizo TROLLHUNTER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "hau1pqoCNX0",
+        "title": "TROLL HUNTER (Trailer español)"
+      },
+      {
+        "ytId": "uvwEyHeRSvE",
+        "title": "Troll Hunter - Official Trailer"
+      },
+      {
+        "ytId": "vy2nAOdBUlw",
+        "title": "The Troll Hunter Official trailer ENGLISH version!"
+      },
+      {
+        "ytId": "yPyU0ePmI5M",
+        "title": "TROLLHUNTER \"Turn to Stone\" Clip (2010) André Øvredal"
+      }
+    ]
+  }
+}

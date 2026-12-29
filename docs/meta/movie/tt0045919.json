@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0045919",
+    "type": "movie",
+    "name": "Infierno blanco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nGuMOqnudZSnh1M1BMoQUq69cD9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4AiCmKijhlVkg8JfnXiqW4luy1W.jpg",
+    "releaseInfo": "1953",
+    "description": "Un avión de mercancías se estrella en las tierras heladas de la península del Labrador. Mientras la tripulación espera ser rescatada, el piloto tendrá que ingeniárselas para mantener a sus hombres con vida en tan duras condiciones. (FILMAFFINITY)",
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0045919",
+    "trailers": [
+      {
+        "source": "Y2enlEoAotU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Infierno blanco",
+        "description": "Asi se hizo INFIERNO BLANCO (Con John Wayne) (Making Of subtitulado en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Y2enlEoAotU",
+        "title": "Making Of — Infierno blanco",
+        "description": "Asi se hizo INFIERNO BLANCO (Con John Wayne) (Making Of subtitulado en español)"
+      }
+    ]
+  }
+}

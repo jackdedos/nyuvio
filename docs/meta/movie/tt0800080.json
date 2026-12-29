@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0800080",
+    "type": "movie",
+    "name": "El increíble Hulk",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p4NYZXVtgKf6aiH65QzzkUVJcsd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xfBnQ4mgf1jYZsscJGJjr6ce0Ar.jpg",
+    "releaseInfo": "2008",
+    "description": "El científico Bruce Banner recorre el mundo tratando de encontrar una cura a su problema, en busca de un antídoto que le permita librarse de su Alter Ego. Perseguido por el ejército y por su propia rabia interna, es incapaz de sacar de su cabeza a Betty Ross. Así que se decide a volver a la civilización, donde debe enfrentarse a una criatura creada cuando el agente de la KGB, Emil Blonsky, se expone a una dosis superior de la radiación que convirtió a Bruce en Hulk. Incapaz de volver a su estado humano, Emil hace responsable a Hulk de su aterradora condición, mientras que la ciudad de Nueva York se convierte en el escenario de la última batalla entre las dos criaturas más poderosas que jamás han pisado la Tierra.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0800080",
+    "trailers": [
+      {
+        "source": "tjnCBEpK3m0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El increíble Hulk",
+        "description": "Asi se hizo EL INCREIBLE HULK (Making Of subtitulado al español)"
+      },
+      {
+        "source": "hLPmTK8SSq8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Increible Hulk  - Tráiler En Castellano"
+      },
+      {
+        "source": "WI1GgNjJiyw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Increíble Hulk - TRAILER ESPAÑOL"
+      },
+      {
+        "source": "dz6eBeW19Lg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "DIhrvt8o2io",
+        "type": "Clip",
+        "lang": "en",
+        "name": "THE INCREDIBLE HULK Clip - \"University Battle\" (2008) Edward Norton"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tjnCBEpK3m0",
+        "title": "Making Of — El increíble Hulk",
+        "description": "Asi se hizo EL INCREIBLE HULK (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "hLPmTK8SSq8",
+        "title": "El Increible Hulk  - Tráiler En Castellano"
+      },
+      {
+        "ytId": "WI1GgNjJiyw",
+        "title": "El Increíble Hulk - TRAILER ESPAÑOL"
+      },
+      {
+        "ytId": "dz6eBeW19Lg",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "DIhrvt8o2io",
+        "title": "THE INCREDIBLE HULK Clip - \"University Battle\" (2008) Edward Norton"
+      }
+    ]
+  }
+}

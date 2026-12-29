@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt1098327",
+    "type": "movie",
+    "name": "Dragonball Evolution",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wMCD0CYAFlVxbP33Xgh7sexhRkC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5sXBW3XYwCA3FZxVoaIVI1hGOK6.jpg",
+    "releaseInfo": "2009",
+    "description": "Cuando Goku cumple 18 años, su abuelo Gohan le regala una bola pequeña con la superficie suave y translúcida, llamada esfera de dragón. Se sabe que existen otras seis esferas idénticas y que su dueño podrá pedir un deseo que será realizado. El pasado de Goku está relacionado con la existencia de las bolas, pero él no lo sabe. Gohan le promete que le contará la verdad en su cena de aniversario, pero el joven se va a la fiesta de Chichi, su amiga del colegio. En su periodo de ausencia, ocurre una tragedia en su casa y Goku, junto a sus amigos, tendrán que partir en busca de las siete bolas de dragón.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "2.9",
+    "imdb_id": "tt1098327",
+    "trailers": [
+      {
+        "source": "cF559ZJ13F0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dragonball Evolution",
+        "description": "Asi se hizo DRAGON BALL EVOLUTION (Making Of subtitulado al español)"
+      },
+      {
+        "source": "nGxEKM3JDDU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Dragonball Evolution (Trailer español)"
+      },
+      {
+        "source": "T4_wHfz2qUA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dragonball: Evolution | Trailer | 20th Century FOX"
+      },
+      {
+        "source": "zRIf0QCCzco",
+        "type": "Clip",
+        "lang": "en",
+        "name": "DRAGONBALL EVOLUTION Clip - \"Grandpa Fight\" (2009)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cF559ZJ13F0",
+        "title": "Making Of — Dragonball Evolution",
+        "description": "Asi se hizo DRAGON BALL EVOLUTION (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "nGxEKM3JDDU",
+        "title": "Dragonball Evolution (Trailer español)"
+      },
+      {
+        "ytId": "T4_wHfz2qUA",
+        "title": "Dragonball: Evolution | Trailer | 20th Century FOX"
+      },
+      {
+        "ytId": "zRIf0QCCzco",
+        "title": "DRAGONBALL EVOLUTION Clip - \"Grandpa Fight\" (2009)"
+      }
+    ]
+  }
+}

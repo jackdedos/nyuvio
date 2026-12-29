@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0110036",
+    "type": "movie",
+    "name": "Historias del Kronen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vulTVwoMoy1IE1IRJhihHYQ6H2H.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sFd0pFbBvJmGSuleWWSvsXswaS8.jpg",
+    "releaseInfo": "1995",
+    "description": "Carlos (Juan Diego Botto) es un joven estudiante de 21 años al que le gusta provocar y transgredir. Por la noche sale al encuentro de sus amigos en el Kronen, un bar. No hay límites ni barreras aceptadas. Cada aventura se encadena a la siguiente, como si se tratara de una noche continua con la voluntad de vivir cada minuto como si fuera el último.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0110036",
+    "trailers": [
+      {
+        "source": "m8Z6pmMUMVQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Historias del Kronen",
+        "description": "Asi se hizo HISTORIAS DEL KRONEN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "KTAjGpGPrKE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Historias del Kronen (1995) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "m8Z6pmMUMVQ",
+        "title": "Making Of — Historias del Kronen",
+        "description": "Asi se hizo HISTORIAS DEL KRONEN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "KTAjGpGPrKE",
+        "title": "Historias del Kronen (1995) Original Trailer [HD]"
+      }
+    ]
+  }
+}

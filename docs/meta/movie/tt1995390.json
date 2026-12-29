@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt1995390",
+    "type": "movie",
+    "name": "Un traidor como los nuestros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cmhnxCswzbLG342dDxB75Y0nKW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wtpYrJFTPOGSj9G03p1ATIxipZ5.jpg",
+    "releaseInfo": "2016",
+    "description": "Una joven pareja británica se va de vacaciones a Antigua, la pequeña isla caribeña. Allí conocen a un carismático millonario ruso que asegura pertenecer a la mafia rusa, donde es el mejor del mundo blanqueando dinero. El mafioso les invita a una fiesta donde les pide ayuda para solicitar asilo político en Inglaterra a cambio de contar todo lo que sabe, desenmascarando a todos los implicados, sus compañeros mafiosos, banqueros e incluso políticos británicos... Adaptación de la novela homónima de John le Carré.",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt1995390",
+    "trailers": [
+      {
+        "source": "Tcd2aUX21_k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un traidor como los nuestros",
+        "description": "Asi se hizo UN TRAIDOR COMO LOS NUESTROS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "TF85o538-JU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "UN TRAIDOR COMO LOS NUESTROS - Tráiler - Estreno 18 de noviembre"
+      },
+      {
+        "source": "N5k4FBGtbMs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "OUR KIND OF TRAITOR - Official trailer - In cinemas now"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Tcd2aUX21_k",
+        "title": "Making Of — Un traidor como los nuestros",
+        "description": "Asi se hizo UN TRAIDOR COMO LOS NUESTROS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "TF85o538-JU",
+        "title": "UN TRAIDOR COMO LOS NUESTROS - Tráiler - Estreno 18 de noviembre"
+      },
+      {
+        "ytId": "N5k4FBGtbMs",
+        "title": "OUR KIND OF TRAITOR - Official trailer - In cinemas now"
+      }
+    ]
+  }
+}

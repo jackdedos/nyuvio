@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0164334",
+    "type": "movie",
+    "name": "La hora de la araña",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zoBu6UHcVukHksDXtmBb2jJnFkp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5C6njaciKvyZlKWUrQX7mjdl4D1.jpg",
+    "releaseInfo": "2001",
+    "description": "Morgan Freeman vuelve a interpretar el personaje de Alex Cross, que ya había recreado en 'El coleccionista de amantes', un detective de policía, psicólogo y novelista de éxito del distrito central de Washington que ha renunciado a seguir practicando juegos mentales con los criminales... hasta que un metódico depredador, Gary Soneji, comete un atrevido secuestro y provoca que Cross se involucre dejando una prueba del caso en su buzón de correo. Soneji no busca ningún tipo de rescate, sino algo mucho más importante: un lugar en los libros de historia, quiere que Cross escriba sobre él después de haber cometido el crimen del siglo. Soneji planifica cada uno de sus movimientos como una araña que tiende su red. Y tanto Cross como la agente del servicio secreto Jezzie Flannigan emprenden una carrera contrarreloj para tratar de detenerle.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0164334",
+    "trailers": [
+      {
+        "source": "NbVPHJkK4-c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La hora de la araña",
+        "description": "Asi se hizo LA HORA DE LA ARAÑA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "kswRbwYqn3k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Along Came A Spider Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NbVPHJkK4-c",
+        "title": "Making Of — La hora de la araña",
+        "description": "Asi se hizo LA HORA DE LA ARAÑA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "kswRbwYqn3k",
+        "title": "Along Came A Spider Trailer"
+      }
+    ]
+  }
+}

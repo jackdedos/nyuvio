@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt1549572",
+    "type": "movie",
+    "name": "Otra Tierra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bQLQE2p91XWS8YVjX6rxtNXKvd2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fJfpZnS2pvFCtyaDqoIgKLASvAT.jpg",
+    "releaseInfo": "2011",
+    "description": "Rhoda Williams, una brillante joven que acaba de ser aceptada en un programa de astrofísica del MIT, aspira a explorar el universo. John Burroughs, un compositor que acaba de alcanzar la cima de su carrera, está a punto de ser padre por segunda vez. Rhoda y John no se conocen, pero la víspera del descubrimiento de un Planeta Tierra duplicado tiene lugar una horrible tragedia que entrelaza y altera de modo irreversible sus vidas.",
+    "genres": [
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1549572",
+    "trailers": [
+      {
+        "source": "j4K0d5GiWO0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Otra Tierra (Entrevistas)",
+        "description": "Asi se hizo OTRA TIERRA (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "ZCSXOh1pZYc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "another earth trailer subtitulado"
+      },
+      {
+        "source": "EpTy1EvMqqI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "N8hEwMMDtFY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "j4K0d5GiWO0",
+        "title": "Making Of — Otra Tierra (Entrevistas)",
+        "description": "Asi se hizo OTRA TIERRA (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "ZCSXOh1pZYc",
+        "title": "another earth trailer subtitulado"
+      },
+      {
+        "ytId": "EpTy1EvMqqI",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "N8hEwMMDtFY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

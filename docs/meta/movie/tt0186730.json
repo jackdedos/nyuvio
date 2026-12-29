@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0186730",
+    "type": "movie",
+    "name": "Hoy empieza todo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3ZnDAOrajxirzuxb8ly7lpl7Glo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/81PS9G3hN96rn3M07S24B4O3byG.jpg",
+    "releaseInfo": "1999",
+    "description": "Daniel Lefebvre es el director de la escuela infantil de un barrio marginal de un pueblo minero del norte de Francia, en el que el 30% de la población está en paro a causa de la crisis de la minería. Un día, la madre de una alumna llega borracha a la escuela, sufre un colapso y deja allí a su bebe y a su hija de cinco años. El director decide tomar cartas en el asunto y solicita la ayuda de la comunidad, pero lo único que conseguirá es que su labor docente sea cuestionada. (FILMAFFINITY)",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0186730",
+    "trailers": [
+      {
+        "source": "YKu06M_PpLY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hoy empieza todo",
+        "description": "Asi se hizo HOY EMPIEZA TODO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "bR3-8A4mpu8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer  HOY EMPIEZA TODO en \"El Adefesio\" 31/10/2013"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YKu06M_PpLY",
+        "title": "Making Of — Hoy empieza todo",
+        "description": "Asi se hizo HOY EMPIEZA TODO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "bR3-8A4mpu8",
+        "title": "Trailer  HOY EMPIEZA TODO en \"El Adefesio\" 31/10/2013"
+      }
+    ]
+  }
+}

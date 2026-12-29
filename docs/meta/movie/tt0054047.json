@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0054047",
+    "type": "movie",
+    "name": "Los siete magníficos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eu7dxZWlufFOkDV99IzS7Xd7tp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x0JQBBfK68gHm8rmyKk60bnnyw9.jpg",
+    "releaseInfo": "1960",
+    "description": "Unos bandidos atacan y arrasan cada año las tierras de unos granjeros. Ante esto, varios de ellos deciden buscar a hombres que puedan defenderles. Conseguirán reunir siete hombres, cada uno de los cuales presume de una característica especial.",
+    "genres": [
+      "Western",
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0054047",
+    "trailers": [
+      {
+        "source": "sDceFnbz3ks",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los siete magníficos",
+        "description": "Asi se hizo LOS SIETE MAGNIFICOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "MAOaEaSgwGQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Magnificent Seven ≣ 1960 ≣ Trailer #2"
+      },
+      {
+        "source": "F11chOCFTi8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Magnificent Seven ≣ 1960 ≣ Trailer #1"
+      },
+      {
+        "source": "SEgfAuFwads",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Magnificent Seven (1960) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sDceFnbz3ks",
+        "title": "Making Of — Los siete magníficos",
+        "description": "Asi se hizo LOS SIETE MAGNIFICOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "MAOaEaSgwGQ",
+        "title": "The Magnificent Seven ≣ 1960 ≣ Trailer #2"
+      },
+      {
+        "ytId": "F11chOCFTi8",
+        "title": "The Magnificent Seven ≣ 1960 ≣ Trailer #1"
+      },
+      {
+        "ytId": "SEgfAuFwads",
+        "title": "The Magnificent Seven (1960) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

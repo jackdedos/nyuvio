@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0071315",
+    "type": "movie",
+    "name": "Chinatown",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1wO2OmUCWButQyVPGWQEZn5twca.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+    "releaseInfo": "1974",
+    "description": "Los Ángeles, 1937. El detective Gittes, especializado en divorcios, recibe la visita de la esposa de Mulwray, el jefe del Servicio de Aguas de la ciudad, que sospecha que su marido la engaña. Al mismo tiempo, Gittes descubre que los agricultores acusan a Mulwray de corrupción por su negativa a construir un pantano que paliaría la sequía que sufren. Poco después, el escándalo salta a la prensa, pero la cosa se complica cuando una mujer se presenta en el despacho de Gittes con una sorprendente revelación.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0071315",
+    "trailers": [
+      {
+        "source": "iBn6vWtAWck",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Chinatown",
+        "description": "Asi se hizo CHINATOWN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "T37QkBc4IGY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "RKdXf-fiBcw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Chinatown (1974) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iBn6vWtAWck",
+        "title": "Making Of — Chinatown",
+        "description": "Asi se hizo CHINATOWN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "T37QkBc4IGY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "RKdXf-fiBcw",
+        "title": "Chinatown (1974) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

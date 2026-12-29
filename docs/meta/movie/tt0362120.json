@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0362120",
+    "type": "movie",
+    "name": "Scary Movie 4",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4SMqo8Me8aCT4KAVLeG9pk8VYiN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pSNwe7G9bESwlCBVurlwRs7fMZU.jpg",
+    "releaseInfo": "2006",
+    "description": "Una nueva entrega de la franquicia que parodia los últimos títulos del cine americano. Esta vez, la ingenua Cindy Campbell (Anna Faris) intenta hacer carrera en la atención sanitaria a domicilio, y encuentra trabajo con una horripilante anciana que vive en una horripilante casa embrujada por una presencia fantasmal. Si a esto le añades un vecino guapetón y la amenaza de unos alienígenas que quieren dominar la tierra... el pelo rubísimo de Cindy se erizará presa del miedo más electrizante. Nuestra valiente heroína vuelve a sumergirse en la acción más enloquecida en su intento de descifrar los extraños mensajes que le llegan del más allá. Pero eso no le impide seguir buscando el amor en los sitios más inusitados y de salvar el mundo de la destrucción masiva.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0362120",
+    "trailers": [
+      {
+        "source": "1uzJKhmvSx0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scary Movie 4 (Subtitulado)",
+        "description": "Asi se hizo SCARY MOVIE 4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "c1c8YzII4Dw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Scary Movie 4 (Entrevistas)",
+        "description": "Asi se hizo SCARY MOVIE 3 y 4 (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "X2UbAb61zG4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Scary Movie 4 (triler en español)"
+      },
+      {
+        "source": "h0zAlXr1UOs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Scary Movie 4 Trailer"
+      },
+      {
+        "source": "PJvdHaIyNWU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Brenda's On TV"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1uzJKhmvSx0",
+        "title": "Making Of — Scary Movie 4 (Subtitulado)",
+        "description": "Asi se hizo SCARY MOVIE 4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "c1c8YzII4Dw",
+        "title": "Making Of — Scary Movie 4 (Entrevistas)",
+        "description": "Asi se hizo SCARY MOVIE 3 y 4 (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "X2UbAb61zG4",
+        "title": "Scary Movie 4 (triler en español)"
+      },
+      {
+        "ytId": "h0zAlXr1UOs",
+        "title": "Scary Movie 4 Trailer"
+      },
+      {
+        "ytId": "PJvdHaIyNWU",
+        "title": "Brenda's On TV"
+      }
+    ]
+  }
+}

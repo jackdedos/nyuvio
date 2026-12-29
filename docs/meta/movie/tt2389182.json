@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2389182",
+    "type": "movie",
+    "name": "Juegos sucios",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lvLlBrHrFzObL27TPaETT507X6k.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1jpP5hIgpEX1mZK4uGZEVkwscJo.jpg",
+    "releaseInfo": "2013",
+    "description": "Craig, un padre de familia en plena crisis económica, ahoga sus penas en un bar cuando un desconocido le propone un trato: le dará cierta cantidad de dinero si va cumpliendo una serie de acciones, a cada cual más extraña y violenta. Lo que comienza como un juego terminará en delirio.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt2389182",
+    "trailers": [
+      {
+        "source": "3ah3NVQjoqM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Juegos sucios",
+        "description": "Asi se hizo JUEGOS SUCIOS (CHEAP THRILLS) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "cFQppyHlJO0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Arrow Trailer"
+      },
+      {
+        "source": "Fzx2-G2v0YA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "a4AfWCGBz-U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "OwvVMoGo-2I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3ah3NVQjoqM",
+        "title": "Making Of — Juegos sucios",
+        "description": "Asi se hizo JUEGOS SUCIOS (CHEAP THRILLS) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "cFQppyHlJO0",
+        "title": "Official Arrow Trailer"
+      },
+      {
+        "ytId": "Fzx2-G2v0YA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "a4AfWCGBz-U",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "OwvVMoGo-2I",
+        "title": "Trailer #2"
+      }
+    ]
+  }
+}

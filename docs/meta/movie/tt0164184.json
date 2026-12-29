@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0164184",
+    "type": "movie",
+    "name": "Pánico nuclear",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/voM9RFRBMxb73ruMqAFoEFica5w.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/455z1puGQRuMKumAaDttSEEzqg1.jpg",
+    "releaseInfo": "2002",
+    "description": "En 1973, el ejército de Israel perdió un caza con un misil nuclear, abatido por fuerzas enemigas. No se volvió a saber del misil. 29 años después, un viejo árabe lo encuentra semienterrado y abandonado en el Golán, y se lo vende a un mercenario con conexiones con unos potentados neonazis. Al mismo tiempo, en Rusia, se produce un nuevo cambio de presidente, y el nuevo mandatario, apenas conocido, no despierta plena confianza para la CIA... Nueva y trepidante aventura del agente de la CIA Jack Ryan (interpretado ahora por Ben Affleck y al que anteriormente habían dado vida Alec Baldwin y Harrison Ford). La película tuvo su polémica al tratar el tema del terrorismo de forma apocalíptica cuando todavía estaba reciente el recuerdo del 11-S. Además, en la novela de Tom Clancy los terroristas eran fanáticos musulmanes, pero los productores decidieron \"sustituirlos\" por terroristas neonazis en la adaptación cinematográfica.",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0164184",
+    "trailers": [
+      {
+        "source": "F7jA9SjarqE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pánico nuclear",
+        "description": "Asi se hizo PANICO NUCLEAR (Making Of subtitulado al español)"
+      },
+      {
+        "source": "52zGYHEpHns",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pánico nuclear (2002) de Phil Alden Robinson (El Despotricador Cinéfilo)"
+      },
+      {
+        "source": "u-CWOk1fn-Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sum Of All Fears - Official® Trailer [HD]"
+      },
+      {
+        "source": "p4Y-0Pun2Eg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Sum of All Fears (2002) Official Trailer #1 - Ben Affleck Movie MD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "F7jA9SjarqE",
+        "title": "Making Of — Pánico nuclear",
+        "description": "Asi se hizo PANICO NUCLEAR (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "52zGYHEpHns",
+        "title": "Pánico nuclear (2002) de Phil Alden Robinson (El Despotricador Cinéfilo)"
+      },
+      {
+        "ytId": "u-CWOk1fn-Y",
+        "title": "The Sum Of All Fears - Official® Trailer [HD]"
+      },
+      {
+        "ytId": "p4Y-0Pun2Eg",
+        "title": "The Sum of All Fears (2002) Official Trailer #1 - Ben Affleck Movie MD"
+      }
+    ]
+  }
+}

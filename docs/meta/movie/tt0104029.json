@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0104029",
+    "type": "movie",
+    "name": "Cronos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gsJA1Y025p9uIht4hsJXQrvgC8n.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nR16suoZalsNzJvtkN8nxsTVwrR.jpg",
+    "releaseInfo": "1993",
+    "description": "Cronos es un artefacto creado por un alquimista medieval, en cuyo interior se encuentra instalado un insecto, que se alimenta de sangre y tiene el poder de ofrecer la eterna juventud. Premiada película con excelentes críticas.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0104029",
+    "trailers": [
+      {
+        "source": "ogqhKLbj20w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cronos",
+        "description": "Asi se hizo CRONOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "j_9r7Trek5I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer [Subtitled]"
+      },
+      {
+        "source": "GS-sYDjuhPs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "YdxA9vIFmYw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Clip Trailer (YouTube Movies)"
+      },
+      {
+        "source": "xFTJ2FqLmH8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer (VHS Capture)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ogqhKLbj20w",
+        "title": "Making Of — Cronos",
+        "description": "Asi se hizo CRONOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "j_9r7Trek5I",
+        "title": "4K Restoration Trailer [Subtitled]"
+      },
+      {
+        "ytId": "GS-sYDjuhPs",
+        "title": "Clip"
+      },
+      {
+        "ytId": "YdxA9vIFmYw",
+        "title": "Clip Trailer (YouTube Movies)"
+      },
+      {
+        "ytId": "xFTJ2FqLmH8",
+        "title": "Original Trailer (VHS Capture)"
+      }
+    ]
+  }
+}

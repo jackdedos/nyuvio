@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0323033",
+    "type": "movie",
+    "name": "Hasta que la ley nos separe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5QjdGWl95OIZ3vT391czQvxvTV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ktvFYpvolLOzUzWV7tXt6Mz0jwH.jpg",
+    "releaseInfo": "2004",
+    "description": "Daniel Rafferty (Pierce Brosnan) y Audrey Woods (Julianne Moore) son dos importantes abogados de Nueva York especializados en casos de divorcios, que llevan tiempo enfrentándose en los tribunales defendiendo los intereses de sus clientes con métodos completamente distintos. Los dos han sido testigos de múltiples casos en los que el amor se ha convertido en odio.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0323033",
+    "trailers": [
+      {
+        "source": "izxP6ItMjJ8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hasta que la ley nos separe (Entrevistas)",
+        "description": "Asi se hizo HASTA QUE LA LEY NOS SEPARE (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "ZhsP_gvhdaM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Laws of Attraction (2004) Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "izxP6ItMjJ8",
+        "title": "Making Of — Hasta que la ley nos separe (Entrevistas)",
+        "description": "Asi se hizo HASTA QUE LA LEY NOS SEPARE (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "ZhsP_gvhdaM",
+        "title": "Laws of Attraction (2004) Original Trailer"
+      }
+    ]
+  }
+}

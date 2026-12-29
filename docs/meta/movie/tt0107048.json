@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0107048",
+    "type": "movie",
+    "name": "Atrapado en el tiempo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/j8ZRAOctUiw7YzrQGuyCRIAJPIW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4W6RYDNe4OByNryOCvJprrutm9h.jpg",
+    "releaseInfo": "1993",
+    "description": "Phil, hombre del tiempo de una cadena de televisión, es enviado un año más a Punxstawnwey, a cubrir la información del festival de El día de la marmota. En el viaje de regreso, Phil y su equipo se ven sorprendidos por una tormenta que les obliga a regresar a la pequeña ciudad. A la mañana siguiente, al levantarse, Phil escucha en el radiodespertador el mismo programa que la mañana anterior.",
+    "genres": [
+      "Romance",
+      "Fantasía",
+      "Comedia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0107048",
+    "trailers": [
+      {
+        "source": "KT1e2fKkKzM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Atrapado en el tiempo",
+        "description": "Asi se hizo ATRAPADO EN EL TIEMPO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "UFPjz8l2U8k",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER - Atrapado en el tiempo (el dia de la marmota)"
+      },
+      {
+        "source": "_ADlbEQG_VA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "uJimJQRbBK0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom's Big Screen Classics 30th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KT1e2fKkKzM",
+        "title": "Making Of — Atrapado en el tiempo",
+        "description": "Asi se hizo ATRAPADO EN EL TIEMPO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "UFPjz8l2U8k",
+        "title": "TRAILER - Atrapado en el tiempo (el dia de la marmota)"
+      },
+      {
+        "ytId": "_ADlbEQG_VA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "uJimJQRbBK0",
+        "title": "Fathom's Big Screen Classics 30th Anniversary Spot"
+      }
+    ]
+  }
+}

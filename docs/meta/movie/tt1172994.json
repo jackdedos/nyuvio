@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt1172994",
+    "type": "movie",
+    "name": "La casa del diablo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/c2JgTdA5JwMBWm7VzEoqtrvfTAY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cS2GtzDGE7MF1gssAOOtgg01QJJ.jpg",
+    "releaseInfo": "2009",
+    "description": "En algún momento indeterminado de los años 80, una joven estudiante, Samantha Hughes, acepta un trabajo como canguro que coincide con una eclipse lunar. Pronto se da cuenta de que sus clientes ocultan un temible secreto...",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1172994",
+    "trailers": [
+      {
+        "source": "tXwZRRJ9-8A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La casa del diablo",
+        "description": "Asi se hizo LA CASA DEL DIABLO de TI WEST (Making Of subtitulado al español)"
+      },
+      {
+        "source": "zPdbDHYYwhg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Casa del Diablo (Trailer español)"
+      },
+      {
+        "source": "z9vJF61_NLU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official HD Trailer"
+      },
+      {
+        "source": "qNvSIzYJcCQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The House of the Devil (2009) Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tXwZRRJ9-8A",
+        "title": "Making Of — La casa del diablo",
+        "description": "Asi se hizo LA CASA DEL DIABLO de TI WEST (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "zPdbDHYYwhg",
+        "title": "La Casa del Diablo (Trailer español)"
+      },
+      {
+        "ytId": "z9vJF61_NLU",
+        "title": "Official HD Trailer"
+      },
+      {
+        "ytId": "qNvSIzYJcCQ",
+        "title": "The House of the Devil (2009) Official Trailer"
+      }
+    ]
+  }
+}

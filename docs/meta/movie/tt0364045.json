@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0364045",
+    "type": "movie",
+    "name": "Vidas ajenas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i5f5EU6z3hvmzd59hZZ2d6G0Kza.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7IciAaJltRsOohcz2JlkupIF1s9.jpg",
+    "releaseInfo": "2004",
+    "description": "La agente special del FBI Illeana Scott (Angelina Jolie), especializada en perfiles psicológicos, es reclamada por la policía canadiense francófona de Montreal para trata de capturar a un asesino en serie que parece asumir la identidad de sus víctimas. En la investigación resulta de gran ayuda la aparición de James Costa (Ethan Hawke), un testigo que vió al asesino justo cuando estaba con una de sus víctimas.",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0364045",
+    "trailers": [
+      {
+        "source": "7pO6O_qvgN4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Vidas ajenas",
+        "description": "Asi se hizo VIDAS AJENAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Uj85gr6R1as",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Taking lives - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7pO6O_qvgN4",
+        "title": "Making Of — Vidas ajenas",
+        "description": "Asi se hizo VIDAS AJENAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Uj85gr6R1as",
+        "title": "Taking lives - Trailer"
+      }
+    ]
+  }
+}

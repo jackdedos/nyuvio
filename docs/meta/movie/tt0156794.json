@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0156794",
+    "type": "movie",
+    "name": "La eternidad y un día",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6kMeEylfBJPNasVeLmK4zXfd7fT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hwo8xALeQiQsW31ZErCJvxpRdsV.jpg",
+    "releaseInfo": "1998",
+    "description": "Cuando a Alexander, un escritor griego, le quedan pocos días de vida, necesita resolver un dilema: morir como alguien ajeno a los demás o aprender a amarlos y a comprometerse con ellos. Elegida la segunda vía, lee las cartas de Anna, su esposa fallecida, y cierra su casa en la playa. Un día lluvioso, encuentra a alguien que le ofrece la oportunidad de cumplir su compromiso: un niño albanés al que ayuda a pasar la frontera mientras le cuenta la historia de un poeta griego que vivió en Italia y que, al regresar a Grecia, compraba las palabras olvidadas para escribir poemas en su lengua natal. Entonces el niño juega a buscar palabras para vendérselas.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0156794",
+    "trailers": [
+      {
+        "source": "3y5-gr-KYh0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La eternidad y un día (Entrevistas)",
+        "description": "Asi se hizo LA ETERNIDAD Y UN DIA (Entrevista a Theo Angelopoulos subtitulada al español)"
+      },
+      {
+        "source": "pdf0P2gLtko",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La eternidad y un día Dir. Theo Angelopoulos 1998"
+      },
+      {
+        "source": "dPtApSuqCJw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Μια Αιωνιότητα και μια Μέρα (1998) hd greek trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3y5-gr-KYh0",
+        "title": "Making Of — La eternidad y un día (Entrevistas)",
+        "description": "Asi se hizo LA ETERNIDAD Y UN DIA (Entrevista a Theo Angelopoulos subtitulada al español)"
+      },
+      {
+        "ytId": "pdf0P2gLtko",
+        "title": "La eternidad y un día Dir. Theo Angelopoulos 1998"
+      },
+      {
+        "ytId": "dPtApSuqCJw",
+        "title": "Μια Αιωνιότητα και μια Μέρα (1998) hd greek trailer"
+      }
+    ]
+  }
+}

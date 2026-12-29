@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0162661",
+    "type": "movie",
+    "name": "Sleepy Hollow",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sEsDyXI4LTjS0RmlUehHUGI7Xny.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m8t7K3LcAY7bpyQ7iQ5kGsrcjnh.jpg",
+    "releaseInfo": "1999",
+    "description": "Durante la Guerra de Secesión Americana, un policía de Nueva York que utiliza avanzados métodos de investigación es enviado al pueblo de Sleepy Hollow para descubrir qué hay de verdad en la leyenda de un jinete sin cabeza que aterroriza a los habitantes del lugar. Una vez allí adopta la identidad de un profesor de escuela y se enamora de Katrina, que mantiene relaciones con uno de los hombres más conocidos del pueblo. Realidad y ficción se darán la mano en el momento menos pensado.",
+    "genres": [
+      "Fantasía",
+      "Misterio",
+      "Terror"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0162661",
+    "trailers": [
+      {
+        "source": "6154e1f9cMs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Sleepy Hollow",
+        "description": "Asi se hizo SLEEPY HOLLOW (Making Of subtitulado al español)"
+      },
+      {
+        "source": "xC7H4ox8Siw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Sleepy Hollow"
+      },
+      {
+        "source": "XB-y10r77V8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary Official Trailer"
+      },
+      {
+        "source": "XpQ9feXtIus",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Who is the Headless Horseman?"
+      },
+      {
+        "source": "6RsKwn_Je1k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6154e1f9cMs",
+        "title": "Making Of — Sleepy Hollow",
+        "description": "Asi se hizo SLEEPY HOLLOW (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "xC7H4ox8Siw",
+        "title": "TRAILER Sleepy Hollow"
+      },
+      {
+        "ytId": "XB-y10r77V8",
+        "title": "25th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "XpQ9feXtIus",
+        "title": "Who is the Headless Horseman?"
+      },
+      {
+        "ytId": "6RsKwn_Je1k",
+        "title": "Trailer #1"
+      }
+    ]
+  }
+}

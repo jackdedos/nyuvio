@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0031867",
+    "type": "movie",
+    "name": "Los violentos años veinte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qGOjs2yMmzNicw3w6c2Uql67CCV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ujZtDH8CSiVETuK9ancFTPAmZr6.jpg",
+    "releaseInfo": "1939",
+    "description": "Estados Unidos, Ley Seca, años 20. Relato sobre los diferentes caminos que siguen tres veteranos que se conocen durante la Primera Guerra Mundial (1914-1918). Cuando regresan a América tras luchar por su país, tropiezan con el problema del desempleo y con grandes difícultades económicas. Uno de ellos (Lynn) seguirá con decisión el buen camino; otro (Cagney), amargado por la falta de futuro, no encuentra más salida que el contrabando ilegal de licor; el tercero (Bogart) se convierte en un implacable gángster.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0031867",
+    "trailers": [
+      {
+        "source": "iPX4yna7nrY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los violentos años veinte",
+        "description": "Asi se hizo LOS VIOLENTOS AÑOS 20 presentado por MARTIN SCORSESE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "uJVRsR4qo7A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Roaring Twenties ≣ 1939 ≣ Trailer"
+      },
+      {
+        "source": "-zrSKQg1mhU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Roaring Twenties (1939) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iPX4yna7nrY",
+        "title": "Making Of — Los violentos años veinte",
+        "description": "Asi se hizo LOS VIOLENTOS AÑOS 20 presentado por MARTIN SCORSESE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "uJVRsR4qo7A",
+        "title": "The Roaring Twenties ≣ 1939 ≣ Trailer"
+      },
+      {
+        "ytId": "-zrSKQg1mhU",
+        "title": "The Roaring Twenties (1939) Trailer"
+      }
+    ]
+  }
+}

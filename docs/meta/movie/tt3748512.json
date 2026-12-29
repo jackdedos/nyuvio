@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt3748512",
+    "type": "movie",
+    "name": "Hitchcock/Truffaut",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hzNasVeTKenNnS8eS4EOtQA5TVY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oYNKh0FwArUfryI6GaKcbfWVPl4.jpg",
+    "releaseInfo": "2015",
+    "description": "En 1962, los cineastas Alfred Hitchcock y François Truffaut se encerraron para tener una larga conversación de cincuenta horas y quinientas preguntas sobre el cine del maestro del suspense. Hitchcock se encontraba en la cima de su creatividad, y Truffaut ya había hecho Los 400 golpes y Tirad sobre el pianista. El resultado fue el libro El cine según Hitchcock, un texto imprescindible para los amantes y estudiosos del séptimo arte.",
+    "genres": [
+      "Documental"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt3748512",
+    "trailers": [
+      {
+        "source": "R2cPpHlaZag",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Hitchcock/Truffaut (Entrevistas)",
+        "description": "Asi se hizo HITCHCOCK / TRUFFAUT (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "RZPU-61RGG0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Hitchcock/Truffaut (2015) Movie Official Trailer HD"
+      },
+      {
+        "source": "hgAvkXH4dmI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "gzYk-cQk388",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Martin Scorsese | Official clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "R2cPpHlaZag",
+        "title": "Making Of — Hitchcock/Truffaut (Entrevistas)",
+        "description": "Asi se hizo HITCHCOCK / TRUFFAUT (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "RZPU-61RGG0",
+        "title": "Hitchcock/Truffaut (2015) Movie Official Trailer HD"
+      },
+      {
+        "ytId": "hgAvkXH4dmI",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "gzYk-cQk388",
+        "title": "Martin Scorsese | Official clip"
+      }
+    ]
+  }
+}

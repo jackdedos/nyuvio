@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0380599",
+    "type": "movie",
+    "name": "Oliver Twist",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zhPdYZ3x2uanhM1SyBj4CuL6hSa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tmERlurWlGtJrAMWxtaXtW1pSPy.jpg",
+    "releaseInfo": "2005",
+    "description": "Los niños de un orfanato pasan tanta hambre que, desesperados, deciden que uno de ellos hable del asunto al director. El elegido es Oliver Twist, que será expulsado del centro y ofrecido como aprendiz a quien lo quiera contratar. Después de limpiar chimeneas y trabajar como ayudante de un enterrador, Oliver se escapa y llega a Londres. En las afueras de la ciudad, cansado y hambriento, conoce a Artful Dodger, que le ofrece alojamiento. Desde entonces se verá obligado a trabajar para el malvado Fagin que dirige una banda de chicos carteristas.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0380599",
+    "trailers": [
+      {
+        "source": "LRQWzvCo6gc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Oliver Twist",
+        "description": "Asi se hizo OLIVER TWIST (2005) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "4aUGLJicck8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Oliver Twist 2005 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LRQWzvCo6gc",
+        "title": "Making Of — Oliver Twist",
+        "description": "Asi se hizo OLIVER TWIST (2005) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "4aUGLJicck8",
+        "title": "Oliver Twist 2005 Trailer"
+      }
+    ]
+  }
+}

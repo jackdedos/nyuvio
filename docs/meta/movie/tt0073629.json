@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0073629",
+    "type": "movie",
+    "name": "The Rocky Horror Picture Show",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6xJuXrwpXHCJW51d3EJHGj3ZbM2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
+    "releaseInfo": "1975",
+    "description": "Cuando una pareja regresa de la boda de unos amigos, estalla una violenta tormenta y el coche se les avería. Así las cosas, no tienen más remedio que refugiarse en un castillo, donde el doctor Frank-N-Furter vive entregado a la fabricación de una especie de Frankenstein.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción",
+      "Terror"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0073629",
+    "trailers": [
+      {
+        "source": "DYYbaiKQxAo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Rocky Horror Picture Show (Parte 1/2)",
+        "description": "Asi se hizo THE ROCKY HORROR PICTURE SHOW - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "rxQoqMMacgA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Rocky Horror Picture Show (Parte 2/2)",
+        "description": "Asi se hizo THE ROCKY HORROR PICTURE SHOW - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "4plqh6obZW4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "#TBT Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DYYbaiKQxAo",
+        "title": "Making Of — The Rocky Horror Picture Show (Parte 1/2)",
+        "description": "Asi se hizo THE ROCKY HORROR PICTURE SHOW - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "rxQoqMMacgA",
+        "title": "Making Of — The Rocky Horror Picture Show (Parte 2/2)",
+        "description": "Asi se hizo THE ROCKY HORROR PICTURE SHOW - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "4plqh6obZW4",
+        "title": "#TBT Trailer"
+      }
+    ]
+  }
+}

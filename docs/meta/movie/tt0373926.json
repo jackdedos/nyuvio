@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0373926",
+    "type": "movie",
+    "name": "La intérprete",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yxpmVqh6CNixZ48zVqJY2f8ZcHe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/A5mBIAtZOqVpAVUXolwtOnaQcZc.jpg",
+    "releaseInfo": "2005",
+    "description": "Silvia Broome, nacida en África, es una intérprete de las Naciones Unidas que oye cómo amenazan de muerte a un presidente africano, acusado de genocidio en su país, que en unos días dará un discurso en la Asamblea General. Tobin Keller es el agente federal encargado de protegerla, pero poco a poco comienzan a levantarse las sospechas sobre los ideales y motivos de ella.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0373926",
+    "trailers": [
+      {
+        "source": "XXv-sil0IVk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La intérprete",
+        "description": "Asi se hizo LA INTERPRETE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "a7O8mPlNlRY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Interpreter Trailer HQ (2005)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XXv-sil0IVk",
+        "title": "Making Of — La intérprete",
+        "description": "Asi se hizo LA INTERPRETE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "a7O8mPlNlRY",
+        "title": "The Interpreter Trailer HQ (2005)"
+      }
+    ]
+  }
+}

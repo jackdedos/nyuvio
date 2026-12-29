@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt27751957",
+    "type": "movie",
+    "name": "El 47",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tZdhMgbN7R1zDMAZ0zSFxxnClcM.jpg",
+    "releaseInfo": "2024",
+    "description": "Un acto de disidencia pacífica y el movimiento vecinal de base en 1978 transformó Barcelona y cambió la imagen de sus suburbios para siempre. Manolo Vital, un conductor de autobús que se adueñó del bus de la línea 47 para desmontar una mentira que el Ayuntamiento se empeñaba en repetir: los autobuses no podían subir las cuestas del distrito de Torre Baró. Un acto de rebeldía que demostró ser un catalizador para el cambio, de que las personas se enorgullecen de sus raíces, de una lucha del vecindario, de la clase trabajadora que ayudó a crear la Barcelona moderna de los años setenta.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt27751957",
+    "trailers": [
+      {
+        "source": "l5McS9wTADI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El 47",
+        "description": "Asi se hizo EL 47 (Making Of en catalán y español)"
+      },
+      {
+        "source": "PctPdv7LiuE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Oficial Español"
+      },
+      {
+        "source": "tP1G0VeqfVA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "l5McS9wTADI",
+        "title": "Making Of — El 47",
+        "description": "Asi se hizo EL 47 (Making Of en catalán y español)"
+      },
+      {
+        "ytId": "PctPdv7LiuE",
+        "title": "Trailer Oficial Español"
+      },
+      {
+        "ytId": "tP1G0VeqfVA",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

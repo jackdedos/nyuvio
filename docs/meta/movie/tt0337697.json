@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0337697",
+    "type": "movie",
+    "name": "El príncipe y yo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hNGgsofNdH8u5MgCE7FedPXm7G4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7sT7cQFkPCttExFzV9JPZKnhuCB.jpg",
+    "releaseInfo": "2004",
+    "description": "Una joven estudiante norteamericana de la universidad de Wisconsin se enamora de un compañero de clase. Lo que ella ignora es que se trata del príncipe de Dinamarca, un joven que no quiere seguir la tradición de sus padres ni asumir sus deberes. Esa es precisamente la razón por la que se ha trasladado a Estados Unidos, donde se hace pasar por un estudiante normal.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0337697",
+    "trailers": [
+      {
+        "source": "KHHzEckx21k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El príncipe y yo (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL PRINCIPE Y YO (Entrevistas +Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "source": "nobF8WLI52U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Prince & Me (2004) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KHHzEckx21k",
+        "title": "Making Of — El príncipe y yo (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL PRINCIPE Y YO (Entrevistas +Detrás de las cámaras con DOBLAJE en español)"
+      },
+      {
+        "ytId": "nobF8WLI52U",
+        "title": "The Prince & Me (2004) Trailer #1 | Movieclips Classic Trailers"
+      }
+    ]
+  }
+}

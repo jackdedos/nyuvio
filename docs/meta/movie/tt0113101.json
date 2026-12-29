@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0113101",
+    "type": "movie",
+    "name": "Four Rooms",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zJf1LxAsqGmGTwhEyw19pRIKxcH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c1BaOxC8bo5ACFYkYYxL0bBWRaq.jpg",
+    "releaseInfo": "1995",
+    "description": "Durante una Nochevieja, en un hotel de Los Ángeles, un botones es continuamente solicitado por los ocupantes de cuatro habitaciones. En una de ellas se han reunido unas brujas, en otra un hombre apunta con un revólver a su mujer, que está atada a la cama, en la tercera un gángster y su mujer le piden que cuide a sus hijos y en la cuarta dos hombres realizan una arriesgada apuesta.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0113101",
+    "trailers": [
+      {
+        "source": "dyVO0yXtmYk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Four Rooms",
+        "description": "Asi se hizo FOUR ROOMS (Making Of con DOBLAJE en castellano)"
+      },
+      {
+        "source": "koLIv_eiDjk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER four rooms"
+      },
+      {
+        "source": "S_Pd2pGkq54",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dyVO0yXtmYk",
+        "title": "Making Of — Four Rooms",
+        "description": "Asi se hizo FOUR ROOMS (Making Of con DOBLAJE en castellano)"
+      },
+      {
+        "ytId": "koLIv_eiDjk",
+        "title": "TRAILER four rooms"
+      },
+      {
+        "ytId": "S_Pd2pGkq54",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

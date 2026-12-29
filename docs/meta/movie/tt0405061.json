@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0405061",
+    "type": "movie",
+    "name": "The Eye 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/m4bID7T49HwsQpEhyj93KKEmnJF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/blOO2Sj5aYt67K9a1ELP9DlBVUS.jpg",
+    "releaseInfo": "2004",
+    "description": "La joven Joey se recupera de un intento de suicidio. En el hospital le dicen que está embarazada. Al volver a la normalidad, decidida a darle una nueva oportunidad a su vida y a la de su futuro bebe, pero empieza a ver gente extraña que la atemoriza. ¿Quienes son? Pronto descubrirá que a consecuencia de haber estado a las puertas de la muerte, Joey tiene la habilidad de ver a los muertos.",
+    "genres": [
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0405061",
+    "trailers": [
+      {
+        "source": "Ui9kND9uFu4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — The Eye 2",
+        "description": "Asi se hizo THE EYE 2 (2004) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "HLhmaPMMBVY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Eye 2 (Trailer español)"
+      },
+      {
+        "source": "CC8CDBRjLus",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Eye 2 (Trailer - ENG)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ui9kND9uFu4",
+        "title": "Making Of — The Eye 2",
+        "description": "Asi se hizo THE EYE 2 (2004) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "HLhmaPMMBVY",
+        "title": "The Eye 2 (Trailer español)"
+      },
+      {
+        "ytId": "CC8CDBRjLus",
+        "title": "The Eye 2 (Trailer - ENG)"
+      }
+    ]
+  }
+}

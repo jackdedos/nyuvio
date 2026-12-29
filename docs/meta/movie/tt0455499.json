@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0455499",
+    "type": "movie",
+    "name": "Garfield 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/n10AuSUxcJQEPtRw0uNdukpKQ1G.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lrUeu7XMNaKJn6v8ps0DHqUE11L.jpg",
+    "releaseInfo": "2006",
+    "description": "Continuación de las andanzas del famoso y revoltoso gato Garfield, en esta ocasión de viaje por Londres con su colega canino Odie. Su intención es sorprender a su dueño, Jon Arbuckle, quien está en Londres para proponerle matrimonio a su novia, la veterinaria Liz Wilson.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0455499",
+    "trailers": [
+      {
+        "source": "QuR1Pq_FrWQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Garfield 2",
+        "description": "Asi se hizo GARFIELD 2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "RwPfYvrxy9A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "GARFIELD 2 (Trailer español)"
+      },
+      {
+        "source": "1u0rQ7J3oS4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Garfield: A Tail of Two Kitties (4/5) Movie CLIP - Royal Copycat (2006) HD"
+      },
+      {
+        "source": "BLTnQko_Lz4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Garfield: A Tail of Two Kitties (2006) Official Trailer # 1 - Breckin Meyer HD"
+      },
+      {
+        "source": "97hoM2qv05s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Garfield: A Tail of Two Kitties (5/5) Movie CLIP - The Animals Fight Back (2006) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QuR1Pq_FrWQ",
+        "title": "Making Of — Garfield 2",
+        "description": "Asi se hizo GARFIELD 2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "RwPfYvrxy9A",
+        "title": "GARFIELD 2 (Trailer español)"
+      },
+      {
+        "ytId": "1u0rQ7J3oS4",
+        "title": "Garfield: A Tail of Two Kitties (4/5) Movie CLIP - Royal Copycat (2006) HD"
+      },
+      {
+        "ytId": "BLTnQko_Lz4",
+        "title": "Garfield: A Tail of Two Kitties (2006) Official Trailer # 1 - Breckin Meyer HD"
+      },
+      {
+        "ytId": "97hoM2qv05s",
+        "title": "Garfield: A Tail of Two Kitties (5/5) Movie CLIP - The Animals Fight Back (2006) HD"
+      }
+    ]
+  }
+}

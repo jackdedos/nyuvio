@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0087182",
+    "type": "movie",
+    "name": "Dune",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+    "releaseInfo": "1984",
+    "description": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0087182",
+    "trailers": [
+      {
+        "source": "2zIFg5c5tek",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dune",
+        "description": "Asi se hizo DUNE (1984) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "mtLd5CWuwbo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer en castellano de Dune 1984"
+      },
+      {
+        "source": "X3UsdNGKZ3I",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "40th Anniversary Spot"
+      },
+      {
+        "source": "wHiGf1a4ev8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Getting Ready For Arrakis - Extended Preview"
+      },
+      {
+        "source": "_z9cISvNVYM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Paul's New Age Duel Against Gurney"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2zIFg5c5tek",
+        "title": "Making Of — Dune",
+        "description": "Asi se hizo DUNE (1984) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "mtLd5CWuwbo",
+        "title": "Trailer en castellano de Dune 1984"
+      },
+      {
+        "ytId": "X3UsdNGKZ3I",
+        "title": "40th Anniversary Spot"
+      },
+      {
+        "ytId": "wHiGf1a4ev8",
+        "title": "Getting Ready For Arrakis - Extended Preview"
+      },
+      {
+        "ytId": "_z9cISvNVYM",
+        "title": "Paul's New Age Duel Against Gurney"
+      }
+    ]
+  }
+}

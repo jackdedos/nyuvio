@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0107426",
+    "type": "movie",
+    "name": "Pequeño buda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/i5hqGIqZfq7A4y7hbeZCrXyT73g.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/roWqJp8dXekp1DShC1RNpG9Yr3y.jpg",
+    "releaseInfo": "1993",
+    "description": "Jesse Konrad es un niño estadounidense que vive con sus padres en Seattle. Un día aparece en su casa una delegación de monjes budistas que creen que Jesse es la reencarnación de un respetado lama.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0107426",
+    "trailers": [
+      {
+        "source": "Pe_aewL8C5U",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pequeño buda",
+        "description": "Asi se hizo EL PEQUEÑO BUDA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "-J_cV7rRZ9c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "skta2sxQGiQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "x0he3DnxGbM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Pe_aewL8C5U",
+        "title": "Making Of — Pequeño buda",
+        "description": "Asi se hizo EL PEQUEÑO BUDA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "-J_cV7rRZ9c",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "skta2sxQGiQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "x0he3DnxGbM",
+        "title": "International Trailer"
+      }
+    ]
+  }
+}

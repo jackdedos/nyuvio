@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0316356",
+    "type": "movie",
+    "name": "Open Range",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tJiK5aoMplb8DiAyp5c8qJ4Adpo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/e65E7jH5bKMSgHJnWLw4ex02Dyu.jpg",
+    "releaseInfo": "2003",
+    "description": "Intentando huir de su pasado, Charley Waite, Boss Spearman \"Button\" y Mose Harrison conducen ganado por las grandes praderas. Sus ideales son la justicia y la lealtad y procuran por todos los medios evitar la violencia. Pero su visita a Harmonville, una ciudad fronteriza dominada por un poderoso y despótico ranchero a cuyo servicio trabaja el corrupto sheriff local, cambiará sus vidas y los obligará a utilizar las armas en una desigual batalla.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0316356",
+    "trailers": [
+      {
+        "source": "DqPE56HX-1A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Open Range (Subtitulado)",
+        "description": "Asi se hizo OPEN RANGE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "hEbjtqYrmCI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Open Range (Entrevistas)",
+        "description": "Entrevistas al equipo de OPEN RANGE en el Festival de San Sebastian"
+      },
+      {
+        "source": "Rd1tXbsOGxs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Trailer"
+      },
+      {
+        "source": "4T9bbdEYUoc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Open Range (2003) Theatrical Trailer #3 [4K] [FTD-0722]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DqPE56HX-1A",
+        "title": "Making Of — Open Range (Subtitulado)",
+        "description": "Asi se hizo OPEN RANGE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "hEbjtqYrmCI",
+        "title": "Making Of — Open Range (Entrevistas)",
+        "description": "Entrevistas al equipo de OPEN RANGE en el Festival de San Sebastian"
+      },
+      {
+        "ytId": "Rd1tXbsOGxs",
+        "title": "UK Trailer"
+      },
+      {
+        "ytId": "4T9bbdEYUoc",
+        "title": "Open Range (2003) Theatrical Trailer #3 [4K] [FTD-0722]"
+      }
+    ]
+  }
+}

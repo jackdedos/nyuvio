@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0131369",
+    "type": "movie",
+    "name": "EDtv",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/74eFHq2ohIUyqDsDbgdnyWEbpjH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ut0D7P0UGHAmEje50QuFeCIyN3b.jpg",
+    "releaseInfo": "1999",
+    "description": "Debido a los bajos índices de audiencia del canal de televisión True TV, a la directora de programación se le ocurre la idea de seguir con una cámara a un ciudadano cualquiera las veinticuatro horas del día. El elegido es un joven sin futuro llamado Ed que vive con su familia en un barrio pobre de San Francisco. El éxito del programa es inmediato pero, con el paso del tiempo, el precio que Ed deberá pagar por la fama será demasiado alto.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0131369",
+    "trailers": [
+      {
+        "source": "h2cK73VYJHQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — EDtv",
+        "description": "Asi se hizo EDTV (Making Of subtitulado al español)"
+      },
+      {
+        "source": "V5ZJtWn8zBY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "EDtv (1999) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "h2cK73VYJHQ",
+        "title": "Making Of — EDtv",
+        "description": "Asi se hizo EDTV (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "V5ZJtWn8zBY",
+        "title": "EDtv (1999) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

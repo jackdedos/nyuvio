@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt1470827",
+    "type": "movie",
+    "name": "Monsters",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uJUQlMFpMMfnxfpZ099Jxp7HZ7S.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/imiBIsvNU3TbMB3sbqKanKODS33.jpg",
+    "releaseInfo": "2010",
+    "description": "Cinco años después de que la Tierra haya sufrido una invasión extraterrestre, un cínico periodista concuerda en escoltar a una turista desde una zona infectada en México hasta la segura frontera de Estados Unidos.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt1470827",
+    "trailers": [
+      {
+        "source": "umajG1G4CnA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Monsters (Entrevistas + Rodaje)",
+        "description": "Asi se hizo MONSTERS (2010) (Detrás de las cámaras + Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "X-z-fsKf_cU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Monsters HD Trailer Official"
+      },
+      {
+        "source": "Ol6j9xlQN1w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Monsters (2010) Official Trailer #1 - Sci-fi Movie HD"
+      },
+      {
+        "source": "njeofv4dr9Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "'Monsters' Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "umajG1G4CnA",
+        "title": "Making Of — Monsters (Entrevistas + Rodaje)",
+        "description": "Asi se hizo MONSTERS (2010) (Detrás de las cámaras + Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "X-z-fsKf_cU",
+        "title": "Monsters HD Trailer Official"
+      },
+      {
+        "ytId": "Ol6j9xlQN1w",
+        "title": "Monsters (2010) Official Trailer #1 - Sci-fi Movie HD"
+      },
+      {
+        "ytId": "njeofv4dr9Q",
+        "title": "'Monsters' Trailer HD"
+      }
+    ]
+  }
+}

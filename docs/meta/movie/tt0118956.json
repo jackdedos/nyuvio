@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0118956",
+    "type": "movie",
+    "name": "Deep Rising: El misterio de las profundidades",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/j5IC94xZd4KTtCbq5ZgnOS3zexn.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AhOphQppjWlWGo0EFsUmfrq1NlR.jpg",
+    "releaseInfo": "1998",
+    "description": "En el Mar de China, un transatlántico de lujo ha sido atacado por misteriosos monstruos marinos que han devorado a la mayor parte de la tripulación y los pasajeros. Unos mercenarios que abordan el barco para atracarlo tendrán que enfrentarse a las feroces criaturas junto a los pocos supervivientes que encuentran.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0118956",
+    "trailers": [
+      {
+        "source": "JLEvxt3EU8k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Deep Rising: El misterio de las profundidades",
+        "description": "Asi se hizo DEEP RISING - EL MISTERIO DE LAS PROFUNDIDADES (Making Of 4K subtitulado en español)"
+      },
+      {
+        "source": "5UpHCKaXAf4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Deep Rising (1998)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JLEvxt3EU8k",
+        "title": "Making Of — Deep Rising: El misterio de las profundidades",
+        "description": "Asi se hizo DEEP RISING - EL MISTERIO DE LAS PROFUNDIDADES (Making Of 4K subtitulado en español)"
+      },
+      {
+        "ytId": "5UpHCKaXAf4",
+        "title": "Deep Rising (1998)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0079945",
+    "type": "movie",
+    "name": "Star Trek",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gzI6CLwtkGHUv9y4tptWwAREXTL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rPaOAtK6OpnHQ9r61WPM4WWNxaH.jpg",
+    "releaseInfo": "1979",
+    "description": "Siglo XXIII. Al Almirante James T. Kirk, de la nave Enterprise, se le encomienda una difícil misión: neutralizar un extraño cuerpo para que no colisione con la Tierra. El Oficial Spock, el Capitán Willard Decker, la Asesora Ilía y el Doctor McCoy ayudan al Almirante Kirk a descubrir la naturaleza de este cuerpo sideral, provisto de un mecanismo de inteligencia de origen terrestre. La expedición del Enterprise localiza al ente y entonces se apresta a introducirse en su centro de operaciones...",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Misterio"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0079945",
+    "trailers": [
+      {
+        "source": "V6hzIRXVqSA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek",
+        "description": "Asi se hizo STAR TREK : LA PELICULA (1979) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "zrXvBaFFu80",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "MYCihSfXE_E",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      },
+      {
+        "source": "IHLzM0Tzus4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Enterprise"
+      },
+      {
+        "source": "JEe29nQ4Mas",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek: The Motion Picture (1979) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V6hzIRXVqSA",
+        "title": "Making Of — Star Trek",
+        "description": "Asi se hizo STAR TREK : LA PELICULA (1979) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "zrXvBaFFu80",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "MYCihSfXE_E",
+        "title": "Fathom Events Spot"
+      },
+      {
+        "ytId": "IHLzM0Tzus4",
+        "title": "The Enterprise"
+      },
+      {
+        "ytId": "JEe29nQ4Mas",
+        "title": "Star Trek: The Motion Picture (1979) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

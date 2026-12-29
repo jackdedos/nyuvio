@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0119879",
+    "type": "movie",
+    "name": "Perdita Durango",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vTLLvoyWhDc23UjFujHx7X27pKz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kznmEv5dOczfbEw8ZC3KTpY4T5c.jpg",
+    "releaseInfo": "1997",
+    "description": "Romeo Dolorosa y su amante Perdita Durango rinden un siniestro culto, para el cual necesitan sacrificios humanos. En un itinerario físico-amoral con rumbo a Las Vegas secuestrarán a una pareja de jóvenes.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0119879",
+    "trailers": [
+      {
+        "source": "7mjuXikC1u8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Perdita Durango",
+        "description": "Asi se hizo PERDITA DURANGO (Making Of en castellano)"
+      },
+      {
+        "source": "71B1Y0m44Yo",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "xARb9Q9Gs98",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "q3atkz_fGpI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Perdita Durango (1997) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7mjuXikC1u8",
+        "title": "Making Of — Perdita Durango",
+        "description": "Asi se hizo PERDITA DURANGO (Making Of en castellano)"
+      },
+      {
+        "ytId": "71B1Y0m44Yo",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "xARb9Q9Gs98",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "q3atkz_fGpI",
+        "title": "Perdita Durango (1997) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0335266",
+    "type": "movie",
+    "name": "Lost in Translation",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ybXq8xTs6VMx3hM4RDYMXaDZwcz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6ITVHoipvxAS8luzKtHTbPaHLtT.jpg",
+    "releaseInfo": "2003",
+    "description": "Bob Harris y Charlotte son dos norteamericanos que se encuentran en Tokio. Bob es una estrella de cine de mediana edad que ha venido a rodar un anuncio. Charlotte es una mujer joven que acompaña a todas partes a su marido, un fanático del trabajo. Incapaces de dormir, los caminos de Bob y Charlotte se cruzan por casualidad y no tardará en nacer entre ellos una sorprendente amistad. Se aventuran juntos en la vida nocturna de Tokio, comparten inolvidables experiencias con los habitantes de la ciudad y terminan descubriendo una nueva manera de ver la vida.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0335266",
+    "trailers": [
+      {
+        "source": "wY4fiwByGSo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Lost in Translation",
+        "description": "Asi se hizo LOST IN TRANSLATION (Making Of subtitulado en español)"
+      },
+      {
+        "source": "1s4YQqnbnM8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lost in Translation - Trailer"
+      },
+      {
+        "source": "M8NKayYwVwg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Scarlett Johansson's Soul Search"
+      },
+      {
+        "source": "a2GlnBzVpR0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Charlotte's Hollywood Surprise"
+      },
+      {
+        "source": "eJG8vkalnRA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Charlotte & Bob's Sleepover Heart-to-Heart"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wY4fiwByGSo",
+        "title": "Making Of — Lost in Translation",
+        "description": "Asi se hizo LOST IN TRANSLATION (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "1s4YQqnbnM8",
+        "title": "Lost in Translation - Trailer"
+      },
+      {
+        "ytId": "M8NKayYwVwg",
+        "title": "Scarlett Johansson's Soul Search"
+      },
+      {
+        "ytId": "a2GlnBzVpR0",
+        "title": "Charlotte's Hollywood Surprise"
+      },
+      {
+        "ytId": "eJG8vkalnRA",
+        "title": "Charlotte & Bob's Sleepover Heart-to-Heart"
+      }
+    ]
+  }
+}

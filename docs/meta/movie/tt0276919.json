@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt0276919",
+    "type": "movie",
+    "name": "Dogville",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fvWcHU44Kn7L1Ve64ye2WQWA2tf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/r3xsFBD1VTUusk393bBc7SsDUJe.jpg",
+    "releaseInfo": "2003",
+    "description": "Grace llega a la remota localidad de Dogville huyendo de una banda de «gangsters». Persuadidos por las palabras de Tom, que se ha erigido en portavoz de la pequeña comunidad, sus integrantes se avienen a ocultarla. Grace, en justa correspondencia, acepta trabajar para ellos. Sin embargo, cuando Dogville sea sometido a una intensa vigilancia policial para dar con la fugitiva, sus habitantes exigirán un acuerdo más favorable, que les compense del peligro que corren al darle cobijo. Grace aprenderá, de un modo brutal, que en este lugar la bondad es algo muy relativo. Pero ella guarda un secreto que no quiere desvelar.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0276919",
+    "trailers": [
+      {
+        "source": "fQfui_eDViQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dogville (Subtitulado)",
+        "description": "Asi se hizo DOGVILLE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "RB_TwqHqj6Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dogville (Diario de rodaje)",
+        "description": "Diario de rodaje de DOGVILLE (Subtitulado al español)"
+      },
+      {
+        "source": "J5-LqwUHTaM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "pgMyF02wY0A",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'This Town Is Rotten' Scene | Dogville"
+      },
+      {
+        "source": "3nKkrryPCfY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Teach You A Lesson' Scene | Dogville"
+      },
+      {
+        "source": "FovTM9EEZCg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Some Things You Have To Do Yourself' Scene | Dogville"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fQfui_eDViQ",
+        "title": "Making Of — Dogville (Subtitulado)",
+        "description": "Asi se hizo DOGVILLE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "RB_TwqHqj6Q",
+        "title": "Making Of — Dogville (Diario de rodaje)",
+        "description": "Diario de rodaje de DOGVILLE (Subtitulado al español)"
+      },
+      {
+        "ytId": "J5-LqwUHTaM",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "pgMyF02wY0A",
+        "title": "'This Town Is Rotten' Scene | Dogville"
+      },
+      {
+        "ytId": "3nKkrryPCfY",
+        "title": "'Teach You A Lesson' Scene | Dogville"
+      },
+      {
+        "ytId": "FovTM9EEZCg",
+        "title": "'Some Things You Have To Do Yourself' Scene | Dogville"
+      }
+    ]
+  }
+}

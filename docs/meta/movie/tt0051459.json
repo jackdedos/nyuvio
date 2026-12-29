@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0051459",
+    "type": "movie",
+    "name": "La gata sobre el tejado de zinc",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k6pDVkqgDTIqXmSNDy8b9o4J1DH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nXAP7rUMno8DjBFqkM5IZlnpybm.jpg",
+    "releaseInfo": "1958",
+    "description": "La inminente muerte del anciano patriarca de una acomodada familia del Sur desencadena terribles tensiones entre sus herederos. Uno de sus hijos, Brick, indeciso y apático, se refugia en el alcohol y se muestra completamente indiferente ante la situación, pero Maggie, su mujer, no está dispuesta a contemplar impasible su destrucción. El otro, Gooper, al igual que su esposa, es ambicioso y oportunista.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0051459",
+    "trailers": [
+      {
+        "source": "rqMuy2xxiMM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La gata sobre el tejado de zinc",
+        "description": "Asi se hizo LA GATA SOBRE EL TEJADO DE ZINC (Making Of subtitulado al español)"
+      },
+      {
+        "source": "SGvJZLJi9sU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rqMuy2xxiMM",
+        "title": "Making Of — La gata sobre el tejado de zinc",
+        "description": "Asi se hizo LA GATA SOBRE EL TEJADO DE ZINC (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "SGvJZLJi9sU",
+        "title": "Original Theatrical Trailer"
+      }
+    ]
+  }
+}

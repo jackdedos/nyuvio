@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt0450827",
+    "type": "movie",
+    "name": "Cuento de Navidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kcdAZIqm1KFzGKLLFU5ff520eZm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9f3YCfDNLVWeBBPWDDSklyCtKQc.jpg",
+    "releaseInfo": "2005",
+    "description": "Cubelles, Tarragona, España, Navidad de 1985. Cinco amigos hacen un descubrimiento inesperado en el bosque: una mujer disfrazada de Papá Noel atrapada en un profundo hoyo excavado en medio de la nada.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Película de TV"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0450827",
+    "trailers": [
+      {
+        "source": "gG3akB7fDVs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cuento de Navidad",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - CUENTO DE NAVIDAD (Making Of en español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gG3akB7fDVs",
+        "title": "Making Of — Cuento de Navidad",
+        "description": "Asi se hizo PELICULAS PARA NO DORMIR - CUENTO DE NAVIDAD (Making Of en español)"
+      }
+    ]
+  }
+}

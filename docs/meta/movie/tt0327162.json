@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0327162",
+    "type": "movie",
+    "name": "Las mujeres perfectas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wlKXcYasLjjA8ByS4OXJjmSC6oS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rjUeBEhX3xZ5gN5RNcCwUDGHCqx.jpg",
+    "releaseInfo": "2004",
+    "description": "Joanna Eberhart (Kidman) y su marido (Broderick), buscando una vida perfecta, se mudan al acomodado barrio de Stepford (Connecticut). A Joanna le intriga tanto que todas las esposas sean tan complacientes con sus maridos que, con la ayuda de una vecina bastante anticonvencional (Bette Midler), empezará a hacer indagaciones.",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción",
+      "Terror"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0327162",
+    "trailers": [
+      {
+        "source": "jRCkShEE7Mk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las mujeres perfectas",
+        "description": "Asi se hizo LAS MUJERES PERFECTAS (2004) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Mu3c8kB9Mg8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Las mujeres perfectas en Cosmopolitan Televisión"
+      },
+      {
+        "source": "XfhUO27d16w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "8QEalR9-X8A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Stepford Wives (2004) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jRCkShEE7Mk",
+        "title": "Making Of — Las mujeres perfectas",
+        "description": "Asi se hizo LAS MUJERES PERFECTAS (2004) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Mu3c8kB9Mg8",
+        "title": "Las mujeres perfectas en Cosmopolitan Televisión"
+      },
+      {
+        "ytId": "XfhUO27d16w",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "8QEalR9-X8A",
+        "title": "The Stepford Wives (2004) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

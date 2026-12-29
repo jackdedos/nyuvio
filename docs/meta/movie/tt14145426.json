@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "id": "tt14145426",
+    "type": "movie",
+    "name": "Beavis y Butt-Head: Recorren el universo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rVKMA2j8m8hWgsDyXOllXp8DsWI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xo4QJ2JutOxh9QcMPlT3SWktw2j.jpg",
+    "releaseInfo": "2022",
+    "description": "Después de que un juez \"creativo\" los sentencia al campamento espacial, un agujero negro envía a nuestros héroes adolescentes 24 años al futuro moderno donde el dúo se embarca en una búsqueda para anotar y convertirse en objetivos del Estado Profundo.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt14145426",
+    "trailers": [
+      {
+        "source": "Sdh3hC2cGNE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Beavis y Butt-Head: Recorren el universo (Parte 1/3)",
+        "description": "El viaje de BEAVIS AND BUTT-HEAD Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "YoSBfjf7mHI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Beavis y Butt-Head: Recorren el universo (Parte 2/3)",
+        "description": "El viaje de BEAVIS AND BUTT-HEAD Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "4L7y7Gtjg2Q",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Beavis y Butt-Head: Recorren el universo (Parte 3/3)",
+        "description": "El viaje de BEAVIS AND BUTT-HEAD Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "EaHbTnA3qSA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Ncq5MzCPRF4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Space Camp - Beavis and Butt-Head Do the Universe | CC Movies"
+      },
+      {
+        "source": "qGlujrI5FGA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cornholio's Uprising - Beavis And Butt-Head Do The Universe | CC Movies"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Sdh3hC2cGNE",
+        "title": "Making Of — Beavis y Butt-Head: Recorren el universo (Parte 1/3)",
+        "description": "El viaje de BEAVIS AND BUTT-HEAD Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "YoSBfjf7mHI",
+        "title": "Making Of — Beavis y Butt-Head: Recorren el universo (Parte 2/3)",
+        "description": "El viaje de BEAVIS AND BUTT-HEAD Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "4L7y7Gtjg2Q",
+        "title": "Making Of — Beavis y Butt-Head: Recorren el universo (Parte 3/3)",
+        "description": "El viaje de BEAVIS AND BUTT-HEAD Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "EaHbTnA3qSA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Ncq5MzCPRF4",
+        "title": "Space Camp - Beavis and Butt-Head Do the Universe | CC Movies"
+      },
+      {
+        "ytId": "qGlujrI5FGA",
+        "title": "Cornholio's Uprising - Beavis And Butt-Head Do The Universe | CC Movies"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0077745",
+    "type": "movie",
+    "name": "La invasión de los ultracuerpos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xE5BFZ7ymk2XsLCPOLwKb6h6Sjc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lyHnFsWafILUlizalpCSikJT7Ui.jpg",
+    "releaseInfo": "1978",
+    "description": "Hace unos días que Elizabeth Driscoll (Brooke Adams) nota algo raro en el comportamiento de su novio, el doctor Geoffrey Howell (Art Hindle). La chica lo comenta con algunos de sus compañeros de trabajo pero no le hacen mucho caso, hasta que descubren a un clon del doctor Howell vagando por el hospital. De inmediato intentan avisar a Elizabeth, pero ya es demasiado tarde: la invasión de los ultracuerpos ha comenzado y ella encuentra una réplica de sí misma en su propio apartamento.",
+    "genres": [
+      "Ciencia ficción",
+      "Terror"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0077745",
+    "trailers": [
+      {
+        "source": "IVIUAiV9EmQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La invasión de los ultracuerpos",
+        "description": "Asi se hizo LA INVASION DE LOS ULTRACUERPOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "e_brmjvATLc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Arrow Teaser"
+      },
+      {
+        "source": "q9VqUzdEQsk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "4FEYUa-Txh0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "INVASION OF THE BODY SNATCHERS WEB TRAILER"
+      },
+      {
+        "source": "Dg_qFzgLpi0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "It Is Not Human"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IVIUAiV9EmQ",
+        "title": "Making Of — La invasión de los ultracuerpos",
+        "description": "Asi se hizo LA INVASION DE LOS ULTRACUERPOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "e_brmjvATLc",
+        "title": "Arrow Teaser"
+      },
+      {
+        "ytId": "q9VqUzdEQsk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "4FEYUa-Txh0",
+        "title": "INVASION OF THE BODY SNATCHERS WEB TRAILER"
+      },
+      {
+        "ytId": "Dg_qFzgLpi0",
+        "title": "It Is Not Human"
+      }
+    ]
+  }
+}

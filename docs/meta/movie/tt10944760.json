@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt10944760",
+    "type": "movie",
+    "name": "Titane",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/A9hn97x78cIJbJL1EjXsqYjR7k6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dVOlJVHYRWx7DhMQRNLnbf5bT1q.jpg",
+    "releaseInfo": "2021",
+    "description": "Una mujer con una placa de metal en la cabeza, secuela de un accidente de coche que sufrió de niña, se embarca en un viaje de lo más extraño. Por el camino se cruza con un bombero que, tras diez años de búsqueda, acaba de reencontrarse con su hijo desaparecido.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt10944760",
+    "trailers": [
+      {
+        "source": "01pKD32PkPk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Titane",
+        "description": "Asi se hizo TITANE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "_2ngjl3wZZc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TITANE | TRÁILER OFICIAL en ESPAÑOL | YouPlanet Pictures"
+      },
+      {
+        "source": "_DmFHh7KsWc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Streaming Trailer #2"
+      },
+      {
+        "source": "ct6g0DITLVg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Streaming Trailer"
+      },
+      {
+        "source": "R67Lt-4PYb4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "01pKD32PkPk",
+        "title": "Making Of — Titane",
+        "description": "Asi se hizo TITANE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "_2ngjl3wZZc",
+        "title": "TITANE | TRÁILER OFICIAL en ESPAÑOL | YouPlanet Pictures"
+      },
+      {
+        "ytId": "_DmFHh7KsWc",
+        "title": "Official International Streaming Trailer #2"
+      },
+      {
+        "ytId": "ct6g0DITLVg",
+        "title": "Official International Streaming Trailer"
+      },
+      {
+        "ytId": "R67Lt-4PYb4",
+        "title": "Official UK Trailer"
+      }
+    ]
+  }
+}

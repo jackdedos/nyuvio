@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0128853",
+    "type": "movie",
+    "name": "Tienes un e-mail",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qPINfKCNpFIosvxyrl1d1SIcV3C.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kD7hiIRlvjlls7U29VjnmYH7RqG.jpg",
+    "releaseInfo": "1998",
+    "description": "Kathleen Kelly es la propietaria de una librería infantil, un verdadero tesoro cultural de uno de los barrios más esclusivos de Nueva York, y pasa largas noches aburridas junto a su novio Frank , un escritor frustrado que escribe columnas en el periódico. Lo único que apasiona a Kathleen es intercambiar mensajes de correo electrónico con un hombre del que sólo conoce su seudónimo.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0128853",
+    "trailers": [
+      {
+        "source": "CRjI82ya_w8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tienes un e-mail (Parte 1/2)",
+        "description": "Asi se hizo TIENES UN E-MAIL - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "eyd9hqPAT8I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tienes un e-mail (Parte 2/2)",
+        "description": "Asi se hizo TIENES UN E-MAIL - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "AKlhYZ-HqKs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 1"
+      },
+      {
+        "source": "iBTbwMJWKUo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Kathleen Realizes She's Been Emailing Joe"
+      },
+      {
+        "source": "FXiKTZcGeLA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Joe Brings A Sick Kathleen Flowers"
+      },
+      {
+        "source": "VdKYu2WnVDc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Kathleen & Joe's Coffee Shop Encounter"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CRjI82ya_w8",
+        "title": "Making Of — Tienes un e-mail (Parte 1/2)",
+        "description": "Asi se hizo TIENES UN E-MAIL - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "eyd9hqPAT8I",
+        "title": "Making Of — Tienes un e-mail (Parte 2/2)",
+        "description": "Asi se hizo TIENES UN E-MAIL - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "AKlhYZ-HqKs",
+        "title": "Trailer 1"
+      },
+      {
+        "ytId": "iBTbwMJWKUo",
+        "title": "Kathleen Realizes She's Been Emailing Joe"
+      },
+      {
+        "ytId": "FXiKTZcGeLA",
+        "title": "Joe Brings A Sick Kathleen Flowers"
+      },
+      {
+        "ytId": "VdKYu2WnVDc",
+        "title": "Kathleen & Joe's Coffee Shop Encounter"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0057197",
+    "type": "movie",
+    "name": "Jasón y los argonautas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pralyD3hQjBatVBF8xVxNmyz5hv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zkBVUPzn7An2CUSS5lgp21fnbDv.jpg",
+    "releaseInfo": "1963",
+    "description": "Jasón ha profetizado dejar el trono a Tesalia. Pero Pelias le dice que viaje a Colchis y él sigue su consejo, navegando durante muchos días con los Argonautas hasta Grecia. Pero en su viaje se enfrentará con gigantes de bronce y toda serie de monstruos, aunque ellos tenían la protección de Hera, reina de los dioses.",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Fantasía"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0057197",
+    "trailers": [
+      {
+        "source": "KAtKu1WrQ4o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Jasón y los argonautas",
+        "description": "Asi se hizo JASON Y LOS ARGONAUTAS presentado por John Landis (Making Of subtitulado en español)"
+      },
+      {
+        "source": "WbWmMsyqf6k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jason and the Argonauts (1963) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KAtKu1WrQ4o",
+        "title": "Making Of — Jasón y los argonautas",
+        "description": "Asi se hizo JASON Y LOS ARGONAUTAS presentado por John Landis (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "WbWmMsyqf6k",
+        "title": "Jason and the Argonauts (1963) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

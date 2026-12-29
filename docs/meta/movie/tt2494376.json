@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt2494376",
+    "type": "movie",
+    "name": "La Liga de la Justicia Oscura",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/axfmTcHRK3TTXrCLXD9HtchMuwG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2idkeA6HJ9F7IxeP6zbU4xBU35y.jpg",
+    "releaseInfo": "2017",
+    "description": "Cuando un grupo de demonios crean una serie de alucinaciones entre la población que les lleva a cometer crímenes violentos, Batman y el resto de la Liga de la Justicia se ve en la necesidad de formar un nuevo grupo de superhéroes con capacidades mágicas, liderado por Constantine, para salvar a la humanidad.",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt2494376",
+    "trailers": [
+      {
+        "source": "brmHZ269FkU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La Liga de la Justicia Oscura",
+        "description": "Asi se hizo BATMAN : LA LIGA DE LA JUSTICIA OSCURA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "dpPy3sIxbmA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "S5HtTfXik6k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Constantine's gambling luck"
+      },
+      {
+        "source": "DJrPFw_ZPMo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Zatanna LOSES CONTROL"
+      },
+      {
+        "source": "Fs9_4Ap4G8I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Swamp Thing\" Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "brmHZ269FkU",
+        "title": "Making Of — La Liga de la Justicia Oscura",
+        "description": "Asi se hizo BATMAN : LA LIGA DE LA JUSTICIA OSCURA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "dpPy3sIxbmA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "S5HtTfXik6k",
+        "title": "Constantine's gambling luck"
+      },
+      {
+        "ytId": "DJrPFw_ZPMo",
+        "title": "Zatanna LOSES CONTROL"
+      },
+      {
+        "ytId": "Fs9_4Ap4G8I",
+        "title": "\"Swamp Thing\" Clip"
+      }
+    ]
+  }
+}

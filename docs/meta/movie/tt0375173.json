@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0375173",
+    "type": "movie",
+    "name": "Alfie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6BC3bdx1y6Gt1xhS1r1N0LcxOLz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fTs7kWfwaYpM8OuzMMoimsMSTUI.jpg",
+    "releaseInfo": "2004",
+    "description": "En Manhattan, un conductor de limusinas londinense, Alfie, está rodeado de mujeres hermosas, con las que pasa la noche sin ningún tipo de compromiso. Sus mejores amigos son su colega Marlon y la novia de Marlon, Lonette. Alfie tiene un breve romance con Lonette, y las consecuencias de lo ocurrido obligan a Alfie a reflexionar sobre su forma de vida.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0375173",
+    "trailers": [
+      {
+        "source": "F_ryPAPEKzA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Alfie",
+        "description": "Asi se hizo ALFIE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "3Aluvw2P9ZA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "F_ryPAPEKzA",
+        "title": "Making Of — Alfie",
+        "description": "Asi se hizo ALFIE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "3Aluvw2P9ZA",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

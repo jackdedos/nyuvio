@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0216799",
+    "type": "movie",
+    "name": "Las flores de Harrison",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8VrxaEDrmgR3MG4sbDOZjTaVn0i.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qIPHkdbeC5dkV2ik477S5gNWwba.jpg",
+    "releaseInfo": "2000",
+    "description": "1991. Harrison lloyd, un reputado fotoperiodista que cubre la información sobre la guerra de Yugoslavia, es dado por desaparecido. Sarah, su esposa, convencida de que no ha muerto, decide ir a Bosnia con el propósito de encontrarlo.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Bélica"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0216799",
+    "trailers": [
+      {
+        "source": "Sda7l4sFAwM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las flores de Harrison",
+        "description": "Asi se hizo LAS FLORES DE HARRISON (Making Of subtitulado al español)"
+      },
+      {
+        "source": "jX6driW3KdU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Sda7l4sFAwM",
+        "title": "Making Of — Las flores de Harrison",
+        "description": "Asi se hizo LAS FLORES DE HARRISON (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "jX6driW3KdU",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

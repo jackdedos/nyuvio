@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0373861",
+    "type": "movie",
+    "name": "La historia del camello que llora",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2nM9HhRwOnmm41U08GLvKjUFMVK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8jB2BJAbXTVAUl3GvbyGCEXKXMe.jpg",
+    "releaseInfo": "2004",
+    "description": "Documental ficcionado sobre una familia de pastores nómadas mongoles a los que les nace un camello albino que su madre rechaza.",
+    "genres": [
+      "Documental",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0373861",
+    "trailers": [
+      {
+        "source": "fsHYftTDjB0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La historia del camello que llora",
+        "description": "Asi se hizo LA HISTORIA DEL CAMELLO QUE LLORA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "aDpneKa9YxA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Story of the Weeping Camel - trailer - Mongolia.avi"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fsHYftTDjB0",
+        "title": "Making Of — La historia del camello que llora",
+        "description": "Asi se hizo LA HISTORIA DEL CAMELLO QUE LLORA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "aDpneKa9YxA",
+        "title": "The Story of the Weeping Camel - trailer - Mongolia.avi"
+      }
+    ]
+  }
+}

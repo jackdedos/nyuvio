@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0393162",
+    "type": "movie",
+    "name": "Coach Carter",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ykHiXV5XoGYlY33BqOcp4e9HVvz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oo3rPAhRvy14nRhpG7kLsoDwk5I.jpg",
+    "releaseInfo": "2005",
+    "description": "El filme está inspirado en la vida real del controvertido entrenador de baloncesto Ken Carter, que en su segundo año en el Instituto Richmond de California, y con un equipo imbatido con 13 victorias, decidió que sus jugadores no jugarían los próximos dos partidos y en su lugar estudiarían para los exámenes trimestrales por el bajo nivel académico que tenían.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0393162",
+    "trailers": [
+      {
+        "source": "Lj05Z7fpj10",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Coach Carter",
+        "description": "Asi se hizo COACH CARTER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "q4TZ3yb2DmU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Coach Carter Trailer"
+      },
+      {
+        "source": "MV5v0zNDrlE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Coach Carter (2005) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Lj05Z7fpj10",
+        "title": "Making Of — Coach Carter",
+        "description": "Asi se hizo COACH CARTER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "q4TZ3yb2DmU",
+        "title": "Coach Carter Trailer"
+      },
+      {
+        "ytId": "MV5v0zNDrlE",
+        "title": "Coach Carter (2005) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

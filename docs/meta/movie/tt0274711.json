@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0274711",
+    "type": "movie",
+    "name": "Relaciones confidenciales",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1iwNIajEbqbAtZRV3RLPIgw8cJx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/z0hxaBMxj5sQqk7MtMDmX6eZmMF.jpg",
+    "releaseInfo": "2002",
+    "description": "Eli Wurman es un experto en relaciones públicas, pero su afición a mezclar alcohol y barbitúricos hace que su mente esté siempre embotada. Además, no puede evitar la amarga sensación de haber llevado una vida absurda y superficial. Como no tiene más que un cliente, se dedica a hacer favores a viejos amigos. Durante una interminable noche, pondrá en juego su salud, su carrera y su vida social preparando un acto benéfico en favor de un grupo de refugiados africanos; por otra parte, cuando su único cliente se ve envuelto en un escándalo, se verá inmerso en un peligroso mundo de drogas ilegales, sucias maniobras políticas y sexo.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0274711",
+    "trailers": [
+      {
+        "source": "ta8SqdxBz9I",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Relaciones confidenciales (Entrevistas)",
+        "description": "Asi se hizo RELACIONES CONFIDENCIALES (Entrevistas con DOBLAJE al español)"
+      },
+      {
+        "source": "eBBrNdxNx7k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "People I Know (2002) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ta8SqdxBz9I",
+        "title": "Making Of — Relaciones confidenciales (Entrevistas)",
+        "description": "Asi se hizo RELACIONES CONFIDENCIALES (Entrevistas con DOBLAJE al español)"
+      },
+      {
+        "ytId": "eBBrNdxNx7k",
+        "title": "People I Know (2002) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

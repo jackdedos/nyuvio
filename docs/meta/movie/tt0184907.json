@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0184907",
+    "type": "movie",
+    "name": "La fiesta de la nieve",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/myTnHKy178rrd1oUG3GkEvc641G.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mnHPVOgNfzyfsXFClVi1NCeQvCy.jpg",
+    "releaseInfo": "2000",
+    "description": "Cuando una escuela de Nueva York se llena de nieve, un grupo de estudiantes secuestra un tractor quitanieve para que la escuela se mantenga cerrada.",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "imdbRating": "5.1",
+    "imdb_id": "tt0184907",
+    "trailers": [
+      {
+        "source": "G4EHKf89TH4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La fiesta de la nieve",
+        "description": "Asi se hizo FIESTA DE LA NIEVE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "qgJgWJmF3jY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "G4EHKf89TH4",
+        "title": "Making Of — La fiesta de la nieve",
+        "description": "Asi se hizo FIESTA DE LA NIEVE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "qgJgWJmF3jY",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "id": "tt0039631",
+    "type": "movie",
+    "name": "Monsieur Verdoux",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bqk56Z7Y8IiPNAMRflUl3FDxkrE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pXAudXOkmQSiI6sFQyEfkibQxZp.jpg",
+    "releaseInfo": "1947",
+    "description": "Basada en hechos reales, esta obra maestra del genio Chaplin cuenta la historia de Henri Verdoux, un hombre de doble vida. Por un lado es un respetable hombre casado padre de un hijo, pero por otro es un seductor que, bajo otra identidad, se dedica a casarse con viudas ricas a las que posteriormente asesina para quedarse con su fortuna.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0039631",
+    "trailers": [
+      {
+        "source": "NFYHmHU34no",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Monsieur Verdoux (Parte 1/2)",
+        "description": "Asi se hizo MONSIEUR VERDOUX - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "zDp-h4Qrn08",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Monsieur Verdoux (Parte 2/2)",
+        "description": "Asi se hizo MONSIEUR VERDOUX - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "eND72dzh7EU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Charlie Chaplin - Monsieur Verdoux (Trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NFYHmHU34no",
+        "title": "Making Of — Monsieur Verdoux (Parte 1/2)",
+        "description": "Asi se hizo MONSIEUR VERDOUX - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "zDp-h4Qrn08",
+        "title": "Making Of — Monsieur Verdoux (Parte 2/2)",
+        "description": "Asi se hizo MONSIEUR VERDOUX - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "eND72dzh7EU",
+        "title": "Charlie Chaplin - Monsieur Verdoux (Trailer)"
+      }
+    ]
+  }
+}

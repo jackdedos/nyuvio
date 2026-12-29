@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "tt1142977",
+    "type": "movie",
+    "name": "Frankenweenie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4WZaUjHswR2mak767GEXgiWYxeq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yfTZ2MSRWc06cBrFOsAF4Lebi4.jpg",
+    "releaseInfo": "2012",
+    "description": "De la mente del director Tim Burton ('Alicia en el país de las maravillas', 'La leyenda de Sleepy Hollow'), surge 'Frankenweenie', la tierna historia de un chico y su mascota. Cuando el pequeño perro Sparky fallece, Víctor (su amo y amigo) trata de usar diversas técnicas científicas para intentar revivir al animal, y traerlo de vuelta al mundo de los vivos, todo ello mediante algunos ajustes corporales. Aunque el chico intenta que nadie vea a su \"monstruo\", el perro Sparky consigue escapar, los amigos del colegio del niño, sus profesores e incluso todos sus vecinos sabrán que construir una nueva vida puede llegar a ser algo terrible y escalofriante.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt1142977",
+    "trailers": [
+      {
+        "source": "54ws9vo1tG8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Frankenweenie",
+        "description": "Un paseo por la exposición de FRANKENWEENIE (Subtitulado en español)"
+      },
+      {
+        "source": "2e1_XxakM-I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Frankenweenie - Comic-Con Trailer - From Tim Burton | Official Disney HD"
+      },
+      {
+        "source": "xrxEQPBbkjY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Frankenweenie - New Full-Length Trailer - From Tim Burton | Official Disney HD"
+      },
+      {
+        "source": "qLtYoGUxs5g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Frankenweenie - From Tim Burton - First Trailer | Official Disney HD"
+      },
+      {
+        "source": "z2P8kIC9aoM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Frankenweenie - Mr Whiskers dream clip - Disney - Available on Digital HD, Blu-ray and DVD Now"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "54ws9vo1tG8",
+        "title": "Making Of — Frankenweenie",
+        "description": "Un paseo por la exposición de FRANKENWEENIE (Subtitulado en español)"
+      },
+      {
+        "ytId": "2e1_XxakM-I",
+        "title": "Frankenweenie - Comic-Con Trailer - From Tim Burton | Official Disney HD"
+      },
+      {
+        "ytId": "xrxEQPBbkjY",
+        "title": "Frankenweenie - New Full-Length Trailer - From Tim Burton | Official Disney HD"
+      },
+      {
+        "ytId": "qLtYoGUxs5g",
+        "title": "Frankenweenie - From Tim Burton - First Trailer | Official Disney HD"
+      },
+      {
+        "ytId": "z2P8kIC9aoM",
+        "title": "Frankenweenie - Mr Whiskers dream clip - Disney - Available on Digital HD, Blu-ray and DVD Now"
+      }
+    ]
+  }
+}

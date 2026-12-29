@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0322659",
+    "type": "movie",
+    "name": "Northfork",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jb3qheP75UgVibpnfubotrBDY5v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2u8uQchpm5zUIwax4XdWqZF6DNY.jpg",
+    "releaseInfo": "2003",
+    "description": "\"Todos somos ángeles. Es lo que hacemos con nuestras alas lo que nos separa\". En los próximos dos días, la ciudad de Northfork dejará de existir. El año es 1955 y Northfork está literalmente a punto de ser \"represado\", inundado para dar paso a un nuevo proyecto hidroeléctrico.",
+    "genres": [
+      "Fantasía",
+      "Drama"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0322659",
+    "trailers": [
+      {
+        "source": "Qs5XyFsnqK0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Northfork (Entrevistas + Rodaje)",
+        "description": "Asi se hizo NORTHFORK (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "source": "b4D_41dmCII",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Qs5XyFsnqK0",
+        "title": "Making Of — Northfork (Entrevistas + Rodaje)",
+        "description": "Asi se hizo NORTHFORK (Entrevistas + Detrás de las Cámaras subtituladas al español)"
+      },
+      {
+        "ytId": "b4D_41dmCII",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

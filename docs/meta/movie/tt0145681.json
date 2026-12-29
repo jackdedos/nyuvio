@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0145681",
+    "type": "movie",
+    "name": "El coleccionista de huesos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rKJHQVzmFtmmGcdQPqShwAdvJ1G.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hMclNPye6G3ouN5QdusrlTK0SaE.jpg",
+    "releaseInfo": "1999",
+    "description": "Lincoln Rhyme es un policía que está en silla de ruedas desde que le cayó una viga encima durante una investigación y lo dejó tetrapléjico. Un asesino en serie deja pistas que sólo Lincoln puede descrifrar, y éste contará con la ayuda de Amelia Donaghy para resolver el misterio creado por el asesino.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0145681",
+    "trailers": [
+      {
+        "source": "_EtycdMEQwU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El coleccionista de huesos",
+        "description": "Asi se hizo EL COLECCIONISTA DE HUESOS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "uVTbS1wg_wQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Coleccionista de Huesos (The Bone Collector) Trailer Español"
+      },
+      {
+        "source": "krU7HZgCxsI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Bone Collector (1999) Teaser (VHS Capture)"
+      },
+      {
+        "source": "w4z4Xsp-bos",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Bone Collector Trailer HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_EtycdMEQwU",
+        "title": "Making Of — El coleccionista de huesos",
+        "description": "Asi se hizo EL COLECCIONISTA DE HUESOS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "uVTbS1wg_wQ",
+        "title": "El Coleccionista de Huesos (The Bone Collector) Trailer Español"
+      },
+      {
+        "ytId": "krU7HZgCxsI",
+        "title": "The Bone Collector (1999) Teaser (VHS Capture)"
+      },
+      {
+        "ytId": "w4z4Xsp-bos",
+        "title": "The Bone Collector Trailer HD"
+      }
+    ]
+  }
+}

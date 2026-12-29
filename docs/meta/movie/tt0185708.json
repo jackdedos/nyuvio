@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0185708",
+    "type": "movie",
+    "name": "Street Fighter Alpha",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oFvHoKKzNjB3wsSXGicNSeGyvID.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hNbMcDipWnMMmWzkOa0cuw7ZoSy.jpg",
+    "releaseInfo": "1999",
+    "description": "Street Fighter Alpha relata como Ryu Hoshi está siendo poseído por el poder del hadou oscuro de Akuma (semejante a los poderes psíquicos de M.Bison). Dicho poder también esta presente en su \"hermano\", Shun, que es un niño que viajó desde Brasil solo para verlo.  Ryu siendo un guerrero prometedor en las artes marciales, es visitado por su amigo y rival Ken Masters, cuando también reciben la visita inesperada de Shun, aparentemente, el hermano pequeño de Ryu, que viajo desde Brasil para verlo e informarle de la muerte de su madre.",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0185708",
+    "trailers": [
+      {
+        "source": "pEkQTSlXtWA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Street Fighter Alpha",
+        "description": "Asi se hizo STREET FIGHTER ALPHA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "t2jsM7YnYvM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Street Fighter Alpha: The Animation movie TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pEkQTSlXtWA",
+        "title": "Making Of — Street Fighter Alpha",
+        "description": "Asi se hizo STREET FIGHTER ALPHA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "t2jsM7YnYvM",
+        "title": "Street Fighter Alpha: The Animation movie TRAILER"
+      }
+    ]
+  }
+}

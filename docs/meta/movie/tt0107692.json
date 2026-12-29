@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0107692",
+    "type": "movie",
+    "name": "Ninja Scroll",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pepgQDbKDMATqQff6xVTgH5rXig.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mOd8oNCNyKOXs58FzdD1pPygWD.jpg",
+    "releaseInfo": "1993",
+    "description": "Tras interminables años de guerra civil, el Japón feudal tiembla ante una terrible amenaza: la aparición del Shogun de las Tinieblas, que con su ejército de criaturas demoníacas y sanguinarios guerreros, pretende convertir a todo Japón en sangre y fuego. Un poderoso guerrero errante llamado Jubei estará dispuesto a enfrentarse al Shogun de las Tinieblas y acabar con él cueste lo que cueste. Jubei es un legendario samurai cuyas técnicas de combate le permiten derrotar a cualquier enemigo. Durante una pelea, salvará la vida de la joven ninja Kagero y ésta será decisiva en la batalla final: el enfrentamiento contra los ocho demonios de Kimon.",
+    "genres": [
+      "Fantasía",
+      "Animación",
+      "Acción",
+      "Terror"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0107692",
+    "trailers": [
+      {
+        "source": "WAXxFCidDv0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Ninja Scroll (Entrevistas)",
+        "description": "Asi se hizo NINJA SCROLL (Entrevistas subtituladas en español)"
+      },
+      {
+        "source": "CeYwh-Xz1KU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer [Subtitled]"
+      },
+      {
+        "source": "U4H32pFc-Qk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "5KsJtyUJgVI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser"
+      },
+      {
+        "source": "czxt18u-bGY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ninja Scroll - Official Theatrical Release 4K Restoration Trailer (English Subtitles)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WAXxFCidDv0",
+        "title": "Making Of — Ninja Scroll (Entrevistas)",
+        "description": "Asi se hizo NINJA SCROLL (Entrevistas subtituladas en español)"
+      },
+      {
+        "ytId": "CeYwh-Xz1KU",
+        "title": "4K Restoration Trailer [Subtitled]"
+      },
+      {
+        "ytId": "U4H32pFc-Qk",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "5KsJtyUJgVI",
+        "title": "Teaser"
+      },
+      {
+        "ytId": "czxt18u-bGY",
+        "title": "Ninja Scroll - Official Theatrical Release 4K Restoration Trailer (English Subtitles)"
+      }
+    ]
+  }
+}

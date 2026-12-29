@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0361748",
+    "type": "movie",
+    "name": "Malditos bastardos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dqu7nUtKTLdpM7DaJvD4zcSXhn1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
+    "releaseInfo": "2009",
+    "description": "Segunda Guerra Mundial. Durante la ocupación de Francia por los alemanes, Shosanna Dreyfus presencia la ejecución de su familia por orden del coronel nazi Hans Landa. Ella consigue huir a París, donde adopta una nueva identidad como propietaria de un cine. En otro lugar de Europa, el teniente Aldo Raine adiestra a un grupo de soldados judíos \"Los bastardos\" para atacar objetivos concretos. Los hombres de Raine y una actriz alemana, que trabaja para los aliados, deben llevar a cabo una misión que hará caer a los jefes del Tercer Reich. El destino quiere que todos se encuentren bajo la marquesina de un cine donde Shosanna espera para vengarse.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0361748",
+    "trailers": [
+      {
+        "source": "-NfxkKNatRU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Malditos bastardos",
+        "description": "Asi se hizo MALDITOS BASTARDOS (Making Of subtitulado en español)"
+      },
+      {
+        "source": "wlIeworVv2A",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MALDITOS BASTARDOS (2009) : TRAILER OFICIAL HD (español)"
+      },
+      {
+        "source": "uSEDz-my7XQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "QFIUD3aq_do",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "coS2CdNd7Io",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Christoph Waltz's Iconic Opening Scene - Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-NfxkKNatRU",
+        "title": "Making Of — Malditos bastardos",
+        "description": "Asi se hizo MALDITOS BASTARDOS (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "wlIeworVv2A",
+        "title": "MALDITOS BASTARDOS (2009) : TRAILER OFICIAL HD (español)"
+      },
+      {
+        "ytId": "uSEDz-my7XQ",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "QFIUD3aq_do",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "coS2CdNd7Io",
+        "title": "Christoph Waltz's Iconic Opening Scene - Extended Preview"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "id": "tt0396171",
+    "type": "movie",
+    "name": "El perfume: Historia de un asesino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dAR6MYoz8VrUhGsT0F8ZsqONtdp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kgHYRHQ5BZM1mxsy1MSZepNjMiR.jpg",
+    "releaseInfo": "2006",
+    "description": "Francia, siglo XVIII. Adaptación del famoso best-seller de Patrick Süskind. Jean Baptiste Grenouille nació en medio del hedor de los restos de pescado de un mercado y fue abandonado por su madre en la basura. Las autoridades se hicieron cargo de él y lo mandaron a un hospicio. Creció en un ambiente hostil; nadie le quería, porque había en él algo excepcional: carecía por completo de olor. Estaba, sin embargo, dotado de un extraordinario sentido del olfato. A los veinte años, después de trabajar en una curtiduría, consiguió trabajo en casa del perfumista Bandini, que le enseñó a destilar esencias. Pero él vivía obsesionado con la idea de atrapar otros olores: el olor del cristal, del cobre, pero, sobre todo, el olor de algunas mujeres.",
+    "genres": [
+      "Crimen",
+      "Fantasía",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0396171",
+    "trailers": [
+      {
+        "source": "KEIWoqL9Ooc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El perfume: Historia de un asesino (Parte 1/2, Doblado)",
+        "description": "Asi se hizo EL PERFUME - Parte 1/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "EvY2zyh9i6c",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El perfume: Historia de un asesino (Parte 2/2)",
+        "description": "Asi se hizo EL PERFUME - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "zk7KjmQ-tns",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El perfume: Historia de un asesino (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL PERFUME (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "source": "zutiIw_2e2g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Perfume: The Story of a Murderer - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KEIWoqL9Ooc",
+        "title": "Making Of — El perfume: Historia de un asesino (Parte 1/2, Doblado)",
+        "description": "Asi se hizo EL PERFUME - Parte 1/2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "EvY2zyh9i6c",
+        "title": "Making Of — El perfume: Historia de un asesino (Parte 2/2)",
+        "description": "Asi se hizo EL PERFUME - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "zk7KjmQ-tns",
+        "title": "Making Of — El perfume: Historia de un asesino (Entrevistas + Rodaje)",
+        "description": "Asi se hizo EL PERFUME (Entrevistas + Detrás de las cámaras subtituladas en español)"
+      },
+      {
+        "ytId": "zutiIw_2e2g",
+        "title": "Perfume: The Story of a Murderer - Trailer"
+      }
+    ]
+  }
+}

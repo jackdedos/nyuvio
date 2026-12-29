@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0255067",
+    "type": "movie",
+    "name": "La comunidad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lTjyjtr1NLNfeglWKzLS3gPW94v.jpg",
+    "releaseInfo": "2000",
+    "description": "En un viejo edificio del centro de Madrid, Julia, una avispada vendedora de pisos, encuentra 300 millones de pesetas bajo una baldosa en la casa de un vecino fallecido. Sin embargo a Julia no le quedará más remedio que sortear la ira de toda una comunidad de vecinos dispuestos a repartirse el codiciado botín.",
+    "genres": [
+      "Comedia",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0255067",
+    "trailers": [
+      {
+        "source": "XnBRcyVZifE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La comunidad",
+        "description": "Asi se hizo LA COMUNIDAD (Making Of + Entrega Premios Goya)"
+      },
+      {
+        "source": "xxogD57zp8E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XnBRcyVZifE",
+        "title": "Making Of — La comunidad",
+        "description": "Asi se hizo LA COMUNIDAD (Making Of + Entrega Premios Goya)"
+      },
+      {
+        "ytId": "xxogD57zp8E",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

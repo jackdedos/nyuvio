@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1899353",
+    "type": "movie",
+    "name": "Redada asesina (The Raid)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9pce20GDwIBm3MI5eD7dDyOeI1M.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3wf5wV222vqTmz10y1vbrPgrGDf.jpg",
+    "releaseInfo": "2012",
+    "description": "Todo el mundo en Jakarta sabe que en los barrios bajos de la ciudad hay un edificio que sirve de refugio para los criminales más peligrosos de Indonesia. Algo así como una fortaleza del mal cuya leyenda crece día a día y a la que incluso la policía teme acercarse. Pese a ello, un grupo de fuerzas especiales de élite intentará derribar sus defensas y penetrar en sus entrañas. Pero la operación no sale según lo previsto, y los policías se encontrarán atrapados en el edificio, sin escapatoria posible y rodeados de asesinos y gángsters.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1899353",
+    "trailers": [
+      {
+        "source": "iPOXCt7LeeE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Redada asesina (The Raid)",
+        "description": "Asi se hizo REDADA ASESINA (THE RAID) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "GDYwcjhvD-Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE RAID: REDEMPTION [2012] - Official Trailer (HD)"
+      },
+      {
+        "source": "m6Q7KnXpNOg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "7KJ0N7ik3yI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Raid (2012) - Official Trailer"
+      },
+      {
+        "source": "k1wOh9xEqy8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iPOXCt7LeeE",
+        "title": "Making Of — Redada asesina (The Raid)",
+        "description": "Asi se hizo REDADA ASESINA (THE RAID) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "GDYwcjhvD-Y",
+        "title": "THE RAID: REDEMPTION [2012] - Official Trailer (HD)"
+      },
+      {
+        "ytId": "m6Q7KnXpNOg",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "7KJ0N7ik3yI",
+        "title": "The Raid (2012) - Official Trailer"
+      },
+      {
+        "ytId": "k1wOh9xEqy8",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

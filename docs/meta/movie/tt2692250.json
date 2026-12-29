@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt2692250",
+    "type": "movie",
+    "name": "Noche en el museo: El secreto del faraón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5ljVIkHGMhQGx7YQKZLKBFn7DfD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1ClgfKeczI0d0KKuBs5qSIqUReT.jpg",
+    "releaseInfo": "2014",
+    "description": "La tabla de Ahkmenrah, la que hace que las estatuas de los museos cobren vida, está perdiendo su magia. En un intento desesperado para proteger el valioso tesoro, Larry Daley viajará junto a sus amigos Theodore Roosevelt -Robin Williams en su última película-, el faraón Ahkmenrah, Atila, Jebediah Smith, Augustus Octavius y Sacagawea desde Nueva York hasta Londres. Allí intentarán contactar con alguien del Museo de Londres que les ayude a restaurar la magia y conocerán a Sir Lancelot y otros personajes del antiguo Egipto.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Fantasía",
+      "Familia"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt2692250",
+    "trailers": [
+      {
+        "source": "Ay6RR-MHigY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Noche en el museo: El secreto del faraón",
+        "description": "Asi se hizo NOCHE EN EL MUSEO 3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "THxsWvtbMjM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Final Trailer"
+      },
+      {
+        "source": "aXEtR6Hn_nA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Night at the Museum: Secret of the Tomb (2014) Trailer 2"
+      },
+      {
+        "source": "uUKqXFdH-ck",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Night at the Museum: Secret of the Tomb (2014) Trailer 1"
+      },
+      {
+        "source": "Hr1fFMp0MqU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ay6RR-MHigY",
+        "title": "Making Of — Noche en el museo: El secreto del faraón",
+        "description": "Asi se hizo NOCHE EN EL MUSEO 3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "THxsWvtbMjM",
+        "title": "Official Final Trailer"
+      },
+      {
+        "ytId": "aXEtR6Hn_nA",
+        "title": "Night at the Museum: Secret of the Tomb (2014) Trailer 2"
+      },
+      {
+        "ytId": "uUKqXFdH-ck",
+        "title": "Night at the Museum: Secret of the Tomb (2014) Trailer 1"
+      },
+      {
+        "ytId": "Hr1fFMp0MqU",
+        "title": "Trailer 1"
+      }
+    ]
+  }
+}

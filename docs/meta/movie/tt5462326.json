@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt5462326",
+    "type": "movie",
+    "name": "Mamá y papá",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/y9Zp949JZCwDGz4BtBO5h2pHigz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ozc8RAW9Bwt3T99iUjCrUvL7j1c.jpg",
+    "releaseInfo": "2018",
+    "description": "En esta cinta de horror teñida de humor negro, una misteriosa epidemia en forma de locura masiva provoca que los padres ataquen violentamente a sus hijos. Carly y Joshua tratarán de sobrevivir durante tan aciaga jornada, amenazados por unos progenitores que poseen los rasgos de Nicolas Cage y Selma Blair.",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "5.4",
+    "imdb_id": "tt5462326",
+    "trailers": [
+      {
+        "source": "wdu_hVRFYcY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mamá y papá",
+        "description": "Asi se hizo MAMA Y PAPA (Coloquio subtitulado al español)"
+      },
+      {
+        "source": "UYT9sYoKZ68",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MAMÁ Y PAPÁ (Trailer español)"
+      },
+      {
+        "source": "O4Kb40pnoOY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wdu_hVRFYcY",
+        "title": "Making Of — Mamá y papá",
+        "description": "Asi se hizo MAMA Y PAPA (Coloquio subtitulado al español)"
+      },
+      {
+        "ytId": "UYT9sYoKZ68",
+        "title": "MAMÁ Y PAPÁ (Trailer español)"
+      },
+      {
+        "ytId": "O4Kb40pnoOY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

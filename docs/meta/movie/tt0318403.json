@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "id": "tt0318403",
+    "type": "movie",
+    "name": "El rey león 3: Hakuna Matata",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/x2SAEOXURbKDgKfdHdZ49VhPGrB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3eQnD9CIUerbXbgtFE1zJNvEVVo.jpg",
+    "releaseInfo": "2004",
+    "description": "La diversión reina en esta nueva película en al que Timón y su simpático amigo Pumba son los grandes héroes de la Sabana. El Rey León 3 nos traslada al pasado, antes de que comenzase la historia de Simba, e incluso mucho más atrás. En esta nueva comedia de aventuras, Timón y Pumba te descubrirán sus orígenes, cuándo se conocieron y cómo ayudaron a Simba a salvar el Seregeti. Su historia incluye algunos de los grandes momentos de El Rey León, que ahora resultarán un poco diferentes desde su punto de vista. Por ejemplo, os sorprenderá conocer la verdad sobre cómo se desarrolló el trascendental momento en el que Simba fue presentado al reino animal.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0318403",
+    "trailers": [
+      {
+        "source": "bWFV39KAf5w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El rey león 3: Hakuna Matata (Doblado)",
+        "description": "LA HISTORIA DE TIMÓN (en castellano)"
+      },
+      {
+        "source": "CtxX1fjpM-4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El rey león 3: Hakuna Matata (Subtitulado)",
+        "description": "Asi se hizo EL REY LEON 3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "EYEVLpnlX-o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Rey León 3: Hakuna Matata Tráiler en Castellano"
+      },
+      {
+        "source": "0Cr3eEfOIew",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Timon Gets Advice From Rafiki"
+      },
+      {
+        "source": "p0DTnqn71WQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Lion King 1½ (2004) Trailer"
+      },
+      {
+        "source": "I7UCIHiR91U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Lion King 1 1/2 (2004) Trailer (VHS Capture)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bWFV39KAf5w",
+        "title": "Making Of — El rey león 3: Hakuna Matata (Doblado)",
+        "description": "LA HISTORIA DE TIMÓN (en castellano)"
+      },
+      {
+        "ytId": "CtxX1fjpM-4",
+        "title": "Making Of — El rey león 3: Hakuna Matata (Subtitulado)",
+        "description": "Asi se hizo EL REY LEON 3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "EYEVLpnlX-o",
+        "title": "El Rey León 3: Hakuna Matata Tráiler en Castellano"
+      },
+      {
+        "ytId": "0Cr3eEfOIew",
+        "title": "Timon Gets Advice From Rafiki"
+      },
+      {
+        "ytId": "p0DTnqn71WQ",
+        "title": "The Lion King 1½ (2004) Trailer"
+      },
+      {
+        "ytId": "I7UCIHiR91U",
+        "title": "The Lion King 1 1/2 (2004) Trailer (VHS Capture)"
+      }
+    ]
+  }
+}

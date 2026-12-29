@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "id": "tt0070735",
+    "type": "movie",
+    "name": "El golpe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cnCv2NhtymMwq5oWSzoz6tXcjQf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1r9lH3DaSWKGyvZaoo6BF5STOk5.jpg",
+    "releaseInfo": "1973",
+    "description": "En Illinois, en 1936, dos ladrones dan un golpe a un hombre de confianza de un gángster y se embolsan un montón de dinero. El gángster decide vengarse y mata a uno de los que dieron el golpe, mientras que el otro logra escapar y entra en contacto con un ex compinche. Los dos deciden intentar un gran timo que hará temblar las finanzas del jefe de la mafia.",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0070735",
+    "trailers": [
+      {
+        "source": "7sn4dDuPKtk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El golpe (Parte 1/3)",
+        "description": "Asi se hizo EL GOLPE (1973) - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "VJQRFiOcFF8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El golpe (Parte 2/3)",
+        "description": "Asi se hizo EL GOLPE (1973) - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "vywk2yIm0kU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El golpe (Parte 3/3)",
+        "description": "Asi se hizo EL GOLPE (1973) - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "UZ4CuWPnfeM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El golpe tráiler en castellano"
+      },
+      {
+        "source": "Pf6TfDC0AeM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Easiest 5k Ever"
+      },
+      {
+        "source": "_mrNhIxOGzw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Paul Newman Cons a Con Man in a High-Stakes Poker Game in 4K HDR"
+      },
+      {
+        "source": "_nAIb_J9T5M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7sn4dDuPKtk",
+        "title": "Making Of — El golpe (Parte 1/3)",
+        "description": "Asi se hizo EL GOLPE (1973) - Parte 1/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "VJQRFiOcFF8",
+        "title": "Making Of — El golpe (Parte 2/3)",
+        "description": "Asi se hizo EL GOLPE (1973) - Parte 2/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "vywk2yIm0kU",
+        "title": "Making Of — El golpe (Parte 3/3)",
+        "description": "Asi se hizo EL GOLPE (1973) - Parte 3/3 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "UZ4CuWPnfeM",
+        "title": "El golpe tráiler en castellano"
+      },
+      {
+        "ytId": "Pf6TfDC0AeM",
+        "title": "Easiest 5k Ever"
+      },
+      {
+        "ytId": "_mrNhIxOGzw",
+        "title": "Paul Newman Cons a Con Man in a High-Stakes Poker Game in 4K HDR"
+      },
+      {
+        "ytId": "_nAIb_J9T5M",
+        "title": "Trailer #1"
+      }
+    ]
+  }
+}

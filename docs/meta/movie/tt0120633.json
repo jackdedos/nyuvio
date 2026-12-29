@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0120633",
+    "type": "movie",
+    "name": "Acción Civil",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kgEDgmyAGACQPxpz07uYeq6P1Ye.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vcI8kweLIpGv7jb9NWVunOyZ2O7.jpg",
+    "releaseInfo": "1998",
+    "description": "El abogado Jan Schlichtmann sigue la investigación de dos compañías, una dedicada a la manufactura de pieles y otra, distribuidora de comida. Ambas están acusadas de verter residuos tóxicos en el río que abastece una localidad de Massachussets. Debido a esta contaminación, varios niños del pueblo han muerto de leucemia, un caso que no sale a la luz pública hasta que los padres de los afectados emprenden acciones legales.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0120633",
+    "trailers": [
+      {
+        "source": "s7jXJBXszU0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Acción Civil (Featurette)",
+        "description": "Asi se hizo A CIVIL ACTION : ACCION CIVIL (Featurette subtitulada al español)"
+      },
+      {
+        "source": "Y4WOo8IJzVg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "s7jXJBXszU0",
+        "title": "Making Of — Acción Civil (Featurette)",
+        "description": "Asi se hizo A CIVIL ACTION : ACCION CIVIL (Featurette subtitulada al español)"
+      },
+      {
+        "ytId": "Y4WOo8IJzVg",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

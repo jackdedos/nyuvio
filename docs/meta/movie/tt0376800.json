@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0376800",
+    "type": "movie",
+    "name": "Noviembre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6K52ZhGL1XfD4Ds33WZIYHFpNum.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hgXhCeW8feM89W1hQGPRQV1HLNA.jpg",
+    "releaseInfo": "2003",
+    "description": "Empujado por su espíritu todavía idealista, Alfredo decide crear \"un arte más libre, hecho con el corazón, capaz de hacer que la gente se sienta viva\". Su concepto del teatro va más allá del escenario, se traslada a la calle, cara a cara con el público esperando que éste se implique, provocándolo si es necesario. Sus actuaciones cargadas de denuncia social, sin límites ni censuras, llevan a poner en alerta a las fuerzas del orden público... (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0376800",
+    "trailers": [
+      {
+        "source": "dmJc7yiOwYQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Noviembre",
+        "description": "Asi se hizo NOVIEMBRE de Achero Mañas (Making Of)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dmJc7yiOwYQ",
+        "title": "Making Of — Noviembre",
+        "description": "Asi se hizo NOVIEMBRE de Achero Mañas (Making Of)"
+      }
+    ]
+  }
+}

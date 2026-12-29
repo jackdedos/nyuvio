@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0120746",
+    "type": "movie",
+    "name": "La máscara del Zorro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dni5hdsmuBcorHINiLTeU9ORkIz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cwII5LZyvAMcjeEv1N12T5ic7cr.jpg",
+    "releaseInfo": "1998",
+    "description": "México, 1821. Un enmascarado y romántico héroe popular, conocido como El Zorro, lucha valientemente contra el dominio colonial español en la Alta California. Sin embargo, la víspera de la liberación de México, el despótico gobernador don Rafael Montero descubre que el Zorro es don Diego de la Vega. Un ataque contra la casa del rebelde, se salda con su captura, la muerte de su mujer, el secuestro de su única hija Elena y la destrucción de sus propiedades. Veinte años después, Montero regresa del exilio con Elena, que ignora la identidad de su padre, y se propone comprar California al Presidente de México, el General Santa Anna.",
+    "genres": [
+      "Acción",
+      "Aventura"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0120746",
+    "trailers": [
+      {
+        "source": "MiyV4IvZvy0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La máscara del Zorro",
+        "description": "Asi se hizo LA MASCARA DEL ZORRO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "abwtRFZx8Rs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "nUKdnQdGQGM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "jyxBcP9jijU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Mask of Zorro (1998) Film Clip"
+      },
+      {
+        "source": "FzrhTLNorF0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Mask Of Zorro  - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MiyV4IvZvy0",
+        "title": "Making Of — La máscara del Zorro",
+        "description": "Asi se hizo LA MASCARA DEL ZORRO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "abwtRFZx8Rs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "nUKdnQdGQGM",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "jyxBcP9jijU",
+        "title": "Mask of Zorro (1998) Film Clip"
+      },
+      {
+        "ytId": "FzrhTLNorF0",
+        "title": "The Mask Of Zorro  - Trailer"
+      }
+    ]
+  }
+}

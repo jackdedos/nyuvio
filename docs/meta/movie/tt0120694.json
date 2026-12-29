@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0120694",
+    "type": "movie",
+    "name": "Halloween: H20. Veinte años después",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2xj2z8qqs6r5FTSe4tAuqCrYjK5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/A1LU0zDxrEhtMYpqDHbXkBJT6aP.jpg",
+    "releaseInfo": "1998",
+    "description": "Veinte años después de ser acosada por un psicópata, Laurie Strode vive apartada en una pequeña ciudad con el recuerdo permanente de aquella pesadilla. Tiene un hijo de 17 años, trabaja como jefa de estudios en una escuela privada y la fiesta de Halloween está a punto de celebrarse una vez más.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0120694",
+    "trailers": [
+      {
+        "source": "7j_ckzvHCKY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Halloween: H20. Veinte años después (Entrevistas)",
+        "description": "Asi se hizo HALLOWEEN H20 (Entrevistas con el equipo subtituladas al español)"
+      },
+      {
+        "source": "UzQf9_hfPBQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Can't Escape Michael Myers Full Scene"
+      },
+      {
+        "source": "MY0sgCjm5bw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'On Guard'"
+      },
+      {
+        "source": "ZG300L4dylM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Today is the Day'"
+      },
+      {
+        "source": "CQgmrH0062k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "'Evil Finds A Way'"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7j_ckzvHCKY",
+        "title": "Making Of — Halloween: H20. Veinte años después (Entrevistas)",
+        "description": "Asi se hizo HALLOWEEN H20 (Entrevistas con el equipo subtituladas al español)"
+      },
+      {
+        "ytId": "UzQf9_hfPBQ",
+        "title": "Can't Escape Michael Myers Full Scene"
+      },
+      {
+        "ytId": "MY0sgCjm5bw",
+        "title": "'On Guard'"
+      },
+      {
+        "ytId": "ZG300L4dylM",
+        "title": "'Today is the Day'"
+      },
+      {
+        "ytId": "CQgmrH0062k",
+        "title": "'Evil Finds A Way'"
+      }
+    ]
+  }
+}

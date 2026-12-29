@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0038836",
+    "type": "movie",
+    "name": "Pedro y el Lobo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jjXh8JWgWXVXKfNOdY2915yyPQD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aybVgmultQYMKukekpSMbuRAHEi.jpg",
+    "releaseInfo": "1946",
+    "description": "Pedrín decide ir a la caza del lobo que ha estado rondando alrededor de la aldea. Se unió a sus amigos en el camino: el pájaro, el pato y el gato. Toda la diversión llega a la final, sin embargo, cuando el lobo hace su aparición, ¿Pedrín y sus amigos vivirán para contar sus aventuras?",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0038836",
+    "trailers": [
+      {
+        "source": "Fojt_bY-G1g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pedro y el Lobo (Doblado)",
+        "description": "Asi se hizo PEDRO Y EL LOBO (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "n1jTEuz3Mss",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pedro y el Lobo (Subtitulado)",
+        "description": "Asi se hizo PEDRO Y EL LOBO (Making Of subtitulado al español)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Fojt_bY-G1g",
+        "title": "Making Of — Pedro y el Lobo (Doblado)",
+        "description": "Asi se hizo PEDRO Y EL LOBO (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "n1jTEuz3Mss",
+        "title": "Making Of — Pedro y el Lobo (Subtitulado)",
+        "description": "Asi se hizo PEDRO Y EL LOBO (Making Of subtitulado al español)"
+      }
+    ]
+  }
+}

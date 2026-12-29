@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt1682180",
+    "type": "movie",
+    "name": "Stoker",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jo9ddE0pX32niwYjsgtwNbL31MM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yFop8dQmR7hvQaA7yzRb4gDSDoL.jpg",
+    "releaseInfo": "2013",
+    "description": "Cuando India Stoker (Mia Wasikowska), una adolescente algo excéntrica, pierde a su querido padre (Dermot Mulroney) en un trágico accidente de coche en el día de su 18 cumpleaños, su tranquila existencia en la apartada mansión familiar se hace añicos de golpe. Con una sensibilidad exquisita, India muestra un comportamiento impasible que enmascara los profundos sentimientos y los agudísimos sentidos que sólo su padre comprendía. India se ve arrastrada hacia el hermano perdido de su padre, Charlie (Matthew Goode), que aparece por sorpresa en el funeral y decide quedarse con ella y su inestable madre, Evie (Nicole Kidman). Aunque India al principio desconfía de su encantador y misterioso tío, pronto descubre que le fascina y se da cuenta de cuánto tienen en común... Debut en EEUU del director coreano Park Chan-wook (Old Boy).",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1682180",
+    "trailers": [
+      {
+        "source": "P2ZXr06yUtk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Stoker",
+        "description": "Asi se hizo STOKER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "KlHA2qmtAaE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Stoker - Trailer en español HD"
+      },
+      {
+        "source": "sOyxxhuvAmo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "YJWrXKoTpL0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "P2ZXr06yUtk",
+        "title": "Making Of — Stoker",
+        "description": "Asi se hizo STOKER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "KlHA2qmtAaE",
+        "title": "Stoker - Trailer en español HD"
+      },
+      {
+        "ytId": "sOyxxhuvAmo",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "YJWrXKoTpL0",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

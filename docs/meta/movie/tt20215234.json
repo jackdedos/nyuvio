@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt20215234",
+    "type": "movie",
+    "name": "Cónclave",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jkOgeASTlWwyKLBNblHVwWmAKhD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/91SnazWmEWnnH988aaz0l6NaWY9.jpg",
+    "releaseInfo": "2024",
+    "description": "Tras la inesperada muerte del sumo pontífice, el cardenal Lawrence es designado como responsable para liderar uno de los rituales más secretos y antiguos del mundo: la elección de un nuevo papa. Cuando los líderes más poderosos de la Iglesia Católica se reúnen en los salones del Vaticano, Lawrence se ve atrapado dentro de una compleja conspiración a la vez que descubre un secreto que podría sacudir los cimientos de la Iglesia.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt20215234",
+    "trailers": [
+      {
+        "source": "iUBsu0Uagv8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Cónclave",
+        "description": "Asi se hizo CONCLAVE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "J0E78tL6CxY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Cónclave | Tráiler oficial en español | 20 de diciembre en cines"
+      },
+      {
+        "source": "t915aZmyEBg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "JX9jasdi3ic",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "dZxHVbK2qm8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Watch at Home Now"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iUBsu0Uagv8",
+        "title": "Making Of — Cónclave",
+        "description": "Asi se hizo CONCLAVE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "J0E78tL6CxY",
+        "title": "Cónclave | Tráiler oficial en español | 20 de diciembre en cines"
+      },
+      {
+        "ytId": "t915aZmyEBg",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "JX9jasdi3ic",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "dZxHVbK2qm8",
+        "title": "Watch at Home Now"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1100089",
+    "type": "movie",
+    "name": "Foxcatcher",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7JmwMInesC8dTrJIeHmw1Kn4jzr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tT8vexYdyHG0nHyXQkhzt8tbFkt.jpg",
+    "releaseInfo": "2014",
+    "description": "Cuando Mark Schultz, medallista de oro olímpico, es invitado por el rico heredero John du Pont para instalarse en su magnífica residencia familiar y ayudarle a crear un campo de entrenamiento de alto nivel, con el fin de preparar un equipo para los Juegos Olímpicos de Seúl de 1988, Schultz dice que sí inmediatamente. Allí espera tener la posibilidad de concentrarse en su entrenamiento y dejar de quedar siempre detrás de su hermano Dave.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1100089",
+    "trailers": [
+      {
+        "source": "1ng1QuPMZnE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Foxcatcher",
+        "description": "Asi se hizo FOXCATCHER (Making Of subtitulado en español)"
+      },
+      {
+        "source": "M1YK2oFDOk0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "FOXCATCHER Tráiler VE HD"
+      },
+      {
+        "source": "Jhkj1TVITf8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "p294aQbxkQE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      },
+      {
+        "source": "clu0QN5umNg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TV Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1ng1QuPMZnE",
+        "title": "Making Of — Foxcatcher",
+        "description": "Asi se hizo FOXCATCHER (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "M1YK2oFDOk0",
+        "title": "FOXCATCHER Tráiler VE HD"
+      },
+      {
+        "ytId": "Jhkj1TVITf8",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "p294aQbxkQE",
+        "title": "Teaser Trailer"
+      },
+      {
+        "ytId": "clu0QN5umNg",
+        "title": "TV Spot"
+      }
+    ]
+  }
+}

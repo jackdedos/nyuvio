@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0087843",
+    "type": "movie",
+    "name": "Érase una vez en América",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u4VnqaxINtKVscmdldZsBojU6jm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wD9ljsq3TOnzpebPeupMKkuS5hJ.jpg",
+    "releaseInfo": "1984",
+    "description": "David Aaronson \"Noodles\", un pobre joven judío, conoce en los suburbios de principios del siglo XX de Manhattan, Nueva York, a Maximilian Bercovicz \"Max\", otro joven de origen hebreo dispuesto a llegar lejos por cualquier método. Entablan una gran amistad y forman, con los 3 colegas de \"Noodles\", Patrick Goldberg \"Patsy\", Philip Stein \"Cockeye\", y Dominic una banda que prospera rápidamente. Desgraciadamente, son perseguidos por Bugsy, el tipo para el que Noodles y sus amigos trabajaban anteriormente, y en uno de sus asaltos, mata a Dominic. Rápidamente Noodles se tira encima suyo y le mata, por lo que pasará 12 años en prisión. Cuando Noodles sale de prisión le recibe Max, que sigue con su banda junto a los otros 2 amigos, Patsy y Cockeye. Rápidamente, entre los 4, llegan a convertirse, en tiempos de la prohibición, en unos de los mayores gánsteres de todo el país.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt0087843",
+    "trailers": [
+      {
+        "source": "lQpeTr_iD4Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Érase una vez en América",
+        "description": "Asi se hizo ERASE UNA VEZ EN AMERICA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "5vrbUpDihxs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "_thLaPpJUm0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Extended Director's Cut | Mausoleum"
+      },
+      {
+        "source": "lFw062jAYR0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ONCE UPON A TIME IN AMERICA: (Extended Director's Cut) - Trailer - Sergio Leone, Robert De Niro"
+      },
+      {
+        "source": "_gdEuuxW-zk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Once Upon A Time in America ≣ 1984 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lQpeTr_iD4Y",
+        "title": "Making Of — Érase una vez en América",
+        "description": "Asi se hizo ERASE UNA VEZ EN AMERICA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "5vrbUpDihxs",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "_thLaPpJUm0",
+        "title": "Extended Director's Cut | Mausoleum"
+      },
+      {
+        "ytId": "lFw062jAYR0",
+        "title": "ONCE UPON A TIME IN AMERICA: (Extended Director's Cut) - Trailer - Sergio Leone, Robert De Niro"
+      },
+      {
+        "ytId": "_gdEuuxW-zk",
+        "title": "Once Upon A Time in America ≣ 1984 ≣ Trailer"
+      }
+    ]
+  }
+}

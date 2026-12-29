@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "tt0450232",
+    "type": "movie",
+    "name": "16 calles",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bDv96UbDxkmMNx2hQKIlR0mPfIQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/z7BhlDkhAprUHugZlkVB9TPcB0T.jpg",
+    "releaseInfo": "2006",
+    "description": "A las 8:02 de la mañana, el detective de la policía de Nueva York Jack Mosley tiene encomendada una misión aparentemente sencilla. El delincuente Eddie Bunker está citado para testificar ante un gran jurado a las 10 en punto, y Mosley debe trasladarlo desde la celda al juzgado, a 16 calles de distancia. Cuando Jack, que tiene serios problemas con el alcohol, mete a Eddie en el asiento trasero de su coche y se dispone a atravesar Nueva York en hora punta de la mañana, no se da cuenta de que los sigue una furgoneta...",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0450232",
+    "trailers": [
+      {
+        "source": "aE6IE3y0tY8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 16 calles",
+        "description": "Asi se hizo 16 CALLES (Making Of subtitulado en español)"
+      },
+      {
+        "source": "OgNv-iFYeMA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "16 calles (2006) - tráiler castellano"
+      },
+      {
+        "source": "55nKvGV0APA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aE6IE3y0tY8",
+        "title": "Making Of — 16 calles",
+        "description": "Asi se hizo 16 CALLES (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "OgNv-iFYeMA",
+        "title": "16 calles (2006) - tráiler castellano"
+      },
+      {
+        "ytId": "55nKvGV0APA",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

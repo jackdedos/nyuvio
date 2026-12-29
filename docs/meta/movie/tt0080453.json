@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0080453",
+    "type": "movie",
+    "name": "El lago azul",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ndK223FfObY5uUaxFvwmJKw2WW8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4HYBkZPz2Gb7LWXludvvOfATzGS.jpg",
+    "releaseInfo": "1980",
+    "description": "Durante la época victoriana, dos jóvenes niños, Emmeline y Richard Lestrange son pasajeros de un velero que hace la ruta del cabo de Hornos con el padre de Richard, ya que los padres de Emmeline están muertos, y actúa como su tío. Un incendio provoca la destrucción de la nave, y el ayudante de cocina, Paddy, lleva a los niños en un bote salvavidas con él, pero ésto hace que los separen de los demás supervivientes, y los dejan a la deriva. Después de días sin rumbo fijo, llegan a una exuberante isla tropical.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0080453",
+    "trailers": [
+      {
+        "source": "3oXH62Bii4g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El lago azul",
+        "description": "Asi se hizo EL LAGO AZUL (Making Of subtitulado en español)"
+      },
+      {
+        "source": "DYhhph8uZyk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE BLUE LAGOON (New & Exclusive) Trailer"
+      },
+      {
+        "source": "A0UapwJIJn8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Blue Lagoon (1980) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3oXH62Bii4g",
+        "title": "Making Of — El lago azul",
+        "description": "Asi se hizo EL LAGO AZUL (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "DYhhph8uZyk",
+        "title": "THE BLUE LAGOON (New & Exclusive) Trailer"
+      },
+      {
+        "ytId": "A0UapwJIJn8",
+        "title": "The Blue Lagoon (1980) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

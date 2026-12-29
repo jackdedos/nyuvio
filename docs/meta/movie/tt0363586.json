@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0363586",
+    "type": "movie",
+    "name": "Fuerza 10: Destrucción Total",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vThFx7OZscY13F0CFz9bOpSZ7bO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kpVbQpyEKDh6EihEyz5OxuzLhVx.jpg",
+    "releaseInfo": "2005",
+    "description": "A Josh, ingeniero nuclear, le piden que inspeccione una planta nuclear en Rusia. No tiene muchas ganas de ir, pero cuando se entera de que ha habido un pequeño terremoto en la región se sube al primer avión. Quiere intentar sacar del país a sus hijos, Dylan y Cherie, que se encuentran en la región. Sin embargo su ex esposa, Rachel, que trabaja en la planta, no se lo piensa permitir. Es entonces cuando un terremoto de gran intensidad sacude Rusia. El fuego pone en peligro el reactor de uranio, amenazando con empezar un proceso de fusión que podría causar una explosión nuclear diez veces mayor que la de Hiroshima. (FILMAFFINITY)",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0363586",
+    "trailers": [
+      {
+        "source": "zzj7kCruwDc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fuerza 10: Destrucción Total",
+        "description": "Asi se hizo FUERZA 10 DESTRUCCION TOTAL (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "MOIRP_kFRsA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Nature Unleashed: Earthquake (2005) - Trailer"
+      },
+      {
+        "source": "3e3nUGJAEnA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Nature Unleashed Earthquake - Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zzj7kCruwDc",
+        "title": "Making Of — Fuerza 10: Destrucción Total",
+        "description": "Asi se hizo FUERZA 10 DESTRUCCION TOTAL (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "MOIRP_kFRsA",
+        "title": "Nature Unleashed: Earthquake (2005) - Trailer"
+      },
+      {
+        "ytId": "3e3nUGJAEnA",
+        "title": "Nature Unleashed Earthquake - Official Trailer"
+      }
+    ]
+  }
+}

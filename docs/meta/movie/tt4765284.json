@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt4765284",
+    "type": "movie",
+    "name": "Dando la nota 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/89dF7dFHlVlMMcTp0TXQW7fGAIj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f5a9YRvJ7uSM0JAtEI59sqKRnVg.jpg",
+    "releaseInfo": "2017",
+    "description": "Tras ganar el campeonato del mundo, las Bellas se separan y descubren que es difícil encontrar trabajo en el mundo de la música. Pero cuando tienen la oportunidad de reunirse para una gira por el extranjero, el grupo volverá a cantar y a tomar algunas decisiones dudosas.",
+    "genres": [
+      "Música",
+      "Comedia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt4765284",
+    "trailers": [
+      {
+        "source": "2h8pxieSrEM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dando la nota 3",
+        "description": "Asi se hizo DANDO LA NOTA 3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "WtnvFnYOq3o",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Dando La Nota 3 Teaser Tráiler (Universal Pictures) HD"
+      },
+      {
+        "source": "aVsOXRgjeeU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "Hihto8onbUU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "KLCb_C4rwnM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Bellas' Riff-Off Battle"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2h8pxieSrEM",
+        "title": "Making Of — Dando la nota 3",
+        "description": "Asi se hizo DANDO LA NOTA 3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "WtnvFnYOq3o",
+        "title": "Dando La Nota 3 Teaser Tráiler (Universal Pictures) HD"
+      },
+      {
+        "ytId": "aVsOXRgjeeU",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "Hihto8onbUU",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "KLCb_C4rwnM",
+        "title": "The Bellas' Riff-Off Battle"
+      }
+    ]
+  }
+}

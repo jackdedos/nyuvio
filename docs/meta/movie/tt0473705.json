@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0473705",
+    "type": "movie",
+    "name": "La sombra del poder",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zLq8IM65JIY8zu2tyGZMOEq1t1t.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iwX4YnIcQTevc1H7hLN5x0cdRli.jpg",
+    "releaseInfo": "2009",
+    "description": "Thriller acerca de un congresista y un reportero que se ven envueltos en un caso de brutales asesinatos que, aparentemente, no tienen relación entre sí.  Russell Crowe es Cal McCaffrey, un periodista de Washington D.C., cuyo olfato le lleva a desenmarañar los misteriosos asesinatos de algunas de las figuras más prometedoras de la política y de la gran empresa. El apuesto congresista Stephen Collins representa el futuro de su partido: debido a su honradez, ha sido elegido presidente del comité que supervisa los gastos de defensa. Hasta que alguien asesina brutalmente a su ayudante/amante y los secretos se escapan de su escondite. McCaffrey tiene la dudosa fortuna de ser un viejo amigo de Collins y de que su jefa sea totalmente despiadada y le mande a investigar el caso. Mientras sigue la pista del asesino con la ayuda de su compañera Della, descubre una tapadera que amenaza con hacer temblar las estructuras del poder de la nación.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0473705",
+    "trailers": [
+      {
+        "source": "5PkJSQKZ9Bg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La sombra del poder",
+        "description": "Asi se hizo LA SOMBRA DEL PODER (Making Of subtitulado al español)"
+      },
+      {
+        "source": "iTzyDVi2JTQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Sombra del Poder (State of play) Trailer Español HD"
+      },
+      {
+        "source": "s1Sp1QvyQQI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "State of Play Official Trailer #1 - Helen Mirren Movie (2009) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5PkJSQKZ9Bg",
+        "title": "Making Of — La sombra del poder",
+        "description": "Asi se hizo LA SOMBRA DEL PODER (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "iTzyDVi2JTQ",
+        "title": "La Sombra del Poder (State of play) Trailer Español HD"
+      },
+      {
+        "ytId": "s1Sp1QvyQQI",
+        "title": "State of Play Official Trailer #1 - Helen Mirren Movie (2009) HD"
+      }
+    ]
+  }
+}

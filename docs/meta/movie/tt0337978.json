@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "id": "tt0337978",
+    "type": "movie",
+    "name": "La jungla 4.0",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8jC7C4dAohb2CdWrEmAPyeTMT3f.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aRqTPOPt8BOHE0ngppM9jnuuaeS.jpg",
+    "releaseInfo": "2007",
+    "description": "En Estados Unidos, la infraestructura de ordenadores que controla todo tipo de comunicaciones, transportes y energías sufre un devastador parón por parte de un grupo terrorista. El cerebro que se esconde tras esta trama ha tenido en cuenta hasta el más mínimo detalle de este devastador plan. Con lo que no había contado era con John McClane (Bruce Willis), un policía de la vieja escuela que conoce una o dos cosas acerca de cómo frustrar amenazas terroristas, el hombre adecuado para este tipo de trabajos...",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0337978",
+    "trailers": [
+      {
+        "source": "Zdm_PWotMxI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La jungla 4.0 (Parte 1/4)",
+        "description": "Asi se hizo LA JUNGLA 4.0 - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "u8XaKFYqLhI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La jungla 4.0 (Parte 2/4)",
+        "description": "Asi se hizo LA JUNGLA 4.0 - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "BicIZm4TanA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La jungla 4.0 (Parte 3/4)",
+        "description": "Asi se hizo LA JUNGLA 4.0 - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "xRhV6u8ZZKE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La jungla 4.0 (Parte 4/4)",
+        "description": "Asi se hizo LA JUNGLA 4.0 - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "svIjk-nlh_c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Live Free or Die Hard (2007) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Zdm_PWotMxI",
+        "title": "Making Of — La jungla 4.0 (Parte 1/4)",
+        "description": "Asi se hizo LA JUNGLA 4.0 - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "u8XaKFYqLhI",
+        "title": "Making Of — La jungla 4.0 (Parte 2/4)",
+        "description": "Asi se hizo LA JUNGLA 4.0 - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "BicIZm4TanA",
+        "title": "Making Of — La jungla 4.0 (Parte 3/4)",
+        "description": "Asi se hizo LA JUNGLA 4.0 - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "xRhV6u8ZZKE",
+        "title": "Making Of — La jungla 4.0 (Parte 4/4)",
+        "description": "Asi se hizo LA JUNGLA 4.0 - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "svIjk-nlh_c",
+        "title": "Live Free or Die Hard (2007) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0259446",
+    "type": "movie",
+    "name": "Mi gran boda griega",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5xao39YxElZaPYlaXekUEEXKwmZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3d8Y4q172YFp2obUdfMjyErB7eU.jpg",
+    "releaseInfo": "2002",
+    "description": "Todos los miembros de la familia Portokalos están preocupados por Toula (Nia Vardalos). A sus treinta años sigue soltera y trabaja en el restaurante griego de sus padres. Pero es que Toula aspira a algo más y está dispuesta a conseguirlo; su familia, por desgracia, no. Lo único que necesitaba Toula para cambiar su vida eran unas cuantas clases de informática, un par de lentillas y adoptar otra actitud. Cuando empieza a trabajar en la agencia de viajes de su tía, un apuesto desconocido se siente atraído por ella. Es Ian Miller (John Corbett), un profesor de instituto alto, guapo y sin una gota de sangre griega.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0259446",
+    "trailers": [
+      {
+        "source": "IkrmoY2Wlrs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mi gran boda griega (Entrevistas + Rodaje)",
+        "description": "Asi se hizo MI GRAN BODA GRIEGA (Entrevistas con DOBLAJE al español + Detrás de las cámaras)"
+      },
+      {
+        "source": "nnVMh3uDwwE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mi gran boda griega (Trailer)"
+      },
+      {
+        "source": "O2mecmDFE-Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "My Big Fat Greek Wedding (2002) Official Trailer #1 - Nia Vardalos Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IkrmoY2Wlrs",
+        "title": "Making Of — Mi gran boda griega (Entrevistas + Rodaje)",
+        "description": "Asi se hizo MI GRAN BODA GRIEGA (Entrevistas con DOBLAJE al español + Detrás de las cámaras)"
+      },
+      {
+        "ytId": "nnVMh3uDwwE",
+        "title": "Mi gran boda griega (Trailer)"
+      },
+      {
+        "ytId": "O2mecmDFE-Q",
+        "title": "My Big Fat Greek Wedding (2002) Official Trailer #1 - Nia Vardalos Movie HD"
+      }
+    ]
+  }
+}

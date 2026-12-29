@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0073540",
+    "type": "movie",
+    "name": "Picnic en Hanging Rock",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eDi3vqzg7Ay8QNg1Zx4JpXmx9AK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/41Mlaj6wfjlF4wQaVH0tjfDXvMi.jpg",
+    "releaseInfo": "1975",
+    "description": "El día de San Valentín de 1900, las estudiantes de la Escuela Appleyard van de excursión a Hanging Rock, una región australiana montañosa. A lo largo del día se producen una serie de fenómenos sobrenaturales: el tiempo se detiene, estudiantes y maestras pierden el conocimiento y tres chicas y una profesora desaparecen.",
+    "genres": [
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0073540",
+    "trailers": [
+      {
+        "source": "HE9aZ95qbA8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Picnic en Hanging Rock",
+        "description": "Asi se hizo PICNIC EN HANGING ROCK (Making Of subtitulado en español)"
+      },
+      {
+        "source": "OOA1UY_ND2M",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "UK 4K Restoration Trailer"
+      },
+      {
+        "source": "4RAbCyrQXbY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K Restoration Trailer"
+      },
+      {
+        "source": "UWqCHKtKPKI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "ZqHTXvquICU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Long Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HE9aZ95qbA8",
+        "title": "Making Of — Picnic en Hanging Rock",
+        "description": "Asi se hizo PICNIC EN HANGING ROCK (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "OOA1UY_ND2M",
+        "title": "UK 4K Restoration Trailer"
+      },
+      {
+        "ytId": "4RAbCyrQXbY",
+        "title": "4K Restoration Trailer"
+      },
+      {
+        "ytId": "UWqCHKtKPKI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "ZqHTXvquICU",
+        "title": "Long Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0113303",
+    "type": "movie",
+    "name": "Asesino del más allá",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/c0GmHyUKYNd4QkOzCAetLfaErZY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wDjVua7LmH2yR3fhV2d2oNtrb9G.jpg",
+    "releaseInfo": "1995",
+    "description": "Hatch Harrison, propietario de una tienda de antigüedades, tiene un accidente de tráfico y fallece. Su hija y su mujer sobreviven a la tragedia. Los médicos utilizan los últimos avances tecnológicos para reanimar a Hatch que, finalmente, vuelve a la vida. A partir de ese momento, comienza a tener terribles pesadillas.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0113303",
+    "trailers": [
+      {
+        "source": "icKZpUhGDCo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Asesino del más allá",
+        "description": "Asi se hizo ASESINO DEL MAS ALLA (Making Of subtitulado al español)"
+      },
+      {
+        "source": "oZaWqjppCsg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hideaway (1995) - Trailer (HD)"
+      },
+      {
+        "source": "1jmKLl95NZ8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hideaway Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "icKZpUhGDCo",
+        "title": "Making Of — Asesino del más allá",
+        "description": "Asi se hizo ASESINO DEL MAS ALLA (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "oZaWqjppCsg",
+        "title": "Hideaway (1995) - Trailer (HD)"
+      },
+      {
+        "ytId": "1jmKLl95NZ8",
+        "title": "Hideaway Trailer"
+      }
+    ]
+  }
+}

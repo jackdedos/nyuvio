@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0327554",
+    "type": "movie",
+    "name": "Catwoman",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xnFhH64UXDyk62VZFuq7O88JoRT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cxAr9Su5gYfx16vxtS2Zi6qc5DZ.jpg",
+    "releaseInfo": "2004",
+    "description": "Patience Philips (Halle Berry) es una mujer sumisa y siempre dispuesta a agradar a la gente, que trabaja como diseñadora gráfica para el gigantesco laboratorio de cosméticos Hedare Beauty, dirigido por el despótico George Hedare (Lambert Wilson) y su esposa, la supermodelo Laurel (Sharon Stone). La tímida Patience se entera por casualidad de un siniestro secreto sobre un revolucionario producto antienvejecimiento de la compañía que pronto va a salir a la venta y se ve envuelta en una conspiración. Justo entonces es salvada de la muerte al renacer con la fuerza, la velocidad, la agilidad y los agudísimos sentidos de un gato. En su nueva vida de venganzas como Catwoman la guiará una misteriosa mujer llamada Ophelia Powers (Frances Conroy).",
+    "genres": [
+      "Acción",
+      "Fantasía",
+      "Crimen"
+    ],
+    "imdbRating": "4.6",
+    "imdb_id": "tt0327554",
+    "trailers": [
+      {
+        "source": "hzvwm4EFJqI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Catwoman",
+        "description": "Asi se hizo CATWOMAN (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Fp7MeqkCUfc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 1"
+      },
+      {
+        "source": "vFSLz4elnTE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "27iJcZXihEM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Club Fight"
+      },
+      {
+        "source": "oc2BT3_wLFc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Final Catfight!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hzvwm4EFJqI",
+        "title": "Making Of — Catwoman",
+        "description": "Asi se hizo CATWOMAN (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Fp7MeqkCUfc",
+        "title": "Trailer 1"
+      },
+      {
+        "ytId": "vFSLz4elnTE",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "27iJcZXihEM",
+        "title": "Club Fight"
+      },
+      {
+        "ytId": "oc2BT3_wLFc",
+        "title": "Final Catfight!"
+      }
+    ]
+  }
+}

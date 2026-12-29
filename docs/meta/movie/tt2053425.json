@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2053425",
+    "type": "movie",
+    "name": "De óxido y hueso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oLNJXJiuowxQ8C2TzbTB5bWXz0d.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dmj6rictIMGfDbTv6pxeifyqs3I.jpg",
+    "releaseInfo": "2012",
+    "description": "De repente, Alí tiene que hacerse cargo de su hijo Sam, un niño de cinco años al que apenas conoce. Como no tiene casa, ni dinero, ni amigos, se refugia en Antibes, en casa de su hermana, que los acoge cariñosamente. Tras una pelea en una discoteca, conoce a Stéphanie, una domadora de orcas en Marineland.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt2053425",
+    "trailers": [
+      {
+        "source": "ErK64S81tPA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — De óxido y hueso (Entrevistas)",
+        "description": "Asi se hizo DE OXIDO Y HUESO (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "6T8OK60XYIM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "De óxido y hueso - Trailer en español HD"
+      },
+      {
+        "source": "WbZtsTAdt-c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RUST AND BONE, by Jacques Audiard (Trailer)"
+      },
+      {
+        "source": "nwosYuH0bME",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RUST AND BONE Official trailer"
+      },
+      {
+        "source": "1u74RX6o-8I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RUST AND BONE - Official UK Trailer (in cinemas Nov 2nd 2012)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ErK64S81tPA",
+        "title": "Making Of — De óxido y hueso (Entrevistas)",
+        "description": "Asi se hizo DE OXIDO Y HUESO (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "6T8OK60XYIM",
+        "title": "De óxido y hueso - Trailer en español HD"
+      },
+      {
+        "ytId": "WbZtsTAdt-c",
+        "title": "RUST AND BONE, by Jacques Audiard (Trailer)"
+      },
+      {
+        "ytId": "nwosYuH0bME",
+        "title": "RUST AND BONE Official trailer"
+      },
+      {
+        "ytId": "1u74RX6o-8I",
+        "title": "RUST AND BONE - Official UK Trailer (in cinemas Nov 2nd 2012)"
+      }
+    ]
+  }
+}

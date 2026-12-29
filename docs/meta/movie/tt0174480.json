@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0174480",
+    "type": "movie",
+    "name": "Otoño en Nueva York",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gzVhlN6qRAk90RbJ2cdfKp1Lnss.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qdz9QIj9TNyGWDnkOR6El5tPmKJ.jpg",
+    "releaseInfo": "2000",
+    "description": "Will Keane es el propietario de uno de los restaurantes más famosos y prestigiosos de Nueva York. Su carisma y seguridad le convierten en un imán para las mujeres, con las que se relaciona sin comprometerse. Cuando conoce a la joven Charlotte Fielding, su pasión por la vida le hechiza de inmediato. Charlotte es una chica independiente y vital que pulveriza los prejuicios de Will sobre el amor y la vida. Sabedora de que debe vivir la vida al máximo, Charlotte le muestra a Will una impresionante capacidad de amar y le proporciona una visión que va más allá de su edad.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0174480",
+    "trailers": [
+      {
+        "source": "QCpoIf2DSp4",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Otoño en Nueva York",
+        "description": "Asi se hizo OTOÑO EN NUEVA YORK (Making Of con DOBLAJE en castellano)"
+      },
+      {
+        "source": "g4X6vnNdu8E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "trailer otoño en nueva york"
+      },
+      {
+        "source": "Hn8xwIrAF8U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Classic Trailer"
+      },
+      {
+        "source": "2oiXrpSEvIY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "No Future"
+      },
+      {
+        "source": "oiGVczvwaQc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "First Kiss"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QCpoIf2DSp4",
+        "title": "Making Of — Otoño en Nueva York",
+        "description": "Asi se hizo OTOÑO EN NUEVA YORK (Making Of con DOBLAJE en castellano)"
+      },
+      {
+        "ytId": "g4X6vnNdu8E",
+        "title": "trailer otoño en nueva york"
+      },
+      {
+        "ytId": "Hn8xwIrAF8U",
+        "title": "Classic Trailer"
+      },
+      {
+        "ytId": "2oiXrpSEvIY",
+        "title": "No Future"
+      },
+      {
+        "ytId": "oiGVczvwaQc",
+        "title": "First Kiss"
+      }
+    ]
+  }
+}

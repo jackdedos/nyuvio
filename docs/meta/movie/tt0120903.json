@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0120903",
+    "type": "movie",
+    "name": "X-Men",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aF170xLGytZcC0xeSlSamImgIi4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3QUVzbcNyfGe3ocWkYAT8emK8Co.jpg",
+    "releaseInfo": "2000",
+    "description": "En un futuro cercano, la humanidad comienza a ver aparecer una nueva raza; los mutantes. Dotados de extraños y variados poderes, están agrupados en dos bandos: los que abogan por la integración y el entendimiento con la humanidad, encabezados por el doctor Charles Xavier, y los que buscan el enfrentamiento con una raza que consideran inferior y que les odia, dirigidos por Magnus, alias Magneto, un peligroso mutante con extraordinarios poderes.",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0120903",
+    "trailers": [
+      {
+        "source": "lGwRmY79ENs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — X-Men",
+        "description": "Asi se hizo X-MEN (Making of subtitulado al español)"
+      },
+      {
+        "source": "s4Wqw8tqgdM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "X-Men (2000) Original Trailer [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lGwRmY79ENs",
+        "title": "Making Of — X-Men",
+        "description": "Asi se hizo X-MEN (Making of subtitulado al español)"
+      },
+      {
+        "ytId": "s4Wqw8tqgdM",
+        "title": "X-Men (2000) Original Trailer [HD 1080p]"
+      }
+    ]
+  }
+}

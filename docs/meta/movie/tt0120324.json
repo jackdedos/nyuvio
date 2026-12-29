@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0120324",
+    "type": "movie",
+    "name": "Un plan sencillo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6XRRlddL9uph530perpvhFtjyNu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gtdCmYpubVkkvTQ8rdR9tkixDSj.jpg",
+    "releaseInfo": "1998",
+    "description": "Hank, su hermano y un amigo encuentran 4.500.000 dólares en una avioneta que ha sufrido un accidente. Enfrentados al dilema de quedarse o no con el dinero, adoptan una solución intermedia: como Hank es el único que tiene un empleo estable y, por tanto, es el menos sospechoso, guardará el dinero durante una temporada. Si, al final, nadie lo reclama, se lo repartirán a partes iguales.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0120324",
+    "trailers": [
+      {
+        "source": "N7iyjGIRjYA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Un plan sencillo (Entrevistas + Rodaje)",
+        "description": "Asi se hizo UN PLAN SENCILLO (Detrás de las Cámaras + Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "VgHoQ1bw050",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Un plan sencillo"
+      },
+      {
+        "source": "Li8aZUd6O9A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N7iyjGIRjYA",
+        "title": "Making Of — Un plan sencillo (Entrevistas + Rodaje)",
+        "description": "Asi se hizo UN PLAN SENCILLO (Detrás de las Cámaras + Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "VgHoQ1bw050",
+        "title": "Un plan sencillo"
+      },
+      {
+        "ytId": "Li8aZUd6O9A",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

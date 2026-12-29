@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0095467",
+    "type": "movie",
+    "name": "No amarás",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qaQrStE7ia1pAvEGHsnZkk3ghYZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",
+    "releaseInfo": "1988",
+    "description": "Tomek es un joven de 19 años obsesionado con Magda, una mujer treintañera a la que espía cada tarde con unos prismáticos. Ella vive su vida de manera muy liberal, sin prejuicios, invitando a su casa a innumerables hombres. Tomek, enamorado y celoso, decide trabajar como repartidor de leche para así poder estar más cerca de Magda y a su vez interrumpir sus citas amorosas. Un día Tomek decide explicar la verdad a Magda y declararle su amor, pero descubrirá que el amor no es un juego tan sencillo como él creia",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0095467",
+    "trailers": [
+      {
+        "source": "VmhtMzL-FHw",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — No amarás (Entrevistas)",
+        "description": "Asi se hizo EL DECÁLOGO de KIESLOWSKI : NO AMARÁS (Entrevistas subtituladas al español)"
+      },
+      {
+        "source": "-iovDnkgGFI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer | Streaming On Klassiki"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VmhtMzL-FHw",
+        "title": "Making Of — No amarás (Entrevistas)",
+        "description": "Asi se hizo EL DECÁLOGO de KIESLOWSKI : NO AMARÁS (Entrevistas subtituladas al español)"
+      },
+      {
+        "ytId": "-iovDnkgGFI",
+        "title": "Official Trailer | Streaming On Klassiki"
+      }
+    ]
+  }
+}

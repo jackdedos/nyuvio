@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0089822",
+    "type": "movie",
+    "name": "Loca academia de policía 2: Su primera misión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k3FpzuGXrR2LGpLQbdjNBFrwarj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2xpxgucXMQRfzlkumna1DXsxFPk.jpg",
+    "releaseInfo": "1985",
+    "description": "Mahoney y sus amigos se han graduado ya en la academia de policía y se les asigna su primera misión. ¿Estarán preparados para enfrentarse a una peligrosa banda callejera de gamberros?",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0089822",
+    "trailers": [
+      {
+        "source": "n553_PZx3BY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Loca academia de policía 2: Su primera misión",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "ciyrruLsJus",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Chaos In The Lamp Store"
+      },
+      {
+        "source": "OXYwCOlBdXo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Blue Oyster Fight"
+      },
+      {
+        "source": "K_pccyu6ipY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Police Academy 2: Their First Assignment (1985) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n553_PZx3BY",
+        "title": "Making Of — Loca academia de policía 2: Su primera misión",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "ciyrruLsJus",
+        "title": "Chaos In The Lamp Store"
+      },
+      {
+        "ytId": "OXYwCOlBdXo",
+        "title": "Blue Oyster Fight"
+      },
+      {
+        "ytId": "K_pccyu6ipY",
+        "title": "Police Academy 2: Their First Assignment (1985) - Trailer"
+      }
+    ]
+  }
+}

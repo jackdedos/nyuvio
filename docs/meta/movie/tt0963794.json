@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0963794",
+    "type": "movie",
+    "name": "Las ruinas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5iluZwBX2vg3CmdLP25UNccpnFF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xW7UfUVRLypDw2CvKFLmFB9Z7Xa.jpg",
+    "releaseInfo": "2008",
+    "description": "Cuatro jóvenes amigos norteamericanos que se encuentran de vacaciones en Cancún, son convencidos por un turista alemán, Mathias, para ir en busca de su hermano pequeño, Henrich, que ha desaparecido tras ir a ver unas ruinas con su nueva novia. Pero una vez emprendido el viaje se pierden en la selva.",
+    "genres": [
+      "Aventura",
+      "Terror"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0963794",
+    "trailers": [
+      {
+        "source": "Y7fe6KkDDBM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Las ruinas",
+        "description": "Asi se hizo LAS RUINAS (Making Of subtitulado al español)"
+      },
+      {
+        "source": "cyglpQU5sJ0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Ruins - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Y7fe6KkDDBM",
+        "title": "Making Of — Las ruinas",
+        "description": "Asi se hizo LAS RUINAS (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "cyglpQU5sJ0",
+        "title": "The Ruins - Trailer"
+      }
+    ]
+  }
+}

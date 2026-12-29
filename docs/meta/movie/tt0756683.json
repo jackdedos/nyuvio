@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0756683",
+    "type": "movie",
+    "name": "El hombre de la tierra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p6RXMbWN7uAnV0DNnRbHFDAZwg2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gt4EnUGbbGbNOX0q47YII3WxB48.jpg",
+    "releaseInfo": "2007",
+    "description": "La película cuenta la historia de John Oldman, un profesor de universidad que asegura ser en realidad un hombre de Cromañón de 14.000 años de edad que sobrevive hasta nuestros días. Toda la película está rodada en la misma casa y su porche, prueba de su bajo presupuesto y de su elaboración prácticamente artesanal. Se basa únicamente en la conversación de los personajes para mantener la trama, sin efectos especiales ni escenas de acción. Se trata de un discurso intelectual entre un supuesto hombre de las cavernas y sus actuales colegas de trabajo, en su despedida como docente universitario. En las horas que transcurren, las reacciones de sus amigos científicos son muy variadas y van surgiendo preguntas, cuestiones, revelaciones y reacciones de todo tipo.",
+    "genres": [
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0756683",
+    "trailers": [
+      {
+        "source": "FvLub7ZpQKo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El hombre de la tierra",
+        "description": "Asi se hizo MAN FROM EARTH de Jerome Bixby (Making Of subtitulado al español)"
+      },
+      {
+        "source": "MjW2hv_Uw2U",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "THE MAN FROM EARTH trailer España"
+      },
+      {
+        "source": "w01A_70hifM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Man From Earth - Trailer"
+      },
+      {
+        "source": "9mOIxyRTY5I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Man from Earth - Movie Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FvLub7ZpQKo",
+        "title": "Making Of — El hombre de la tierra",
+        "description": "Asi se hizo MAN FROM EARTH de Jerome Bixby (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "MjW2hv_Uw2U",
+        "title": "THE MAN FROM EARTH trailer España"
+      },
+      {
+        "ytId": "w01A_70hifM",
+        "title": "The Man From Earth - Trailer"
+      },
+      {
+        "ytId": "9mOIxyRTY5I",
+        "title": "The Man from Earth - Movie Trailer"
+      }
+    ]
+  }
+}

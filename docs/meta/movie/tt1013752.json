@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt1013752",
+    "type": "movie",
+    "name": "Fast & Furious: Aún más rápido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5Pf9sP5jmiwUToa1XAdTQQW4CjX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/25HepicRtrzZ3MVCqhfoxGDbHjw.jpg",
+    "releaseInfo": "2009",
+    "description": "El fugitivo Dom Toretto y el detective Brian O’Conner vuelven a encontrarse en Los Ángeles, pero sus relaciones no mejoran. Sin embargo, obligados a enfrentarse a un enemigo común, no les queda más remedio que unir sus fuerzas si quieren vencerlo. Después del atraco a un convoy, los dos protagonistas averiguan que si quieren vengarse, deberán llegar al límite de sus posibilidades al volante.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1013752",
+    "trailers": [
+      {
+        "source": "mjW3v1j3iKQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fast & Furious: Aún más rápido (Subtitulado)",
+        "description": "Asi se hizo FAST & FURIOUS (A TODO GAS) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "HmovPJp96s8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fast & Furious: Aún más rápido (Subtitulado) (2)",
+        "description": "Asi se hizo FAST & FURIOUS 4 : AUN MAS RÁPIDO (Making Of subtitulado al español)"
+      },
+      {
+        "source": "KUIfWDn7rxM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Fast & Furius. Aún más Rápido - Trailer español"
+      },
+      {
+        "source": "uyfYGiLLTv0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "A todo gas 4 (trailer alta calidad ) - juandivertido"
+      },
+      {
+        "source": "ne5E7hOQqn0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Legacy Trailer"
+      },
+      {
+        "source": "7GNg6rAg4hg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mjW3v1j3iKQ",
+        "title": "Making Of — Fast & Furious: Aún más rápido (Subtitulado)",
+        "description": "Asi se hizo FAST & FURIOUS (A TODO GAS) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "HmovPJp96s8",
+        "title": "Making Of — Fast & Furious: Aún más rápido (Subtitulado) (2)",
+        "description": "Asi se hizo FAST & FURIOUS 4 : AUN MAS RÁPIDO (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "KUIfWDn7rxM",
+        "title": "Fast & Furius. Aún más Rápido - Trailer español"
+      },
+      {
+        "ytId": "uyfYGiLLTv0",
+        "title": "A todo gas 4 (trailer alta calidad ) - juandivertido"
+      },
+      {
+        "ytId": "ne5E7hOQqn0",
+        "title": "Legacy Trailer"
+      },
+      {
+        "ytId": "7GNg6rAg4hg",
+        "title": "Official Theatrical Trailer"
+      }
+    ]
+  }
+}

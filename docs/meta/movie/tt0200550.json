@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0200550",
+    "type": "movie",
+    "name": "El Bar Coyote",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hPJttpB1vskxpYf4J5EgBt5sGEl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f2MzXz3vjuNtSPn17ugFa6oTUmc.jpg",
+    "releaseInfo": "2000",
+    "description": "A sus 21 años, Violet Sanford llega a Nueva York con la esperanza de convertirse en letrista. Pero sus sueños de dedicarse al mundo de la música quedan aparcados momentáneamente por el éxito que alcanza trabajando como camarera en el bar Coyote. El bar Coyote es un nuevo club nocturno y el punto más caliente de la ciudad. Cuenta con un ambicioso plantel de chicas, todas jóvenes y muy atractivas. Lil es el cerebro y la estricta propietaria del local, que reina con autoridad sobre sus chicas. Entre ellas están la coqueta Cammie, la cabezota y variable Rachel y Zoe, la que más propinas consigue. Las \"chicas Coyote\", como las llaman cariñosamente, provocan a los clientes y a los medios de comunicación con sus atrevidos atuendos, y convierten el bar Coyote en el punto de atracción de los chicos que merodean por la zona.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Música",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0200550",
+    "trailers": [
+      {
+        "source": "bH51Cx1C_oc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El Bar Coyote",
+        "description": "Asi se hizo EL BAR COYOTE (Making Of subtitulado al español)"
+      },
+      {
+        "source": "2lqWOOHOwlE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Coyote Ugly trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bH51Cx1C_oc",
+        "title": "Making Of — El Bar Coyote",
+        "description": "Asi se hizo EL BAR COYOTE (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "2lqWOOHOwlE",
+        "title": "Coyote Ugly trailer"
+      }
+    ]
+  }
+}

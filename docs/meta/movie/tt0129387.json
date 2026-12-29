@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "id": "tt0129387",
+    "type": "movie",
+    "name": "Algo pasa con Mary",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dSOfZ9Ni0Nd7dAXR2CT2JI4ljsl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/egJQ3nIon5fT8wyXcKRHzvmtZpD.jpg",
+    "releaseInfo": "1998",
+    "description": "Año 96\n\nTed Strohehmann ha vivido angustiado durante 14 años de su vida, la razón de su desgracia no es otra que la famosa Mary Jensen, la chica que todos desean y con la que por fin, consigue tener una cita en la fiesta de fin de curso.",
+    "genres": [
+      "Romance",
+      "Comedia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0129387",
+    "trailers": [
+      {
+        "source": "JCBQEQgyeIs",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Algo pasa con Mary (Parte 1/4)",
+        "description": "Asi se hizo ALGO PASA CON MARY - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "QDNsfUDlJCk",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Algo pasa con Mary (Parte 2/4)",
+        "description": "Asi se hizo ALGO PASA CON MARY - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "-LI84fa-lgg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Algo pasa con Mary (Parte 3/4)",
+        "description": "Asi se hizo ALGO PASA CON MARY - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "k0-j3K_VK0A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Algo pasa con Mary (Parte 4/4)",
+        "description": "Asi se hizo ALGO PASA CON MARY - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "3CHwXQjDM4Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Loco por Mary (Trailer Oficial)"
+      },
+      {
+        "source": "vzRuKnb2uuY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      },
+      {
+        "source": "503D8hOfE_8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "There's Something About Mary (1998) Trailer #1 | Movieclips Classic Trailers"
+      },
+      {
+        "source": "eGjXwDYpOLE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "There's Something About Mary - Trailer - (1998) HQ"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JCBQEQgyeIs",
+        "title": "Making Of — Algo pasa con Mary (Parte 1/4)",
+        "description": "Asi se hizo ALGO PASA CON MARY - Parte 1/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "QDNsfUDlJCk",
+        "title": "Making Of — Algo pasa con Mary (Parte 2/4)",
+        "description": "Asi se hizo ALGO PASA CON MARY - Parte 2/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "-LI84fa-lgg",
+        "title": "Making Of — Algo pasa con Mary (Parte 3/4)",
+        "description": "Asi se hizo ALGO PASA CON MARY - Parte 3/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "k0-j3K_VK0A",
+        "title": "Making Of — Algo pasa con Mary (Parte 4/4)",
+        "description": "Asi se hizo ALGO PASA CON MARY - Parte 4/4 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "3CHwXQjDM4Q",
+        "title": "Loco por Mary (Trailer Oficial)"
+      },
+      {
+        "ytId": "vzRuKnb2uuY",
+        "title": "Clip"
+      },
+      {
+        "ytId": "503D8hOfE_8",
+        "title": "There's Something About Mary (1998) Trailer #1 | Movieclips Classic Trailers"
+      },
+      {
+        "ytId": "eGjXwDYpOLE",
+        "title": "There's Something About Mary - Trailer - (1998) HQ"
+      }
+    ]
+  }
+}

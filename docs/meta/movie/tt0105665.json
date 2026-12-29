@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0105665",
+    "type": "movie",
+    "name": "Twin Peaks. El fuego camina conmigo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4ae4pFtODwowHcierrmgjyzVejh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/amGU1FpELmenVvNmPShW58Orepy.jpg",
+    "releaseInfo": "1992",
+    "description": "Narra los últimos siete días de vida de Laura Palmer, por el día estudia pero por la noche es poseida por un espíritu cruel y pérfido que la sumerge en las drogas y el sexo.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Terror"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0105665",
+    "trailers": [
+      {
+        "source": "_hVm9aNixBo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Twin Peaks. El fuego camina conmigo",
+        "description": "Asi se hizo TWIN PEAKS : FUEGO CAMINA CONMIGO (1992) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "wtM53AvjgYA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Twin Peaks: fuego camina conmigo - Promo | Filmin"
+      },
+      {
+        "source": "vCUxM9UZrd0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Twin Peaks: Fire Walk With Me - U.S. Theatrical Trailer (1.18:1, 35mm)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_hVm9aNixBo",
+        "title": "Making Of — Twin Peaks. El fuego camina conmigo",
+        "description": "Asi se hizo TWIN PEAKS : FUEGO CAMINA CONMIGO (1992) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "wtM53AvjgYA",
+        "title": "Twin Peaks: fuego camina conmigo - Promo | Filmin"
+      },
+      {
+        "ytId": "vCUxM9UZrd0",
+        "title": "Twin Peaks: Fire Walk With Me - U.S. Theatrical Trailer (1.18:1, 35mm)"
+      }
+    ]
+  }
+}

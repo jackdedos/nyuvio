@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "id": "tt0101516",
+    "type": "movie",
+    "name": "Bugsy",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hSGncpMByW8zx2aOSXdZB0e70yA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t353Hj5sFXWQFriVzB1GiT3TSlm.jpg",
+    "releaseInfo": "1991",
+    "description": "Benjamin \"Bugsy\" Siegel (Warren Beatty), Meyer Lansky (Ben Kingsley) y Charlie \"Lucky\" Luciano (Bill Graham) controlan los negocios del hampa en Nueva York, y quieren extenderse hacia el oeste. Bugsy se traslada a Los Angeles y se vincula a la industria del cine. Dejando atrás a su familia, dos grandes pasiones se apoderarán de su vida: la atractiva y temperamental Virginia Hill (Annette Bening), y su obsesiva idea de levantar una ciudad de lujo y juego en medio del desierto de Nevada, Las Vegas.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0101516",
+    "trailers": [
+      {
+        "source": "AGGiJ6Pug0o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bugsy (Parte 1/3)",
+        "description": "Asi se hizo BUGSY - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "t32XHRzFKjE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bugsy (Parte 2/3)",
+        "description": "Asi se hizo BUGSY - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "cZ0i4tRVZf0",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bugsy (Parte 3/3)",
+        "description": "Asi se hizo BUGSY - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "btj7FNzT2j8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AGGiJ6Pug0o",
+        "title": "Making Of — Bugsy (Parte 1/3)",
+        "description": "Asi se hizo BUGSY - Parte 1/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "t32XHRzFKjE",
+        "title": "Making Of — Bugsy (Parte 2/3)",
+        "description": "Asi se hizo BUGSY - Parte 2/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "cZ0i4tRVZf0",
+        "title": "Making Of — Bugsy (Parte 3/3)",
+        "description": "Asi se hizo BUGSY - Parte 3/3 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "btj7FNzT2j8",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

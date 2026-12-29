@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt3312830",
+    "type": "movie",
+    "name": "La juventud",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v1oqjVdneZ49UxOor03a1wlKax8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7nFfW8RM50PANBIdfI9Ut3FdoSB.jpg",
+    "releaseInfo": "2015",
+    "description": "Fred Ballinger (Michael Caine), un gran director de orquesta, pasa unas vacaciones en un hotel de los Alpes con su hija Lena y su amigo Mick, un director de cine al que le cuesta acabar su última película. Fred hace tiempo que ha renunciado a su carrera musical, pero hay alguien que quiere que vuelva a trabajar; desde Londres llega un emisario de la reina Isabel, que debe convencerlo para dirigir un concierto en el Palacio de Buckingham, con motivo del cumpleaños del príncipe Felipe.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt3312830",
+    "trailers": [
+      {
+        "source": "4SeLfZW-eVg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La juventud",
+        "description": "Asi se hizo LA JUVENTUD de Paolo Sorrentino (Making Of subtitulado en español)"
+      },
+      {
+        "source": "CowbwxVGSfY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La juventud - Trailer final español (HD)"
+      },
+      {
+        "source": "pSvgKy90t4Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "r_InZqnQxJA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "YOUTH - Official Short Trailer - Starring Michael Caine"
+      },
+      {
+        "source": "dAVzgOh6gxI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "YOUTH: Spade"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4SeLfZW-eVg",
+        "title": "Making Of — La juventud",
+        "description": "Asi se hizo LA JUVENTUD de Paolo Sorrentino (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "CowbwxVGSfY",
+        "title": "La juventud - Trailer final español (HD)"
+      },
+      {
+        "ytId": "pSvgKy90t4Y",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "r_InZqnQxJA",
+        "title": "YOUTH - Official Short Trailer - Starring Michael Caine"
+      },
+      {
+        "ytId": "dAVzgOh6gxI",
+        "title": "YOUTH: Spade"
+      }
+    ]
+  }
+}

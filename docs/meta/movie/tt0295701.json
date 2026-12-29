@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tt0295701",
+    "type": "movie",
+    "name": "xXx",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gd4hRY3pFXRY7YVbMdVBpnKV7wC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qwK9soQmmJ7kRdjLZVXblw3g7AQ.jpg",
+    "releaseInfo": "2002",
+    "description": "Xander Cage es XXX, un antiguo ganador de X-Games y atleta profesional de deportes de extremo, que sobrevive vendiendo videos de sus increíbles hazañas, las cuales hacen emitir adrenalina por todo el cuerpo. Pero después de incontables encuentros con la ley, su mundo está a punto de tomar un rumbo aún más extremo... Porque Xander no sabe que ha sido \"espiado\" por Augustus Gibbons, un agente veterano de la Agencia Nacional de Seguridad que se encuentra en una desesperada situación en la distante ciudad de Praga, en donde su operativo secreto ha sido asesinado por una pandilla de mafiosos con un estilo muy propio, que se llaman así mismos Anarchy 99, encabezados por el brutal ex-Comandante del Ejército Ruso Yorgi.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Suspense",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0295701",
+    "trailers": [
+      {
+        "source": "oKq669dgkUU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — xXx",
+        "description": "Asi se hizo XXX - TRIPLE X (2002) con Vin Diesel (Making Of subtitulado al español)"
+      },
+      {
+        "source": "NgPdDDzVhkA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oKq669dgkUU",
+        "title": "Making Of — xXx",
+        "description": "Asi se hizo XXX - TRIPLE X (2002) con Vin Diesel (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "NgPdDDzVhkA",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

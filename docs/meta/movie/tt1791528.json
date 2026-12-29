@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1791528",
+    "type": "movie",
+    "name": "Puro vicio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nxr2NH6J7umO31pFIxwxQr1Y8S3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cwytQHRHSrMnsSEowcY4Z6jIEeb.jpg",
+    "releaseInfo": "2014",
+    "description": "La historia está ambientada a finales de los años sesenta en Los Ángeles. Doc Sportello es un detective privado que hace mucho tiempo que no ve a su ex novia Shasta, hasta que un día ésta contrata sus servicios para resolver la desaparición de su nuevo amante. Sportello se verá entonces enredado en una serie de situaciones donde dejará atrás los escrúpulos y donde la resolución del misterio no será finalmente el objetivo principal.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Comedia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1791528",
+    "trailers": [
+      {
+        "source": "LASd5j94VKg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Puro vicio",
+        "description": "Asi se hizo PURO VICIO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "GMQe1mFaO88",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Puro Vicio - Tráiler en español HD"
+      },
+      {
+        "source": "BTRMkQzFYHI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Paranoia\""
+      },
+      {
+        "source": "wZfs22E7JmI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "bqK06HUNM8Y",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Inherent Vice - Now Playing [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LASd5j94VKg",
+        "title": "Making Of — Puro vicio",
+        "description": "Asi se hizo PURO VICIO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "GMQe1mFaO88",
+        "title": "Puro Vicio - Tráiler en español HD"
+      },
+      {
+        "ytId": "BTRMkQzFYHI",
+        "title": "\"Paranoia\""
+      },
+      {
+        "ytId": "wZfs22E7JmI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "bqK06HUNM8Y",
+        "title": "Inherent Vice - Now Playing [HD]"
+      }
+    ]
+  }
+}

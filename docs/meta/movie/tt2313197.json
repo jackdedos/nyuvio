@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt2313197",
+    "type": "movie",
+    "name": "Batman: El regreso del Caballero Oscuro - Primera parte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yplFdLSePwRdVeiw3xfnumeTvsH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1YaG52CwGY3pKh76OBlwX0ymncg.jpg",
+    "releaseInfo": "2012",
+    "description": "Bruce Wayne hace más de diez años que abandonó la capa de murciélago atormentado por la muerte de Robín. La ciudad de Gotham esta hundida en la decadencia y la anarquía. Ahora, cuando su ciudad más lo necesita, El Regreso del Caballero Oscuro es un resplandor de gloria. Apoyado por Carrie Kelly, una adolescente que asumirá el puesto de Robin, el murciélago sale nuevamente a la calle para poner fi n a la amenaza de pandillas mutantes que han invadido la ciudad. Y después estará frente a frente contra sus dos grandes enemigos, el Joker y Dos Caras. Primera parte de la adaptación del aclamado cómic de Frank Miller \"El retorno del señor de la noche\".",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Animación",
+      "Misterio"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt2313197",
+    "trailers": [
+      {
+        "source": "X6_7mVR7OZM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Batman: El regreso del Caballero Oscuro - Primera parte",
+        "description": "Asi se hizo BATMAN : EL REGRESO DEL CABALLERO OSCURO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "J0H7Du2txOE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "X6_7mVR7OZM",
+        "title": "Making Of — Batman: El regreso del Caballero Oscuro - Primera parte",
+        "description": "Asi se hizo BATMAN : EL REGRESO DEL CABALLERO OSCURO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "J0H7Du2txOE",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

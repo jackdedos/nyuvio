@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0074860",
+    "type": "movie",
+    "name": "Marathon Man",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iqkB43dLRKP98O0SN1pKwKOscxA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t3j3HwSgOcpKHDg5CaYE4WnPQDC.jpg",
+    "releaseInfo": "1976",
+    "description": "En Nueva York, Babe Levy, un universitario que está haciendo el doctorado en la Universidad de Columbia y que pasa parte de su tiempo libre preparándose para correr maratones, conoce a Elsa, una extraña mujer suiza con la que inicia una relación amorosa.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0074860",
+    "trailers": [
+      {
+        "source": "Da1Ty26Bmro",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Marathon Man",
+        "description": "Asi se hizo MARATHON MAN (Making Of subtitulado en español)"
+      },
+      {
+        "source": "8WmlhEO2cU4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Da1Ty26Bmro",
+        "title": "Making Of — Marathon Man",
+        "description": "Asi se hizo MARATHON MAN (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "8WmlhEO2cU4",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

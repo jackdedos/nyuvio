@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0106339",
+    "type": "movie",
+    "name": "Backbeat",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1BuFx7P8veAUUZDXqdMNhtdCUSM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qpQDSAOZMjT0RnPnF5I7tfktmO0.jpg",
+    "releaseInfo": "1994",
+    "description": "Stuart Sutcliffe (Stephen Dorff), John Lennon (Ian Hart), Paul McCartney (Gary Bakewell), George Harrison (Chris O'Neill) y Pete Best (Scot Williams) son miembros de un grupo de rock de Liverpool: The Beatles. En Hamburgo los contratan para tocar en un club. En la ciudad alemana conocen a un joven artista y a Astrid Kirchherr (Sheryl Lee), una guapa fotógrafa cuya relación con Stuart, pondrá en peligro la estabilidad del grupo.",
+    "genres": [
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0106339",
+    "trailers": [
+      {
+        "source": "IqvdLl3b3zc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Backbeat",
+        "description": "Asi se hizo BACKBEAT (Making Of subtitulado al español)"
+      },
+      {
+        "source": "5hbfyo8alXg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Backbeat (1994) ORIGINAL TRAILER [HQ]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IqvdLl3b3zc",
+        "title": "Making Of — Backbeat",
+        "description": "Asi se hizo BACKBEAT (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "5hbfyo8alXg",
+        "title": "Backbeat (1994) ORIGINAL TRAILER [HQ]"
+      }
+    ]
+  }
+}

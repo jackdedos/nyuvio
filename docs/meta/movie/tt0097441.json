@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "id": "tt0097441",
+    "type": "movie",
+    "name": "Tiempos de gloria",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/f2sKUHfBLTCUuGogGKUR7zqlk7D.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3yHddfnAwI1kWOGjoQXZoqhnU5Z.jpg",
+    "releaseInfo": "1989",
+    "description": "A principios de la Guerra de Secesión, el ejército del norte se mostraba reticente a dar armas a los negros. El heroico comportamiento del regimiento de Massachusetts, formado por soldados afroamericanos y oficiales blancos, resultó decisivo para que la Unión abriera las puertas a 180.000 soldados negros.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0097441",
+    "trailers": [
+      {
+        "source": "mLrfsqwhQCo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tiempos de gloria (Parte 1/2)",
+        "description": "Asi se hizo TIEMPOS DE GLORIA - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Xqo66t3n6lQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tiempos de gloria (Parte 2/2)",
+        "description": "Asi se hizo TIEMPOS DE GLORIA - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "Oen7iifPt0w",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Tiempos de gloria (Subtitulado)",
+        "description": "La Historia dentro de TIEMPOS DE GLORIA (Subtitulada al español)"
+      },
+      {
+        "source": "-OS-OE1EcHI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Cs-tHfM_J-Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mLrfsqwhQCo",
+        "title": "Making Of — Tiempos de gloria (Parte 1/2)",
+        "description": "Asi se hizo TIEMPOS DE GLORIA - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Xqo66t3n6lQ",
+        "title": "Making Of — Tiempos de gloria (Parte 2/2)",
+        "description": "Asi se hizo TIEMPOS DE GLORIA - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "Oen7iifPt0w",
+        "title": "Making Of — Tiempos de gloria (Subtitulado)",
+        "description": "La Historia dentro de TIEMPOS DE GLORIA (Subtitulada al español)"
+      },
+      {
+        "ytId": "-OS-OE1EcHI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Cs-tHfM_J-Y",
+        "title": "Clip"
+      }
+    ]
+  }
+}

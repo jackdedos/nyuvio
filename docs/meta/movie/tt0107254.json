@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0107254",
+    "type": "movie",
+    "name": "Viernes 13. Parte 9: Jason se va al Infierno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8cJQDWIpP0FFLe4Vw7xpSXphYW5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wqRyyOZcMaUxTnKsxDexPp4IAZ5.jpg",
+    "releaseInfo": "1993",
+    "description": "El último descendiente de la familia Voorhess debe detener a Jason, que, tras volverse loco, ha sembrado el terror y va dejando tras de sí un rastro de sangre. Si no lo consigue a tiempo, Jason podría volverse inmortal y nadie podría detenerlo.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "4.6",
+    "imdb_id": "tt0107254",
+    "trailers": [
+      {
+        "source": "OsoH6YZijEY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Viernes 13. Parte 9: Jason se va al Infierno (Parte 9, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 9 : JASON SE VA AL INFIERNO (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "source": "cMWaRIzPPPw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Jason Goes to Hell (1993) Trailer Subtitulado"
+      },
+      {
+        "source": "3lM2_KX2MYY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "uY4-C1GmEb8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "sXkDt0zQmmM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Dagger That Could Kill Jason"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OsoH6YZijEY",
+        "title": "Making Of — Viernes 13. Parte 9: Jason se va al Infierno (Parte 9, Doblado)",
+        "description": "Asi se hizo VIERNES 13 PARTE 9 : JASON SE VA AL INFIERNO (Making Of con DOBLAJE al castellano)"
+      },
+      {
+        "ytId": "cMWaRIzPPPw",
+        "title": "Jason Goes to Hell (1993) Trailer Subtitulado"
+      },
+      {
+        "ytId": "3lM2_KX2MYY",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "uY4-C1GmEb8",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "sXkDt0zQmmM",
+        "title": "The Dagger That Could Kill Jason"
+      }
+    ]
+  }
+}

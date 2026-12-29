@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt2357291",
+    "type": "movie",
+    "name": "Río 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/n52k2FD0ub5I3goqnj5qr98ROk4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
+    "releaseInfo": "2014",
+    "description": "Secuela de la película \"Río\" (2010) dirigida por Carlos Saldanha, encargado también de esta segunda parte.. Blu, Perla y sus pequeños disfrutan de una vida cómoda, alegre y perfecta en la ciudad de Río de Janeiro, Brasil. Pero Perla tiene muy claro que sus hijos deben aprender a vivir como los pájaros libres y salvajes que son, y para ello está convencida de que lo mejor es trasladarse al Amazonas. Una vez allí, Blu tendrá que enfrentarse a sus nuevos vecinos y a la idea terrible de perder a Perla y a sus hijos porque decidan vivir en la naturaleza salvaje para siempre.",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt2357291",
+    "trailers": [
+      {
+        "source": "sVKmOj0vPqc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Río 2",
+        "description": "Asi se hizo RIO 2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "J9L06tdcG8A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #3"
+      },
+      {
+        "source": "Vt5wP9C_Ppw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser Trailer #2"
+      },
+      {
+        "source": "k2I26YYe1dI",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Teaser Trailer 2"
+      },
+      {
+        "source": "37Jcm__rqJE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sVKmOj0vPqc",
+        "title": "Making Of — Río 2",
+        "description": "Asi se hizo RIO 2 (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "J9L06tdcG8A",
+        "title": "Official Trailer #3"
+      },
+      {
+        "ytId": "Vt5wP9C_Ppw",
+        "title": "Official Teaser Trailer #2"
+      },
+      {
+        "ytId": "k2I26YYe1dI",
+        "title": "Official Teaser Trailer 2"
+      },
+      {
+        "ytId": "37Jcm__rqJE",
+        "title": "Official Teaser Trailer"
+      }
+    ]
+  }
+}

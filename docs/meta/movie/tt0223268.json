@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0223268",
+    "type": "movie",
+    "name": "Faust: La venganza está en la sangre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uGOsihM5zseqqiwM8fUEfW89ePH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/plp70Zqq1HQMJiN743F8IKmFdXU.jpg",
+    "releaseInfo": "2000",
+    "description": "¿Qué sucede cuando a un hombre normal se le hiere tan profundamente que para vengarse está dispuesto a cualquier cosa? ¿Qué sucede hoy cuando un hombre normal vende su alma al diablo? Este hombre es John Jaspers, quien, contra su voluntad, se convierte en un asesino armado con garras tan antiguas como su propio poder. Violento, visionario y enfermo se enfrenta a su destino. Un destino marcado por M, el enviado del diablo en la Tierra.",
+    "genres": [
+      "Terror",
+      "Fantasía",
+      "Acción"
+    ],
+    "imdbRating": "4.8",
+    "imdb_id": "tt0223268",
+    "trailers": [
+      {
+        "source": "3UZIhHlt3w8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Faust: La venganza está en la sangre",
+        "description": "Asi se hizo FAUST : LA VENGANZA ESTÁ EN LA SANGRE (2000) (Making Of en castellano)"
+      },
+      {
+        "source": "HlHMHZR7i28",
+        "type": "Clip",
+        "lang": "es",
+        "name": "FAUST love of the damned"
+      },
+      {
+        "source": "R20724MykwI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Faust (2000) - Trailer in 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3UZIhHlt3w8",
+        "title": "Making Of — Faust: La venganza está en la sangre",
+        "description": "Asi se hizo FAUST : LA VENGANZA ESTÁ EN LA SANGRE (2000) (Making Of en castellano)"
+      },
+      {
+        "ytId": "HlHMHZR7i28",
+        "title": "FAUST love of the damned"
+      },
+      {
+        "ytId": "R20724MykwI",
+        "title": "Faust (2000) - Trailer in 1080p"
+      }
+    ]
+  }
+}

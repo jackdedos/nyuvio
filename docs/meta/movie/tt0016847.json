@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0016847",
+    "type": "movie",
+    "name": "Fausto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cF5zH7UoRVQDnsvO3mJvWx1ocNw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
+    "releaseInfo": "1926",
+    "description": "Relata la historia de un célebre pensador que después de buscar sin descanso la esencia del conocimiento y la verdad oculta de las cosas, es tentado por el diablo y vende su alma.",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0016847",
+    "trailers": [
+      {
+        "source": "yfKOyJQwONM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Fausto",
+        "description": "Asi se hizo FAUSTO de FW Murnau (1926) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "Luuw4yTTtRU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "faust 1926 trailer"
+      },
+      {
+        "source": "ylZDkRB_zcs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Faust 1926 - Intro"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yfKOyJQwONM",
+        "title": "Making Of — Fausto",
+        "description": "Asi se hizo FAUSTO de FW Murnau (1926) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "Luuw4yTTtRU",
+        "title": "faust 1926 trailer"
+      },
+      {
+        "ytId": "ylZDkRB_zcs",
+        "title": "Faust 1926 - Intro"
+      }
+    ]
+  }
+}

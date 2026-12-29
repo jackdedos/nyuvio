@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0134847",
+    "type": "movie",
+    "name": "Pitch Black",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nDwwmxCZTA8CGv8FmiJJzIMG2LB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bMJdVmo6QqoUHpUsjWyei6MN02x.jpg",
+    "releaseInfo": "2000",
+    "description": "Durante un viaje interestelar, un carguero espacial sufre una avería a causa de una tormenta de asteroides, viéndose obligado a efectuar un aterrizaje de emergencia en el que muere parte del pasaje. Un asesino muy peligroso, Riddick, que formaba parte de la carga, huye del lugar dejando a los supervivientes con dos preocupaciones, él y unas peligrosas criaturas nocturnas que salen a la superficie cuando los tres soles del planeta se oscurecen a causa de un eclipse.",
+    "genres": [
+      "Suspense",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0134847",
+    "trailers": [
+      {
+        "source": "fpDBZ84bwjc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Pitch Black",
+        "description": "Asi se hizo PITCH BLACK (Making Of subtitulado al español)"
+      },
+      {
+        "source": "eLM4VtLC4CE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Pitch Black (Official Trailer)"
+      },
+      {
+        "source": "jO85fMA15I4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Birth Of An Anti-Hero - Extended Preview"
+      },
+      {
+        "source": "1i0uM9TK4CI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\\Where Can I Get Eyes Like That Extended Preview"
+      },
+      {
+        "source": "4n36ennMDs8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\\Riddick vs. Johns in the Bioraptor Cave in 4K HDR"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fpDBZ84bwjc",
+        "title": "Making Of — Pitch Black",
+        "description": "Asi se hizo PITCH BLACK (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "eLM4VtLC4CE",
+        "title": "Pitch Black (Official Trailer)"
+      },
+      {
+        "ytId": "jO85fMA15I4",
+        "title": "Birth Of An Anti-Hero - Extended Preview"
+      },
+      {
+        "ytId": "1i0uM9TK4CI",
+        "title": "\\Where Can I Get Eyes Like That Extended Preview"
+      },
+      {
+        "ytId": "4n36ennMDs8",
+        "title": "\\Riddick vs. Johns in the Bioraptor Cave in 4K HDR"
+      }
+    ]
+  }
+}

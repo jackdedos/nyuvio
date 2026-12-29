@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt2141751",
+    "type": "movie",
+    "name": "God Help the Girl",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7HvJyWDP5OhgAjrg1qs1dHPV9rd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yMh8badxy3ekUavcBNW37hjWE1d.jpg",
+    "releaseInfo": "2014",
+    "description": "Eve, una joven de Glasgow internada en un hospital, escribe canciones para superar los problemas emocionales que la han llevado hasta allí. Un día conoce a James y a Cassie, dos músicos que, al igual que ella, se encuentran en plena encrucijada vital. Musical escrito y dirigido por Stuart Murdoch, el vocalista del grupo Belle &amp; Sebastian.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt2141751",
+    "trailers": [
+      {
+        "source": "LoJMibodAhA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — God Help the Girl",
+        "description": "Asi se hizo GOD HELP THE GIRL (Making Of subtitulado en español)"
+      },
+      {
+        "source": "8kylDKbL6nw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "God Help the Girl - Teaser Trailer (2014)"
+      },
+      {
+        "source": "1zYFJHaZO_Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "God Help The Girl Official Trailer #1 (2014) - Emily Browning Movie HD"
+      },
+      {
+        "source": "6jc2gHpNbyc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "God Help The Girl Official Teaser Trailer #1 (2014) - Emily Browning Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LoJMibodAhA",
+        "title": "Making Of — God Help the Girl",
+        "description": "Asi se hizo GOD HELP THE GIRL (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "8kylDKbL6nw",
+        "title": "God Help the Girl - Teaser Trailer (2014)"
+      },
+      {
+        "ytId": "1zYFJHaZO_Y",
+        "title": "God Help The Girl Official Trailer #1 (2014) - Emily Browning Movie HD"
+      },
+      {
+        "ytId": "6jc2gHpNbyc",
+        "title": "God Help The Girl Official Teaser Trailer #1 (2014) - Emily Browning Movie HD"
+      }
+    ]
+  }
+}

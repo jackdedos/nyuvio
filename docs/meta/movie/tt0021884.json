@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0021884",
+    "type": "movie",
+    "name": "El doctor Frankenstein",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/t0r1I6Qv2KCAcZHuygCQyQpUuTX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wFbPbJ9uRDpjY7micBTeolgkOA4.jpg",
+    "releaseInfo": "1931",
+    "description": "El doctor Henry Von Frankenstein acomete un experimento tenebroso: construir, a partir de fragmentos de cadáveres, un nuevo ser humano. Con la ayuda de su criado Fritz, se adentra durante la noche en los cementerios de la localidad para arrancar a los cadáveres las partes que necesita. Lo que ignora es que el cerebro que ha utilizado en su experimento había pertenecido a un criminal.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0021884",
+    "trailers": [
+      {
+        "source": "9PsYbzr4y7Y",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El doctor Frankenstein",
+        "description": "Asi se hizo EL DOCTOR FRANKENSTEIN (1931) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "EEH5MZCewPQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "D9qj00u7Vtk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Monster Vs. The Burning Windmill"
+      },
+      {
+        "source": "x_oleqK3H4Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Elizabeth Worries About Dr. Frankenstein"
+      },
+      {
+        "source": "wL9E2QKP2us",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"It's Alive!\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9PsYbzr4y7Y",
+        "title": "Making Of — El doctor Frankenstein",
+        "description": "Asi se hizo EL DOCTOR FRANKENSTEIN (1931) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "EEH5MZCewPQ",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "D9qj00u7Vtk",
+        "title": "Monster Vs. The Burning Windmill"
+      },
+      {
+        "ytId": "x_oleqK3H4Y",
+        "title": "Elizabeth Worries About Dr. Frankenstein"
+      },
+      {
+        "ytId": "wL9E2QKP2us",
+        "title": "\"It's Alive!\""
+      }
+    ]
+  }
+}

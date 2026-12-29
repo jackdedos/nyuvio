@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1502407",
+    "type": "movie",
+    "name": "La noche de Halloween",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tRwuTL3KhU03MA2EkXNdRXhH49V.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8VjIXC2x8SHwAO52rfFpejKL4wc.jpg",
+    "releaseInfo": "2018",
+    "description": "Jamie Lee Curtis regresa a su papel icónico como Laurie Strode, quien llega a su enfrentamiento final con Michael Myers, la figura enmascarada que la ha perseguido desde que escapó por poco de su juerga de asesinatos en la noche de Halloween de hace cuatro décadas.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1502407",
+    "trailers": [
+      {
+        "source": "DK272uEyZ-s",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La noche de Halloween",
+        "description": "Asi se hizo HALLOWEEN (2018) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "aW6MEeiNBv4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA NOCHE DE HALLOWEEN - Tráiler 2 (Universal Spain) - HD"
+      },
+      {
+        "source": "x_-x4Dwz-rU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer"
+      },
+      {
+        "source": "ek1ePFp-nBI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "SRBmFu-V684",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Own it now on 4K, Blu-ray, DVD & Digital"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DK272uEyZ-s",
+        "title": "Making Of — La noche de Halloween",
+        "description": "Asi se hizo HALLOWEEN (2018) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "aW6MEeiNBv4",
+        "title": "LA NOCHE DE HALLOWEEN - Tráiler 2 (Universal Spain) - HD"
+      },
+      {
+        "ytId": "x_-x4Dwz-rU",
+        "title": "New Trailer"
+      },
+      {
+        "ytId": "ek1ePFp-nBI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "SRBmFu-V684",
+        "title": "Own it now on 4K, Blu-ray, DVD & Digital"
+      }
+    ]
+  }
+}

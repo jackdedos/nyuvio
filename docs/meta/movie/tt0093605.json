@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0093605",
+    "type": "movie",
+    "name": "Los viajeros de la noche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p1sCOB0T2AedMYtY3yXo6a5I37j.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fLqhMfRyMySsqORn0xq7iFWRdcM.jpg",
+    "releaseInfo": "1987",
+    "description": "Un joven cowboy, seducido por una chica nueva en la ciudad, descubre que ha sido mordido por un vampiro. Lentamente se convierte en una criatura de la noche, una raza compuesta por hombres y mujeres que vagan sin rumbo, alimentándose con la sangre de sus víctimas. Frente a estos zombis vampiros, sólo queda una cosa: \"rezar para que salga la luz del día\"",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0093605",
+    "trailers": [
+      {
+        "source": "t46lrTaWAcg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los viajeros de la noche",
+        "description": "Asi se hizo LOS VIAJEROS DE LA NOCHE (Making Of subtitulado en español)"
+      },
+      {
+        "source": "VllIQYnC20s",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "XBDhZrzqcPY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Near Dark (1987) ORIGINAL TRAILER [HQ]"
+      },
+      {
+        "source": "7HL3JgadNlY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Near Dark (1987) - Theatrical Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "t46lrTaWAcg",
+        "title": "Making Of — Los viajeros de la noche",
+        "description": "Asi se hizo LOS VIAJEROS DE LA NOCHE (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "VllIQYnC20s",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "XBDhZrzqcPY",
+        "title": "Near Dark (1987) ORIGINAL TRAILER [HQ]"
+      },
+      {
+        "ytId": "7HL3JgadNlY",
+        "title": "Near Dark (1987) - Theatrical Trailer #2"
+      }
+    ]
+  }
+}

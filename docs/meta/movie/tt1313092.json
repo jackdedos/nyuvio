@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1313092",
+    "type": "movie",
+    "name": "Animal Kingdom",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zhj8YPQKuRev5N3KoHacsPnF4mB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dxOv6K3LNbZfQaGDyx7Tp94Koy.jpg",
+    "releaseInfo": "2010",
+    "description": "Tras la muerte de su madre, Joshua “J” Cody, tiene que trasladarse a casa de su abuela Janine, que vive en Melbourne con sus tres hijos, Andrew, Darren y Craig, todos implicados en negocios ilegales. Inevitablemente, el chico se verá envuelto en los turbios asuntos de sus tíos, sobre todo cuando se produzca un enfrentamiento entre sus familiares y las autoridades locales, situación que provocará una serie de asesinatos a sangre fría. El sargento Leckie intentará salvar a Joshua y, además, conseguir su colaboración para detener a la banda",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt1313092",
+    "trailers": [
+      {
+        "source": "PkDn4QroPbA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Animal Kingdom (Entrevistas + Rodaje)",
+        "description": "Asi se hizo ANIMAL KINGDOM (Entrevistas + Detrás de las Cámaras subtitulado al español)"
+      },
+      {
+        "source": "YNszOl14AWg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Animal Kingdom | Official Trailer HD (2010)"
+      },
+      {
+        "source": "cAgbn87bXws",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Animal Kingdom - Official Full Length Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PkDn4QroPbA",
+        "title": "Making Of — Animal Kingdom (Entrevistas + Rodaje)",
+        "description": "Asi se hizo ANIMAL KINGDOM (Entrevistas + Detrás de las Cámaras subtitulado al español)"
+      },
+      {
+        "ytId": "YNszOl14AWg",
+        "title": "Animal Kingdom | Official Trailer HD (2010)"
+      },
+      {
+        "ytId": "cAgbn87bXws",
+        "title": "Animal Kingdom - Official Full Length Trailer"
+      }
+    ]
+  }
+}

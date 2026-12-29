@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0804522",
+    "type": "movie",
+    "name": "Expediente Anwar",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uC1UplPbsrgTRIAe8gEjSgK3BJT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hVgbeqLYbbrT23pryiR0Oz009CM.jpg",
+    "releaseInfo": "2007",
+    "description": "Isabella (Reese Witherspoon) es la esposa de un ingeniero químico, nacido en Egipto (Omar Metwalley), cuya familia emigró a Estados Unidos a mediados de los años 80. Tras ser detenido por ser sospechoso de terrorismo, es enviado a unas instalaciones secretas fuera de Estados Unidos donde es interrogado de manera poco ortodoxa por el agente de la CIA Douglas Freeman (Jake Gyllenhaal). Pero su esposa hará todo lo posible por encontrarle...",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0804522",
+    "trailers": [
+      {
+        "source": "8vrzcKzGinU",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Expediente Anwar",
+        "description": "Asi se hizo EXPEDIENTE ANWAR (Making Of subtitulado en castellano)"
+      },
+      {
+        "source": "GGE35fYuV1A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "NN3JmdbM9oE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": ":60 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8vrzcKzGinU",
+        "title": "Making Of — Expediente Anwar",
+        "description": "Asi se hizo EXPEDIENTE ANWAR (Making Of subtitulado en castellano)"
+      },
+      {
+        "ytId": "GGE35fYuV1A",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "NN3JmdbM9oE",
+        "title": ":60 Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0338096",
+    "type": "movie",
+    "name": "Dirty Dancing 2",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/P9Mr7KnMQKMt0HLv7kP1A52ND3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/595WmPkDojtR9XVu2ssKfSIWu3a.jpg",
+    "releaseInfo": "2004",
+    "description": "Es 1958. Tras instalarse en La Habana, a donde ha sido destinado su padre, en la joven Katey Miller se despierta una entusiasta curiosidad por la cultura hispana. Después de recibir clases de bailes de salón, se une al grupo de jóvenes americanos que se alojan también en el exclusivo hotel Océana. Allí conoce a Javier, camarero y excelente bailarín. Decidida a aprender esos ritmos que Javier parece llevar en la sangre, Katey lo convence para que sea su pareja en un prestigioso concurso nacional de baile que se celebra en el club Palace. Así empezarán a ensayar sensuales y armoniosos pasos en el Havana nightclub, mientras la pasión va surgiendo entre ellos.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0338096",
+    "trailers": [
+      {
+        "source": "HIOHWUFMUcY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Dirty Dancing 2",
+        "description": "Asi se hizo DIRTY DANCING 2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "LBGEbEqQAsY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dirty Dancing 2: Havana Nights - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HIOHWUFMUcY",
+        "title": "Making Of — Dirty Dancing 2",
+        "description": "Asi se hizo DIRTY DANCING 2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "LBGEbEqQAsY",
+        "title": "Dirty Dancing 2: Havana Nights - Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt1063669",
+    "type": "movie",
+    "name": "La ola",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/n6fN0aVbLEurQSobUUlj4EViYZD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bxQT6xCjejpGtgKl0QH8WUtrs33.jpg",
+    "releaseInfo": "2008",
+    "description": "En otoño de 1967 Ron Jones, un profesor de historia de un instituto de Palo Alto en California, no tuvo respuesta para la pregunta de uno de sus alumnos: ¿Cómo es posible que el pueblo alemán alegue ignorancia respecto a la masacre del pueblo judío? En ese momento Jones decidió hacer un experimento con sus alumnos: implantó un régimen de extrema disciplina militar en el aula, restringiéndoles las libertades. Ante el asombro del profesor, los alumnos se entusiamaron hasta tal punto que a los pocos días empezaron a espiarse unos a otros y a acosar a los que no querían unirse al grupo. Al quinto día Ron Jones se vio obligado a acabar con el experimento antes de que las cosas llegaran demasiado lejos. El director alemán Dennis Gansel (Napola) ha trasladado esta experiencia a nuestros días y a su tierra natal: Alemania. Esta vez es el profesor quien hace la pregunta a sus alumnos: ¿Creéis que es imposible que otra dictadura vuelva a implantarse en Alemania? Y comienza el experimento…",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt1063669",
+    "trailers": [
+      {
+        "source": "-6MJ-sdV2Zo",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La ola",
+        "description": "Asi se hizo LA OLA (2008) (Making Of subtitulado en español)"
+      },
+      {
+        "source": "xawYuNn9V58",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La Ola | Trailer en Castellano"
+      },
+      {
+        "source": "JbTkdqYivuw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Wave Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-6MJ-sdV2Zo",
+        "title": "Making Of — La ola",
+        "description": "Asi se hizo LA OLA (2008) (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "xawYuNn9V58",
+        "title": "La Ola | Trailer en Castellano"
+      },
+      {
+        "ytId": "JbTkdqYivuw",
+        "title": "The Wave Trailer"
+      }
+    ]
+  }
+}

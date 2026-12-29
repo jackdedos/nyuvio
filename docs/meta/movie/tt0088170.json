@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "id": "tt0088170",
+    "type": "movie",
+    "name": "Star Trek III. En busca de Spock",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mv29MhfQRHvWFeTg0VwOKvBQlKg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hFXXFpqrD0tvZPhILN4uqtNZDpY.jpg",
+    "releaseInfo": "1984",
+    "description": "Tras la desaparición de Spock y la creación del planeta Génesis, la tripulación del Enterprise se dispone a localizar el cuerpo de su compañero, a petición del padre de éste.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0088170",
+    "trailers": [
+      {
+        "source": "xYW8kYTVm3A",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek III. En busca de Spock (Subtitulado)",
+        "description": "Aprende Klingon con STAR TREK (Masterclass subtitulada en español)"
+      },
+      {
+        "source": "-lX7KvBt_KE",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Star Trek III. En busca de Spock (Subtitulado) (2)",
+        "description": "Asi se hizo STAR TREK 3 : EN BUSCA DE SPOCK (Making Of subtitulado en español)"
+      },
+      {
+        "source": "4wzG1u4zStM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek III: The Search for Spock - Trailer"
+      },
+      {
+        "source": "KN1MnTZZ9Q8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Star Trek III: The Search for Spock (1984) Original Trailer [FHD]"
+      },
+      {
+        "source": "mkJ3--2K7yo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Star Trek III Search for Spock - Stealing the Enterprise 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xYW8kYTVm3A",
+        "title": "Making Of — Star Trek III. En busca de Spock (Subtitulado)",
+        "description": "Aprende Klingon con STAR TREK (Masterclass subtitulada en español)"
+      },
+      {
+        "ytId": "-lX7KvBt_KE",
+        "title": "Making Of — Star Trek III. En busca de Spock (Subtitulado) (2)",
+        "description": "Asi se hizo STAR TREK 3 : EN BUSCA DE SPOCK (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "4wzG1u4zStM",
+        "title": "Star Trek III: The Search for Spock - Trailer"
+      },
+      {
+        "ytId": "KN1MnTZZ9Q8",
+        "title": "Star Trek III: The Search for Spock (1984) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "mkJ3--2K7yo",
+        "title": "Star Trek III Search for Spock - Stealing the Enterprise 1080p"
+      }
+    ]
+  }
+}

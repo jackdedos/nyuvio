@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0082158",
+    "type": "movie",
+    "name": "Carros de fuego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pXgqJhGWRJJCzVfnsSRCDTvxyjL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nEeq7iQDbsj4qRt9E11PvQOWKvQ.jpg",
+    "releaseInfo": "1981",
+    "description": "En Gran Bretaña, 1920. Harold Abrahams y Eric Lidell estaban hechos para correr. No sólo una razón les llevaba a correr más rápido que ningún otro hombre, sus motivos eran tan diferentes como sus pasados. Cada uno tenía su propio Dios, sus propias creencias y su propio empuje hacia el triunfo. Dos jóvenes corredores de diferentes clases sociales que se entrenan con un mismo objetivo: competir en las Olimpiadas de París de 1924.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0082158",
+    "trailers": [
+      {
+        "source": "blfXoUwERvc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Carros de fuego",
+        "description": "Asi se hizo CARROS DE FUEGO (Making Of subtitulado en español)"
+      },
+      {
+        "source": "AawHrbzbuMI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Chariots of Fire - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "blfXoUwERvc",
+        "title": "Making Of — Carros de fuego",
+        "description": "Asi se hizo CARROS DE FUEGO (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "AawHrbzbuMI",
+        "title": "Chariots of Fire - Trailer"
+      }
+    ]
+  }
+}

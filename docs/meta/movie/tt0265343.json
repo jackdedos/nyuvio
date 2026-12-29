@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0265343",
+    "type": "movie",
+    "name": "La boda del monzón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pt1WHixIA2D85EYv30mDyFr4Om7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bEkGHeIZYtULSgEvyjIbGHnMqgf.jpg",
+    "releaseInfo": "2001",
+    "description": "Los preparativos de una elegante boda en Nueva Delhi, que durará cuatro días, reflejan los conflictos entre generaciones partidarias de seguir las tradiciones y otras defensoras de la modernidad. A Lalit Verma y a su mujer Pimmi la boda concertada de su hija les lleva casi al borde de un ataque de nervios y de la quiebra. Otras historias paralelas se desarrollan a medida que van llegando a la ciudad parientes procedentes de todo el mundo. El novio llega de Houston (Texas), donde trabaja como ingeniero, para conocer a la novia. La novia, por su parte, acepta el compromiso a regañadientes, pues está enamorada de un presentador de televisión. Los preparativos de la boda exigen contratar a un organizador profesional y el elegido será P.K. Dubey, que es un inteligente joven de clase media.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0265343",
+    "trailers": [
+      {
+        "source": "14g8BJjuXrg",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — La boda del monzón",
+        "description": "Asi se hizo LA BODA DEL MONZON (Making Of subtitulado en español)"
+      },
+      {
+        "source": "sjQjw-UyAX0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "14g8BJjuXrg",
+        "title": "Making Of — La boda del monzón",
+        "description": "Asi se hizo LA BODA DEL MONZON (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "sjQjw-UyAX0",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

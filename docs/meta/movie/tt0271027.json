@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0271027",
+    "type": "movie",
+    "name": "El beso del dragón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b973DsOwzqspcso9EPvHIdhfc6u.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/62ySrux6DMuV7eEXf48VFvjhGxZ.jpg",
+    "releaseInfo": "2001",
+    "description": "Liu Jian (Jet Li) es un experto agente del gobierno chino que llega a París desde Shanghai para desarrollar una delicada y ultrasecreta misión. Liu va a París para ayudar a Richard (Tchéky Karyo), un poco ortodoxo oficial de policía con un pequeño ejército a sus órdenes. La misión es un completo desastre, pues el hombre al que Liu ha de ayudar le traiciona. Liu se ve atrapado en una vasta y mortal conspiración: acusado de un asesinato que no ha cometido y perseguido en una ciudad que no conoce. Sin ningún lugar a dónde dirigirse, Liu se une a una chica americana llamada Jessica (Bridget Fonda), a quien Richard ha obligado a ejercer la prostitución. Mientras Jessica y Liu conspiran contra su taimado y cruel adversario que ha puesto ya en marcha sus respectivas trampas, Liu hace a Jessica una promesa que podría poner en peligro su carrera e incluso su vida.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0271027",
+    "trailers": [
+      {
+        "source": "Zl_rNgz-m3k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — El beso del dragón",
+        "description": "Asi se hizo EL BESO DEL DRAGON (Making Of subtitulado al español)"
+      },
+      {
+        "source": "pZUCr_vlO8Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Kiss of the Dragon (2001) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Zl_rNgz-m3k",
+        "title": "Making Of — El beso del dragón",
+        "description": "Asi se hizo EL BESO DEL DRAGON (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "pZUCr_vlO8Q",
+        "title": "Kiss of the Dragon (2001) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

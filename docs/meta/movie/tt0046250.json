@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0046250",
+    "type": "movie",
+    "name": "Vacaciones en Roma",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lZOF4rMqgeNR4IvrYRJzkoJp4d4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gzRISGjiDMj4xqYE9ES2KNIXxpo.jpg",
+    "releaseInfo": "1953",
+    "description": "Durante una visita a Roma, Ana, la joven princesa de un pequeño país centroeuropeo que detesta sus obligaciones y desea pasar inadvertida, se escapa de palacio para visitar la ciudad de incógnito. Así conoce a Joe, un periodista americano que busca una exclusiva y finge desconocer su verdadera identidad. La pareja vivirá entonces unas jornadas inolvidables.",
+    "genres": [
+      "Romance",
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0046250",
+    "trailers": [
+      {
+        "source": "LPQ-aa35Z7k",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Vacaciones en Roma",
+        "description": "Asi se hizo VACACIONES EN ROMA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "2vm2FdHg7Io",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "Rf-xYz2oi9s",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "70th Anniversary Spot"
+      },
+      {
+        "source": "4oHrxHqLdd8",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      },
+      {
+        "source": "Txo7AiiHid0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Vespa\" Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LPQ-aa35Z7k",
+        "title": "Making Of — Vacaciones en Roma",
+        "description": "Asi se hizo VACACIONES EN ROMA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "2vm2FdHg7Io",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "Rf-xYz2oi9s",
+        "title": "70th Anniversary Spot"
+      },
+      {
+        "ytId": "4oHrxHqLdd8",
+        "title": "Fathom Events Spot"
+      },
+      {
+        "ytId": "Txo7AiiHid0",
+        "title": "\"Vespa\" Clip"
+      }
+    ]
+  }
+}

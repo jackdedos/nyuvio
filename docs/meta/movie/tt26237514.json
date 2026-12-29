@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt26237514",
+    "type": "movie",
+    "name": "Bonhoeffer, El espía",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wpzmhElIGUglAaGtGQdKRsr4mCU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9ukAM3lAqx79HLs3Eqnb58IX6GW.jpg",
+    "releaseInfo": "2024",
+    "description": "Mientras el mundo se tambalea al borde de la aniquilación, Dietrich Bonhoeffer se une a un complot mortal para asesinar a Hitler, arriesgando su fe y su destino para salvar a millones de judíos del genocidio.",
+    "genres": [
+      "Historia",
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt26237514",
+    "trailers": [
+      {
+        "source": "Ngzj9iGmoBM",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Bonhoeffer, El espía (Entrevistas)",
+        "description": "Asi se hizo BONHOEFFER EL ESPIA (Entrevista subtitulada en español)"
+      },
+      {
+        "source": "w9qJlrURtgY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "BONHOEFFER, EL ESPÍA - Tráiler Oficial (ES)"
+      },
+      {
+        "source": "WZM90izJ8sI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "eK2sPrMlsQs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ngzj9iGmoBM",
+        "title": "Making Of — Bonhoeffer, El espía (Entrevistas)",
+        "description": "Asi se hizo BONHOEFFER EL ESPIA (Entrevista subtitulada en español)"
+      },
+      {
+        "ytId": "w9qJlrURtgY",
+        "title": "BONHOEFFER, EL ESPÍA - Tráiler Oficial (ES)"
+      },
+      {
+        "ytId": "WZM90izJ8sI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "eK2sPrMlsQs",
+        "title": "Official Teaser"
+      }
+    ]
+  }
+}

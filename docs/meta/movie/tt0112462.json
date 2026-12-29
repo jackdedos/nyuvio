@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "id": "tt0112462",
+    "type": "movie",
+    "name": "Batman Forever",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wg6BN76E9iIEtiawMJnCecY0zgY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/snlu32RmjldF9b068UURJg8sQtn.jpg",
+    "releaseInfo": "1995",
+    "description": "La ciudad de Gotham está amenazada de nuevo. Esta vez, se trata de una maligna pareja compuesta por Dos Caras y Enigma, que procurarán alterar la paz de sus conciudadanos y del mundo entero para siempre. Por este motivo, Bruce Wayne deberá enfundarse otra vez el traje de Batman y luchar contra ellos; pero esta vez no estará solo, ya que será acompañado por el joven Robin.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Fantasía"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0112462",
+    "trailers": [
+      {
+        "source": "xtUVucD0njY",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Batman Forever (Parte 1/4)",
+        "description": "Asi se hizo BATMAN FOREVER - Parte 1/4 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "z5cVXb-PAYA",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Batman Forever (Parte 2/4)",
+        "description": "Asi se hizo BATMAN FOREVER - Parte 2/4 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "ifjt2VoMV5o",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Batman Forever (Parte 3/4)",
+        "description": "Asi se hizo BATMAN FOREVER - Parte 3/4 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "GPbQPgRqV9g",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Batman Forever (Parte 4/4)",
+        "description": "Asi se hizo BATMAN FOREVER - Parte 4/4 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "BJFEcLNR9Ts",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Batman Forever (Doblado)",
+        "description": "Asi se hizo BATMAN FOREVER (Making Of con DOBLAJE en español)"
+      },
+      {
+        "source": "4gHqW1oPIkA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Batman forever"
+      },
+      {
+        "source": "suOgRZflPtk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 1"
+      },
+      {
+        "source": "iKKEK8qb8nk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "59WkEpKT9WA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Opening Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xtUVucD0njY",
+        "title": "Making Of — Batman Forever (Parte 1/4)",
+        "description": "Asi se hizo BATMAN FOREVER - Parte 1/4 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "z5cVXb-PAYA",
+        "title": "Making Of — Batman Forever (Parte 2/4)",
+        "description": "Asi se hizo BATMAN FOREVER - Parte 2/4 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "ifjt2VoMV5o",
+        "title": "Making Of — Batman Forever (Parte 3/4)",
+        "description": "Asi se hizo BATMAN FOREVER - Parte 3/4 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "GPbQPgRqV9g",
+        "title": "Making Of — Batman Forever (Parte 4/4)",
+        "description": "Asi se hizo BATMAN FOREVER - Parte 4/4 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "BJFEcLNR9Ts",
+        "title": "Making Of — Batman Forever (Doblado)",
+        "description": "Asi se hizo BATMAN FOREVER (Making Of con DOBLAJE en español)"
+      },
+      {
+        "ytId": "4gHqW1oPIkA",
+        "title": "TRAILER Batman forever"
+      },
+      {
+        "ytId": "suOgRZflPtk",
+        "title": "Trailer 1"
+      },
+      {
+        "ytId": "iKKEK8qb8nk",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "59WkEpKT9WA",
+        "title": "Opening Scene"
+      }
+    ]
+  }
+}

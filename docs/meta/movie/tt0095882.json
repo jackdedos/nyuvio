@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0095882",
+    "type": "movie",
+    "name": "Loca academia de policía 5: Operación Miami Beach",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9S73LkNaNdku4lJ7aPTqeA8W96B.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qUYNcbiYkRehth3xnxqHv7NKJ0H.jpg",
+    "releaseInfo": "1988",
+    "description": "El viejo capitán Lassard, el jefe de la academia de policía, vuela a Miami para recibir un galardón. Con él también viaja el cínico capitán Harris, que desea ocupar su puesto. Harris quiere ocupar un buen sitio durante el evento, delante de toda la jerarquía policial. Al llegar al aeropuerto, Lassard confunde su bolsa de viaje...",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt0095882",
+    "trailers": [
+      {
+        "source": "T2NUmw_42RQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Loca academia de policía 5: Operación Miami Beach",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 5 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "arQAsNE4fcI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Police Academy 5: Assignment: Miami Beach (1988) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "T2NUmw_42RQ",
+        "title": "Making Of — Loca academia de policía 5: Operación Miami Beach",
+        "description": "Asi se hizo LOCA ACADEMIA DE POLICIA 5 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "arQAsNE4fcI",
+        "title": "Police Academy 5: Assignment: Miami Beach (1988) - Trailer"
+      }
+    ]
+  }
+}

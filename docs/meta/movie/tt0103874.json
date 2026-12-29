@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "tt0103874",
+    "type": "movie",
+    "name": "Drácula de Bram Stoker",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3D4UhX6dzfBTHdVWkgjadcl8YkW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fGuhbAlDpvmNuC0vkz1vsIzYwsq.jpg",
+    "releaseInfo": "1992",
+    "description": "Antes de convertirse en vampiro, el conde Drácula era el príncipe Vlad, quien tras conocer la muerte de su prometida, vendió su alma al diablo. Cuatro siglos después, en Londres, encuentra a Mina, reencarnación de su amor perdido.",
+    "genres": [
+      "Romance",
+      "Terror"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0103874",
+    "trailers": [
+      {
+        "source": "AX1ck_4ONMI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Drácula de Bram Stoker (Parte 1/2)",
+        "description": "Asi se hizo DRACULA de BRAM STOKER - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "4oFU_5EV1D8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Drácula de Bram Stoker (Parte 2/2)",
+        "description": "Asi se hizo DRACULA de BRAM STOKER - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "source": "cFSb5sQ0RTY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER DRACULA de Bram Stoker"
+      },
+      {
+        "source": "2sqntKpYGqs",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Fathom Events Spot"
+      },
+      {
+        "source": "k1pLzUEZmOA",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "30th Anniversary Official Trailer"
+      },
+      {
+        "source": "CjgwUB1CXek",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AX1ck_4ONMI",
+        "title": "Making Of — Drácula de Bram Stoker (Parte 1/2)",
+        "description": "Asi se hizo DRACULA de BRAM STOKER - Parte 1/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "4oFU_5EV1D8",
+        "title": "Making Of — Drácula de Bram Stoker (Parte 2/2)",
+        "description": "Asi se hizo DRACULA de BRAM STOKER - Parte 2/2 (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "cFSb5sQ0RTY",
+        "title": "TRAILER DRACULA de Bram Stoker"
+      },
+      {
+        "ytId": "2sqntKpYGqs",
+        "title": "Fathom Events Spot"
+      },
+      {
+        "ytId": "k1pLzUEZmOA",
+        "title": "30th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "CjgwUB1CXek",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

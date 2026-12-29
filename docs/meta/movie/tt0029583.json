@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0029583",
+    "type": "movie",
+    "name": "Blancanieves y los siete enanitos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b2ZPP3bZqDOzqTHr1TlFIFPWP48.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4yWayBvwl9gHXaWrDrAslxjL7mh.jpg",
+    "releaseInfo": "1938",
+    "description": "La malvada madrastra de la princesa Blancanieves decide deshacerse de ella porque no puede soportar que la belleza de la joven sea superior a la de ella. Sin embargo, Blancanieves consigue salvarse y se refugia en la cabaña de los siete enanitos. A pesar de todo, su cruel madrastra consigue encontrarla y la envenena con una manzana. Pero la princesa no está muerta, sólo dormida, a la espera de que un príncipe azul la rescate.",
+    "genres": [
+      "Fantasía",
+      "Animación",
+      "Familia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0029583",
+    "trailers": [
+      {
+        "source": "O2KAha-kGVc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Blancanieves y los siete enanitos",
+        "description": "Asi se hizo BLANCANIEVES Y LOS 7 ENANITOS (en español) PRESENTADO por ANGELA LANSBURY"
+      },
+      {
+        "source": "CcWD5hI44WI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Snow White and the Seven Dwarfs - 1937 Original Theatrical Trailer"
+      },
+      {
+        "source": "irhNvQuMmBA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Blancanieves y los siete enanitos - Trailer Oficial del DVD y Blu Ray en Español"
+      },
+      {
+        "source": "ZZ38rMz9U14",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Snow White and the Seven Dwarfs - 1937 Theatrical Trailer"
+      },
+      {
+        "source": "P4YE-s_8L1Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Snow White and the Seven Dwarfs - 2009 Diamond Edition Blu-ray Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "O2KAha-kGVc",
+        "title": "Making Of — Blancanieves y los siete enanitos",
+        "description": "Asi se hizo BLANCANIEVES Y LOS 7 ENANITOS (en español) PRESENTADO por ANGELA LANSBURY"
+      },
+      {
+        "ytId": "CcWD5hI44WI",
+        "title": "Snow White and the Seven Dwarfs - 1937 Original Theatrical Trailer"
+      },
+      {
+        "ytId": "irhNvQuMmBA",
+        "title": "Blancanieves y los siete enanitos - Trailer Oficial del DVD y Blu Ray en Español"
+      },
+      {
+        "ytId": "ZZ38rMz9U14",
+        "title": "Snow White and the Seven Dwarfs - 1937 Theatrical Trailer"
+      },
+      {
+        "ytId": "P4YE-s_8L1Q",
+        "title": "Snow White and the Seven Dwarfs - 2009 Diamond Edition Blu-ray Trailer"
+      }
+    ]
+  }
+}

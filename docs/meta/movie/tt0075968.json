@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0075968",
+    "type": "movie",
+    "name": "Los duelistas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/soq68JlliY5PvP2zTXzX5DWYVwV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xyVURBvbRIzsGJlD0h8vybkXjLs.jpg",
+    "releaseInfo": "1977",
+    "description": "Guerras napoleónicas (principios del XIX). El teniente de húsares del ejército napoleónico Armand Dhubert recibe la orden de arrestar al teniente Ferand por haber participado en un duelo. Ferand, encolerizado, se enfrenta con Dhubert, lo que provocará un nuevo duelo, esta vez entre ellos dos.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0075968",
+    "trailers": [
+      {
+        "source": "XUWBXaX1cas",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Los duelistas",
+        "description": "Asi se hizo LOS DUELISTAS de Ridley Scott (Making Of subtitulado en español)"
+      },
+      {
+        "source": "-yjl7u0Afqg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Duellists (1977) - Trailer HD 1080p"
+      },
+      {
+        "source": "y3hVuwo0B-U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Howard Blake - The Duellists (1977)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XUWBXaX1cas",
+        "title": "Making Of — Los duelistas",
+        "description": "Asi se hizo LOS DUELISTAS de Ridley Scott (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "-yjl7u0Afqg",
+        "title": "The Duellists (1977) - Trailer HD 1080p"
+      },
+      {
+        "ytId": "y3hVuwo0B-U",
+        "title": "Howard Blake - The Duellists (1977)"
+      }
+    ]
+  }
+}

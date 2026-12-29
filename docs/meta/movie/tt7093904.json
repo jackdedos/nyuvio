@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "id": "tt7093904",
+    "type": "movie",
+    "name": "Guardiana de dragones (Dragonkeeper)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rgBHNpiLZMPzFHyTJruQQ3IT7Lp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h9YlRHAZWOWtGonllmj6JJg1FrE.jpg",
+    "releaseInfo": "2024",
+    "description": "Son tiempos oscuros en la China imperial. Los dragones, antaño amigos y sabios aliados de los hombres, han sido perseguidos durante años y encerrados en mazmorras. En una remota fortaleza en las montañas, una niña ayuda a escapar al último de los dragones y se une a él en una apasionante misión para recuperar el tesoro más preciado: El último huevo de dragón, robado por un malvado hechicero que quiere explotar su potencial mágico para alcanzar la inmortalidad. Adaptación de la primera de las seis novelas de la saga literaria homónima de Carole Wilkins.",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt7093904",
+    "trailers": [
+      {
+        "source": "t9Upq7AWa58",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Guardiana de dragones (Dragonkeeper) (Entrevistas)",
+        "description": "Asi se hizo GUARDIANA DE DRAGONES (Entrevistas en español)"
+      },
+      {
+        "source": "hgGUtyFQv0c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "GUARDIANA DE DRAGONES (Dragonkeeper) - Tráiler oficial"
+      },
+      {
+        "source": "p39fu7weGBQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "64V_Drr_3v0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "t9Upq7AWa58",
+        "title": "Making Of — Guardiana de dragones (Dragonkeeper) (Entrevistas)",
+        "description": "Asi se hizo GUARDIANA DE DRAGONES (Entrevistas en español)"
+      },
+      {
+        "ytId": "hgGUtyFQv0c",
+        "title": "GUARDIANA DE DRAGONES (Dragonkeeper) - Tráiler oficial"
+      },
+      {
+        "ytId": "p39fu7weGBQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "64V_Drr_3v0",
+        "title": "Official US Trailer"
+      }
+    ]
+  }
+}

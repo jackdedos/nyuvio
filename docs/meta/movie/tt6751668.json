@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt6751668",
+    "type": "movie",
+    "name": "Parásitos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4N55tgxDW0RRATyrZHbx0q9HUKv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+    "releaseInfo": "2019",
+    "description": "Tanto Gi Taek (Song Kang-ho) como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo (Choi Woo-sik), empieza a dar clases particulares en casa de Park (Lee Seon-gyun), las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados imprevisibles.",
+    "genres": [
+      "Comedia",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt6751668",
+    "trailers": [
+      {
+        "source": "Kt_IBJfKetI",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Parásitos",
+        "description": "Asi se hizo PARASITOS (2019) (Making Of subtitulado al español)"
+      },
+      {
+        "source": "-PtU49Aol00",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Parásitos - Tráiler oficial español"
+      },
+      {
+        "source": "mwoy1GqLIP4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "PARÁSITOS - tráiler VOSE"
+      },
+      {
+        "source": "bM9QabAojCg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "B&W Version Official Australian Trailer [Subtitled]"
+      },
+      {
+        "source": "PhPROyE0OaM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer 2 [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Kt_IBJfKetI",
+        "title": "Making Of — Parásitos",
+        "description": "Asi se hizo PARASITOS (2019) (Making Of subtitulado al español)"
+      },
+      {
+        "ytId": "-PtU49Aol00",
+        "title": "Parásitos - Tráiler oficial español"
+      },
+      {
+        "ytId": "mwoy1GqLIP4",
+        "title": "PARÁSITOS - tráiler VOSE"
+      },
+      {
+        "ytId": "bM9QabAojCg",
+        "title": "B&W Version Official Australian Trailer [Subtitled]"
+      },
+      {
+        "ytId": "PhPROyE0OaM",
+        "title": "Official US Trailer 2 [Subtitled]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt1413492",
+    "type": "movie",
+    "name": "12 valientes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/utfeX5FvjmCjV6Y1UW4w8AudXfY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x5EUEv1N9g4BCX9GQXKvv3nqMVo.jpg",
+    "releaseInfo": "2018",
+    "description": "Un equipo de fuerzas especiales de la CIA es enviado a Afganistán tras los atentados del 11-S para desmantelar a los talibanes. Tras conseguir introducirse en secreto en el país, deben perseguir cabalgando a sus enemigos por el montañoso terreno e intentar capturar a Mazar-i-Sharif. Pero pronto se ven sobrepasados en número y envueltos en una peligrosa situación, con sus vidas corriendo un grave peligro.",
+    "genres": [
+      "Bélica",
+      "Acción",
+      "Historia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt1413492",
+    "trailers": [
+      {
+        "source": "oXytBxpDXLQ",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 12 valientes (Parte 1/2)",
+        "description": "Asi se hizo 12 VALIENTES - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "N3e5Psb-AY8",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — 12 valientes (Parte 2/2)",
+        "description": "Asi se hizo 12 VALIENTES - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "source": "-onpMWUtKrk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "12 VALIENTES - Tráiler - Estreno 4 de mayo"
+      },
+      {
+        "source": "JBRjhufjO-8",
+        "type": "Clip",
+        "lang": "es",
+        "name": "12 VALIENTES - Clip \"Vamos a aliarnos con alguien del que no sabemos nada\" - Estreno 4 de mayo"
+      },
+      {
+        "source": "2Xj-E4WozQM",
+        "type": "Clip",
+        "lang": "es",
+        "name": "12 VALIENTES - Clip \"¿Es un simulacro?\" - Estreno 4 de mayo"
+      },
+      {
+        "source": "Q6Ktjib-Wv4",
+        "type": "Clip",
+        "lang": "es",
+        "name": "12 VALIENTES - Clip \"Ya tenemos capitán, señor\" - Estreno 4 de mayo"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oXytBxpDXLQ",
+        "title": "Making Of — 12 valientes (Parte 1/2)",
+        "description": "Asi se hizo 12 VALIENTES - Parte 1/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "N3e5Psb-AY8",
+        "title": "Making Of — 12 valientes (Parte 2/2)",
+        "description": "Asi se hizo 12 VALIENTES - Parte 2/2 (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "-onpMWUtKrk",
+        "title": "12 VALIENTES - Tráiler - Estreno 4 de mayo"
+      },
+      {
+        "ytId": "JBRjhufjO-8",
+        "title": "12 VALIENTES - Clip \"Vamos a aliarnos con alguien del que no sabemos nada\" - Estreno 4 de mayo"
+      },
+      {
+        "ytId": "2Xj-E4WozQM",
+        "title": "12 VALIENTES - Clip \"¿Es un simulacro?\" - Estreno 4 de mayo"
+      },
+      {
+        "ytId": "Q6Ktjib-Wv4",
+        "title": "12 VALIENTES - Clip \"Ya tenemos capitán, señor\" - Estreno 4 de mayo"
+      }
+    ]
+  }
+}

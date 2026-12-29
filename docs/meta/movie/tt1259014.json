@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "tt1259014",
+    "type": "movie",
+    "name": "Mesrine Parte 1. Instinto de muerte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/upLFI8XANXVqeFoH4ma2zWMHLEm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nnSjkUOJGfKTy4bnVPsbl4pyL0x.jpg",
+    "releaseInfo": "2008",
+    "description": "La vida del gángster Jacques Mesrine, conocido como “el hombre de las mil caras”, verídica leyenda de la criminología francesa. Jaques Mesrine es un joven soldado en Argelia que ha ido perdiendo parte de sus escrúpulos tras ser partícipe de los brutales medios que el ejército francés empleaba en los interrogatorios. Al regresar a Francia y a la casa de sus padres, la adaptación a la vida cotidiana se le hace difícil y con la ayuda de un amigo suyo se inicia en pequeños trabajos ilegales.",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1259014",
+    "trailers": [
+      {
+        "source": "syLrF80D8No",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Mesrine Parte 1. Instinto de muerte",
+        "description": "Asi se hizo MESRINE PARTE I (Making Of subtitulado en español)"
+      },
+      {
+        "source": "q--JJ6R14Hk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mesrine Parte 1. Instinto De Muerte (VE) - Tráiler"
+      },
+      {
+        "source": "n0O-P4bSWfM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Public Enemy: Part One / Mesrine : L'instinct de mort (2009) - Trailer International"
+      },
+      {
+        "source": "W3_3FKPRoLM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mesrine: Killer Instinct Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "syLrF80D8No",
+        "title": "Making Of — Mesrine Parte 1. Instinto de muerte",
+        "description": "Asi se hizo MESRINE PARTE I (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "q--JJ6R14Hk",
+        "title": "Mesrine Parte 1. Instinto De Muerte (VE) - Tráiler"
+      },
+      {
+        "ytId": "n0O-P4bSWfM",
+        "title": "Public Enemy: Part One / Mesrine : L'instinct de mort (2009) - Trailer International"
+      },
+      {
+        "ytId": "W3_3FKPRoLM",
+        "title": "Mesrine: Killer Instinct Trailer"
+      }
+    ]
+  }
+}

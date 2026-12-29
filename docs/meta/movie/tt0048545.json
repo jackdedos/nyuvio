@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0048545",
+    "type": "movie",
+    "name": "Rebelde sin causa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eGFnAAtyeLyHRGIfSfP1btWkK33.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9EH3OSdW2ILqG665Y0vbiz4Sd2x.jpg",
+    "releaseInfo": "1955",
+    "description": "Tres jóvenes, Jim Stark, Judy y Platón, coinciden en una comisaría. Cada uno está allí por un motivo distinto: Jim está borracho, Judy se ha escapado de su casa y Platón acababa de matar a tiros a unos cachorros. El inspector Ray descubre que los tres mantienen una relación conflictiva con sus familias. A Jim y a Judy los van a recoger sus padres, pero Platón, hijo de una pareja divorciada, tiene que conformarse con la visita de la criada negra que vive con él.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0048545",
+    "trailers": [
+      {
+        "source": "7W9FntltnTc",
+        "type": "Making Of",
+        "lang": "es",
+        "name": "Making Of — Rebelde sin causa",
+        "description": "Asi se hizo REBELDE SIN CAUSA (Making Of subtitulado en español)"
+      },
+      {
+        "source": "HWHH5TwEwtI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "wXRgAXU1-T4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "iHx81KiFTls",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM Fathom Events Spot"
+      },
+      {
+        "source": "-wb_nZxEQiM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jim Stark Gets Into a Knife Fight at the Griffith Observatory | Rebel Without a Cause (1955) | TCM"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "7W9FntltnTc",
+        "title": "Making Of — Rebelde sin causa",
+        "description": "Asi se hizo REBELDE SIN CAUSA (Making Of subtitulado en español)"
+      },
+      {
+        "ytId": "HWHH5TwEwtI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "wXRgAXU1-T4",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "iHx81KiFTls",
+        "title": "TCM Fathom Events Spot"
+      },
+      {
+        "ytId": "-wb_nZxEQiM",
+        "title": "Jim Stark Gets Into a Knife Fight at the Griffith Observatory | Rebel Without a Cause (1955) | TCM"
+      }
+    ]
+  }
+}
