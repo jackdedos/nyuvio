@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0078797",
+    "type": "movie",
+    "name": "Arrebato",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hsG18cvuzcQXpdPCQY7gYG4hqVX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/i9aUSqk1eaxFYfBvsRm3G6kBCnv.jpg",
+    "releaseInfo": "1980",
+    "description": "Año 35\n\nJosé Sirgado es un director de cine de bajo presupuesto cuya adicción a la heroína distorsiona su perspectiva del mundo real. Aunque es un individuo depresivo e inestable, su ánimo mejora al recibir las misteriosas películas de Pedro, con el que comparte su pasión por el cine.",
+    "genres": [
+      "Drama",
+      "Fantasía",
+      "Terror"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0078797",
+    "trailers": [
+      {
+        "source": "xzea0XJaaX0",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Arrebato",
+        "description": "Análisis 'Arrebato' | TARDE DE PERROS S01_E06"
+      },
+      {
+        "source": "YSVYHlkelC4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "THr0r_mHXKU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xzea0XJaaX0",
+        "title": "Tarde de perros — Arrebato",
+        "description": "Análisis 'Arrebato' | TARDE DE PERROS S01_E06"
+      },
+      {
+        "ytId": "YSVYHlkelC4",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "THr0r_mHXKU",
+        "title": "4K Restoration Trailer"
+      }
+    ]
+  }
+}

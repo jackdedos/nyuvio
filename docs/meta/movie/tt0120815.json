@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0120815",
+    "type": "movie",
+    "name": "Salvar al soldado Ryan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dcKfD8xWf8XnS3tHVp7v331wdNT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
+    "releaseInfo": "1998",
+    "description": "Segunda Guerra Mundial, 1944. Tras el desembarco de los Aliados en Normandía, a un grupo de soldados americanos se le encomienda una peligrosa misión: poner a salvo al soldado James Ryan. Los hombres de la patrulla del capitán John Miller deben arriesgar sus vidas para encontrar a este soldado, cuyos tres hermanos han muerto en la guerra. Lo único que se sabe del soldado Ryan es que se lanzó con su escuadrón de paracaidistas detrás de las líneas enemigas.",
+    "genres": [
+      "Bélica",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0120815",
+    "trailers": [
+      {
+        "source": "P3MQs1e4d-E",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Salvar al soldado Ryan",
+        "description": "TARDE DE PERROS T4 E1 | SALVAR AL SOLDADO RYAN de Steven Spielberg (Saving Private Ryan)"
+      },
+      {
+        "source": "RYExstiQlLc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Saving Private Ryan - Trailer"
+      },
+      {
+        "source": "x3wsoR3UyKM",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "25th Anniversary Spot"
+      },
+      {
+        "source": "Y3cepVfK-6I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "“Who's In Charge” Clip"
+      },
+      {
+        "source": "y4SA9yUDgW8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Saving Private Ryan (1998) Theatrical Trailer [5.1] [4K] [FTD-1282]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "P3MQs1e4d-E",
+        "title": "Tarde de perros — Salvar al soldado Ryan",
+        "description": "TARDE DE PERROS T4 E1 | SALVAR AL SOLDADO RYAN de Steven Spielberg (Saving Private Ryan)"
+      },
+      {
+        "ytId": "RYExstiQlLc",
+        "title": "Saving Private Ryan - Trailer"
+      },
+      {
+        "ytId": "x3wsoR3UyKM",
+        "title": "25th Anniversary Spot"
+      },
+      {
+        "ytId": "Y3cepVfK-6I",
+        "title": "“Who's In Charge” Clip"
+      },
+      {
+        "ytId": "y4SA9yUDgW8",
+        "title": "Saving Private Ryan (1998) Theatrical Trailer [5.1] [4K] [FTD-1282]"
+      }
+    ]
+  }
+}

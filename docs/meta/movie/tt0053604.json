@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0053604",
+    "type": "movie",
+    "name": "El apartamento",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2kJMgHi8vNY8a0UJiBU3HEyiqOa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+    "releaseInfo": "1960",
+    "description": "C.C. Baxter es un modesto pero ambicioso empleado de una compañía de seguros de Manhattan. Está soltero y vive solo en un discreto apartamento que presta ocasionalmente a sus superiores para sus citas amorosas. Tiene la esperanza de que estos favores le sirvan para mejorar su posición en la empresa. Pero la situación cambia cuando se enamora de una ascensorista que resulta ser la amante de uno de los jefes que usan su apartamento.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0053604",
+    "trailers": [
+      {
+        "source": "tYvqQg7P9Bs",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El apartamento",
+        "description": "Análisis 'El apartamento' ('The Apartment') de Billy Wilder | TARDE DE PERROS S02_E03"
+      },
+      {
+        "source": "ekDkUUPSWuY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Arrow Trailer"
+      },
+      {
+        "source": "isjfwA0B5xQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration | Official Trailer"
+      },
+      {
+        "source": "OcslkrBMLGc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "cktAgwbtbxw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Office Christmas Party Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tYvqQg7P9Bs",
+        "title": "Tarde de perros — El apartamento",
+        "description": "Análisis 'El apartamento' ('The Apartment') de Billy Wilder | TARDE DE PERROS S02_E03"
+      },
+      {
+        "ytId": "ekDkUUPSWuY",
+        "title": "Official Arrow Trailer"
+      },
+      {
+        "ytId": "isjfwA0B5xQ",
+        "title": "4K Restoration | Official Trailer"
+      },
+      {
+        "ytId": "OcslkrBMLGc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "cktAgwbtbxw",
+        "title": "Office Christmas Party Scene"
+      }
+    ]
+  }
+}

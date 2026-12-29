@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0070040",
+    "type": "movie",
+    "name": "El espíritu de la colmena",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ueefcFKn9qoAQqjSWY6H9xjjLU2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4vbL72K9uVaMLhnvmdg1So7kqex.jpg",
+    "releaseInfo": "1973",
+    "description": "Ocurrió en un pueblo castellano a mediados de los años cuarenta, es decir, en plena postguerra. Un domingo, Isabel y Ana, dos hermanas de ocho y seis años respectivamente, vieron la película \"El Doctor Frankenstein\". A la pequeña le causó tal impresión que no dejaba de hacer preguntas sobre el monstruo a su hermana mayor. Cierto día, la familia se dio cuenta de que Ana había desaparecido de la casa. Y mientras todo el pueblo la buscaba, ella consiguió ver a Frankenstein reflejado en las aguas del río por la luz de la luna. Y desde entonces lo sigue invocando",
+    "genres": [
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0070040",
+    "trailers": [
+      {
+        "source": "H440L-IJkN0",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El espíritu de la colmena",
+        "description": "TARDE DE PERROS T4 E10 | EL ESPÍRITU DE LA COLMENA de Víctor Erice"
+      },
+      {
+        "source": "aqvpMJNlqxE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer for Spirit of the Beehive"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "H440L-IJkN0",
+        "title": "Tarde de perros — El espíritu de la colmena",
+        "description": "TARDE DE PERROS T4 E10 | EL ESPÍRITU DE LA COLMENA de Víctor Erice"
+      },
+      {
+        "ytId": "aqvpMJNlqxE",
+        "title": "Trailer for Spirit of the Beehive"
+      }
+    ]
+  }
+}

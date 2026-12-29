@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0087909",
+    "type": "movie",
+    "name": "Phenomena",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dhk14s8ogQkbf6re3HLKV2UBHjx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wUZYXiPwHrHY4BKulqLZYru4Qee.jpg",
+    "releaseInfo": "1985",
+    "description": "Jennifer Corvino, hija de un famoso actor de Hollywood, llega a la Academia Richard Wagner, un internado para jovencitas situado en las montañas que rodean Zurich, en Suiza. Al tiempo de su ingreso, se empiezan a suceder en la zona una serie de brutales asesinatos cometidos por un anónimo psicópata, con especial preferencia por las núbiles alumnas del exclusivo colegio. Jennifer, que tiene los dones paranormales de la telequinesia y la telepatía, intentará desenmascarar al sádico que aterroriza a sus compañeras y descubrir qué terrible secreto encierran los muros de aquella institución.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0087909",
+    "trailers": [
+      {
+        "source": "56BlWOUPpUQ",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Phenomena",
+        "description": "TARDE DE PERROS T4 E8 | PHENOMENA de Dario Argento"
+      },
+      {
+        "source": "Rl6qEjMoRGk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "US Original Theatrical Trailer"
+      },
+      {
+        "source": "FzvVKzrRT1k",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original Trailer [Subtitled]"
+      },
+      {
+        "source": "upUJetCHYFc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "MyUOj6DNw5s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Phenomena (1985) US Theatrical Trailer | DISCAPE Film Database"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "56BlWOUPpUQ",
+        "title": "Tarde de perros — Phenomena",
+        "description": "TARDE DE PERROS T4 E8 | PHENOMENA de Dario Argento"
+      },
+      {
+        "ytId": "Rl6qEjMoRGk",
+        "title": "US Original Theatrical Trailer"
+      },
+      {
+        "ytId": "FzvVKzrRT1k",
+        "title": "Original Trailer [Subtitled]"
+      },
+      {
+        "ytId": "upUJetCHYFc",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "MyUOj6DNw5s",
+        "title": "Phenomena (1985) US Theatrical Trailer | DISCAPE Film Database"
+      }
+    ]
+  }
+}

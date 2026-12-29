@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0053168",
+    "type": "movie",
+    "name": "Pickpocket",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8fQelCr8NrGj0lQjTecm48tHaMc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5ApVROxPul7vu9NiB2DJWqlA3kE.jpg",
+    "releaseInfo": "1959",
+    "description": "Michel es un carterista que no roba por necesidad como tampoco lo hace por vicio, no es cleptómano, roba para darse a sí mismo un valor, porque el robo es el medio de expresar sus sentimientos.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0053168",
+    "trailers": [
+      {
+        "source": "WBylyy9AiVE",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Pickpocket",
+        "description": "Análisis 'Pickpocket' | TARDE DE PERROS S01_E09"
+      },
+      {
+        "source": "TyCTOHA4ejA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2022 Re-Release Trailer"
+      },
+      {
+        "source": "CCZhSPwIZEg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pickpocket (1959) trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WBylyy9AiVE",
+        "title": "Tarde de perros — Pickpocket",
+        "description": "Análisis 'Pickpocket' | TARDE DE PERROS S01_E09"
+      },
+      {
+        "ytId": "TyCTOHA4ejA",
+        "title": "2022 Re-Release Trailer"
+      },
+      {
+        "ytId": "CCZhSPwIZEg",
+        "title": "Pickpocket (1959) trailer"
+      }
+    ]
+  }
+}

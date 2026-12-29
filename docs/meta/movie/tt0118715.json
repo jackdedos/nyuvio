@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0118715",
+    "type": "movie",
+    "name": "El gran Lebowski",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/EJFkJD9BH400jfzKz3W5xLYHQa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lpTXHNKCozJgfUQZZJ1Xn3LKpIS.jpg",
+    "releaseInfo": "1998",
+    "description": "Año 91\n\nEl Nota es un hombre fracasado y en paro que un día es confundido con otra persona con su mismo nombre. Dos matones irrumpen en su apartamento y destrozan su alfombra creyendo que están ante Jeff Lebowski un millonario de Pasadena. El primer error de El Nota es visitar a su opulento tocayo con la esperanza de que le reponga su vieja alfombra.Sin embargo, nuestro reticente héroe y su compinche Water se ven atrapados en un thriller con toques humorísticos muy al estilo de los hermanos Coen donde se mezclan la extorsión, la traición, la decepción, el chantaje, el sexo y las drogas.",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0118715",
+    "trailers": [
+      {
+        "source": "FiwRxtMglJ4",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El gran Lebowski",
+        "description": "Análisis 'El gran Lebowski' ('The Big Lebowski') de Joel y Ethan Coen | TARDE DE PERROS S02_E08"
+      },
+      {
+        "source": "GiwMMziJdqg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Park Circus Official Trailer"
+      },
+      {
+        "source": "3QY0ckqBgDw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blu-ray Trailer"
+      },
+      {
+        "source": "VgSqm8-wXWA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "DVD Trailer"
+      },
+      {
+        "source": "cd-go0oBF4Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FiwRxtMglJ4",
+        "title": "Tarde de perros — El gran Lebowski",
+        "description": "Análisis 'El gran Lebowski' ('The Big Lebowski') de Joel y Ethan Coen | TARDE DE PERROS S02_E08"
+      },
+      {
+        "ytId": "GiwMMziJdqg",
+        "title": "Park Circus Official Trailer"
+      },
+      {
+        "ytId": "3QY0ckqBgDw",
+        "title": "Blu-ray Trailer"
+      },
+      {
+        "ytId": "VgSqm8-wXWA",
+        "title": "DVD Trailer"
+      },
+      {
+        "ytId": "cd-go0oBF4Y",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

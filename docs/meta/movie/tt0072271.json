@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0072271",
+    "type": "movie",
+    "name": "La matanza de Texas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dDuWWq9VpBK0PFCDytlBpZhV6ca.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wvBx1Q1FcQE1BPLfBbgA3y9aaS1.jpg",
+    "releaseInfo": "1974",
+    "description": "Cinco adolescentes visitan la tumba, supuestamente profanada, del abuelo de uno de ellos. Cuando llegan al lugar, donde hay un siniestro matadero, toman una deliciosa carne en una gasolinera. A partir de ese momento, los jóvenes vivirán la peor pesadilla de toda su vida.",
+    "genres": [
+      "Terror"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0072271",
+    "trailers": [
+      {
+        "source": "LEdiqxlBCVY",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — La matanza de Texas",
+        "description": "Análisis 'La matanza de Texas' de Tobe Hooper | TARDE DE PERROS S03_E03"
+      },
+      {
+        "source": "iSxFeBdcqeE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "50th Anniversary | Official Trailer"
+      },
+      {
+        "source": "BKn9QIaMgtQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "UW8kgkemANo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-release Trailer"
+      },
+      {
+        "source": "cBFqDxMSbEM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Theatrical Trailer #2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LEdiqxlBCVY",
+        "title": "Tarde de perros — La matanza de Texas",
+        "description": "Análisis 'La matanza de Texas' de Tobe Hooper | TARDE DE PERROS S03_E03"
+      },
+      {
+        "ytId": "iSxFeBdcqeE",
+        "title": "50th Anniversary | Official Trailer"
+      },
+      {
+        "ytId": "BKn9QIaMgtQ",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "UW8kgkemANo",
+        "title": "Re-release Trailer"
+      },
+      {
+        "ytId": "cBFqDxMSbEM",
+        "title": "Official Theatrical Trailer #2"
+      }
+    ]
+  }
+}

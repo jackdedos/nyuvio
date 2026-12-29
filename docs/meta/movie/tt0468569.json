@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0468569",
+    "type": "movie",
+    "name": "El caballero oscuro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8QDQExnfNFOtabLDKqfDQuHDsIg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+    "releaseInfo": "2008",
+    "description": "Batman/Bruce Wayne regresa para continuar su guerra contra el crimen. Con la ayuda del teniente Jim Gordon y del Fiscal del Distrito Harvey Dent, Batman se propone destruir el crimen organizado en la ciudad de Gotham. El triunvirato demuestra su eficacia, pero, de repente, aparece Joker, un nuevo criminal que desencadena el caos y tiene aterrados a los ciudadanos.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt0468569",
+    "trailers": [
+      {
+        "source": "BVhDbaNJdNM",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El caballero oscuro",
+        "description": "Análisis 'El caballero oscuro' ('The Dark Knight') de Christopher Nolan | TARDE DE PERROS S02_E09"
+      },
+      {
+        "source": "_PZpmTj1Q8Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "LDG9bisJEaI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "jXAYAN6jO5k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 3"
+      },
+      {
+        "source": "TQfATDZY5Y4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BVhDbaNJdNM",
+        "title": "Tarde de perros — El caballero oscuro",
+        "description": "Análisis 'El caballero oscuro' ('The Dark Knight') de Christopher Nolan | TARDE DE PERROS S02_E09"
+      },
+      {
+        "ytId": "_PZpmTj1Q8Q",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "LDG9bisJEaI",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "jXAYAN6jO5k",
+        "title": "Official Trailer 3"
+      },
+      {
+        "ytId": "TQfATDZY5Y4",
+        "title": "Official Trailer 2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0072890",
+    "type": "movie",
+    "name": "Tarde de perros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ctcUXNlnddo9ndUK0w7w6CZQpig.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m10uqk0HI5JcITAbxNJIIiGA8HP.jpg",
+    "releaseInfo": "1975",
+    "description": "Año 62\n\nUnos delincuentes de poca monta deciden atracar la sucursal de un banco de Brooklyn. Sin embargo, debido a su inexperiencia, el robo, que había sido planeado para ser ejecutado en apenas diez minutos, se convierte en una trampa para los atracadores y en un espectáculo para la televisión en directo.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0072890",
+    "trailers": [
+      {
+        "source": "KoYv0FKQIXs",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Tarde de perros",
+        "description": "Análisis 'Tarde de Perros' ('Dog Day Afternoon') | TARDE DE PERROS S01_E13"
+      },
+      {
+        "source": "3STmwLDDBcI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "yVasSCjU91A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "IDl-OoArm1I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Attica! | The Hostage Exchange"
+      },
+      {
+        "source": "nP4iEKNDAUM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dog Day Afternoon (1975) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KoYv0FKQIXs",
+        "title": "Tarde de perros — Tarde de perros",
+        "description": "Análisis 'Tarde de Perros' ('Dog Day Afternoon') | TARDE DE PERROS S01_E13"
+      },
+      {
+        "ytId": "3STmwLDDBcI",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "yVasSCjU91A",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "IDl-OoArm1I",
+        "title": "Attica! | The Hostage Exchange"
+      },
+      {
+        "ytId": "nP4iEKNDAUM",
+        "title": "Dog Day Afternoon (1975) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

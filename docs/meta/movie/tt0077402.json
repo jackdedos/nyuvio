@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0077402",
+    "type": "movie",
+    "name": "Zombi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fT7qwRHlDfnIXK4su8DKFxbsiQk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9OKzKuCfcMwpHVp56pjNI7J4xXR.jpg",
+    "releaseInfo": "1978",
+    "description": "La epidemia que hace resucitar a los muertos convertidos en seres ávidos de carne humana se ha extendido, llegando al punto en el que varias ciudades han quedado prácticamente desiertas. Los supervivientes deben refugiarse en zonas militares ya que los zombies no dudan en acabar con sus propios familiares…",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0077402",
+    "trailers": [
+      {
+        "source": "9DHwYwdFPDc",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Zombi",
+        "description": "Análisis 'Zombi: El regreso de los muertos vivientes' de George A. Romero | TARDE DE PERROS S03_E02"
+      },
+      {
+        "source": "Y_EviQj5tvA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9DHwYwdFPDc",
+        "title": "Tarde de perros — Zombi",
+        "description": "Análisis 'Zombi: El regreso de los muertos vivientes' de George A. Romero | TARDE DE PERROS S03_E02"
+      },
+      {
+        "ytId": "Y_EviQj5tvA",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

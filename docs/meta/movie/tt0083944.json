@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0083944",
+    "type": "movie",
+    "name": "Acorralado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sYHRcd9p3rV3t3w8MHGaA7wdIBl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hCxxOJojCUFyuahDx167glJgp7E.jpg",
+    "releaseInfo": "1982",
+    "description": "John Rambo es un veterano de la guerra de Vietnam que sufre de estrés postraumático. Un día, llega a un pequeño pueblo de Oregón, donde el sheriff Will Teasle le detiene por vagabundear. Rambo logra escapar de la comisaría y se refugia en el bosque, donde usa sus habilidades de supervivencia y combate para enfrentarse a los policías que le persiguen. El coronel Samuel Trautman, el antiguo jefe de Rambo, llega al pueblo para intentar negociar con él y evitar una masacre. Rambo tendrá que luchar contra sus propios demonios y contra las fuerzas del orden que le quieren capturar o matar.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0083944",
+    "trailers": [
+      {
+        "source": "ka9MZ4FBrm8",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Acorralado",
+        "description": "Análisis 'Acorralado' ('First Blood') de Ted Kotcheff | TARDE DE PERROS S02_E07 (@FlixOle)"
+      },
+      {
+        "source": "-Vbq49GLd78",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Rambo  Acorralado"
+      },
+      {
+        "source": "Rl_4vPKDijQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Lionsgate 40th Anniversary Trailer"
+      },
+      {
+        "source": "M9Fy2Vq_SX8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Park Circus 40th Anniversary Official Trailer"
+      },
+      {
+        "source": "vJB2DoSywew",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Rambo is a War Hero | Rambo: First Blood - Film Clip | Starring Sylvester Stallone"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ka9MZ4FBrm8",
+        "title": "Tarde de perros — Acorralado",
+        "description": "Análisis 'Acorralado' ('First Blood') de Ted Kotcheff | TARDE DE PERROS S02_E07 (@FlixOle)"
+      },
+      {
+        "ytId": "-Vbq49GLd78",
+        "title": "TRAILER Rambo  Acorralado"
+      },
+      {
+        "ytId": "Rl_4vPKDijQ",
+        "title": "Official Lionsgate 40th Anniversary Trailer"
+      },
+      {
+        "ytId": "M9Fy2Vq_SX8",
+        "title": "Park Circus 40th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "vJB2DoSywew",
+        "title": "Rambo is a War Hero | Rambo: First Blood - Film Clip | Starring Sylvester Stallone"
+      }
+    ]
+  }
+}

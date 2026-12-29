@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0090644",
+    "type": "movie",
+    "name": "Angustia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yQUyDjCknIYA3tn11eWasrvld9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/huPLaQFhsPf0eWRVEkbw1gK2tx8.jpg",
+    "releaseInfo": "1987",
+    "description": "John es oftalmólogo y tiene una curiosa afición: colecciona ojos. Su madre ejerce sobre él un fuerte dominio psicológico. Precisamente, por orden de su madre, va a un cine, donde coincide con dos amigas, Linda y Patricia. El efecto hipnótico de la película ejerce sobre ellos una extraña influencia.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0090644",
+    "trailers": [
+      {
+        "source": "oW_arl0-Djk",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Angustia",
+        "description": "Análisis 'Angustia' | TARDE DE PERROS S01_E10"
+      },
+      {
+        "source": "Yrax4wwDWdA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Anguish (1987) - Trailer HD 1080p"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oW_arl0-Djk",
+        "title": "Tarde de perros — Angustia",
+        "description": "Análisis 'Angustia' | TARDE DE PERROS S01_E10"
+      },
+      {
+        "ytId": "Yrax4wwDWdA",
+        "title": "Anguish (1987) - Trailer HD 1080p"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0060196",
+    "type": "movie",
+    "name": "El bueno, el feo y el malo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/71HKV5F9bfm05ZZnjGmRuFpUVCo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+    "releaseInfo": "1966",
+    "description": "Año 37\n\nDurante la Guerra de Secesión, tres cazadores de recompensas se lanzan a la búsqueda de un tesoro que ninguno de los tres truhanes puede localizar sin la ayuda de los otros dos. Tuco sabe que el tesoro se encuentra en un cementerio, mientras que Joe conoce el nombre inscrito en la tumba que lo esconde. Mientras tanto, Sentenza no duda en matar a mujeres y niños para conseguir su meta. De esta forma, los tres hombres colaboran en apariencia, pero al final intentarán eliminarse mutuamente.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt0060196",
+    "trailers": [
+      {
+        "source": "MyXH321O-Kw",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El bueno, el feo y el malo",
+        "description": "Análisis 'El bueno, el feo y el malo' de Sergio Leone | TARDE DE PERROS S03_E08 (@FlixOle)"
+      },
+      {
+        "source": "9gEiRcNc2Rs",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer   El Bueno, El Feo y el Malo"
+      },
+      {
+        "source": "WCnRSl24FPA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "IFNUGzCOQoI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "3VQjSSB78es",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MyXH321O-Kw",
+        "title": "Tarde de perros — El bueno, el feo y el malo",
+        "description": "Análisis 'El bueno, el feo y el malo' de Sergio Leone | TARDE DE PERROS S03_E08 (@FlixOle)"
+      },
+      {
+        "ytId": "9gEiRcNc2Rs",
+        "title": "Trailer   El Bueno, El Feo y el Malo"
+      },
+      {
+        "ytId": "WCnRSl24FPA",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "IFNUGzCOQoI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "3VQjSSB78es",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

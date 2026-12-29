@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0078788",
+    "type": "movie",
+    "name": "Apocalypse Now",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zJXRrkJTlcb5x87v4VWN1zZX0Xk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/49fzLedFVKgGgFChLMuulDJBY1c.jpg",
+    "releaseInfo": "1979",
+    "description": "Durante la guerra de Vietnam, al joven Capitán Willard, un oficial de los servicios de inteligencia del ejército estadounidense, se le ha encomendado entrar en Camboya con la peligrosa misión de eliminar a Kurtz, un coronel renegado que se ha vuelto loco. El capitán deberá ir navegar por el río hasta el corazón de la selva, donde parece ser que Kurtz reina como un buda despótico sobre los miembros de la tribu Montagnard, que le adoran como a un dios.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0078788",
+    "trailers": [
+      {
+        "source": "3p5PSMj2fas",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Apocalypse Now",
+        "description": "Análisis 'Apocalypse Now' de Francis Ford Coppola | TARDE DE PERROS S02_E01"
+      },
+      {
+        "source": "h5iZf5kv354",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Apocalypse Now (1979) - tráiler (Apocalipsis Now) - español"
+      },
+      {
+        "source": "9l-ViOOFH-s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Cut Official Trailer"
+      },
+      {
+        "source": "Nd2QtwblrsE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "APOCALYPSE NOW - Official Trailer - Back in Cinemas for Limited Time!"
+      },
+      {
+        "source": "gIUIefO_2x0",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "APOCALYPSE NOW FINAL CUT - 4K Restoration in Theaters 8/15 & on 4K Combo Pack 8/27!"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3p5PSMj2fas",
+        "title": "Tarde de perros — Apocalypse Now",
+        "description": "Análisis 'Apocalypse Now' de Francis Ford Coppola | TARDE DE PERROS S02_E01"
+      },
+      {
+        "ytId": "h5iZf5kv354",
+        "title": "Apocalypse Now (1979) - tráiler (Apocalipsis Now) - español"
+      },
+      {
+        "ytId": "9l-ViOOFH-s",
+        "title": "Final Cut Official Trailer"
+      },
+      {
+        "ytId": "Nd2QtwblrsE",
+        "title": "APOCALYPSE NOW - Official Trailer - Back in Cinemas for Limited Time!"
+      },
+      {
+        "ytId": "gIUIefO_2x0",
+        "title": "APOCALYPSE NOW FINAL CUT - 4K Restoration in Theaters 8/15 & on 4K Combo Pack 8/27!"
+      }
+    ]
+  }
+}

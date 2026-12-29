@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0133093",
+    "type": "movie",
+    "name": "Matrix",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8rT9kG2EYkZpJmYCuTJNnPDEube.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+    "releaseInfo": "1999",
+    "description": "Thomas Anderson lleva una doble vida: por el día es programador en una importante empresa de software, y por la noche un hacker informático llamado Neo. Su vida no volverá a ser igual cuando unos misteriosos personajes le inviten a descubrir la respuesta a la pregunta que no le deja dormir: ¿qué es Matrix?",
+    "genres": [
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0133093",
+    "trailers": [
+      {
+        "source": "wbAGeWLY0uQ",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Matrix",
+        "description": "Análisis 'Matrix' de Lana & Lilly Wachowski | TARDE DE PERROS S03_E05"
+      },
+      {
+        "source": "Zd8Jw1Z_j4w",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Matrix Trailer de cine"
+      },
+      {
+        "source": "FVI84Dfx2-I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 25th Anniversary Trailer #3"
+      },
+      {
+        "source": "d0XTFAMmhrE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary Official Trailer"
+      },
+      {
+        "source": "nUEQNVV3Gfs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wbAGeWLY0uQ",
+        "title": "Tarde de perros — Matrix",
+        "description": "Análisis 'Matrix' de Lana & Lilly Wachowski | TARDE DE PERROS S03_E05"
+      },
+      {
+        "ytId": "Zd8Jw1Z_j4w",
+        "title": "TRAILER Matrix Trailer de cine"
+      },
+      {
+        "ytId": "FVI84Dfx2-I",
+        "title": "Official 25th Anniversary Trailer #3"
+      },
+      {
+        "ytId": "d0XTFAMmhrE",
+        "title": "25th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "nUEQNVV3Gfs",
+        "title": "Official 4K Trailer"
+      }
+    ]
+  }
+}

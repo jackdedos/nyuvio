@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt0075462",
+    "type": "movie",
+    "name": "¿Quién puede matar a un niño?",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mNwrAOUH6R5yMGypfQWsafq4d6P.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fB6Al7U2jfW8DSFKwBqWB8PWAcm.jpg",
+    "releaseInfo": "1976",
+    "description": "Año 52\n\nUna pareja de turistas ingleses llega a la isla de Almanzora, frente a la costa mediterránea española, donde descubren que en un pequeño pueblo de pescadores no hay adultos, sólo unos niños que les miran fijamente y sonríen de forma misteriosa.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0075462",
+    "trailers": [
+      {
+        "source": "AtGoKty-Qt4",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — ¿Quién puede matar a un niño?",
+        "description": "Análisis '¿Quién puede matar a un niño?' | TARDE DE PERROS S01_E08"
+      },
+      {
+        "source": "QRhtQvC39VQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Transmission Trailer [Subtitled]"
+      },
+      {
+        "source": "NoKr3DbGBpo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "yRkbEbY1lJg",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Teaser"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AtGoKty-Qt4",
+        "title": "Tarde de perros — ¿Quién puede matar a un niño?",
+        "description": "Análisis '¿Quién puede matar a un niño?' | TARDE DE PERROS S01_E08"
+      },
+      {
+        "ytId": "QRhtQvC39VQ",
+        "title": "Transmission Trailer [Subtitled]"
+      },
+      {
+        "ytId": "NoKr3DbGBpo",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "yRkbEbY1lJg",
+        "title": "Teaser"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0082259",
+    "type": "movie",
+    "name": "Deprisa, deprisa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7CbZ7n4Lqjc6lazvXcp0MRyJHx3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lIqkuG6gvNwqkgoyMl6lTt8H8WI.jpg",
+    "releaseInfo": "1981",
+    "description": "Pablo, \"El Meca\", \"El Sebas\" y Ángela son cuatro amigos del extrarradio madrileño, cuya falta de expectativas es suplida por el dinero fácil y las drogas. Para escapar del ambiente marginal en el que viven necesitan conseguir dinero, pero no están dispuestos a trabajar durante años para poder ahorrar. Ellos sólo piensan en conseguirlo rápidamente y en vivir deprisa.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0082259",
+    "trailers": [
+      {
+        "source": "H-XKPI61fJM",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Deprisa, deprisa",
+        "description": "Análisis 'Deprisa, deprisa' de Carlos Saura | TARDE DE PERROS S02_E04 (@FlixOle)"
+      },
+      {
+        "source": "9evKFOJW6s4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Deprisa, Deprisa (1981) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "H-XKPI61fJM",
+        "title": "Tarde de perros — Deprisa, deprisa",
+        "description": "Análisis 'Deprisa, deprisa' de Carlos Saura | TARDE DE PERROS S02_E04 (@FlixOle)"
+      },
+      {
+        "ytId": "9evKFOJW6s4",
+        "title": "Deprisa, Deprisa (1981) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

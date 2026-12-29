@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0095016",
+    "type": "movie",
+    "name": "Jungla de cristal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+    "releaseInfo": "1988",
+    "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0095016",
+    "trailers": [
+      {
+        "source": "k0xjXNpLRD8",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Jungla de cristal",
+        "description": "Análisis 'Jungla de cristal' ('Die Hard') | TARDE DE PERROS S01_E02"
+      },
+      {
+        "source": "4Wi28Vsi_ZU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Greatest Christmas Story"
+      },
+      {
+        "source": "gYWvwkXreaI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "30th Anniversary Trailer"
+      },
+      {
+        "source": "evrX4GTLLjw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "In Theaters December 8"
+      },
+      {
+        "source": "ShE013ZKHiU",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM 30th Anniversary"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "k0xjXNpLRD8",
+        "title": "Tarde de perros — Jungla de cristal",
+        "description": "Análisis 'Jungla de cristal' ('Die Hard') | TARDE DE PERROS S01_E02"
+      },
+      {
+        "ytId": "4Wi28Vsi_ZU",
+        "title": "The Greatest Christmas Story"
+      },
+      {
+        "ytId": "gYWvwkXreaI",
+        "title": "30th Anniversary Trailer"
+      },
+      {
+        "ytId": "evrX4GTLLjw",
+        "title": "In Theaters December 8"
+      },
+      {
+        "ytId": "ShE013ZKHiU",
+        "title": "TCM 30th Anniversary"
+      }
+    ]
+  }
+}

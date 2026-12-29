@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0112817",
+    "type": "movie",
+    "name": "Dead Man",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/in1wyJhudwwfLS6Ad2Q6wYJGUAv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a7DtgKB187dUm9n81IlvNzVXsK1.jpg",
+    "releaseInfo": "1995",
+    "description": "William Blake decide abandonar su puesto de contable en Cleveland (Ohio) después de recibir una oferta de trabajo en Machine, una inhóspita ciudad industrial en el Oeste de los EEUU. Sin embargo, cuando llega, resulta que su puesto lo ocupa otra persona. Charlie Dickinson, el hijo del propietario de la empresa, mata a su mujer cuando la encuentra en la cama con Blake, quien a su vez liquida a Charlie. De este modo, un simple contable de Cleveland se convierte en un \"fugitivo\" perseguido por tres cazadores de recompensas.",
+    "genres": [
+      "Drama",
+      "Fantasía",
+      "Western"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0112817",
+    "trailers": [
+      {
+        "source": "rLjz8-8EAow",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Dead Man",
+        "description": "TARDE DE PERROS T4 E7 | DEAD MAN de Jim Jarmusch"
+      },
+      {
+        "source": "FEHMWguT--U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "QVM8p4uXElQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "William Blake and the Fur Traders"
+      },
+      {
+        "source": "FliCoMmW8C0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "-CX-ueANUHQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Scene from DEAD MAN"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rLjz8-8EAow",
+        "title": "Tarde de perros — Dead Man",
+        "description": "TARDE DE PERROS T4 E7 | DEAD MAN de Jim Jarmusch"
+      },
+      {
+        "ytId": "FEHMWguT--U",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "QVM8p4uXElQ",
+        "title": "William Blake and the Fur Traders"
+      },
+      {
+        "ytId": "FliCoMmW8C0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "-CX-ueANUHQ",
+        "title": "A Scene from DEAD MAN"
+      }
+    ]
+  }
+}

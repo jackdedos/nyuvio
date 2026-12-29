@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0066921",
+    "type": "movie",
+    "name": "La naranja mecánica",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p40pYh2EBPoyVyqw6qy2PAZkFVA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg",
+    "releaseInfo": "1971",
+    "description": "Gran Bretaña, en un futuro indeterminado. Alex es un joven muy agresivo que tiene dos pasiones: la violencia desaforada y Beethoven. Es el jefe de la banda de los drugos, que dan rienda suelta a sus instintos más salvajes apaleando, violando y aterrorizando a la población. Cuando esa escalada de terror llega hasta el asesinato, Alex es detenido y, en prisión, se someterá voluntariamente a una innovadora experiencia de reeducación que pretende anular drásticamente cualquier atisbo de conducta antisocial.",
+    "genres": [
+      "Ciencia ficción",
+      "Crimen"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0066921",
+    "trailers": [
+      {
+        "source": "T2GdAfNkt08",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — La naranja mecánica",
+        "description": "TARDE DE PERROS T4 E11 | LA NARANJA MECÁNICA de Stanley Kubrick (A Clockwork Orange)"
+      },
+      {
+        "source": "2meAsIclTzQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "T54uZPI4Z8A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "SC-IwKQsTh0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "UK Re-release Trailer"
+      },
+      {
+        "source": "vN-1Mup0UI0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Masterpiece Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "T2GdAfNkt08",
+        "title": "Tarde de perros — La naranja mecánica",
+        "description": "TARDE DE PERROS T4 E11 | LA NARANJA MECÁNICA de Stanley Kubrick (A Clockwork Orange)"
+      },
+      {
+        "ytId": "2meAsIclTzQ",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "T54uZPI4Z8A",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "SC-IwKQsTh0",
+        "title": "UK Re-release Trailer"
+      },
+      {
+        "ytId": "vN-1Mup0UI0",
+        "title": "Masterpiece Trailer"
+      }
+    ]
+  }
+}

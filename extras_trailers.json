@@ -878,6 +878,13 @@
       "description": "Qué grande es el cine: Centauros del desierto (parte 5)",
       "type": "Tertulia",
       "lang": "es"
+    },
+    {
+      "ytId": "TdMoY9GMv6M",
+      "title": "Tarde de perros — Centauros del desierto",
+      "description": "Análisis 'Centauros del desierto' ('The Searchers') de John Ford | TARDE DE PERROS S03_E01",
+      "type": "Análisis",
+      "lang": "es"
     }
   ],
   "tt0046438": [
@@ -978,6 +985,384 @@
       "title": "¡Qué grande es el cine! — Cita en St. Louis (Parte 5)",
       "description": "Qué grande es el cine: Cita en San Luis (parte 5)",
       "type": "Tertulia",
+      "lang": "es"
+    }
+  ],
+  "tt0066921": [
+    {
+      "ytId": "T2GdAfNkt08",
+      "title": "Tarde de perros — La naranja mecánica",
+      "description": "TARDE DE PERROS T4 E11 | LA NARANJA MECÁNICA de Stanley Kubrick (A Clockwork Orange)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0070040": [
+    {
+      "ytId": "H440L-IJkN0",
+      "title": "Tarde de perros — El espíritu de la colmena",
+      "description": "TARDE DE PERROS T4 E10 | EL ESPÍRITU DE LA COLMENA de Víctor Erice",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0051588": [
+    {
+      "ytId": "cFMhMb0_fXo",
+      "title": "Tarde de perros — El cebo",
+      "description": "TARDE DE PERROS T4 E9 | EL CEBO de Ladislao Vajda",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0087909": [
+    {
+      "ytId": "56BlWOUPpUQ",
+      "title": "Tarde de perros — Phenomena",
+      "description": "TARDE DE PERROS T4 E8 | PHENOMENA de Dario Argento",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0112817": [
+    {
+      "ytId": "rLjz8-8EAow",
+      "title": "Tarde de perros — Dead Man",
+      "description": "TARDE DE PERROS T4 E7 | DEAD MAN de Jim Jarmusch",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt1103275": [
+    {
+      "ytId": "sRDmN88eM4U",
+      "title": "Tarde de perros — Two Lovers",
+      "description": "TARDE DE PERROS T4 E6 | TWO LOVERS de James Gray",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0060315": [
+    {
+      "ytId": "JV47CVYI_6Q",
+      "title": "Tarde de perros — Django",
+      "description": "TARDE DE PERROS T4 E5 | DJANGO de Sergio Corbucci",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0100935": [
+    {
+      "ytId": "aNDYR5Cad9o",
+      "title": "Tarde de perros — Corazón salvaje",
+      "description": "TARDE DE PERROS T4 E3 | CORAZÓN SALVAJE de David Lynch (Wild at Heart)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0120815": [
+    {
+      "ytId": "P3MQs1e4d-E",
+      "title": "Tarde de perros — Salvar al soldado Ryan",
+      "description": "TARDE DE PERROS T4 E1 | SALVAR AL SOLDADO RYAN de Steven Spielberg (Saving Private Ryan)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0112922": [
+    {
+      "ytId": "brhj6jOWo-g",
+      "title": "Tarde de perros — El día de la bestia",
+      "description": "Análisis 'El día de la bestia' de Álex de la Iglesia | TARDE DE PERROS S03_E11 (@FlixOle)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0082210": [
+    {
+      "ytId": "_y_V1ADdW-w",
+      "title": "Tarde de perros — El crack",
+      "description": "Análisis 'El crack' de José Luis Garci | TARDE DE PERROS S03_E10 (@FlixOle)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0053779": [
+    {
+      "ytId": "ZF2yGySJwQ4",
+      "title": "Tarde de perros — La dolce vita",
+      "description": "Análisis 'La dolce vita' de Federico Fellini | TARDE DE PERROS S03_E09 (@FlixOle)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0060196": [
+    {
+      "ytId": "MyXH321O-Kw",
+      "title": "Tarde de perros — El bueno, el feo y el malo",
+      "description": "Análisis 'El bueno, el feo y el malo' de Sergio Leone | TARDE DE PERROS S03_E08 (@FlixOle)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0033467": [
+    {
+      "ytId": "PLfTfyEZPcA",
+      "title": "Tarde de perros — Ciudadano Kane",
+      "description": "Análisis 'Ciudadano Kane' de Orson Welles | TARDE DE PERROS S03_E07 (@FlixOle)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0099685": [
+    {
+      "ytId": "SJIyCpd6F7U",
+      "title": "Tarde de perros — Uno de los nuestros",
+      "description": "Análisis 'Uno de los nuestros' (Goodfellas) de Martin Scorsese | TARDE DE PERROS S03_E06",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0133093": [
+    {
+      "ytId": "wbAGeWLY0uQ",
+      "title": "Tarde de perros — Matrix",
+      "description": "Análisis 'Matrix' de Lana & Lilly Wachowski | TARDE DE PERROS S03_E05",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0072271": [
+    {
+      "ytId": "LEdiqxlBCVY",
+      "title": "Tarde de perros — La matanza de Texas",
+      "description": "Análisis 'La matanza de Texas' de Tobe Hooper | TARDE DE PERROS S03_E03",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0077402": [
+    {
+      "ytId": "9DHwYwdFPDc",
+      "title": "Tarde de perros — Zombi",
+      "description": "Análisis 'Zombi: El regreso de los muertos vivientes' de George A. Romero | TARDE DE PERROS S03_E02",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0077416": [
+    {
+      "ytId": "qCFqNDwyBnk",
+      "title": "Tarde de perros — El cazador",
+      "description": "Análisis 'El Cazador' de Michael Cimino | TARDE DE PERROS S02_E12",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0071994": [
+    {
+      "ytId": "CY11kLbbIVc",
+      "title": "Tarde de perros — El fantasma del paraíso",
+      "description": "Análisis 'El fantasma del paraíso' de Brian De Palma | TARDE DE PERROS S02_E11",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0070047": [
+    {
+      "ytId": "rLnxksZf4K4",
+      "title": "Tarde de perros — El exorcista",
+      "description": "Análisis 'El exorcista' ('The Exorcist') de William Friedkin | TARDE DE PERROS S02_E10",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0468569": [
+    {
+      "ytId": "BVhDbaNJdNM",
+      "title": "Tarde de perros — El caballero oscuro",
+      "description": "Análisis 'El caballero oscuro' ('The Dark Knight') de Christopher Nolan | TARDE DE PERROS S02_E09",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0118715": [
+    {
+      "ytId": "FiwRxtMglJ4",
+      "title": "Tarde de perros — El gran Lebowski",
+      "description": "Análisis 'El gran Lebowski' ('The Big Lebowski') de Joel y Ethan Coen | TARDE DE PERROS S02_E08",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0083944": [
+    {
+      "ytId": "ka9MZ4FBrm8",
+      "title": "Tarde de perros — Acorralado",
+      "description": "Análisis 'Acorralado' ('First Blood') de Ted Kotcheff | TARDE DE PERROS S02_E07 (@FlixOle)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0113277": [
+    {
+      "ytId": "Q-__IvFvE7E",
+      "title": "Tarde de perros — Heat",
+      "description": "Análisis 'Heat' de Michael Mann | TARDE DE PERROS S02_E06",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0055601": [
+    {
+      "ytId": "ZeaatFfLYmM",
+      "title": "Tarde de perros — Viridiana",
+      "description": "Análisis 'Viridiana' de Luis Buñuel | TARDE DE PERROS S02_E05 (@FlixOle)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0082259": [
+    {
+      "ytId": "H-XKPI61fJM",
+      "title": "Tarde de perros — Deprisa, deprisa",
+      "description": "Análisis 'Deprisa, deprisa' de Carlos Saura | TARDE DE PERROS S02_E04 (@FlixOle)",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0053604": [
+    {
+      "ytId": "tYvqQg7P9Bs",
+      "title": "Tarde de perros — El apartamento",
+      "description": "Análisis 'El apartamento' ('The Apartment') de Billy Wilder | TARDE DE PERROS S02_E03",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0364569": [
+    {
+      "ytId": "j27zbRXCswY",
+      "title": "Tarde de perros — Oldboy",
+      "description": "Análisis 'Oldboy' de Park Chan-wook | TARDE DE PERROS S02_E02",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0078788": [
+    {
+      "ytId": "3p5PSMj2fas",
+      "title": "Tarde de perros — Apocalypse Now",
+      "description": "Análisis 'Apocalypse Now' de Francis Ford Coppola | TARDE DE PERROS S02_E01",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0072890": [
+    {
+      "ytId": "KoYv0FKQIXs",
+      "title": "Tarde de perros — Tarde de perros",
+      "description": "Análisis 'Tarde de Perros' ('Dog Day Afternoon') | TARDE DE PERROS S01_E13",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0110912": [
+    {
+      "ytId": "LEH6RxRmehQ",
+      "title": "Tarde de perros — Pulp Fiction",
+      "description": "Análisis 'Pulp Fiction' | TARDE DE PERROS S01_E11",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0090644": [
+    {
+      "ytId": "oW_arl0-Djk",
+      "title": "Tarde de perros — Angustia",
+      "description": "Análisis 'Angustia' | TARDE DE PERROS S01_E10",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0053168": [
+    {
+      "ytId": "WBylyy9AiVE",
+      "title": "Tarde de perros — Pickpocket",
+      "description": "Análisis 'Pickpocket' | TARDE DE PERROS S01_E09",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0075462": [
+    {
+      "ytId": "AtGoKty-Qt4",
+      "title": "Tarde de perros — ¿Quién puede matar a un niño?",
+      "description": "Análisis '¿Quién puede matar a un niño?' | TARDE DE PERROS S01_E08",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0065214": [
+    {
+      "ytId": "YK8sT4EI2KY",
+      "title": "Tarde de perros — Grupo salvaje",
+      "description": "Análisis 'Grupo Salvaje' ('The Wild Bunch') | TARDE DE PERROS S01_E07",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0078797": [
+    {
+      "ytId": "xzea0XJaaX0",
+      "title": "Tarde de perros — Arrebato",
+      "description": "Análisis 'Arrebato' | TARDE DE PERROS S01_E06",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0166924": [
+    {
+      "ytId": "Ar5fvgNwrWo",
+      "title": "Tarde de perros — Mulholland Drive",
+      "description": "Análisis 'Mulholland Drive' ('Mulholland Dr.') | TARDE DE PERROS S01_E05",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0084787": [
+    {
+      "ytId": "JAcQ5FFqQsY",
+      "title": "Tarde de perros — La cosa",
+      "description": "Análisis 'La Cosa' ('The Thing') | TARDE DE PERROS S01_E04",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0056217": [
+    {
+      "ytId": "cd6EVDGTixc",
+      "title": "Tarde de perros — El hombre que mató a Liberty Valance",
+      "description": "Análisis 'El hombre que mató a Liberty Valance' | TARDE DE PERROS S01_E03",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0095016": [
+    {
+      "ytId": "k0xjXNpLRD8",
+      "title": "Tarde de perros — Jungla de cristal",
+      "description": "Análisis 'Jungla de cristal' ('Die Hard') | TARDE DE PERROS S01_E02",
+      "type": "Análisis",
+      "lang": "es"
+    }
+  ],
+  "tt0075314": [
+    {
+      "ytId": "ZoXfJE7IUH8",
+      "title": "Tarde de perros — Taxi Driver",
+      "description": "Análisis 'Taxi Driver' | TARDE DE PERROS S01_E01",
+      "type": "Análisis",
       "lang": "es"
     }
   ]

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt1103275",
+    "type": "movie",
+    "name": "Two Lovers",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u9dZ84dD12cLLedJfRVHStKSHvh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2ZLBfF8khUDSWBWKPPxxocYFS4c.jpg",
+    "releaseInfo": "2008",
+    "description": "Año 33\n\nLeonard (Joaquin Phoenix) es un joven psicológicamente inestable que intenta recuperarse de su última crisis bajo la atenta mirada de sus padres. Inesperadamente entran en su vida dos mujeres: la encantadora y sencilla Sandra (Vinessa Shaw), hija del nuevo socio de su padre, y Michelle (Gwyneth Paltrow), una misteriosa vecina que parece no encajar en un barrio tan anodino.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1103275",
+    "trailers": [
+      {
+        "source": "sRDmN88eM4U",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Two Lovers",
+        "description": "TARDE DE PERROS T4 E6 | TWO LOVERS de James Gray"
+      },
+      {
+        "source": "lw2zoHpHOIQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sRDmN88eM4U",
+        "title": "Tarde de perros — Two Lovers",
+        "description": "TARDE DE PERROS T4 E6 | TWO LOVERS de James Gray"
+      },
+      {
+        "ytId": "lw2zoHpHOIQ",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

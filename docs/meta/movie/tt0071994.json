@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0071994",
+    "type": "movie",
+    "name": "El fantasma del paraíso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aY1dUNxJWXlvZiBIfBaj3GNR10P.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mO5rgg8mr4fUIMrZykwP2MjPVmZ.jpg",
+    "releaseInfo": "1974",
+    "description": "Swan, el mayor productor musical de su época, capaz de crear éxito tras éxito, busca un nuevo sonido para inaugurar su nuevo templo del Rock llamado “El Paraíso”. Para ello, encierra y roba a Winslow Leach, un compositor desfigurado y completamente desconocido, el trabajo de toda su vida, una versión Rock del mito alemán “Fausto”. Pero Leach, una vez en libertad, se enamora de la nueva estrella de la canción promocionada por el magnate y comenzará su particular venganza contra Swan.",
+    "genres": [
+      "Drama",
+      "Terror",
+      "Música"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0071994",
+    "trailers": [
+      {
+        "source": "CY11kLbbIVc",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El fantasma del paraíso",
+        "description": "Análisis 'El fantasma del paraíso' de Brian De Palma | TARDE DE PERROS S02_E11"
+      },
+      {
+        "source": "ULldW6fU7Vw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "T9yof8cwli4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Psj1l6JHmPA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip: Life At Last"
+      },
+      {
+        "source": "IRw1Oc3HmVg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Split Screen Car Bomb"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CY11kLbbIVc",
+        "title": "Tarde de perros — El fantasma del paraíso",
+        "description": "Análisis 'El fantasma del paraíso' de Brian De Palma | TARDE DE PERROS S02_E11"
+      },
+      {
+        "ytId": "ULldW6fU7Vw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "T9yof8cwli4",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Psj1l6JHmPA",
+        "title": "Clip: Life At Last"
+      },
+      {
+        "ytId": "IRw1Oc3HmVg",
+        "title": "Split Screen Car Bomb"
+      }
+    ]
+  }
+}

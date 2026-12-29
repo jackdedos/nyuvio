@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0051588",
+    "type": "movie",
+    "name": "El cebo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8ANzio2KCnRZetEBShO3FHzA7Ho.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yKdCE2hHeMXQFlXJguYkzTPsP1Q.jpg",
+    "releaseInfo": "1958",
+    "description": "Una niña aparece asesinada en el bosque de un pequeño pueblo suizo. Enseguida las sospechas recaen sobre el viejo vendedor ambulante que encontró el cadáver. Solamente el comisario Matei duda de su culpabilidad, pero se acaba de retirar y deja el caso en manos de un compañero. Mientras tanto, el anciano, incapaz de resistir la situación, se suicida en su celda. Ya en el aeropuerto, a punto de coger el avión, el comisario Matei repara en algunos detalles contados por los niños de la escuela y decide aplazar su viaje para empezar a investigar por su cuenta.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0051588",
+    "trailers": [
+      {
+        "source": "cFMhMb0_fXo",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El cebo",
+        "description": "TARDE DE PERROS T4 E9 | EL CEBO de Ladislao Vajda"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cFMhMb0_fXo",
+        "title": "Tarde de perros — El cebo",
+        "description": "TARDE DE PERROS T4 E9 | EL CEBO de Ladislao Vajda"
+      }
+    ]
+  }
+}

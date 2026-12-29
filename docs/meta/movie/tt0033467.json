@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0033467",
+    "type": "movie",
+    "name": "Ciudadano Kane",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/w7V0bv38Z0q0DgHmMfcGM4WRNTv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ruF3Lmd4A8MHbnEBE6lxPMbsHGL.jpg",
+    "releaseInfo": "1941",
+    "description": "Un importante financiero estadounidense, Charles Foster Kane, dueño de una importante cadena de periódicos, de una red de emisoras, de dos sindicatos y de una inimaginable colección de obras de arte, muere en su fabuloso castillo de estilo oriental, Xanadú. La última palabra que pronuncia al expirar es Rosebud. El país entero y la prensa en general quedan intrigados por saber el significado de esta palabra. Para descubrirlo, un grupo de periodistas se pone a investigar.",
+    "genres": [
+      "Misterio",
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0033467",
+    "trailers": [
+      {
+        "source": "PLfTfyEZPcA",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Ciudadano Kane",
+        "description": "Análisis 'Ciudadano Kane' de Orson Welles | TARDE DE PERROS S03_E07 (@FlixOle)"
+      },
+      {
+        "source": "fAcLNMkzfTE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "CITIZEN KANE ('41) - Original Trailer"
+      },
+      {
+        "source": "2HY35DNYt8g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "75th Anniversary Trailer"
+      },
+      {
+        "source": "qg0j--Kxf0I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "lkYhWses6pQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Citizen Kane (70th Anniversary) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PLfTfyEZPcA",
+        "title": "Tarde de perros — Ciudadano Kane",
+        "description": "Análisis 'Ciudadano Kane' de Orson Welles | TARDE DE PERROS S03_E07 (@FlixOle)"
+      },
+      {
+        "ytId": "fAcLNMkzfTE",
+        "title": "CITIZEN KANE ('41) - Original Trailer"
+      },
+      {
+        "ytId": "2HY35DNYt8g",
+        "title": "75th Anniversary Trailer"
+      },
+      {
+        "ytId": "qg0j--Kxf0I",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "lkYhWses6pQ",
+        "title": "Citizen Kane (70th Anniversary) - Trailer"
+      }
+    ]
+  }
+}

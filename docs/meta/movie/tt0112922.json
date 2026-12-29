@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0112922",
+    "type": "movie",
+    "name": "El día de la bestia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ijBx6WyNU94rKKmt1iTkD9N1ujn.jpg",
+    "releaseInfo": "1995",
+    "description": "Un sacerdote cree haber encontrado el mensaje secreto del Apocalipsis según San Juan: El Anticristo nacerá el 25 de diciembre de 1995 en Madrid. Para detener este nacimiento satánico, el cura se une a un joven aficionado al death metal, José María, intentando por todos los medios descubrir en qué parte de Madrid tendrá lugar el apocalíptico evento. Con la ayuda del profesor Cavan, que presenta un programa de televisión sobre el mundo esotérico y sobrenatural, el cura y José Mari invocan al diablo en una extraña ceremonia.",
+    "genres": [
+      "Terror",
+      "Comedia",
+      "Acción"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0112922",
+    "trailers": [
+      {
+        "source": "brhj6jOWo-g",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El día de la bestia",
+        "description": "Análisis 'El día de la bestia' de Álex de la Iglesia | TARDE DE PERROS S03_E11 (@FlixOle)"
+      },
+      {
+        "source": "hLdHqtURuzA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Day of the Beast (1995) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "brhj6jOWo-g",
+        "title": "Tarde de perros — El día de la bestia",
+        "description": "Análisis 'El día de la bestia' de Álex de la Iglesia | TARDE DE PERROS S03_E11 (@FlixOle)"
+      },
+      {
+        "ytId": "hLdHqtURuzA",
+        "title": "The Day of the Beast (1995) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

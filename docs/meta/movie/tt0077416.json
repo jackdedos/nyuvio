@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0077416",
+    "type": "movie",
+    "name": "El cazador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qyq9qOvinL9T1QisF0EMC4c34zt.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a5zBQfXmLk3qqRYF7AioWpiAxk2.jpg",
+    "releaseInfo": "1978",
+    "description": "Unos amigos de un pequeño pueblo industrial acuden a la llamada del ejército para combatir en la guerra del Vietnam. Michael Cimino divide el film en dos partes: en la primera nos hace partícipes de la humilde vida de los personajes, de sus sueños, juergas y esperanzas; en la segunda nos muestra con dureza los efectos de la guerra y sus penosas consecuencias.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0077416",
+    "trailers": [
+      {
+        "source": "qCFqNDwyBnk",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El cazador",
+        "description": "Análisis 'El Cazador' de Michael Cimino | TARDE DE PERROS S02_E12"
+      },
+      {
+        "source": "g7q1SjVdsNk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qCFqNDwyBnk",
+        "title": "Tarde de perros — El cazador",
+        "description": "Análisis 'El Cazador' de Michael Cimino | TARDE DE PERROS S02_E12"
+      },
+      {
+        "ytId": "g7q1SjVdsNk",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

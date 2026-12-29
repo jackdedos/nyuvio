@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0053779",
+    "type": "movie",
+    "name": "La dolce vita",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zjtrLL2cFlBWnAL1z4qrokRU0ZT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eN2NdMeJLNzLYzWIEEoaGzZAsiD.jpg",
+    "releaseInfo": "1960",
+    "description": "Marcello Rubini es un desencantado periodista romano, en busca de celebridades, que se mueve con insatisfacción por las fiestas nocturnas que celebra la burguesía de la época. Merodea por distintos lugares de Roma, siempre rodeado de todo tipo de personajes, especialmente de la élite de la sociedad italiana. En una de sus salidas se entera de que Sylvia, una célebre diva del mundo del cine, llega a Roma, cree que ésta es una gran oportunidad para conseguir una gran noticia, y, en consecuencia, la perseguirá por las noches por diferentes lugares de la ciudad.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0053779",
+    "trailers": [
+      {
+        "source": "ZF2yGySJwQ4",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — La dolce vita",
+        "description": "Análisis 'La dolce vita' de Federico Fellini | TARDE DE PERROS S03_E09 (@FlixOle)"
+      },
+      {
+        "source": "YJV6g9bz6tI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA DOLCE VITA - Trailer"
+      },
+      {
+        "source": "1BeWEPXWDX4",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "New trailer for Fellini's La dolce vita - back in cinemas 3 January 2020 | BFI"
+      },
+      {
+        "source": "yg3--NK-Xzo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "La Dolce Vita (1960) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZF2yGySJwQ4",
+        "title": "Tarde de perros — La dolce vita",
+        "description": "Análisis 'La dolce vita' de Federico Fellini | TARDE DE PERROS S03_E09 (@FlixOle)"
+      },
+      {
+        "ytId": "YJV6g9bz6tI",
+        "title": "LA DOLCE VITA - Trailer"
+      },
+      {
+        "ytId": "1BeWEPXWDX4",
+        "title": "New trailer for Fellini's La dolce vita - back in cinemas 3 January 2020 | BFI"
+      },
+      {
+        "ytId": "yg3--NK-Xzo",
+        "title": "La Dolce Vita (1960) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

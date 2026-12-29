@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0060315",
+    "type": "movie",
+    "name": "Django",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aEVGifAWmy0yFwVf7n72VXyJ6lj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2tFsObjPy5Q0Ea4pb0ICPqVI2ht.jpg",
+    "releaseInfo": "1966",
+    "description": "El mercenario y ex-soldado yankee Django (Nero) llega a un desértico pueblo mexicano con un ataúd. Su objetivo: la venganza contra el mayor Jackson. Un spaghetti-western originalmente prohibido en Inglaterra por su violencia. Fan declarado del film, Quentin Tarantino \"copió\" la escena donde un general le rebana la oreja a un predicador para su \"Reservoir Dogs\" y en 2012 estrenó \"Django Unchained\", una película que homenajea a ésta usando su música entre otros elementos.",
+    "genres": [
+      "Acción",
+      "Western"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0060315",
+    "trailers": [
+      {
+        "source": "JV47CVYI_6Q",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Django",
+        "description": "TARDE DE PERROS T4 E5 | DJANGO de Sergio Corbucci"
+      },
+      {
+        "source": "jLPFh4ObsJU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rialto Pictures Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JV47CVYI_6Q",
+        "title": "Tarde de perros — Django",
+        "description": "TARDE DE PERROS T4 E5 | DJANGO de Sergio Corbucci"
+      },
+      {
+        "ytId": "jLPFh4ObsJU",
+        "title": "Rialto Pictures Trailer"
+      }
+    ]
+  }
+}

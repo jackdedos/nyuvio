@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0065214",
+    "type": "movie",
+    "name": "Grupo salvaje",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8RLSKxIbW10kFKJirxVYDwwmDAl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nkgWcfOeQnVnxak5xCKvkRDLt5H.jpg",
+    "releaseInfo": "1969",
+    "description": "Año 51\n\nUn grupo de veteranos atracadores de bancos, desarraigados ladrones que viven al margen de la ley y que actúan en la frontera entre los Estados Unidos y México, se ven acorralados por unos cazadores de recompensas y el ejército mexicano.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0065214",
+    "trailers": [
+      {
+        "source": "YK8sT4EI2KY",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Grupo salvaje",
+        "description": "Análisis 'Grupo Salvaje' ('The Wild Bunch') | TARDE DE PERROS S01_E07"
+      },
+      {
+        "source": "kdy0t_8mQBw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "Xr_UJ_RoFMM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Looting the U.S. Arms Train"
+      },
+      {
+        "source": "3vEteU_c6to",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Opening Railroad Office Robbery"
+      },
+      {
+        "source": "US-F97M4Elo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Final Shootout: Battle of Bloody Porch"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YK8sT4EI2KY",
+        "title": "Tarde de perros — Grupo salvaje",
+        "description": "Análisis 'Grupo Salvaje' ('The Wild Bunch') | TARDE DE PERROS S01_E07"
+      },
+      {
+        "ytId": "kdy0t_8mQBw",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "Xr_UJ_RoFMM",
+        "title": "Looting the U.S. Arms Train"
+      },
+      {
+        "ytId": "3vEteU_c6to",
+        "title": "Opening Railroad Office Robbery"
+      },
+      {
+        "ytId": "US-F97M4Elo",
+        "title": "Final Shootout: Battle of Bloody Porch"
+      }
+    ]
+  }
+}

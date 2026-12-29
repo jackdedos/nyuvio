@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0100935",
+    "type": "movie",
+    "name": "Corazón salvaje",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xKMJu2wDMmluBkMmrEdShxDPRGx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gy4RzOcJsRpJXOnZ7bWJEbE9UZ2.jpg",
+    "releaseInfo": "1990",
+    "description": "Año 30\n\nDurante un permiso carcelario, Sailor va a ver a su novia Lula y ambos deciden huir a California. La madre de la chica, que se opone a esta relación, se pone en contacto con un mafioso para que elimine a Sailor.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0100935",
+    "trailers": [
+      {
+        "source": "aNDYR5Cad9o",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Corazón salvaje",
+        "description": "TARDE DE PERROS T4 E3 | CORAZÓN SALVAJE de David Lynch (Wild at Heart)"
+      },
+      {
+        "source": "nULV_HeNSR0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Corazón salvaje - Tráiler(VE)"
+      },
+      {
+        "source": "CEm7gH0PzLU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer | 4K Restoration"
+      },
+      {
+        "source": "dQIdBfrF0Ik",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "EBP6FzP5kio",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Grab your snakeskin jacket."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aNDYR5Cad9o",
+        "title": "Tarde de perros — Corazón salvaje",
+        "description": "TARDE DE PERROS T4 E3 | CORAZÓN SALVAJE de David Lynch (Wild at Heart)"
+      },
+      {
+        "ytId": "nULV_HeNSR0",
+        "title": "Corazón salvaje - Tráiler(VE)"
+      },
+      {
+        "ytId": "CEm7gH0PzLU",
+        "title": "Official Trailer | 4K Restoration"
+      },
+      {
+        "ytId": "dQIdBfrF0Ik",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "EBP6FzP5kio",
+        "title": "Grab your snakeskin jacket."
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt0056217",
+    "type": "movie",
+    "name": "El hombre que mató a Liberty Valance",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cVoQULxaEW2jO55c02RCUXEic8l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f6gTJLQ950dPHfFRnxQdaA6OlXJ.jpg",
+    "releaseInfo": "1962",
+    "description": "Año 68\n\nUn anciano senador del Congreso de los Estados Unidos, Ransom Stoddard, relata a un periodista la verdadera historia de por qué ha viajado junto a su mujer Hallie para acudir al funeral de un viejo amigo, Tom Doniphon. Todo comenzó muchos años atrás, cuando Ransom era un joven abogado del este que llegó en diligencia a Shinbone, un pequeño pueblo del Oeste, para ejercer la abogacía e imponer la ley. Poco antes de llegar a su destino, es atracado y golpeado brutalmente por el temido pistolero Liberty Valance.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0056217",
+    "trailers": [
+      {
+        "source": "cd6EVDGTixc",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El hombre que mató a Liberty Valance",
+        "description": "Análisis 'El hombre que mató a Liberty Valance' | TARDE DE PERROS S01_E03"
+      },
+      {
+        "source": "uQBkL3GzpSE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El hombre que mató a Liberty Valance - 1/6"
+      },
+      {
+        "source": "FLkoOeYHRq0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Tricks\" Clip"
+      },
+      {
+        "source": "GqhRXr2Mhn0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Man Who Shot Liberty Valance ≣ 1962 ≣ Trailer"
+      },
+      {
+        "source": "bN0onE09-8c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Paramount Movies Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cd6EVDGTixc",
+        "title": "Tarde de perros — El hombre que mató a Liberty Valance",
+        "description": "Análisis 'El hombre que mató a Liberty Valance' | TARDE DE PERROS S01_E03"
+      },
+      {
+        "ytId": "uQBkL3GzpSE",
+        "title": "El hombre que mató a Liberty Valance - 1/6"
+      },
+      {
+        "ytId": "FLkoOeYHRq0",
+        "title": "\"Tricks\" Clip"
+      },
+      {
+        "ytId": "GqhRXr2Mhn0",
+        "title": "The Man Who Shot Liberty Valance ≣ 1962 ≣ Trailer"
+      },
+      {
+        "ytId": "bN0onE09-8c",
+        "title": "Paramount Movies Trailer"
+      }
+    ]
+  }
+}

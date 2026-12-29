@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0099685",
+    "type": "movie",
+    "name": "Uno de los nuestros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3Yy0zBO9AlyAZH1cTI8Ko2ouCi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+    "releaseInfo": "1990",
+    "description": "Henry, un niño de trece años de Brooklyn, vive fascinado con el mundo de los gángsters. Su sueño se hace realidad cuando entra a formar parte de la familia Pauline, dueña absoluta de la zona, que lo educan como un miembro más de la banda convirtiéndole en un destacado mafioso.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt0099685",
+    "trailers": [
+      {
+        "source": "SJIyCpd6F7U",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Uno de los nuestros",
+        "description": "Análisis 'Uno de los nuestros' (Goodfellas) de Martin Scorsese | TARDE DE PERROS S03_E06"
+      },
+      {
+        "source": "Shj-QWYDn_M",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Uno de los nuestros (1990) Trailer español HD"
+      },
+      {
+        "source": "PTBRNXGQR9Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BFI Re-Release Trailer"
+      },
+      {
+        "source": "Zll4cjyk6sU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Extended Trailer"
+      },
+      {
+        "source": "qWhS8Pjf-9c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SJIyCpd6F7U",
+        "title": "Tarde de perros — Uno de los nuestros",
+        "description": "Análisis 'Uno de los nuestros' (Goodfellas) de Martin Scorsese | TARDE DE PERROS S03_E06"
+      },
+      {
+        "ytId": "Shj-QWYDn_M",
+        "title": "Uno de los nuestros (1990) Trailer español HD"
+      },
+      {
+        "ytId": "PTBRNXGQR9Q",
+        "title": "BFI Re-Release Trailer"
+      },
+      {
+        "ytId": "Zll4cjyk6sU",
+        "title": "Extended Trailer"
+      },
+      {
+        "ytId": "qWhS8Pjf-9c",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

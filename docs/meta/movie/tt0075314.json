@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0075314",
+    "type": "movie",
+    "name": "Taxi Driver",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9G26DnAeMbA4sp58Gi0Vze6eQv4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+    "releaseInfo": "1976",
+    "description": "Año 32\n\nPara sobrellevar el insomnio crónico que sufre después de su regreso de Vietnam, Travis decide trabajar como taxista nocturno. Como individuo tiene poco contacto con la gente, pero observa la violencia y desolación en la que se hunde la ciudad de Nueva York. Travis anota en su diario todas sus impresiones, hasta que un día decide pasar a la acción.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0075314",
+    "trailers": [
+      {
+        "source": "ZoXfJE7IUH8",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Taxi Driver",
+        "description": "Análisis 'Taxi Driver' | TARDE DE PERROS S01_E01"
+      },
+      {
+        "source": "XQljOh9p6P8",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Taxi Driver - Tráiler en Castellano - Ya Disponible en DVD, BLU RAY y Plataformas Digitales"
+      },
+      {
+        "source": "zdqCqDSTVNI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "S7ORyD-e7-0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 40th Anniversary Reissue Trailer"
+      },
+      {
+        "source": "UUxD4-dEzn0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZoXfJE7IUH8",
+        "title": "Tarde de perros — Taxi Driver",
+        "description": "Análisis 'Taxi Driver' | TARDE DE PERROS S01_E01"
+      },
+      {
+        "ytId": "XQljOh9p6P8",
+        "title": "Taxi Driver - Tráiler en Castellano - Ya Disponible en DVD, BLU RAY y Plataformas Digitales"
+      },
+      {
+        "ytId": "zdqCqDSTVNI",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "S7ORyD-e7-0",
+        "title": "Official 40th Anniversary Reissue Trailer"
+      },
+      {
+        "ytId": "UUxD4-dEzn0",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

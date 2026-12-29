@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0113277",
+    "type": "movie",
+    "name": "Heat",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kRfh1NCkDXGFrWzL6zDmVnHjRKh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+    "releaseInfo": "1995",
+    "description": "Neil McCauley es un experto ladrón. Su filosofía consiste en vivir sin ataduras que puedan constituir un obstáculo, si las cosas se complican. Su banda la forman criminales profesionales tan cualificados que pueden impresionar incluso al detective Vincent Hanna. Pero Hannah vive tan obsesionado con su trabajo que llega incluso a poner en peligro su relación sentimental. Cuando la banda de McCauley prepara el golpe definitivo y el equipo de Hannah intenta evitarlo, cada uno de ellos comprende que tiene que vérselas con una de las mentes más brillantes a la que se ha enfrentado en su carrera.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Acción"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0113277",
+    "trailers": [
+      {
+        "source": "Q-__IvFvE7E",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Heat",
+        "description": "Análisis 'Heat' de Michael Mann | TARDE DE PERROS S02_E06"
+      },
+      {
+        "source": "14oNcFxiVaQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "7ntQf1Mjy-M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bank Robbery Scene"
+      },
+      {
+        "source": "_rIYXfztyxA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Face To Face"
+      },
+      {
+        "source": "1zvgrhn9el4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Crew"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Q-__IvFvE7E",
+        "title": "Tarde de perros — Heat",
+        "description": "Análisis 'Heat' de Michael Mann | TARDE DE PERROS S02_E06"
+      },
+      {
+        "ytId": "14oNcFxiVaQ",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "7ntQf1Mjy-M",
+        "title": "Bank Robbery Scene"
+      },
+      {
+        "ytId": "_rIYXfztyxA",
+        "title": "Face To Face"
+      },
+      {
+        "ytId": "1zvgrhn9el4",
+        "title": "Crew"
+      }
+    ]
+  }
+}

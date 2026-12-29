@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0110912",
+    "type": "movie",
+    "name": "Pulp Fiction",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hNcQAuquJxTxl2fJFs1R42DrWcf.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+    "releaseInfo": "1994",
+    "description": "Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando llega la hora de trabajar, ambos deben ponerse manos a la obra. Su misión: recuperar un misterioso maletín.",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Comedia"
+    ],
+    "imdbRating": "8.5",
+    "imdb_id": "tt0110912",
+    "trailers": [
+      {
+        "source": "LEH6RxRmehQ",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Pulp Fiction",
+        "description": "Análisis 'Pulp Fiction' | TARDE DE PERROS S01_E11"
+      },
+      {
+        "source": "Yydi7TMo5n0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER pulp fiction"
+      },
+      {
+        "source": "tGpTpVyI_OQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "r1bm09Xxr0Q",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Uma Thurman 'Wants To Dance' in Pulp Fiction w/ John Travolta"
+      },
+      {
+        "source": "Mw8NR6p8gyI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Miracle"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LEH6RxRmehQ",
+        "title": "Tarde de perros — Pulp Fiction",
+        "description": "Análisis 'Pulp Fiction' | TARDE DE PERROS S01_E11"
+      },
+      {
+        "ytId": "Yydi7TMo5n0",
+        "title": "TRAILER pulp fiction"
+      },
+      {
+        "ytId": "tGpTpVyI_OQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "r1bm09Xxr0Q",
+        "title": "Uma Thurman 'Wants To Dance' in Pulp Fiction w/ John Travolta"
+      },
+      {
+        "ytId": "Mw8NR6p8gyI",
+        "title": "A Miracle"
+      }
+    ]
+  }
+}

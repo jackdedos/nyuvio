@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt0082210",
+    "type": "movie",
+    "name": "El crack",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/thPZa2lHHV8wJu71kOHTR90OQ3p.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/p5cbr6otCjYv0WQlNbi8WNE133q.jpg",
+    "releaseInfo": "1981",
+    "description": "El detective privado Germán Areta el Piojo es contratado por un cliente moribundo que antes de morir desea ver a su hija, perdida hace tiempo.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0082210",
+    "trailers": [
+      {
+        "source": "_y_V1ADdW-w",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — El crack",
+        "description": "Análisis 'El crack' de José Luis Garci | TARDE DE PERROS S03_E10 (@FlixOle)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_y_V1ADdW-w",
+        "title": "Tarde de perros — El crack",
+        "description": "Análisis 'El crack' de José Luis Garci | TARDE DE PERROS S03_E10 (@FlixOle)"
+      }
+    ]
+  }
+}

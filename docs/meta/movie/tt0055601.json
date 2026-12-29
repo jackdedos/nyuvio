@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "tt0055601",
+    "type": "movie",
+    "name": "Viridiana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dcXpg8ELDUZMb8MikPReiwH3lYY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2QGuTuyxwCCER9iwSeONW8BAxce.jpg",
+    "releaseInfo": "1962",
+    "description": "Año 69\n\nDon Jaime, un viejo hidalgo español, vive retirado y solitario en su hacienda desde la muerte de su esposa, ocurrida el mismo día de la boda. Un día recibe la visita de su sobrina Viridiana, novicia en un convento, que tiene un gran parecido con su mujer.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0055601",
+    "trailers": [
+      {
+        "source": "ZeaatFfLYmM",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Viridiana",
+        "description": "Análisis 'Viridiana' de Luis Buñuel | TARDE DE PERROS S02_E05 (@FlixOle)"
+      },
+      {
+        "source": "ScqpbxCjZIw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Viridiana - Luis Buñuel (1961)"
+      },
+      {
+        "source": "XlQ3E6wFlzY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Restoration Trailer"
+      },
+      {
+        "source": "o-6rnSMP1rI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Viridiana  Trailer by Luis Bunuel"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZeaatFfLYmM",
+        "title": "Tarde de perros — Viridiana",
+        "description": "Análisis 'Viridiana' de Luis Buñuel | TARDE DE PERROS S02_E05 (@FlixOle)"
+      },
+      {
+        "ytId": "ScqpbxCjZIw",
+        "title": "Viridiana - Luis Buñuel (1961)"
+      },
+      {
+        "ytId": "XlQ3E6wFlzY",
+        "title": "Official 4K Restoration Trailer"
+      },
+      {
+        "ytId": "o-6rnSMP1rI",
+        "title": "Viridiana  Trailer by Luis Bunuel"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0166924",
+    "type": "movie",
+    "name": "Mulholland Drive",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kLpwkbimTwTbsYixCO3eAdNCQJ8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kxgrGGbifN60x5BopH4wk7T4Twe.jpg",
+    "releaseInfo": "2001",
+    "description": "Betty, una joven aspirante a actriz, llega a Los Ángeles para convertirse en estrella de cine y se aloja en el apartamento de su tía. Allí conoce a Rita, una mujer que padece amnesia a causa de un accidente en Mulholland Drive. Las dos juntas deciden investigar quién es Rita y cómo llegó hasta allí.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0166924",
+    "trailers": [
+      {
+        "source": "Ar5fvgNwrWo",
+        "type": "Análisis",
+        "lang": "es",
+        "name": "Tarde de perros — Mulholland Drive",
+        "description": "Análisis 'Mulholland Drive' ('Mulholland Dr.') | TARDE DE PERROS S01_E05"
+      },
+      {
+        "source": "iDSsG6bephI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "MULHOLLAND DRIVE - Tráiler Español"
+      },
+      {
+        "source": "3oa64ktrwKY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer in 4K"
+      },
+      {
+        "source": "U-Y70mhkiJo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "jbZJ487oJlY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official StudioCanal Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ar5fvgNwrWo",
+        "title": "Tarde de perros — Mulholland Drive",
+        "description": "Análisis 'Mulholland Drive' ('Mulholland Dr.') | TARDE DE PERROS S01_E05"
+      },
+      {
+        "ytId": "iDSsG6bephI",
+        "title": "MULHOLLAND DRIVE - Tráiler Español"
+      },
+      {
+        "ytId": "3oa64ktrwKY",
+        "title": "Trailer in 4K"
+      },
+      {
+        "ytId": "U-Y70mhkiJo",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "jbZJ487oJlY",
+        "title": "Official StudioCanal Trailer"
+      }
+    ]
+  }
+}
