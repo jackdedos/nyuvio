@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0073195",
+    "type": "movie",
+    "name": "Tiburón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aCqHb3eFQV8raX30OfGurqPlpjh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+    "releaseInfo": "1975",
+    "description": "Año 15\n\nEn la costa de un pequeño pueblo del Este de Estados Unidos, un enorme tiburón ataca a varias personas. Temiendo las fatales consecuencias que esto puede provocar en el negocio turístico, el alcalde se niega a cerrar las playas y a difundir la noticia. Pero un nuevo ataque del tiburón, en la propia playa, termina con la vida de otro bañista. El terror se ha hecho público, así que un veterano cazador de tiburones, un científico y el jefe de la policía local se unen para dar caza al temible escualo...",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Aventura"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0073195",
+    "trailers": [
+      {
+        "source": "wokjg9FgFXE",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Tiburón",
+        "description": "Retro-crítica 'Tiburon' (Jaws) de Steven Spielberg"
+      },
+      {
+        "source": "IBgwS4JedEw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler 50º Aniversario en español"
+      },
+      {
+        "source": "N9hzLQUGr34",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "50th Anniversary Official Trailer"
+      },
+      {
+        "source": "WKuZJjPSLXQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "IMAX Trailer"
+      },
+      {
+        "source": "YIhxgIZJSbk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Reissue Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wokjg9FgFXE",
+        "title": "Retrocrítica — Tiburón",
+        "description": "Retro-crítica 'Tiburon' (Jaws) de Steven Spielberg"
+      },
+      {
+        "ytId": "IBgwS4JedEw",
+        "title": "Tráiler 50º Aniversario en español"
+      },
+      {
+        "ytId": "N9hzLQUGr34",
+        "title": "50th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "WKuZJjPSLXQ",
+        "title": "IMAX Trailer"
+      },
+      {
+        "ytId": "YIhxgIZJSbk",
+        "title": "Official Reissue Trailer"
+      }
+    ]
+  }
+}

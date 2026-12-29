@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0090756",
+    "type": "movie",
+    "name": "Terciopelo azul",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/rzcigN8ujeVJiEKGP3y3mJybvii.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/s1CBwblInR0ZBIv59CSko2QdLD3.jpg",
+    "releaseInfo": "1986",
+    "description": "Una mañana, Jeffrey Beaumont, después de visitar a su padre en el hospital, encuentra entre unos arbustos una oreja humana. La guarda en una bolsa de papel y la lleva a la comisaría de policía, donde le atiende el detective Williams, que es vecino suyo. Comienza así una misteriosa intriga que desvelará extraños sucesos acontecidos en una pequeña localidad de Carolina del Norte.",
+    "genres": [
+      "Misterio",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0090756",
+    "trailers": [
+      {
+        "source": "VHcaDyN9gvU",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Terciopelo azul",
+        "description": "Retro-crítica 'Terciopelo Azul' (Blue Velvet) de David Lynch"
+      },
+      {
+        "source": "SECSDOK58Vc",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Blue Velvet (Trailer subtitulado)"
+      },
+      {
+        "source": "R9ZB7OldM6Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "rAA6imfqMYQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "k8v4-jxOm0s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Austin Film Society Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VHcaDyN9gvU",
+        "title": "Retrocrítica — Terciopelo azul",
+        "description": "Retro-crítica 'Terciopelo Azul' (Blue Velvet) de David Lynch"
+      },
+      {
+        "ytId": "SECSDOK58Vc",
+        "title": "Blue Velvet (Trailer subtitulado)"
+      },
+      {
+        "ytId": "R9ZB7OldM6Y",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "rAA6imfqMYQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "k8v4-jxOm0s",
+        "title": "Austin Film Society Trailer"
+      }
+    ]
+  }
+}

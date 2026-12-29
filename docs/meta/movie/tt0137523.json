@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0137523",
+    "type": "movie",
+    "name": "El club de la lucha",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sgTAWJFaB2kBvdQxRGabYFiQqEK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+    "releaseInfo": "1999",
+    "description": "Un hombre consumido por el insomnio y una vida sin sentido conoce a Tyler Durden, un carismático anarquista que lo arrastra a un club secreto donde el dolor despierta algo dormido. Lo que comienza como liberación pronto se convierte en una guerra contra el sistema…",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt0137523",
+    "trailers": [
+      {
+        "source": "FNRczERc2BU",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — El club de la lucha",
+        "description": "Retro-crítica 'El Club de la lucha' ('Fight Club')"
+      },
+      {
+        "source": "aIo4Adm96EA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer El Club de la Lucha - Español"
+      },
+      {
+        "source": "dfeUzm6KF4g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "20th Anniversary Trailer"
+      },
+      {
+        "source": "BdJKm16Co6M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "#TBT Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FNRczERc2BU",
+        "title": "Retrocrítica — El club de la lucha",
+        "description": "Retro-crítica 'El Club de la lucha' ('Fight Club')"
+      },
+      {
+        "ytId": "aIo4Adm96EA",
+        "title": "Trailer El Club de la Lucha - Español"
+      },
+      {
+        "ytId": "dfeUzm6KF4g",
+        "title": "20th Anniversary Trailer"
+      },
+      {
+        "ytId": "BdJKm16Co6M",
+        "title": "#TBT Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0118749",
+    "type": "movie",
+    "name": "Boogie nights",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/njDsPPXygxLluTcWrRKtePKIWk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ArpTzQZHWh4UVsgUvV6S7WjTq1n.jpg",
+    "releaseInfo": "1997",
+    "description": "A los 17 años, un joven sexualmente bien dotado (Mark Wahlberg) es descubierto por un director veterano (Burt Reynolds), que lo transforma en una celebridad de la subcultura del mundo del porno en pleno apogeo de los 70. Sin embargo, la fama repentina puede pasar factura",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0118749",
+    "trailers": [
+      {
+        "source": "kyvw1qJZJdo",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Boogie Nights",
+        "description": "Retro-crítica 'Boogie Nights'"
+      },
+      {
+        "source": "IKlXrPdyhsM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "TRAILER Boogie Nights - El Videoclub de los 80s"
+      },
+      {
+        "source": "6__jTfyCMsc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration | Official Trailer"
+      },
+      {
+        "source": "YN7pcEa83dU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "RQL36MyOR5o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kyvw1qJZJdo",
+        "title": "Retrocrítica — Boogie Nights",
+        "description": "Retro-crítica 'Boogie Nights'"
+      },
+      {
+        "ytId": "IKlXrPdyhsM",
+        "title": "TRAILER Boogie Nights - El Videoclub de los 80s"
+      },
+      {
+        "ytId": "6__jTfyCMsc",
+        "title": "4K Restoration | Official Trailer"
+      },
+      {
+        "ytId": "YN7pcEa83dU",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "RQL36MyOR5o",
+        "title": "Original Theatrical Trailer"
+      }
+    ]
+  }
+}

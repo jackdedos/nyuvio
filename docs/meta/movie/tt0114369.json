@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0114369",
+    "type": "movie",
+    "name": "Seven",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uVPcVz4b2hnSGrXYLdIGRXwcivs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
+    "releaseInfo": "1995",
+    "description": "El teniente Somerset, del departamento de homicidios, está a punto de jubilarse y ser reemplazado por el ambicioso y brillante detective David Mills. Ambos tendrán que colaborar en la resolución de una serie de asesinatos cometidos por un psicópata que toma como base la relación de los siete pecados capitales: gula, pereza, soberbia, avaricia, envidia, lujuria e ira. Los cuerpos de las víctimas, sobre los que el asesino se ensaña de manera impúdica, se convertirán para los policías en un enigma que les obligará a viajar al horror y la barbarie más absoluta.",
+    "genres": [
+      "Crimen",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt0114369",
+    "trailers": [
+      {
+        "source": "xa0nMNevfCM",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Seven",
+        "description": "Retro-crítica 'Seven' de David Fincher"
+      },
+      {
+        "source": "KPOuJGkpblk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Trailer"
+      },
+      {
+        "source": "vr3UZ-axauU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "WIi1f5cUADQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "What's In The Box??"
+      },
+      {
+        "source": "qXtjko9KE_g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Finding John Doe's Apartment"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xa0nMNevfCM",
+        "title": "Retrocrítica — Seven",
+        "description": "Retro-crítica 'Seven' de David Fincher"
+      },
+      {
+        "ytId": "KPOuJGkpblk",
+        "title": "Official 4K Trailer"
+      },
+      {
+        "ytId": "vr3UZ-axauU",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "WIi1f5cUADQ",
+        "title": "What's In The Box??"
+      },
+      {
+        "ytId": "qXtjko9KE_g",
+        "title": "Finding John Doe's Apartment"
+      }
+    ]
+  }
+}

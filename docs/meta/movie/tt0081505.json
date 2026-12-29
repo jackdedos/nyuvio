@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0081505",
+    "type": "movie",
+    "name": "El resplandor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mm003Mj2e9kJRsrxiVdPn2BSBPh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+    "releaseInfo": "1980",
+    "description": "Jack Torrance se traslada, junto a su mujer y a su hijo, al impresionante hotel Overlook, en Colorado, para encargarse del mantenimiento del mismo durante la temporada invernal, en la que permanece cerrado y aislado por la nieve. Su idea es escribir su novela al tiempo que cuida de las instalaciones durante esos largos y solitarios meses de invierno, pero desde su llegada al hotel, Jack comienza a padecer inquietantes transtornos de personalidad, al mismo tiempo que en el lugar comienzan a suceder diversos fenómenos paranormales.",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0081505",
+    "trailers": [
+      {
+        "source": "2C-_1iYSr98",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — El resplandor",
+        "description": "Retro-crítica 'El Resplandor' (The Shining) de Stanley Kubrick"
+      },
+      {
+        "source": "A3q03BBwMp4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El resplandor - Trailer"
+      },
+      {
+        "source": "jAE7dNurHR4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "FZQvIJxG9Xs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Trailer"
+      },
+      {
+        "source": "ANKdpe4J2h0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2C-_1iYSr98",
+        "title": "Retrocrítica — El resplandor",
+        "description": "Retro-crítica 'El Resplandor' (The Shining) de Stanley Kubrick"
+      },
+      {
+        "ytId": "A3q03BBwMp4",
+        "title": "El resplandor - Trailer"
+      },
+      {
+        "ytId": "jAE7dNurHR4",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "FZQvIJxG9Xs",
+        "title": "4K Trailer"
+      },
+      {
+        "ytId": "ANKdpe4J2h0",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

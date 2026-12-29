@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0091064",
+    "type": "movie",
+    "name": "La mosca",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lotsO2VRhsmeFKzqncMX9xrYMj6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/g1FzhbtWYKk9WMJYi1X26kf2Q4Q.jpg",
+    "releaseInfo": "1986",
+    "description": "Seth Brundle, un excéntrico y solitario científico que crea uno de los inventos más revolucionarios de la historia: la cabina de teletransportación. En un intento por ponerla a prueba a la vez que ignora todo atisbo de prudencia, decide usarse a sí mismo como cobaya en la primera teletransportación aplicada a un humano, con la mala suerte de que una mosca se introduce junto con él en el artefacto. A partir de allí comenzará para Brundle una gradual pero definitiva transformación, una inquietante metamorfosis que le consumirá poco a poco, poniéndole en peligro a él y a los que le rodean.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0091064",
+    "trailers": [
+      {
+        "source": "JpD2O1BzZgI",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — La mosca",
+        "description": "Retro-crítica 'La mosca' (The Fly) de David Cronenberg"
+      },
+      {
+        "source": "jak8opma0SM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer   La mosca"
+      },
+      {
+        "source": "YPhM5T1DViw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "g3hiJkYyIp4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Fly Collection - The Fly (1986) - Clip: Successful Teleportation (HD)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JpD2O1BzZgI",
+        "title": "Retrocrítica — La mosca",
+        "description": "Retro-crítica 'La mosca' (The Fly) de David Cronenberg"
+      },
+      {
+        "ytId": "jak8opma0SM",
+        "title": "Trailer   La mosca"
+      },
+      {
+        "ytId": "YPhM5T1DViw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "g3hiJkYyIp4",
+        "title": "The Fly Collection - The Fly (1986) - Clip: Successful Teleportation (HD)"
+      }
+    ]
+  }
+}

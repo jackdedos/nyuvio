@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0327056",
+    "type": "movie",
+    "name": "Mystic River",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b6j7T4uBjXdG8FBMuDFsHttgIK2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4ycpMe25LYpzGW42U9amyW9gM53.jpg",
+    "releaseInfo": "2003",
+    "description": "Cuando Jimmy Markum, Dave Boyle y Sean Devine eran unos niños que crecían juntos en un peligroso barrio obrero de Boston, pasaban los días jugando al hockey en la calle. Pero, un día, a Dave le ocurrió algo que marcó para siempre su vida y las de sus amigos. Veinticinco años más tarde, otra tragedia los vuelve a unir: el asesinato de Katie, la hija de 19 años de Jimmy. A Sean, que es policía, le asignan el caso; pero también tiene que estar muy pendiente de Jimmy porque, en su desesperación, está intentando tomarse la justicia por su mano.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0327056",
+    "trailers": [
+      {
+        "source": "oH2YLBKe_2Y",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Mystic River",
+        "description": "Retro-crítica 'Mystic River'"
+      },
+      {
+        "source": "iCYoGicgruU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mystic River (2003) Trailer español HD"
+      },
+      {
+        "source": "W7NktJhrRYQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "_9I55rBqzV8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mystic River - Trailer"
+      },
+      {
+        "source": "MaCMDzqrA4Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Father's Worst Nightmare at the Crime Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "oH2YLBKe_2Y",
+        "title": "Retrocrítica — Mystic River",
+        "description": "Retro-crítica 'Mystic River'"
+      },
+      {
+        "ytId": "iCYoGicgruU",
+        "title": "Mystic River (2003) Trailer español HD"
+      },
+      {
+        "ytId": "W7NktJhrRYQ",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "_9I55rBqzV8",
+        "title": "Mystic River - Trailer"
+      },
+      {
+        "ytId": "MaCMDzqrA4Y",
+        "title": "A Father's Worst Nightmare at the Crime Scene"
+      }
+    ]
+  }
+}

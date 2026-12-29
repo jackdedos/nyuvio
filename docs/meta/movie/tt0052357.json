@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0052357",
+    "type": "movie",
+    "name": "Vértigo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/t4kvoLhrVHW5w5Ku7AQBniVExjN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+    "releaseInfo": "1958",
+    "description": "Scottie Fergusson es un detective de la policía de San Francisco que padece de vértigo. Cuando un compañero cae al vacío desde una cornisa mientras persiguen a un delincuente, Scottie decide retirarse. Gavin Elster, un viejo amigo del colegio, lo contrata para que vigile a su esposa Madeleine, una bella mujer que está obsesionada con su pasado.",
+    "genres": [
+      "Misterio",
+      "Romance",
+      "Suspense"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0052357",
+    "trailers": [
+      {
+        "source": "uMGb-j4sWsM",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Vértigo",
+        "description": "Retro-crítica 'Vértigo (De entre los muertos)' (Vertigo) de Alfred Hitchcock"
+      },
+      {
+        "source": "UHhsEYDg8GI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "nA2ZcD_XAuY",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "TCM 60th Anniversary Spot"
+      },
+      {
+        "source": "95o-QM-lz8g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official 60th Anniversary Trailer"
+      },
+      {
+        "source": "SW9W7dkHEhs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Vertigo 60th Anniversary (1958): Presented by TCM - Midge One Liners"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uMGb-j4sWsM",
+        "title": "Retrocrítica — Vértigo",
+        "description": "Retro-crítica 'Vértigo (De entre los muertos)' (Vertigo) de Alfred Hitchcock"
+      },
+      {
+        "ytId": "UHhsEYDg8GI",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "nA2ZcD_XAuY",
+        "title": "TCM 60th Anniversary Spot"
+      },
+      {
+        "ytId": "95o-QM-lz8g",
+        "title": "Official 60th Anniversary Trailer"
+      },
+      {
+        "ytId": "SW9W7dkHEhs",
+        "title": "Vertigo 60th Anniversary (1958): Presented by TCM - Midge One Liners"
+      }
+    ]
+  }
+}

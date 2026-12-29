@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0078748",
+    "type": "movie",
+    "name": "Alien: El octavo pasajero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pZ9cAe5FxexJjpCaeiETbXzz3Fs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+    "releaseInfo": "1979",
+    "description": "De regreso a la Tierra, la nave de carga Nostromo interrumpe su viaje y despierta a sus siete tripulantes. El ordenador central, MADRE, ha detectado la misteriosa transmisión de una forma de vida desconocida, procedente de un planeta cercano aparentemente deshabitado. La nave se dirige entonces al extraño planeta para investigar el origen de la comunicación.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0078748",
+    "trailers": [
+      {
+        "source": "jzstvbdaDM0",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Alien, el octavo pasajero",
+        "description": "Retro-crítica 'Alien, el octavo pasajero' (Alien) de Ridley Scott"
+      },
+      {
+        "source": "D3oC17nILkw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Alien, el Octavo Pasajero Trailer Oficial"
+      },
+      {
+        "source": "sVwH0hIvV5k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Modern Trailer"
+      },
+      {
+        "source": "MNZPs5AKibU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "#TBT Trailer"
+      },
+      {
+        "source": "L2VWfWC-wI4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Throwback Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jzstvbdaDM0",
+        "title": "Retrocrítica — Alien, el octavo pasajero",
+        "description": "Retro-crítica 'Alien, el octavo pasajero' (Alien) de Ridley Scott"
+      },
+      {
+        "ytId": "D3oC17nILkw",
+        "title": "Alien, el Octavo Pasajero Trailer Oficial"
+      },
+      {
+        "ytId": "sVwH0hIvV5k",
+        "title": "Modern Trailer"
+      },
+      {
+        "ytId": "MNZPs5AKibU",
+        "title": "#TBT Trailer"
+      },
+      {
+        "ytId": "L2VWfWC-wI4",
+        "title": "Throwback Trailer"
+      }
+    ]
+  }
+}

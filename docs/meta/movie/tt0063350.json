@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0063350",
+    "type": "movie",
+    "name": "La noche de los muertos vivientes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5cjDlHqfb6CJV9gUcAcSp7jlEs4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5KtmBSqFtHY3I9t8lgH27Mc0bqY.jpg",
+    "releaseInfo": "1968",
+    "description": "Las radiaciones procedentes de un satélite provocan un fenómeno terrorífico: los muertos salen de sus tumbas y atacan a los hombres para alimentarse. La acción comienza en un cementerio de Pennsylvania, donde Barbara, después de ser atacada por un muerto viviente, huye hacia una granja. Allí también se ha refugiado Ben. Ambos construirán barricadas para defenderse de una multitud de despiadados zombies que sólo pueden ser vencidos con un golpe en la cabeza.",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0063350",
+    "trailers": [
+      {
+        "source": "5kuG0JkZ8Xc",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — La noche de los muertos vivientes",
+        "description": "Retro-crítica 'La noche de los muertos vivientes' (Night of the Living Dead) de George A. Romero"
+      },
+      {
+        "source": "IJrGIN8UXXg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La noche de los muertos vivientes (1968), Trailer (activa los subtitulos)"
+      },
+      {
+        "source": "V5XwrRFP7Zw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "veEQD1Nn_7Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "A Scene from NIGHT OF THE LIVING DEAD"
+      },
+      {
+        "source": "DIuI6T48Sj0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "NIGHT OF THE LIVING DEAD Original Theatrical Trailer [1968]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5kuG0JkZ8Xc",
+        "title": "Retrocrítica — La noche de los muertos vivientes",
+        "description": "Retro-crítica 'La noche de los muertos vivientes' (Night of the Living Dead) de George A. Romero"
+      },
+      {
+        "ytId": "IJrGIN8UXXg",
+        "title": "La noche de los muertos vivientes (1968), Trailer (activa los subtitulos)"
+      },
+      {
+        "ytId": "V5XwrRFP7Zw",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "veEQD1Nn_7Y",
+        "title": "A Scene from NIGHT OF THE LIVING DEAD"
+      },
+      {
+        "ytId": "DIuI6T48Sj0",
+        "title": "NIGHT OF THE LIVING DEAD Original Theatrical Trailer [1968]"
+      }
+    ]
+  }
+}

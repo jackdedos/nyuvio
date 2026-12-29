@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0068646",
+    "type": "movie",
+    "name": "El padrino",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5HlLUsmsv60cZVTzVns9ICZD6zU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+    "releaseInfo": "1972",
+    "description": "Año 55\n\nDon Vito Corleone, conocido dentro de los círculos del hampa como \"El Padrino\", es el patriarca de una de las cinco familias que ejercen el mando de la Cosa Nostra en Nueva York (Estados Unidos) durante la década de 1940. Don Corleone tiene cuatro hijos: una chica, Connie, y tres varones; Sonny, Michael y Fredo. Cuando Vito reclina intervenir en el negocio de estupefacientes, empieza una cruenta lucha de violentos episodios entre las distintas familias del crimen organizado.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "8.7",
+    "imdb_id": "tt0068646",
+    "trailers": [
+      {
+        "source": "pSKWXLAWL_c",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — El padrino",
+        "description": "Retro-crítica 'El Padrino' ('The Godfather')"
+      },
+      {
+        "source": "v72XprPxy3E",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Padrino | Tráiler oficial | 50 aniversario | Paramount Pictures Spain"
+      },
+      {
+        "source": "Ew9ngL1GZvs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "50th Anniversary Trailer"
+      },
+      {
+        "source": "8V2k2YQEQJ4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "gMjmsqvIPGc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "45th Anniversary Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pSKWXLAWL_c",
+        "title": "Retrocrítica — El padrino",
+        "description": "Retro-crítica 'El Padrino' ('The Godfather')"
+      },
+      {
+        "ytId": "v72XprPxy3E",
+        "title": "El Padrino | Tráiler oficial | 50 aniversario | Paramount Pictures Spain"
+      },
+      {
+        "ytId": "Ew9ngL1GZvs",
+        "title": "50th Anniversary Trailer"
+      },
+      {
+        "ytId": "8V2k2YQEQJ4",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "gMjmsqvIPGc",
+        "title": "45th Anniversary Spot"
+      }
+    ]
+  }
+}

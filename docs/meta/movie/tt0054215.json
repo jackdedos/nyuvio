@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0054215",
+    "type": "movie",
+    "name": "Psicosis",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xFbnc2QPG5H5gYWsGbZT4q8Akya.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
+    "releaseInfo": "1960",
+    "description": "Año 34\n\nUna joven secretaria, tras cometer un robo, se marcha de la ciudad y conduce durante horas, parando para descansar en un pequeño motel de carretera regentado por un joven llamado Norman. Todo parece normal y tranquilo en el apartado motel y en la casa de al lado en la que viven Norman y su madre pero, mientras está en la ducha, la joven es asesinada salvajemente a cuchilladas.",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "8.4",
+    "imdb_id": "tt0054215",
+    "trailers": [
+      {
+        "source": "AMJhYpVw8P0",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Psicosis",
+        "description": "Retro-crítica 'Psicosis' ('Psycho')"
+      },
+      {
+        "source": "mC2gOyWuSEY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Psicosis tráiler en castellano"
+      },
+      {
+        "source": "D90QhegiVvo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Reissue Trailer"
+      },
+      {
+        "source": "Dy5MLD-vxiU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fathom Events Trailer"
+      },
+      {
+        "source": "BwVKSGu8wEA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AMJhYpVw8P0",
+        "title": "Retrocrítica — Psicosis",
+        "description": "Retro-crítica 'Psicosis' ('Psycho')"
+      },
+      {
+        "ytId": "mC2gOyWuSEY",
+        "title": "Psicosis tráiler en castellano"
+      },
+      {
+        "ytId": "D90QhegiVvo",
+        "title": "Official Reissue Trailer"
+      },
+      {
+        "ytId": "Dy5MLD-vxiU",
+        "title": "Fathom Events Trailer"
+      },
+      {
+        "ytId": "BwVKSGu8wEA",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

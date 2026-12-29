@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt0071562",
+    "type": "movie",
+    "name": "El padrino II",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mbry0W5PRylSUHsYzdiY2FSJwze.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+    "releaseInfo": "1974",
+    "description": "Año 56\n\nContinuación de la saga de los Corleone con dos historias paralelas: la elección de Michael Corleone como jefe de los negocios familiares y los orígenes del patriarca, el ya fallecido Don Vito, primero en Sicilia y luego en Estados Unidos, donde, empezando desde abajo, llegó a ser un poderosísimo jefe de la mafia de Nueva York.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "8.6",
+    "imdb_id": "tt0071562",
+    "trailers": [
+      {
+        "source": "vtZ88ka9LlM",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — El padrino II",
+        "description": "Retro crítica 'El Padrino. Parte II' ('The Godfather. Part II')"
+      },
+      {
+        "source": "rMT8b3MJ-RI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer: El Padrino II"
+      },
+      {
+        "source": "9O1Iy9od7-A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "FUqe7Hviii4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Sit-Down: Vito’s First Power Move (Subtitled)"
+      },
+      {
+        "source": "qEtuz1ktxeA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"I Know It Was You, Fredo\" - Full Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vtZ88ka9LlM",
+        "title": "Retrocrítica — El padrino II",
+        "description": "Retro crítica 'El Padrino. Parte II' ('The Godfather. Part II')"
+      },
+      {
+        "ytId": "rMT8b3MJ-RI",
+        "title": "Trailer: El Padrino II"
+      },
+      {
+        "ytId": "9O1Iy9od7-A",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "FUqe7Hviii4",
+        "title": "The Sit-Down: Vito’s First Power Move (Subtitled)"
+      },
+      {
+        "ytId": "qEtuz1ktxeA",
+        "title": "\"I Know It Was You, Fredo\" - Full Scene"
+      }
+    ]
+  }
+}

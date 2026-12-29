@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0116282",
+    "type": "movie",
+    "name": "Fargo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e25EHAVCA16rnbeAYl8qrSrc942.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+    "releaseInfo": "1996",
+    "description": "Un hombre apocado y tímido, casado con la hija de un millonario que le impide disfrutar de su fortuna, decide contratar a dos delincuentes para que secuestren a su mujer con el fin de montar un negocio propio con el dinero del rescate. Pero, por una serie de azarosas circunstancias, al secuestro se suman tres brutales asesinatos, lo que obliga a la policía a intervenir.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0116282",
+    "trailers": [
+      {
+        "source": "H_GwO_g7tv4",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Fargo",
+        "description": "Retro-crítica 'Fargo' (1996)"
+      },
+      {
+        "source": "Y4h7NITkNG0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Sizzle"
+      },
+      {
+        "source": "Pg_CqV3VlPg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "aoOZDiswNaw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "zGDRHfUzlzo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "25th Anniversary Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "H_GwO_g7tv4",
+        "title": "Retrocrítica — Fargo",
+        "description": "Retro-crítica 'Fargo' (1996)"
+      },
+      {
+        "ytId": "Y4h7NITkNG0",
+        "title": "Official Sizzle"
+      },
+      {
+        "ytId": "Pg_CqV3VlPg",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "aoOZDiswNaw",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "zGDRHfUzlzo",
+        "title": "25th Anniversary Official Trailer"
+      }
+    ]
+  }
+}

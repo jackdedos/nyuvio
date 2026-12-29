@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0103064",
+    "type": "movie",
+    "name": "Terminator 2: El juicio final",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/10xtoK2SFv6ADIeWxr3mcrjko72.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+    "releaseInfo": "1991",
+    "description": "Ha pasado once años desde que Sarah Connor fue marcada como objetivo para ser eliminada por un cyborg del futuro. Ahora su hijo John, el futuro líder de la resistencia, es el objetivo de un Terminator más moderno, más mortífero. Una vez más, la resistencia se las ha ingeniado para enviar un protector de vuelta al pasado para intentar salvar a John y a su madre Sarah.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0103064",
+    "trailers": [
+      {
+        "source": "yUdSkF7VRpY",
+        "type": "Retrocrítica",
+        "lang": "es",
+        "name": "Retrocrítica — Terminator 2: El juicio final",
+        "description": "Retro-crítica 'Terminator 2: El Juicio Final' ('Terminator 2: Judgement Day')"
+      },
+      {
+        "source": "VQd38bFMoIg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Terminator 2"
+      },
+      {
+        "source": "BuBD2s2NmEM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "35th Anniversary Trailer"
+      },
+      {
+        "source": "2aCC9F8cGCc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "3D Rerelease UK Trailer"
+      },
+      {
+        "source": "lwSysg9o7wE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer -  Official (2015)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "yUdSkF7VRpY",
+        "title": "Retrocrítica — Terminator 2: El juicio final",
+        "description": "Retro-crítica 'Terminator 2: El Juicio Final' ('Terminator 2: Judgement Day')"
+      },
+      {
+        "ytId": "VQd38bFMoIg",
+        "title": "Terminator 2"
+      },
+      {
+        "ytId": "BuBD2s2NmEM",
+        "title": "35th Anniversary Trailer"
+      },
+      {
+        "ytId": "2aCC9F8cGCc",
+        "title": "3D Rerelease UK Trailer"
+      },
+      {
+        "ytId": "lwSysg9o7wE",
+        "title": "New Trailer -  Official (2015)"
+      }
+    ]
+  }
+}
