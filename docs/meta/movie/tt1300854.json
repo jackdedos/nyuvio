@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1300854",
+    "type": "movie",
+    "name": "Iron Man 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ky38H2S7bWVl46OtAH5kJv6pYAw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
+    "releaseInfo": "2013",
+    "description": "El descarado y brillante empresario Tony Stark/Iron Man se enfrentará a un enemigo cuyo poder no conoce límites. Cuando Stark comprende que su enemigo ha destruido su universo personal, se embarca en una angustiosa búsqueda para encontrar a los responsables. Este viaje pondrá a prueba su entereza una y otra vez. Acorralado, Stark tendrá que sobrevivir por sus propios medios, confiando en su ingenio y su instinto para proteger a las personas que quiere.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1300854",
+    "trailers": [
+      {
+        "source": "dFTqavUtV3U",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Iron Man 3 (Reminisce90's)",
+        "description": "The Making Of \"IRON MAN 3\" Behind The Scenes"
+      },
+      {
+        "source": "6Cl8PmVm3YE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Oficial"
+      },
+      {
+        "source": "dc1ynDpSVdE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Teaser Trailer Oficial"
+      },
+      {
+        "source": "YLorLVa95Xo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Domestic Trailer 2"
+      },
+      {
+        "source": "f_h95mEd4TI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Domestic Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dFTqavUtV3U",
+        "title": "Making Of — Iron Man 3 (Reminisce90's)",
+        "description": "The Making Of \"IRON MAN 3\" Behind The Scenes"
+      },
+      {
+        "ytId": "6Cl8PmVm3YE",
+        "title": "Trailer Oficial"
+      },
+      {
+        "ytId": "dc1ynDpSVdE",
+        "title": "Teaser Trailer Oficial"
+      },
+      {
+        "ytId": "YLorLVa95Xo",
+        "title": "Domestic Trailer 2"
+      },
+      {
+        "ytId": "f_h95mEd4TI",
+        "title": "Domestic Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1234721",
+    "type": "movie",
+    "name": "RoboCop",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2ej8wIzOYBgWQ5XlpeFulnkHAoI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xACuC5FwpCdayrcCsJPxYzrl8BO.jpg",
+    "releaseInfo": "2014",
+    "description": "La película comienza con la trágica muerte del agente Murphy, que es asesinado por unos brutales criminales haciéndole saltar por los aires. Un equipo de científicos y doctores reconstruirán sus restos y lo convertirán en un organismo cibernético imparable, programado para combatir el crimen sin descanso. De esta forma crearán a Robocop. Pero lo que nadie se imagina es que bajo su nueva carcasa cibernética, Robocop vive atormentado por los recuerdos de su vida anterior acompañados de pesadillas de su muerte a manos de los despiadados asesinos.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt1234721",
+    "trailers": [
+      {
+        "source": "vlNPdMLZG5g",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — RoboCop (Reminisce90's)",
+        "description": "The Making Of \"ROBOCOP\" Behind The Scenes"
+      },
+      {
+        "source": "8KpSKzT-Fh0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "ROBOCOP - Tráiler español (HD) - SONY PICTURES ESPAÑA - Ya en cines -"
+      },
+      {
+        "source": "_w_BPRUdmsQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RoboCop - Official International Trailer #2"
+      },
+      {
+        "source": "xPLSpmAtc1Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RoboCop  - Official Trailer #2 - In Theaters 2/12/14"
+      },
+      {
+        "source": "7PAOsS3HM78",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "RoboCop - Official International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vlNPdMLZG5g",
+        "title": "Making Of — RoboCop (Reminisce90's)",
+        "description": "The Making Of \"ROBOCOP\" Behind The Scenes"
+      },
+      {
+        "ytId": "8KpSKzT-Fh0",
+        "title": "ROBOCOP - Tráiler español (HD) - SONY PICTURES ESPAÑA - Ya en cines -"
+      },
+      {
+        "ytId": "_w_BPRUdmsQ",
+        "title": "RoboCop - Official International Trailer #2"
+      },
+      {
+        "ytId": "xPLSpmAtc1Q",
+        "title": "RoboCop  - Official Trailer #2 - In Theaters 2/12/14"
+      },
+      {
+        "ytId": "7PAOsS3HM78",
+        "title": "RoboCop - Official International Trailer"
+      }
+    ]
+  }
+}

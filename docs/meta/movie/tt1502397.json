@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt1502397",
+    "type": "movie",
+    "name": "Bad Boys for Life",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zXYARspjKpwN9vAOp2F9MF3NWa1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eAIHqfS3kXm7kZl4j7ZBfdegyEz.jpg",
+    "releaseInfo": "2020",
+    "description": "Los detectives Mike Lowrey y Marcus Burnett vuelven a la acción, aunque esta vez atraviesan momentos muy diferentes de sus vidas: mientras Mike se enfrenta a la crisis de la mediana edad, Marcus empieza a plantearse la jubilación. Sin embargo, un nuevo caso les obligará a dejar sus dudas a un lado y trabajar juntos una vez más. Para hacer frente a esta peligrosa amenaza, deberán colaborar con una joven unidad policial de métodos mucho más modernos, lo que provocará numerosos choques entre ambas generaciones. Entre persecuciones, tiroteos y situaciones llenas de humor, los dos amigos demostrarán que, a pesar del paso del tiempo, siguen siendo chicos malos.",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt1502397",
+    "trailers": [
+      {
+        "source": "Li6WOB6Ieuk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Bad Boys for Life (Reminisce90's)",
+        "description": "The Making Of \"BAD BOYS FOR LIFE\" Behind The Scenes"
+      },
+      {
+        "source": "7d8dJEmuPWg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Bad Boys for Life (Tomas falsas, Reminisce90's)",
+        "description": "BAD BOYS FOR LIFE \"Bloopers\""
+      },
+      {
+        "source": "a217119R3tE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "BAD BOYS FOR LIFE. Tráiler Oficial #2 HD en español. Ya en cines."
+      },
+      {
+        "source": "bbqWBZEjSO8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "BAD BOYS FOR LIFE. Tráiler Oficial HD en español. Ya en cines."
+      },
+      {
+        "source": "kwD0-awPZms",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "BAD BOYS FOR LIFE. Cabalgan de nuevo. Ya en cines."
+      },
+      {
+        "source": "R228yPrwqTo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BAD BOYS FOR LIFE - Official Trailer #2 (HD)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Li6WOB6Ieuk",
+        "title": "Making Of — Bad Boys for Life (Reminisce90's)",
+        "description": "The Making Of \"BAD BOYS FOR LIFE\" Behind The Scenes"
+      },
+      {
+        "ytId": "7d8dJEmuPWg",
+        "title": "Making Of — Bad Boys for Life (Tomas falsas, Reminisce90's)",
+        "description": "BAD BOYS FOR LIFE \"Bloopers\""
+      },
+      {
+        "ytId": "a217119R3tE",
+        "title": "BAD BOYS FOR LIFE. Tráiler Oficial #2 HD en español. Ya en cines."
+      },
+      {
+        "ytId": "bbqWBZEjSO8",
+        "title": "BAD BOYS FOR LIFE. Tráiler Oficial HD en español. Ya en cines."
+      },
+      {
+        "ytId": "kwD0-awPZms",
+        "title": "BAD BOYS FOR LIFE. Cabalgan de nuevo. Ya en cines."
+      },
+      {
+        "ytId": "R228yPrwqTo",
+        "title": "BAD BOYS FOR LIFE - Official Trailer #2 (HD)"
+      }
+    ]
+  }
+}

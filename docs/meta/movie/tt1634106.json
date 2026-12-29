@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt1634106",
+    "type": "movie",
+    "name": "Bloodshot",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/b0Sokh7DazDAxGOpt0ln9soTTET.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zlqMASc3vEtdym2OvXgE7fC6onT.jpg",
+    "releaseInfo": "2020",
+    "description": "Ray Garrison, también conocido como Bloodshot, es resucitado por la compañía Rising Spirit Technologies a través del uso de nanotecnología. Mientras lucha por recuperar la memoria, Ray trata de volver a ser el que era antes de sufrir el accidente que le dejaría amnésico.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1634106",
+    "trailers": [
+      {
+        "source": "ykdPStgEBq8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Bloodshot (Reminisce90's)",
+        "description": "The Making Of \"BLOODSHOT\" Behind The Scenes"
+      },
+      {
+        "source": "CK_H1QRR8l4",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Bloodshot (Final alternativo, Reminisce90's)",
+        "description": "BLOODSHOT \"Alternate Ending\" Scene"
+      },
+      {
+        "source": "5nOea-_3iKI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "BLOODSHOT. Tráiler Oficial HD en español. Ya en cines."
+      },
+      {
+        "source": "VdzT7eJzFeE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "BLOODSHOT. Tráiler Internacional HD en español. Ya en cines."
+      },
+      {
+        "source": "0R-qIOGyEcw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer #2"
+      },
+      {
+        "source": "vOUVVDWdXbo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ykdPStgEBq8",
+        "title": "Making Of — Bloodshot (Reminisce90's)",
+        "description": "The Making Of \"BLOODSHOT\" Behind The Scenes"
+      },
+      {
+        "ytId": "CK_H1QRR8l4",
+        "title": "Making Of — Bloodshot (Final alternativo, Reminisce90's)",
+        "description": "BLOODSHOT \"Alternate Ending\" Scene"
+      },
+      {
+        "ytId": "5nOea-_3iKI",
+        "title": "BLOODSHOT. Tráiler Oficial HD en español. Ya en cines."
+      },
+      {
+        "ytId": "VdzT7eJzFeE",
+        "title": "BLOODSHOT. Tráiler Internacional HD en español. Ya en cines."
+      },
+      {
+        "ytId": "0R-qIOGyEcw",
+        "title": "International Trailer #2"
+      },
+      {
+        "ytId": "vOUVVDWdXbo",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

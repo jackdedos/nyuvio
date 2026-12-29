@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "id": "tt2004420",
+    "type": "movie",
+    "name": "Malditos vecinos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/f3zFfLgh0snxZxcOHxDYAyczXGA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hwn0kQiRXhF8G1bEA8NqhIApkXd.jpg",
+    "releaseInfo": "2014",
+    "description": "Aparentemente, Mac Radner y su esposa Kelly han hecho realidad el sueño americano: acaban de tener una niña adorable y se han comprado una preciosa casa en las afueras. La pareja de treintañeros está convencida de que ha adquirido el aplomo necesario para la vida de adultos, pero estos exjuerguistas van a enfrentarse a un reto inesperado. Cuando Mac y Kelly descubren que sus nuevos vecinos son los miembros de la fraternidad Delta Psi Beta, con el carismático presidente Teddy Sanders a la cabeza, intentan estar a la altura de la situación y parecer más colegas que adultos. Pero las juergas de los chicos adquieren proporciones épicas y a la pareja no le queda más remedio que poner un poco de orden. La guerra entre vecinos escala a la velocidad del rayo a medida que el matrimonio se las ingenia para que expulsen a los universitarios, y estos últimos, para hacer perder la poca cordura que les queda a los nuevos padres.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt2004420",
+    "trailers": [
+      {
+        "source": "ktfv2I_iZcQ",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Malditos vecinos (Reminisce90's)",
+        "description": "\"BAD NEIGHBOURS\" Behind The Scenes"
+      },
+      {
+        "source": "baw3wUiU6Bk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Neighbors (Vecinos) - Trailer #1 - Subtitulado"
+      },
+      {
+        "source": "VI18Jc2roqY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Restricted Trailer 2"
+      },
+      {
+        "source": "vP9QCAcGy7Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "pzZgJZMXNEc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ktfv2I_iZcQ",
+        "title": "Making Of — Malditos vecinos (Reminisce90's)",
+        "description": "\"BAD NEIGHBOURS\" Behind The Scenes"
+      },
+      {
+        "ytId": "baw3wUiU6Bk",
+        "title": "Neighbors (Vecinos) - Trailer #1 - Subtitulado"
+      },
+      {
+        "ytId": "VI18Jc2roqY",
+        "title": "Restricted Trailer 2"
+      },
+      {
+        "ytId": "vP9QCAcGy7Y",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "pzZgJZMXNEc",
+        "title": "Theatrical Trailer"
+      }
+    ]
+  }
+}

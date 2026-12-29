@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt0443274",
+    "type": "movie",
+    "name": "En el punto de mira",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mQJUd5tlR9qBSokuAqmaRuP8sv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5c3RpVjkNzrguLUBHqOG1kFI5Kb.jpg",
+    "releaseInfo": "2008",
+    "description": "El presidente de los Estados Unidos viaja a Salamanca para dar una conferencia. En medio del mitin, alguien intenta atentar contra su vida. La historia está contada a través de los ojos de ocho testigos: ocho versiones distintas sobre un único hecho. ¿Qué ocurrió realmente?",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0443274",
+    "trailers": [
+      {
+        "source": "z-gHJmAQrHI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — En el punto de mira (Reminisce90's)",
+        "description": "The Making Of \"VANTAGE POINT\" Behind The Scenes"
+      },
+      {
+        "source": "8lz9YlL1_WA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer D"
+      },
+      {
+        "source": "vDp-08uNH0Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ObslcA3FhwU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "rWDajgnV528",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Put It Together"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "z-gHJmAQrHI",
+        "title": "Making Of — En el punto de mira (Reminisce90's)",
+        "description": "The Making Of \"VANTAGE POINT\" Behind The Scenes"
+      },
+      {
+        "ytId": "8lz9YlL1_WA",
+        "title": "International Trailer D"
+      },
+      {
+        "ytId": "vDp-08uNH0Y",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ObslcA3FhwU",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "rWDajgnV528",
+        "title": "Put It Together"
+      }
+    ]
+  }
+}

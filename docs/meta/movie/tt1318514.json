@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt1318514",
+    "type": "movie",
+    "name": "El origen del planeta de los simios",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6TqjIMQV11NkHMuriprN3xNoN6o.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6cCF0KMUO2QmrVsQFujkQduREXX.jpg",
+    "releaseInfo": "2011",
+    "description": "Will Rodman es un joven científico que está investigando con monos para obtener un tratamiento contra el alzheimer, una enfermedad que afecta a su padre. Uno de esos primates, al que llaman César, experimenta una evolución en su inteligencia tan notable que el protagonista decide llevárselo a su casa para protegerlo. Le ayudará una bella primatóloga llamada Caroline.",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt1318514",
+    "trailers": [
+      {
+        "source": "FbuKDtVLpfw",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El origen del planeta de los simios (Reminisce90's)",
+        "description": "The Making Of \"RISE OF THE PLANET OF THE APES\" Behind The Scenes"
+      },
+      {
+        "source": "e3-vnIKDV2Q",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Origen del Planeta de los Simios Trailer HD"
+      },
+      {
+        "source": "P1yKN0llkrY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "VzDt7uBBIOI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "iMSgkP19Guc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "FbuKDtVLpfw",
+        "title": "Making Of — El origen del planeta de los simios (Reminisce90's)",
+        "description": "The Making Of \"RISE OF THE PLANET OF THE APES\" Behind The Scenes"
+      },
+      {
+        "ytId": "e3-vnIKDV2Q",
+        "title": "El Origen del Planeta de los Simios Trailer HD"
+      },
+      {
+        "ytId": "P1yKN0llkrY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "VzDt7uBBIOI",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "iMSgkP19Guc",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

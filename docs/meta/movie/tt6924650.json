@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt6924650",
+    "type": "movie",
+    "name": "Midway",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zjbNizlvp7G1fcUtmJeDzaxtIGW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5xegGPhCSVMKbyh6zeT6Th0BWLB.jpg",
+    "releaseInfo": "2019",
+    "description": "1942, Segunda Guerra Mundial. Después del devastador ataque sorpresa que destruyó Pearl Harbor, la Armada Imperial Japonesa se prepara para un nuevo ataque. Pero el Almirante Nimitz  y Dick Best, el mejor piloto de la armada estadounidense, preparan un contraataque al imponente ejército japonés. Dick encabezará un ataque masivo que hará que Japón se dé cuenta de su error. Una decisión que cambió el curso de la historia para siempre. Mientras estos dos titánicos enemigos emprenden una letal batalla para cambiar el rumbo de la guerra, todas las miradas se vuelcan hacia la remota isla de Midway, donde una serie de impactantes ataques aéreos y marítimos pondrán a prueba la potencia y la fortaleza de ambas naciones.",
+    "genres": [
+      "Bélica",
+      "Historia",
+      "Acción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt6924650",
+    "trailers": [
+      {
+        "source": "AXtbGaMLx7E",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Midway (Reminisce90's)",
+        "description": "The Making Of \"MIDWAY\" Behind The Scenes"
+      },
+      {
+        "source": "sJrtMy_PmYI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Midway - Tráiler oficial en español"
+      },
+      {
+        "source": "l9laReRAYFk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Midway (2019 Movie) New Trailer – Ed Skrein, Mandy Moore, Nick Jonas, Woody Harrelson"
+      },
+      {
+        "source": "Z_7eN5iloyk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Midway (2019 Movie) Teaser Trailer — Ed Skrein, Patrick Wilson, Nick Jonas"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AXtbGaMLx7E",
+        "title": "Making Of — Midway (Reminisce90's)",
+        "description": "The Making Of \"MIDWAY\" Behind The Scenes"
+      },
+      {
+        "ytId": "sJrtMy_PmYI",
+        "title": "Midway - Tráiler oficial en español"
+      },
+      {
+        "ytId": "l9laReRAYFk",
+        "title": "Midway (2019 Movie) New Trailer – Ed Skrein, Mandy Moore, Nick Jonas, Woody Harrelson"
+      },
+      {
+        "ytId": "Z_7eN5iloyk",
+        "title": "Midway (2019 Movie) Teaser Trailer — Ed Skrein, Patrick Wilson, Nick Jonas"
+      }
+    ]
+  }
+}

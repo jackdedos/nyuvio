@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt2334879",
+    "type": "movie",
+    "name": "Asalto al poder",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7Ri9YvVFMsTsBCZphs13sEIvU5H.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eVidMQ5eXDhRizo9ig1X4iWCDqe.jpg",
+    "releaseInfo": "2013",
+    "description": "John Cale, un policía del Capitolio, ve rechazada su petición de entrar en el Servicio Secreto para proteger al Presidente de los Estados Unidos James Sawyer. Para no decepcionar a su hija, la lleva a hacer un tour por la Casa Blanca. En ese momento, un comando paramilitar fuertemente armado asalta el edificio. Con el Gobierno de la nación sumido en el caos, Cale intentará salvar al Presidente, a su hija y al país.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt2334879",
+    "trailers": [
+      {
+        "source": "abZdUnHSsuU",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Asalto al poder (Reminisce90's)",
+        "description": "The Making Of \"WHITE HOUSE DOWN\" Behind The Scenes"
+      },
+      {
+        "source": "kXUMw9KGWe8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Asalto al Poder - Tráiler Final en ESPAÑOL | Sony Pictures España"
+      },
+      {
+        "source": "aVzMUz3coio",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "WHITE HOUSE DOWN - Trailer - On Blu-ray and DVD 20th January"
+      },
+      {
+        "source": "OtCjhx9-iHo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "WHITE HOUSE DOWN - Official Trailer - At Cinemas September 13"
+      },
+      {
+        "source": "WfaTlmYvTA8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "WHITE HOUSE DOWN - Official Trailer - In Theaters June 28th"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "abZdUnHSsuU",
+        "title": "Making Of — Asalto al poder (Reminisce90's)",
+        "description": "The Making Of \"WHITE HOUSE DOWN\" Behind The Scenes"
+      },
+      {
+        "ytId": "kXUMw9KGWe8",
+        "title": "Asalto al Poder - Tráiler Final en ESPAÑOL | Sony Pictures España"
+      },
+      {
+        "ytId": "aVzMUz3coio",
+        "title": "WHITE HOUSE DOWN - Trailer - On Blu-ray and DVD 20th January"
+      },
+      {
+        "ytId": "OtCjhx9-iHo",
+        "title": "WHITE HOUSE DOWN - Official Trailer - At Cinemas September 13"
+      },
+      {
+        "ytId": "WfaTlmYvTA8",
+        "title": "WHITE HOUSE DOWN - Official Trailer - In Theaters June 28th"
+      }
+    ]
+  }
+}

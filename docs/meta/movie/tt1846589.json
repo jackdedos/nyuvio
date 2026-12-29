@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1846589",
+    "type": "movie",
+    "name": "Hunter Killer: Caza en las profundidades",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nzC37wvOkZr0utsuEvJjH0P9URV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gCIB3DdK00DyfwosVGf7pnFFdK3.jpg",
+    "releaseInfo": "2018",
+    "description": "El capitán Joe Glass, un hombre firme pero justo y con un código moral muy exigente, se va a encargar de liderar una importante misión. Junto con un grupo de Navy Seals, y desde un submarino de los Estados Unidos, deberá rescatar al presidente de Rusia que ha sido hecho prisionero tras un golpe militar. Glass y su equipo deberán evitar a toda costa que la situación desemboque en una Tercera Guerra Mundial.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt1846589",
+    "trailers": [
+      {
+        "source": "1j8t6rTAc9c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Hunter Killer (Reminisce90's)",
+        "description": "The Making Of \"HUNTER KILLER\" Behind The Scenes"
+      },
+      {
+        "source": "kqxsE6gZhtg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "HUNTER KILLER - Trailer"
+      },
+      {
+        "source": "mnP_z3qXDCQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "XEm1M1UEjCA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "dCCbyl6j6Sg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "“It's a Hit”"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1j8t6rTAc9c",
+        "title": "Making Of — Hunter Killer (Reminisce90's)",
+        "description": "The Making Of \"HUNTER KILLER\" Behind The Scenes"
+      },
+      {
+        "ytId": "kqxsE6gZhtg",
+        "title": "HUNTER KILLER - Trailer"
+      },
+      {
+        "ytId": "mnP_z3qXDCQ",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "XEm1M1UEjCA",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "dCCbyl6j6Sg",
+        "title": "“It's a Hit”"
+      }
+    ]
+  }
+}

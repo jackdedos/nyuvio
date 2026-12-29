@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt2179136",
+    "type": "movie",
+    "name": "El francotirador",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ntso1nvAVIEdzjc4Tc9nB7MPSKu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rl95VDEP3nsUQmGzE0S1S7y6T0N.jpg",
+    "releaseInfo": "2014",
+    "description": "El marine del grupo de operaciones especiales de la Marina de Estados Unidos Chris Kyle es enviado a Irak con una sola misión: proteger a sus compañeros de ejército. Su precisión milimétrica salva incontables vidas en el campo de batalla y, a medida que se extienden sus valientes hazañas, se gana el apodo de 'Leyenda'. Sin embargo, su reputación también crece detrás de las líneas enemigas, de manera que ponen precio a su cabeza y se convierte en objetivo prioritario de los insurgentes. Al mismo tiempo también se está enfrentando a otra batalla en casa: ser un buen marido y padre desde el otro lado del mundo.",
+    "genres": [
+      "Bélica",
+      "Acción"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt2179136",
+    "trailers": [
+      {
+        "source": "bJj74tB06s8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El francotirador (Reminisce90's)",
+        "description": "The Making Of \"AMERICAN SNIPER\" One Solider's Story :The Journey Of American Sniper"
+      },
+      {
+        "source": "iq7smHSQPho",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Ultra HD Official Trailer"
+      },
+      {
+        "source": "5bP1f_1o-zo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer 2"
+      },
+      {
+        "source": "99k3u9ay1gs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "cRbAXWfthtA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bJj74tB06s8",
+        "title": "Making Of — El francotirador (Reminisce90's)",
+        "description": "The Making Of \"AMERICAN SNIPER\" One Solider's Story :The Journey Of American Sniper"
+      },
+      {
+        "ytId": "iq7smHSQPho",
+        "title": "4K Ultra HD Official Trailer"
+      },
+      {
+        "ytId": "5bP1f_1o-zo",
+        "title": "Official Trailer 2"
+      },
+      {
+        "ytId": "99k3u9ay1gs",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "cRbAXWfthtA",
+        "title": "Official UK Trailer"
+      }
+    ]
+  }
+}

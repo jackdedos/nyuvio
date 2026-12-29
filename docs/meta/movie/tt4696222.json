@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "id": "tt4696222",
+    "type": "movie",
+    "name": "Northern Limit Line",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eiK75tIcn8JBi1QnqwBL0CcJtbO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rj7NPvwrm7wikDZgSdvEgSOWS80.jpg",
+    "releaseInfo": "2015",
+    "description": "Basada en hechos reales, la película narra la conocida como Segunda Batalla de Yeonpyeong, relatando la vida de algunos de los jóvenes soldados que lucharon y murieron allí. El combate tuvo lugar en el Mar Amarillo el 29 de junio de 2002, cuando dos barcos norcoreanos atravesaron la línea límite norte, disparando al patrullero de Corea del Sur Chamsuri 357, matando a seis hombres e hiriendo a otros dieciocho.",
+    "genres": [
+      "Bélica",
+      "Historia"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt4696222",
+    "trailers": [
+      {
+        "source": "MeENgQUoG2s",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Northern Limit Line (Parte 1/4, Reminisce90's)",
+        "description": "The Making Of \"NORTHERN LIMIT LINE\" #1 Battle Log"
+      },
+      {
+        "source": "mwRj8ehAUHc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Northern Limit Line (Parte 2/4, Reminisce90's)",
+        "description": "The Making Of \"NORTHERN LIMIT LINE\" #2 Sea Battle"
+      },
+      {
+        "source": "o7Ic1uBmwXI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Northern Limit Line (Parte 3/4, Reminisce90's)",
+        "description": "The Making Of \"NORTHERN LIMIT LINE\" #3 War Veterans"
+      },
+      {
+        "source": "ozqHMxlRCjY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Northern Limit Line (Parte 4/4, Reminisce90's)",
+        "description": "The Making Of \"NORTHERN LIMIT LINE\" #4 Chamsuori No.357 BattleShip"
+      },
+      {
+        "source": "6IYnBYSsqy0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Northern Limit Line Official US Release Trailer 1 (2015) - Lee Hyun-woo Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MeENgQUoG2s",
+        "title": "Making Of — Northern Limit Line (Parte 1/4, Reminisce90's)",
+        "description": "The Making Of \"NORTHERN LIMIT LINE\" #1 Battle Log"
+      },
+      {
+        "ytId": "mwRj8ehAUHc",
+        "title": "Making Of — Northern Limit Line (Parte 2/4, Reminisce90's)",
+        "description": "The Making Of \"NORTHERN LIMIT LINE\" #2 Sea Battle"
+      },
+      {
+        "ytId": "o7Ic1uBmwXI",
+        "title": "Making Of — Northern Limit Line (Parte 3/4, Reminisce90's)",
+        "description": "The Making Of \"NORTHERN LIMIT LINE\" #3 War Veterans"
+      },
+      {
+        "ytId": "ozqHMxlRCjY",
+        "title": "Making Of — Northern Limit Line (Parte 4/4, Reminisce90's)",
+        "description": "The Making Of \"NORTHERN LIMIT LINE\" #4 Chamsuori No.357 BattleShip"
+      },
+      {
+        "ytId": "6IYnBYSsqy0",
+        "title": "Northern Limit Line Official US Release Trailer 1 (2015) - Lee Hyun-woo Movie HD"
+      }
+    ]
+  }
+}

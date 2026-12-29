@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt2106361",
+    "type": "movie",
+    "name": "En el ojo de la tormenta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3uXIByYUDDhRgkY4uyIE9bgTdA3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/965wciBY5wAbQPd6AJyVgBZSk1i.jpg",
+    "releaseInfo": "2014",
+    "description": "En el transcurso de un solo día, la ciudad de Silverton es azotada por una serie de tornados sin precedentes. Toda la ciudad está a merced de ciclones erráticos y mortales, mientras que los cazadores de tormentas predicen que lo peor está aún por llegar. La mayoría de las personas buscan refugio, mientras que otras corren hacia el vórtice, poniendo a prueba hasta dónde está dispuesto a llegar un cazador de tormentas para conseguir esa foto única que sólo se hace una vez en la vida. Contada a través de los ojos y de los objetivos fotográficos de cazadores profesionales de tormentas, aficionados en busca de emociones y valientes vecinos de la ciudad, “En el ojo de la tormenta” te lleva directamente al ojo de la tormenta para experimentar lo que ofrece la Madre Naturaleza en sus momentos más extremos.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt2106361",
+    "trailers": [
+      {
+        "source": "zVkolHjoVtY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — En el ojo de la tormenta (Reminisce90's)",
+        "description": "The Making Of \"INTO THE STORM\" Behind The Scenes"
+      },
+      {
+        "source": "iJJJUEy5Vsg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "En el Ojo de la Tormenta - Tráiler Oficial en español HD"
+      },
+      {
+        "source": "eierBlblwec",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Into the Storm (2014) - Trailer"
+      },
+      {
+        "source": "EVg8nKNGC5E",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Into the Storm Official Teaser Trailer #1 (2014) - Richard Armitage Thriller HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zVkolHjoVtY",
+        "title": "Making Of — En el ojo de la tormenta (Reminisce90's)",
+        "description": "The Making Of \"INTO THE STORM\" Behind The Scenes"
+      },
+      {
+        "ytId": "iJJJUEy5Vsg",
+        "title": "En el Ojo de la Tormenta - Tráiler Oficial en español HD"
+      },
+      {
+        "ytId": "eierBlblwec",
+        "title": "Into the Storm (2014) - Trailer"
+      },
+      {
+        "ytId": "EVg8nKNGC5E",
+        "title": "Into the Storm Official Teaser Trailer #1 (2014) - Richard Armitage Thriller HD"
+      }
+    ]
+  }
+}

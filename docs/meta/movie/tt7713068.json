@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt7713068",
+    "type": "movie",
+    "name": "Aves de Presa y la fantabulosa emancipación de Harley Quinn",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1wLqXiiiaTSK8Y0n7N85O0jaNJm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3zBjU7mXlzxJKAStRzlNDZRGT0m.jpg",
+    "releaseInfo": "2020",
+    "description": "Después de separarse del Joker, Harley Quinn y otras tres heroínas (Canario Negro, Cazadora y Renée Montoya) unen sus fuerzas para salvar a una niña del malvado rey del crimen, Máscara Negra.",
+    "genres": [
+      "Acción",
+      "Crimen"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt7713068",
+    "trailers": [
+      {
+        "source": "bdc0qaU5FrE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Aves de Presa (Reminisce90's)",
+        "description": "The Making Of \"BIRDS OF PREY\" Behind The Scenes"
+      },
+      {
+        "source": "TITXxNWGbyk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Aves de Presa - Tráiler Oficial 2"
+      },
+      {
+        "source": "ogo8AlGVa70",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Aves de Presa - Tráiler Oficial 1"
+      },
+      {
+        "source": "p4L-kEhCRfc",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Aves de Presa - 10 primeros minutos"
+      },
+      {
+        "source": "q2u2raiIlm0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bdc0qaU5FrE",
+        "title": "Making Of — Aves de Presa (Reminisce90's)",
+        "description": "The Making Of \"BIRDS OF PREY\" Behind The Scenes"
+      },
+      {
+        "ytId": "TITXxNWGbyk",
+        "title": "Aves de Presa - Tráiler Oficial 2"
+      },
+      {
+        "ytId": "ogo8AlGVa70",
+        "title": "Aves de Presa - Tráiler Oficial 1"
+      },
+      {
+        "ytId": "p4L-kEhCRfc",
+        "title": "Aves de Presa - 10 primeros minutos"
+      },
+      {
+        "ytId": "q2u2raiIlm0",
+        "title": "Official 4K Trailer"
+      }
+    ]
+  }
+}

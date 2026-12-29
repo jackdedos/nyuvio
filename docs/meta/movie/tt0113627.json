@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0113627",
+    "type": "movie",
+    "name": "Leaving Las Vegas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pzp3EwKATK7Xl8K14L85daSt60M.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ckTh7Ej33m9O4eiKDQ1u91Opd9N.jpg",
+    "releaseInfo": "1995",
+    "description": "Ben es un alcohólico cuya vida se está yendo al traste. Decide irse a Las Vegas, la ciudad donde los bares nunca cierran, para beber hasta morir. Allí conoce a Sera, una prostituta. Se aceptan, se enamoran, se separan y se reencuentran. Una maravillosa historia sobre dos personas que aprenden a aceptarse el uno al otro, sobre cómo en medio de la oscuridad puede surgir una pequeña llama de esperanza en sus vidas.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0113627",
+    "trailers": [
+      {
+        "source": "n4fQbZwSVsM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Leaving Las Vegas (Reminisce90's)",
+        "description": "\"LEAVING LAS VEGAS\" Behind The Scenes"
+      },
+      {
+        "source": "PW_piBbb_lc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Restoration Trailer"
+      },
+      {
+        "source": "O4HrGa2-RLc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "JaWM3DmiCVA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cashing the Check at the Bank"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n4fQbZwSVsM",
+        "title": "Making Of — Leaving Las Vegas (Reminisce90's)",
+        "description": "\"LEAVING LAS VEGAS\" Behind The Scenes"
+      },
+      {
+        "ytId": "PW_piBbb_lc",
+        "title": "Official Restoration Trailer"
+      },
+      {
+        "ytId": "O4HrGa2-RLc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "JaWM3DmiCVA",
+        "title": "Cashing the Check at the Bank"
+      }
+    ]
+  }
+}

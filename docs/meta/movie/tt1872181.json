@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1872181",
+    "type": "movie",
+    "name": "The Amazing Spider-Man 2: El Poder de Electro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/A0K1rY3FCQGO5rSH0Ken9GareSA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k0hlAzTryCYX1O1LyC6P8tAa8s0.jpg",
+    "releaseInfo": "2014",
+    "description": "Peter Parker intenta encontrar el equilibrio entre su vida como Spider-Man y su relación con Gwen Stacy, mientras sigue luchando por cumplir la promesa de mantenerla alejada de los peligros que le rodean. Sin embargo, la aparición de Electro, un poderoso villano capaz de controlar la electricidad, pondrá en peligro la ciudad y a todos sus habitantes. Además, el regreso de su viejo amigo Harry Osborn traerá nuevas revelaciones sobre el pasado de Peter y los secretos de su familia. Entre nuevos enemigos, difíciles decisiones y sentimientos enfrentados, Spider-Man deberá demostrar una vez más su valentía para proteger a quienes más quiere.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt1872181",
+    "trailers": [
+      {
+        "source": "mrwxm-AUpYk",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Amazing Spider-Man 2 (Música, Reminisce90's)",
+        "description": "The Music Of \"The Amazing Spider-Man 2\" With Director : Marc Webb"
+      },
+      {
+        "source": "oMpJJ6GMj68",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Final en español"
+      },
+      {
+        "source": "BQq8z6o3aJk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial en español"
+      },
+      {
+        "source": "DlM2CWNTQ84",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Final Trailer"
+      },
+      {
+        "source": "b6Kq4s0GPfE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mrwxm-AUpYk",
+        "title": "Making Of — The Amazing Spider-Man 2 (Música, Reminisce90's)",
+        "description": "The Music Of \"The Amazing Spider-Man 2\" With Director : Marc Webb"
+      },
+      {
+        "ytId": "oMpJJ6GMj68",
+        "title": "Tráiler Final en español"
+      },
+      {
+        "ytId": "BQq8z6o3aJk",
+        "title": "Tráiler oficial en español"
+      },
+      {
+        "ytId": "DlM2CWNTQ84",
+        "title": "Final Trailer"
+      },
+      {
+        "ytId": "b6Kq4s0GPfE",
+        "title": "International Trailer"
+      }
+    ]
+  }
+}

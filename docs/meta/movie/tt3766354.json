@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt3766354",
+    "type": "movie",
+    "name": "The Equalizer II",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bzOMMHrMqvRSLlmsXIlbTJT8vFj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/z7noaCJ4KtmhwHw7QcNtnMMo4Qy.jpg",
+    "releaseInfo": "2018",
+    "description": "Robert McCall imparte una justicia inquebrantable a los explotados y oprimidos, pero eso podría cambiar cuando se trata de un ser querido.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt3766354",
+    "trailers": [
+      {
+        "source": "b6dAjnFGyqc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Equalizer II (Reminisce90's)",
+        "description": "The Making Of \"THE EQUALIZER 2\" Behind The Scenes"
+      },
+      {
+        "source": "rzd9VC0vN3c",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Equalizer II (Audición NBA, Reminisce90's)",
+        "description": "THE EQUALIZER2 \"Audition Of NBA Stars\""
+      },
+      {
+        "source": "IibsmbB6PXQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "THE EQUALIZER 2. Tráiler Oficial HD en español. En cines 10 de agosto."
+      },
+      {
+        "source": "EiaVnU18pcs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE EQUALIZER 2 - Official Trailer #2"
+      },
+      {
+        "source": "HyNJ3UrGk_I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE EQUALIZER 2 - Official Trailer (HD)"
+      },
+      {
+        "source": "zxF5W3-Y2hY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Equalizer 2 - Red-Band Extended Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "b6dAjnFGyqc",
+        "title": "Making Of — The Equalizer II (Reminisce90's)",
+        "description": "The Making Of \"THE EQUALIZER 2\" Behind The Scenes"
+      },
+      {
+        "ytId": "rzd9VC0vN3c",
+        "title": "Making Of — The Equalizer II (Audición NBA, Reminisce90's)",
+        "description": "THE EQUALIZER2 \"Audition Of NBA Stars\""
+      },
+      {
+        "ytId": "IibsmbB6PXQ",
+        "title": "THE EQUALIZER 2. Tráiler Oficial HD en español. En cines 10 de agosto."
+      },
+      {
+        "ytId": "EiaVnU18pcs",
+        "title": "THE EQUALIZER 2 - Official Trailer #2"
+      },
+      {
+        "ytId": "HyNJ3UrGk_I",
+        "title": "THE EQUALIZER 2 - Official Trailer (HD)"
+      },
+      {
+        "ytId": "zxF5W3-Y2hY",
+        "title": "The Equalizer 2 - Red-Band Extended Preview"
+      }
+    ]
+  }
+}

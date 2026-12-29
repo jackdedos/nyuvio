@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "tt10872600",
+    "type": "movie",
+    "name": "Spider-Man: No Way Home",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+    "releaseInfo": "2021",
+    "description": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt10872600",
+    "trailers": [
+      {
+        "source": "wJCIhcsha-w",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Spider-Man: No Way Home (Reminisce90's)",
+        "description": "The Making Of \"SPIDER-MAN: NO WAY HOME\" Behind The Scenes"
+      },
+      {
+        "source": "zaK_Nj2Bk1k",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Spider-Man: No Way Home (Tomas falsas, Reminisce90's)",
+        "description": "SPIDER-MAN:NO WAY HOME \"Bloopers\""
+      },
+      {
+        "source": "Df00ZNYEcAY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Spider-Man: No Way Home | Teaser Tráiler Oficial en español | HD"
+      },
+      {
+        "source": "1mTjfMFyPi8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Spider-Mans Trailer"
+      },
+      {
+        "source": "pBvH8hvnJPk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official IMAX® Trailer"
+      },
+      {
+        "source": "JfVOs4VSpmA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wJCIhcsha-w",
+        "title": "Making Of — Spider-Man: No Way Home (Reminisce90's)",
+        "description": "The Making Of \"SPIDER-MAN: NO WAY HOME\" Behind The Scenes"
+      },
+      {
+        "ytId": "zaK_Nj2Bk1k",
+        "title": "Making Of — Spider-Man: No Way Home (Tomas falsas, Reminisce90's)",
+        "description": "SPIDER-MAN:NO WAY HOME \"Bloopers\""
+      },
+      {
+        "ytId": "Df00ZNYEcAY",
+        "title": "Spider-Man: No Way Home | Teaser Tráiler Oficial en español | HD"
+      },
+      {
+        "ytId": "1mTjfMFyPi8",
+        "title": "Spider-Mans Trailer"
+      },
+      {
+        "ytId": "pBvH8hvnJPk",
+        "title": "Official IMAX® Trailer"
+      },
+      {
+        "ytId": "JfVOs4VSpmA",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

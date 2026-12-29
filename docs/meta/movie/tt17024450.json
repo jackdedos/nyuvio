@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt17024450",
+    "type": "movie",
+    "name": "The Equalizer 3",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eJKmexmCLwuxOxlAURSMnBVkfmY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gystuaqp5AkVqqu3Nf0564zeOv4.jpg",
+    "releaseInfo": "2023",
+    "description": "Desde que renunció a su vida como asesino del gobierno, Robert McCall ha luchado para reconciliarse con las cosas horribles que ha hecho en el pasado y encuentra un extraño consuelo en hacer justicia en nombre de los oprimidos. Mientras se encuentra en su casa en el sur de Italia, descubre que sus nuevos amigos están bajo el control de los jefes del crimen local. A medida que los acontecimientos comienzan a complicarse, McCall entiende lo que tiene que hacer, convertirse en el protector de sus amigos enfrentándose a la temida mafia.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt17024450",
+    "trailers": [
+      {
+        "source": "xuMdBsHX_Po",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Equalizer 3 (Reminisce90's)",
+        "description": "The Making Of \"THE EQUALIZER 3\" Behind The Scenes"
+      },
+      {
+        "source": "aHX8awq8vNA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler oficial en español"
+      },
+      {
+        "source": "iMJXiBwmcoM",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Llega el capítulo final"
+      },
+      {
+        "source": "IodpSULCBQw",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "Una experiencia por Italia"
+      },
+      {
+        "source": "i5W3Fpe6FOc",
+        "type": "Teaser",
+        "lang": "es",
+        "name": "La mafia va a por él"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xuMdBsHX_Po",
+        "title": "Making Of — The Equalizer 3 (Reminisce90's)",
+        "description": "The Making Of \"THE EQUALIZER 3\" Behind The Scenes"
+      },
+      {
+        "ytId": "aHX8awq8vNA",
+        "title": "Tráiler oficial en español"
+      },
+      {
+        "ytId": "iMJXiBwmcoM",
+        "title": "Llega el capítulo final"
+      },
+      {
+        "ytId": "IodpSULCBQw",
+        "title": "Una experiencia por Italia"
+      },
+      {
+        "ytId": "i5W3Fpe6FOc",
+        "title": "La mafia va a por él"
+      }
+    ]
+  }
+}

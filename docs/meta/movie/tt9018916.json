@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt9018916",
+    "type": "movie",
+    "name": "The Battle of Jangsari",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qAUUabPHHxELQpkF7r5bQK776PS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9Z8olJDr2myWLt6UuyFkZWRMO4D.jpg",
+    "releaseInfo": "2019",
+    "description": "Guerra de Corea, septiembre de 1950. Para luchar contra las fuerzas enemigas asentadas en el sur de la península, el general MacArthur ordena el inicio de la Operación Desembarco en Incheon, desplegando ataques en otros lugares a modo de distracción. Sin disponer realmente de fuerzas militares de sobra, 772 jóvenes estudiantes soldados coreanos, apenas entrenados, son enviados a la playa de Jangsari, donde se enfrentarán a un destino heroico y descubrirán el valor de la amistad. (Secuela de «Operación Chromite», estrenada en 2016.)",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt9018916",
+    "trailers": [
+      {
+        "source": "u_w0s8Nqnk0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Battle of Jangsari (Reminisce90's)",
+        "description": "The Making Of \"BATTLE OF JANGSARI\" Behind The Scenes"
+      },
+      {
+        "source": "tr6fp9DNYu4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u_w0s8Nqnk0",
+        "title": "Making Of — The Battle of Jangsari (Reminisce90's)",
+        "description": "The Making Of \"BATTLE OF JANGSARI\" Behind The Scenes"
+      },
+      {
+        "ytId": "tr6fp9DNYu4",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

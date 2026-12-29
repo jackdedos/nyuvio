@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt3215824",
+    "type": "movie",
+    "name": "Aquellos que desean mi muerte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tu6kz9Ejm7wljiO58waAuwn1miV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ouOojiypBE6CD1aqcHPVq7cJf2R.jpg",
+    "releaseInfo": "2021",
+    "description": "Connor, un niño testigo de un asesinato, es perseguido por dos asesinos a través de las tierras salvajes de Montana. Aunque cuenta con Hannah, una bombero y experta en supervivencia, para evitar que los secuaces le den caza, un peligroso incendio cercano amenaza con acabar con la vida de todos los implicados.",
+    "genres": [
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt3215824",
+    "trailers": [
+      {
+        "source": "ggcUdDlSUN0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Aquellos que desean mi muerte (Reminisce90's)",
+        "description": "The Making Of \"THOSE WHO WISH ME DEAD\" Behind The Scenes"
+      },
+      {
+        "source": "ZleDB5mGgnk",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler Oficial"
+      },
+      {
+        "source": "sV6VNNjBkcE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "D3Y-_dcxfqs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Party Line Clip"
+      },
+      {
+        "source": "QJ7VofbQ5po",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Full Movie Preview"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ggcUdDlSUN0",
+        "title": "Making Of — Aquellos que desean mi muerte (Reminisce90's)",
+        "description": "The Making Of \"THOSE WHO WISH ME DEAD\" Behind The Scenes"
+      },
+      {
+        "ytId": "ZleDB5mGgnk",
+        "title": "Tráiler Oficial"
+      },
+      {
+        "ytId": "sV6VNNjBkcE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "D3Y-_dcxfqs",
+        "title": "Party Line Clip"
+      },
+      {
+        "ytId": "QJ7VofbQ5po",
+        "title": "Full Movie Preview"
+      }
+    ]
+  }
+}

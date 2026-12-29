@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0948470",
+    "type": "movie",
+    "name": "The Amazing Spider-Man",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4cw1Vpp68ec518BHiS6gfa3yDoU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
+    "releaseInfo": "2012",
+    "description": "Peter Parker es un adolescente que vive con sus tíos desde la desaparición de sus padres. Tímido y reservado, intenta encontrar respuestas sobre su pasado mientras afronta los problemas propios de su edad y sus sentimientos por Gwen Stacy. Todo cambia cuando, durante una visita a un laboratorio, es picado por una araña modificada genéticamente que le otorga increíbles habilidades. Poco a poco, Peter descubre sus nuevos poderes y decide utilizarlos para convertirse en Spider-Man. Mientras investiga el misterio que rodea a sus padres, se cruzará con el doctor Curt Connors, un científico cuya ambición lo llevará a transformarse en una peligrosa criatura conocida como El Lagarto. Peter deberá aprender que tener grandes poderes implica una enorme responsabilidad.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0948470",
+    "trailers": [
+      {
+        "source": "Tqll_SJGPaM",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — The Amazing Spider-Man (Reminisce90's)",
+        "description": "The Making Of \"THE AMAZING SPIDER-MAN\" Behind The Scenes"
+      },
+      {
+        "source": "XmR5HlEPYiw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Amazing Spider-Man - Estreno 6 de Julio - Tráiler Oficial Español"
+      },
+      {
+        "source": "WLxul0Vzuhk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New Trailer"
+      },
+      {
+        "source": "-tnxzJ0SSOw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "upwf8RsyNqQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Tqll_SJGPaM",
+        "title": "Making Of — The Amazing Spider-Man (Reminisce90's)",
+        "description": "The Making Of \"THE AMAZING SPIDER-MAN\" Behind The Scenes"
+      },
+      {
+        "ytId": "XmR5HlEPYiw",
+        "title": "The Amazing Spider-Man - Estreno 6 de Julio - Tráiler Oficial Español"
+      },
+      {
+        "ytId": "WLxul0Vzuhk",
+        "title": "New Trailer"
+      },
+      {
+        "ytId": "-tnxzJ0SSOw",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "upwf8RsyNqQ",
+        "title": "Teaser Trailer"
+      }
+    ]
+  }
+}

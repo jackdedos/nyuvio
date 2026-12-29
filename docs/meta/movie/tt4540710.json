@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt4540710",
+    "type": "movie",
+    "name": "El caso Sloane",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/c8Aq92FaVkhSoEfoCYRTKRJWFse.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hnWBg0qgYa7LxVnTdVYUbAPLctc.jpg",
+    "releaseInfo": "2016",
+    "description": "Elizabeth Sloane es una implacable y ambiciosa ejecutiva que intenta que fructifique una legislación a favor del control de armas en Washington DC. Para ello intentará usar todos los recursos a su alcance. En las altas esferas del mundo político y empresarial Sloane tiene una reputación formidable. Conocida por su astucia y sus éxitos sin parangón, siempre ha hecho lo que fuera necesario para ganar. Pero cuando se enfrenta al oponente más poderoso de su carrera, se da cuenta de que la victoria puede tener un precio demasiado alto.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt4540710",
+    "trailers": [
+      {
+        "source": "XrdKENAspeY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El caso Sloane (Reminisce90's)",
+        "description": "\"MISS SLOANE\" Behind The Scenes"
+      },
+      {
+        "source": "PRhHUzl85f8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El caso Sloane - Trailer español (HD)"
+      },
+      {
+        "source": "s9NRIUYvOfo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official UK Trailer"
+      },
+      {
+        "source": "9CM3idbIFaA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "5k8KaMdPYTY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Miss Sloane - Official Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XrdKENAspeY",
+        "title": "Making Of — El caso Sloane (Reminisce90's)",
+        "description": "\"MISS SLOANE\" Behind The Scenes"
+      },
+      {
+        "ytId": "PRhHUzl85f8",
+        "title": "El caso Sloane - Trailer español (HD)"
+      },
+      {
+        "ytId": "s9NRIUYvOfo",
+        "title": "Official UK Trailer"
+      },
+      {
+        "ytId": "9CM3idbIFaA",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "5k8KaMdPYTY",
+        "title": "Miss Sloane - Official Trailer [HD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1320253",
+    "type": "movie",
+    "name": "Los mercenarios",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qiKXe4xbXnXdrhQXmXpZwG4Qlkv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yBv9RxlWPXRCvjMFsrmB1pxwWo6.jpg",
+    "releaseInfo": "2010",
+    "description": "Un grupo de mercenarios es contratado para infiltrarse en un país sudamericano y derrocar a su despiadado y corrupto dictador. Una vez allí, se verán atrapados en una telaraña de engaño y traición. Una vez fracasada la misión, tendrán que enfrentarse a un reto aún más difícil; salvar la unidad del grupo y la amistad que los ha unido durante largos años.",
+    "genres": [
+      "Suspense",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt1320253",
+    "trailers": [
+      {
+        "source": "TVOmcqkwkuo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los mercenarios (Reminisce90's)",
+        "description": "The Making Of \"THE EXPENDABLES\" Behind The Scenes"
+      },
+      {
+        "source": "Z1rhjERTBb8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los mercenarios (The Expendables)   Tráiler español."
+      },
+      {
+        "source": "G_OQpXk8vAQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "8KtYRALe-xo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #1"
+      },
+      {
+        "source": "43Jy9DcbvIc",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "Take Home The Expendables"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TVOmcqkwkuo",
+        "title": "Making Of — Los mercenarios (Reminisce90's)",
+        "description": "The Making Of \"THE EXPENDABLES\" Behind The Scenes"
+      },
+      {
+        "ytId": "Z1rhjERTBb8",
+        "title": "Los mercenarios (The Expendables)   Tráiler español."
+      },
+      {
+        "ytId": "G_OQpXk8vAQ",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "8KtYRALe-xo",
+        "title": "Official Trailer #1"
+      },
+      {
+        "ytId": "43Jy9DcbvIc",
+        "title": "Take Home The Expendables"
+      }
+    ]
+  }
+}

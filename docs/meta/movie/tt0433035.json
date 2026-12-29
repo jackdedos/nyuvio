@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt0433035",
+    "type": "movie",
+    "name": "Acero puro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gqjKG4Z24pjYxcOfCd9p6WAnYlG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2t8uXcm5CuChOoX5gEKl918yv6I.jpg",
+    "releaseInfo": "2011",
+    "description": "En un futuro no muy lejano, el boxeo es robótico: en los combates ya no se enfrentan seres humanos, sino robots humanoides, sofisticadas máquinas diseñadas para luchar. Charlie Kenton, un antiguo púgil que casi llegó a alcanzar la gloria, está pasando una mala racha como promotor de combates. Un día, encuentra un viejo robot desechado y, al comprobar que es un gran boxeador, decide entrenarlo.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0433035",
+    "trailers": [
+      {
+        "source": "2DWctPmH-y8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Acero puro (Reminisce90's)",
+        "description": "The Making Of \"REAL STEEL\" Behind The Scenes"
+      },
+      {
+        "source": "zKtpo3jR7tU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Trailer Español oficial Acero Puro HQ"
+      },
+      {
+        "source": "obYuPJH2oTE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2DWctPmH-y8",
+        "title": "Making Of — Acero puro (Reminisce90's)",
+        "description": "The Making Of \"REAL STEEL\" Behind The Scenes"
+      },
+      {
+        "ytId": "zKtpo3jR7tU",
+        "title": "Trailer Español oficial Acero Puro HQ"
+      },
+      {
+        "ytId": "obYuPJH2oTE",
+        "title": "Official Theatrical Trailer"
+      }
+    ]
+  }
+}

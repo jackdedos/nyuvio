@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1386703",
+    "type": "movie",
+    "name": "Desafío total",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vX5aHvyyRgyjrSNnBRWuSfPcjOQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uBHeAB2Ug9ELBzkMyls8CUjzn4i.jpg",
+    "releaseInfo": "2012",
+    "description": "Rekall es una empresa que puede convertir los sueños en recuerdos reales, haciendo que la frontera entre realidad y memoria se difumine. Para Douglas Quaid la idea de hacer un viaje mental que le proporcione recuerdos de una vida como superespía puede ser la solución perfecta para contrarrestar su frustrante vida. Lo malo es que el proceso sale mal, y Quaid se convierte en un hombre perseguido por los agentes de un estado totalitario. En su huida, se asocia con una combatiente rebelde con el fin de encontrar al cabecilla de la resistencia clandestina. Mientras el destino del mundo pende de un hilo, Quaid descubre su verdadera identidad y su verdadero destino. Se inspira en el cuento \"Podemos recordar por usted al por mayor\" de Philip K. Dick.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt1386703",
+    "trailers": [
+      {
+        "source": "ynrVbBcqwqg",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Desafío total (Reminisce90's)",
+        "description": "The Making Of \"TOTAL RECALL\""
+      },
+      {
+        "source": "lzsLoPLpUWY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Total Recall - Estreno 14 de Septiembre de 2012 -  Tráiler Español"
+      },
+      {
+        "source": "wbE6Wkzuydc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Extended International TV Spot"
+      },
+      {
+        "source": "pPAy56Otr-E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "GljhR5rk5eY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ynrVbBcqwqg",
+        "title": "Making Of — Desafío total (Reminisce90's)",
+        "description": "The Making Of \"TOTAL RECALL\""
+      },
+      {
+        "ytId": "lzsLoPLpUWY",
+        "title": "Total Recall - Estreno 14 de Septiembre de 2012 -  Tráiler Español"
+      },
+      {
+        "ytId": "wbE6Wkzuydc",
+        "title": "Extended International TV Spot"
+      },
+      {
+        "ytId": "pPAy56Otr-E",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "GljhR5rk5eY",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

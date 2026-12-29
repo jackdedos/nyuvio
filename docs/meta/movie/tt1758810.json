@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt1758810",
+    "type": "movie",
+    "name": "El muñeco de nieve",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2EB4lIkz0SaBvPFs2eAz2txb1DQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rfBUlspOpxPavxrhkhvzlBlwfD8.jpg",
+    "releaseInfo": "2017",
+    "description": "Un detective llamado Harry Hole investiga la desaparición de la madre de un niño. La única pista que se tiene es que su bufanda apareció colgada en un muñeco de nieve. Con la ayuda de un nuevo policía, Harry tendrá que conectar este nuevo caso con otros antiguos para descubrir la verdad antes de la próxima época de nieve.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Misterio",
+      "Terror"
+    ],
+    "imdbRating": "5.2",
+    "imdb_id": "tt1758810",
+    "trailers": [
+      {
+        "source": "aTyQnSwOKMc",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El muñeco de nieve (Reminisce90's)",
+        "description": "The Making Of \"THE SNOWMAN\" Behind The Scenes"
+      },
+      {
+        "source": "qSriam0dJPw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL MUÑECO DE NIEVE (Universal Pictures) Tráiler 1 - HD"
+      },
+      {
+        "source": "o2Ewwztiiu0",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "EL MUÑECO DE NIEVE |  Tráiler Español HD"
+      },
+      {
+        "source": "tuW8I8CKEyA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "c44kam_8N3I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aTyQnSwOKMc",
+        "title": "Making Of — El muñeco de nieve (Reminisce90's)",
+        "description": "The Making Of \"THE SNOWMAN\" Behind The Scenes"
+      },
+      {
+        "ytId": "qSriam0dJPw",
+        "title": "EL MUÑECO DE NIEVE (Universal Pictures) Tráiler 1 - HD"
+      },
+      {
+        "ytId": "o2Ewwztiiu0",
+        "title": "EL MUÑECO DE NIEVE |  Tráiler Español HD"
+      },
+      {
+        "ytId": "tuW8I8CKEyA",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "c44kam_8N3I",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

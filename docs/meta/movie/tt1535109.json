@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt1535109",
+    "type": "movie",
+    "name": "Capitán Phillips",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mW3rSOoC99HX6tBUEU3j6Mn4d4H.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fLrGQzvfhTwn9m7AqlJh65FMFfG.jpg",
+    "releaseInfo": "2013",
+    "description": "En el año 2009, en aguas internacionales a 145 millas de la costa de Somalia, en el cuerno de África, el buque carguero “Maersk Alabama”, al mando del capitán de la marina mercante estadounidense Richard Phillips, fue abordado y retenido por piratas somalíes, siendo el primer barco norteamericano secuestrado en los últimos doscientos años.",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt1535109",
+    "trailers": [
+      {
+        "source": "sm8AAJid_8E",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Capitán Phillips (Reminisce90's)",
+        "description": "The Making Of \"CAPTAIN PHILLIPS\" Behind The Scenes"
+      },
+      {
+        "source": "TzU3UJuV80w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer #2"
+      },
+      {
+        "source": "GEyM01dAxp8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official International Trailer"
+      },
+      {
+        "source": "y41gcJQGiKE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "AYMgHYwiaVw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "\"Letter\" Spot"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "sm8AAJid_8E",
+        "title": "Making Of — Capitán Phillips (Reminisce90's)",
+        "description": "The Making Of \"CAPTAIN PHILLIPS\" Behind The Scenes"
+      },
+      {
+        "ytId": "TzU3UJuV80w",
+        "title": "Official Trailer #2"
+      },
+      {
+        "ytId": "GEyM01dAxp8",
+        "title": "Official International Trailer"
+      },
+      {
+        "ytId": "y41gcJQGiKE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "AYMgHYwiaVw",
+        "title": "\"Letter\" Spot"
+      }
+    ]
+  }
+}

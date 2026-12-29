@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "tt1542344",
+    "type": "movie",
+    "name": "127 horas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1XbNkZMLXD9dYGZJ87nmQ62Mp2l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/viBWzktrBmhzRw4ehmUIrrN4C0z.jpg",
+    "releaseInfo": "2010",
+    "description": "Basada en la historia real de Aron Ralston, un intrépido montañero norteamericano tristemente famoso porque en mayo de 2003, durante una escalada, en Utah, sufrió una caída. Tras varios días inmovilizado e incapaz de encontrar una solución, tuvo que tomar una dramática decisión.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt1542344",
+    "trailers": [
+      {
+        "source": "kBfPjhU7Sgs",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — 127 horas (Reminisce90's)",
+        "description": "The Making Of \"127 HOURS\" Behind The Scenes"
+      },
+      {
+        "source": "Z9pnhwnVkv4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "127 Horas - Trailer Castellano"
+      },
+      {
+        "source": "OlhLOWTnVoQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "127 HOURS - Full Length Official Trailer HD"
+      },
+      {
+        "source": "Ba1IhHAqLgw",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "127 HOURS - Official HD Teaser Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kBfPjhU7Sgs",
+        "title": "Making Of — 127 horas (Reminisce90's)",
+        "description": "The Making Of \"127 HOURS\" Behind The Scenes"
+      },
+      {
+        "ytId": "Z9pnhwnVkv4",
+        "title": "127 Horas - Trailer Castellano"
+      },
+      {
+        "ytId": "OlhLOWTnVoQ",
+        "title": "127 HOURS - Full Length Official Trailer HD"
+      },
+      {
+        "ytId": "Ba1IhHAqLgw",
+        "title": "127 HOURS - Official HD Teaser Trailer"
+      }
+    ]
+  }
+}

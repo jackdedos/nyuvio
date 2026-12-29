@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "tt0408236",
+    "type": "movie",
+    "name": "Sweeney Todd: El barbero diabólico de la calle Fleet",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iL1B6kewtB8RsiLsIs4GJJ3Zo06.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/obYVvi6eD4rjFeC7g4uoZQPIh7F.jpg",
+    "releaseInfo": "2007",
+    "description": "Depp interpreta a Benjamin Barker, un hombre encarcelado 15 años injustamente en el otro lado del mundo, que escapa y vuelve a Londres con la promesa de vengarse, junto a Helena Bonham Carter como su obsesiva y devota cómplice, la Sra. Nellie Lovett. Adoptando el disfraz de Sweeney Todd, Barker regresa a su antigua barbería encima del local de empanadas de carne de la Sra. Lovett, y fija sus miras en el juez Turpin (Alan Rickman) que, con la ayuda de su vil secuaz Beadle Bamford (Timothy Spall), le mandaron lejos con una acusación falsa y así poder robarle a su esposa, Lucy (Laura Michelle Kelly), y a su hija bebé.",
+    "genres": [
+      "Drama",
+      "Terror"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0408236",
+    "trailers": [
+      {
+        "source": "ZA85eWO6iRY",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Sweeney Todd (Reminisce90's)",
+        "description": "The Making Of \"SWEENEY TODD\" Behind The Scenes"
+      },
+      {
+        "source": "_PQPPJd9zZo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Helena Bonham Carter Sings \"Worst Pies in London\" - Full Song"
+      },
+      {
+        "source": "aHOaKboBvvA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Shave Contest Scene"
+      },
+      {
+        "source": "AAU7dRxGvco",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZA85eWO6iRY",
+        "title": "Making Of — Sweeney Todd (Reminisce90's)",
+        "description": "The Making Of \"SWEENEY TODD\" Behind The Scenes"
+      },
+      {
+        "ytId": "_PQPPJd9zZo",
+        "title": "Helena Bonham Carter Sings \"Worst Pies in London\" - Full Song"
+      },
+      {
+        "ytId": "aHOaKboBvvA",
+        "title": "Shave Contest Scene"
+      },
+      {
+        "ytId": "AAU7dRxGvco",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

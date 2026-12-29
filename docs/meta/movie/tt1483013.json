@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "id": "tt1483013",
+    "type": "movie",
+    "name": "Oblivion",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2kVt8oj1cSz4GAP0Hi8SESOiH0T.jpg",
+    "releaseInfo": "2013",
+    "description": "Un veterano asignado a extraer los recursos restantes de la Tierra comienza a cuestionar lo que sabe sobre su misión y sobre sí mismo.",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura",
+      "Misterio"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt1483013",
+    "trailers": [
+      {
+        "source": "zOYGk0eRdJI",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Oblivion (Reminisce90's)",
+        "description": "The Making Of \"OBLIVION\" Behind The Scenes"
+      },
+      {
+        "source": "87hRZ7kOAPo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "OBLIVION - Tráiler americano"
+      },
+      {
+        "source": "tx6_JMDFfWI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "A27xPYvqERw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      },
+      {
+        "source": "UsjdRsrR6cs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zOYGk0eRdJI",
+        "title": "Making Of — Oblivion (Reminisce90's)",
+        "description": "The Making Of \"OBLIVION\" Behind The Scenes"
+      },
+      {
+        "ytId": "87hRZ7kOAPo",
+        "title": "OBLIVION - Tráiler americano"
+      },
+      {
+        "ytId": "tx6_JMDFfWI",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "A27xPYvqERw",
+        "title": "International Trailer"
+      },
+      {
+        "ytId": "UsjdRsrR6cs",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

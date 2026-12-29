@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1599348",
+    "type": "movie",
+    "name": "El invitado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ytmiG3gLTPmjTgePtsfMAjfCYPd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kXRskNzFiTxi5xwsM6hDmOTGae7.jpg",
+    "releaseInfo": "2012",
+    "description": "Matt Weston lleva un año en Ciudad del Cabo trabajando como “guardián” de un piso franco. Aspira a convertirse en un agente respetado en la CIA, y se siente frustrado al no haber sido destinado a un puesto con más acción. Pero cuando el primer huésped del piso resulta ser el peligroso Tobin Frost, Weston se prepara para lo peor. Frost, antaño uno de los mejores agentes encubiertos que tuvo la CIA, ha conseguido escapar de sus perseguidores durante casi una década, tiempo que ha dedicado a vender secretos militares al mejor postor. Tan pronto como Frost llega para ser interrogado, aparecen unos mercenarios que arrasan el piso franco de Weston. Los dos consiguen escapar por los pelos, y ahora tendrán que descubrir si sus atacantes fueron enviados por terroristas o por alguien de dentro dispuesto a matar a cualquiera que se interponga en su camino.",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt1599348",
+    "trailers": [
+      {
+        "source": "4UoVye4rYOo",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El invitado (Reminisce90's)",
+        "description": "The Making Of \"SAFE HOUSE\" Behind The Scenes"
+      },
+      {
+        "source": "d7zBeMjK_0g",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El invitado - Trailer HD"
+      },
+      {
+        "source": "oWzTOoOpFa8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "bwgZ37GxjOw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Denzel Washington Hatches His Escape Plan - Extended Preview"
+      },
+      {
+        "source": "_YIPBdglqeA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ryan Reynolds And Denzel Washington’s Standoff"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4UoVye4rYOo",
+        "title": "Making Of — El invitado (Reminisce90's)",
+        "description": "The Making Of \"SAFE HOUSE\" Behind The Scenes"
+      },
+      {
+        "ytId": "d7zBeMjK_0g",
+        "title": "El invitado - Trailer HD"
+      },
+      {
+        "ytId": "oWzTOoOpFa8",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "bwgZ37GxjOw",
+        "title": "Denzel Washington Hatches His Escape Plan - Extended Preview"
+      },
+      {
+        "ytId": "_YIPBdglqeA",
+        "title": "Ryan Reynolds And Denzel Washington’s Standoff"
+      }
+    ]
+  }
+}

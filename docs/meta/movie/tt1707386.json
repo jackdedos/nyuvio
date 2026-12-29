@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "tt1707386",
+    "type": "movie",
+    "name": "Los miserables",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uTh8sNW6u8PqmU9CQwQVHjU7b7e.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bsG8LkZx1ijrcf3fP6AvBlGTxkX.jpg",
+    "releaseInfo": "2012",
+    "description": "Jean Valjean es enviado a prisión tras robar un trozo de pan con el que pretendía alimentar a sus sobrinos y a su hermana viuda. Adaptación del musical del mismo título que, a su vez, se basa en la obra de Victor Hugo \"Los miserables\"..",
+    "genres": [
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt1707386",
+    "trailers": [
+      {
+        "source": "dG1d2wRXdU0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Los miserables (Reminisce90's)",
+        "description": "The Making Of \"Les Misérables\" Behind The Scenes"
+      },
+      {
+        "source": "EZngbEj3W1Y",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los Miserables - Tráiler Internacional Oficial HD [Universal Pictures]"
+      },
+      {
+        "source": "28sHoKcpugw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2024 Re-Release Official Trailer"
+      },
+      {
+        "source": "iHm7IG2SYHg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"On My Own\" Trailer"
+      },
+      {
+        "source": "YmvHzCLP6ug",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "International Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dG1d2wRXdU0",
+        "title": "Making Of — Los miserables (Reminisce90's)",
+        "description": "The Making Of \"Les Misérables\" Behind The Scenes"
+      },
+      {
+        "ytId": "EZngbEj3W1Y",
+        "title": "Los Miserables - Tráiler Internacional Oficial HD [Universal Pictures]"
+      },
+      {
+        "ytId": "28sHoKcpugw",
+        "title": "2024 Re-Release Official Trailer"
+      },
+      {
+        "ytId": "iHm7IG2SYHg",
+        "title": "\"On My Own\" Trailer"
+      },
+      {
+        "ytId": "YmvHzCLP6ug",
+        "title": "International Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0493464",
+    "type": "movie",
+    "name": "Wanted (Se busca)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6ZQIQ7GBwtZFW90kfI19KYGDX5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vjwuT8EzWY96W6nrJKZNI2WJU87.jpg",
+    "releaseInfo": "2008",
+    "description": "Wesley Gibson (James McAvoy) tiene 25 años y es el zángano más desencantado y aburrido que habita en el planeta. Su jefe se mete con él sin parar, su novia no le hace caso y su vida carece de alicientes. Todos los que le conocen están convencidos de que este vago nato nunca llegará a nada. A Wes sólo le queda esperar que el tiempo pase hasta que muera de forma rutinaria. Pero todo cambia cuando conoce a una mujer llamada Fox (Angelina Jolie). Después del asesinato del padre de Wes, al que veía muy poco, la letal y sexy Fox recluta al joven para la Fraternity (Fraternidad), una sociedad secreta que enseña al joven a desarrollar sus poderes adormecidos para vengar la muerte de su padre.",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0493464",
+    "trailers": [
+      {
+        "source": "a8vyfPtZnR0",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Wanted (Se busca) (Reminisce90's)",
+        "description": "The MaKing Of \"WANTED\" Behind The Scenes"
+      },
+      {
+        "source": "b9YEdjEKme0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "VZPa-DpIVes",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Wesley's Office Meltdown Full Scene"
+      },
+      {
+        "source": "Mqy1ZqdVdws",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Wesley's Brutal Training Regime Extended Preview"
+      },
+      {
+        "source": "d7LjubMsCiY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Angelina Jolie vs. a Fraternity of Assassins"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "a8vyfPtZnR0",
+        "title": "Making Of — Wanted (Se busca) (Reminisce90's)",
+        "description": "The MaKing Of \"WANTED\" Behind The Scenes"
+      },
+      {
+        "ytId": "b9YEdjEKme0",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "VZPa-DpIVes",
+        "title": "Wesley's Office Meltdown Full Scene"
+      },
+      {
+        "ytId": "Mqy1ZqdVdws",
+        "title": "Wesley's Brutal Training Regime Extended Preview"
+      },
+      {
+        "ytId": "d7LjubMsCiY",
+        "title": "Angelina Jolie vs. a Fraternity of Assassins"
+      }
+    ]
+  }
+}

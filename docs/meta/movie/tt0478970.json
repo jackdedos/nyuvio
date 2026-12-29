@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "id": "tt0478970",
+    "type": "movie",
+    "name": "Ant-Man",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zwuE28gSXlLFLgueqMe9b7xKy1f.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
+    "releaseInfo": "2015",
+    "description": "Armado con la asombrosa capacidad de reducir su tamaño a la dimensiones de un insecto, el estafador Scott Lang debe sacar a relucir al héroe que lleva dentro y ayudar a su mentor, el doctor Hank Pym, a proteger de una nueva generación de amenazas el secreto que se esconde tras el traje de Ant-Man, con un casco que le permite comunicarse con las hormigas. A pesar de los obstáculos aparentemente insuperables que les acechan, Pym y Lang deben planear y llevar a cabo un atraco para intentar salvar al mundo.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0478970",
+    "trailers": [
+      {
+        "source": "KM5vcKPXcdE",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — Ant-Man (Reminisce90's)",
+        "description": "The Making Of \"ANT-MAN\" Behind The Scenes"
+      },
+      {
+        "source": "gFd4AztySTo",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Marvel España | Ant-Man | Trailer Oficial Español | HD"
+      },
+      {
+        "source": "HovLdTD4EfY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Marvel España | Ant-Man | Teaser Trailer Oficial Español | HD"
+      },
+      {
+        "source": "cx3joJnXydc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 2"
+      },
+      {
+        "source": "pWdKf3MneyI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KM5vcKPXcdE",
+        "title": "Making Of — Ant-Man (Reminisce90's)",
+        "description": "The Making Of \"ANT-MAN\" Behind The Scenes"
+      },
+      {
+        "ytId": "gFd4AztySTo",
+        "title": "Marvel España | Ant-Man | Trailer Oficial Español | HD"
+      },
+      {
+        "ytId": "HovLdTD4EfY",
+        "title": "Marvel España | Ant-Man | Teaser Trailer Oficial Español | HD"
+      },
+      {
+        "ytId": "cx3joJnXydc",
+        "title": "Trailer 2"
+      },
+      {
+        "ytId": "pWdKf3MneyI",
+        "title": "Trailer 1"
+      }
+    ]
+  }
+}

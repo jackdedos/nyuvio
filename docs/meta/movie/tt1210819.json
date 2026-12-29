@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "tt1210819",
+    "type": "movie",
+    "name": "El Llanero Solitario",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d3CDpP25e1sDluuvEbgnhl1Ovte.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vHd8RTXTGFwexUC2Mj1HOgSy9J3.jpg",
+    "releaseInfo": "2013",
+    "description": "Estamos ante una prometedora producción repleta de aventuras, no exentas de humor, en la que el popular cowboy enmascarado, que nació como un relato radiofónico, tomará un rostro y una apariencia renovada por completo. Tonto, es un nativo americano, curtido en mil batallas, que narra los increíbles relatos que convirtieron a John Reid, en el brazo ejecutor de la ley, toda una leyenda de los Estados Unidos. Esta insólita pareja se verá obligada a trabajar unida y a luchar contra la codicia y el crimen en una época en la que todavía prima la ley del más fuerte.",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Western"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt1210819",
+    "trailers": [
+      {
+        "source": "vLDz0IYIpe8",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Making Of — El Llanero Solitario (Reminisce90's)",
+        "description": "The Making Of \"THE LONE RANGER\" Behind The Scenes"
+      },
+      {
+        "source": "T0qlJ17IdwY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El Llanero Solitario - Trailer final en español HD"
+      },
+      {
+        "source": "LoVhgaj6PiE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LONE RANGER | Trailer | Official Disney UK"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vLDz0IYIpe8",
+        "title": "Making Of — El Llanero Solitario (Reminisce90's)",
+        "description": "The Making Of \"THE LONE RANGER\" Behind The Scenes"
+      },
+      {
+        "ytId": "T0qlJ17IdwY",
+        "title": "El Llanero Solitario - Trailer final en español HD"
+      },
+      {
+        "ytId": "LoVhgaj6PiE",
+        "title": "LONE RANGER | Trailer | Official Disney UK"
+      }
+    ]
+  }
+}
