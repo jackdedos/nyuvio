@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tt0077869",
+    "type": "movie",
+    "name": "El Señor de los Anillos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6SHIZpuZ2cGoTGq5nbihIgy43rC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x1iOj7itb8vu0eAmVw05zaiPY1H.jpg",
+    "releaseInfo": "1978",
+    "description": "Adaptación en dibujos animados de la extraordinaria novela de Tolkien, centrada en la primera mitad de la trilogía: \"The Fellowhip of the Ring\" y la primera parte de \"The Two Towers\". En la Tierra Media, desde las verdes praderas de la Comarca, Frodo Bolsón, sobrino de Bilbo Bolsón, se embarca en una larga y peligrosa aventura para evitar que un anillo mágico que perteneció a su tío caiga ahora en poder del malvado Sauron, dueño de Mordor.",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Fantasía"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0077869",
+    "trailers": [
+      {
+        "source": "CU6z1nQrC8Y",
+        "type": "Making Of",
+        "lang": "en",
+        "name": "Forging Through The Darkness: The Ralph Bakshi Vision",
+        "description": "Forging Through The Darkness: The Ralph Bakshi Vision | Lord of the Rings Behind the Scenes"
+      },
+      {
+        "source": "wPe6BNPUmI0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Lord of the Rings (animated 1978)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CU6z1nQrC8Y",
+        "title": "Forging Through The Darkness: The Ralph Bakshi Vision",
+        "description": "Forging Through The Darkness: The Ralph Bakshi Vision | Lord of the Rings Behind the Scenes"
+      },
+      {
+        "ytId": "wPe6BNPUmI0",
+        "title": "The Lord of the Rings (animated 1978)"
+      }
+    ]
+  }
+}
