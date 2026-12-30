@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0050468",
+    "type": "movie",
+    "name": "Duelo de titanes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6ntO2RkW9yeMhPhhtVeWYXN6J8D.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/n4Ec7koHqqFKz0fC7vIitNxxqwi.jpg",
+    "releaseInfo": "1957",
+    "description": "Wyatt Earp, el sheriff de Dodge City, se encuentra de nuevo con John \"Doc\" Holliday, un jugador borracho y tuberculoso a quien salvó la vida en una ocasión. Juntos tendrán que enfrentarse a la banda de los Clanton, una poderosa familia que tiene atemorizado a todo el pueblo.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0050468",
+    "trailers": [
+      {
+        "source": "cAEKhHd-cic",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo de titanes (Parte 1)",
+        "description": "Qué grande es el cine: Duelo de Titanes (parte 1)"
+      },
+      {
+        "source": "4cVHhanRFyk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo de titanes (Parte 2)",
+        "description": "Qué grande es el cine: Duelo de titanes (Parte 2)"
+      },
+      {
+        "source": "49tHOZO3xaU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo de titanes (Parte 3)",
+        "description": "Qué grande es el cine: Duelo de titanes (Parte 3)"
+      },
+      {
+        "source": "YyAddz0x3-8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo de titanes (Parte 4)",
+        "description": "Qué grande es el cine: Duelo de titanes (parte 4)"
+      },
+      {
+        "source": "Coa3b0LwGFg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo de titanes (Parte 5)",
+        "description": "Qué grande es el cine: Duelo de titanes (parte 5)"
+      },
+      {
+        "source": "QPIwWQ5WGrE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo de titanes (Parte 6)",
+        "description": "Qué grande es el cine: Duelo de titanes (parte 6)"
+      },
+      {
+        "source": "xhvD9zcPXU4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cAEKhHd-cic",
+        "title": "¡Qué grande es el cine! — Duelo de titanes (Parte 1)",
+        "description": "Qué grande es el cine: Duelo de Titanes (parte 1)"
+      },
+      {
+        "ytId": "4cVHhanRFyk",
+        "title": "¡Qué grande es el cine! — Duelo de titanes (Parte 2)",
+        "description": "Qué grande es el cine: Duelo de titanes (Parte 2)"
+      },
+      {
+        "ytId": "49tHOZO3xaU",
+        "title": "¡Qué grande es el cine! — Duelo de titanes (Parte 3)",
+        "description": "Qué grande es el cine: Duelo de titanes (Parte 3)"
+      },
+      {
+        "ytId": "YyAddz0x3-8",
+        "title": "¡Qué grande es el cine! — Duelo de titanes (Parte 4)",
+        "description": "Qué grande es el cine: Duelo de titanes (parte 4)"
+      },
+      {
+        "ytId": "Coa3b0LwGFg",
+        "title": "¡Qué grande es el cine! — Duelo de titanes (Parte 5)",
+        "description": "Qué grande es el cine: Duelo de titanes (parte 5)"
+      },
+      {
+        "ytId": "QPIwWQ5WGrE",
+        "title": "¡Qué grande es el cine! — Duelo de titanes (Parte 6)",
+        "description": "Qué grande es el cine: Duelo de titanes (parte 6)"
+      },
+      {
+        "ytId": "xhvD9zcPXU4",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

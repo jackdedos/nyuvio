@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0055471",
+    "type": "movie",
+    "name": "Esplendor en la hierba",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8z07rGiJz7DlihOSbXD3O6DFyS6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3I5Dsam910xWbTEk69o04i8lVkC.jpg",
+    "releaseInfo": "1961",
+    "description": "En una localidad rural de Kansas, dos jóvenes que pertenecen a ambientes sociales muy distintos se aman y deciden no separarse jamás; pero la desaprobación de sus familias y ciertos intereses ajenos a sus sentimientos acabarán decidiendo su suerte.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0055471",
+    "trailers": [
+      {
+        "source": "I4qHrRpCcTE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 1)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 1)"
+      },
+      {
+        "source": "-BWjjvabmDw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 2)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 2)"
+      },
+      {
+        "source": "smssVJ2ejK4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 3)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 3)"
+      },
+      {
+        "source": "WfZlTKhiWDI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 4)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 4)"
+      },
+      {
+        "source": "mVMyDBNVa4g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 5)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 5)"
+      },
+      {
+        "source": "CpRw3mgm4bI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 6)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 6)"
+      },
+      {
+        "source": "dWDkdsZQq_c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Splendor in the Grass trailer (1961)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "I4qHrRpCcTE",
+        "title": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 1)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 1)"
+      },
+      {
+        "ytId": "-BWjjvabmDw",
+        "title": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 2)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 2)"
+      },
+      {
+        "ytId": "smssVJ2ejK4",
+        "title": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 3)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 3)"
+      },
+      {
+        "ytId": "WfZlTKhiWDI",
+        "title": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 4)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 4)"
+      },
+      {
+        "ytId": "mVMyDBNVa4g",
+        "title": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 5)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 5)"
+      },
+      {
+        "ytId": "CpRw3mgm4bI",
+        "title": "¡Qué grande es el cine! — Esplendor en la hierba (Parte 6)",
+        "description": "Qué grande es el cine: Esplendor en la hierba (parte 6)"
+      },
+      {
+        "ytId": "dWDkdsZQq_c",
+        "title": "Splendor in the Grass trailer (1961)"
+      }
+    ]
+  }
+}

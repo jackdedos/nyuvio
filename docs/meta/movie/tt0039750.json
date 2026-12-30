@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0039750",
+    "type": "movie",
+    "name": "La mujer de fuego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tIl2E4ZOewI9e1urPAIYqLB8FRm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9mRzGA37bB8KgdEydYbQRBrYxnG.jpg",
+    "releaseInfo": "1947",
+    "description": "En una comarca ganadera del Medio Oeste americano se reproduce la eterna guerra entre vaqueros y ovejeros. Worl, un ovejero que pretende asentarse en el lugar, se ve obligado a abandonar sus tierras. El problema es que está ligado sentimentalmente a Connie, la hija del ranchero que lo ha expulsado. Con el apoyo del ayudante de Worl, Connie se enfrentará a su padre.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0039750",
+    "trailers": [
+      {
+        "source": "OH4sOF8UMbY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de fuego (Parte 1)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 1)"
+      },
+      {
+        "source": "Cxh8t2BBzYQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de fuego (Parte 2)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 2)"
+      },
+      {
+        "source": "4uJ9XB_j7K8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de fuego (Parte 3)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 3)"
+      },
+      {
+        "source": "vDnnMSppwsY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de fuego (Parte 4)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 4)"
+      },
+      {
+        "source": "NQ6GcjR_Fv0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de fuego (Parte 5)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 5)"
+      },
+      {
+        "source": "E4EKxI7vnqk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de fuego (Parte 6)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 6)"
+      },
+      {
+        "source": "v_BVAoIg_xI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de fuego (Parte 7)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 7)"
+      },
+      {
+        "source": "BgHNF35fau8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ramrod Trailer (1947)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OH4sOF8UMbY",
+        "title": "¡Qué grande es el cine! — La mujer de fuego (Parte 1)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 1)"
+      },
+      {
+        "ytId": "Cxh8t2BBzYQ",
+        "title": "¡Qué grande es el cine! — La mujer de fuego (Parte 2)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 2)"
+      },
+      {
+        "ytId": "4uJ9XB_j7K8",
+        "title": "¡Qué grande es el cine! — La mujer de fuego (Parte 3)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 3)"
+      },
+      {
+        "ytId": "vDnnMSppwsY",
+        "title": "¡Qué grande es el cine! — La mujer de fuego (Parte 4)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 4)"
+      },
+      {
+        "ytId": "NQ6GcjR_Fv0",
+        "title": "¡Qué grande es el cine! — La mujer de fuego (Parte 5)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 5)"
+      },
+      {
+        "ytId": "E4EKxI7vnqk",
+        "title": "¡Qué grande es el cine! — La mujer de fuego (Parte 6)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 6)"
+      },
+      {
+        "ytId": "v_BVAoIg_xI",
+        "title": "¡Qué grande es el cine! — La mujer de fuego (Parte 7)",
+        "description": "Qué grande es el cine: La mujer de fuego (parte 7)"
+      },
+      {
+        "ytId": "BgHNF35fau8",
+        "title": "Ramrod Trailer (1947)"
+      }
+    ]
+  }
+}

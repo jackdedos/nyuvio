@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0053917",
+    "type": "movie",
+    "name": "Con él llegó el escándalo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sxzFoVVsBFJY3zxhLTHL09nCEPG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aMnmFAzwM9OD1f2PevCfn9Ht3wn.jpg",
+    "releaseInfo": "1960",
+    "description": "El capitán Wade Hunnicutt es el hombre más rico y poderoso de un pueblo de Texas. Es además un mujeriego empedernido, razón por la cual su mujer Hannah se ha vuelto contra él, dedicándose en cuerpo y alma a la educación de su hijo Theron. Sin embargo, a medida que pasa el tiempo y el chico se hace mayor, Hunnicutt insistirá en hacerse cargo de su educación llevándolo de caza e iniciándolo en otras actividades masculinas.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0053917",
+    "trailers": [
+      {
+        "source": "8hLxiegBg20",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 1)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 1)"
+      },
+      {
+        "source": "DGD_2DCwm2Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 2)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 2)"
+      },
+      {
+        "source": "0pTZxPbe51g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 3)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 3)"
+      },
+      {
+        "source": "aLyKu0FA_Tk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 4)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 4)"
+      },
+      {
+        "source": "ZB3UNW0pR84",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 5)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 5)"
+      },
+      {
+        "source": "Lopr8T7yW2E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 6)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 6)"
+      },
+      {
+        "source": "si8HPTngLo8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 7)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 7)"
+      },
+      {
+        "source": "w-_qqEbgBfk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Home from the Hill (1960) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8hLxiegBg20",
+        "title": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 1)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 1)"
+      },
+      {
+        "ytId": "DGD_2DCwm2Q",
+        "title": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 2)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 2)"
+      },
+      {
+        "ytId": "0pTZxPbe51g",
+        "title": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 3)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 3)"
+      },
+      {
+        "ytId": "aLyKu0FA_Tk",
+        "title": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 4)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 4)"
+      },
+      {
+        "ytId": "ZB3UNW0pR84",
+        "title": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 5)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 5)"
+      },
+      {
+        "ytId": "Lopr8T7yW2E",
+        "title": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 6)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 6)"
+      },
+      {
+        "ytId": "si8HPTngLo8",
+        "title": "¡Qué grande es el cine! — Con él llegó el escándalo (Parte 7)",
+        "description": "Qué grande es el cine: Con él llegó el escándalo (parte 7)"
+      },
+      {
+        "ytId": "w-_qqEbgBfk",
+        "title": "Home from the Hill (1960) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

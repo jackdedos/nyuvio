@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "id": "tt0105265",
+    "type": "movie",
+    "name": "El río de la vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gU5gaHXABcQBALqXOtnrkolaS1S.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/85dLdBCBbuZYde0T6L1CKXd707u.jpg",
+    "releaseInfo": "1992",
+    "description": "Aunque Norman y Paul Mclean, hijos de un pastor protestante, recibieron una rígida educación, tambien disfrutaron de libertad. Norman, un joven juicioso y reservado, es profesor y está enamorado. Paul, en cambio, es extrovertido, se dedica al periodismo y lleva una vida desordenada. A pesar de todo, hay algo que siempre los mantendrá unidos: el río salvaje que atraviesa Montana, donde aprendieron a pescar.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0105265",
+    "trailers": [
+      {
+        "source": "eevw0i9gBcY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río de la vida (Parte 1)",
+        "description": "Qué grande es el cine: El río de la vida (parte 1)"
+      },
+      {
+        "source": "2ZZWNA7gaD8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río de la vida (Parte 2)",
+        "description": "Qué grande es el cine: El río de la vida (parte 2)"
+      },
+      {
+        "source": "Xi7Q4Y6Jqzk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río de la vida (Parte 3)",
+        "description": "Qué grande es el cine: El río de la vida (parte 3)"
+      },
+      {
+        "source": "Xn3rY0kKldM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río de la vida (Parte 4)",
+        "description": "Qué grande es el cine: El río de la vida (parte 4)"
+      },
+      {
+        "source": "hHOlMrWMpm8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río de la vida (Parte 5)",
+        "description": "Qué grande es el cine: El río de la vida (parte 5)"
+      },
+      {
+        "source": "epxGZiXRDME",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río de la vida (Parte 6)",
+        "description": "Qué grande es el cine: El río de la vida (parte 6)"
+      },
+      {
+        "source": "F63Ae88_XKk",
+        "type": "Clip",
+        "lang": "es",
+        "name": "El Río De La Vida (VE) - Tráiler"
+      },
+      {
+        "source": "QIwRKnn30EI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-Release Trailer"
+      },
+      {
+        "source": "0dAe_2y6_c8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "TPfGFwlBWqU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Get Outside This Earth Day (Scene)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eevw0i9gBcY",
+        "title": "¡Qué grande es el cine! — El río de la vida (Parte 1)",
+        "description": "Qué grande es el cine: El río de la vida (parte 1)"
+      },
+      {
+        "ytId": "2ZZWNA7gaD8",
+        "title": "¡Qué grande es el cine! — El río de la vida (Parte 2)",
+        "description": "Qué grande es el cine: El río de la vida (parte 2)"
+      },
+      {
+        "ytId": "Xi7Q4Y6Jqzk",
+        "title": "¡Qué grande es el cine! — El río de la vida (Parte 3)",
+        "description": "Qué grande es el cine: El río de la vida (parte 3)"
+      },
+      {
+        "ytId": "Xn3rY0kKldM",
+        "title": "¡Qué grande es el cine! — El río de la vida (Parte 4)",
+        "description": "Qué grande es el cine: El río de la vida (parte 4)"
+      },
+      {
+        "ytId": "hHOlMrWMpm8",
+        "title": "¡Qué grande es el cine! — El río de la vida (Parte 5)",
+        "description": "Qué grande es el cine: El río de la vida (parte 5)"
+      },
+      {
+        "ytId": "epxGZiXRDME",
+        "title": "¡Qué grande es el cine! — El río de la vida (Parte 6)",
+        "description": "Qué grande es el cine: El río de la vida (parte 6)"
+      },
+      {
+        "ytId": "F63Ae88_XKk",
+        "title": "El Río De La Vida (VE) - Tráiler"
+      },
+      {
+        "ytId": "QIwRKnn30EI",
+        "title": "Re-Release Trailer"
+      },
+      {
+        "ytId": "0dAe_2y6_c8",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "TPfGFwlBWqU",
+        "title": "Get Outside This Earth Day (Scene)"
+      }
+    ]
+  }
+}

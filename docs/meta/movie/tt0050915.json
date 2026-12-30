@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0050915",
+    "type": "movie",
+    "name": "Yuma",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7b1Qzsj3TECbIRgD75RAL9GMomy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x4vClD6R3lzOmpG0n3kOVHmHfJ4.jpg",
+    "releaseInfo": "1957",
+    "description": "Ha terminado la Guerra de Secesión (1861-1865), pero el soldado sureño O'Meara se niega a aceptar la derrota y decide huir hacia el Oeste para unirse a los indios Sioux e integrarse en su modo de vida. Sin embargo, para disgusto de O'Meara, el gran jefe Nube Roja ha decidido firmar un tratado de paz con el hombre blanco.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0050915",
+    "trailers": [
+      {
+        "source": "qmLs3cHynDU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yuma (Parte 1)",
+        "description": "Qué grande es el cine: Yuma (parte 1)"
+      },
+      {
+        "source": "S6UDydymV4g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yuma (Parte 2)",
+        "description": "Qué grande es el cine: Yuma (parte 2)"
+      },
+      {
+        "source": "9NlrUUbHxSk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yuma (Parte 3)",
+        "description": "Qué grande es el cine: Yuma (parte 3)"
+      },
+      {
+        "source": "umlmH5vGk_I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yuma (Parte 4)",
+        "description": "Qué grande es el cine: Yuma (parte 4)"
+      },
+      {
+        "source": "-FMdI2Q-aJU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yuma (Parte 5)",
+        "description": "Qué grande es el cine: Yuma (parte 5)"
+      },
+      {
+        "source": "f4YtRPlcuLI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yuma (Parte 6)",
+        "description": "Qué grande es el cine: Yuma (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qmLs3cHynDU",
+        "title": "¡Qué grande es el cine! — Yuma (Parte 1)",
+        "description": "Qué grande es el cine: Yuma (parte 1)"
+      },
+      {
+        "ytId": "S6UDydymV4g",
+        "title": "¡Qué grande es el cine! — Yuma (Parte 2)",
+        "description": "Qué grande es el cine: Yuma (parte 2)"
+      },
+      {
+        "ytId": "9NlrUUbHxSk",
+        "title": "¡Qué grande es el cine! — Yuma (Parte 3)",
+        "description": "Qué grande es el cine: Yuma (parte 3)"
+      },
+      {
+        "ytId": "umlmH5vGk_I",
+        "title": "¡Qué grande es el cine! — Yuma (Parte 4)",
+        "description": "Qué grande es el cine: Yuma (parte 4)"
+      },
+      {
+        "ytId": "-FMdI2Q-aJU",
+        "title": "¡Qué grande es el cine! — Yuma (Parte 5)",
+        "description": "Qué grande es el cine: Yuma (parte 5)"
+      },
+      {
+        "ytId": "f4YtRPlcuLI",
+        "title": "¡Qué grande es el cine! — Yuma (Parte 6)",
+        "description": "Qué grande es el cine: Yuma (parte 6)"
+      }
+    ]
+  }
+}

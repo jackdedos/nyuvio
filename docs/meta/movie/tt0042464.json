@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0042464",
+    "type": "movie",
+    "name": "El Halcón Y La Flecha",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9l08sjH1tS5Q3RvNnyden91wqPZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ad11JK3REitAW2sFAInX6R8zSMw.jpg",
+    "releaseInfo": "1950",
+    "description": "El principal enemigo de Dardo (Lancaster) es el Duque Urbis, alias \"El Halcón\", por haber secuestrado a su mujer y a su hijo. Este noble, en nombre del emperador, ejerce una auténtica tiranía sobre los habitantes de los pueblos de Lombardía. Un día Dardo, buscando venganza, secuestra a la sobrina del Duque.",
+    "genres": [
+      "Aventura",
+      "Historia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0042464",
+    "trailers": [
+      {
+        "source": "I7g5lxRPhlw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 1)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 1)"
+      },
+      {
+        "source": "vje9ZgLq9YI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 2)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 2)"
+      },
+      {
+        "source": "FvKuJmDZkGY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 3)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 3)"
+      },
+      {
+        "source": "Y_erK46lQ3k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 4)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 4)"
+      },
+      {
+        "source": "rAQoH8ocOxo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 5)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 5)"
+      },
+      {
+        "source": "x-frmVqXTZw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 6)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 6)"
+      },
+      {
+        "source": "dTXnQawQzOk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Flame and the Arrow, The"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "I7g5lxRPhlw",
+        "title": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 1)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 1)"
+      },
+      {
+        "ytId": "vje9ZgLq9YI",
+        "title": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 2)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 2)"
+      },
+      {
+        "ytId": "FvKuJmDZkGY",
+        "title": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 3)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 3)"
+      },
+      {
+        "ytId": "Y_erK46lQ3k",
+        "title": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 4)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 4)"
+      },
+      {
+        "ytId": "rAQoH8ocOxo",
+        "title": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 5)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 5)"
+      },
+      {
+        "ytId": "x-frmVqXTZw",
+        "title": "¡Qué grande es el cine! — El Halcón Y La Flecha (Parte 6)",
+        "description": "Qué grande es el cine: El halcón y la flecha (parte 6)"
+      },
+      {
+        "ytId": "dTXnQawQzOk",
+        "title": "Flame and the Arrow, The"
+      }
+    ]
+  }
+}

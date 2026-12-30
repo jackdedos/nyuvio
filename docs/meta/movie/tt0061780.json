@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0061780",
+    "type": "movie",
+    "name": "Mujeres en Venecia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wMuxOddbhc9tESDKdQtrkzAMPQ6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mRCh7Pq1i0jLuS54ojD0HZEc2wU.jpg",
+    "releaseInfo": "1967",
+    "description": "El señor Cecil Fox (Rex Harrison), un millonario excéntrico y maquinador, decide trasladar a su propia vida la farsa que propone la obra teatral \"Il Volpone\", escrita por Ben Jonson, dramaturgo inglés del siglo XVII. Fox fingirá que está a punto de morir y, por lo tanto, de hacer testamento, noticia que atraerá hasta su palacio de Venecia a tres mujeres que fueron importantes en su pasado.",
+    "genres": [
+      "Comedia",
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0061780",
+    "trailers": [
+      {
+        "source": "pL2h2Xv3o5Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 1)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 1)"
+      },
+      {
+        "source": "m-gnXzXlXbE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 2)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 2)"
+      },
+      {
+        "source": "sSSir5qmWj8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 3)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 3)"
+      },
+      {
+        "source": "aDSN-CNw3d8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 4)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 4)"
+      },
+      {
+        "source": "gDXFdSmjinI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 5)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 5)"
+      },
+      {
+        "source": "Wnl5mMTs-qA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 6)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 6)"
+      },
+      {
+        "source": "2fFAv4oQ5V0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Honey Pot (1967) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pL2h2Xv3o5Y",
+        "title": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 1)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 1)"
+      },
+      {
+        "ytId": "m-gnXzXlXbE",
+        "title": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 2)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 2)"
+      },
+      {
+        "ytId": "sSSir5qmWj8",
+        "title": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 3)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 3)"
+      },
+      {
+        "ytId": "aDSN-CNw3d8",
+        "title": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 4)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 4)"
+      },
+      {
+        "ytId": "gDXFdSmjinI",
+        "title": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 5)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 5)"
+      },
+      {
+        "ytId": "Wnl5mMTs-qA",
+        "title": "¡Qué grande es el cine! — Mujeres en Venecia (Parte 6)",
+        "description": "Qué grande es el cine: Mujeres en Venecia (parte 6)"
+      },
+      {
+        "ytId": "2fFAv4oQ5V0",
+        "title": "The Honey Pot (1967) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

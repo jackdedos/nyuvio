@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0043262",
+    "type": "movie",
+    "name": "Más allá del Missouri",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jrm1RWraUsQsWrQ1AgH3galBT92.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a6jTLoGlmuHmze5ctop97mFiOde.jpg",
+    "releaseInfo": "1951",
+    "description": "Hacia 1830, varios tramperos, entre ellos Flint Mitchell, se dedican a la caza en los inexplorados territorios de Montana e Idaho. Para evitar que los indios Pies Negros le corten la cabellera, Mitchell se casa con Kamiah, la hija del jefe de la tribu.",
+    "genres": [
+      "Aventura",
+      "Romance",
+      "Western"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0043262",
+    "trailers": [
+      {
+        "source": "2rItjydcnVw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Más allá del Missouri (Parte 1)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 1)"
+      },
+      {
+        "source": "ZTOUiSfO560",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Más allá del Missouri (Parte 2)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 2)"
+      },
+      {
+        "source": "LcgaXDvwEgI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Más allá del Missouri (Parte 3)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 3)"
+      },
+      {
+        "source": "8f_zOjElHBo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Más allá del Missouri (Parte 4)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 4)"
+      },
+      {
+        "source": "naerxrFOq5U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Más allá del Missouri (Parte 5)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 5)"
+      },
+      {
+        "source": "gVPixlHsOks",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Más allá del Missouri (Parte 6)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 6)"
+      },
+      {
+        "source": "UxHYq7HBy40",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Across The Wide Missouri (1951) Official Trailer - Clark Gable, Ricardo Montalban Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2rItjydcnVw",
+        "title": "¡Qué grande es el cine! — Más allá del Missouri (Parte 1)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 1)"
+      },
+      {
+        "ytId": "ZTOUiSfO560",
+        "title": "¡Qué grande es el cine! — Más allá del Missouri (Parte 2)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 2)"
+      },
+      {
+        "ytId": "LcgaXDvwEgI",
+        "title": "¡Qué grande es el cine! — Más allá del Missouri (Parte 3)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 3)"
+      },
+      {
+        "ytId": "8f_zOjElHBo",
+        "title": "¡Qué grande es el cine! — Más allá del Missouri (Parte 4)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 4)"
+      },
+      {
+        "ytId": "naerxrFOq5U",
+        "title": "¡Qué grande es el cine! — Más allá del Missouri (Parte 5)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 5)"
+      },
+      {
+        "ytId": "gVPixlHsOks",
+        "title": "¡Qué grande es el cine! — Más allá del Missouri (Parte 6)",
+        "description": "Qué grande es el cine: Más allá del Missouri (parte 6)"
+      },
+      {
+        "ytId": "UxHYq7HBy40",
+        "title": "Across The Wide Missouri (1951) Official Trailer - Clark Gable, Ricardo Montalban Movie HD"
+      }
+    ]
+  }
+}

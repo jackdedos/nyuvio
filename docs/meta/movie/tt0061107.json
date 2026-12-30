@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0061107",
+    "type": "movie",
+    "name": "Cortina rasgada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mcmwso7eKnQCXlMtcpShHBwU1FO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/84jdp4kDVL9jm5VmWyELd7K13jw.jpg",
+    "releaseInfo": "1966",
+    "description": "Michael Armstrong es un científico norteamericano que viaja a la Alemania Oriental con Sarah Sherman, su novia y secretaria. Una vez allí, actúa como si fuera un desertor con el fin de obtener datos sobre la tecnología nuclear soviética. Pero, precisamente cuando consigue la información que buscaba, es descubierto. La pareja deberá afrontar entonces todo tipo de situaciones peligrosas hasta que consigue huir del país.",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0061107",
+    "trailers": [
+      {
+        "source": "DldqFU6TKhc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cortina rasgada (Parte 1)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 1)"
+      },
+      {
+        "source": "gAqQOkLPQgQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cortina rasgada (Parte 2)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 2)"
+      },
+      {
+        "source": "3rD-nvQkQMM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cortina rasgada (Parte 3)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 3)"
+      },
+      {
+        "source": "39sDladONfk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cortina rasgada (Parte 4)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 4)"
+      },
+      {
+        "source": "TeBWMZrVvik",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cortina rasgada (Parte 5)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 5)"
+      },
+      {
+        "source": "XwuhEyozFj4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cortina rasgada (Parte 6)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 6)"
+      },
+      {
+        "source": "KY0onrdb4ZE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Torn Curtain Original Theatrical Trailer"
+      },
+      {
+        "source": "z2TlfRvNh8M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Torn Curtain Official Trailer #1 - Paul Newman Movie (1966) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DldqFU6TKhc",
+        "title": "¡Qué grande es el cine! — Cortina rasgada (Parte 1)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 1)"
+      },
+      {
+        "ytId": "gAqQOkLPQgQ",
+        "title": "¡Qué grande es el cine! — Cortina rasgada (Parte 2)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 2)"
+      },
+      {
+        "ytId": "3rD-nvQkQMM",
+        "title": "¡Qué grande es el cine! — Cortina rasgada (Parte 3)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 3)"
+      },
+      {
+        "ytId": "39sDladONfk",
+        "title": "¡Qué grande es el cine! — Cortina rasgada (Parte 4)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 4)"
+      },
+      {
+        "ytId": "TeBWMZrVvik",
+        "title": "¡Qué grande es el cine! — Cortina rasgada (Parte 5)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 5)"
+      },
+      {
+        "ytId": "XwuhEyozFj4",
+        "title": "¡Qué grande es el cine! — Cortina rasgada (Parte 6)",
+        "description": "Qué grande es el cine: Cortina rasgada (parte 6)"
+      },
+      {
+        "ytId": "KY0onrdb4ZE",
+        "title": "Torn Curtain Original Theatrical Trailer"
+      },
+      {
+        "ytId": "z2TlfRvNh8M",
+        "title": "Torn Curtain Official Trailer #1 - Paul Newman Movie (1966) HD"
+      }
+    ]
+  }
+}

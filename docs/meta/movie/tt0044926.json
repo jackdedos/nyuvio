@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0044926",
+    "type": "movie",
+    "name": "Moulin Rouge",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nz2gb794Vhf0qHfBxLlFCUmaqIV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dqNVSLoksKIdCHMyrRYmpWyGbtQ.jpg",
+    "releaseInfo": "1952",
+    "description": "París, finales del siglo XIX. El pintor impresionista Toulouse-Lautrec, miembro de una familia aristocrática francesa, se apasiona por la vida de los bajos fondos parisinos y visita con frecuencia los cabarets, el Moulin Rouge, el Lapin Agile, el Chat Noir, etc. Para muchos de ellos pintará carteles; también pintará cuadros con bailarinas de cabaret como modelos.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0044926",
+    "trailers": [
+      {
+        "source": "1QhOm2qEzAg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moulin Rouge (Parte 1)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 1)"
+      },
+      {
+        "source": "eI4uxvLXCqw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moulin Rouge (Parte 2)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 2)"
+      },
+      {
+        "source": "nHFZMWAfqIM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moulin Rouge (Parte 3)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 3)"
+      },
+      {
+        "source": "moQByaGoVm0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moulin Rouge (Parte 4)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 4)"
+      },
+      {
+        "source": "CeLv_jvSNa8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moulin Rouge (Parte 5)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 5)"
+      },
+      {
+        "source": "P6geyjndrbk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moulin Rouge (Parte 6)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 6)"
+      },
+      {
+        "source": "CKyh4zKkths",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Moulin Rouge Official Trailer #1 - JosÉ Ferrer Movie (1952) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1QhOm2qEzAg",
+        "title": "¡Qué grande es el cine! — Moulin Rouge (Parte 1)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 1)"
+      },
+      {
+        "ytId": "eI4uxvLXCqw",
+        "title": "¡Qué grande es el cine! — Moulin Rouge (Parte 2)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 2)"
+      },
+      {
+        "ytId": "nHFZMWAfqIM",
+        "title": "¡Qué grande es el cine! — Moulin Rouge (Parte 3)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 3)"
+      },
+      {
+        "ytId": "moQByaGoVm0",
+        "title": "¡Qué grande es el cine! — Moulin Rouge (Parte 4)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 4)"
+      },
+      {
+        "ytId": "CeLv_jvSNa8",
+        "title": "¡Qué grande es el cine! — Moulin Rouge (Parte 5)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 5)"
+      },
+      {
+        "ytId": "P6geyjndrbk",
+        "title": "¡Qué grande es el cine! — Moulin Rouge (Parte 6)",
+        "description": "Qué grande es el cine: Moulin Rouge (parte 6)"
+      },
+      {
+        "ytId": "CKyh4zKkths",
+        "title": "Moulin Rouge Official Trailer #1 - JosÉ Ferrer Movie (1952) HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0052896",
+    "type": "movie",
+    "name": "Millonario de ilusiones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wIlC9OIEVYwbfB7tM6Rhe03Cppc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/37XokaTf9o6nazmKPlDP3LKTYQ6.jpg",
+    "releaseInfo": "1959",
+    "description": "Tony Manetta dirige un ruinoso hotel de Miami y está cargado de deudas. Cuando se le ocurre pedir ayuda a Mario, su acaudalado hermano neoyorkino, éste le pone una condición: que abandone a su irresponsable novia Shirl y se case con una mujer bonita y callada de su elección. La mujer en cuestión resulta ser la viuda Rogers.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0052896",
+    "trailers": [
+      {
+        "source": "ZgY4rOCOCZk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 1)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 1)"
+      },
+      {
+        "source": "h2muRP7EQbo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 2)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 2)"
+      },
+      {
+        "source": "TGdUHwQ-1go",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 3)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 3)"
+      },
+      {
+        "source": "Fdg1J0kKFLM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 4)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 4)"
+      },
+      {
+        "source": "K4bXdPM98ms",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 5)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 5)"
+      },
+      {
+        "source": "DXPGwmimoAI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 6)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 6)"
+      },
+      {
+        "source": "0634FHGtLz8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Hole in the Head (1959) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZgY4rOCOCZk",
+        "title": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 1)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 1)"
+      },
+      {
+        "ytId": "h2muRP7EQbo",
+        "title": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 2)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 2)"
+      },
+      {
+        "ytId": "TGdUHwQ-1go",
+        "title": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 3)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 3)"
+      },
+      {
+        "ytId": "Fdg1J0kKFLM",
+        "title": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 4)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 4)"
+      },
+      {
+        "ytId": "K4bXdPM98ms",
+        "title": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 5)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 5)"
+      },
+      {
+        "ytId": "DXPGwmimoAI",
+        "title": "¡Qué grande es el cine! — Millonario de ilusiones (Parte 6)",
+        "description": "Qué grande es el cine: Millonario de ilusiones (parte 6)"
+      },
+      {
+        "ytId": "0634FHGtLz8",
+        "title": "A Hole in the Head (1959) Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0041302",
+    "type": "movie",
+    "name": "Mañana será tarde",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kQWifE7S3IdWQXAS2NBkg5jFtaZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/o0fI4OVe9rfAxDdOCZEcScPfAAm.jpg",
+    "releaseInfo": "1950",
+    "description": "Dos profesores, preocupados por dar una formación sexual adecuada a sus alumnos, deciden que una pareja de jóvenes estudiantes enamorados será el objetivo perfecto de sus experimentos.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0041302",
+    "trailers": [
+      {
+        "source": "YaoJHfEQ7c0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mañana será tarde (Parte 1)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 1)"
+      },
+      {
+        "source": "uUWjTO_wWh0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mañana será tarde (Parte 2)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 2)"
+      },
+      {
+        "source": "KL9M1HQxlXI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mañana será tarde (Parte 3)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 3)"
+      },
+      {
+        "source": "bDKmVToRrx4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mañana será tarde (Parte 4)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 4)"
+      },
+      {
+        "source": "oq2G0fi4SQ8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mañana será tarde (Parte 5)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 5)"
+      },
+      {
+        "source": "3Zqk_fvedkc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mañana será tarde (Parte 6)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YaoJHfEQ7c0",
+        "title": "¡Qué grande es el cine! — Mañana será tarde (Parte 1)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 1)"
+      },
+      {
+        "ytId": "uUWjTO_wWh0",
+        "title": "¡Qué grande es el cine! — Mañana será tarde (Parte 2)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 2)"
+      },
+      {
+        "ytId": "KL9M1HQxlXI",
+        "title": "¡Qué grande es el cine! — Mañana será tarde (Parte 3)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 3)"
+      },
+      {
+        "ytId": "bDKmVToRrx4",
+        "title": "¡Qué grande es el cine! — Mañana será tarde (Parte 4)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 4)"
+      },
+      {
+        "ytId": "oq2G0fi4SQ8",
+        "title": "¡Qué grande es el cine! — Mañana será tarde (Parte 5)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 5)"
+      },
+      {
+        "ytId": "3Zqk_fvedkc",
+        "title": "¡Qué grande es el cine! — Mañana será tarde (Parte 6)",
+        "description": "Qué grande es el cine: Mañana será tarde (parte 6)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt0049406",
+    "type": "movie",
+    "name": "Atraco perfecto",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1NL92xMCQRK254IVSPkpsG0ErZG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2EltoldCMsYmP2BXJVGiuNalEWv.jpg",
+    "releaseInfo": "1956",
+    "description": "Después de pasar por la cárcel, Johnny Clay ha decidido dar el último golpe de su vida, el que le permita retirarse junto a su amada Fay. El plan es llevarse la recaudación de las carreras de caballos de un hipódromo. Después de una meticulosa selección de colaboradores, planea la estrategia del asalto con una precisión insospechada. Tratará de provocar un altercado en la sala de apuestas y matar al caballo favorito de la séptima carrera. Clay cuenta con la ayuda de Randy, un policía sobornado, George, el cajero de las apuestas, y Mike, barman del hipódromo. El atraco se desarrolla según lo previsto, pero los problemas se presentan con el reparto del botín.",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0049406",
+    "trailers": [
+      {
+        "source": "2wzTlp0i7qg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atraco perfecto (Parte 1)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 1)"
+      },
+      {
+        "source": "ITge5Bk3RRE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atraco perfecto (Parte 2)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 2)"
+      },
+      {
+        "source": "0TXikahBPCg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atraco perfecto (Parte 3)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 3)"
+      },
+      {
+        "source": "kGdyANFlguA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atraco perfecto (Parte 4)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 4)"
+      },
+      {
+        "source": "qSZOM1JwHdg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atraco perfecto (Parte 5)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 5)"
+      },
+      {
+        "source": "2_7cE32Aq6o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atraco perfecto (Parte 6)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 6)"
+      },
+      {
+        "source": "c0Odg-GY40w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "ZSdPVK4jbns",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Planning the Heist"
+      },
+      {
+        "source": "6yHQlP-OwgQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Racetrack Robbery Scene"
+      },
+      {
+        "source": "DliqKK9ic-U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bar Fight Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2wzTlp0i7qg",
+        "title": "¡Qué grande es el cine! — Atraco perfecto (Parte 1)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 1)"
+      },
+      {
+        "ytId": "ITge5Bk3RRE",
+        "title": "¡Qué grande es el cine! — Atraco perfecto (Parte 2)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 2)"
+      },
+      {
+        "ytId": "0TXikahBPCg",
+        "title": "¡Qué grande es el cine! — Atraco perfecto (Parte 3)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 3)"
+      },
+      {
+        "ytId": "kGdyANFlguA",
+        "title": "¡Qué grande es el cine! — Atraco perfecto (Parte 4)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 4)"
+      },
+      {
+        "ytId": "qSZOM1JwHdg",
+        "title": "¡Qué grande es el cine! — Atraco perfecto (Parte 5)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 5)"
+      },
+      {
+        "ytId": "2_7cE32Aq6o",
+        "title": "¡Qué grande es el cine! — Atraco perfecto (Parte 6)",
+        "description": "Qué grande es el cine: Atraco perfecto (parte 6)"
+      },
+      {
+        "ytId": "c0Odg-GY40w",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "ZSdPVK4jbns",
+        "title": "Planning the Heist"
+      },
+      {
+        "ytId": "6yHQlP-OwgQ",
+        "title": "Racetrack Robbery Scene"
+      },
+      {
+        "ytId": "DliqKK9ic-U",
+        "title": "Bar Fight Scene"
+      }
+    ]
+  }
+}

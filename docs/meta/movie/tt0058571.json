@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0058571",
+    "type": "movie",
+    "name": "No me mandes flores",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jp05nFiAgLZXo0A6v0LxXFMDuSa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/odEAcgmBfhgIgRteuq9RQTnNuEd.jpg",
+    "releaseInfo": "1964",
+    "description": "George Kimball es un hombre hipocondríaco que, convencido de que una enfermedad va a acabar con su vida, decide arreglar sus asuntos para cuando llegue el día fatal. Su principal preocupación será buscarle un nuevo marido a su encantadora esposa Judy. Así que, con la ayuda de su vecino y mejor amigo Arnold, comienza a buscar candidatos idóneos...",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0058571",
+    "trailers": [
+      {
+        "source": "Kt_GDa9Lej8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No me mandes flores (Parte 1)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 1)"
+      },
+      {
+        "source": "XEFxVzIOMB4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No me mandes flores (Parte 2)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 2)"
+      },
+      {
+        "source": "0RCiMljtcDE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No me mandes flores (Parte 3)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 3)"
+      },
+      {
+        "source": "oMM_k0vF4QM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No me mandes flores (Parte 4)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 4)"
+      },
+      {
+        "source": "wSEnSj0ii9E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No me mandes flores (Parte 5)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 5)"
+      },
+      {
+        "source": "OVHSmhgv8a0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No me mandes flores (Parte 6)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 6)"
+      },
+      {
+        "source": "wJuDJNhSMGs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Send Me No Flowers Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Kt_GDa9Lej8",
+        "title": "¡Qué grande es el cine! — No me mandes flores (Parte 1)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 1)"
+      },
+      {
+        "ytId": "XEFxVzIOMB4",
+        "title": "¡Qué grande es el cine! — No me mandes flores (Parte 2)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 2)"
+      },
+      {
+        "ytId": "0RCiMljtcDE",
+        "title": "¡Qué grande es el cine! — No me mandes flores (Parte 3)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 3)"
+      },
+      {
+        "ytId": "oMM_k0vF4QM",
+        "title": "¡Qué grande es el cine! — No me mandes flores (Parte 4)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 4)"
+      },
+      {
+        "ytId": "wSEnSj0ii9E",
+        "title": "¡Qué grande es el cine! — No me mandes flores (Parte 5)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 5)"
+      },
+      {
+        "ytId": "OVHSmhgv8a0",
+        "title": "¡Qué grande es el cine! — No me mandes flores (Parte 6)",
+        "description": "Qué grande es el cine: No me mandes flores (parte 6)"
+      },
+      {
+        "ytId": "wJuDJNhSMGs",
+        "title": "Send Me No Flowers Trailer"
+      }
+    ]
+  }
+}

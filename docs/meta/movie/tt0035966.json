@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0035966",
+    "type": "movie",
+    "name": "Los verdugos también mueren",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5TeYO0DtL5O8N1H5yeNV8CoLoAh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7rL5tbuSmtpKeLAKcBTqQwmXAGj.jpg",
+    "releaseInfo": "1943",
+    "description": "El 27 de mayo de 1942 murió víctima de un atentado Reinhard Heydrich, jefe del gobierno nazi de Praga. El doctor Franz Svoboda, miembro de la Resistencia y autor material del atentado, se esconde en casa del profesor Novotny.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Bélica"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0035966",
+    "trailers": [
+      {
+        "source": "bo5y2Rz1eGU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 1)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 1)"
+      },
+      {
+        "source": "4u1yfYkRKuA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 2)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 2)"
+      },
+      {
+        "source": "eR0WSZ_8iok",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 3)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 3)"
+      },
+      {
+        "source": "fNZAI6KRfXE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 4)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 4)"
+      },
+      {
+        "source": "Myy2BOrFq4o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 5)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 5)"
+      },
+      {
+        "source": "nH8Ea48iydg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 6)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 6)"
+      },
+      {
+        "source": "1bjwQgSEoyo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hangmen Also Die 1943 Trailer HD | Fritz Lang | Brian Donlevy"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bo5y2Rz1eGU",
+        "title": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 1)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 1)"
+      },
+      {
+        "ytId": "4u1yfYkRKuA",
+        "title": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 2)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 2)"
+      },
+      {
+        "ytId": "eR0WSZ_8iok",
+        "title": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 3)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 3)"
+      },
+      {
+        "ytId": "fNZAI6KRfXE",
+        "title": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 4)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 4)"
+      },
+      {
+        "ytId": "Myy2BOrFq4o",
+        "title": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 5)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 5)"
+      },
+      {
+        "ytId": "nH8Ea48iydg",
+        "title": "¡Qué grande es el cine! — Los verdugos también mueren (Parte 6)",
+        "description": "Qué grande es el cine: Los verdugos también mueren (parte 6)"
+      },
+      {
+        "ytId": "1bjwQgSEoyo",
+        "title": "Hangmen Also Die 1943 Trailer HD | Fritz Lang | Brian Donlevy"
+      }
+    ]
+  }
+}

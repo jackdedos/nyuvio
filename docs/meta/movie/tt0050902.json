@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0050902",
+    "type": "movie",
+    "name": "La salida de la luna",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3TanEIDAvjWwI1JHRuB3ZQ83YxY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zSzU6R2xkU6asCuKiaFaKgtEesT.jpg",
+    "releaseInfo": "1957",
+    "description": "Película compuesta por tres historias independientes presentadas por Tyrone Power y con Irlanda como telón de fondo. En la primera, basada en un relato de Frank O'Connor titulado \"The Majesty of the Law\", se aborda el tema del orgullo y las viejas costumbres: un campesino prefiere ir a la cárcel antes que pagar una multa por haber dado una paliza a un vendedor de whisky de mala calidad. En la segunda, adaptación de la obra teatral de Martin J. McHugh \"A Minute's Wait\", se retrata el lento ritmo de la vida irlandesa utilizando como metáfora el sistemático retraso de un tren. La tercera, según un relato de Lady Gregroy, \"The Rising of the Moon\", trata la historia de un patriota irlandés que va a ser ejecutado.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0050902",
+    "trailers": [
+      {
+        "source": "iK6LWfLdHfU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La salida de la luna (Parte 1)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 1)"
+      },
+      {
+        "source": "Hj2zmpMcgfU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La salida de la luna (Parte 2)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 2)"
+      },
+      {
+        "source": "Bh403RbW1lw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La salida de la luna (Parte 3)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 3)"
+      },
+      {
+        "source": "qYUkRRR6xg4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La salida de la luna (Parte 4)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 4)"
+      },
+      {
+        "source": "moFs0Gzwkzw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La salida de la luna (Parte 5)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 5)"
+      },
+      {
+        "source": "ApbJI7TZxws",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La salida de la luna (Parte 6)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 6)"
+      },
+      {
+        "source": "2eVnKELi4jM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La salida de la luna (Parte 7)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 7)"
+      },
+      {
+        "source": "zvzIE7w8pZ8",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Rising of the Moon (Preview Clip)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iK6LWfLdHfU",
+        "title": "¡Qué grande es el cine! — La salida de la luna (Parte 1)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 1)"
+      },
+      {
+        "ytId": "Hj2zmpMcgfU",
+        "title": "¡Qué grande es el cine! — La salida de la luna (Parte 2)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 2)"
+      },
+      {
+        "ytId": "Bh403RbW1lw",
+        "title": "¡Qué grande es el cine! — La salida de la luna (Parte 3)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 3)"
+      },
+      {
+        "ytId": "qYUkRRR6xg4",
+        "title": "¡Qué grande es el cine! — La salida de la luna (Parte 4)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 4)"
+      },
+      {
+        "ytId": "moFs0Gzwkzw",
+        "title": "¡Qué grande es el cine! — La salida de la luna (Parte 5)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 5)"
+      },
+      {
+        "ytId": "ApbJI7TZxws",
+        "title": "¡Qué grande es el cine! — La salida de la luna (Parte 6)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 6)"
+      },
+      {
+        "ytId": "2eVnKELi4jM",
+        "title": "¡Qué grande es el cine! — La salida de la luna (Parte 7)",
+        "description": "Qué grande es el cine: La salida de la luna (parte 7)"
+      },
+      {
+        "ytId": "zvzIE7w8pZ8",
+        "title": "The Rising of the Moon (Preview Clip)"
+      }
+    ]
+  }
+}

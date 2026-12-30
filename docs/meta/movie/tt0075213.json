@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0075213",
+    "type": "movie",
+    "name": "El último pistolero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/c6YBrhYLJvF7HoNiSeVkjkk0sW6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/30uoQ0AHiAfDm7GdtUrTUntfS02.jpg",
+    "releaseInfo": "1976",
+    "description": "John Bernard Books, un legendario pistolero que debe su fama a la captura de unos forajidos a los que nadie conseguía dar caza, decide regresar a su ciudad natal para vivir en paz lo que le quede de vida. Sin embargo, no tendrá más remedio que saldar una cuenta pendiente con tres bandidos. Fue el último largometraje protagonizado por John Wayne.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0075213",
+    "trailers": [
+      {
+        "source": "pOv-1Q5vIMc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último pistolero (Parte 1)",
+        "description": "Qué grande es el cine: El último pistolero (parte 1)"
+      },
+      {
+        "source": "amnNt6gdC14",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último pistolero (Parte 2)",
+        "description": "Qué grande es el cine: El último pistolero (parte 2)"
+      },
+      {
+        "source": "3LTLQHAfTlo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último pistolero (Parte 3)",
+        "description": "Qué grande es el cine: El último pistolero (parte 3)"
+      },
+      {
+        "source": "_nnl-KzJwmI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último pistolero (Parte 4)",
+        "description": "Qué grande es el cine: El último pistolero (parte 4)"
+      },
+      {
+        "source": "J_LOfjXWFxs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último pistolero (Parte 5)",
+        "description": "Qué grande es el cine: El último pistolero (parte 5)"
+      },
+      {
+        "source": "YlBQICfVcdo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último pistolero (Parte 6)",
+        "description": "Qué grande es el cine: El último pistolero (parte 6)"
+      },
+      {
+        "source": "kIRKnR5xvHo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "yZs9Btf2ADw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Shootist 1976 theatrical trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pOv-1Q5vIMc",
+        "title": "¡Qué grande es el cine! — El último pistolero (Parte 1)",
+        "description": "Qué grande es el cine: El último pistolero (parte 1)"
+      },
+      {
+        "ytId": "amnNt6gdC14",
+        "title": "¡Qué grande es el cine! — El último pistolero (Parte 2)",
+        "description": "Qué grande es el cine: El último pistolero (parte 2)"
+      },
+      {
+        "ytId": "3LTLQHAfTlo",
+        "title": "¡Qué grande es el cine! — El último pistolero (Parte 3)",
+        "description": "Qué grande es el cine: El último pistolero (parte 3)"
+      },
+      {
+        "ytId": "_nnl-KzJwmI",
+        "title": "¡Qué grande es el cine! — El último pistolero (Parte 4)",
+        "description": "Qué grande es el cine: El último pistolero (parte 4)"
+      },
+      {
+        "ytId": "J_LOfjXWFxs",
+        "title": "¡Qué grande es el cine! — El último pistolero (Parte 5)",
+        "description": "Qué grande es el cine: El último pistolero (parte 5)"
+      },
+      {
+        "ytId": "YlBQICfVcdo",
+        "title": "¡Qué grande es el cine! — El último pistolero (Parte 6)",
+        "description": "Qué grande es el cine: El último pistolero (parte 6)"
+      },
+      {
+        "ytId": "kIRKnR5xvHo",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "yZs9Btf2ADw",
+        "title": "The Shootist 1976 theatrical trailer"
+      }
+    ]
+  }
+}

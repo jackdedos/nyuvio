@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0061523",
+    "type": "movie",
+    "name": "La condesa de Hong Kong",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oOCucTvluhra1L0HygELoZiVtc0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xGaloya0EgeP0BGbxm2lTEX82Zo.jpg",
+    "releaseInfo": "1967",
+    "description": "Natascha, una bella condesa rusa afincada en Hong Kong, ve en un rico americano la oportunidad de viajar a los Estados Unidos y establecerse allí.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0061523",
+    "trailers": [
+      {
+        "source": "DTf5TkJCqqE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 1)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 1)"
+      },
+      {
+        "source": "mw0qUkHkGKs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 2)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 2)"
+      },
+      {
+        "source": "N7X3EfLFKv8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 3)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 3)"
+      },
+      {
+        "source": "JsoOFfxIHbU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 4)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 4)"
+      },
+      {
+        "source": "hB9ArOatWUg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 5)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 5)"
+      },
+      {
+        "source": "o6BMW6VVS_0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 6)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 6)"
+      },
+      {
+        "source": "76mQmYK5OQw",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "LA CONDESA DE HONG KONG"
+      },
+      {
+        "source": "pHW3fqwqGtY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Countess from Hong Kong (1967) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DTf5TkJCqqE",
+        "title": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 1)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 1)"
+      },
+      {
+        "ytId": "mw0qUkHkGKs",
+        "title": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 2)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 2)"
+      },
+      {
+        "ytId": "N7X3EfLFKv8",
+        "title": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 3)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 3)"
+      },
+      {
+        "ytId": "JsoOFfxIHbU",
+        "title": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 4)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 4)"
+      },
+      {
+        "ytId": "hB9ArOatWUg",
+        "title": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 5)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 5)"
+      },
+      {
+        "ytId": "o6BMW6VVS_0",
+        "title": "¡Qué grande es el cine! — La condesa de Hong Kong (Parte 6)",
+        "description": "Qué grande es el cine: La condesa de Hong Kong (parte 6)"
+      },
+      {
+        "ytId": "76mQmYK5OQw",
+        "title": "LA CONDESA DE HONG KONG"
+      },
+      {
+        "ytId": "pHW3fqwqGtY",
+        "title": "A Countess from Hong Kong (1967) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

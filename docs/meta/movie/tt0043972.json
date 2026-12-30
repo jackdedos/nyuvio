@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0043972",
+    "type": "movie",
+    "name": "El río",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bP9UZqA7dKtcUJnIe11LQoTlewl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bZXTWrpuMyAwFJ8tp49o5Dr9E9W.jpg",
+    "releaseInfo": "1951",
+    "description": "Historia de una joven perteneciente a una familia inglesa que vive en la India posterior a la guerra. Allí conocerá el amor por primera vez, la pérdida y todas las emociones propias de la bella y dura adolescencia.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0043972",
+    "trailers": [
+      {
+        "source": "pdex6oXzBKA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río (Parte 1)",
+        "description": "Qué grande es el cine: El río (parte 1)"
+      },
+      {
+        "source": "ngQIfSgHy7k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río (Parte 2)",
+        "description": "Qué grande es el cine: El río (parte 2)"
+      },
+      {
+        "source": "cT9tTEoRsd4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río (Parte 3)",
+        "description": "Qué grande es el cine: El río (parte 3)"
+      },
+      {
+        "source": "s23B_u9uNJU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río (Parte 4)",
+        "description": "Qué grande es el cine: El río (parte 4)"
+      },
+      {
+        "source": "UaMjT7dGxN4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río (Parte 5)",
+        "description": "Qué grande es el cine: El río (parte 5)"
+      },
+      {
+        "source": "olAYhLkRdwU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río (Parte 6)",
+        "description": "Qué grande es el cine: El río (parte 6)"
+      },
+      {
+        "source": "5WGnQp8mvII",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El río (Parte 7)",
+        "description": "Qué grande es el cine: El río (parte 7)"
+      },
+      {
+        "source": "4EjxmASL9zc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The River (1951) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pdex6oXzBKA",
+        "title": "¡Qué grande es el cine! — El río (Parte 1)",
+        "description": "Qué grande es el cine: El río (parte 1)"
+      },
+      {
+        "ytId": "ngQIfSgHy7k",
+        "title": "¡Qué grande es el cine! — El río (Parte 2)",
+        "description": "Qué grande es el cine: El río (parte 2)"
+      },
+      {
+        "ytId": "cT9tTEoRsd4",
+        "title": "¡Qué grande es el cine! — El río (Parte 3)",
+        "description": "Qué grande es el cine: El río (parte 3)"
+      },
+      {
+        "ytId": "s23B_u9uNJU",
+        "title": "¡Qué grande es el cine! — El río (Parte 4)",
+        "description": "Qué grande es el cine: El río (parte 4)"
+      },
+      {
+        "ytId": "UaMjT7dGxN4",
+        "title": "¡Qué grande es el cine! — El río (Parte 5)",
+        "description": "Qué grande es el cine: El río (parte 5)"
+      },
+      {
+        "ytId": "olAYhLkRdwU",
+        "title": "¡Qué grande es el cine! — El río (Parte 6)",
+        "description": "Qué grande es el cine: El río (parte 6)"
+      },
+      {
+        "ytId": "5WGnQp8mvII",
+        "title": "¡Qué grande es el cine! — El río (Parte 7)",
+        "description": "Qué grande es el cine: El río (parte 7)"
+      },
+      {
+        "ytId": "4EjxmASL9zc",
+        "title": "The River (1951) Original Trailer [HD]"
+      }
+    ]
+  }
+}

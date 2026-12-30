@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "id": "tt0115822",
+    "type": "movie",
+    "name": "Capitán Conan",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vsxhLFAq3hscNq3tW8tJQj4j3LP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8ohEXPkeEvP19l0k1ecPAkzgewb.jpg",
+    "releaseInfo": "1996",
+    "description": "Últimos días de la Primera Guerra Mundial, frente oriental. El capitán Conan, un lobo solitario, un verdadero guerrero, lidera una banda de despiadados combatientes franceses que aman la lucha cuerpo a cuerpo; no son aptos para los tiempos de paz, solo se sienten realmente vivos en el caos del campo de batalla.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0115822",
+    "trailers": [
+      {
+        "source": "9oo4dY1lDuQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Capitán Conan (Parte 1)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 1)"
+      },
+      {
+        "source": "lzfprJ16tQU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Capitán Conan (Parte 2)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 2)"
+      },
+      {
+        "source": "d90zoKZ-nt8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Capitán Conan (Parte 3)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 3)"
+      },
+      {
+        "source": "ilCqgRwWt78",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Capitán Conan (Parte 4)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 4)"
+      },
+      {
+        "source": "gHRrZvx2tsE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Capitán Conan (Parte 5)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 5)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9oo4dY1lDuQ",
+        "title": "¡Qué grande es el cine! — Capitán Conan (Parte 1)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 1)"
+      },
+      {
+        "ytId": "lzfprJ16tQU",
+        "title": "¡Qué grande es el cine! — Capitán Conan (Parte 2)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 2)"
+      },
+      {
+        "ytId": "d90zoKZ-nt8",
+        "title": "¡Qué grande es el cine! — Capitán Conan (Parte 3)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 3)"
+      },
+      {
+        "ytId": "ilCqgRwWt78",
+        "title": "¡Qué grande es el cine! — Capitán Conan (Parte 4)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 4)"
+      },
+      {
+        "ytId": "gHRrZvx2tsE",
+        "title": "¡Qué grande es el cine! — Capitán Conan (Parte 5)",
+        "description": "Qué grande es el cine: Capitán Conan (parte 5)"
+      }
+    ]
+  }
+}

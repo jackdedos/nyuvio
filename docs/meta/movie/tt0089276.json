@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "id": "tt0089276",
+    "type": "movie",
+    "name": "La historia oficial",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aUpMovE1AS9UHm893e3YsFLR2aB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qYQmznfMC433HrX5m58MJB0QOlK.jpg",
+    "releaseInfo": "1985",
+    "description": "Buenos Aires, Argentina, 1983. En los últimos y turbulentos días de la dictadura militar, Alicia, profesora de historia en un instituto, comienza a hacer preguntas incómodas sobre los oscuros orígenes de Gaby, su hija adoptiva.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0089276",
+    "trailers": [
+      {
+        "source": "tjr15qNNk_w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La historia oficial (Parte 1)",
+        "description": "Qué grande es el cine: La historia oficial (parte 1)"
+      },
+      {
+        "source": "p-GQOrtu1QI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La historia oficial (Parte 2)",
+        "description": "Qué grande es el cine: La historia oficial (parte 2)"
+      },
+      {
+        "source": "epH5enTMVyI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La historia oficial (Parte 6)",
+        "description": "Qué grande es el cine: La historia oficial (parte 6)"
+      },
+      {
+        "source": "jZtJRa5XP28",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "4IbHh9ixyxQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tjr15qNNk_w",
+        "title": "¡Qué grande es el cine! — La historia oficial (Parte 1)",
+        "description": "Qué grande es el cine: La historia oficial (parte 1)"
+      },
+      {
+        "ytId": "p-GQOrtu1QI",
+        "title": "¡Qué grande es el cine! — La historia oficial (Parte 2)",
+        "description": "Qué grande es el cine: La historia oficial (parte 2)"
+      },
+      {
+        "ytId": "epH5enTMVyI",
+        "title": "¡Qué grande es el cine! — La historia oficial (Parte 6)",
+        "description": "Qué grande es el cine: La historia oficial (parte 6)"
+      },
+      {
+        "ytId": "jZtJRa5XP28",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "4IbHh9ixyxQ",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0027630",
+    "type": "movie",
+    "name": "Sigamos la flota",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/719IfzDoQlv5PKkOain9CNKyBPZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/a4uWcOpL9fpdOdCNlod0esC4iY3.jpg",
+    "releaseInfo": "1936",
+    "description": "Cuando la flota atraca en el puerto de San Francisco, Bake Baker sólo piensa en recuperar a su antigua novia y pareja de baile, Sherry Martin. Mientras tanto, su amigo Bilge Smith mantendrá un romance con Connie, la hermana de Sherrie. Pero las cosas no discurrirán apaciblemente: Bake tiene la costumbre de hacerle perder sus trabajos a Sherrie, y Bilge no parece preparado para sentar la cabeza.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0027630",
+    "trailers": [
+      {
+        "source": "Ew-3tIBnQfI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sigamos la flota (Parte 1)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 1)"
+      },
+      {
+        "source": "9iENx1NnvDw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sigamos la flota (Parte 2)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 2)"
+      },
+      {
+        "source": "WtmPjcA7EM8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sigamos la flota (Parte 3)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 3)"
+      },
+      {
+        "source": "_qzBNxH3TBw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sigamos la flota (Parte 4)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 4)"
+      },
+      {
+        "source": "Pv14sZ725A8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sigamos la flota (Parte 5)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 5)"
+      },
+      {
+        "source": "R9UMON6tMx0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sigamos la flota (Parte 6)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 6)"
+      },
+      {
+        "source": "VSUlZFXSFAc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Follow the Fleet (1936)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ew-3tIBnQfI",
+        "title": "¡Qué grande es el cine! — Sigamos la flota (Parte 1)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 1)"
+      },
+      {
+        "ytId": "9iENx1NnvDw",
+        "title": "¡Qué grande es el cine! — Sigamos la flota (Parte 2)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 2)"
+      },
+      {
+        "ytId": "WtmPjcA7EM8",
+        "title": "¡Qué grande es el cine! — Sigamos la flota (Parte 3)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 3)"
+      },
+      {
+        "ytId": "_qzBNxH3TBw",
+        "title": "¡Qué grande es el cine! — Sigamos la flota (Parte 4)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 4)"
+      },
+      {
+        "ytId": "Pv14sZ725A8",
+        "title": "¡Qué grande es el cine! — Sigamos la flota (Parte 5)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 5)"
+      },
+      {
+        "ytId": "R9UMON6tMx0",
+        "title": "¡Qué grande es el cine! — Sigamos la flota (Parte 6)",
+        "description": "Qué grande es el cine: Sigamos la flota (parte 6)"
+      },
+      {
+        "ytId": "VSUlZFXSFAc",
+        "title": "Follow the Fleet (1936)"
+      }
+    ]
+  }
+}

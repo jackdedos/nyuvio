@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "id": "tt0023969",
+    "type": "movie",
+    "name": "Sopa de ganso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7LPGjvmMZkzaSey0KfOZ40ESzd2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nVpp3ZcIFtJJ3fJp65eJczehIN8.jpg",
+    "releaseInfo": "1933",
+    "description": "Año 92\n\nUn imaginario país en bancarrota requiere el apoyo económico de una acaudalada viuda (Margaret Dumont) para salir adelante. Como condición para extender el financiamiento, la acreedora exige que el excéntrico Rufus T. Firefly (Groucho Marx) tome las riendas de la nación. Deseando sacar partida de la crisis, el ambicioso embajador de una potencia vecina (Louis Calhern) hará cuanto sea posible para desprestigiar al nuevo líder y para ello echará mano de dos inusuales espías (Harpo y Chico Marx).",
+    "genres": [
+      "Comedia",
+      "Bélica"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0023969",
+    "trailers": [
+      {
+        "source": "PIDNOYYJlBU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sopa de ganso (Parte 1)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 1)"
+      },
+      {
+        "source": "8hqVkkJI-3M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sopa de ganso (Parte 2)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 2)"
+      },
+      {
+        "source": "EyhR8A_3mhE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sopa de ganso (Parte 3)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 3)"
+      },
+      {
+        "source": "4yBGh32zQQg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sopa de ganso (Parte 4)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 4)"
+      },
+      {
+        "source": "rl92_5qNbRs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sopa de ganso (Parte 5)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 5)"
+      },
+      {
+        "source": "qCyvxuk2oDs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sopa de ganso (Parte 6)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 6)"
+      },
+      {
+        "source": "Cwm6EtvYs0w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sopa de ganso (Parte 7)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 7)"
+      },
+      {
+        "source": "MSMTkUYyKYU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Duck Soup ≣ 1933 ≣ Trailer"
+      },
+      {
+        "source": "bonpelSt2ME",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Duck Soup Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PIDNOYYJlBU",
+        "title": "¡Qué grande es el cine! — Sopa de ganso (Parte 1)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 1)"
+      },
+      {
+        "ytId": "8hqVkkJI-3M",
+        "title": "¡Qué grande es el cine! — Sopa de ganso (Parte 2)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 2)"
+      },
+      {
+        "ytId": "EyhR8A_3mhE",
+        "title": "¡Qué grande es el cine! — Sopa de ganso (Parte 3)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 3)"
+      },
+      {
+        "ytId": "4yBGh32zQQg",
+        "title": "¡Qué grande es el cine! — Sopa de ganso (Parte 4)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 4)"
+      },
+      {
+        "ytId": "rl92_5qNbRs",
+        "title": "¡Qué grande es el cine! — Sopa de ganso (Parte 5)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 5)"
+      },
+      {
+        "ytId": "qCyvxuk2oDs",
+        "title": "¡Qué grande es el cine! — Sopa de ganso (Parte 6)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 6)"
+      },
+      {
+        "ytId": "Cwm6EtvYs0w",
+        "title": "¡Qué grande es el cine! — Sopa de ganso (Parte 7)",
+        "description": "Qué grande es el cine: Sopa de ganso (parte 7)"
+      },
+      {
+        "ytId": "MSMTkUYyKYU",
+        "title": "Duck Soup ≣ 1933 ≣ Trailer"
+      },
+      {
+        "ytId": "bonpelSt2ME",
+        "title": "Duck Soup Trailer"
+      }
+    ]
+  }
+}

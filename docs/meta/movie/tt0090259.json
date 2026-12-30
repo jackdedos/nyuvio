@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0090259",
+    "type": "movie",
+    "name": "El viaje a ninguna parte",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bzYqYZHiZYDuPk4akpLhbWBxZHl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9qNGaAZ8P6YSXkvS0WncnILObak.jpg",
+    "releaseInfo": "1986",
+    "description": "Franquismo, años cuarenta. Dentro de un grupo de cómicos de la legua medio emparentados entre sí, aunque no siempre recuerdan con precisión cuál es su parentesco, surgen amores y desamores. Hay separaciones dolorosas y encuentros felices; el trabajo se entremezcla con el amor, los problemas económicos con los familiares, y el hambre con el sueño de alcanzar el triunfo.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0090259",
+    "trailers": [
+      {
+        "source": "Kt2VJ6C1hW4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El viaje a ninguna parte",
+        "description": "Que grande es el cine - El viaje a ninguna parte"
+      },
+      {
+        "source": "npXIHHCJDGg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "El viaje a ninguna parte (1986) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Kt2VJ6C1hW4",
+        "title": "¡Qué grande es el cine! — El viaje a ninguna parte",
+        "description": "Que grande es el cine - El viaje a ninguna parte"
+      },
+      {
+        "ytId": "npXIHHCJDGg",
+        "title": "El viaje a ninguna parte (1986) Original Trailer [HD]"
+      }
+    ]
+  }
+}

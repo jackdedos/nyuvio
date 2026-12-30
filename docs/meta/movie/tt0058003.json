@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0058003",
+    "type": "movie",
+    "name": "El desierto rojo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mQK9IgNEkG6yMCCqCS1shrbCiGu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xe43LKesFXjQgP4W1s2juf7Tb4t.jpg",
+    "releaseInfo": "1964",
+    "description": "Después de sufrir un grave accidente de coche, una mujer comienza a percibir la ciudad en que vive, Rávena, como un desierto tanto en el plano físico como en el de las relaciones personales. Las secuelas psicológicas le impiden llevar una vida normal y relacionarse con la gente que la rodea.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0058003",
+    "trailers": [
+      {
+        "source": "CCdgNWiH7Tw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El desierto rojo (Parte 1)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 1)"
+      },
+      {
+        "source": "FublNftlbs0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El desierto rojo (Parte 2)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 2)"
+      },
+      {
+        "source": "sgVF8yTDQJo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El desierto rojo (Parte 3)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 3)"
+      },
+      {
+        "source": "hNQBeojQOVw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El desierto rojo (Parte 4)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 4)"
+      },
+      {
+        "source": "jbIlVAOBJdE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El desierto rojo (Parte 5)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 5)"
+      },
+      {
+        "source": "g6OtY54d9X4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El desierto rojo (Parte 6)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 6)"
+      },
+      {
+        "source": "0uVPQG01JHk",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "RED DESERT Trailer (1964) - The Criterion Collection"
+      },
+      {
+        "source": "SY_MEkvIRuo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Red Desert (1964) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CCdgNWiH7Tw",
+        "title": "¡Qué grande es el cine! — El desierto rojo (Parte 1)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 1)"
+      },
+      {
+        "ytId": "FublNftlbs0",
+        "title": "¡Qué grande es el cine! — El desierto rojo (Parte 2)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 2)"
+      },
+      {
+        "ytId": "sgVF8yTDQJo",
+        "title": "¡Qué grande es el cine! — El desierto rojo (Parte 3)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 3)"
+      },
+      {
+        "ytId": "hNQBeojQOVw",
+        "title": "¡Qué grande es el cine! — El desierto rojo (Parte 4)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 4)"
+      },
+      {
+        "ytId": "jbIlVAOBJdE",
+        "title": "¡Qué grande es el cine! — El desierto rojo (Parte 5)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 5)"
+      },
+      {
+        "ytId": "g6OtY54d9X4",
+        "title": "¡Qué grande es el cine! — El desierto rojo (Parte 6)",
+        "description": "Qué grande es el cine: El desierto rojo (parte 6)"
+      },
+      {
+        "ytId": "0uVPQG01JHk",
+        "title": "RED DESERT Trailer (1964) - The Criterion Collection"
+      },
+      {
+        "ytId": "SY_MEkvIRuo",
+        "title": "Red Desert (1964) Original Trailer [HD]"
+      }
+    ]
+  }
+}

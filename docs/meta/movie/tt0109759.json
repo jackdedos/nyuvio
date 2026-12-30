@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0109759",
+    "type": "movie",
+    "name": "Exótica",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k7vriEZolaCHg0pdm7vJ2dR4eZS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dm760ik3qwkuBnuj8ayE75fx80c.jpg",
+    "releaseInfo": "1994",
+    "description": "Un solitario inspector de Hacienda acude cada noche al club de striptease Exótica, en las afueras de Toronto, para ver bailar a Christina, una sensual joven que se desnuda para el público masculino ante la mirada de su exnovio, el disc-jockey del local.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0109759",
+    "trailers": [
+      {
+        "source": "5IRmoGgV6GE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Exótica (Parte 1)",
+        "description": "Qué grande es el cine: Exótica (parte 1)"
+      },
+      {
+        "source": "q09CjH-_J7w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Exótica (Parte 2)",
+        "description": "Qué grande es el cine: Exótica (parte 2)"
+      },
+      {
+        "source": "3mAn_T-1BWU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Exótica (Parte 3)",
+        "description": "Qué grande es el cine: Exótica (parte 3)"
+      },
+      {
+        "source": "dkNJS4FfFxc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Exótica (Parte 4)",
+        "description": "Qué grande es el cine: Exótica (parte 4)"
+      },
+      {
+        "source": "2aaatEhKpaw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Exótica (Parte 5)",
+        "description": "Qué grande es el cine: Exótica (parte 5)"
+      },
+      {
+        "source": "fhfQCLAGrMo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Exótica (Parte 6)",
+        "description": "Qué grande es el cine: Exótica (parte 6)"
+      },
+      {
+        "source": "mEhf9tAdT5I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "GqrHGP6a0Vo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5IRmoGgV6GE",
+        "title": "¡Qué grande es el cine! — Exótica (Parte 1)",
+        "description": "Qué grande es el cine: Exótica (parte 1)"
+      },
+      {
+        "ytId": "q09CjH-_J7w",
+        "title": "¡Qué grande es el cine! — Exótica (Parte 2)",
+        "description": "Qué grande es el cine: Exótica (parte 2)"
+      },
+      {
+        "ytId": "3mAn_T-1BWU",
+        "title": "¡Qué grande es el cine! — Exótica (Parte 3)",
+        "description": "Qué grande es el cine: Exótica (parte 3)"
+      },
+      {
+        "ytId": "dkNJS4FfFxc",
+        "title": "¡Qué grande es el cine! — Exótica (Parte 4)",
+        "description": "Qué grande es el cine: Exótica (parte 4)"
+      },
+      {
+        "ytId": "2aaatEhKpaw",
+        "title": "¡Qué grande es el cine! — Exótica (Parte 5)",
+        "description": "Qué grande es el cine: Exótica (parte 5)"
+      },
+      {
+        "ytId": "fhfQCLAGrMo",
+        "title": "¡Qué grande es el cine! — Exótica (Parte 6)",
+        "description": "Qué grande es el cine: Exótica (parte 6)"
+      },
+      {
+        "ytId": "mEhf9tAdT5I",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "GqrHGP6a0Vo",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

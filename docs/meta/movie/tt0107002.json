@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0107002",
+    "type": "movie",
+    "name": "Germinal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6ybp1UR42IZQ80y8XqZbnlA1BgH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/goeGgDKGaTzpXp6jJAvDWKT7P80.jpg",
+    "releaseInfo": "1993",
+    "description": "Etienne Lantier, un joven parado, se establece en Montsou, un pueblo del Norte de Francia. Allí se hace minero y descubre la miseria, el alcoholismo, las relaciones sexuales sórdidas, la indecencia de hombres como Chaval o la generosidad de Toussaint Maheu; en suma, un mundo de hombres condenados al sufrimiento por el capital. Así es como se compromete con la lucha socialista. Pero algo brilla en medio de tanta miseria: el amor entre Etienne y Catherine. De repente, una bajada de los sueldos provoca una terrible huelga que será duramente reprimida por el ejército; a pesar de todo, él mantiene la esperanza de que toda esa sangre no se haya derramado en vano.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0107002",
+    "trailers": [
+      {
+        "source": "l9bH-QG451A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Germinal (Parte 1)",
+        "description": "Qué grande es el cine: Germinal (parte 1)"
+      },
+      {
+        "source": "GmflpH5f9vQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Germinal (Parte 2)",
+        "description": "Qué grande es el cine: Germinal (parte 2)"
+      },
+      {
+        "source": "2L3D3HBVnSg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Germinal (Parte 3)",
+        "description": "Qué grande es el cine: Germinal (parte 3)"
+      },
+      {
+        "source": "Df3nITbnXhM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Germinal (Parte 4)",
+        "description": "Qué grande es el cine: Germinal (parte 4)"
+      },
+      {
+        "source": "WpfQrysj_Tg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Germinal (Parte 5)",
+        "description": "Qué grande es el cine: Germinal (parte 5)"
+      },
+      {
+        "source": "HZdxleBMr_Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Germinal (Parte 6)",
+        "description": "Qué grande es el cine: Germinal (parte 6)"
+      },
+      {
+        "source": "chCnbs7UMSk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Germinal Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "l9bH-QG451A",
+        "title": "¡Qué grande es el cine! — Germinal (Parte 1)",
+        "description": "Qué grande es el cine: Germinal (parte 1)"
+      },
+      {
+        "ytId": "GmflpH5f9vQ",
+        "title": "¡Qué grande es el cine! — Germinal (Parte 2)",
+        "description": "Qué grande es el cine: Germinal (parte 2)"
+      },
+      {
+        "ytId": "2L3D3HBVnSg",
+        "title": "¡Qué grande es el cine! — Germinal (Parte 3)",
+        "description": "Qué grande es el cine: Germinal (parte 3)"
+      },
+      {
+        "ytId": "Df3nITbnXhM",
+        "title": "¡Qué grande es el cine! — Germinal (Parte 4)",
+        "description": "Qué grande es el cine: Germinal (parte 4)"
+      },
+      {
+        "ytId": "WpfQrysj_Tg",
+        "title": "¡Qué grande es el cine! — Germinal (Parte 5)",
+        "description": "Qué grande es el cine: Germinal (parte 5)"
+      },
+      {
+        "ytId": "HZdxleBMr_Q",
+        "title": "¡Qué grande es el cine! — Germinal (Parte 6)",
+        "description": "Qué grande es el cine: Germinal (parte 6)"
+      },
+      {
+        "ytId": "chCnbs7UMSk",
+        "title": "Germinal Trailer"
+      }
+    ]
+  }
+}

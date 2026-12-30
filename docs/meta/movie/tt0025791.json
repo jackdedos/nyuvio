@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0025791",
+    "type": "movie",
+    "name": "La mujer de todos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vcBaFUvpq0ZA4LDQh1S9rfRcj5A.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5Vx3nFVnJLUnaZ4QZfS0POSZm44.jpg",
+    "releaseInfo": "1934",
+    "description": "Adaptación de la novela homónima de Salvatore Gotta. Narra la desdichada y rocambolesca vida de la estrella de cine Gaby Doriot (Isa Miranda). Tras un intento fallido de suicidio, es ingresada en un hospital, donde bajo los efectos de la anestesia empieza a rememorar su pasado y sus desventuradas y trágicas relaciones amorosas. Tras escapar de la Alemania Nazi, Max Ophüls se estableció definitivamente en Francia. Ésta es su única película italiana. Tras varios años de ostracismo, la figura de Max Ophüls está siendo rehabilitada por parte de críticos y aficionados al cine.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0025791",
+    "trailers": [
+      {
+        "source": "vh2CaLykVP8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de todos (Parte 1)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 1)"
+      },
+      {
+        "source": "sBNA8rd55Ps",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de todos (Parte 2)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 2)"
+      },
+      {
+        "source": "E7cBpmHY4nw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de todos (Parte 3)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 3)"
+      },
+      {
+        "source": "OSg3AscHMoA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de todos (Parte 4)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 4)"
+      },
+      {
+        "source": "qv2C0heSfd8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de todos (Parte 5)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 5)"
+      },
+      {
+        "source": "6hZz2Byhdao",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer de todos (Parte 6)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vh2CaLykVP8",
+        "title": "¡Qué grande es el cine! — La mujer de todos (Parte 1)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 1)"
+      },
+      {
+        "ytId": "sBNA8rd55Ps",
+        "title": "¡Qué grande es el cine! — La mujer de todos (Parte 2)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 2)"
+      },
+      {
+        "ytId": "E7cBpmHY4nw",
+        "title": "¡Qué grande es el cine! — La mujer de todos (Parte 3)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 3)"
+      },
+      {
+        "ytId": "OSg3AscHMoA",
+        "title": "¡Qué grande es el cine! — La mujer de todos (Parte 4)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 4)"
+      },
+      {
+        "ytId": "qv2C0heSfd8",
+        "title": "¡Qué grande es el cine! — La mujer de todos (Parte 5)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 5)"
+      },
+      {
+        "ytId": "6hZz2Byhdao",
+        "title": "¡Qué grande es el cine! — La mujer de todos (Parte 6)",
+        "description": "Qué grande es el cine: La mujer de todos (parte 6)"
+      }
+    ]
+  }
+}

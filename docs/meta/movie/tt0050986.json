@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0050986",
+    "type": "movie",
+    "name": "Fresas salvajes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k4f0IpHOJqAK9Cvy3FLH9w90qWX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/BBVAUchYvkmPThVIqipgAfabfl.jpg",
+    "releaseInfo": "1957",
+    "description": "El profesor Borg, un eminente físico, debe ir a Estocolmo para recibir un homenaje de su universidad. Sobrecogido, tras un sueño en el que contempla su propio cadáver, decide emprender el viaje en coche con su nuera, que acaba de abandonar su casa, tras una discusión con su marido, que se niega a tener hijos. Durante el viaje se detiene en la casa donde pasaba las vacaciones cuando era niño, un lugar donde crecen las fresas salvajes y donde vivió su primer amor.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0050986",
+    "trailers": [
+      {
+        "source": "g7sunIFs8m4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fresas salvajes (Parte 1)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 1)"
+      },
+      {
+        "source": "vvHYOiIGT8U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fresas salvajes (Parte 2)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 2)"
+      },
+      {
+        "source": "Z_hoIGLwZA4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fresas salvajes (Parte 3)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 3)"
+      },
+      {
+        "source": "i97SO0efHOI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fresas salvajes (Parte 4)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 4)"
+      },
+      {
+        "source": "-TAdGxfGUz0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fresas salvajes (Parte 5)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 5)"
+      },
+      {
+        "source": "_T6_uaa0qLo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fresas salvajes (Parte 6)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 6)"
+      },
+      {
+        "source": "EwMgTyVbCS0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Three Reasons: Wild Strawberries"
+      },
+      {
+        "source": "fs_j7y_QyM8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Wild Strawberries - trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g7sunIFs8m4",
+        "title": "¡Qué grande es el cine! — Fresas salvajes (Parte 1)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 1)"
+      },
+      {
+        "ytId": "vvHYOiIGT8U",
+        "title": "¡Qué grande es el cine! — Fresas salvajes (Parte 2)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 2)"
+      },
+      {
+        "ytId": "Z_hoIGLwZA4",
+        "title": "¡Qué grande es el cine! — Fresas salvajes (Parte 3)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 3)"
+      },
+      {
+        "ytId": "i97SO0efHOI",
+        "title": "¡Qué grande es el cine! — Fresas salvajes (Parte 4)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 4)"
+      },
+      {
+        "ytId": "-TAdGxfGUz0",
+        "title": "¡Qué grande es el cine! — Fresas salvajes (Parte 5)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 5)"
+      },
+      {
+        "ytId": "_T6_uaa0qLo",
+        "title": "¡Qué grande es el cine! — Fresas salvajes (Parte 6)",
+        "description": "Qué grande es el cine: Fresas salvajes (parte 6)"
+      },
+      {
+        "ytId": "EwMgTyVbCS0",
+        "title": "Three Reasons: Wild Strawberries"
+      },
+      {
+        "ytId": "fs_j7y_QyM8",
+        "title": "Wild Strawberries - trailer"
+      }
+    ]
+  }
+}

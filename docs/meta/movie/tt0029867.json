@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0029867",
+    "type": "movie",
+    "name": "Carmen la de Triana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xW0soD47Egy2S3f8mBoFs5xLZPv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cRUTQSl9xLS0E9I4ZA7VOSrHvUp.jpg",
+    "releaseInfo": "1938",
+    "description": "La acción se desarrolla en Andalucía durante los años de la ocupación francesa. Carmen, la cantante más famosa del país, es una mujer inconstante que reparte su amor entre tres hombres. Uno de ellos se llama Antonio, antiguo capitán del ejército regular que ahora es jefe de una partida de guerrilleros que asalta a las patrullas francesas. El segundo hombre que comparte el amor de Carmen es José, un sargento de las tropas francesas. Su tercer amor es un famoso torero de Ronda.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0029867",
+    "trailers": [
+      {
+        "source": "LiSBbXksIXI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Carmen la de Triana (Parte 1)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 1)"
+      },
+      {
+        "source": "_F-dWjh_a9k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Carmen la de Triana (Parte 2)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 2)"
+      },
+      {
+        "source": "KIAjGhKV5ZA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Carmen la de Triana (Parte 3)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 3)"
+      },
+      {
+        "source": "ZieieT_ESK8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Carmen la de Triana (Parte 4)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 4)"
+      },
+      {
+        "source": "aZ56LE5frLg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Carmen la de Triana (Parte 5)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 5)"
+      },
+      {
+        "source": "--ezfJCeSS4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Carmen la de Triana (Parte 6)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LiSBbXksIXI",
+        "title": "¡Qué grande es el cine! — Carmen la de Triana (Parte 1)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 1)"
+      },
+      {
+        "ytId": "_F-dWjh_a9k",
+        "title": "¡Qué grande es el cine! — Carmen la de Triana (Parte 2)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 2)"
+      },
+      {
+        "ytId": "KIAjGhKV5ZA",
+        "title": "¡Qué grande es el cine! — Carmen la de Triana (Parte 3)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 3)"
+      },
+      {
+        "ytId": "ZieieT_ESK8",
+        "title": "¡Qué grande es el cine! — Carmen la de Triana (Parte 4)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 4)"
+      },
+      {
+        "ytId": "aZ56LE5frLg",
+        "title": "¡Qué grande es el cine! — Carmen la de Triana (Parte 5)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 5)"
+      },
+      {
+        "ytId": "--ezfJCeSS4",
+        "title": "¡Qué grande es el cine! — Carmen la de Triana (Parte 6)",
+        "description": "Qué grande es el cine: Carmen, la de Triana (parte 6)"
+      }
+    ]
+  }
+}

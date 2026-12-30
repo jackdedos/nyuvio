@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0033389",
+    "type": "movie",
+    "name": "Billy el niño",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7cySamNwhXYdqmzdQRYOOrk15iH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9sHYiLiHlYatR62tIcou92lFtzL.jpg",
+    "releaseInfo": "1941",
+    "description": "Durante un tiempo, Billy el Niño vivió pacificamente trabajando en el rancho de un civilizado y generoso colono inglés, partidario de mantener la ley y el orden sin necesidad de recurrir a la violencia. Pero, cuando el ranchero es asesinado por los pistoleros del cacique del pueblo, Billy decide vengarlo.",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "5.3",
+    "imdb_id": "tt0033389",
+    "trailers": [
+      {
+        "source": "0HJToXWE6Gw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Billy el niño (Parte 1)",
+        "description": "Qué grande es el cine: Billy el niño (parte 1)"
+      },
+      {
+        "source": "sVCMCTB63S0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Billy el niño (Parte 2)",
+        "description": "Qué grande es el cine: Billy el niño (parte 2)"
+      },
+      {
+        "source": "PSJpVddEG4Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Billy el niño (Parte 3)",
+        "description": "Qué grande es el cine: Billy el niño (parte 3)"
+      },
+      {
+        "source": "oTNcZ9R071M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Billy el niño (Parte 4)",
+        "description": "Qué grande es el cine: Billy el niño (parte 4)"
+      },
+      {
+        "source": "O9LhrwivP3I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Billy el niño (Parte 5)",
+        "description": "Qué grande es el cine: Billy el niño (parte 5)"
+      },
+      {
+        "source": "QaviC4nmTCM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Billy el niño (Parte 6)",
+        "description": "Qué grande es el cine: Billy el niño (parte 6)"
+      },
+      {
+        "source": "R2MI85cghe0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Billy the Kid - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0HJToXWE6Gw",
+        "title": "¡Qué grande es el cine! — Billy el niño (Parte 1)",
+        "description": "Qué grande es el cine: Billy el niño (parte 1)"
+      },
+      {
+        "ytId": "sVCMCTB63S0",
+        "title": "¡Qué grande es el cine! — Billy el niño (Parte 2)",
+        "description": "Qué grande es el cine: Billy el niño (parte 2)"
+      },
+      {
+        "ytId": "PSJpVddEG4Q",
+        "title": "¡Qué grande es el cine! — Billy el niño (Parte 3)",
+        "description": "Qué grande es el cine: Billy el niño (parte 3)"
+      },
+      {
+        "ytId": "oTNcZ9R071M",
+        "title": "¡Qué grande es el cine! — Billy el niño (Parte 4)",
+        "description": "Qué grande es el cine: Billy el niño (parte 4)"
+      },
+      {
+        "ytId": "O9LhrwivP3I",
+        "title": "¡Qué grande es el cine! — Billy el niño (Parte 5)",
+        "description": "Qué grande es el cine: Billy el niño (parte 5)"
+      },
+      {
+        "ytId": "QaviC4nmTCM",
+        "title": "¡Qué grande es el cine! — Billy el niño (Parte 6)",
+        "description": "Qué grande es el cine: Billy el niño (parte 6)"
+      },
+      {
+        "ytId": "R2MI85cghe0",
+        "title": "Billy the Kid - Trailer"
+      }
+    ]
+  }
+}

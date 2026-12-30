@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0043386",
+    "type": "movie",
+    "name": "París, bajos fondos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xJJjSW1L434kBnA5g6v4tyZHlf6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kpqwEMYwvD1EeeJz9gkm6QJORfr.jpg",
+    "releaseInfo": "1952",
+    "description": "A finales del siglo XIX, durante un baile en Joinville, en las afueras de París, Georges, un antiguo delincuente que trabaja como carpintero, conoce a Marie, una joven relacionada con una banda criminal.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0043386",
+    "trailers": [
+      {
+        "source": "01wBsY3XsxI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — París, bajos fondos (Parte 1)",
+        "description": "Qué grande es el cine: París, bajos fondos (parte 1)"
+      },
+      {
+        "source": "bKoUZjdKaOQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — París, bajos fondos (Parte 2)",
+        "description": "Qué grande es el cine: París, bajos fondos (parte 2)"
+      },
+      {
+        "source": "qnAtFpKpQE8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — París, bajos fondos (Parte 3)",
+        "description": "Qué grande es el cine: Paris, bajos fondos (parte 3)"
+      },
+      {
+        "source": "moN2nslzjEY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — París, bajos fondos (Parte 4)",
+        "description": "Qué grande es el cine: Paris, bajos fondos (parte 4)"
+      },
+      {
+        "source": "9BKBs41INZc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — París, bajos fondos (Parte 5)",
+        "description": "Qué grande es el cine: París, bajos fondos (parte 5)"
+      },
+      {
+        "source": "PSaOAKHxghU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — París, bajos fondos (Parte 6)",
+        "description": "Qué grande es el cine: París, bajos fondos (parte 6)"
+      },
+      {
+        "source": "d-f7-nnkQaI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Restoration Trailer"
+      },
+      {
+        "source": "UoFjjwpC4ME",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "01wBsY3XsxI",
+        "title": "¡Qué grande es el cine! — París, bajos fondos (Parte 1)",
+        "description": "Qué grande es el cine: París, bajos fondos (parte 1)"
+      },
+      {
+        "ytId": "bKoUZjdKaOQ",
+        "title": "¡Qué grande es el cine! — París, bajos fondos (Parte 2)",
+        "description": "Qué grande es el cine: París, bajos fondos (parte 2)"
+      },
+      {
+        "ytId": "qnAtFpKpQE8",
+        "title": "¡Qué grande es el cine! — París, bajos fondos (Parte 3)",
+        "description": "Qué grande es el cine: Paris, bajos fondos (parte 3)"
+      },
+      {
+        "ytId": "moN2nslzjEY",
+        "title": "¡Qué grande es el cine! — París, bajos fondos (Parte 4)",
+        "description": "Qué grande es el cine: Paris, bajos fondos (parte 4)"
+      },
+      {
+        "ytId": "9BKBs41INZc",
+        "title": "¡Qué grande es el cine! — París, bajos fondos (Parte 5)",
+        "description": "Qué grande es el cine: París, bajos fondos (parte 5)"
+      },
+      {
+        "ytId": "PSaOAKHxghU",
+        "title": "¡Qué grande es el cine! — París, bajos fondos (Parte 6)",
+        "description": "Qué grande es el cine: París, bajos fondos (parte 6)"
+      },
+      {
+        "ytId": "d-f7-nnkQaI",
+        "title": "Official 4K Restoration Trailer"
+      },
+      {
+        "ytId": "UoFjjwpC4ME",
+        "title": "Clip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0024481",
+    "type": "movie",
+    "name": "La reina Cristina de Suecia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/k3Axfospj5MutnI400Bb2sHz4oZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/e6YpCECKNPMBonp425jmHgd6D44.jpg",
+    "releaseInfo": "1934",
+    "description": "Suecia, siglo XVII. Durante la guerra de los Treinta Años (1618-1648) muere, en la batalla de Lutzen, el rey Gustavo Adolfo de Suecia. Hereda el trono su hija Cristina, que desde la infancia se entrega en cuerpo y alma a los problemas de estado, lo que la lleva a renunciar al matrimonio con el principe Carlos Gustavo, héroe nacional y el pretendiente preferido por todos. Sin embargo, Cristina se enamora profundamente de Don Antonio, Conde de Pimentel y embajador del rey de España en Suecia.",
+    "genres": [
+      "Romance",
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0024481",
+    "trailers": [
+      {
+        "source": "aF0omppDJW8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 1)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 1)"
+      },
+      {
+        "source": "jdC0KwVKEyU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 2)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 2)"
+      },
+      {
+        "source": "SBmoG8kixZo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 3)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 3)"
+      },
+      {
+        "source": "QlQfUjdodsA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 4)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 4)"
+      },
+      {
+        "source": "4PosrmmIuLo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 5)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 5)"
+      },
+      {
+        "source": "BV9L0w6phqM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 6)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 6)"
+      },
+      {
+        "source": "lagKrs8wc-M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 7)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 7)"
+      },
+      {
+        "source": "icS3e2IFxBk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Queen Christina - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "aF0omppDJW8",
+        "title": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 1)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 1)"
+      },
+      {
+        "ytId": "jdC0KwVKEyU",
+        "title": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 2)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 2)"
+      },
+      {
+        "ytId": "SBmoG8kixZo",
+        "title": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 3)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 3)"
+      },
+      {
+        "ytId": "QlQfUjdodsA",
+        "title": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 4)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 4)"
+      },
+      {
+        "ytId": "4PosrmmIuLo",
+        "title": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 5)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 5)"
+      },
+      {
+        "ytId": "BV9L0w6phqM",
+        "title": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 6)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 6)"
+      },
+      {
+        "ytId": "lagKrs8wc-M",
+        "title": "¡Qué grande es el cine! — La reina Cristina de Suecia (Parte 7)",
+        "description": "Qué grande es el cine: La reina Cristina de Suecia (parte 7)"
+      },
+      {
+        "ytId": "icS3e2IFxBk",
+        "title": "Queen Christina - Trailer"
+      }
+    ]
+  }
+}

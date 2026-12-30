@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "id": "tt0054847",
+    "type": "movie",
+    "name": "El Cid",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1QLrjwWCJ14KBCLCTbgkQrtl5UN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7V3Ips6p93w7JhpAIm0p9PLCTLZ.jpg",
+    "releaseInfo": "1961",
+    "description": "En la segunda mitad del siglo XI, Rodrigo Díaz de Vivar, el Cid Campeador, se hizo célebre por sus victoriosas campañas contra los musulmanes (conquista del Reino de Valencia). Acusado injustamente de traición, Rodrigo mata en duelo al padre de Jimena, que lo rechaza y se encierra en un convento. Este es el punto de partida de numerosas peripecias: las intrigas del conde García Ordóñez, el desafío del rey Ramiro de Aragón y su enfrentamiento con Alfonso VI (Jura de Santa Gadea), que lo desterró de Castilla",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Historia",
+      "Romance",
+      "Bélica"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0054847",
+    "trailers": [
+      {
+        "source": "BpenC8dUFYU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Cid (Parte 1)",
+        "description": "Qué grande es el cine: El Cid (1961) de Anthony Mann (parte 1)"
+      },
+      {
+        "source": "F5bZ4t04wUs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Cid (Parte 2)",
+        "description": "Qué grande es el cine: El Cid (parte 2)"
+      },
+      {
+        "source": "MQF781T5Kx8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Cid (Parte 3)",
+        "description": "Qué grande es el cine: El Cid (parte 3)"
+      },
+      {
+        "source": "pk9G1nSibgQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Cid (Parte 4)",
+        "description": "Qué grande es el cine: El Cid (parte 4)"
+      },
+      {
+        "source": "DJ8tospOABc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Cid (Parte 5)",
+        "description": "Qué grande es el cine: El Cid (parte 5)"
+      },
+      {
+        "source": "a2ZoTBoScwg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Cid (Parte 6)",
+        "description": "Qué grande es el cine: El Cid (parte 6)"
+      },
+      {
+        "source": "P8PI0WsQ8Yc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Cid (Parte 7)",
+        "description": "Qué grande es el cine: El Cid (parte 7)"
+      },
+      {
+        "source": "1ZzCrkIf5Sc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "El Cid 1961 - Trailer 2.avi"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BpenC8dUFYU",
+        "title": "¡Qué grande es el cine! — El Cid (Parte 1)",
+        "description": "Qué grande es el cine: El Cid (1961) de Anthony Mann (parte 1)"
+      },
+      {
+        "ytId": "F5bZ4t04wUs",
+        "title": "¡Qué grande es el cine! — El Cid (Parte 2)",
+        "description": "Qué grande es el cine: El Cid (parte 2)"
+      },
+      {
+        "ytId": "MQF781T5Kx8",
+        "title": "¡Qué grande es el cine! — El Cid (Parte 3)",
+        "description": "Qué grande es el cine: El Cid (parte 3)"
+      },
+      {
+        "ytId": "pk9G1nSibgQ",
+        "title": "¡Qué grande es el cine! — El Cid (Parte 4)",
+        "description": "Qué grande es el cine: El Cid (parte 4)"
+      },
+      {
+        "ytId": "DJ8tospOABc",
+        "title": "¡Qué grande es el cine! — El Cid (Parte 5)",
+        "description": "Qué grande es el cine: El Cid (parte 5)"
+      },
+      {
+        "ytId": "a2ZoTBoScwg",
+        "title": "¡Qué grande es el cine! — El Cid (Parte 6)",
+        "description": "Qué grande es el cine: El Cid (parte 6)"
+      },
+      {
+        "ytId": "P8PI0WsQ8Yc",
+        "title": "¡Qué grande es el cine! — El Cid (Parte 7)",
+        "description": "Qué grande es el cine: El Cid (parte 7)"
+      },
+      {
+        "ytId": "1ZzCrkIf5Sc",
+        "title": "El Cid 1961 - Trailer 2.avi"
+      }
+    ]
+  }
+}

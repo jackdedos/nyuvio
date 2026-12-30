@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0028010",
+    "type": "movie",
+    "name": "Al servicio de las damas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/taZ7yc7FNjLaLKb9GVOaIMFLk8W.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/96cNUk1Uj8fQcmbOTnpBauUdqzC.jpg",
+    "releaseInfo": "1936",
+    "description": "Una alocada chica de la alta sociedad, su hermana y sus ricos amigos se divierten con un extravagante juego de caza que consiste en recoger todo tipo de desechos. En un lugar del East River, zona azotada por la Gran Depresión, encuentran a Godfrey, un ingenioso y mordaz vagabundo. Este curioso personaje acompaña a las hermanas a una fiesta, donde pronuncia un discurso sobre el carácter inhumano del juego. Después acepta trabajar como mayordomo en la casa familiar. En realidad, Godfrey esconde un secreto sobre su pasado.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0028010",
+    "trailers": [
+      {
+        "source": "wJIXU9NdLtg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Al servicio de las damas (Parte 1)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 1)"
+      },
+      {
+        "source": "lRGJw02m80Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Al servicio de las damas (Parte 2)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 2)"
+      },
+      {
+        "source": "qL1sERPo5DE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Al servicio de las damas (Parte 3)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 3)"
+      },
+      {
+        "source": "HPiQ2Ol3tgo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Al servicio de las damas (Parte 4)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 4)"
+      },
+      {
+        "source": "9PIS7JHi87M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Al servicio de las damas (Parte 5)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 5)"
+      },
+      {
+        "source": "p5o-WczRwEI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Al servicio de las damas (Parte 6)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 6)"
+      },
+      {
+        "source": "6zkZd9GkxWc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "My Man Godfrey - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wJIXU9NdLtg",
+        "title": "¡Qué grande es el cine! — Al servicio de las damas (Parte 1)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 1)"
+      },
+      {
+        "ytId": "lRGJw02m80Y",
+        "title": "¡Qué grande es el cine! — Al servicio de las damas (Parte 2)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 2)"
+      },
+      {
+        "ytId": "qL1sERPo5DE",
+        "title": "¡Qué grande es el cine! — Al servicio de las damas (Parte 3)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 3)"
+      },
+      {
+        "ytId": "HPiQ2Ol3tgo",
+        "title": "¡Qué grande es el cine! — Al servicio de las damas (Parte 4)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 4)"
+      },
+      {
+        "ytId": "9PIS7JHi87M",
+        "title": "¡Qué grande es el cine! — Al servicio de las damas (Parte 5)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 5)"
+      },
+      {
+        "ytId": "p5o-WczRwEI",
+        "title": "¡Qué grande es el cine! — Al servicio de las damas (Parte 6)",
+        "description": "Qué grande es el cine: Al servicio de las damas (parte 6)"
+      },
+      {
+        "ytId": "6zkZd9GkxWc",
+        "title": "My Man Godfrey - Trailer"
+      }
+    ]
+  }
+}

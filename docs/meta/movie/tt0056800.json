@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0056800",
+    "type": "movie",
+    "name": "55 días en Pekín",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zD8Q2UhDlVF4uIiSMJwmdKfpFpj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vqO2z6pr7R6dIsGbqmtTvaSi4qS.jpg",
+    "releaseInfo": "1963",
+    "description": "China, año 1900. Las embajadas extranjeras en Pekín deben hacer frente a la sangrienta revuelta nacionalista desencadenada por los boxers, que asesinan cristianos. Dentro del recinto asediado, el embajador inglés se une a los miembros de otras delegaciones en un desesperado intento por resistir el asedio.",
+    "genres": [
+      "Historia",
+      "Bélica",
+      "Drama"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0056800",
+    "trailers": [
+      {
+        "source": "b3h1aGYl4nE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 55 días en Pekín (Parte 1)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 1)"
+      },
+      {
+        "source": "sfHLjtS4TaM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 55 días en Pekín (Parte 2)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 2)"
+      },
+      {
+        "source": "nmhcgMKkdmE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 55 días en Pekín (Parte 3)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 3)"
+      },
+      {
+        "source": "gbcwFRbmHYw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 55 días en Pekín (Parte 4)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 4)"
+      },
+      {
+        "source": "u7eqyIDS3Wo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 55 días en Pekín (Parte 5)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 5)"
+      },
+      {
+        "source": "krgwqnwi8f0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — 55 días en Pekín (Parte 6)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 6)"
+      },
+      {
+        "source": "oNGXU1uXDw0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "_k4i-geBTFc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The German Minister is Killed"
+      },
+      {
+        "source": "BeX-XaQ-XyM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Siege Begins"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "b3h1aGYl4nE",
+        "title": "¡Qué grande es el cine! — 55 días en Pekín (Parte 1)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 1)"
+      },
+      {
+        "ytId": "sfHLjtS4TaM",
+        "title": "¡Qué grande es el cine! — 55 días en Pekín (Parte 2)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 2)"
+      },
+      {
+        "ytId": "nmhcgMKkdmE",
+        "title": "¡Qué grande es el cine! — 55 días en Pekín (Parte 3)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 3)"
+      },
+      {
+        "ytId": "gbcwFRbmHYw",
+        "title": "¡Qué grande es el cine! — 55 días en Pekín (Parte 4)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 4)"
+      },
+      {
+        "ytId": "u7eqyIDS3Wo",
+        "title": "¡Qué grande es el cine! — 55 días en Pekín (Parte 5)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 5)"
+      },
+      {
+        "ytId": "krgwqnwi8f0",
+        "title": "¡Qué grande es el cine! — 55 días en Pekín (Parte 6)",
+        "description": "Qué grande es el cine: 55 días en Pekín (parte 6)"
+      },
+      {
+        "ytId": "oNGXU1uXDw0",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "_k4i-geBTFc",
+        "title": "The German Minister is Killed"
+      },
+      {
+        "ytId": "BeX-XaQ-XyM",
+        "title": "The Siege Begins"
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "id": "tt0043809",
+    "type": "movie",
+    "name": "Milagro en Milán",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cJXH484VN7zQIsZm3A6AkXdABSD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/auItHwCI7tvJ8C5f2B0lS5zjDZQ.jpg",
+    "releaseInfo": "1951",
+    "description": "Érase una vez una anciana que descubre un bebé en su campo de coles; como se compadece de él, lo adopta. Cuando la anciana muere, el niño, Totò, entra en un orfanato. Años más tarde, deja el orfanato como un hombre joven y feliz, y busca trabajo en el Milán de la posguerra. Termina ayudando a personas sin hogar y los organiza para construir un barrio de chabolas en un terreno baldío. Los ocupantes descubren petróleo en el terreno, y Totò tiene una visión de la anciana, que le da una paloma mágica que le concederá cualquier cosa que desee.",
+    "genres": [
+      "Comedia",
+      "Fantasía",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0043809",
+    "trailers": [
+      {
+        "source": "IteaPnBdrpo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Milagro en Milán (Parte 1)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 1)"
+      },
+      {
+        "source": "4u-TecSneuQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Milagro en Milán (Parte 2)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 2)"
+      },
+      {
+        "source": "fkrzz7Meu3k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Milagro en Milán (Parte 3)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 3)"
+      },
+      {
+        "source": "wqkvNhhMiBM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Milagro en Milán (Parte 4)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 4)"
+      },
+      {
+        "source": "-JRqIH2wIiw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Milagro en Milán (Parte 5)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 5)"
+      },
+      {
+        "source": "iUCksRjR4Jo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Milagro en Milán (Parte 6)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 6)"
+      },
+      {
+        "source": "iNLyjJHxmZM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Milagro en Milán (Parte 7)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 7)"
+      },
+      {
+        "source": "la8midGNmV4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "MIRACLE IN MILAN Trailer"
+      },
+      {
+        "source": "IIldHgCnZ9I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Miracle in Milan Trailer with English Subtitles"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IteaPnBdrpo",
+        "title": "¡Qué grande es el cine! — Milagro en Milán (Parte 1)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 1)"
+      },
+      {
+        "ytId": "4u-TecSneuQ",
+        "title": "¡Qué grande es el cine! — Milagro en Milán (Parte 2)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 2)"
+      },
+      {
+        "ytId": "fkrzz7Meu3k",
+        "title": "¡Qué grande es el cine! — Milagro en Milán (Parte 3)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 3)"
+      },
+      {
+        "ytId": "wqkvNhhMiBM",
+        "title": "¡Qué grande es el cine! — Milagro en Milán (Parte 4)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 4)"
+      },
+      {
+        "ytId": "-JRqIH2wIiw",
+        "title": "¡Qué grande es el cine! — Milagro en Milán (Parte 5)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 5)"
+      },
+      {
+        "ytId": "iUCksRjR4Jo",
+        "title": "¡Qué grande es el cine! — Milagro en Milán (Parte 6)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 6)"
+      },
+      {
+        "ytId": "iNLyjJHxmZM",
+        "title": "¡Qué grande es el cine! — Milagro en Milán (Parte 7)",
+        "description": "Qué grande es el cine: Milagro en Milán (parte 7)"
+      },
+      {
+        "ytId": "la8midGNmV4",
+        "title": "MIRACLE IN MILAN Trailer"
+      },
+      {
+        "ytId": "IIldHgCnZ9I",
+        "title": "Miracle in Milan Trailer with English Subtitles"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0040724",
+    "type": "movie",
+    "name": "Río Rojo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/h3MNyRAce1QRdOuGT867xfkX7Zk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1YKPTMTH50PotwCRD8B1lQfpXe3.jpg",
+    "releaseInfo": "1948",
+    "description": "Terminada la Guerra de Secesión (1861-1865) y después de haber sobrevivido a una matanza de los indios, el ganadero Tom Dunson (John Wayne) y su hijo adoptivo Matthew Garth (Montgomery Clift) proyectan trasladar diez mil cabezas de ganado desde Texas hasta Missouri. Nadie hasta entonces había intentado una operación de tal envergadura.",
+    "genres": [
+      "Western",
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0040724",
+    "trailers": [
+      {
+        "source": "u31F_mkLbHU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río Rojo (Parte 1)",
+        "description": "Qué grande es el cine: Río Rojo (parte 1)"
+      },
+      {
+        "source": "7j98EjQzRVk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río Rojo (Parte 2)",
+        "description": "Qué grande es el cine: Río Rojo (parte 2)"
+      },
+      {
+        "source": "ihN3C6SHrxE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río Rojo (Parte 3)",
+        "description": "Qué grande es el cine: Río Rojo (parte 3)"
+      },
+      {
+        "source": "hj-bUUzO4xk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río Rojo (Parte 4)",
+        "description": "Qué grande es el cine: Río Rojo (parte 4)"
+      },
+      {
+        "source": "4dJ5Ch6yp1Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río Rojo (Parte 5)",
+        "description": "Qué grande es el cine: Río Rojo (parte 5)"
+      },
+      {
+        "source": "ond6yIuS-sU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río Rojo (Parte 6)",
+        "description": "Qué grande es el cine: Río Rojo (parte 6)"
+      },
+      {
+        "source": "ZxVCrIMPQXI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "7l1Ms2lk75s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Red River (1948) ORIGINAL TRAILER"
+      },
+      {
+        "source": "XjZZciCXj2w",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Red River: Meet cute in the wagon circle"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u31F_mkLbHU",
+        "title": "¡Qué grande es el cine! — Río Rojo (Parte 1)",
+        "description": "Qué grande es el cine: Río Rojo (parte 1)"
+      },
+      {
+        "ytId": "7j98EjQzRVk",
+        "title": "¡Qué grande es el cine! — Río Rojo (Parte 2)",
+        "description": "Qué grande es el cine: Río Rojo (parte 2)"
+      },
+      {
+        "ytId": "ihN3C6SHrxE",
+        "title": "¡Qué grande es el cine! — Río Rojo (Parte 3)",
+        "description": "Qué grande es el cine: Río Rojo (parte 3)"
+      },
+      {
+        "ytId": "hj-bUUzO4xk",
+        "title": "¡Qué grande es el cine! — Río Rojo (Parte 4)",
+        "description": "Qué grande es el cine: Río Rojo (parte 4)"
+      },
+      {
+        "ytId": "4dJ5Ch6yp1Q",
+        "title": "¡Qué grande es el cine! — Río Rojo (Parte 5)",
+        "description": "Qué grande es el cine: Río Rojo (parte 5)"
+      },
+      {
+        "ytId": "ond6yIuS-sU",
+        "title": "¡Qué grande es el cine! — Río Rojo (Parte 6)",
+        "description": "Qué grande es el cine: Río Rojo (parte 6)"
+      },
+      {
+        "ytId": "ZxVCrIMPQXI",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "7l1Ms2lk75s",
+        "title": "Red River (1948) ORIGINAL TRAILER"
+      },
+      {
+        "ytId": "XjZZciCXj2w",
+        "title": "Red River: Meet cute in the wagon circle"
+      }
+    ]
+  }
+}

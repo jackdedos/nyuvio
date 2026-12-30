@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0051758",
+    "type": "movie",
+    "name": "¡Quiero vivir!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7IO4CFNRpKblr67EZLNu30j0id7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bRk1G4RJ7OqAahpozmx9LnGWOl9.jpg",
+    "releaseInfo": "1958",
+    "description": "Basada en hechos reales. Barbara Graham es una mujer de pésima reputación que frecuenta bares inmundos y que ha sido condenada por crímenes mezquinos. Dos conocidos suyos cometen un asesinato y, cuando los atrapan, empiezan a sospechar que Bárbara los ha delatado. Para vengarse, deciden inculparla y es condenada a muerte. La mañana del 3 de junio de 1955 entra en la cámara de gas de la penitenciaria de San Quintín (California). Duro alegato contra la pena de muerte.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0051758",
+    "trailers": [
+      {
+        "source": "VwvC2pwoC5E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 1)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 1)"
+      },
+      {
+        "source": "fVeKO5Gwf2I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 2)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 2)"
+      },
+      {
+        "source": "UE3cNjDlvVw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 3)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 3)"
+      },
+      {
+        "source": "3bl2Gyv2EaU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 4)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 4)"
+      },
+      {
+        "source": "XFdfWnJR-1w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 5)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 5)"
+      },
+      {
+        "source": "dEdqeG9cynk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 6)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 6)"
+      },
+      {
+        "source": "TbM8CZeAR_s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "I Want to Live! 1958 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "VwvC2pwoC5E",
+        "title": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 1)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 1)"
+      },
+      {
+        "ytId": "fVeKO5Gwf2I",
+        "title": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 2)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 2)"
+      },
+      {
+        "ytId": "UE3cNjDlvVw",
+        "title": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 3)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 3)"
+      },
+      {
+        "ytId": "3bl2Gyv2EaU",
+        "title": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 4)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 4)"
+      },
+      {
+        "ytId": "XFdfWnJR-1w",
+        "title": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 5)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 5)"
+      },
+      {
+        "ytId": "dEdqeG9cynk",
+        "title": "¡Qué grande es el cine! — ¡Quiero vivir! (Parte 6)",
+        "description": "Qué grande es el cine: Quiero vivir (parte 6)"
+      },
+      {
+        "ytId": "TbM8CZeAR_s",
+        "title": "I Want to Live! 1958 Trailer"
+      }
+    ]
+  }
+}

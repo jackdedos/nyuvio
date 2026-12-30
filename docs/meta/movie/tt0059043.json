@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0059043",
+    "type": "movie",
+    "name": "El coleccionista",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lmfat4vWlEyxV0VgNVo6Y5Jex9h.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rqpa2fAAHvH3ej9e2LWrpn0N8xl.jpg",
+    "releaseInfo": "1965",
+    "description": "Freddie Clegg, un empleado del Banco de Londres, es un hombre introvertido y triste que se dedica a coleccionar mariposas. Su vida cambia bruscamente cuando le toca la lotería, pues entonces decide secuestrar a Miranda Grey, una joven estudiante de arte por la que se siente atraído desde hace tiempo. Compra una casa en las afueras de Londres y retiene a la chica en el sótano un mes. Durante ese tiempo afloran en los dos personajes sentimientos encontrados.",
+    "genres": [
+      "Suspense"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0059043",
+    "trailers": [
+      {
+        "source": "mYRS3CfXw4s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El coleccionista (Parte 1)",
+        "description": "Qué grande es el cine: El coleccionista (parte 1)"
+      },
+      {
+        "source": "rLKhkKQmjSM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El coleccionista (Parte 2)",
+        "description": "Qué grande es el cine: El coleccionista (parte 2)"
+      },
+      {
+        "source": "UlJSqIBY8_8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El coleccionista (Parte 3)",
+        "description": "Qué grande es el cine: El coleccionista (parte 3)"
+      },
+      {
+        "source": "YVRL203ql_g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El coleccionista (Parte 4)",
+        "description": "Qué grande es el cine: El coleccionista (parte 4)"
+      },
+      {
+        "source": "uLhs0HgLOFs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El coleccionista (Parte 5)",
+        "description": "Qué grande es el cine: El coleccionista (parte 5)"
+      },
+      {
+        "source": "2f9lyfTBF8w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El coleccionista (Parte 6)",
+        "description": "Qué grande es el cine: El coleccionista (parte 6)"
+      },
+      {
+        "source": "rByhG26aabI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El coleccionista (Parte 7)",
+        "description": "Qué grande es el cine: El coleccionista (parte 7)"
+      },
+      {
+        "source": "5CuxkTnu-CA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Collector (1965) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mYRS3CfXw4s",
+        "title": "¡Qué grande es el cine! — El coleccionista (Parte 1)",
+        "description": "Qué grande es el cine: El coleccionista (parte 1)"
+      },
+      {
+        "ytId": "rLKhkKQmjSM",
+        "title": "¡Qué grande es el cine! — El coleccionista (Parte 2)",
+        "description": "Qué grande es el cine: El coleccionista (parte 2)"
+      },
+      {
+        "ytId": "UlJSqIBY8_8",
+        "title": "¡Qué grande es el cine! — El coleccionista (Parte 3)",
+        "description": "Qué grande es el cine: El coleccionista (parte 3)"
+      },
+      {
+        "ytId": "YVRL203ql_g",
+        "title": "¡Qué grande es el cine! — El coleccionista (Parte 4)",
+        "description": "Qué grande es el cine: El coleccionista (parte 4)"
+      },
+      {
+        "ytId": "uLhs0HgLOFs",
+        "title": "¡Qué grande es el cine! — El coleccionista (Parte 5)",
+        "description": "Qué grande es el cine: El coleccionista (parte 5)"
+      },
+      {
+        "ytId": "2f9lyfTBF8w",
+        "title": "¡Qué grande es el cine! — El coleccionista (Parte 6)",
+        "description": "Qué grande es el cine: El coleccionista (parte 6)"
+      },
+      {
+        "ytId": "rByhG26aabI",
+        "title": "¡Qué grande es el cine! — El coleccionista (Parte 7)",
+        "description": "Qué grande es el cine: El coleccionista (parte 7)"
+      },
+      {
+        "ytId": "5CuxkTnu-CA",
+        "title": "The Collector (1965) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

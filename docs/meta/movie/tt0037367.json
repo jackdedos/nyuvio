@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0037367",
+    "type": "movie",
+    "name": "La vida manda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3E4BiVMUAHJqT0VEZ6LUFD0P9J9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1xnLgQQPPTyO7MkNwpJfrbyZ8Tf.jpg",
+    "releaseInfo": "1944",
+    "description": "Retrato de la clase media británica narrado a través del discurrir de la vida de los miembros de una familia londinense, Frank y Ethel Gibbons y sus tres hijos, cuyas historias ejemplifican los cambios sociales que tienen lugar a lo largo del periodo entreguerras.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0037367",
+    "trailers": [
+      {
+        "source": "4k151j5Fza4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida manda (Parte 1)",
+        "description": "Qué grande es el cine: La vida manda (parte 1)"
+      },
+      {
+        "source": "9yFodGsBfhY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida manda (Parte 2)",
+        "description": "Qué grande es el cine: La vida manda (parte 2)"
+      },
+      {
+        "source": "9ZFm-pAQgoQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida manda (Parte 3)",
+        "description": "Qué grande es el cine: La vida manda (parte 3)"
+      },
+      {
+        "source": "pSVBsxAyQvY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida manda (Parte 4)",
+        "description": "Qué grande es el cine: La vida manda (parte 4)"
+      },
+      {
+        "source": "lucTGfp5u-E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida manda (Parte 5)",
+        "description": "Qué grande es el cine: La vida manda (parte 5)"
+      },
+      {
+        "source": "HSaYHi9bEWU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida manda (Parte 6)",
+        "description": "Qué grande es el cine: La vida manda (parte 6)"
+      },
+      {
+        "source": "prppJaznY6Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida manda (Parte 7)",
+        "description": "Qué grande es el cine: La vida manda (parte 7)"
+      },
+      {
+        "source": "kItHpwdf8yU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "This Happy Breed (1944) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "HmV2ijija68",
+        "type": "Clip",
+        "lang": "en",
+        "name": "British Film - This Happy Breed (1944) Clip 1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4k151j5Fza4",
+        "title": "¡Qué grande es el cine! — La vida manda (Parte 1)",
+        "description": "Qué grande es el cine: La vida manda (parte 1)"
+      },
+      {
+        "ytId": "9yFodGsBfhY",
+        "title": "¡Qué grande es el cine! — La vida manda (Parte 2)",
+        "description": "Qué grande es el cine: La vida manda (parte 2)"
+      },
+      {
+        "ytId": "9ZFm-pAQgoQ",
+        "title": "¡Qué grande es el cine! — La vida manda (Parte 3)",
+        "description": "Qué grande es el cine: La vida manda (parte 3)"
+      },
+      {
+        "ytId": "pSVBsxAyQvY",
+        "title": "¡Qué grande es el cine! — La vida manda (Parte 4)",
+        "description": "Qué grande es el cine: La vida manda (parte 4)"
+      },
+      {
+        "ytId": "lucTGfp5u-E",
+        "title": "¡Qué grande es el cine! — La vida manda (Parte 5)",
+        "description": "Qué grande es el cine: La vida manda (parte 5)"
+      },
+      {
+        "ytId": "HSaYHi9bEWU",
+        "title": "¡Qué grande es el cine! — La vida manda (Parte 6)",
+        "description": "Qué grande es el cine: La vida manda (parte 6)"
+      },
+      {
+        "ytId": "prppJaznY6Q",
+        "title": "¡Qué grande es el cine! — La vida manda (Parte 7)",
+        "description": "Qué grande es el cine: La vida manda (parte 7)"
+      },
+      {
+        "ytId": "kItHpwdf8yU",
+        "title": "This Happy Breed (1944) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "HmV2ijija68",
+        "title": "British Film - This Happy Breed (1944) Clip 1"
+      }
+    ]
+  }
+}

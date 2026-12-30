@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0060424",
+    "type": "movie",
+    "name": "En bandeja de plata",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9IEqVl8GfU1gEty1VGquGdQ176z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/x9krjfbtFfv1ouL8A59324M7O0e.jpg",
+    "releaseInfo": "1966",
+    "description": "Harry Hinkle, un cámara de televisión, está transmitiendo un partido a pie de campo, cuando sufre una conmoción cerebral a raíz de un choque fortuito con un futbolista. A pesar de que se trata de una lesión sin importancia, su cuñado Willie Gingrich, un abogado sin escrúpulos, le propone fingir una grave lesión con el fin de cobrar una substanciosa indemnización. Al principio, Harry se muestra reacio, pero acaba aceptando la propuesta porque alberga la esperanza de reanudar la relación con su ambiciosa y oportunista exesposa.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0060424",
+    "trailers": [
+      {
+        "source": "OGw9Rg-SzWQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — En bandeja de plata (Parte 1)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 1)"
+      },
+      {
+        "source": "vLB0-YumZO8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — En bandeja de plata (Parte 2)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 2)"
+      },
+      {
+        "source": "XVpZtKQMm1k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — En bandeja de plata (Parte 3)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 3)"
+      },
+      {
+        "source": "wRnEk-pwpeA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — En bandeja de plata (Parte 4)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 4)"
+      },
+      {
+        "source": "Eq0pI_cWtHk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — En bandeja de plata (Parte 5)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 5)"
+      },
+      {
+        "source": "1ap7SNqQW3g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — En bandeja de plata (Parte 6)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 6)"
+      },
+      {
+        "source": "3PTtQLQgaO0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Fortune Cookie (1966) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OGw9Rg-SzWQ",
+        "title": "¡Qué grande es el cine! — En bandeja de plata (Parte 1)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 1)"
+      },
+      {
+        "ytId": "vLB0-YumZO8",
+        "title": "¡Qué grande es el cine! — En bandeja de plata (Parte 2)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 2)"
+      },
+      {
+        "ytId": "XVpZtKQMm1k",
+        "title": "¡Qué grande es el cine! — En bandeja de plata (Parte 3)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 3)"
+      },
+      {
+        "ytId": "wRnEk-pwpeA",
+        "title": "¡Qué grande es el cine! — En bandeja de plata (Parte 4)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 4)"
+      },
+      {
+        "ytId": "Eq0pI_cWtHk",
+        "title": "¡Qué grande es el cine! — En bandeja de plata (Parte 5)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 5)"
+      },
+      {
+        "ytId": "1ap7SNqQW3g",
+        "title": "¡Qué grande es el cine! — En bandeja de plata (Parte 6)",
+        "description": "Qué grande es el cine: En bandeja de plata (parte 6)"
+      },
+      {
+        "ytId": "3PTtQLQgaO0",
+        "title": "The Fortune Cookie (1966) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

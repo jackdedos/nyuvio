@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0025164",
+    "type": "movie",
+    "name": "La alegre divorciada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oDyXgAlBp7Cvzz31Ma0j9dn7Edo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h5FknBwnx6fRaiCkHv4idjw6stu.jpg",
+    "releaseInfo": "1934",
+    "description": "Musical de la RKO que tuvo un gran éxito de público, además de ser nominada al Oscar a la mejor película. Guy Holden, un célebre bailarín americano, está de viaje por Europa en compañía de su amigo y abogado Egbert. Camino de Inglaterra, un incidente en la aduana francesa le hace conocer a Mimi Glossop, que viaja con su tía. En Londres vuelve a tener un encuentro casual con ella. Guy queda profundamente enamorado de Mimi, sin saber que se trata de una mujer casada, en proceso de divorcio, cuyos trámites está llevando el propio Egbert. Guy, Egbert, Mimi y su tía volverán a coincidir en un hotel de la costa en el que se van a producir una serie de equívocos.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0025164",
+    "trailers": [
+      {
+        "source": "nC58JiX0w-Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La alegre divorciada (Parte 1)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 1)"
+      },
+      {
+        "source": "vWiC9dk-wyg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La alegre divorciada (Parte 2)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 2)"
+      },
+      {
+        "source": "QSRGACAgCOU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La alegre divorciada (Parte 3)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 3)"
+      },
+      {
+        "source": "M1_Qngg11ZE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La alegre divorciada (Parte 4)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 4)"
+      },
+      {
+        "source": "U_odFxIKcXU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La alegre divorciada (Parte 5)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 5)"
+      },
+      {
+        "source": "iieJ-Ic2Nlo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La alegre divorciada (Parte 6)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 6)"
+      },
+      {
+        "source": "g2y-2pjq4Bk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Gay Divorcee - Trailer"
+      },
+      {
+        "source": "mCZrbUFr3NI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Fred Astaire and Ginger Rogers Dance to “The Continental” in THE GAY DIVORCEE | TCM"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "nC58JiX0w-Q",
+        "title": "¡Qué grande es el cine! — La alegre divorciada (Parte 1)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 1)"
+      },
+      {
+        "ytId": "vWiC9dk-wyg",
+        "title": "¡Qué grande es el cine! — La alegre divorciada (Parte 2)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 2)"
+      },
+      {
+        "ytId": "QSRGACAgCOU",
+        "title": "¡Qué grande es el cine! — La alegre divorciada (Parte 3)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 3)"
+      },
+      {
+        "ytId": "M1_Qngg11ZE",
+        "title": "¡Qué grande es el cine! — La alegre divorciada (Parte 4)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 4)"
+      },
+      {
+        "ytId": "U_odFxIKcXU",
+        "title": "¡Qué grande es el cine! — La alegre divorciada (Parte 5)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 5)"
+      },
+      {
+        "ytId": "iieJ-Ic2Nlo",
+        "title": "¡Qué grande es el cine! — La alegre divorciada (Parte 6)",
+        "description": "Qué grande es el cine: La alegre divorciada (parte 6)"
+      },
+      {
+        "ytId": "g2y-2pjq4Bk",
+        "title": "The Gay Divorcee - Trailer"
+      },
+      {
+        "ytId": "mCZrbUFr3NI",
+        "title": "Fred Astaire and Ginger Rogers Dance to “The Continental” in THE GAY DIVORCEE | TCM"
+      }
+    ]
+  }
+}

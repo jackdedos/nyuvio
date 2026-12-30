@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0049513",
+    "type": "movie",
+    "name": "Moby Dick",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bgXou01Wjnif2NPRghAiohZj90Q.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lbuYAwwTuqiWgpzlxMMPrYkUop4.jpg",
+    "releaseInfo": "1956",
+    "description": "Nueva adaptación de la novela homónima de Herman Melville. Ahab, el capitán del Pequod, un barco ballenero, vive obsesionado por dar caza a Moby Dick, la gran ballena blanca que le arrancó una pierna y lo llenó de odio y sed de venganza. Por esta razón, consagra su vida a navegar incansablemente por los siete mares con el fin de capturar a su presa.",
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0049513",
+    "trailers": [
+      {
+        "source": "MidEWG3QK5I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moby Dick (Parte 1)",
+        "description": "Qué grande es el cine: Moby Dick (parte 1)"
+      },
+      {
+        "source": "Qk-zwErmVk0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moby Dick (Parte 2)",
+        "description": "Qué grande es el cine: Moby Dick (parte 2)"
+      },
+      {
+        "source": "zAun9qOvs_0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moby Dick (Parte 3)",
+        "description": "Qué grande es el cine: Moby Dick (parte 3)"
+      },
+      {
+        "source": "67Baz1XQXkY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moby Dick (Parte 4)",
+        "description": "Qué grande es el cine: Moby Dick (parte 4)"
+      },
+      {
+        "source": "Z1UJf7CxknE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moby Dick (Parte 5)",
+        "description": "Qué grande es el cine: Moby Dick (parte 5)"
+      },
+      {
+        "source": "eX5VHQcPX4A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Moby Dick (Parte 6)",
+        "description": "Qué grande es el cine: Moby Dick (parte 6)"
+      },
+      {
+        "source": "8HXVJA2XqPo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Moby Dick (1956) - Theatrical Trailer"
+      },
+      {
+        "source": "m8irclBV5CA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Moby Dick (1956) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MidEWG3QK5I",
+        "title": "¡Qué grande es el cine! — Moby Dick (Parte 1)",
+        "description": "Qué grande es el cine: Moby Dick (parte 1)"
+      },
+      {
+        "ytId": "Qk-zwErmVk0",
+        "title": "¡Qué grande es el cine! — Moby Dick (Parte 2)",
+        "description": "Qué grande es el cine: Moby Dick (parte 2)"
+      },
+      {
+        "ytId": "zAun9qOvs_0",
+        "title": "¡Qué grande es el cine! — Moby Dick (Parte 3)",
+        "description": "Qué grande es el cine: Moby Dick (parte 3)"
+      },
+      {
+        "ytId": "67Baz1XQXkY",
+        "title": "¡Qué grande es el cine! — Moby Dick (Parte 4)",
+        "description": "Qué grande es el cine: Moby Dick (parte 4)"
+      },
+      {
+        "ytId": "Z1UJf7CxknE",
+        "title": "¡Qué grande es el cine! — Moby Dick (Parte 5)",
+        "description": "Qué grande es el cine: Moby Dick (parte 5)"
+      },
+      {
+        "ytId": "eX5VHQcPX4A",
+        "title": "¡Qué grande es el cine! — Moby Dick (Parte 6)",
+        "description": "Qué grande es el cine: Moby Dick (parte 6)"
+      },
+      {
+        "ytId": "8HXVJA2XqPo",
+        "title": "Moby Dick (1956) - Theatrical Trailer"
+      },
+      {
+        "ytId": "m8irclBV5CA",
+        "title": "Moby Dick (1956) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

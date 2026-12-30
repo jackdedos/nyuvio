@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "id": "tt0046801",
+    "type": "movie",
+    "name": "El cazador de recompensas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/67xGDWNRuzevbmMQP1lFYhnExdK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/u43Zvz1ICdYfvQDqzzVsFMLLbCz.jpg",
+    "releaseInfo": "1954",
+    "description": "Jim Kipp (Randolph Scott) es un cazador de recompensas contratado por la agencia Pinkerton para apresar a unos ladrones de trenes que en el último asalto robaron un gran botín y dejaron tres muertos y varios heridos. Siguiéndoles los pasos, Kipp llega a Twin Forks, donde nadie parece saber nada de los bandidos. Para descubrirlos, Kipp hace correr la voz de que espera por correo un retrato del jefe de la banda; entonces todos empiezan a ponerse nerviosos.",
+    "genres": [
+      "Western",
+      "Acción"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0046801",
+    "trailers": [
+      {
+        "source": "syc66r0S0IE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cazador de recompensas (Parte 1)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 1)"
+      },
+      {
+        "source": "wiD2rtW-frQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cazador de recompensas (Parte 2)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 2)"
+      },
+      {
+        "source": "QUXPu5bVkBo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cazador de recompensas (Parte 5)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 5)"
+      },
+      {
+        "source": "oOFCVkHaoQU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cazador de recompensas (Parte 6)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 6)"
+      },
+      {
+        "source": "ElEHCD6D0LE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cazador de recompensas (Parte 7)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 7)"
+      },
+      {
+        "source": "_baOkgF7tTU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Bounty Hunter - Trailer"
+      },
+      {
+        "source": "57RFTmd_dic",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Reasons to be a Bounty Hunter"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "syc66r0S0IE",
+        "title": "¡Qué grande es el cine! — El cazador de recompensas (Parte 1)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 1)"
+      },
+      {
+        "ytId": "wiD2rtW-frQ",
+        "title": "¡Qué grande es el cine! — El cazador de recompensas (Parte 2)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 2)"
+      },
+      {
+        "ytId": "QUXPu5bVkBo",
+        "title": "¡Qué grande es el cine! — El cazador de recompensas (Parte 5)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 5)"
+      },
+      {
+        "ytId": "oOFCVkHaoQU",
+        "title": "¡Qué grande es el cine! — El cazador de recompensas (Parte 6)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 6)"
+      },
+      {
+        "ytId": "ElEHCD6D0LE",
+        "title": "¡Qué grande es el cine! — El cazador de recompensas (Parte 7)",
+        "description": "Qué grande es el cine: El cazador de recompensas (parte 7)"
+      },
+      {
+        "ytId": "_baOkgF7tTU",
+        "title": "The Bounty Hunter - Trailer"
+      },
+      {
+        "ytId": "57RFTmd_dic",
+        "title": "Reasons to be a Bounty Hunter"
+      }
+    ]
+  }
+}

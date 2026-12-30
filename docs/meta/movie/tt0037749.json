@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0037749",
+    "type": "movie",
+    "name": "El gran Flamarion",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/u6u1XCswVV3ESYzgX9896y3gMzo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xWEV5xrSSSt6DEJTbvo7NjXHdUy.jpg",
+    "releaseInfo": "1945",
+    "description": "Flamarion es la atracción de un Music Hall. Con éxito presenta su show en vivo. Dentro de su espectáculo se encuentra su bella ayudante, casada pero enamorada de un acróbata que participa en el show. La ayudante decide seducir a El Gran Flamarion para que mate a su marido y poder huir con el acróbata. Cuando El Gran Flamarion descubre la trama, la busca para acabar con ella",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0037749",
+    "trailers": [
+      {
+        "source": "pOoOeANkIPc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El gran Flamarion (Parte 1)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 1)"
+      },
+      {
+        "source": "py8Zx9lg5yY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El gran Flamarion (Parte 2)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 2)"
+      },
+      {
+        "source": "LU7YL8BL7os",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El gran Flamarion (Parte 3)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 3)"
+      },
+      {
+        "source": "n5gWTf-me2g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El gran Flamarion (Parte 6)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 6)"
+      },
+      {
+        "source": "cnEQ7pe98e8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El gran Flamarion (Parte 7)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 7)"
+      },
+      {
+        "source": "oRYQf69Sxsk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "THE GREAT FLAMARION  -  Erich Von Stroheim"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pOoOeANkIPc",
+        "title": "¡Qué grande es el cine! — El gran Flamarion (Parte 1)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 1)"
+      },
+      {
+        "ytId": "py8Zx9lg5yY",
+        "title": "¡Qué grande es el cine! — El gran Flamarion (Parte 2)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 2)"
+      },
+      {
+        "ytId": "LU7YL8BL7os",
+        "title": "¡Qué grande es el cine! — El gran Flamarion (Parte 3)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 3)"
+      },
+      {
+        "ytId": "n5gWTf-me2g",
+        "title": "¡Qué grande es el cine! — El gran Flamarion (Parte 6)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 6)"
+      },
+      {
+        "ytId": "cnEQ7pe98e8",
+        "title": "¡Qué grande es el cine! — El gran Flamarion (Parte 7)",
+        "description": "Qué grande es el cine: El gran Flamarion (parte 7)"
+      },
+      {
+        "ytId": "oRYQf69Sxsk",
+        "title": "THE GREAT FLAMARION  -  Erich Von Stroheim"
+      }
+    ]
+  }
+}

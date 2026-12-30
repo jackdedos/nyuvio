@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0046511",
+    "type": "movie",
+    "name": "Te querré siempre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iOmYcCMrQ3VYBqgvJqx1e3Qev56.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5SDqKj8AfUazPqXvOCDL1nmE8Zb.jpg",
+    "releaseInfo": "1954",
+    "description": "Año 53\n\nUn matrimonio inglés viaja a Italia para vender una villa que ha heredado cerca de Nápoles. Al alejarse del ambiente londinense y encontrarse en un paisaje y en un mundo ajenos, la pareja experimenta sentimientos olvidados, como los celos y el resentimiento.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0046511",
+    "trailers": [
+      {
+        "source": "u1bQ866Sjl4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Te querré siempre (Parte 1)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 1)"
+      },
+      {
+        "source": "_NcnKLcxuXU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Te querré siempre (Parte 2)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 2)"
+      },
+      {
+        "source": "aCDPNcsYTKI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Te querré siempre (Parte 3)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 3)"
+      },
+      {
+        "source": "pkZkovNnFC0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Te querré siempre (Parte 4)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 4)"
+      },
+      {
+        "source": "K2WuJYp6p6I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Te querré siempre (Parte 5)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 5)"
+      },
+      {
+        "source": "A15J5YKmC3E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Te querré siempre (Parte 6)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 6)"
+      },
+      {
+        "source": "XXJM3shx8WU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Journey to Italy (1953) - trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "u1bQ866Sjl4",
+        "title": "¡Qué grande es el cine! — Te querré siempre (Parte 1)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 1)"
+      },
+      {
+        "ytId": "_NcnKLcxuXU",
+        "title": "¡Qué grande es el cine! — Te querré siempre (Parte 2)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 2)"
+      },
+      {
+        "ytId": "aCDPNcsYTKI",
+        "title": "¡Qué grande es el cine! — Te querré siempre (Parte 3)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 3)"
+      },
+      {
+        "ytId": "pkZkovNnFC0",
+        "title": "¡Qué grande es el cine! — Te querré siempre (Parte 4)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 4)"
+      },
+      {
+        "ytId": "K2WuJYp6p6I",
+        "title": "¡Qué grande es el cine! — Te querré siempre (Parte 5)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 5)"
+      },
+      {
+        "ytId": "A15J5YKmC3E",
+        "title": "¡Qué grande es el cine! — Te querré siempre (Parte 6)",
+        "description": "Qué grande es el cine: Te querré siempre (parte 6)"
+      },
+      {
+        "ytId": "XXJM3shx8WU",
+        "title": "Journey to Italy (1953) - trailer"
+      }
+    ]
+  }
+}

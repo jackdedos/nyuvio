@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "id": "tt0055630",
+    "type": "movie",
+    "name": "Yojimbo. El mercenario",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ay90WBc6vrC7IYneuuyAS00hw2F.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5BBwSVytssbFuSPZE4DtJVhROjN.jpg",
+    "releaseInfo": "1961",
+    "description": "En el siglo XIX, en un Japón todavía feudal, un samurái llega a un poblado, donde dos bandas de mercenarios luchan entre sí por el control del territorio. Muy pronto el recién llegado da muestras de ser un guerrero invencible, por lo que los jefes de las dos bandas intentan contratar sus servicios.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Acción"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0055630",
+    "trailers": [
+      {
+        "source": "lcdAewd4D_k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 1)",
+        "description": "Qué grande es el cine: Yojimbo (parte 1)"
+      },
+      {
+        "source": "L2WwZzxbwfg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 2)",
+        "description": "Qué grande es el cine: Yojimbo (parte 2)"
+      },
+      {
+        "source": "oq3oH3cBJtU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 3)",
+        "description": "Qué grande es el cine: Yojimbo (parte 3)"
+      },
+      {
+        "source": "GSM19BbxsTo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 4)",
+        "description": "Qué grande es el cine: Yojimbo (parte 4)"
+      },
+      {
+        "source": "qu3xM-wcK0U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 5)",
+        "description": "Qué grande es el cine: Yojimbo (parte 5)"
+      },
+      {
+        "source": "kiXMVKCno-U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 6)",
+        "description": "Qué grande es el cine: Yojimbo (parte 6)"
+      },
+      {
+        "source": "aMo7zc6oRAM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 7)",
+        "description": "Qué grande es el cine: Yojimbo (parte 7)"
+      },
+      {
+        "source": "y_1iT_GmHTE",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "YOJIMBO Trailer (1961) - The Criterion Collection"
+      },
+      {
+        "source": "nazk6Zpm_Ks",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Yojimbo (1961) Original Trailer [4K]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lcdAewd4D_k",
+        "title": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 1)",
+        "description": "Qué grande es el cine: Yojimbo (parte 1)"
+      },
+      {
+        "ytId": "L2WwZzxbwfg",
+        "title": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 2)",
+        "description": "Qué grande es el cine: Yojimbo (parte 2)"
+      },
+      {
+        "ytId": "oq3oH3cBJtU",
+        "title": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 3)",
+        "description": "Qué grande es el cine: Yojimbo (parte 3)"
+      },
+      {
+        "ytId": "GSM19BbxsTo",
+        "title": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 4)",
+        "description": "Qué grande es el cine: Yojimbo (parte 4)"
+      },
+      {
+        "ytId": "qu3xM-wcK0U",
+        "title": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 5)",
+        "description": "Qué grande es el cine: Yojimbo (parte 5)"
+      },
+      {
+        "ytId": "kiXMVKCno-U",
+        "title": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 6)",
+        "description": "Qué grande es el cine: Yojimbo (parte 6)"
+      },
+      {
+        "ytId": "aMo7zc6oRAM",
+        "title": "¡Qué grande es el cine! — Yojimbo. El mercenario (Parte 7)",
+        "description": "Qué grande es el cine: Yojimbo (parte 7)"
+      },
+      {
+        "ytId": "y_1iT_GmHTE",
+        "title": "YOJIMBO Trailer (1961) - The Criterion Collection"
+      },
+      {
+        "ytId": "nazk6Zpm_Ks",
+        "title": "Yojimbo (1961) Original Trailer [4K]"
+      }
+    ]
+  }
+}

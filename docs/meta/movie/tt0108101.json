@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "id": "tt0108101",
+    "type": "movie",
+    "name": "Tierras de penumbra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4rj6yU8S6kd8MD03fhSPwMuliE0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nna1FWMle9WUd0lg3qJWog1NBbe.jpg",
+    "releaseInfo": "1993",
+    "description": "C.S. Lewis (Anthony Hopkins) es profesor de Literatura en Oxford y un escritor de gran reputación, pues entre sus obras se encuentra la saga de \"Las crónicas de Narnia\". Sin embargo, es soltero y vive con su hermano de forma casi monacal, totalmente desconectado de la realidad y encerrado en el mundo de la enseñanza y de los libros. Un día, empero, irrumpe en su vida Joy Gresham (Debra Winger), una poetisa estadounidense divorciada y gran admiradora suya, que está de viaje por Inglaterra con su hijo (Joseph Mazzello) y desea fervientemente conocerlo en persona.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0108101",
+    "trailers": [
+      {
+        "source": "tufqZ2s2THo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras de penumbra (Parte 1)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 1)"
+      },
+      {
+        "source": "7acw6zIia4M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras de penumbra (Parte 2)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 2)"
+      },
+      {
+        "source": "328xnMspwxQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras de penumbra (Parte 3)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 3)"
+      },
+      {
+        "source": "vTCf2Thg6ww",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras de penumbra (Parte 4)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 4)"
+      },
+      {
+        "source": "3RfstMOH_TY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras de penumbra (Parte 5)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 5)"
+      },
+      {
+        "source": "NLKS0XGRYi8",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Shadowlands (Trailer)"
+      },
+      {
+        "source": "-zfkmfRX4X4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Shadowlands - Trailer - 1993"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tufqZ2s2THo",
+        "title": "¡Qué grande es el cine! — Tierras de penumbra (Parte 1)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 1)"
+      },
+      {
+        "ytId": "7acw6zIia4M",
+        "title": "¡Qué grande es el cine! — Tierras de penumbra (Parte 2)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 2)"
+      },
+      {
+        "ytId": "328xnMspwxQ",
+        "title": "¡Qué grande es el cine! — Tierras de penumbra (Parte 3)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 3)"
+      },
+      {
+        "ytId": "vTCf2Thg6ww",
+        "title": "¡Qué grande es el cine! — Tierras de penumbra (Parte 4)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 4)"
+      },
+      {
+        "ytId": "3RfstMOH_TY",
+        "title": "¡Qué grande es el cine! — Tierras de penumbra (Parte 5)",
+        "description": "Qué grande es el cine: Tierras de penumbras (parte 5)"
+      },
+      {
+        "ytId": "NLKS0XGRYi8",
+        "title": "Shadowlands (Trailer)"
+      },
+      {
+        "ytId": "-zfkmfRX4X4",
+        "title": "Shadowlands - Trailer - 1993"
+      }
+    ]
+  }
+}

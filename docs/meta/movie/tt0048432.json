@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0048432",
+    "type": "movie",
+    "name": "No serás un extraño",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/27epDhW8egzfFAe4uVbB8RsKS3e.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/evcbPrWyOL740rq05vQLvjZUbhR.jpg",
+    "releaseInfo": "1955",
+    "description": "Lucas Marsh (Robert Mitchum), un estudiante de medicina ambicioso y sin recursos, se casa con Kristina Hedvigson para poder costearse los estudios. Ella lo ama, pero él sólo ama su trabajo. Emocionalmente es una persona cerrada, incapaz de abrirse a los demás, ni siquiera a su mejor amigo (Frank Sinatra) o a su alcohólico padre (Lon Chaney Jr.).",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0048432",
+    "trailers": [
+      {
+        "source": "SbT1HABoX50",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No serás un extraño (Parte 1)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 1)"
+      },
+      {
+        "source": "MaeM-mJrx4I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No serás un extraño (Parte 2)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 2)"
+      },
+      {
+        "source": "LhTQRmf-kyE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No serás un extraño (Parte 3)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 3)"
+      },
+      {
+        "source": "ipqyjHfPpls",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No serás un extraño (Parte 4)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 4)"
+      },
+      {
+        "source": "O4YkI2Kx28c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No serás un extraño (Parte 5)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 5)"
+      },
+      {
+        "source": "BmSubDtJ34w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — No serás un extraño (Parte 6)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 6)"
+      },
+      {
+        "source": "-jGI2Vh9odM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Not as a Stranger (1955) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SbT1HABoX50",
+        "title": "¡Qué grande es el cine! — No serás un extraño (Parte 1)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 1)"
+      },
+      {
+        "ytId": "MaeM-mJrx4I",
+        "title": "¡Qué grande es el cine! — No serás un extraño (Parte 2)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 2)"
+      },
+      {
+        "ytId": "LhTQRmf-kyE",
+        "title": "¡Qué grande es el cine! — No serás un extraño (Parte 3)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 3)"
+      },
+      {
+        "ytId": "ipqyjHfPpls",
+        "title": "¡Qué grande es el cine! — No serás un extraño (Parte 4)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 4)"
+      },
+      {
+        "ytId": "O4YkI2Kx28c",
+        "title": "¡Qué grande es el cine! — No serás un extraño (Parte 5)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 5)"
+      },
+      {
+        "ytId": "BmSubDtJ34w",
+        "title": "¡Qué grande es el cine! — No serás un extraño (Parte 6)",
+        "description": "Qué grande es el cine: No serás un extraño (parte 6)"
+      },
+      {
+        "ytId": "-jGI2Vh9odM",
+        "title": "Not as a Stranger (1955) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

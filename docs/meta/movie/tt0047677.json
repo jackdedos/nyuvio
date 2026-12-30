@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0047677",
+    "type": "movie",
+    "name": "Salvaje",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/57wmSQrRtPuQhPna1Hkr41RPKiD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/atbJUEuf6Y8vcduHLfvaJqPyF6d.jpg",
+    "releaseInfo": "1953",
+    "description": "Johnny (Marlon Brando) es el carismático líder de un grupo de motoristas pendencieros que llegan a un pequeño pueblo californiano. En medio del alboroto que montan él y sus colegas, Johnny se sentirá atraído por Kathy (Mary Murphy), la hija del sheriff local.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0047677",
+    "trailers": [
+      {
+        "source": "uhv05qJ_Eto",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Salvaje (Parte 1)",
+        "description": "Qué grande es el cine: Salvaje (parte 1)"
+      },
+      {
+        "source": "O5CYgs4FBow",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Salvaje (Parte 2)",
+        "description": "Qué grande es el cine: Salvaje (parte 2)"
+      },
+      {
+        "source": "StXtmGG_1_w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Salvaje (Parte 3)",
+        "description": "Qué grande es el cine: Salvaje (parte 3)"
+      },
+      {
+        "source": "7EM7sWr7Z2g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Salvaje (Parte 4)",
+        "description": "Qué grande es el cine: Salvaje (parte 4)"
+      },
+      {
+        "source": "Ri2r7iqSC48",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Salvaje (Parte 5)",
+        "description": "Qué grande es el cine: Salvaje (parte 5)"
+      },
+      {
+        "source": "LBBBTup7mfc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Salvaje (Parte 6)",
+        "description": "Qué grande es el cine: Salvaje (parte 6)"
+      },
+      {
+        "source": "GfVPi4C4MTc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Salvaje (Parte 7)",
+        "description": "Qué grande es el cine: Salvaje (parte 7)"
+      },
+      {
+        "source": "Ht1_4Z_9h0M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Wild One ≣ 1953 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uhv05qJ_Eto",
+        "title": "¡Qué grande es el cine! — Salvaje (Parte 1)",
+        "description": "Qué grande es el cine: Salvaje (parte 1)"
+      },
+      {
+        "ytId": "O5CYgs4FBow",
+        "title": "¡Qué grande es el cine! — Salvaje (Parte 2)",
+        "description": "Qué grande es el cine: Salvaje (parte 2)"
+      },
+      {
+        "ytId": "StXtmGG_1_w",
+        "title": "¡Qué grande es el cine! — Salvaje (Parte 3)",
+        "description": "Qué grande es el cine: Salvaje (parte 3)"
+      },
+      {
+        "ytId": "7EM7sWr7Z2g",
+        "title": "¡Qué grande es el cine! — Salvaje (Parte 4)",
+        "description": "Qué grande es el cine: Salvaje (parte 4)"
+      },
+      {
+        "ytId": "Ri2r7iqSC48",
+        "title": "¡Qué grande es el cine! — Salvaje (Parte 5)",
+        "description": "Qué grande es el cine: Salvaje (parte 5)"
+      },
+      {
+        "ytId": "LBBBTup7mfc",
+        "title": "¡Qué grande es el cine! — Salvaje (Parte 6)",
+        "description": "Qué grande es el cine: Salvaje (parte 6)"
+      },
+      {
+        "ytId": "GfVPi4C4MTc",
+        "title": "¡Qué grande es el cine! — Salvaje (Parte 7)",
+        "description": "Qué grande es el cine: Salvaje (parte 7)"
+      },
+      {
+        "ytId": "Ht1_4Z_9h0M",
+        "title": "The Wild One ≣ 1953 ≣ Trailer"
+      }
+    ]
+  }
+}

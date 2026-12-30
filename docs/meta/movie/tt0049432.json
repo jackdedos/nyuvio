@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "id": "tt0049432",
+    "type": "movie",
+    "name": "La última cacería",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iFyKFXVa54q6Xkt1XQq5b91QJXd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lMHIWIo6c3U71phAfg5JLvyjVY2.jpg",
+    "releaseInfo": "1956",
+    "description": "Historia de cazadores de búfalos ambientada en las praderas del noroeste de los Estados Unidos a comienzos de 1880. Sandy McKenzie está cansado de cazar búfalos; en cambio, Charlie Gilson, disfruta tanto matando búfalos como indios. A pesar de sus diferencias, siguen cazando juntos.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0049432",
+    "trailers": [
+      {
+        "source": "Z2Du6iUK3Ao",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última cacería (Parte 1)",
+        "description": "Qué grande es el cine: La última caza (parte 1)"
+      },
+      {
+        "source": "vmHJlrn9bLI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última cacería (Parte 2)",
+        "description": "Qué grande es el cine: La última caza (parte 2)"
+      },
+      {
+        "source": "O0kBN46WVrM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última cacería (Parte 3)",
+        "description": "Qué grande es el cine: La última caza (parte 3)"
+      },
+      {
+        "source": "XY7k5JyXfNQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última cacería (Parte 4)",
+        "description": "Qué grande es el cine: La última caza (parte 4)"
+      },
+      {
+        "source": "70k46Juno9o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última cacería (Parte 5)",
+        "description": "Qué grande es el cine: La última caza (parte 5)"
+      },
+      {
+        "source": "KCJ38YQPZec",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última cacería (Parte 6)",
+        "description": "Qué grande es el cine: La última caza (parte 6)"
+      },
+      {
+        "source": "gMPqSUaItHg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Last Hunt, The"
+      },
+      {
+        "source": "-QMDGynjUKs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Sandy's Saloon Fight"
+      },
+      {
+        "source": "Ww1b01Efr4s",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Preview Clip"
+      },
+      {
+        "source": "OiPctPHMauo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Last Hunt ( 1956) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Z2Du6iUK3Ao",
+        "title": "¡Qué grande es el cine! — La última cacería (Parte 1)",
+        "description": "Qué grande es el cine: La última caza (parte 1)"
+      },
+      {
+        "ytId": "vmHJlrn9bLI",
+        "title": "¡Qué grande es el cine! — La última cacería (Parte 2)",
+        "description": "Qué grande es el cine: La última caza (parte 2)"
+      },
+      {
+        "ytId": "O0kBN46WVrM",
+        "title": "¡Qué grande es el cine! — La última cacería (Parte 3)",
+        "description": "Qué grande es el cine: La última caza (parte 3)"
+      },
+      {
+        "ytId": "XY7k5JyXfNQ",
+        "title": "¡Qué grande es el cine! — La última cacería (Parte 4)",
+        "description": "Qué grande es el cine: La última caza (parte 4)"
+      },
+      {
+        "ytId": "70k46Juno9o",
+        "title": "¡Qué grande es el cine! — La última cacería (Parte 5)",
+        "description": "Qué grande es el cine: La última caza (parte 5)"
+      },
+      {
+        "ytId": "KCJ38YQPZec",
+        "title": "¡Qué grande es el cine! — La última cacería (Parte 6)",
+        "description": "Qué grande es el cine: La última caza (parte 6)"
+      },
+      {
+        "ytId": "gMPqSUaItHg",
+        "title": "Last Hunt, The"
+      },
+      {
+        "ytId": "-QMDGynjUKs",
+        "title": "Sandy's Saloon Fight"
+      },
+      {
+        "ytId": "Ww1b01Efr4s",
+        "title": "Preview Clip"
+      },
+      {
+        "ytId": "OiPctPHMauo",
+        "title": "The Last Hunt ( 1956) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0038988",
+    "type": "movie",
+    "name": "El extraño amor de Martha Ivers",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aPWPwf400mmua0lKHKvFNtFZjqX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wyHgr0RZnSPRdcR08cP5nIshLAV.jpg",
+    "releaseInfo": "1946",
+    "description": "Tres amigos de la infancia, Martha, Walter y Sam, comparten un terrible secreto. Ya adultos, la ambiciosa Martha y el pusilánime Walter se casan. Ella es una fría mujer de negocios; él es el fiscal del distrito: una combinación perfecta para dominar la corrupta ciudad de Iverstown según su voluntad. Pero el inesperado regreso de Sam, después de años de ausencia, perturba profundamente la vida de la extraña pareja.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0038988",
+    "trailers": [
+      {
+        "source": "NR1AzU2a_Fo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 1)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 1)"
+      },
+      {
+        "source": "rVOzqn-SLC0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 2)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 2)"
+      },
+      {
+        "source": "28suc8Md8lo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 3)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 3)"
+      },
+      {
+        "source": "ofwq6Ob2Oq8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 4)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 4)"
+      },
+      {
+        "source": "LfVCL16sI1w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 5)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 5)"
+      },
+      {
+        "source": "5ag6mm_mrzs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 6)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 6)"
+      },
+      {
+        "source": "oPVvus4sNCU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 7)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 7)"
+      },
+      {
+        "source": "hrMqLD_uoCk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NR1AzU2a_Fo",
+        "title": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 1)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 1)"
+      },
+      {
+        "ytId": "rVOzqn-SLC0",
+        "title": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 2)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 2)"
+      },
+      {
+        "ytId": "28suc8Md8lo",
+        "title": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 3)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 3)"
+      },
+      {
+        "ytId": "ofwq6Ob2Oq8",
+        "title": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 4)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 4)"
+      },
+      {
+        "ytId": "LfVCL16sI1w",
+        "title": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 5)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 5)"
+      },
+      {
+        "ytId": "5ag6mm_mrzs",
+        "title": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 6)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 6)"
+      },
+      {
+        "ytId": "oPVvus4sNCU",
+        "title": "¡Qué grande es el cine! — El extraño amor de Martha Ivers (Parte 7)",
+        "description": "Qué grande es el cine: El extraño amor de Martha Ivers (parte 7)"
+      },
+      {
+        "ytId": "hrMqLD_uoCk",
+        "title": "Clip"
+      }
+    ]
+  }
+}

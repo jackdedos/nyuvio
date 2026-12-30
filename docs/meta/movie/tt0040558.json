@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "id": "tt0040558",
+    "type": "movie",
+    "name": "Macbeth",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4DbzuePqGcUY7olAKzGly7kCEmU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1hTjVhr12aF80nVpNTOpkM2YjR8.jpg",
+    "releaseInfo": "1948",
+    "description": "Inglaterra, Edad Media. Macbeth es un noble caballero escocés. Un día, después de una batalla en la que se gana el favor del monarca, encuentra a tres brujas que le profetizan que algún día llegará a ser Rey. Después del cumplimiento de otras dos profecías formuladas por las brujas, inevitablemente Macbeth se pregunta cómo podrá cumplirse la tercera, ya que el Rey Duncan todavía esta vivo y, además, tiene dos hijos que pueden heredar el trono. En realidad, en cuanto Macbeth escuchó la profecía, la idea del asesinato de Duncan no dejó de rondar por su mente, aunque, al principio la rechazó. Sin embargo, su mujer, cuya ambición y voluntad de poder es más fuerte que la suya, conseguirá incitarlo a cometer el crimen.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0040558",
+    "trailers": [
+      {
+        "source": "DyTUd4DyxPo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Macbeth (Parte 1)",
+        "description": "Qué grande es el cine: Macbeth (parte 1)"
+      },
+      {
+        "source": "8WfS3vh4T8c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Macbeth (Parte 2)",
+        "description": "Qué grande es el cine: Macbeth (parte 2)"
+      },
+      {
+        "source": "YW9TNxHmSO0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Macbeth (Parte 3)",
+        "description": "Qué grande es el cine: Macbeth (parte 3)"
+      },
+      {
+        "source": "Q7s36bagWiU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Macbeth (Parte 4)",
+        "description": "Qué grande es el cine: Macbeth (parte 4)"
+      },
+      {
+        "source": "lTzuYimCaho",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Macbeth (Parte 5)",
+        "description": "Qué grande es el cine: Macbeth (parte 5)"
+      },
+      {
+        "source": "lu4xhBotbxo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DyTUd4DyxPo",
+        "title": "¡Qué grande es el cine! — Macbeth (Parte 1)",
+        "description": "Qué grande es el cine: Macbeth (parte 1)"
+      },
+      {
+        "ytId": "8WfS3vh4T8c",
+        "title": "¡Qué grande es el cine! — Macbeth (Parte 2)",
+        "description": "Qué grande es el cine: Macbeth (parte 2)"
+      },
+      {
+        "ytId": "YW9TNxHmSO0",
+        "title": "¡Qué grande es el cine! — Macbeth (Parte 3)",
+        "description": "Qué grande es el cine: Macbeth (parte 3)"
+      },
+      {
+        "ytId": "Q7s36bagWiU",
+        "title": "¡Qué grande es el cine! — Macbeth (Parte 4)",
+        "description": "Qué grande es el cine: Macbeth (parte 4)"
+      },
+      {
+        "ytId": "lTzuYimCaho",
+        "title": "¡Qué grande es el cine! — Macbeth (Parte 5)",
+        "description": "Qué grande es el cine: Macbeth (parte 5)"
+      },
+      {
+        "ytId": "lu4xhBotbxo",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

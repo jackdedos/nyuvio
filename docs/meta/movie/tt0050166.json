@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0050166",
+    "type": "movie",
+    "name": "La esclava libre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tMpWbAxLxsb5b9LP2xscN3S5Uov.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/evIHoAb6Y1qEfEStkCw1KGqI7VT.jpg",
+    "releaseInfo": "1957",
+    "description": "Amantha Starr es una bella y rica joven que vive en la lujosa plantación sureña de su padre. Pero, cuando éste muere, es acusada de ser hija de una sirvienta negra, por lo que es despojada de sus tierras y convertida en esclava. Trasladada a Nueva Orleáns para ser vendida, un apuesto caballero la compra en una subasta de esclavos.",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0050166",
+    "trailers": [
+      {
+        "source": "bD5cMbgebss",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La esclava libre (Parte 1)",
+        "description": "Qué grande es el cine: La esclava libre (parte 1)"
+      },
+      {
+        "source": "Y0cCP3psXZ8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La esclava libre (Parte 2)",
+        "description": "Qué grande es el cine: La esclava libre (parte 2)"
+      },
+      {
+        "source": "PkcMhqpzoMU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La esclava libre (Parte 3)",
+        "description": "Qué grande es el cine: La esclava libre (parte 3)"
+      },
+      {
+        "source": "m_CqS5r6AG0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La esclava libre (Parte 4)",
+        "description": "Qué grande es el cine: La esclava libre (parte 4)"
+      },
+      {
+        "source": "N_z_-Rd5-_g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La esclava libre (Parte 5)",
+        "description": "Qué grande es el cine: La esclava libre (parte 5)"
+      },
+      {
+        "source": "nUqWV9OtHf0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La esclava libre (Parte 6)",
+        "description": "Qué grande es el cine: La esclava libre (parte 6)"
+      },
+      {
+        "source": "SiwLDrgVFeE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Band of Angels (1957) Official Trailer - Clark Gable, Sidney Poitier Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bD5cMbgebss",
+        "title": "¡Qué grande es el cine! — La esclava libre (Parte 1)",
+        "description": "Qué grande es el cine: La esclava libre (parte 1)"
+      },
+      {
+        "ytId": "Y0cCP3psXZ8",
+        "title": "¡Qué grande es el cine! — La esclava libre (Parte 2)",
+        "description": "Qué grande es el cine: La esclava libre (parte 2)"
+      },
+      {
+        "ytId": "PkcMhqpzoMU",
+        "title": "¡Qué grande es el cine! — La esclava libre (Parte 3)",
+        "description": "Qué grande es el cine: La esclava libre (parte 3)"
+      },
+      {
+        "ytId": "m_CqS5r6AG0",
+        "title": "¡Qué grande es el cine! — La esclava libre (Parte 4)",
+        "description": "Qué grande es el cine: La esclava libre (parte 4)"
+      },
+      {
+        "ytId": "N_z_-Rd5-_g",
+        "title": "¡Qué grande es el cine! — La esclava libre (Parte 5)",
+        "description": "Qué grande es el cine: La esclava libre (parte 5)"
+      },
+      {
+        "ytId": "nUqWV9OtHf0",
+        "title": "¡Qué grande es el cine! — La esclava libre (Parte 6)",
+        "description": "Qué grande es el cine: La esclava libre (parte 6)"
+      },
+      {
+        "ytId": "SiwLDrgVFeE",
+        "title": "Band of Angels (1957) Official Trailer - Clark Gable, Sidney Poitier Movie HD"
+      }
+    ]
+  }
+}

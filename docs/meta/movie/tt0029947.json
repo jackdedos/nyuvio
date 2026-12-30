@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "id": "tt0029947",
+    "type": "movie",
+    "name": "La fiera de mi niña",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/g3RIOKbxuiJ16hfz73KwmEfaSag.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fzJgCQh2NBnUYlms8EGyr4bPNz3.jpg",
+    "releaseInfo": "1938",
+    "description": "David Huxley (Cary Grant) es un paleontólogo tímido y despistado que está a punto de acabar la laboriosa reconstrucción del esqueleto de un brontosaurio, al que sólo le falta una clavícula intercostal. También está a punto de casarse con su anodina secretaria. En un partido de golf con el abogado de una solterona millonaria, potencial mecenas del museo para el que trabaja, Huxley conoce a Susan Vance (Katharine Hepburn), una joven adinerada y caprichosa que hará lo posible para que no culmine ninguno de sus dos proyectos: se dedicará a manipular a Huxley para seducirlo con un estilo muy peculiar: le abolla el coche, le desgarra el smoking, esconde su ropa, le rompe las gafas y por si fuera poco, lo embauca para que cuide a un joven leopardo llamado \"Baby\".",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0029947",
+    "trailers": [
+      {
+        "source": "1BBQdGz8cKM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La fiera de mi niña (Parte 1)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 1)"
+      },
+      {
+        "source": "zdJLkQllFS4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La fiera de mi niña (Parte 2)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 2)"
+      },
+      {
+        "source": "uL9VjvgMrzA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La fiera de mi niña (Parte 3)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 3)"
+      },
+      {
+        "source": "9V51JX2c9LM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La fiera de mi niña (Parte 4)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 4)"
+      },
+      {
+        "source": "34CV7LwJZD8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La fiera de mi niña (Parte 5)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 5)"
+      },
+      {
+        "source": "DpVj3ldirqY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La fiera de mi niña (Parte 6)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 6)"
+      },
+      {
+        "source": "efY5UmQfzyA",
+        "type": "Clip",
+        "lang": "es",
+        "name": "La fiera de mi niña (1938)"
+      },
+      {
+        "source": "Qlf6gHD-YEM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "F25nzu6hh0Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "n9uUJQRzh4k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1BBQdGz8cKM",
+        "title": "¡Qué grande es el cine! — La fiera de mi niña (Parte 1)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 1)"
+      },
+      {
+        "ytId": "zdJLkQllFS4",
+        "title": "¡Qué grande es el cine! — La fiera de mi niña (Parte 2)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 2)"
+      },
+      {
+        "ytId": "uL9VjvgMrzA",
+        "title": "¡Qué grande es el cine! — La fiera de mi niña (Parte 3)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 3)"
+      },
+      {
+        "ytId": "9V51JX2c9LM",
+        "title": "¡Qué grande es el cine! — La fiera de mi niña (Parte 4)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 4)"
+      },
+      {
+        "ytId": "34CV7LwJZD8",
+        "title": "¡Qué grande es el cine! — La fiera de mi niña (Parte 5)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 5)"
+      },
+      {
+        "ytId": "DpVj3ldirqY",
+        "title": "¡Qué grande es el cine! — La fiera de mi niña (Parte 6)",
+        "description": "Qué grande es el cine: La fiera de mi niña (parte 6)"
+      },
+      {
+        "ytId": "efY5UmQfzyA",
+        "title": "La fiera de mi niña (1938)"
+      },
+      {
+        "ytId": "Qlf6gHD-YEM",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "F25nzu6hh0Q",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "n9uUJQRzh4k",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

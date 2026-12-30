@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0040506",
+    "type": "movie",
+    "name": "Cayo Largo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/V8AOsehKz3fkDMGvTfzmfbUNy4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m2SXRnAd0d5N6qH2cbgluRgMX4z.jpg",
+    "releaseInfo": "1948",
+    "description": "Frank McCloud (Humphrey Bogart) es un veterano de guerra que viaja a Cayo Largo, en Florida, para visitar al padre (Lionel Barrymore) y a la viuda (Lauren Bacall) de un compañero muerto en combate. Pero su estancia se complica, ya que en su hotel se aloja también una banda de gángsters que, aprovechando una fuerte tormenta, los toman como rehenes.",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0040506",
+    "trailers": [
+      {
+        "source": "mKasPxvE8dU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cayo Largo (Parte 1)",
+        "description": "Qué grande es el cine: Cayo largo (parte 1)"
+      },
+      {
+        "source": "1ZZtfxfq50w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cayo Largo (Parte 2)",
+        "description": "Qué grande es el cine: Cayo largo (parte 2)"
+      },
+      {
+        "source": "ASYCKfUitHE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cayo Largo (Parte 3)",
+        "description": "Qué grande es el cine: Cayo largo (parte 3)"
+      },
+      {
+        "source": "ELIuL064MQY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cayo Largo (Parte 4)",
+        "description": "Qué grande es el cine: Cayo largo (parte 4)"
+      },
+      {
+        "source": "DjYjD7cI40Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cayo Largo (Parte 5)",
+        "description": "Qué grande es el cine: Cayo largo (parte 5)"
+      },
+      {
+        "source": "gqAUJW6u9Hc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cayo Largo (Parte 6)",
+        "description": "Qué grande es el cine: Cayo largo (parte 6)"
+      },
+      {
+        "source": "oIi_ipWRxXo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Key Largo (1948) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mKasPxvE8dU",
+        "title": "¡Qué grande es el cine! — Cayo Largo (Parte 1)",
+        "description": "Qué grande es el cine: Cayo largo (parte 1)"
+      },
+      {
+        "ytId": "1ZZtfxfq50w",
+        "title": "¡Qué grande es el cine! — Cayo Largo (Parte 2)",
+        "description": "Qué grande es el cine: Cayo largo (parte 2)"
+      },
+      {
+        "ytId": "ASYCKfUitHE",
+        "title": "¡Qué grande es el cine! — Cayo Largo (Parte 3)",
+        "description": "Qué grande es el cine: Cayo largo (parte 3)"
+      },
+      {
+        "ytId": "ELIuL064MQY",
+        "title": "¡Qué grande es el cine! — Cayo Largo (Parte 4)",
+        "description": "Qué grande es el cine: Cayo largo (parte 4)"
+      },
+      {
+        "ytId": "DjYjD7cI40Q",
+        "title": "¡Qué grande es el cine! — Cayo Largo (Parte 5)",
+        "description": "Qué grande es el cine: Cayo largo (parte 5)"
+      },
+      {
+        "ytId": "gqAUJW6u9Hc",
+        "title": "¡Qué grande es el cine! — Cayo Largo (Parte 6)",
+        "description": "Qué grande es el cine: Cayo largo (parte 6)"
+      },
+      {
+        "ytId": "oIi_ipWRxXo",
+        "title": "Key Largo (1948) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

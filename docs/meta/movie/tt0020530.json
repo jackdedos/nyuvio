@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0020530",
+    "type": "movie",
+    "name": "Un perro andaluz",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nlgxiSXyIq08XHWuGwxYnpLSKgP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jQywhaFDVLPlFw864Bgw5eNtWfi.jpg",
+    "releaseInfo": "1929",
+    "description": "Un perro andaluz es un clásico del cine de vanguardia subrealista, resultado de la cooperación entre el director Luis Buñuel y Salvador Dalí. La película cambió la forma en que se rodaban las películas.. La escena más famosa es la de un hombre al que le están cortando el ojo con un cuchillo.",
+    "genres": [
+      "Fantasía",
+      "Suspense",
+      "Terror"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0020530",
+    "trailers": [
+      {
+        "source": "DH6zltn8w0g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un perro andaluz (Parte 1)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 1)"
+      },
+      {
+        "source": "SCJ_5YXVPbU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un perro andaluz (Parte 2)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 2)"
+      },
+      {
+        "source": "ILuiSfS3hoY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un perro andaluz (Parte 3)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 3)"
+      },
+      {
+        "source": "w1t0uqgIksA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un perro andaluz (Parte 4)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 4)"
+      },
+      {
+        "source": "g4tdCa5i65g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un perro andaluz (Parte 5)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 5)"
+      },
+      {
+        "source": "ovlJ2ZdGHN0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un perro andaluz (Parte 6)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 6)"
+      },
+      {
+        "source": "MgECB6BfYkg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un perro andaluz (Parte 7)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 7)"
+      },
+      {
+        "source": "BVbTEVfLksU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Un Chien Andalou - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "DH6zltn8w0g",
+        "title": "¡Qué grande es el cine! — Un perro andaluz (Parte 1)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 1)"
+      },
+      {
+        "ytId": "SCJ_5YXVPbU",
+        "title": "¡Qué grande es el cine! — Un perro andaluz (Parte 2)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 2)"
+      },
+      {
+        "ytId": "ILuiSfS3hoY",
+        "title": "¡Qué grande es el cine! — Un perro andaluz (Parte 3)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 3)"
+      },
+      {
+        "ytId": "w1t0uqgIksA",
+        "title": "¡Qué grande es el cine! — Un perro andaluz (Parte 4)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 4)"
+      },
+      {
+        "ytId": "g4tdCa5i65g",
+        "title": "¡Qué grande es el cine! — Un perro andaluz (Parte 5)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 5)"
+      },
+      {
+        "ytId": "ovlJ2ZdGHN0",
+        "title": "¡Qué grande es el cine! — Un perro andaluz (Parte 6)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 6)"
+      },
+      {
+        "ytId": "MgECB6BfYkg",
+        "title": "¡Qué grande es el cine! — Un perro andaluz (Parte 7)",
+        "description": "Qué grande es el cine: \"Un perro andaluz\" y \"Simón del desierto\" (parte 7)"
+      },
+      {
+        "ytId": "BVbTEVfLksU",
+        "title": "Un Chien Andalou - Trailer"
+      }
+    ]
+  }
+}

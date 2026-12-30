@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0061809",
+    "type": "movie",
+    "name": "A sangre fría",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oEZCjH5CvZAhPC9hoGfyJ2KXf9f.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gQYsE1Zu89fbi3yUL4bubxoRjbh.jpg",
+    "releaseInfo": "1967",
+    "description": "Adaptación de la novela homónima de Truman Capote. Un honrado granjero de Kansas lleva una vida tranquila con su esposa y sus dos hijos. No puede sospechar ni remotamente que dos ex-presidiarios, con las facultades mentales perturbadas, planean matarlos.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0061809",
+    "trailers": [
+      {
+        "source": "kHfn_5o7-4o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A sangre fría (Parte 1)",
+        "description": "Qué grande es el cine: A sangre fría (parte 1)"
+      },
+      {
+        "source": "EydmybUOXJc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A sangre fría (Parte 2)",
+        "description": "Qué grande es el cine: A sangre fría (parte 2)"
+      },
+      {
+        "source": "ZQQT3jkGCtY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A sangre fría (Parte 3)",
+        "description": "Qué grande es el cine: A sangre fría (parte 3)"
+      },
+      {
+        "source": "vR8Ph2KzQiA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A sangre fría (Parte 4)",
+        "description": "Qué grande es el cine: A sangre fría (parte 4)"
+      },
+      {
+        "source": "5yauLqIEvLE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A sangre fría (Parte 5)",
+        "description": "Qué grande es el cine: A sangre fría (parte 5)"
+      },
+      {
+        "source": "gAU_stGbaFQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A sangre fría (Parte 6)",
+        "description": "Qué grande es el cine: A sangre fría (parte 6)"
+      },
+      {
+        "source": "fvDJQyRhXXM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A sangre fría (Parte 7)",
+        "description": "Qué grande es el cine: A sangre fría (parte 7)"
+      },
+      {
+        "source": "vU_TY9ZQ48A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "In Cold Blood (1967) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kHfn_5o7-4o",
+        "title": "¡Qué grande es el cine! — A sangre fría (Parte 1)",
+        "description": "Qué grande es el cine: A sangre fría (parte 1)"
+      },
+      {
+        "ytId": "EydmybUOXJc",
+        "title": "¡Qué grande es el cine! — A sangre fría (Parte 2)",
+        "description": "Qué grande es el cine: A sangre fría (parte 2)"
+      },
+      {
+        "ytId": "ZQQT3jkGCtY",
+        "title": "¡Qué grande es el cine! — A sangre fría (Parte 3)",
+        "description": "Qué grande es el cine: A sangre fría (parte 3)"
+      },
+      {
+        "ytId": "vR8Ph2KzQiA",
+        "title": "¡Qué grande es el cine! — A sangre fría (Parte 4)",
+        "description": "Qué grande es el cine: A sangre fría (parte 4)"
+      },
+      {
+        "ytId": "5yauLqIEvLE",
+        "title": "¡Qué grande es el cine! — A sangre fría (Parte 5)",
+        "description": "Qué grande es el cine: A sangre fría (parte 5)"
+      },
+      {
+        "ytId": "gAU_stGbaFQ",
+        "title": "¡Qué grande es el cine! — A sangre fría (Parte 6)",
+        "description": "Qué grande es el cine: A sangre fría (parte 6)"
+      },
+      {
+        "ytId": "fvDJQyRhXXM",
+        "title": "¡Qué grande es el cine! — A sangre fría (Parte 7)",
+        "description": "Qué grande es el cine: A sangre fría (parte 7)"
+      },
+      {
+        "ytId": "vU_TY9ZQ48A",
+        "title": "In Cold Blood (1967) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

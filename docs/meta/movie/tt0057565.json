@@ -18,6 +18,20 @@
     "imdb_id": "tt0057565",
     "trailers": [
       {
+        "source": "OcxjZFxFHV4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El infierno del odio (Parte 1)",
+        "description": "Qué grande es el cine: El infierno del odio (parte 1)"
+      },
+      {
+        "source": "ih7OttstaE8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El infierno del odio (Parte 2)",
+        "description": "Qué grande es el cine: El infierno del odio (parte 2)"
+      },
+      {
         "source": "0Y4h3vAuPI8",
         "type": "Videoensayo",
         "lang": "en",
@@ -38,6 +52,16 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "OcxjZFxFHV4",
+        "title": "¡Qué grande es el cine! — El infierno del odio (Parte 1)",
+        "description": "Qué grande es el cine: El infierno del odio (parte 1)"
+      },
+      {
+        "ytId": "ih7OttstaE8",
+        "title": "¡Qué grande es el cine! — El infierno del odio (Parte 2)",
+        "description": "Qué grande es el cine: El infierno del odio (parte 2)"
+      },
       {
         "ytId": "0Y4h3vAuPI8",
         "title": "StudioBinder — The Most Influential Crime Film",

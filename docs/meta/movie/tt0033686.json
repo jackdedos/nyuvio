@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0033686",
+    "type": "movie",
+    "name": "Cenizas de amor",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zgSjrziAFlijZGLwHyo04RsaaFC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/myfBL29ceOsrGHXZVYELgZNOkry.jpg",
+    "releaseInfo": "1941",
+    "description": "Harry Pulham, miembro de una destacada y aristocrática familia de Boston, pasa sus primeros años en la Universidad de Harvard. Tras el paréntesis de la guerra, Harry acepta un trabajo en una importante agencia de publicidad de Nueva York, donde conoce y se enamora de la bella Marvyn Miles, pero la muerte repentina de su padre le hace volver a Boston. Decide quedarse a vivir, pero Marvyn no puede soportar el ambiente de puritanismo que se respira en esa ciudad.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0033686",
+    "trailers": [
+      {
+        "source": "57R7WbRQIqw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cenizas de amor (Parte 1)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 1)"
+      },
+      {
+        "source": "7YWqShShOWI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cenizas de amor (Parte 2)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 2)"
+      },
+      {
+        "source": "WKm856KWEck",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cenizas de amor (Parte 3)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 3)"
+      },
+      {
+        "source": "rrbftaAQ5qA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cenizas de amor (Parte 4)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 4)"
+      },
+      {
+        "source": "DlUgK3qsD4s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cenizas de amor (Parte 5)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 5)"
+      },
+      {
+        "source": "95YiV3YluKc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cenizas de amor (Parte 6)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 6)"
+      },
+      {
+        "source": "dx_TB3V-xpc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "H.M. Pulham Esquire - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "57R7WbRQIqw",
+        "title": "¡Qué grande es el cine! — Cenizas de amor (Parte 1)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 1)"
+      },
+      {
+        "ytId": "7YWqShShOWI",
+        "title": "¡Qué grande es el cine! — Cenizas de amor (Parte 2)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 2)"
+      },
+      {
+        "ytId": "WKm856KWEck",
+        "title": "¡Qué grande es el cine! — Cenizas de amor (Parte 3)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 3)"
+      },
+      {
+        "ytId": "rrbftaAQ5qA",
+        "title": "¡Qué grande es el cine! — Cenizas de amor (Parte 4)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 4)"
+      },
+      {
+        "ytId": "DlUgK3qsD4s",
+        "title": "¡Qué grande es el cine! — Cenizas de amor (Parte 5)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 5)"
+      },
+      {
+        "ytId": "95YiV3YluKc",
+        "title": "¡Qué grande es el cine! — Cenizas de amor (Parte 6)",
+        "description": "Qué grande es el cine: Cenizas de amor (parte 6)"
+      },
+      {
+        "ytId": "dx_TB3V-xpc",
+        "title": "H.M. Pulham Esquire - Trailer"
+      }
+    ]
+  }
+}

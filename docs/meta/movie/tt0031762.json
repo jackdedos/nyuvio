@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0031762",
+    "type": "movie",
+    "name": "Sólo los ángeles tienen alas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gDHbi3xXfIFr5s2L13XE99xxzV.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wq7KVxUAYH06cHuReBcV0Sx2kFv.jpg",
+    "releaseInfo": "1939",
+    "description": "En un país sudamericano, situado en los Andes, mientras Cary Grant dirige un servicio de transporte aéreo de mercancías, Jean Arthur es una corista que está allí de vacaciones.",
+    "genres": [
+      "Romance",
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0031762",
+    "trailers": [
+      {
+        "source": "v6P5aUeFhTk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 1)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 1)"
+      },
+      {
+        "source": "wdPqQ6JhRVk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 2)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 2)"
+      },
+      {
+        "source": "fpRGXfYXzqc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 3)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 3)"
+      },
+      {
+        "source": "6mw7AP9tPTM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 4)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 4)"
+      },
+      {
+        "source": "oZ8Jo9nW2KI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 5)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 5)"
+      },
+      {
+        "source": "ZO19d7fLdjU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 6)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 6)"
+      },
+      {
+        "source": "2x12D4XPtgA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 7)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 7)"
+      },
+      {
+        "source": "Cu-LBgeDJlA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Only Angels Have Wings (1939) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "v6P5aUeFhTk",
+        "title": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 1)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 1)"
+      },
+      {
+        "ytId": "wdPqQ6JhRVk",
+        "title": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 2)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 2)"
+      },
+      {
+        "ytId": "fpRGXfYXzqc",
+        "title": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 3)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 3)"
+      },
+      {
+        "ytId": "6mw7AP9tPTM",
+        "title": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 4)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 4)"
+      },
+      {
+        "ytId": "oZ8Jo9nW2KI",
+        "title": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 5)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 5)"
+      },
+      {
+        "ytId": "ZO19d7fLdjU",
+        "title": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 6)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 6)"
+      },
+      {
+        "ytId": "2x12D4XPtgA",
+        "title": "¡Qué grande es el cine! — Sólo los ángeles tienen alas (Parte 7)",
+        "description": "Qué grande es el cine: Sólo los ángeles tienen alas (parte 7)"
+      },
+      {
+        "ytId": "Cu-LBgeDJlA",
+        "title": "Only Angels Have Wings (1939) Trailer"
+      }
+    ]
+  }
+}

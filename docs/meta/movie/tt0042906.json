@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0042906",
+    "type": "movie",
+    "name": "La ronda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wxwZx1KW47yH677E5VkdLd9B8Qm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2zOnLOEn9AsK2bT0pkf1QeJWZon.jpg",
+    "releaseInfo": "1950",
+    "description": "En Viena, en la primavera de 1900, el soldado Franz conoce a Leocadia, una prostituta, pero acaba liándose con una criada, que pronto pasa a manos del señorito Alfred, el cual mantiene también un affaire con Emma, una mujer casada, cuyo millonario marido se entretiene con una modista que está enamorada del poeta Robert, amante de una gran actriz encaprichada con un joven teniente de dragones.",
+    "genres": [
+      "Romance",
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0042906",
+    "trailers": [
+      {
+        "source": "s46um3u7d2o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La ronda (Parte 1)",
+        "description": "Qué grande es el cine: La ronda (parte 1)"
+      },
+      {
+        "source": "nImmTcgmbT8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La ronda (Parte 2)",
+        "description": "Qué grande es el cine: La ronda (parte 2)"
+      },
+      {
+        "source": "TFITXhOMXo0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La ronda (Parte 3)",
+        "description": "Qué grande es el cine: La ronda (parte 3)"
+      },
+      {
+        "source": "0mul-ZNdJGc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La ronda (Parte 4)",
+        "description": "Qué grande es el cine: La ronda (parte 4)"
+      },
+      {
+        "source": "OkttTju-fds",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La ronda (Parte 5)",
+        "description": "Qué grande es el cine: La ronda (parte 5)"
+      },
+      {
+        "source": "BO0_IIxar14",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La ronda (Parte 6)",
+        "description": "Qué grande es el cine: La ronda (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "s46um3u7d2o",
+        "title": "¡Qué grande es el cine! — La ronda (Parte 1)",
+        "description": "Qué grande es el cine: La ronda (parte 1)"
+      },
+      {
+        "ytId": "nImmTcgmbT8",
+        "title": "¡Qué grande es el cine! — La ronda (Parte 2)",
+        "description": "Qué grande es el cine: La ronda (parte 2)"
+      },
+      {
+        "ytId": "TFITXhOMXo0",
+        "title": "¡Qué grande es el cine! — La ronda (Parte 3)",
+        "description": "Qué grande es el cine: La ronda (parte 3)"
+      },
+      {
+        "ytId": "0mul-ZNdJGc",
+        "title": "¡Qué grande es el cine! — La ronda (Parte 4)",
+        "description": "Qué grande es el cine: La ronda (parte 4)"
+      },
+      {
+        "ytId": "OkttTju-fds",
+        "title": "¡Qué grande es el cine! — La ronda (Parte 5)",
+        "description": "Qué grande es el cine: La ronda (parte 5)"
+      },
+      {
+        "ytId": "BO0_IIxar14",
+        "title": "¡Qué grande es el cine! — La ronda (Parte 6)",
+        "description": "Qué grande es el cine: La ronda (parte 6)"
+      }
+    ]
+  }
+}

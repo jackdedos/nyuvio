@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0055312",
+    "type": "movie",
+    "name": "Un gángster para un milagro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mSnbrBxPMNYuTvbLVNLBoIJNRQ6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kYaqmkeCSqNSat8nKgdLSz0A20l.jpg",
+    "releaseInfo": "1961",
+    "description": "En la época de la Ley Seca (1920-1933), Dave es un contrabandista de alcohol que está a punto de cerrar un trato importante con un mafioso de Chicago. Como las manzanas de la mendiga Annie siempre le han dado suerte, envía a uno de sus hombres a buscarla para cerrar la operación. Pero Annie está completamente desesperada: su hija, a la que no ve desde hace muchos años, llega de Europa acompañada de su novio y de su suegro, unos aristócratas italianos, y Annie tendrá que convertirse en una gran dama para no defraudarla.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0055312",
+    "trailers": [
+      {
+        "source": "T1zhOy--lY8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 1)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 1)"
+      },
+      {
+        "source": "xKfiH10NlHM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 2)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 2)"
+      },
+      {
+        "source": "acbWshQ6NxU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 3)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 3)"
+      },
+      {
+        "source": "_iO_BoGA0YQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 4)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 4)"
+      },
+      {
+        "source": "hbRSHMCFNWI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 5)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 5)"
+      },
+      {
+        "source": "HbVZOL3jQ90",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 6)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 6)"
+      },
+      {
+        "source": "7wNIE6Yx8XI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Pocketful of Miracles (1961) clip - on BFI Blu-ray from 21 September 2020 | BFI"
+      },
+      {
+        "source": "TL9cIQhEJqU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pocketful of Miracles (1961) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "T1zhOy--lY8",
+        "title": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 1)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 1)"
+      },
+      {
+        "ytId": "xKfiH10NlHM",
+        "title": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 2)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 2)"
+      },
+      {
+        "ytId": "acbWshQ6NxU",
+        "title": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 3)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 3)"
+      },
+      {
+        "ytId": "_iO_BoGA0YQ",
+        "title": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 4)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 4)"
+      },
+      {
+        "ytId": "hbRSHMCFNWI",
+        "title": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 5)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 5)"
+      },
+      {
+        "ytId": "HbVZOL3jQ90",
+        "title": "¡Qué grande es el cine! — Un gángster para un milagro (Parte 6)",
+        "description": "Qué grande es el cine: Un gángster para un milagro (parte 6)"
+      },
+      {
+        "ytId": "7wNIE6Yx8XI",
+        "title": "Pocketful of Miracles (1961) clip - on BFI Blu-ray from 21 September 2020 | BFI"
+      },
+      {
+        "ytId": "TL9cIQhEJqU",
+        "title": "Pocketful of Miracles (1961) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

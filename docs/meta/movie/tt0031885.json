@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0031885",
+    "type": "movie",
+    "name": "La regla del juego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jQSb3RG1I68GuNNYxVE09FK21kF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8lRULNwlOIQ5Jg8puE2g7gjk32j.jpg",
+    "releaseInfo": "1939",
+    "description": "1939, París y Sologne. Un aviador, enamorado de una mujer de mundo, no respeta la regla del juego que consiste en salvar las apariencias en una sociedad dividida fundamentalmente en dos clases: los señores y los criados.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0031885",
+    "trailers": [
+      {
+        "source": "da9yolPrf3E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La regla del juego (Parte 1)",
+        "description": "Qué grande es el cine: La regla del juego (parte 1)"
+      },
+      {
+        "source": "IJ2ONvPPFWI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La regla del juego (Parte 2)",
+        "description": "Qué grande es el cine: La regla del juego (parte 2)"
+      },
+      {
+        "source": "2DLR6p9Pe1s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La regla del juego (Parte 3)",
+        "description": "Qué grande es el cine: La regla del juego (parte 3)"
+      },
+      {
+        "source": "Dack9_VAlLg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La regla del juego (Parte 4)",
+        "description": "Qué grande es el cine: La regla del juego (parte 4)"
+      },
+      {
+        "source": "TyKZIEfg7sc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La regla del juego (Parte 5)",
+        "description": "Qué grande es el cine: La regla del juego (parte 5)"
+      },
+      {
+        "source": "rIZq8_PvoCw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La regla del juego (Parte 6)",
+        "description": "Qué grande es el cine: La regla del juego (parte 6)"
+      },
+      {
+        "source": "oRH7oaBQuaY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2022 US Re-Release Trailer"
+      },
+      {
+        "source": "35nk3XoWA64",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "da9yolPrf3E",
+        "title": "¡Qué grande es el cine! — La regla del juego (Parte 1)",
+        "description": "Qué grande es el cine: La regla del juego (parte 1)"
+      },
+      {
+        "ytId": "IJ2ONvPPFWI",
+        "title": "¡Qué grande es el cine! — La regla del juego (Parte 2)",
+        "description": "Qué grande es el cine: La regla del juego (parte 2)"
+      },
+      {
+        "ytId": "2DLR6p9Pe1s",
+        "title": "¡Qué grande es el cine! — La regla del juego (Parte 3)",
+        "description": "Qué grande es el cine: La regla del juego (parte 3)"
+      },
+      {
+        "ytId": "Dack9_VAlLg",
+        "title": "¡Qué grande es el cine! — La regla del juego (Parte 4)",
+        "description": "Qué grande es el cine: La regla del juego (parte 4)"
+      },
+      {
+        "ytId": "TyKZIEfg7sc",
+        "title": "¡Qué grande es el cine! — La regla del juego (Parte 5)",
+        "description": "Qué grande es el cine: La regla del juego (parte 5)"
+      },
+      {
+        "ytId": "rIZq8_PvoCw",
+        "title": "¡Qué grande es el cine! — La regla del juego (Parte 6)",
+        "description": "Qué grande es el cine: La regla del juego (parte 6)"
+      },
+      {
+        "ytId": "oRH7oaBQuaY",
+        "title": "2022 US Re-Release Trailer"
+      },
+      {
+        "ytId": "35nk3XoWA64",
+        "title": "Clip"
+      }
+    ]
+  }
+}

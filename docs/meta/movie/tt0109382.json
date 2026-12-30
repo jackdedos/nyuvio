@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "id": "tt0109382",
+    "type": "movie",
+    "name": "Caro Diario (Querido diario)",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jZQqFvrNEOMxC8B9XwHVdpEPyIB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dsMqUvdYGeXSky9cQO26JJOhFZa.jpg",
+    "releaseInfo": "1993",
+    "description": "Film dividido en tres episodios, que refleja la vida y opiniones de Nanni Moretti. «En mi Vespa» es una aproximación a la vida cotidiana de Roma durante el mes de agosto; en \"Islas\" visita a Gerardo, un amigo que lleva once años viviendo en Lipari; juntos recorren otras íslas como Salina, Stromboli, Panarea y Alicudi. En \"Médicos\" el director rueda su propia quimioterapia y su recorrido por hospitales y especialistas incapaces de diagnosticarle la causa de unos insoportables picores.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0109382",
+    "trailers": [
+      {
+        "source": "piubanZFcMI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 1)",
+        "description": "Qué grande es el cine: Querido diario (parte 1)"
+      },
+      {
+        "source": "biLRcAuIwOA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 2)",
+        "description": "Qué grande es el cine: Querido diario (parte 2)"
+      },
+      {
+        "source": "NOmYn8CYTHU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 3)",
+        "description": "Qué grande es el cine: Querido diario (parte 3)"
+      },
+      {
+        "source": "UGsXuPqy5WI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 4)",
+        "description": "Qué grande es el cine: Querido diario (parte 4)"
+      },
+      {
+        "source": "Ib3IRR8KWdg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 5)",
+        "description": "Qué grande es el cine: Querido diario (parte 5)"
+      },
+      {
+        "source": "CPzsvuaglis",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 6)",
+        "description": "Qué grande es el cine: Querido diario (parte 6)"
+      },
+      {
+        "source": "VqFREscScmo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 7)",
+        "description": "Qué grande es el cine: Querido diario (parte 7)"
+      },
+      {
+        "source": "Qujgo5C09rM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Caro Diario | 2K Restoration Trailer"
+      },
+      {
+        "source": "nx-auL6YHs8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Caro Diario"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "piubanZFcMI",
+        "title": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 1)",
+        "description": "Qué grande es el cine: Querido diario (parte 1)"
+      },
+      {
+        "ytId": "biLRcAuIwOA",
+        "title": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 2)",
+        "description": "Qué grande es el cine: Querido diario (parte 2)"
+      },
+      {
+        "ytId": "NOmYn8CYTHU",
+        "title": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 3)",
+        "description": "Qué grande es el cine: Querido diario (parte 3)"
+      },
+      {
+        "ytId": "UGsXuPqy5WI",
+        "title": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 4)",
+        "description": "Qué grande es el cine: Querido diario (parte 4)"
+      },
+      {
+        "ytId": "Ib3IRR8KWdg",
+        "title": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 5)",
+        "description": "Qué grande es el cine: Querido diario (parte 5)"
+      },
+      {
+        "ytId": "CPzsvuaglis",
+        "title": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 6)",
+        "description": "Qué grande es el cine: Querido diario (parte 6)"
+      },
+      {
+        "ytId": "VqFREscScmo",
+        "title": "¡Qué grande es el cine! — Caro Diario (Querido diario) (Parte 7)",
+        "description": "Qué grande es el cine: Querido diario (parte 7)"
+      },
+      {
+        "ytId": "Qujgo5C09rM",
+        "title": "Caro Diario | 2K Restoration Trailer"
+      },
+      {
+        "ytId": "nx-auL6YHs8",
+        "title": "Caro Diario"
+      }
+    ]
+  }
+}

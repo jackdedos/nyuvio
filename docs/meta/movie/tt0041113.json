@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0041113",
+    "type": "movie",
+    "name": "El político",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/51L1K8GVyzvJB2tW8h4wdxq4OrG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bSTvvll9gIOcoavWRIVYL5RoTkn.jpg",
+    "releaseInfo": "1949",
+    "description": "Willi Stark (Broderick Crawford), un hombre honrado y valiente, sufre una transformación el día que decide entrar en política y descubre que todo es juego sucio. Tras ser elegido gobernador, olvidando sus principios, lo primero que hace es apoderarse de la prensa y la radio. Convertido en un ser corrupto hará cuanto esté en su mano para permanecer en el poder.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0041113",
+    "trailers": [
+      {
+        "source": "YxJObiu4w6M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El político (Parte 1)",
+        "description": "Qué grande es el cine: El político (parte 1)"
+      },
+      {
+        "source": "kHCG1kVOUak",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El político (Parte 2)",
+        "description": "Qué grande es el cine: El político (parte 2)"
+      },
+      {
+        "source": "wNoe-N64AkM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El político (Parte 3)",
+        "description": "Qué grande es el cine: El político (parte 3)"
+      },
+      {
+        "source": "UrOy2_LYYgE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El político (Parte 4)",
+        "description": "Qué grande es el cine: El político (parte 4)"
+      },
+      {
+        "source": "Bat-AKmcGqw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El político (Parte 5)",
+        "description": "Qué grande es el cine: El político (parte 5)"
+      },
+      {
+        "source": "PoteEvoJMhs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El político (Parte 6)",
+        "description": "Qué grande es el cine: El político (parte 6)"
+      },
+      {
+        "source": "DivcuGBAHcI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "All the King's Men (1949) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YxJObiu4w6M",
+        "title": "¡Qué grande es el cine! — El político (Parte 1)",
+        "description": "Qué grande es el cine: El político (parte 1)"
+      },
+      {
+        "ytId": "kHCG1kVOUak",
+        "title": "¡Qué grande es el cine! — El político (Parte 2)",
+        "description": "Qué grande es el cine: El político (parte 2)"
+      },
+      {
+        "ytId": "wNoe-N64AkM",
+        "title": "¡Qué grande es el cine! — El político (Parte 3)",
+        "description": "Qué grande es el cine: El político (parte 3)"
+      },
+      {
+        "ytId": "UrOy2_LYYgE",
+        "title": "¡Qué grande es el cine! — El político (Parte 4)",
+        "description": "Qué grande es el cine: El político (parte 4)"
+      },
+      {
+        "ytId": "Bat-AKmcGqw",
+        "title": "¡Qué grande es el cine! — El político (Parte 5)",
+        "description": "Qué grande es el cine: El político (parte 5)"
+      },
+      {
+        "ytId": "PoteEvoJMhs",
+        "title": "¡Qué grande es el cine! — El político (Parte 6)",
+        "description": "Qué grande es el cine: El político (parte 6)"
+      },
+      {
+        "ytId": "DivcuGBAHcI",
+        "title": "All the King's Men (1949) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

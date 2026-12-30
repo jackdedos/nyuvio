@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0032156",
+    "type": "movie",
+    "name": "Historia del último crisantemo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iFm7qGu6gJrcWZr7tMo6Bi4QnDT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jl8Te0ZZXxO6iBuQmZgZSZqqCnd.jpg",
+    "releaseInfo": "1939",
+    "description": "En el Tokyo de 1885, Kikunosuke Onoue, hijo de un importante actor, descubre, desolado, que es aplaudido únicamente por ser el heredero de su padre y que, en realidad, el público se mofa de sus interpretaciones. La única persona que se atreve a ser sincera con él es Otoku, la niñera de los hijos de su hermano. pero precisamente por ello es despedida, y a Kikunosuke le prohiben verla por temor a los rumores que se desatarían por su relación con una sirvienta.",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0032156",
+    "trailers": [
+      {
+        "source": "IvTCgOyG_zQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 1)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 1)"
+      },
+      {
+        "source": "ZrppVTXMkPQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 2)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 2)"
+      },
+      {
+        "source": "XIRJCHHwvaQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 3)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 3)"
+      },
+      {
+        "source": "kWRbMev2teE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 4)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 4)"
+      },
+      {
+        "source": "wsmWs17TQuU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 5)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 5)"
+      },
+      {
+        "source": "OxOXuvKhp2U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 6)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 6)"
+      },
+      {
+        "source": "-yQ4B8pTpRk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Story of the Last Chrysanthemum - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IvTCgOyG_zQ",
+        "title": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 1)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 1)"
+      },
+      {
+        "ytId": "ZrppVTXMkPQ",
+        "title": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 2)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 2)"
+      },
+      {
+        "ytId": "XIRJCHHwvaQ",
+        "title": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 3)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 3)"
+      },
+      {
+        "ytId": "kWRbMev2teE",
+        "title": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 4)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 4)"
+      },
+      {
+        "ytId": "wsmWs17TQuU",
+        "title": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 5)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 5)"
+      },
+      {
+        "ytId": "OxOXuvKhp2U",
+        "title": "¡Qué grande es el cine! — Historia del último crisantemo (Parte 6)",
+        "description": "Qué grande es el cine: Historia del último crisantemo (parte 6)"
+      },
+      {
+        "ytId": "-yQ4B8pTpRk",
+        "title": "The Story of the Last Chrysanthemum - Trailer"
+      }
+    ]
+  }
+}

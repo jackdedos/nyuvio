@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt0046268",
+    "type": "movie",
+    "name": "El salario del miedo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lvKUfnwElQEKekHitpLi8CUD866.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pYj2esro7xK6uqt7Kjk3Jicjigr.jpg",
+    "releaseInfo": "1953",
+    "description": "Año 48\n\nLa tensión entre cuatro trabajadores de una compañía petrolífera estallará durante un peligroso viaje durante el cual transportan nitroglicerina.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Aventura"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0046268",
+    "trailers": [
+      {
+        "source": "OEikofwluPs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El salario del miedo (Parte 1)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 1)"
+      },
+      {
+        "source": "TGaiwqbXorA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El salario del miedo (Parte 2)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 2)"
+      },
+      {
+        "source": "R_AqikxIdzI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El salario del miedo (Parte 3)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 3)"
+      },
+      {
+        "source": "HFqdFnkwAyU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El salario del miedo (Parte 4)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 4)"
+      },
+      {
+        "source": "MFuVx2mwhtw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El salario del miedo (Parte 5)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 5)"
+      },
+      {
+        "source": "BJnk6SQT7uI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El salario del miedo (Parte 6)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 6)"
+      },
+      {
+        "source": "ZYDZ3vNa-MQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official 4K Restoration Trailer"
+      },
+      {
+        "source": "XyrKDIRSpuM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BFI Trailer"
+      },
+      {
+        "source": "2_0OrSG5RWA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "cmToeytaVoc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OEikofwluPs",
+        "title": "¡Qué grande es el cine! — El salario del miedo (Parte 1)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 1)"
+      },
+      {
+        "ytId": "TGaiwqbXorA",
+        "title": "¡Qué grande es el cine! — El salario del miedo (Parte 2)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 2)"
+      },
+      {
+        "ytId": "R_AqikxIdzI",
+        "title": "¡Qué grande es el cine! — El salario del miedo (Parte 3)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 3)"
+      },
+      {
+        "ytId": "HFqdFnkwAyU",
+        "title": "¡Qué grande es el cine! — El salario del miedo (Parte 4)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 4)"
+      },
+      {
+        "ytId": "MFuVx2mwhtw",
+        "title": "¡Qué grande es el cine! — El salario del miedo (Parte 5)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 5)"
+      },
+      {
+        "ytId": "BJnk6SQT7uI",
+        "title": "¡Qué grande es el cine! — El salario del miedo (Parte 6)",
+        "description": "Qué grande es el cine: El salario del miedo (parte 6)"
+      },
+      {
+        "ytId": "ZYDZ3vNa-MQ",
+        "title": "Official 4K Restoration Trailer"
+      },
+      {
+        "ytId": "XyrKDIRSpuM",
+        "title": "BFI Trailer"
+      },
+      {
+        "ytId": "2_0OrSG5RWA",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "cmToeytaVoc",
+        "title": "Clip"
+      }
+    ]
+  }
+}

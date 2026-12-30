@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0046425",
+    "type": "movie",
+    "name": "Bahía negra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/kzjsl5bd9F4DFlpJsOUNbNFyVYG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8CjSFT2zQpxsxjqH4Mfe17syFSj.jpg",
+    "releaseInfo": "1953",
+    "description": "Año 1946. Convencidos de la existencia de petróleo en el fondo de una bahía de la zona, un emprendedor ingeniero y su socio llegan al norte de Louisiana para construir una gran plataforma petrolífera. Allí, entre otras adversidades, deberán enfrentarse a la oposición de los pescadores, que ven peligrar su único medio de vida.",
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0046425",
+    "trailers": [
+      {
+        "source": "OT8P0rj9A7s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bahía negra (Parte 1)",
+        "description": "Qué grande es el cine: Bahía negra (parte 1)"
+      },
+      {
+        "source": "fKXzBjFCQdM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bahía negra (Parte 2)",
+        "description": "Qué grande es el cine: Bahía negra (parte 2)"
+      },
+      {
+        "source": "SmT9z8v5e7c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bahía negra (Parte 3)",
+        "description": "Qué grande es el cine: Bahía negra (parte 3)"
+      },
+      {
+        "source": "00zCfSsjW9I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bahía negra (Parte 4)",
+        "description": "Qué grande es el cine: Bahía negra (parte 4)"
+      },
+      {
+        "source": "HPHx5RX5RlI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bahía negra (Parte 5)",
+        "description": "Qué grande es el cine: Bahía negra (parte 5)"
+      },
+      {
+        "source": "LdjOeFoggXI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bahía negra (Parte 6)",
+        "description": "Qué grande es el cine: Bahía negra (parte 6)"
+      },
+      {
+        "source": "vULtuGvEFHM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bahía negra (Parte 7)",
+        "description": "Qué grande es el cine: Bahía negra (parte 7)"
+      },
+      {
+        "source": "B7uEu01oDKg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1953 THUNDER BAY - Trailer - James Stewart, Joanne Dru"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "OT8P0rj9A7s",
+        "title": "¡Qué grande es el cine! — Bahía negra (Parte 1)",
+        "description": "Qué grande es el cine: Bahía negra (parte 1)"
+      },
+      {
+        "ytId": "fKXzBjFCQdM",
+        "title": "¡Qué grande es el cine! — Bahía negra (Parte 2)",
+        "description": "Qué grande es el cine: Bahía negra (parte 2)"
+      },
+      {
+        "ytId": "SmT9z8v5e7c",
+        "title": "¡Qué grande es el cine! — Bahía negra (Parte 3)",
+        "description": "Qué grande es el cine: Bahía negra (parte 3)"
+      },
+      {
+        "ytId": "00zCfSsjW9I",
+        "title": "¡Qué grande es el cine! — Bahía negra (Parte 4)",
+        "description": "Qué grande es el cine: Bahía negra (parte 4)"
+      },
+      {
+        "ytId": "HPHx5RX5RlI",
+        "title": "¡Qué grande es el cine! — Bahía negra (Parte 5)",
+        "description": "Qué grande es el cine: Bahía negra (parte 5)"
+      },
+      {
+        "ytId": "LdjOeFoggXI",
+        "title": "¡Qué grande es el cine! — Bahía negra (Parte 6)",
+        "description": "Qué grande es el cine: Bahía negra (parte 6)"
+      },
+      {
+        "ytId": "vULtuGvEFHM",
+        "title": "¡Qué grande es el cine! — Bahía negra (Parte 7)",
+        "description": "Qué grande es el cine: Bahía negra (parte 7)"
+      },
+      {
+        "ytId": "B7uEu01oDKg",
+        "title": "1953 THUNDER BAY - Trailer - James Stewart, Joanne Dru"
+      }
+    ]
+  }
+}

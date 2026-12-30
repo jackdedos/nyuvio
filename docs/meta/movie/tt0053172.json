@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0053172",
+    "type": "movie",
+    "name": "Confidencias de medianoche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uExIj7kaxFGC86JXI2KJBfTDedq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cPDMOeafVmyguVlwE4ls6HER021.jpg",
+    "releaseInfo": "1959",
+    "description": "Allen, compositor musical, y Jean, decoradora de interiores, se ven obligados a compartir temporalmente la misma línea de teléfono, lo que da lugar a continuas discusiones entre ellos. Los dos trabajan para el mismo jefe, Jonathan, pero no se conocen personalmente. Jonathan pretende a Jean y quiere casarse con ella. Sin embargo, en una fiesta, Allen reconoce por la voz a Jean y entabla conversación con ella ocultando su identidad.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0053172",
+    "trailers": [
+      {
+        "source": "ue9MAmsrbsk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 1)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 1)"
+      },
+      {
+        "source": "jLsfhxwo-2E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 2)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 2)"
+      },
+      {
+        "source": "zhfl-B8W8Ps",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 3)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 3)"
+      },
+      {
+        "source": "kYkXQFEjB0M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 4)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 4)"
+      },
+      {
+        "source": "h2cKfoz7XoY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 5)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 5)"
+      },
+      {
+        "source": "6qJ8pfZGKtc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 6)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 6)"
+      },
+      {
+        "source": "RN6MinTNErs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 7)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 7)"
+      },
+      {
+        "source": "aXakDxLdN2s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer - PILLOW TALK (1959, Doris Day, Rock Hudson)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ue9MAmsrbsk",
+        "title": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 1)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 1)"
+      },
+      {
+        "ytId": "jLsfhxwo-2E",
+        "title": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 2)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 2)"
+      },
+      {
+        "ytId": "zhfl-B8W8Ps",
+        "title": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 3)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 3)"
+      },
+      {
+        "ytId": "kYkXQFEjB0M",
+        "title": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 4)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 4)"
+      },
+      {
+        "ytId": "h2cKfoz7XoY",
+        "title": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 5)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 5)"
+      },
+      {
+        "ytId": "6qJ8pfZGKtc",
+        "title": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 6)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 6)"
+      },
+      {
+        "ytId": "RN6MinTNErs",
+        "title": "¡Qué grande es el cine! — Confidencias de medianoche (Parte 7)",
+        "description": "Qué grande es el cine: Confidencias de medianoche (parte 7)"
+      },
+      {
+        "ytId": "aXakDxLdN2s",
+        "title": "Official Trailer - PILLOW TALK (1959, Doris Day, Rock Hudson)"
+      }
+    ]
+  }
+}

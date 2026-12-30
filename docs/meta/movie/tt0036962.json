@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0036962",
+    "type": "movie",
+    "name": "Sucedió mañana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gkaZb6YyihQKX9NSSDV5hUFgHJK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lQZBj79QytDUuJKKyrlwItQEDpC.jpg",
+    "releaseInfo": "1944",
+    "description": "Larry Stevens trabaja como reportero del Evening News de Nueva York y está a punto de celebrar sus bodas de oro con su esposa Sylvia y toda su familia. Durante la fiesta, cuenta un extraño hecho que le sucedió a fines del siglo XIX, cuando el viejo Benson, el encargado de la hemeroteca del periódico, al que apenas conocía, le entregó un ejemplar del Evening News que vaticinaba con un día de antelación las noticias que iban a producirse",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0036962",
+    "trailers": [
+      {
+        "source": "k9ZTtAzjVHo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sucedió mañana (Parte 1)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 1)"
+      },
+      {
+        "source": "BV6eju--_ro",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sucedió mañana (Parte 2)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 2)"
+      },
+      {
+        "source": "tsXmWJ2ZRKo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sucedió mañana (Parte 3)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 3)"
+      },
+      {
+        "source": "rzchtZXnFPg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sucedió mañana (Parte 4)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 4)"
+      },
+      {
+        "source": "R3denoWISdo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sucedió mañana (Parte 5)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 5)"
+      },
+      {
+        "source": "7dG4bn3XNVE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sucedió mañana (Parte 6)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "k9ZTtAzjVHo",
+        "title": "¡Qué grande es el cine! — Sucedió mañana (Parte 1)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 1)"
+      },
+      {
+        "ytId": "BV6eju--_ro",
+        "title": "¡Qué grande es el cine! — Sucedió mañana (Parte 2)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 2)"
+      },
+      {
+        "ytId": "tsXmWJ2ZRKo",
+        "title": "¡Qué grande es el cine! — Sucedió mañana (Parte 3)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 3)"
+      },
+      {
+        "ytId": "rzchtZXnFPg",
+        "title": "¡Qué grande es el cine! — Sucedió mañana (Parte 4)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 4)"
+      },
+      {
+        "ytId": "R3denoWISdo",
+        "title": "¡Qué grande es el cine! — Sucedió mañana (Parte 5)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 5)"
+      },
+      {
+        "ytId": "7dG4bn3XNVE",
+        "title": "¡Qué grande es el cine! — Sucedió mañana (Parte 6)",
+        "description": "Qué grande es el cine: Sucedió mañana (parte 6)"
+      }
+    ]
+  }
+}

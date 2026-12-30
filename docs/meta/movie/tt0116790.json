@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0116790",
+    "type": "movie",
+    "name": "Kolya",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/pb5GvmCdftxUCqw64HiDR3gHl4l.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/q9GAThBRXMeXFLArzxt1tpbjK7E.jpg",
+    "releaseInfo": "1996",
+    "description": "Franka Louka es un concertista de violoncelo y profesor de renombre en la Checoslovaquia ocupada por los soviéticos. Al perder su puesto en la orquesta, no le queda más remedio que tocar en los funerales para sobrevivir. Pero ha contraído muchas deudas y no puede saldarlas. Por eso, cuando el señor Broz, el enterrador, le sugiere que resuelva sus problemas económicos casándose con una joven rusa que quiere conseguir la nacionalidad checa, acepta. Ella se aprovecha de esta situación para emigrar con su amante a Alemania Occidental, dejando a su hijo de cinco años con su abuela. Pero cuando la abuela muere, Kolya deberá vivir con su padrastro.",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0116790",
+    "trailers": [
+      {
+        "source": "mUrjDu2DyXU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Kolya (Parte 1)",
+        "description": "Qué grande es el cine: Kolya (parte 1)"
+      },
+      {
+        "source": "jn5Le4Hrto4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Kolya (Parte 2)",
+        "description": "Qué grande es el cine: Kolya (parte 2)"
+      },
+      {
+        "source": "O-4oXTEDtng",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Kolya (Parte 3)",
+        "description": "Qué grande es el cine: Kolya (parte 3)"
+      },
+      {
+        "source": "lAf1Ko4WgJ8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Kolya (Parte 4)",
+        "description": "Qué grande es el cine: Kolya (parte 4)"
+      },
+      {
+        "source": "dZl_kHxChz4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Kolya (Parte 5)",
+        "description": "Qué grande es el cine: Kolya (parte 5)"
+      },
+      {
+        "source": "TMXInBSTUjQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Kolya (Parte 6)",
+        "description": "Qué grande es el cine: Kolya (parte 6)"
+      },
+      {
+        "source": "TJ7XTi9S_Ag",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mUrjDu2DyXU",
+        "title": "¡Qué grande es el cine! — Kolya (Parte 1)",
+        "description": "Qué grande es el cine: Kolya (parte 1)"
+      },
+      {
+        "ytId": "jn5Le4Hrto4",
+        "title": "¡Qué grande es el cine! — Kolya (Parte 2)",
+        "description": "Qué grande es el cine: Kolya (parte 2)"
+      },
+      {
+        "ytId": "O-4oXTEDtng",
+        "title": "¡Qué grande es el cine! — Kolya (Parte 3)",
+        "description": "Qué grande es el cine: Kolya (parte 3)"
+      },
+      {
+        "ytId": "lAf1Ko4WgJ8",
+        "title": "¡Qué grande es el cine! — Kolya (Parte 4)",
+        "description": "Qué grande es el cine: Kolya (parte 4)"
+      },
+      {
+        "ytId": "dZl_kHxChz4",
+        "title": "¡Qué grande es el cine! — Kolya (Parte 5)",
+        "description": "Qué grande es el cine: Kolya (parte 5)"
+      },
+      {
+        "ytId": "TMXInBSTUjQ",
+        "title": "¡Qué grande es el cine! — Kolya (Parte 6)",
+        "description": "Qué grande es el cine: Kolya (parte 6)"
+      },
+      {
+        "ytId": "TJ7XTi9S_Ag",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

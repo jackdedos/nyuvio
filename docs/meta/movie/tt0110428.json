@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0110428",
+    "type": "movie",
+    "name": "La locura del rey Jorge",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v8pKmGcALy5sCQQ8eNGy9pe5Jou.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2Rf6jQMHGDZpzoeoNdBLbCyRCK7.jpg",
+    "releaseInfo": "1994",
+    "description": "La locura del rey Jorge (o Las locuras del rey Jorge, según algunas traducciones) es una película de 1994 dirigida por Nicholas Hytner y adaptada por Alan Bennett a partir de su propia obra de teatro, La locura del rey Jorge. Cuenta la historia del deterioro en la salud mental del rey Jorge III y el deterioro en la relación con su hijo, el Príncipe de Gales, y concentra su atención en el periodo alrededor de la crisis de la Regencia de 1788. La medicina moderna ha sugerido que los síntomas del rey eran síntomas de porfiria.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0110428",
+    "trailers": [
+      {
+        "source": "O_XHmzSJBl4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 1)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 1)"
+      },
+      {
+        "source": "2LaEixLmvgE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 2)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 2)"
+      },
+      {
+        "source": "uvvWxP2dbOw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 3)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 3)"
+      },
+      {
+        "source": "f_UKqy8terA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 4)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 4)"
+      },
+      {
+        "source": "YmnYR-do1Vo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 5)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 5)"
+      },
+      {
+        "source": "guH_RKic1Yk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 6)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 6)"
+      },
+      {
+        "source": "0pdNMKZXJ28",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Madness of King George // TRAILER //  (Presented on 35mm in August)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "O_XHmzSJBl4",
+        "title": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 1)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 1)"
+      },
+      {
+        "ytId": "2LaEixLmvgE",
+        "title": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 2)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 2)"
+      },
+      {
+        "ytId": "uvvWxP2dbOw",
+        "title": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 3)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 3)"
+      },
+      {
+        "ytId": "f_UKqy8terA",
+        "title": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 4)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 4)"
+      },
+      {
+        "ytId": "YmnYR-do1Vo",
+        "title": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 5)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 5)"
+      },
+      {
+        "ytId": "guH_RKic1Yk",
+        "title": "¡Qué grande es el cine! — La locura del rey Jorge (Parte 6)",
+        "description": "Qué grande es el cine: La locura del rey Jorge (parte 6)"
+      },
+      {
+        "ytId": "0pdNMKZXJ28",
+        "title": "The Madness of King George // TRAILER //  (Presented on 35mm in August)"
+      }
+    ]
+  }
+}

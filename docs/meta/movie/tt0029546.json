@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0029546",
+    "type": "movie",
+    "name": "Ritmo loco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/Ap50bwKjaUznwKGlZpXNt2tPyLF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/k9xilCWUwnBVz6rqmxQ90CDjtI9.jpg",
+    "releaseInfo": "1937",
+    "description": "La estrella del ballet Pete \"Petrov\" Peters se las ha arreglado para cruzar el Atlántico a bordo del mismo barco en el que viaja la bailarina de la que se ha enamorado perdidamente, Linda Keene, aunque apenas la conoce. Pero, en el momento en que el trasatlántico llega a Nueva York, una pequeña mentira se propaga como un rumor: que las dos celebridades están casadas en secreto.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0029546",
+    "trailers": [
+      {
+        "source": "TBWeP3jVHhY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ritmo loco (Parte 1)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 1)"
+      },
+      {
+        "source": "ntoEjCXBapA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ritmo loco (Parte 2)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 2)"
+      },
+      {
+        "source": "ulfteJWeOM4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ritmo loco (Parte 3)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 3)"
+      },
+      {
+        "source": "qkMMDItHaSc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ritmo loco (Parte 4)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 4)"
+      },
+      {
+        "source": "e8pgUNlwTuQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ritmo loco (Parte 5)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 5)"
+      },
+      {
+        "source": "xDz3JKYC1dU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ritmo loco (Parte 6)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 6)"
+      },
+      {
+        "source": "mWlDVSlv-2s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Shall We Dance - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TBWeP3jVHhY",
+        "title": "¡Qué grande es el cine! — Ritmo loco (Parte 1)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 1)"
+      },
+      {
+        "ytId": "ntoEjCXBapA",
+        "title": "¡Qué grande es el cine! — Ritmo loco (Parte 2)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 2)"
+      },
+      {
+        "ytId": "ulfteJWeOM4",
+        "title": "¡Qué grande es el cine! — Ritmo loco (Parte 3)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 3)"
+      },
+      {
+        "ytId": "qkMMDItHaSc",
+        "title": "¡Qué grande es el cine! — Ritmo loco (Parte 4)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 4)"
+      },
+      {
+        "ytId": "e8pgUNlwTuQ",
+        "title": "¡Qué grande es el cine! — Ritmo loco (Parte 5)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 5)"
+      },
+      {
+        "ytId": "xDz3JKYC1dU",
+        "title": "¡Qué grande es el cine! — Ritmo loco (Parte 6)",
+        "description": "Qué grande es el cine: Ritmo loco (parte 6)"
+      },
+      {
+        "ytId": "mWlDVSlv-2s",
+        "title": "Shall We Dance - Trailer"
+      }
+    ]
+  }
+}

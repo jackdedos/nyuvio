@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0039204",
+    "type": "movie",
+    "name": "Cuerpo y alma",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9EaMU90IosnfmbIGoNJsgISjC0I.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wbky6s7YnNgUBE9ENAe4pJfFaUr.jpg",
+    "releaseInfo": "1947",
+    "description": "Charlie Davis es un chico de familia humilde que aspira a conseguir la fama en el mundo del boxeo. Aunque su madre y su novia desaprueban su decisión, Charlie se asocia con Robert, un promotor de combates de boxeo, y va perdiendo los escrúpulos poco a poco, llegando a dejarse vencer en un combate amañado.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0039204",
+    "trailers": [
+      {
+        "source": "EGVj3oxdvyk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuerpo y alma (Parte 1)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 1)"
+      },
+      {
+        "source": "VgAdGH-QPuc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuerpo y alma (Parte 2)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 2)"
+      },
+      {
+        "source": "1_28XbO5rqc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuerpo y alma (Parte 3)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 3)"
+      },
+      {
+        "source": "9BOuG9_l6i0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuerpo y alma (Parte 4)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 4)"
+      },
+      {
+        "source": "zM6wj_bXz_I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuerpo y alma (Parte 5)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 5)"
+      },
+      {
+        "source": "zToel_3eTvc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuerpo y alma (Parte 6)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 6)"
+      },
+      {
+        "source": "dW6WR2EUzYk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuerpo y alma (Parte 7)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 7)"
+      },
+      {
+        "source": "_iM8IcR5yR0",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Body and Soul (1947)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EGVj3oxdvyk",
+        "title": "¡Qué grande es el cine! — Cuerpo y alma (Parte 1)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 1)"
+      },
+      {
+        "ytId": "VgAdGH-QPuc",
+        "title": "¡Qué grande es el cine! — Cuerpo y alma (Parte 2)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 2)"
+      },
+      {
+        "ytId": "1_28XbO5rqc",
+        "title": "¡Qué grande es el cine! — Cuerpo y alma (Parte 3)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 3)"
+      },
+      {
+        "ytId": "9BOuG9_l6i0",
+        "title": "¡Qué grande es el cine! — Cuerpo y alma (Parte 4)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 4)"
+      },
+      {
+        "ytId": "zM6wj_bXz_I",
+        "title": "¡Qué grande es el cine! — Cuerpo y alma (Parte 5)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 5)"
+      },
+      {
+        "ytId": "zToel_3eTvc",
+        "title": "¡Qué grande es el cine! — Cuerpo y alma (Parte 6)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 6)"
+      },
+      {
+        "ytId": "dW6WR2EUzYk",
+        "title": "¡Qué grande es el cine! — Cuerpo y alma (Parte 7)",
+        "description": "Qué grande es el cine: Cuerpo y alma (parte 7)"
+      },
+      {
+        "ytId": "_iM8IcR5yR0",
+        "title": "Body and Soul (1947)"
+      }
+    ]
+  }
+}

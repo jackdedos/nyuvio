@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0056663",
+    "type": "movie",
+    "name": "Vivir su vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bAvPie07SWrBWHpbP9uTL71EYyK.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/68NGFE8zD2gaQVH6MqJeKzojFJM.jpg",
+    "releaseInfo": "1962",
+    "description": "Nana (Anna Karina) es una joven veinteañera de provincias que abandona a su marido y a su hijo para intentar iniciar una carrera como actriz en París. Sin dinero, para financiar su nueva vida comienza a trabajar en una tienda de discos en la que no gana mucho dinero. Al no poder pagar el alquiler, su casera la echa de casa, motivo por el que Nana decide ejercer la prostitución.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0056663",
+    "trailers": [
+      {
+        "source": "On6goVZN7NU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir su vida (Parte 1)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 1)"
+      },
+      {
+        "source": "svx2QXUpBEQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir su vida (Parte 2)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 2)"
+      },
+      {
+        "source": "409SioASSuw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir su vida (Parte 3)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 3)"
+      },
+      {
+        "source": "fCIKgdNYtw8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir su vida (Parte 4)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 4)"
+      },
+      {
+        "source": "RWbT_SP1rok",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir su vida (Parte 5)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 5)"
+      },
+      {
+        "source": "y2bzWmtnscE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir su vida (Parte 6)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 6)"
+      },
+      {
+        "source": "dfZQpLSuxKE",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Vivre sa vie Trailer (Jean-Luc Godard, 1962)"
+      },
+      {
+        "source": "ZAZGR5O33jw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "VIVRE SA VIE Trailer (1962) - The Criterion Collection"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "On6goVZN7NU",
+        "title": "¡Qué grande es el cine! — Vivir su vida (Parte 1)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 1)"
+      },
+      {
+        "ytId": "svx2QXUpBEQ",
+        "title": "¡Qué grande es el cine! — Vivir su vida (Parte 2)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 2)"
+      },
+      {
+        "ytId": "409SioASSuw",
+        "title": "¡Qué grande es el cine! — Vivir su vida (Parte 3)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 3)"
+      },
+      {
+        "ytId": "fCIKgdNYtw8",
+        "title": "¡Qué grande es el cine! — Vivir su vida (Parte 4)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 4)"
+      },
+      {
+        "ytId": "RWbT_SP1rok",
+        "title": "¡Qué grande es el cine! — Vivir su vida (Parte 5)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 5)"
+      },
+      {
+        "ytId": "y2bzWmtnscE",
+        "title": "¡Qué grande es el cine! — Vivir su vida (Parte 6)",
+        "description": "Qué grande es el cine: Vivir su vida (parte 6)"
+      },
+      {
+        "ytId": "dfZQpLSuxKE",
+        "title": "Vivre sa vie Trailer (Jean-Luc Godard, 1962)"
+      },
+      {
+        "ytId": "ZAZGR5O33jw",
+        "title": "VIVRE SA VIE Trailer (1962) - The Criterion Collection"
+      }
+    ]
+  }
+}

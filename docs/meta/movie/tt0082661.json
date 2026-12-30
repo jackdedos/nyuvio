@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0082661",
+    "type": "movie",
+    "name": "Una canción... Lili Marlen",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gACtbHOiXJXut89kqR4sE8Pjd50.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oPSDUtgVjFiWOve4e2dDZUpa50n.jpg",
+    "releaseInfo": "1981",
+    "description": "Lili Marleen es la historia de una canción que, durante la Segunda Guerra Mundial, llegó a convertirse en un himno, primero del nazismo y después del bando aliado. En 1936, Norbert Schultze, un pianista de cabaret, le puso música a la letra que había escrito años atrás un soldado alemán. Tres años más tarde la grabó en disco una bella pero mediocre cantante, Lale Andersen, que consiguió un éxito y una popularidad tales que los servicios de propaganda del Tercer Reich decidieron hacer suya la canción.",
+    "genres": [
+      "Drama",
+      "Bélica",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0082661",
+    "trailers": [
+      {
+        "source": "iS5xq8wVaFs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 1)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 1)"
+      },
+      {
+        "source": "FZjGTi40DtU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 2)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 2)"
+      },
+      {
+        "source": "R-HeM9bt1hA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 3)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 3)"
+      },
+      {
+        "source": "xprq28sz1xg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 4)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 4)"
+      },
+      {
+        "source": "e3OA1KiXBCA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 5)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 5)"
+      },
+      {
+        "source": "MzUexOlZetE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 6)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 6)"
+      },
+      {
+        "source": "vR8a8apfi5c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Lili Marleen : bande-annonce"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "iS5xq8wVaFs",
+        "title": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 1)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 1)"
+      },
+      {
+        "ytId": "FZjGTi40DtU",
+        "title": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 2)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 2)"
+      },
+      {
+        "ytId": "R-HeM9bt1hA",
+        "title": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 3)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 3)"
+      },
+      {
+        "ytId": "xprq28sz1xg",
+        "title": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 4)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 4)"
+      },
+      {
+        "ytId": "e3OA1KiXBCA",
+        "title": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 5)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 5)"
+      },
+      {
+        "ytId": "MzUexOlZetE",
+        "title": "¡Qué grande es el cine! — Una canción... Lili Marlen (Parte 6)",
+        "description": "Qué grande es el cine: Lili Marleen (parte 6)"
+      },
+      {
+        "ytId": "vR8a8apfi5c",
+        "title": "Lili Marleen : bande-annonce"
+      }
+    ]
+  }
+}

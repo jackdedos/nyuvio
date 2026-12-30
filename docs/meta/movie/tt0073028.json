@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "id": "tt0073028",
+    "type": "movie",
+    "name": "Furtivos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qqkjAu9FJKTGINYLnNnLiosyoI5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/68xjPbDsR9W1W35GBC6rF0IC5Y5.jpg",
+    "releaseInfo": "1975",
+    "description": "Ángel (Ovidi Montllor) es un cazador furtivo que vive en un bosque con su madre (Lola Gaos), una mujer tiránica y violenta. En uno de sus escasos viajes a la ciudad, conoce a Milagros (Alicia Sánchez), una chica que ha huido de un reformatorio y que es la amante de un delincuente llamado El Cuqui. Ángel la protege y la lleva a su casa. La animosidad de la madre hacia Milagros, así como la atracción que Ángel siente hacia ella desembocarán en un drama.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0073028",
+    "trailers": [
+      {
+        "source": "63KWk_FqCLc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Furtivos (Parte 1)",
+        "description": "Qué grande es el cine: Furtivos (parte 1)"
+      },
+      {
+        "source": "yWsS1ZstsI8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Furtivos (Parte 2)",
+        "description": "Qué grande es el cine: Furtivos (parte 2)"
+      },
+      {
+        "source": "2QErc16HYGc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Furtivos (Parte 3)",
+        "description": "Qué grande es el cine: Furtivos (parte 3)"
+      },
+      {
+        "source": "Ie65u9EZvWw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Furtivos (Parte 4)",
+        "description": "Qué grande es el cine: Furtivos (parte 4)"
+      },
+      {
+        "source": "JSC_uZPTbV0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Furtivos (Parte 5)",
+        "description": "Qué grande es el cine: Furtivos (parte 5)"
+      },
+      {
+        "source": "eV9ZA32qnPQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Furtivos (1975) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "63KWk_FqCLc",
+        "title": "¡Qué grande es el cine! — Furtivos (Parte 1)",
+        "description": "Qué grande es el cine: Furtivos (parte 1)"
+      },
+      {
+        "ytId": "yWsS1ZstsI8",
+        "title": "¡Qué grande es el cine! — Furtivos (Parte 2)",
+        "description": "Qué grande es el cine: Furtivos (parte 2)"
+      },
+      {
+        "ytId": "2QErc16HYGc",
+        "title": "¡Qué grande es el cine! — Furtivos (Parte 3)",
+        "description": "Qué grande es el cine: Furtivos (parte 3)"
+      },
+      {
+        "ytId": "Ie65u9EZvWw",
+        "title": "¡Qué grande es el cine! — Furtivos (Parte 4)",
+        "description": "Qué grande es el cine: Furtivos (parte 4)"
+      },
+      {
+        "ytId": "JSC_uZPTbV0",
+        "title": "¡Qué grande es el cine! — Furtivos (Parte 5)",
+        "description": "Qué grande es el cine: Furtivos (parte 5)"
+      },
+      {
+        "ytId": "eV9ZA32qnPQ",
+        "title": "Furtivos (1975) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

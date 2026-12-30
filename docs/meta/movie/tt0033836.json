@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0033836",
+    "type": "movie",
+    "name": "La Loba",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9B5dZ6ByU24qslPsySQmk1znLjM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zcGLxxXHUtjbkZLIrdQjXSLGQmx.jpg",
+    "releaseInfo": "1941",
+    "description": "A finales del siglo XIX, en una población sureña, la calculadora y despiadada Regina Giddens entabla una lucha sin cuartel contra sus hermanos para quedarse con la herencia familiar. En sus planes no tienen cabida los sentimientos, ni siquiera hacia su marido, un hombre honrado que regresa a casa después de sufrir una grave enfermedad. En medio de la asfixiante atmósfera creada por la desmedida ambición de su esposa, sólo encontrará calor humano en el amor de su hija.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0033836",
+    "trailers": [
+      {
+        "source": "wuvdIAhjurE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La Loba (Parte 1)",
+        "description": "Qué grande es el cine: La loba (parte 1)"
+      },
+      {
+        "source": "8AVfp3F6wUQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La Loba (Parte 2)",
+        "description": "Qué grande es el cine: La loba (parte 2)"
+      },
+      {
+        "source": "Cq94OclTof4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La Loba (Parte 3)",
+        "description": "Qué grande es el cine: La loba (parte 3)"
+      },
+      {
+        "source": "1gfL6hSOuJo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La Loba (Parte 4)",
+        "description": "Qué grande es el cine: La loba (parte 4)"
+      },
+      {
+        "source": "20B20iBI3I0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La Loba (Parte 5)",
+        "description": "Qué grande es el cine: La loba (parte 5)"
+      },
+      {
+        "source": "4frxLLHTRpw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La Loba (Parte 6)",
+        "description": "Qué grande es el cine: La loba (parte 6)"
+      },
+      {
+        "source": "d_Lfa4jyTCI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Little Foxes Official Trailer #1 - Herbert Marshall Movie (1941) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wuvdIAhjurE",
+        "title": "¡Qué grande es el cine! — La Loba (Parte 1)",
+        "description": "Qué grande es el cine: La loba (parte 1)"
+      },
+      {
+        "ytId": "8AVfp3F6wUQ",
+        "title": "¡Qué grande es el cine! — La Loba (Parte 2)",
+        "description": "Qué grande es el cine: La loba (parte 2)"
+      },
+      {
+        "ytId": "Cq94OclTof4",
+        "title": "¡Qué grande es el cine! — La Loba (Parte 3)",
+        "description": "Qué grande es el cine: La loba (parte 3)"
+      },
+      {
+        "ytId": "1gfL6hSOuJo",
+        "title": "¡Qué grande es el cine! — La Loba (Parte 4)",
+        "description": "Qué grande es el cine: La loba (parte 4)"
+      },
+      {
+        "ytId": "20B20iBI3I0",
+        "title": "¡Qué grande es el cine! — La Loba (Parte 5)",
+        "description": "Qué grande es el cine: La loba (parte 5)"
+      },
+      {
+        "ytId": "4frxLLHTRpw",
+        "title": "¡Qué grande es el cine! — La Loba (Parte 6)",
+        "description": "Qué grande es el cine: La loba (parte 6)"
+      },
+      {
+        "ytId": "d_Lfa4jyTCI",
+        "title": "The Little Foxes Official Trailer #1 - Herbert Marshall Movie (1941) HD"
+      }
+    ]
+  }
+}

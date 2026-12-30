@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0084740",
+    "type": "movie",
+    "name": "El sur",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eSwNZHkvSPZBRtsXrv4RluzMz7n.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1zdXOqfLlMW9LCmr3fIw3d9YPn3.jpg",
+    "releaseInfo": "1983",
+    "description": "“La Gaviota” es una casa con veleta situada a las afueras de una ciudad del norte de España. En ella viven Agustín, médico y zahorí, su mujer Julia, maestra represaliada durante la Guerra Civil, y Estrella, la hija de ambos. Estrella recorrerá el camino desde la infancia hasta la adolescencia sospechando que hay algo oculto en la vida de su querido padre: otra mujer. A medida que Estrella va sabiendo más, la vida en “La Gaviota” empieza a cambiar.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0084740",
+    "trailers": [
+      {
+        "source": "EEGSGJyALWc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El sur",
+        "description": "¡Qué grande es el cine! con José Luis Garci - El Sur de Víctor Erice"
+      },
+      {
+        "source": "Ox_Vs1T2AWM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-release Trailer [Subtitled]"
+      },
+      {
+        "source": "kXIV-bETEqY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Scene"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EEGSGJyALWc",
+        "title": "¡Qué grande es el cine! — El sur",
+        "description": "¡Qué grande es el cine! con José Luis Garci - El Sur de Víctor Erice"
+      },
+      {
+        "ytId": "Ox_Vs1T2AWM",
+        "title": "Re-release Trailer [Subtitled]"
+      },
+      {
+        "ytId": "kXIV-bETEqY",
+        "title": "Scene"
+      }
+    ]
+  }
+}

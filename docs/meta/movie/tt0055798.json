@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt0055798",
+    "type": "movie",
+    "name": "El hombre de Alcatraz",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z3p2McTyjfEbsYozM67neLH5uPO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1J6QXImtqIQxiOdVTonLV5IbRwA.jpg",
+    "releaseInfo": "1962",
+    "description": "Robert Stroud es un preso conflictivo que ha sido condenado a cumplir una pena de doce años en una celda incomunicada. Cierto día comienza a cuidar a un pájaro herido que encuentra en la ventana de su celda y, a partir de entonces, descubre que su verdadera vocación es el estudio y la cría de aves.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Historia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0055798",
+    "trailers": [
+      {
+        "source": "cNXOX2W52NQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 1)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 1)"
+      },
+      {
+        "source": "lgpXXLmDvSg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 2)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 2)"
+      },
+      {
+        "source": "W-NpBRqzqoc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 3)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 3)"
+      },
+      {
+        "source": "BAFCGqVHzbQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 4)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 4)"
+      },
+      {
+        "source": "WclFYuNOPVw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 5)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 5)"
+      },
+      {
+        "source": "pnOzM5NVhhw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 6)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 6)"
+      },
+      {
+        "source": "8j-U4REl0yE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "Dy12XzBhfa8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Masters of Cinema Trailer"
+      },
+      {
+        "source": "SsrRvUKu8mw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Learning To Fly"
+      },
+      {
+        "source": "DDdHk5XxkQo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Stroud Rescues A Bird"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "cNXOX2W52NQ",
+        "title": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 1)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 1)"
+      },
+      {
+        "ytId": "lgpXXLmDvSg",
+        "title": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 2)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 2)"
+      },
+      {
+        "ytId": "W-NpBRqzqoc",
+        "title": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 3)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 3)"
+      },
+      {
+        "ytId": "BAFCGqVHzbQ",
+        "title": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 4)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 4)"
+      },
+      {
+        "ytId": "WclFYuNOPVw",
+        "title": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 5)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 5)"
+      },
+      {
+        "ytId": "pnOzM5NVhhw",
+        "title": "¡Qué grande es el cine! — El hombre de Alcatraz (Parte 6)",
+        "description": "Qué grande es el cine: El hombre de Alcatraz (parte 6)"
+      },
+      {
+        "ytId": "8j-U4REl0yE",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "Dy12XzBhfa8",
+        "title": "Masters of Cinema Trailer"
+      },
+      {
+        "ytId": "SsrRvUKu8mw",
+        "title": "Learning To Fly"
+      },
+      {
+        "ytId": "DDdHk5XxkQo",
+        "title": "Stroud Rescues A Bird"
+      }
+    ]
+  }
+}

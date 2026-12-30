@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "id": "tt0056555",
+    "type": "movie",
+    "name": "Los Tarantos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nQzE3mQNNZgh57bPrNtJVvOtk2j.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pJab3RFSZISrYP5PLUPCxCRf2t2.jpg",
+    "releaseInfo": "1963",
+    "description": "Los Taranto y los Zorango son dos familias de gitanos enfrentadas. Rafael, del primer clan, y Juana, del segundo, se conocen en una boda y se enamoran. Pero su relación está inevitablemente condenada a la tragedia.",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Música"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0056555",
+    "trailers": [
+      {
+        "source": "dfTVNleXi2I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Tarantos (Parte 1)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 1)"
+      },
+      {
+        "source": "5uusTF3ThWc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Tarantos (Parte 2)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 2)"
+      },
+      {
+        "source": "DK3MJuvV16Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Tarantos (Parte 3)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 3)"
+      },
+      {
+        "source": "0N23Rj_Pv0c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Tarantos (Parte 4)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 4)"
+      },
+      {
+        "source": "SIx-36VgUSY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Tarantos (Parte 5)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 5)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dfTVNleXi2I",
+        "title": "¡Qué grande es el cine! — Los Tarantos (Parte 1)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 1)"
+      },
+      {
+        "ytId": "5uusTF3ThWc",
+        "title": "¡Qué grande es el cine! — Los Tarantos (Parte 2)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 2)"
+      },
+      {
+        "ytId": "DK3MJuvV16Y",
+        "title": "¡Qué grande es el cine! — Los Tarantos (Parte 3)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 3)"
+      },
+      {
+        "ytId": "0N23Rj_Pv0c",
+        "title": "¡Qué grande es el cine! — Los Tarantos (Parte 4)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 4)"
+      },
+      {
+        "ytId": "SIx-36VgUSY",
+        "title": "¡Qué grande es el cine! — Los Tarantos (Parte 5)",
+        "description": "Qué grande es el cine: Los Tarantos (parte 5)"
+      }
+    ]
+  }
+}

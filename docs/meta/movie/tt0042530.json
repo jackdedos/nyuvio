@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0042530",
+    "type": "movie",
+    "name": "El demonio de las armas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/d8nwLaIrvG8DyR0LxpsTixDZCU6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eR9S6iMbk4ycV7DcqvVxFp8lNFV.jpg",
+    "releaseInfo": "1950",
+    "description": "Bart Tare, un veterano de la Segunda Guerra Mundial (1939-1945), es un hombre emocionalmente desequilibrado que desde que era niño vive obsesionado con las armas. Cuando conoce a Annie, una mujer fatal, se deja arrastrar al mundo del crimen. Unidos por su afición a las armas, la relación de la pareja desemboca, entre atraco y atraco, en un torbellino de pasiones y situaciones peligrosas.",
+    "genres": [
+      "Crimen",
+      "Romance",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0042530",
+    "trailers": [
+      {
+        "source": "ygVRNE8SvhI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El demonio de las armas (Parte 1)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 1)"
+      },
+      {
+        "source": "58FW6FCm3j4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El demonio de las armas (Parte 2)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 2)"
+      },
+      {
+        "source": "kpwmWnKmOSA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El demonio de las armas (Parte 3)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 3)"
+      },
+      {
+        "source": "9zbiXf5lk3E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El demonio de las armas (Parte 4)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 4)"
+      },
+      {
+        "source": "KvD_ibo5QtM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El demonio de las armas (Parte 5)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 5)"
+      },
+      {
+        "source": "gbHb3eVdado",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El demonio de las armas (Parte 6)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 6)"
+      },
+      {
+        "source": "BD9Wn_Nr3qU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"I Told You I Was No Good\" Clip"
+      },
+      {
+        "source": "wZW8vf47Owg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Getaway"
+      },
+      {
+        "source": "5xrML7tzWYU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Gun Crazy - 1950 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ygVRNE8SvhI",
+        "title": "¡Qué grande es el cine! — El demonio de las armas (Parte 1)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 1)"
+      },
+      {
+        "ytId": "58FW6FCm3j4",
+        "title": "¡Qué grande es el cine! — El demonio de las armas (Parte 2)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 2)"
+      },
+      {
+        "ytId": "kpwmWnKmOSA",
+        "title": "¡Qué grande es el cine! — El demonio de las armas (Parte 3)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 3)"
+      },
+      {
+        "ytId": "9zbiXf5lk3E",
+        "title": "¡Qué grande es el cine! — El demonio de las armas (Parte 4)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 4)"
+      },
+      {
+        "ytId": "KvD_ibo5QtM",
+        "title": "¡Qué grande es el cine! — El demonio de las armas (Parte 5)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 5)"
+      },
+      {
+        "ytId": "gbHb3eVdado",
+        "title": "¡Qué grande es el cine! — El demonio de las armas (Parte 6)",
+        "description": "Qué grande es el cine: El demonio de las armas (parte 6)"
+      },
+      {
+        "ytId": "BD9Wn_Nr3qU",
+        "title": "\"I Told You I Was No Good\" Clip"
+      },
+      {
+        "ytId": "wZW8vf47Owg",
+        "title": "The Getaway"
+      },
+      {
+        "ytId": "5xrML7tzWYU",
+        "title": "Gun Crazy - 1950 Trailer"
+      }
+    ]
+  }
+}

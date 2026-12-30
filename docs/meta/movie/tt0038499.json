@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0038499",
+    "type": "movie",
+    "name": "Duelo al sol",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nBVoOG3GMGmDXrqhSE1Ct9Z4VK5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hjrE7mFn4ppTfxZjFsYZQ4oin9h.jpg",
+    "releaseInfo": "1946",
+    "description": "Pearl Chavez es una hermosa mestiza que se convierte en ahijada del primer amor de su fallecido padre, y se ve disputada por sus dos hijos.",
+    "genres": [
+      "Western",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0038499",
+    "trailers": [
+      {
+        "source": "K1y4bBBEDYA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo al sol (Parte 1)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 1)"
+      },
+      {
+        "source": "3GveZvYKzm4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo al sol (Parte 2)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 2)"
+      },
+      {
+        "source": "POHwdRTW35o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo al sol (Parte 3)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 3)"
+      },
+      {
+        "source": "qXjgUCI6Cfo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo al sol (Parte 4)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 4)"
+      },
+      {
+        "source": "ayEqg5XBTrA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo al sol (Parte 5)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 5)"
+      },
+      {
+        "source": "ztOoWmiqN3Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Duelo al sol (Parte 6)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 6)"
+      },
+      {
+        "source": "OrP_CtoeO9E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Duel in the Sun Official Trailer #1 - Gregory Peck Movie (1946) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "K1y4bBBEDYA",
+        "title": "¡Qué grande es el cine! — Duelo al sol (Parte 1)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 1)"
+      },
+      {
+        "ytId": "3GveZvYKzm4",
+        "title": "¡Qué grande es el cine! — Duelo al sol (Parte 2)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 2)"
+      },
+      {
+        "ytId": "POHwdRTW35o",
+        "title": "¡Qué grande es el cine! — Duelo al sol (Parte 3)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 3)"
+      },
+      {
+        "ytId": "qXjgUCI6Cfo",
+        "title": "¡Qué grande es el cine! — Duelo al sol (Parte 4)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 4)"
+      },
+      {
+        "ytId": "ayEqg5XBTrA",
+        "title": "¡Qué grande es el cine! — Duelo al sol (Parte 5)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 5)"
+      },
+      {
+        "ytId": "ztOoWmiqN3Q",
+        "title": "¡Qué grande es el cine! — Duelo al sol (Parte 6)",
+        "description": "Qué grande es el cine: Duelo al sol (parte 6)"
+      },
+      {
+        "ytId": "OrP_CtoeO9E",
+        "title": "Duel in the Sun Official Trailer #1 - Gregory Peck Movie (1946) HD"
+      }
+    ]
+  }
+}

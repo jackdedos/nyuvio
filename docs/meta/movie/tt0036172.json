@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0036172",
+    "type": "movie",
+    "name": "El amor llamó dos veces",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qfGTH9oX7sa3k0EN2OefehBIjJw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hzrlJClyJLv1RZTRPEP6sFDFB90.jpg",
+    "releaseInfo": "1943",
+    "description": "Durante la Segunda Guerra Mundial, Washington ha visto notablemente incrementada su población y los problemas de alojamiento son cada vez mayores. Una chica se ve obligada a compartir su apartamento con dos hombres, lo cual provoca problemas de convivencia, pero la situación se complicará todavía más cuando surge el amor entre ella y el más joven de sus huéspedes. (FILMAFFINITY)",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0036172",
+    "trailers": [
+      {
+        "source": "x_oy3VbgUb0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 1)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 1)"
+      },
+      {
+        "source": "eOP5YNruJas",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 2)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 2)"
+      },
+      {
+        "source": "qLNzy1p3S_w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 3)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 3)"
+      },
+      {
+        "source": "myDjj7FvSyc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 4)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 4)"
+      },
+      {
+        "source": "orTRI0AMjgU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 5)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 5)"
+      },
+      {
+        "source": "leWKFtiHqaI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 6)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 6)"
+      },
+      {
+        "source": "CDGJmpeyOF8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE MORE THE MERRIER - Trailer | Aug 29 - 31 | Austin Film Society"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "x_oy3VbgUb0",
+        "title": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 1)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 1)"
+      },
+      {
+        "ytId": "eOP5YNruJas",
+        "title": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 2)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 2)"
+      },
+      {
+        "ytId": "qLNzy1p3S_w",
+        "title": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 3)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 3)"
+      },
+      {
+        "ytId": "myDjj7FvSyc",
+        "title": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 4)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 4)"
+      },
+      {
+        "ytId": "orTRI0AMjgU",
+        "title": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 5)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 5)"
+      },
+      {
+        "ytId": "leWKFtiHqaI",
+        "title": "¡Qué grande es el cine! — El amor llamó dos veces (Parte 6)",
+        "description": "Qué grande es el cine: El amor llamó dos veces (parte 6)"
+      },
+      {
+        "ytId": "CDGJmpeyOF8",
+        "title": "THE MORE THE MERRIER - Trailer | Aug 29 - 31 | Austin Film Society"
+      }
+    ]
+  }
+}

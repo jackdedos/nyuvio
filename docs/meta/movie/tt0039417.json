@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0039417",
+    "type": "movie",
+    "name": "Alemania, año cero",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/v4AsjlgKPUw4yc9vOpLhWm48pVv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vblx2TkQFrBrEORsEssizgEqakT.jpg",
+    "releaseInfo": "1948",
+    "description": "Edmund, un niño de doce años, intenta sobrevivir a las duras condiciones de la postguerra alemana, especialmente en Berlín, una ciudad que ha quedado completamente derruida tras la Segunda Guerra Mundial.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0039417",
+    "trailers": [
+      {
+        "source": "lALMab9NHUA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Alemania, año cero (Parte 1)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 1)"
+      },
+      {
+        "source": "1YgekgLzh3Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Alemania, año cero (Parte 2)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 2)"
+      },
+      {
+        "source": "zHeFQLOlWoI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Alemania, año cero (Parte 3)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 3)"
+      },
+      {
+        "source": "752z7jJrHU8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Alemania, año cero (Parte 4)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 4)"
+      },
+      {
+        "source": "uzg8TuF4SaQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Alemania, año cero (Parte 5)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 5)"
+      },
+      {
+        "source": "6TwbJYYHzjQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Alemania, año cero (Parte 6)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 6)"
+      },
+      {
+        "source": "JM_KpDmdF98",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Roberto Rossellini: The War Trilogy - trailer | BFI Blu-ray"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lALMab9NHUA",
+        "title": "¡Qué grande es el cine! — Alemania, año cero (Parte 1)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 1)"
+      },
+      {
+        "ytId": "1YgekgLzh3Q",
+        "title": "¡Qué grande es el cine! — Alemania, año cero (Parte 2)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 2)"
+      },
+      {
+        "ytId": "zHeFQLOlWoI",
+        "title": "¡Qué grande es el cine! — Alemania, año cero (Parte 3)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 3)"
+      },
+      {
+        "ytId": "752z7jJrHU8",
+        "title": "¡Qué grande es el cine! — Alemania, año cero (Parte 4)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 4)"
+      },
+      {
+        "ytId": "uzg8TuF4SaQ",
+        "title": "¡Qué grande es el cine! — Alemania, año cero (Parte 5)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 5)"
+      },
+      {
+        "ytId": "6TwbJYYHzjQ",
+        "title": "¡Qué grande es el cine! — Alemania, año cero (Parte 6)",
+        "description": "Qué grande es el cine: Alemania, año cero (parte 6)"
+      },
+      {
+        "ytId": "JM_KpDmdF98",
+        "title": "Roberto Rossellini: The War Trilogy - trailer | BFI Blu-ray"
+      }
+    ]
+  }
+}

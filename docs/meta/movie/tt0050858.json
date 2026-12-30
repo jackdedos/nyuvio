@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt0050858",
+    "type": "movie",
+    "name": "Orgullo y pasión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/feezkMiP95Q3pchtP9rInQu0axj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/avig8B7cHhtVIDjQDRyslAAE7nx.jpg",
+    "releaseInfo": "1957",
+    "description": "Guerra de la Independencia (1808-1814). En 1810, durante la invasión de España por las tropas napoleónicas, un grupo de guerrilleros, con la colaboración de sus aliados ingleses, intenta evitar que un cañón de gran calibre caiga en manos de los franceses.",
+    "genres": [
+      "Bélica",
+      "Historia",
+      "Romance"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0050858",
+    "trailers": [
+      {
+        "source": "8rLhUtioWNM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orgullo y pasión (Parte 1)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 1)"
+      },
+      {
+        "source": "HOKLN2VWPH0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orgullo y pasión (Parte 2)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 2)"
+      },
+      {
+        "source": "UKSwSyKRFCY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orgullo y pasión (Parte 3)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 3)"
+      },
+      {
+        "source": "594FV7vnbNs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orgullo y pasión (Parte 4)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 4)"
+      },
+      {
+        "source": "4oUbhUE3-mU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orgullo y pasión (Parte 5)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 5)"
+      },
+      {
+        "source": "Vg-iGWj8K0c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orgullo y pasión (Parte 6)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 6)"
+      },
+      {
+        "source": "9eS7-12Lxjw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Pride And The Passion ≣ 1957 ≣ Trailer"
+      },
+      {
+        "source": "Le9OeXaN4jk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Pride and the Passion (1957) Trailer 1"
+      },
+      {
+        "source": "BkGOoy_wJ_g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pride and the Passion 1957 trailer"
+      },
+      {
+        "source": "Q4Vx2hUrd8E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Pride and the Passion (1957) trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8rLhUtioWNM",
+        "title": "¡Qué grande es el cine! — Orgullo y pasión (Parte 1)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 1)"
+      },
+      {
+        "ytId": "HOKLN2VWPH0",
+        "title": "¡Qué grande es el cine! — Orgullo y pasión (Parte 2)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 2)"
+      },
+      {
+        "ytId": "UKSwSyKRFCY",
+        "title": "¡Qué grande es el cine! — Orgullo y pasión (Parte 3)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 3)"
+      },
+      {
+        "ytId": "594FV7vnbNs",
+        "title": "¡Qué grande es el cine! — Orgullo y pasión (Parte 4)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 4)"
+      },
+      {
+        "ytId": "4oUbhUE3-mU",
+        "title": "¡Qué grande es el cine! — Orgullo y pasión (Parte 5)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 5)"
+      },
+      {
+        "ytId": "Vg-iGWj8K0c",
+        "title": "¡Qué grande es el cine! — Orgullo y pasión (Parte 6)",
+        "description": "Qué grande es el cine: Orgullo y pasión (parte 6)"
+      },
+      {
+        "ytId": "9eS7-12Lxjw",
+        "title": "The Pride And The Passion ≣ 1957 ≣ Trailer"
+      },
+      {
+        "ytId": "Le9OeXaN4jk",
+        "title": "The Pride and the Passion (1957) Trailer 1"
+      },
+      {
+        "ytId": "BkGOoy_wJ_g",
+        "title": "Pride and the Passion 1957 trailer"
+      },
+      {
+        "ytId": "Q4Vx2hUrd8E",
+        "title": "The Pride and the Passion (1957) trailer"
+      }
+    ]
+  }
+}

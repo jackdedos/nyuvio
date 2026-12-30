@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "id": "tt0113720",
+    "type": "movie",
+    "name": "La belleza de las cosas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/efKXqCpwBEuIRxzgx2jRwGo99TH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wTipCPwvGfm3IJXBRojmuj97GIN.jpg",
+    "releaseInfo": "1995",
+    "description": "En 1943, durante la Segunda Guerra Mundial, Stig, un joven de 15 años, comparte con sus compañeros de clase el interés adolescente por los misterios del sexo. Pronto descubre antes que nadie algo que no comparte con ellos: tiene un affair con su profesora, Viola, que está casada con Kjell, un vendedor ambulante de lencería. Kjell, que se apoda a si mismo Frank porque vende más, es amante de la ginebra, de Beethoven y de Mahler, y aunque está enamorado de su mujer, ocasionalmente también le es infiel. Al tiempo que tiene sus encuentros amorosos con Viola, Stig desarrolla una fuerte amistad con Frank.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Historia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0113720",
+    "trailers": [
+      {
+        "source": "b-nXgWCf3Iw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La belleza de las cosas (Parte 1)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 1)"
+      },
+      {
+        "source": "xjgEb2rsqZk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La belleza de las cosas (Parte 2)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 2)"
+      },
+      {
+        "source": "qFWSNvZeGpQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La belleza de las cosas (Parte 4)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 4)"
+      },
+      {
+        "source": "U75dT5jkDGo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La belleza de las cosas (Parte 5)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 5)"
+      },
+      {
+        "source": "v5CmeL7W2M4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La belleza de las cosas (Parte 6)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "b-nXgWCf3Iw",
+        "title": "¡Qué grande es el cine! — La belleza de las cosas (Parte 1)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 1)"
+      },
+      {
+        "ytId": "xjgEb2rsqZk",
+        "title": "¡Qué grande es el cine! — La belleza de las cosas (Parte 2)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 2)"
+      },
+      {
+        "ytId": "qFWSNvZeGpQ",
+        "title": "¡Qué grande es el cine! — La belleza de las cosas (Parte 4)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 4)"
+      },
+      {
+        "ytId": "U75dT5jkDGo",
+        "title": "¡Qué grande es el cine! — La belleza de las cosas (Parte 5)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 5)"
+      },
+      {
+        "ytId": "v5CmeL7W2M4",
+        "title": "¡Qué grande es el cine! — La belleza de las cosas (Parte 6)",
+        "description": "Qué grande es el cine: La belleza de las cosas (parte 6)"
+      }
+    ]
+  }
+}

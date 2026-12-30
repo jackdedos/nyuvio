@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "id": "tt0032850",
+    "type": "movie",
+    "name": "Policía montada del Canadá",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/A4ACLRwXCeYytVssA0ELiSm3ZQh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8kB3hOnvjfK0FS1epGinNUB0DTm.jpg",
+    "releaseInfo": "1940",
+    "description": "En 1885, tres aventureros de la frontera (el maestro Riel, el traficante de whisky Corbeau y el trampero Duroc) fomentan en Canadá una rebelión contra la Corona. Sólo la Policía Montada permanece leal. El policía Ronnie Logan está enamorado de la hija de Corbeau, pero tiene que rivalizar con un ránger de Texas que busca a Corbeau por asesinato",
+    "genres": [
+      "Acción",
+      "Western",
+      "Aventura",
+      "Romance"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0032850",
+    "trailers": [
+      {
+        "source": "8Z52C7CKPGQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 1)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 1)"
+      },
+      {
+        "source": "AILhnLFJ6p4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 2)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 2)"
+      },
+      {
+        "source": "VwV7f5K91Ak",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 3)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 3)"
+      },
+      {
+        "source": "g4hVElXTtyk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 4)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 4)"
+      },
+      {
+        "source": "skMgxiYpStU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 5)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 5)"
+      },
+      {
+        "source": "pVh9f8H_Pk0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 6)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 6)"
+      },
+      {
+        "source": "fPHwQYF27qQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "North West Mounted Police (1940) Excerpt"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8Z52C7CKPGQ",
+        "title": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 1)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 1)"
+      },
+      {
+        "ytId": "AILhnLFJ6p4",
+        "title": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 2)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 2)"
+      },
+      {
+        "ytId": "VwV7f5K91Ak",
+        "title": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 3)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 3)"
+      },
+      {
+        "ytId": "g4hVElXTtyk",
+        "title": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 4)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 4)"
+      },
+      {
+        "ytId": "skMgxiYpStU",
+        "title": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 5)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 5)"
+      },
+      {
+        "ytId": "pVh9f8H_Pk0",
+        "title": "¡Qué grande es el cine! — Policía montada del Canadá (Parte 6)",
+        "description": "Qué grande es el cine: Policía montada del Canadá (parte 6)"
+      },
+      {
+        "ytId": "fPHwQYF27qQ",
+        "title": "North West Mounted Police (1940) Excerpt"
+      }
+    ]
+  }
+}

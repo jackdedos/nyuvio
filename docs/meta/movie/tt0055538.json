@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0055538",
+    "type": "movie",
+    "name": "Todo el oro del mundo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5VzO2T7VhJSG4sIOawm6koe6rrd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oAS4CQys15Gnkv0U27mMKbhPIPM.jpg",
+    "releaseInfo": "1961",
+    "description": "En la pequeña localidad de Cabosse, los lugareños disfrutan de una gran longevidad. Partiendo de este hecho como reclamo comercial, Victor Hardy se propone construir una urbanización en unos terrenos de poco valor. El único obstáculo es Dumont, un viejo obstinado, que, a diferencia de los demás, se niega a venderle sus tierras.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0055538",
+    "trailers": [
+      {
+        "source": "mlHxrmsC5eg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 1)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 1)"
+      },
+      {
+        "source": "lnSl-E_JEH0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 2)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 2)"
+      },
+      {
+        "source": "XsNIMgfEL6Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 3)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 3)"
+      },
+      {
+        "source": "2X9QfHJyjM0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 4)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 4)"
+      },
+      {
+        "source": "4JnnvE0PYuY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 5)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 5)"
+      },
+      {
+        "source": "XkVEBfZwZ-w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 6)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mlHxrmsC5eg",
+        "title": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 1)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 1)"
+      },
+      {
+        "ytId": "lnSl-E_JEH0",
+        "title": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 2)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 2)"
+      },
+      {
+        "ytId": "XsNIMgfEL6Y",
+        "title": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 3)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 3)"
+      },
+      {
+        "ytId": "2X9QfHJyjM0",
+        "title": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 4)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 4)"
+      },
+      {
+        "ytId": "4JnnvE0PYuY",
+        "title": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 5)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 5)"
+      },
+      {
+        "ytId": "XkVEBfZwZ-w",
+        "title": "¡Qué grande es el cine! — Todo el oro del mundo (Parte 6)",
+        "description": "Qué grande es el cine: Todo el oro del mundo (parte 6)"
+      }
+    ]
+  }
+}

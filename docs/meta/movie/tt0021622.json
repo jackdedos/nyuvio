@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0021622",
+    "type": "movie",
+    "name": "El doctor Arrowsmith",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7ZUh9tIMTKfQDfs20f21eQ2RAlG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lEbxTnpp7dj8Cwm6YjWR9kNaAoN.jpg",
+    "releaseInfo": "1931",
+    "description": "Martin Arrowsmith es un joven e idealista doctor que, tras graduarse, se ve obligado a renunciar a un puesto como investigador con el prestigioso Dr. Max Gottlieb para casarse con la enfermera Leora Tozer. Regresa a su hogar natal en el campo, estableciendo una pequeña consulta, y en su tiempo libre desarrollará un suero para detener una mortal plaga del ganado.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0021622",
+    "trailers": [
+      {
+        "source": "Su5JibPdeio",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 1)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 1)"
+      },
+      {
+        "source": "4ktKId_pMqA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 2)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 2)"
+      },
+      {
+        "source": "zkPEuLzY06I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 3)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 3)"
+      },
+      {
+        "source": "UoNeg0JSw9o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 4)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 4)"
+      },
+      {
+        "source": "WMDp_mUs27M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 5)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 5)"
+      },
+      {
+        "source": "jgHB-ykK8yE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 6)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Su5JibPdeio",
+        "title": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 1)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 1)"
+      },
+      {
+        "ytId": "4ktKId_pMqA",
+        "title": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 2)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 2)"
+      },
+      {
+        "ytId": "zkPEuLzY06I",
+        "title": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 3)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 3)"
+      },
+      {
+        "ytId": "UoNeg0JSw9o",
+        "title": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 4)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 4)"
+      },
+      {
+        "ytId": "WMDp_mUs27M",
+        "title": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 5)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 5)"
+      },
+      {
+        "ytId": "jgHB-ykK8yE",
+        "title": "¡Qué grande es el cine! — El doctor Arrowsmith (Parte 6)",
+        "description": "Qué grande es el cine: El doctor Arrowsmith (parte 6)"
+      }
+    ]
+  }
+}

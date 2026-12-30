@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0048308",
+    "type": "movie",
+    "name": "Lola Montes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/woP4EwZg5LE42ypEOG1FfGlUtBM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/d0v44yJkq95FZZFCVlzaHKwcZvU.jpg",
+    "releaseInfo": "1955",
+    "description": "Lola Montes (Martine Carol), cortesana y bailarina famosa en toda Europa, fue la amante de grandes hombres como el músico húngaro Franz Liszt o Luis II de Baviera. Ya en el ocaso de su carrera, trabajó en un circo de Nueva Orleáns (Luisiana), donde realizaba un número acrobático mientras un maestro de ceremonias (Peter Ustinov) narraba al público su escandalosa vida.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0048308",
+    "trailers": [
+      {
+        "source": "QiLON0-04rc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lola Montes (Parte 1)",
+        "description": "Qué grande es el cine: Lola Montes (parte 1)"
+      },
+      {
+        "source": "Cx-PYT6h_M8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lola Montes (Parte 2)",
+        "description": "Qué grande es el cine: Lola Montes (parte 2)"
+      },
+      {
+        "source": "SVhZJdZirxw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lola Montes (Parte 3)",
+        "description": "Qué grande es el cine: Lola Montes (parte 3)"
+      },
+      {
+        "source": "OqPDI6UG4w8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lola Montes (Parte 4)",
+        "description": "Qué grande es el cine: Lola Montes (parte 4)"
+      },
+      {
+        "source": "YkGwB-5viBQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lola Montes (Parte 5)",
+        "description": "Qué grande es el cine: Lola Montes (parte 5)"
+      },
+      {
+        "source": "wJt1K6iwbbw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lola Montes (Parte 6)",
+        "description": "Qué grande es el cine: Lola Montes (parte 6)"
+      },
+      {
+        "source": "bRZfzTYNIQM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lola Montes (Parte 7)",
+        "description": "Qué grande es el cine: Lola Montes (parte 7)"
+      },
+      {
+        "source": "KuLb53N-XCY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LOLA MONTES Trailer (1955) - The Criterion Collection"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QiLON0-04rc",
+        "title": "¡Qué grande es el cine! — Lola Montes (Parte 1)",
+        "description": "Qué grande es el cine: Lola Montes (parte 1)"
+      },
+      {
+        "ytId": "Cx-PYT6h_M8",
+        "title": "¡Qué grande es el cine! — Lola Montes (Parte 2)",
+        "description": "Qué grande es el cine: Lola Montes (parte 2)"
+      },
+      {
+        "ytId": "SVhZJdZirxw",
+        "title": "¡Qué grande es el cine! — Lola Montes (Parte 3)",
+        "description": "Qué grande es el cine: Lola Montes (parte 3)"
+      },
+      {
+        "ytId": "OqPDI6UG4w8",
+        "title": "¡Qué grande es el cine! — Lola Montes (Parte 4)",
+        "description": "Qué grande es el cine: Lola Montes (parte 4)"
+      },
+      {
+        "ytId": "YkGwB-5viBQ",
+        "title": "¡Qué grande es el cine! — Lola Montes (Parte 5)",
+        "description": "Qué grande es el cine: Lola Montes (parte 5)"
+      },
+      {
+        "ytId": "wJt1K6iwbbw",
+        "title": "¡Qué grande es el cine! — Lola Montes (Parte 6)",
+        "description": "Qué grande es el cine: Lola Montes (parte 6)"
+      },
+      {
+        "ytId": "bRZfzTYNIQM",
+        "title": "¡Qué grande es el cine! — Lola Montes (Parte 7)",
+        "description": "Qué grande es el cine: Lola Montes (parte 7)"
+      },
+      {
+        "ytId": "KuLb53N-XCY",
+        "title": "LOLA MONTES Trailer (1955) - The Criterion Collection"
+      }
+    ]
+  }
+}

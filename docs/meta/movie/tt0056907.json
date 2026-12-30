@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0056907",
+    "type": "movie",
+    "name": "El cardenal",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vpbS2EFFYHZkOjtKX90ex3fbF7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pQ2I2MxlZYc43jAVsEVWMhg7FTd.jpg",
+    "releaseInfo": "1963",
+    "description": "Un sacerdote de Boston comienza a ascender en la jerarquía eclesiástica. Sin embargo, tendra que superar situaciones muy delicadas y peligrosas, como cuando se enfrenta a los nazis en Austria.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0056907",
+    "trailers": [
+      {
+        "source": "NI6UDV7qlwY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cardenal (Parte 1)",
+        "description": "Qué grande es el cine: El cardenal (parte 1)"
+      },
+      {
+        "source": "CHOi84Sh3Bg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cardenal (Parte 2)",
+        "description": "Qué grande es el cine: El cardenal (parte 2)"
+      },
+      {
+        "source": "hf-ZkwSjxQ8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cardenal (Parte 3)",
+        "description": "Qué grande es el cine: El cardenal (parte 3)"
+      },
+      {
+        "source": "U7I3EOJobAc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cardenal (Parte 4)",
+        "description": "Qué grande es el cine: El cardenal (parte 4)"
+      },
+      {
+        "source": "p4af4vUlhCA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cardenal (Parte 5)",
+        "description": "Qué grande es el cine: El cardenal (parte 5)"
+      },
+      {
+        "source": "Qek84tBUTUI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cardenal (Parte 6)",
+        "description": "Qué grande es el cine: El cardenal (parte 6)"
+      },
+      {
+        "source": "Bz7CLziCEUk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Cardinal - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NI6UDV7qlwY",
+        "title": "¡Qué grande es el cine! — El cardenal (Parte 1)",
+        "description": "Qué grande es el cine: El cardenal (parte 1)"
+      },
+      {
+        "ytId": "CHOi84Sh3Bg",
+        "title": "¡Qué grande es el cine! — El cardenal (Parte 2)",
+        "description": "Qué grande es el cine: El cardenal (parte 2)"
+      },
+      {
+        "ytId": "hf-ZkwSjxQ8",
+        "title": "¡Qué grande es el cine! — El cardenal (Parte 3)",
+        "description": "Qué grande es el cine: El cardenal (parte 3)"
+      },
+      {
+        "ytId": "U7I3EOJobAc",
+        "title": "¡Qué grande es el cine! — El cardenal (Parte 4)",
+        "description": "Qué grande es el cine: El cardenal (parte 4)"
+      },
+      {
+        "ytId": "p4af4vUlhCA",
+        "title": "¡Qué grande es el cine! — El cardenal (Parte 5)",
+        "description": "Qué grande es el cine: El cardenal (parte 5)"
+      },
+      {
+        "ytId": "Qek84tBUTUI",
+        "title": "¡Qué grande es el cine! — El cardenal (Parte 6)",
+        "description": "Qué grande es el cine: El cardenal (parte 6)"
+      },
+      {
+        "ytId": "Bz7CLziCEUk",
+        "title": "The Cardinal - Trailer"
+      }
+    ]
+  }
+}

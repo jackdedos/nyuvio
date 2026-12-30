@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "id": "tt0081071",
+    "type": "movie",
+    "name": "Forajidos de leyenda",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/icC23EZqUeahBo102qaEE3Z263I.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hFidONuvMRoWdpgsysBRknXU74J.jpg",
+    "releaseInfo": "1980",
+    "description": "La Guera Civil americana ha terminado, pero muchos en el Sur se resisten a admitir la derrota. Algunos de los héroes que cabalgaron junto a Lee se han convertido ahora en unos facinerosos. Entre ellos, y dominando las praderas de Missouri, se encuentran los hermanos James, ladrones de bancos y asaltadores de trenes que viven al margen de la ley.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0081071",
+    "trailers": [
+      {
+        "source": "9fI_dtC4T20",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 1)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 1)"
+      },
+      {
+        "source": "bOeRM26kOy8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 2)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 2)"
+      },
+      {
+        "source": "PXlqZJQnVGk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 3)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 3)"
+      },
+      {
+        "source": "0ot5WfHfVF0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 4)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 4)"
+      },
+      {
+        "source": "fwmuMXLuwu4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 5)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 5)"
+      },
+      {
+        "source": "L7E8FFqcbR8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 6)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 6)"
+      },
+      {
+        "source": "x-iV2P0eP-M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "BPrGFDfIVxQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Outlaws Hijack A Train"
+      },
+      {
+        "source": "G475pylIBio",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Robbery On The Road"
+      },
+      {
+        "source": "5HYeqFjt6Ks",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Bank Robbery Goes Wrong"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9fI_dtC4T20",
+        "title": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 1)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 1)"
+      },
+      {
+        "ytId": "bOeRM26kOy8",
+        "title": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 2)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 2)"
+      },
+      {
+        "ytId": "PXlqZJQnVGk",
+        "title": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 3)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 3)"
+      },
+      {
+        "ytId": "0ot5WfHfVF0",
+        "title": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 4)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 4)"
+      },
+      {
+        "ytId": "fwmuMXLuwu4",
+        "title": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 5)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 5)"
+      },
+      {
+        "ytId": "L7E8FFqcbR8",
+        "title": "¡Qué grande es el cine! — Forajidos de leyenda (Parte 6)",
+        "description": "Qué grande es el cine: Forajidos de leyenda (parte 6)"
+      },
+      {
+        "ytId": "x-iV2P0eP-M",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "BPrGFDfIVxQ",
+        "title": "Outlaws Hijack A Train"
+      },
+      {
+        "ytId": "G475pylIBio",
+        "title": "Robbery On The Road"
+      },
+      {
+        "ytId": "5HYeqFjt6Ks",
+        "title": "Bank Robbery Goes Wrong"
+      }
+    ]
+  }
+}

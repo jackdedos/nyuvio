@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0105151",
+    "type": "movie",
+    "name": "El juego de Hollywood",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bwEunuhDYLXsHzRDLz0aDBe1XoA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tKyxF6ZyxF65CcJKBKId1VavpGP.jpg",
+    "releaseInfo": "1992",
+    "description": "Griffin Mill, productor cinematográfico de Hollywood, recibe amenazas escritas de un guionista al que rechazó un proyecto. Intentan llegar a un acuerdo, pero tras una terrible discusión, Griffin lo mata. Dada la crisis económica por la que atraviesan los estudios, estos harán todo lo posible para que eluda la responsabilidad de los hechos.",
+    "genres": [
+      "Misterio",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0105151",
+    "trailers": [
+      {
+        "source": "hcgGHRuncd0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El juego de Hollywood (Parte 1)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 1)"
+      },
+      {
+        "source": "JbpWG7RrmV4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El juego de Hollywood (Parte 2)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 2)"
+      },
+      {
+        "source": "u4z8A5vTkYU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El juego de Hollywood (Parte 3)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 3)"
+      },
+      {
+        "source": "aXKlnx6RcXo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El juego de Hollywood (Parte 4)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 4)"
+      },
+      {
+        "source": "EeX55wztVlw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El juego de Hollywood (Parte 5)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 5)"
+      },
+      {
+        "source": "ZlDKd-ExIqc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El juego de Hollywood (Parte 6)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 6)"
+      },
+      {
+        "source": "iFey7dwl-Fw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El juego de Hollywood (Parte 7)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 7)"
+      },
+      {
+        "source": "HpDDTS08wPs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hcgGHRuncd0",
+        "title": "¡Qué grande es el cine! — El juego de Hollywood (Parte 1)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 1)"
+      },
+      {
+        "ytId": "JbpWG7RrmV4",
+        "title": "¡Qué grande es el cine! — El juego de Hollywood (Parte 2)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 2)"
+      },
+      {
+        "ytId": "u4z8A5vTkYU",
+        "title": "¡Qué grande es el cine! — El juego de Hollywood (Parte 3)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 3)"
+      },
+      {
+        "ytId": "aXKlnx6RcXo",
+        "title": "¡Qué grande es el cine! — El juego de Hollywood (Parte 4)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 4)"
+      },
+      {
+        "ytId": "EeX55wztVlw",
+        "title": "¡Qué grande es el cine! — El juego de Hollywood (Parte 5)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 5)"
+      },
+      {
+        "ytId": "ZlDKd-ExIqc",
+        "title": "¡Qué grande es el cine! — El juego de Hollywood (Parte 6)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 6)"
+      },
+      {
+        "ytId": "iFey7dwl-Fw",
+        "title": "¡Qué grande es el cine! — El juego de Hollywood (Parte 7)",
+        "description": "Qué grande es el cine: El juego de Hollywood (parte 7)"
+      },
+      {
+        "ytId": "HpDDTS08wPs",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

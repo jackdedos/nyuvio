@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0032881",
+    "type": "movie",
+    "name": "Sinfonía de la vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tXYWSUIUfiG06XzgSSkd4sQFOru.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/p1W6jXASQxaQebUOvmh5ejySFiV.jpg",
+    "releaseInfo": "1940",
+    "description": "Los cambios llegan lentamente a una pequeña localidad del estado americano de New Hampshire, en los albores del siglo XX. La gente nace, crece, se casa, vive y muere. El periódico y la leche se reparten cada mañana y nadie cierra con llave la puerta de sus casas...",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0032881",
+    "trailers": [
+      {
+        "source": "rjzqLLI7QUI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 1)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 1)"
+      },
+      {
+        "source": "A0opTG-pjMQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 2)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 2)"
+      },
+      {
+        "source": "Odn2wKqvQuA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 3)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 3)"
+      },
+      {
+        "source": "QeC1G8mY9fw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 4)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 4)"
+      },
+      {
+        "source": "DOih1EbEoZM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 5)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 5)"
+      },
+      {
+        "source": "ENZcNzzJ9uw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 6)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 6)"
+      },
+      {
+        "source": "jCTOuP0H7Fg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 7)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 7)"
+      },
+      {
+        "source": "Rnqch54OlrM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "OUR TOWN 1940 Faux Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rjzqLLI7QUI",
+        "title": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 1)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 1)"
+      },
+      {
+        "ytId": "A0opTG-pjMQ",
+        "title": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 2)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 2)"
+      },
+      {
+        "ytId": "Odn2wKqvQuA",
+        "title": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 3)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 3)"
+      },
+      {
+        "ytId": "QeC1G8mY9fw",
+        "title": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 4)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 4)"
+      },
+      {
+        "ytId": "DOih1EbEoZM",
+        "title": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 5)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 5)"
+      },
+      {
+        "ytId": "ENZcNzzJ9uw",
+        "title": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 6)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 6)"
+      },
+      {
+        "ytId": "jCTOuP0H7Fg",
+        "title": "¡Qué grande es el cine! — Sinfonía de la vida (Parte 7)",
+        "description": "Qué grande es el cine: Sinfonía de la vida (parte 7)"
+      },
+      {
+        "ytId": "Rnqch54OlrM",
+        "title": "OUR TOWN 1940 Faux Trailer"
+      }
+    ]
+  }
+}

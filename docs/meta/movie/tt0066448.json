@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0066448",
+    "type": "movie",
+    "name": "El día de los tramposos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/l5mMexFhXhpGCJQWkxn8Uzq39xB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aJd3j8MOg7EfhIAl3WeWiDS9xjd.jpg",
+    "releaseInfo": "1970",
+    "description": "Año 1883. Un grupo de condenados ingresa en la prisión federal de Arizona. Entre ellos está Paris Pitman (Kirk Douglas), un hombre que ha enterrado un botín de medio millón de dólares en el desierto y vive con la obsesión de fugarse para recuperarlos. Con este fin trata de convencer a varios presos para que lo secunden y, al mismo tiempo, intenta ganarse la confianza del nuevo alcaide (Henry Fonda).",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0066448",
+    "trailers": [
+      {
+        "source": "e1tYW4GlsLE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El día de los tramposos (Parte 1)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 1)"
+      },
+      {
+        "source": "YtKYHysEfDw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El día de los tramposos (Parte 2)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 2)"
+      },
+      {
+        "source": "JPt-BZANEbo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El día de los tramposos (Parte 3)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 3)"
+      },
+      {
+        "source": "3nmB_x7MtnQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El día de los tramposos (Parte 4)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 4)"
+      },
+      {
+        "source": "n2omCXYk3zw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El día de los tramposos (Parte 5)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 5)"
+      },
+      {
+        "source": "N-DXOwOUQco",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El día de los tramposos (Parte 6)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 6)"
+      },
+      {
+        "source": "HpNHkVRyPW8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "There Was a Crooked Man - Original Theatrical Trailer"
+      },
+      {
+        "source": "4rE107IkjOM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "There Was a Crooked Man... (1970) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "e1tYW4GlsLE",
+        "title": "¡Qué grande es el cine! — El día de los tramposos (Parte 1)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 1)"
+      },
+      {
+        "ytId": "YtKYHysEfDw",
+        "title": "¡Qué grande es el cine! — El día de los tramposos (Parte 2)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 2)"
+      },
+      {
+        "ytId": "JPt-BZANEbo",
+        "title": "¡Qué grande es el cine! — El día de los tramposos (Parte 3)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 3)"
+      },
+      {
+        "ytId": "3nmB_x7MtnQ",
+        "title": "¡Qué grande es el cine! — El día de los tramposos (Parte 4)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 4)"
+      },
+      {
+        "ytId": "n2omCXYk3zw",
+        "title": "¡Qué grande es el cine! — El día de los tramposos (Parte 5)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 5)"
+      },
+      {
+        "ytId": "N-DXOwOUQco",
+        "title": "¡Qué grande es el cine! — El día de los tramposos (Parte 6)",
+        "description": "Qué grande es el cine: El día de los tramposos (parte 6)"
+      },
+      {
+        "ytId": "HpNHkVRyPW8",
+        "title": "There Was a Crooked Man - Original Theatrical Trailer"
+      },
+      {
+        "ytId": "4rE107IkjOM",
+        "title": "There Was a Crooked Man... (1970) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

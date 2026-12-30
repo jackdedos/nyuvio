@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0015648",
+    "type": "movie",
+    "name": "El acorazado Potemkin",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/olQ0vHFCK5TzRyNkkT2aJgG2gLz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3RH61Z7BP3f215936PJBEG2qQrT.jpg",
+    "releaseInfo": "1925",
+    "description": "Basada en hechos reales ocurridos en 1905, narra como la tripulación del acorazado Príncipe Potemkin de Táurida se cansan del tratamiento vejatorio e injusto de los oficiales. El detonante de la situación es la carne podrida que éstos quieren que los marineros se coman. Con este motín comienza el reguero revolucionario por Odesa y toda Rusia.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0015648",
+    "trailers": [
+      {
+        "source": "rmVfuiYTi1I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 1)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 1)"
+      },
+      {
+        "source": "R6Ngm4r9c44",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 2)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 2)"
+      },
+      {
+        "source": "xbAwtI-lTxc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 3)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 3)"
+      },
+      {
+        "source": "y28fWaQ4czA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 4)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 4)"
+      },
+      {
+        "source": "B6Bc9AxMDp0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 5)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 5)"
+      },
+      {
+        "source": "JR49Z32UO_A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 6)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 6)"
+      },
+      {
+        "source": "19Jh9PVIRP4",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler de El acorazado Potemkin"
+      },
+      {
+        "source": "VC66LgoOlCs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "2025 UK Re-release Trailer | Music by Pet Shop Boys"
+      },
+      {
+        "source": "kS5kzTbNKjs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Battleship Potemkin Trailer 2011 HD Official"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "rmVfuiYTi1I",
+        "title": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 1)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 1)"
+      },
+      {
+        "ytId": "R6Ngm4r9c44",
+        "title": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 2)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 2)"
+      },
+      {
+        "ytId": "xbAwtI-lTxc",
+        "title": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 3)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 3)"
+      },
+      {
+        "ytId": "y28fWaQ4czA",
+        "title": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 4)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 4)"
+      },
+      {
+        "ytId": "B6Bc9AxMDp0",
+        "title": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 5)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 5)"
+      },
+      {
+        "ytId": "JR49Z32UO_A",
+        "title": "¡Qué grande es el cine! — El acorazado Potemkin (Parte 6)",
+        "description": "Qué grande es el cine: El acorazado Potemkin (parte 6)"
+      },
+      {
+        "ytId": "19Jh9PVIRP4",
+        "title": "Tráiler de El acorazado Potemkin"
+      },
+      {
+        "ytId": "VC66LgoOlCs",
+        "title": "2025 UK Re-release Trailer | Music by Pet Shop Boys"
+      },
+      {
+        "ytId": "kS5kzTbNKjs",
+        "title": "Battleship Potemkin Trailer 2011 HD Official"
+      }
+    ]
+  }
+}

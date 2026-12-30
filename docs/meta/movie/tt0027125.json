@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0027125",
+    "type": "movie",
+    "name": "Sombrero de copa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ljT8X75UuihrQJgxDRvQ5fRejz4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9riMLH4EOw6PZzeCDnPlIGSyiEu.jpg",
+    "releaseInfo": "1935",
+    "description": "Jerry Travers, un astro de la comedia musical americana, llega a Londres y se instala en la habitación del productor de su obra, Horace Hardwick. El azar le hace conocer a la bella modelo Dale Tremont, que se aloja en la habitación de abajo. Ella le toma, erróneamente, por Hardwick y, al enterarse que está casado (en realidad, y aunque no lo sabe, con una amiga suya, Madge), le rechaza y viaja con su jefe, el modisto Alberto Beddini, a Venecia, donde, por despecho, se casará con él.",
+    "genres": [
+      "Música",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0027125",
+    "trailers": [
+      {
+        "source": "BI7GKupea_k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sombrero de copa (Parte 1)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 1)"
+      },
+      {
+        "source": "pV5-fFO9Jt8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sombrero de copa (Parte 2)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 2)"
+      },
+      {
+        "source": "nGVht4aWWco",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sombrero de copa (Parte 3)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 3)"
+      },
+      {
+        "source": "qPqxVhcCbs0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sombrero de copa (Parte 4)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 4)"
+      },
+      {
+        "source": "zZsmvTSKP9A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sombrero de copa (Parte 5)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 5)"
+      },
+      {
+        "source": "MvLgv_SPLtU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sombrero de copa (Parte 6)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 6)"
+      },
+      {
+        "source": "FZUwE1n5zsE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Top Hat"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BI7GKupea_k",
+        "title": "¡Qué grande es el cine! — Sombrero de copa (Parte 1)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 1)"
+      },
+      {
+        "ytId": "pV5-fFO9Jt8",
+        "title": "¡Qué grande es el cine! — Sombrero de copa (Parte 2)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 2)"
+      },
+      {
+        "ytId": "nGVht4aWWco",
+        "title": "¡Qué grande es el cine! — Sombrero de copa (Parte 3)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 3)"
+      },
+      {
+        "ytId": "qPqxVhcCbs0",
+        "title": "¡Qué grande es el cine! — Sombrero de copa (Parte 4)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 4)"
+      },
+      {
+        "ytId": "zZsmvTSKP9A",
+        "title": "¡Qué grande es el cine! — Sombrero de copa (Parte 5)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 5)"
+      },
+      {
+        "ytId": "MvLgv_SPLtU",
+        "title": "¡Qué grande es el cine! — Sombrero de copa (Parte 6)",
+        "description": "Qué grande es el cine: Sombrero de copa (parte 6)"
+      },
+      {
+        "ytId": "FZUwE1n5zsE",
+        "title": "Top Hat"
+      }
+    ]
+  }
+}

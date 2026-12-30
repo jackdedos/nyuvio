@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "id": "tt0111019",
+    "type": "movie",
+    "name": "Los juncos salvajes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uLiupC1Lz6we3UI6CERvzpDwMod.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9MbN03RE7vEn1trsdFaBdisFXPo.jpg",
+    "releaseInfo": "1994",
+    "description": "Provenza, 1962. Con la guerra de Independencia de Argelia como telón de fondo, la trama se basa en las relaciones de un grupo de estudiantes de un internado. François, un chico de dieciocho años, descubre que es gay y que está enamorado de Serge, su compañero de cuarto. Éste al principio parece corresponderle, y una noche se acuestan juntos. Pero, a continuación, Serge no quiere saber nada de François y se interesa por Maité, una joven militante comunista, hija de una de las profesoras.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0111019",
+    "trailers": [
+      {
+        "source": "WU7YB5Teuc4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los juncos salvajes (Parte 1)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 1)"
+      },
+      {
+        "source": "GuEKoS4aen0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los juncos salvajes (Parte 2)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 2)"
+      },
+      {
+        "source": "8dMowZ6kd7I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los juncos salvajes (Parte 3)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 3)"
+      },
+      {
+        "source": "DU6RWKK9Fv0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los juncos salvajes (Parte 4)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 4)"
+      },
+      {
+        "source": "QhKQCFlsuOc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los juncos salvajes (Parte 5)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 5)"
+      },
+      {
+        "source": "ePJjG_6BbN4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los juncos salvajes (Parte 6)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 6)"
+      },
+      {
+        "source": "D-asuvm8yR0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los juncos salvajes (Parte 7)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 7)"
+      },
+      {
+        "source": "HW_mUfpGjiI",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Los juncos salvajes. Película gay. Trailer"
+      },
+      {
+        "source": "L3On9Zj0Xnw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Wild Reeds (Les roseaux sauvages) - U.S. Restoration Trailer (HD)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WU7YB5Teuc4",
+        "title": "¡Qué grande es el cine! — Los juncos salvajes (Parte 1)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 1)"
+      },
+      {
+        "ytId": "GuEKoS4aen0",
+        "title": "¡Qué grande es el cine! — Los juncos salvajes (Parte 2)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 2)"
+      },
+      {
+        "ytId": "8dMowZ6kd7I",
+        "title": "¡Qué grande es el cine! — Los juncos salvajes (Parte 3)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 3)"
+      },
+      {
+        "ytId": "DU6RWKK9Fv0",
+        "title": "¡Qué grande es el cine! — Los juncos salvajes (Parte 4)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 4)"
+      },
+      {
+        "ytId": "QhKQCFlsuOc",
+        "title": "¡Qué grande es el cine! — Los juncos salvajes (Parte 5)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 5)"
+      },
+      {
+        "ytId": "ePJjG_6BbN4",
+        "title": "¡Qué grande es el cine! — Los juncos salvajes (Parte 6)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 6)"
+      },
+      {
+        "ytId": "D-asuvm8yR0",
+        "title": "¡Qué grande es el cine! — Los juncos salvajes (Parte 7)",
+        "description": "Qué grande es el cine: Los juncos salvajes (parte 7)"
+      },
+      {
+        "ytId": "HW_mUfpGjiI",
+        "title": "Los juncos salvajes. Película gay. Trailer"
+      },
+      {
+        "ytId": "L3On9Zj0Xnw",
+        "title": "Wild Reeds (Les roseaux sauvages) - U.S. Restoration Trailer (HD)"
+      }
+    ]
+  }
+}

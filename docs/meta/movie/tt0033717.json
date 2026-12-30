@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0033717",
+    "type": "movie",
+    "name": "El último refugio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8oL0cvnHtrz11XBsDgG4igycBp8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6AcvQvapwSI0fw2j9fVUxMOkwNB.jpg",
+    "releaseInfo": "1941",
+    "description": "Roy Earle sale de prisión antes de cumplir condena gracias a su buena conducta y a la fianza depositada por Big Mac, jefe de la banda a la que perteneció. Poco después, un miembro de la banda le comunica que Big Mac, que prepara un nuevo golpe, le espera en California. Roy, pese a su intención de cambiar de vida, decide acudir a la cita. En su viaje a través del país, entabla amistad con una humilde familia de granjeros, cuya nieta, Vilma, conquista su corazón.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Acción",
+      "Suspense"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0033717",
+    "trailers": [
+      {
+        "source": "E0pN4xjfB3I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último refugio (Parte 1)",
+        "description": "Qué grande es el cine: El último refugio (parte 1)"
+      },
+      {
+        "source": "V8qsDOwLTh4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último refugio (Parte 2)",
+        "description": "Qué grande es el cine: El último refugio (parte 2)"
+      },
+      {
+        "source": "FuFno5pEcwU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último refugio (Parte 3)",
+        "description": "Qué grande es el cine: El último refugio (parte 3)"
+      },
+      {
+        "source": "Kb_Zap_HCnw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último refugio (Parte 4)",
+        "description": "Qué grande es el cine: El último refugio (parte 4)"
+      },
+      {
+        "source": "m3jQm9B4NyQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último refugio (Parte 5)",
+        "description": "Qué grande es el cine: El último refugio (parte 5)"
+      },
+      {
+        "source": "Td2_DzSeTvs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El último refugio (Parte 6)",
+        "description": "Qué grande es el cine: El último refugio (parte 6)"
+      },
+      {
+        "source": "TrHArGouvZY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "High Sierra - Original Theatrical Trailer"
+      },
+      {
+        "source": "X-oPLZYOCcM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "High Sierra (1941) Official Trailer - Ida Lupino, Humphrey Bogart Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "E0pN4xjfB3I",
+        "title": "¡Qué grande es el cine! — El último refugio (Parte 1)",
+        "description": "Qué grande es el cine: El último refugio (parte 1)"
+      },
+      {
+        "ytId": "V8qsDOwLTh4",
+        "title": "¡Qué grande es el cine! — El último refugio (Parte 2)",
+        "description": "Qué grande es el cine: El último refugio (parte 2)"
+      },
+      {
+        "ytId": "FuFno5pEcwU",
+        "title": "¡Qué grande es el cine! — El último refugio (Parte 3)",
+        "description": "Qué grande es el cine: El último refugio (parte 3)"
+      },
+      {
+        "ytId": "Kb_Zap_HCnw",
+        "title": "¡Qué grande es el cine! — El último refugio (Parte 4)",
+        "description": "Qué grande es el cine: El último refugio (parte 4)"
+      },
+      {
+        "ytId": "m3jQm9B4NyQ",
+        "title": "¡Qué grande es el cine! — El último refugio (Parte 5)",
+        "description": "Qué grande es el cine: El último refugio (parte 5)"
+      },
+      {
+        "ytId": "Td2_DzSeTvs",
+        "title": "¡Qué grande es el cine! — El último refugio (Parte 6)",
+        "description": "Qué grande es el cine: El último refugio (parte 6)"
+      },
+      {
+        "ytId": "TrHArGouvZY",
+        "title": "High Sierra - Original Theatrical Trailer"
+      },
+      {
+        "ytId": "X-oPLZYOCcM",
+        "title": "High Sierra (1941) Official Trailer - Ida Lupino, Humphrey Bogart Movie HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0056825",
+    "type": "movie",
+    "name": "América, América",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tcwEaUnmsKU5LKtCzAYuKKoKePR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uJRAP6T9EoGMeFSDFfj9T7hLiPo.jpg",
+    "releaseInfo": "1963",
+    "description": "Stavros es un joven griego cuya única obsesión es llegar a los Estados Unidos de América. El primer paso será ir a Constantinopla para conseguir las 110 libras turcas que necesita para comprar el pasaje, toda una fortuna para un chico como él.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0056825",
+    "trailers": [
+      {
+        "source": "-__jHzyXi-Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — América, América (Parte 1)",
+        "description": "Qué grande es el cine: América, América (parte 1)"
+      },
+      {
+        "source": "cs6fJVeISRI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — América, América (Parte 2)",
+        "description": "Qué grande es el cine: América, América (parte 2)"
+      },
+      {
+        "source": "dAizRbu5tdk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — América, América (Parte 3)",
+        "description": "Qué grande es el cine: América, América (parte 3)"
+      },
+      {
+        "source": "wGeM_6gRkxw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — América, América (Parte 4)",
+        "description": "Qué grande es el cine: América, América (parte 4)"
+      },
+      {
+        "source": "3hC6kAInRs8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — América, América (Parte 5)",
+        "description": "Qué grande es el cine: América, América (parte 5)"
+      },
+      {
+        "source": "perq2Gg51i0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — América, América (Parte 6)",
+        "description": "Qué grande es el cine: América, América (parte 6)"
+      },
+      {
+        "source": "84SUVEOAyeg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "America, America"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-__jHzyXi-Q",
+        "title": "¡Qué grande es el cine! — América, América (Parte 1)",
+        "description": "Qué grande es el cine: América, América (parte 1)"
+      },
+      {
+        "ytId": "cs6fJVeISRI",
+        "title": "¡Qué grande es el cine! — América, América (Parte 2)",
+        "description": "Qué grande es el cine: América, América (parte 2)"
+      },
+      {
+        "ytId": "dAizRbu5tdk",
+        "title": "¡Qué grande es el cine! — América, América (Parte 3)",
+        "description": "Qué grande es el cine: América, América (parte 3)"
+      },
+      {
+        "ytId": "wGeM_6gRkxw",
+        "title": "¡Qué grande es el cine! — América, América (Parte 4)",
+        "description": "Qué grande es el cine: América, América (parte 4)"
+      },
+      {
+        "ytId": "3hC6kAInRs8",
+        "title": "¡Qué grande es el cine! — América, América (Parte 5)",
+        "description": "Qué grande es el cine: América, América (parte 5)"
+      },
+      {
+        "ytId": "perq2Gg51i0",
+        "title": "¡Qué grande es el cine! — América, América (Parte 6)",
+        "description": "Qué grande es el cine: América, América (parte 6)"
+      },
+      {
+        "ytId": "84SUVEOAyeg",
+        "title": "America, America"
+      }
+    ]
+  }
+}

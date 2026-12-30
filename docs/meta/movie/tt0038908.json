@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0038908",
+    "type": "movie",
+    "name": "Escándalo en París",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tckWoOqk8V4eeutfzjgwp9poIfy.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/38rMfVYssufIZyJtoNDtPJQXrw3.jpg",
+    "releaseInfo": "1946",
+    "description": "Autobiografía de François Eugène Vidocq, legendario ladrón del siglo XVIII. Vidocq nació en una cárcel francesa en 1775 y llegó incluso a ser nombrado jefe de la policía de París, pero durante todo ese tiempo no dejó de ser un singular y elegante delincuente.",
+    "genres": [
+      "Crimen",
+      "Romance",
+      "Historia"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0038908",
+    "trailers": [
+      {
+        "source": "hIBC0x_Sjdg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escándalo en París (Parte 1)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 1)"
+      },
+      {
+        "source": "DOmc5wKTZJs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escándalo en París (Parte 2)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 2)"
+      },
+      {
+        "source": "Id3NPxgWt5I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escándalo en París (Parte 3)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 3)"
+      },
+      {
+        "source": "Eb1tykVPYwQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escándalo en París (Parte 4)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 4)"
+      },
+      {
+        "source": "j82IN8tPqow",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escándalo en París (Parte 5)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 5)"
+      },
+      {
+        "source": "4j7l8UAxJgY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escándalo en París (Parte 6)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 6)"
+      },
+      {
+        "source": "clp5xDFnEr0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A SCANDAL IN PARIS (1946) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hIBC0x_Sjdg",
+        "title": "¡Qué grande es el cine! — Escándalo en París (Parte 1)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 1)"
+      },
+      {
+        "ytId": "DOmc5wKTZJs",
+        "title": "¡Qué grande es el cine! — Escándalo en París (Parte 2)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 2)"
+      },
+      {
+        "ytId": "Id3NPxgWt5I",
+        "title": "¡Qué grande es el cine! — Escándalo en París (Parte 3)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 3)"
+      },
+      {
+        "ytId": "Eb1tykVPYwQ",
+        "title": "¡Qué grande es el cine! — Escándalo en París (Parte 4)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 4)"
+      },
+      {
+        "ytId": "j82IN8tPqow",
+        "title": "¡Qué grande es el cine! — Escándalo en París (Parte 5)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 5)"
+      },
+      {
+        "ytId": "4j7l8UAxJgY",
+        "title": "¡Qué grande es el cine! — Escándalo en París (Parte 6)",
+        "description": "Qué grande es el cine: Escándalo en París (parte 6)"
+      },
+      {
+        "ytId": "clp5xDFnEr0",
+        "title": "A SCANDAL IN PARIS (1946) - Trailer"
+      }
+    ]
+  }
+}

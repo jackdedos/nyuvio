@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0038392",
+    "type": "movie",
+    "name": "California",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/iqmU9bnaN7JR9KMqnlGLSSmXLY9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8OqEqKfcr1hjVdjVbxymS5Q1B1S.jpg",
+    "releaseInfo": "1947",
+    "description": "Trumbo (Milland), un desertor del ejército, es el guía de un grupo de colonos, entre los que están Lily (Stanwyck) y Michael Fabian (Fitzgerald), que se dirigen a California, empujados por el afan de aventuras y por la fiebre del oro. Cuando llegan, se encuentran con una ciudad dominada por la anarquía, donde el malvado capitán Coffin (Couloris) impone su ley despóticamente. Trumbo se encargará de desbaratar los intentos de Coffin de provocar una sublevación en California.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0038392",
+    "trailers": [
+      {
+        "source": "3VUMiSrDWp8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California (Parte 1)",
+        "description": "Qué grande es el cine: California (parte 1)"
+      },
+      {
+        "source": "FqCY0b91T-M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California (Parte 2)",
+        "description": "Qué grande es el cine: California (parte 2)"
+      },
+      {
+        "source": "IFgsQ_WGnI4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California (Parte 3)",
+        "description": "Qué grande es el cine: California (parte 3)"
+      },
+      {
+        "source": "owr9lruSztY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California (Parte 4)",
+        "description": "Qué grande es el cine: California (parte 4)"
+      },
+      {
+        "source": "FG38POpXxAs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California (Parte 5)",
+        "description": "Qué grande es el cine: California (parte 5)"
+      },
+      {
+        "source": "2sZj8LrnbrY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California (Parte 6)",
+        "description": "Qué grande es el cine: California (parte 6)"
+      },
+      {
+        "source": "6E8eQ8ApppY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1947 California - Movie Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3VUMiSrDWp8",
+        "title": "¡Qué grande es el cine! — California (Parte 1)",
+        "description": "Qué grande es el cine: California (parte 1)"
+      },
+      {
+        "ytId": "FqCY0b91T-M",
+        "title": "¡Qué grande es el cine! — California (Parte 2)",
+        "description": "Qué grande es el cine: California (parte 2)"
+      },
+      {
+        "ytId": "IFgsQ_WGnI4",
+        "title": "¡Qué grande es el cine! — California (Parte 3)",
+        "description": "Qué grande es el cine: California (parte 3)"
+      },
+      {
+        "ytId": "owr9lruSztY",
+        "title": "¡Qué grande es el cine! — California (Parte 4)",
+        "description": "Qué grande es el cine: California (parte 4)"
+      },
+      {
+        "ytId": "FG38POpXxAs",
+        "title": "¡Qué grande es el cine! — California (Parte 5)",
+        "description": "Qué grande es el cine: California (parte 5)"
+      },
+      {
+        "ytId": "2sZj8LrnbrY",
+        "title": "¡Qué grande es el cine! — California (Parte 6)",
+        "description": "Qué grande es el cine: California (parte 6)"
+      },
+      {
+        "ytId": "6E8eQ8ApppY",
+        "title": "1947 California - Movie Trailer"
+      }
+    ]
+  }
+}

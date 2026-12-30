@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0046487",
+    "type": "movie",
+    "name": "Las vacaciones del señor Hulot",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/j0GAK1wTNs6kK09fwZoBkhqiiED.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dK6s1EMpMcUwBHpiYVMBiTdgdvy.jpg",
+    "releaseInfo": "1953",
+    "description": "En un balneario de la costa atlántica, los veraneantes son incapaces de apartarse de sus rutinarias costumbres urbanas. Hasta que llega monsieur Hulot al volante de su viejo cacharro y rompe la calma estival. Para gran alegría de los niños, Hulot ofrecerá a los huéspedes del hotel unas vacaciones inolvidables.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0046487",
+    "trailers": [
+      {
+        "source": "qRNx7lPQ9UY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 1)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 1)"
+      },
+      {
+        "source": "PIxAg5eP6ZE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 2)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 2)"
+      },
+      {
+        "source": "86vrWSC16Rk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 3)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 3)"
+      },
+      {
+        "source": "pBpew_7OjyA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 4)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 4)"
+      },
+      {
+        "source": "HRb4s_1k5Gc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 5)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 5)"
+      },
+      {
+        "source": "XztstmiOTnM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 6)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 6)"
+      },
+      {
+        "source": "BoQTEEmoZgM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "M. Hulot's Holiday Trailer"
+      },
+      {
+        "source": "4f2gLy-A0hM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AFFFF14 - MR HULOT'S HOLIDAY TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qRNx7lPQ9UY",
+        "title": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 1)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 1)"
+      },
+      {
+        "ytId": "PIxAg5eP6ZE",
+        "title": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 2)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 2)"
+      },
+      {
+        "ytId": "86vrWSC16Rk",
+        "title": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 3)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 3)"
+      },
+      {
+        "ytId": "pBpew_7OjyA",
+        "title": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 4)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 4)"
+      },
+      {
+        "ytId": "HRb4s_1k5Gc",
+        "title": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 5)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 5)"
+      },
+      {
+        "ytId": "XztstmiOTnM",
+        "title": "¡Qué grande es el cine! — Las vacaciones del señor Hulot (Parte 6)",
+        "description": "Qué grande es el cine: Las vacaciones del señor Hulot (parte 6)"
+      },
+      {
+        "ytId": "BoQTEEmoZgM",
+        "title": "M. Hulot's Holiday Trailer"
+      },
+      {
+        "ytId": "4f2gLy-A0hM",
+        "title": "AFFFF14 - MR HULOT'S HOLIDAY TRAILER"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "id": "tt0048342",
+    "type": "movie",
+    "name": "El hombre de Laramie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xQKva7sKrBWcL0BlScos2a4uEK4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vZDQSbcZsLqovAtRkbtqCQU7saj.jpg",
+    "releaseInfo": "1955",
+    "description": "Will Lockhart llega a Coronado, un pueblo aislado situado en New Mexico, en busca de alguien que vende rifles a la tribu apache, y se ve involucrado a su pesar en la enrevesada vida de una familia local de rancheros cuyos miembros parecen tener mucho que ocultar.",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0048342",
+    "trailers": [
+      {
+        "source": "vaEuDQtkxiE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Laramie (Parte 1)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 1)"
+      },
+      {
+        "source": "kRV7UcrdhuM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Laramie (Parte 2)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 2)"
+      },
+      {
+        "source": "henSMesX94c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Laramie (Parte 3)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 3)"
+      },
+      {
+        "source": "IwaxHg6z8A0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Laramie (Parte 4)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 4)"
+      },
+      {
+        "source": "NE10hLDYogE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Laramie (Parte 5)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 5)"
+      },
+      {
+        "source": "IbqvN1m6AFc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hombre de Laramie (Parte 6)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 6)"
+      },
+      {
+        "source": "aQXZ8LYrmT4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "GX_w0EKj2mA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      },
+      {
+        "source": "itB8l5UQX3U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Title Sequence"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vaEuDQtkxiE",
+        "title": "¡Qué grande es el cine! — El hombre de Laramie (Parte 1)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 1)"
+      },
+      {
+        "ytId": "kRV7UcrdhuM",
+        "title": "¡Qué grande es el cine! — El hombre de Laramie (Parte 2)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 2)"
+      },
+      {
+        "ytId": "henSMesX94c",
+        "title": "¡Qué grande es el cine! — El hombre de Laramie (Parte 3)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 3)"
+      },
+      {
+        "ytId": "IwaxHg6z8A0",
+        "title": "¡Qué grande es el cine! — El hombre de Laramie (Parte 4)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 4)"
+      },
+      {
+        "ytId": "NE10hLDYogE",
+        "title": "¡Qué grande es el cine! — El hombre de Laramie (Parte 5)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 5)"
+      },
+      {
+        "ytId": "IbqvN1m6AFc",
+        "title": "¡Qué grande es el cine! — El hombre de Laramie (Parte 6)",
+        "description": "Qué grande es el cine: El hombre de Laramie (parte 6)"
+      },
+      {
+        "ytId": "aQXZ8LYrmT4",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "GX_w0EKj2mA",
+        "title": "Original Trailer"
+      },
+      {
+        "ytId": "itB8l5UQX3U",
+        "title": "Title Sequence"
+      }
+    ]
+  }
+}

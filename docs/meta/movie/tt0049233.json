@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0049233",
+    "type": "movie",
+    "name": "La gran prueba",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/e25opf3MmgP4f6wW9oRjLFicqMF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vRkB3lYI26YjXvMEc8IvxM45h8X.jpg",
+    "releaseInfo": "1956",
+    "description": "Jess Birdwell es el patriarca de una familia de cuáqueros, una secta cristiana que se niega a participar en las guerras. Su hijo Josh desea adherirse al pacifismo familiar pero, temiendo ser tomado por un cobarde, se alista en el ejército, lo que provoca el disgusto de su madre.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0049233",
+    "trailers": [
+      {
+        "source": "2eqIqNX02kw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La gran prueba (Parte 1)",
+        "description": "Qué grande es el cine: La gran prueba (parte 1)"
+      },
+      {
+        "source": "eZasbUYfhcQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La gran prueba (Parte 2)",
+        "description": "Qué grande es el cine: La gran prueba (parte 2)"
+      },
+      {
+        "source": "3mKAF10bzgg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La gran prueba (Parte 3)",
+        "description": "Qué grande es el cine: La gran prueba (parte 3)"
+      },
+      {
+        "source": "D1VheYI-eEM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La gran prueba (Parte 4)",
+        "description": "Qué grande es el cine: La gran prueba (parte 4)"
+      },
+      {
+        "source": "wxFOdPSrJvE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La gran prueba (Parte 5)",
+        "description": "Qué grande es el cine: La gran prueba (parte 5)"
+      },
+      {
+        "source": "m0x9MfJv3gE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La gran prueba (Parte 6)",
+        "description": "Qué grande es el cine: La gran prueba (parte 6)"
+      },
+      {
+        "source": "gZvExs15jMM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Friendly Persuasion Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2eqIqNX02kw",
+        "title": "¡Qué grande es el cine! — La gran prueba (Parte 1)",
+        "description": "Qué grande es el cine: La gran prueba (parte 1)"
+      },
+      {
+        "ytId": "eZasbUYfhcQ",
+        "title": "¡Qué grande es el cine! — La gran prueba (Parte 2)",
+        "description": "Qué grande es el cine: La gran prueba (parte 2)"
+      },
+      {
+        "ytId": "3mKAF10bzgg",
+        "title": "¡Qué grande es el cine! — La gran prueba (Parte 3)",
+        "description": "Qué grande es el cine: La gran prueba (parte 3)"
+      },
+      {
+        "ytId": "D1VheYI-eEM",
+        "title": "¡Qué grande es el cine! — La gran prueba (Parte 4)",
+        "description": "Qué grande es el cine: La gran prueba (parte 4)"
+      },
+      {
+        "ytId": "wxFOdPSrJvE",
+        "title": "¡Qué grande es el cine! — La gran prueba (Parte 5)",
+        "description": "Qué grande es el cine: La gran prueba (parte 5)"
+      },
+      {
+        "ytId": "m0x9MfJv3gE",
+        "title": "¡Qué grande es el cine! — La gran prueba (Parte 6)",
+        "description": "Qué grande es el cine: La gran prueba (parte 6)"
+      },
+      {
+        "ytId": "gZvExs15jMM",
+        "title": "Friendly Persuasion Trailer"
+      }
+    ]
+  }
+}

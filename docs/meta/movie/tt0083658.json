@@ -17,6 +17,55 @@
     "imdb_id": "tt0083658",
     "trailers": [
       {
+        "source": "QC4yHbjkuCI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Blade Runner (Parte 1)",
+        "description": "Qué grande es el cine: Blade runner (Parte 1)"
+      },
+      {
+        "source": "ZP6Fan6dF4I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Blade Runner (Parte 2)",
+        "description": "Qué grande es el cine: Blade runner (Parte 2)"
+      },
+      {
+        "source": "Ae7YTqOj4pw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Blade Runner (Parte 3)",
+        "description": "Qué grande es el cine: Blade runner (Parte 3)"
+      },
+      {
+        "source": "5KD-Lp8tyec",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Blade Runner (Parte 4)",
+        "description": "Qué grande es el cine: Blade runner (Parte 4)"
+      },
+      {
+        "source": "2AMOiWYm6is",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Blade Runner (Parte 5)",
+        "description": "Qué grande es el cine: Blade runner (Parte 5)"
+      },
+      {
+        "source": "0HZeJmx9ppc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Blade Runner (Parte 6)",
+        "description": "Qué grande es el cine: Blade runner (Parte 6)"
+      },
+      {
+        "source": "UcK5pq7zn50",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Blade Runner (Parte 7)",
+        "description": "Qué grande es el cine: Blade runner (Parte 7)"
+      },
+      {
         "source": "5d-rs0w4vdE",
         "type": "No son como las demás",
         "lang": "es",
@@ -63,6 +112,41 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "QC4yHbjkuCI",
+        "title": "¡Qué grande es el cine! — Blade Runner (Parte 1)",
+        "description": "Qué grande es el cine: Blade runner (Parte 1)"
+      },
+      {
+        "ytId": "ZP6Fan6dF4I",
+        "title": "¡Qué grande es el cine! — Blade Runner (Parte 2)",
+        "description": "Qué grande es el cine: Blade runner (Parte 2)"
+      },
+      {
+        "ytId": "Ae7YTqOj4pw",
+        "title": "¡Qué grande es el cine! — Blade Runner (Parte 3)",
+        "description": "Qué grande es el cine: Blade runner (Parte 3)"
+      },
+      {
+        "ytId": "5KD-Lp8tyec",
+        "title": "¡Qué grande es el cine! — Blade Runner (Parte 4)",
+        "description": "Qué grande es el cine: Blade runner (Parte 4)"
+      },
+      {
+        "ytId": "2AMOiWYm6is",
+        "title": "¡Qué grande es el cine! — Blade Runner (Parte 5)",
+        "description": "Qué grande es el cine: Blade runner (Parte 5)"
+      },
+      {
+        "ytId": "0HZeJmx9ppc",
+        "title": "¡Qué grande es el cine! — Blade Runner (Parte 6)",
+        "description": "Qué grande es el cine: Blade runner (Parte 6)"
+      },
+      {
+        "ytId": "UcK5pq7zn50",
+        "title": "¡Qué grande es el cine! — Blade Runner (Parte 7)",
+        "description": "Qué grande es el cine: Blade runner (Parte 7)"
+      },
       {
         "ytId": "5d-rs0w4vdE",
         "title": "No son como las demás — Blade Runner",

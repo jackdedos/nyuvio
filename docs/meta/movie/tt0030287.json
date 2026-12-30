@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "id": "tt0030287",
+    "type": "movie",
+    "name": "Jezabel",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fqK6FXrKOfonxHCzALnftkZ9lM6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iedio5AiyYPM4AqxoTq2f7QRebd.jpg",
+    "releaseInfo": "1938",
+    "description": "Pocos años antes de la guerra de secesión, la bella, impulsiva y temperamental sureña Julie Marsden (Bette Davis) hace una entrada memorable en el Gran Baile de Debutantes del Olympus. En una época en la que se esperaba que las mujeres solteras vistieran de blanco prístino, ella insiste tercamente en llevar un inadecuado, pecaminoso e incendiario vestido rojo. Su propósito es despertar los celos de su prometido, el banquero Preston Dillard (Henry Fonda), pero sólo consigue destruir sus oportunidades con él. Preston se va al Norte y finalmente decide casarse con otra, sin su conocimiento.  Tres años después, Preston vuelve, y una determinada y arrepentida Julie se disculpa humildemente ante Preston,  pidiéndole que la ame como ella le ama. Preston la rechaza.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0030287",
+    "trailers": [
+      {
+        "source": "921F1H9W_TQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Jezabel (Parte 1)",
+        "description": "Qué grande es el cine: Jezabel (parte 1)"
+      },
+      {
+        "source": "vncYOc46_KM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Jezabel (Parte 2)",
+        "description": "Qué grande es el cine: Jezabel (parte 2)"
+      },
+      {
+        "source": "PGiHBSvaXVw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Jezabel (Parte 3)",
+        "description": "Qué grande es el cine: Jezabel (parte 3)"
+      },
+      {
+        "source": "97LKZe9AviY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Jezabel (Parte 4)",
+        "description": "Qué grande es el cine: Jezabel (parte 4)"
+      },
+      {
+        "source": "1mf9rVkY6os",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Jezabel (Parte 5)",
+        "description": "Qué grande es el cine: Jezabel (parte 5)"
+      },
+      {
+        "source": "P0CTyTBmolQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Jezabel (Parte 6)",
+        "description": "Qué grande es el cine: Jezabel (parte 6)"
+      },
+      {
+        "source": "PLVBsQwYVdc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Jezabel (Parte 7)",
+        "description": "Qué grande es el cine: Jezabel (parte 7)"
+      },
+      {
+        "source": "SQJJyYGQqek",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jezebel - Trailer"
+      },
+      {
+        "source": "TTr3Mx9P4s8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jezebel ≣ 1938 ≣ Trailer"
+      },
+      {
+        "source": "ATTzoXew3aY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jezebel 1938 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "921F1H9W_TQ",
+        "title": "¡Qué grande es el cine! — Jezabel (Parte 1)",
+        "description": "Qué grande es el cine: Jezabel (parte 1)"
+      },
+      {
+        "ytId": "vncYOc46_KM",
+        "title": "¡Qué grande es el cine! — Jezabel (Parte 2)",
+        "description": "Qué grande es el cine: Jezabel (parte 2)"
+      },
+      {
+        "ytId": "PGiHBSvaXVw",
+        "title": "¡Qué grande es el cine! — Jezabel (Parte 3)",
+        "description": "Qué grande es el cine: Jezabel (parte 3)"
+      },
+      {
+        "ytId": "97LKZe9AviY",
+        "title": "¡Qué grande es el cine! — Jezabel (Parte 4)",
+        "description": "Qué grande es el cine: Jezabel (parte 4)"
+      },
+      {
+        "ytId": "1mf9rVkY6os",
+        "title": "¡Qué grande es el cine! — Jezabel (Parte 5)",
+        "description": "Qué grande es el cine: Jezabel (parte 5)"
+      },
+      {
+        "ytId": "P0CTyTBmolQ",
+        "title": "¡Qué grande es el cine! — Jezabel (Parte 6)",
+        "description": "Qué grande es el cine: Jezabel (parte 6)"
+      },
+      {
+        "ytId": "PLVBsQwYVdc",
+        "title": "¡Qué grande es el cine! — Jezabel (Parte 7)",
+        "description": "Qué grande es el cine: Jezabel (parte 7)"
+      },
+      {
+        "ytId": "SQJJyYGQqek",
+        "title": "Jezebel - Trailer"
+      },
+      {
+        "ytId": "TTr3Mx9P4s8",
+        "title": "Jezebel ≣ 1938 ≣ Trailer"
+      },
+      {
+        "ytId": "ATTzoXew3aY",
+        "title": "Jezebel 1938 Trailer"
+      }
+    ]
+  }
+}

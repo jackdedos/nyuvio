@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0034012",
+    "type": "movie",
+    "name": "Serenata nostálgica",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/31P0X3inFSU8Gr2QNrMjiAuSSSz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cfWxR72RiA3cO9qurVaAAuFoNqk.jpg",
+    "releaseInfo": "1941",
+    "description": "Roger decide casarse con su novia antes de viajar a Japón, país al que lo envía el periódico en el que trabaja. En un terremoto pierden el hijo que esperaban y se quedan sin la posibilidad de tener más. Cuando regresan, deciden llevar una vida más tranquila y se trasladan a un pueblecito donde se hacen cargo del periódico local.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0034012",
+    "trailers": [
+      {
+        "source": "vRFxgkIQ-yY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Serenata nostálgica (Parte 1)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 1)"
+      },
+      {
+        "source": "zt-TE3U2OtI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Serenata nostálgica (Parte 2)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 2)"
+      },
+      {
+        "source": "bOwXPA3QfE8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Serenata nostálgica (Parte 3)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 3)"
+      },
+      {
+        "source": "HDri_wFeI74",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Serenata nostálgica (Parte 4)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 4)"
+      },
+      {
+        "source": "3BIsNjLeGa4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Serenata nostálgica (Parte 5)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 5)"
+      },
+      {
+        "source": "3fVb2i3fZ-4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Serenata nostálgica (Parte 6)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 6)"
+      },
+      {
+        "source": "yvrFt_1bR6g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Penny Serenade"
+      },
+      {
+        "source": "TvqZ6b93VJY",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Favorite Carry Grant scene 🙌 - Penny Serenade (1941)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vRFxgkIQ-yY",
+        "title": "¡Qué grande es el cine! — Serenata nostálgica (Parte 1)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 1)"
+      },
+      {
+        "ytId": "zt-TE3U2OtI",
+        "title": "¡Qué grande es el cine! — Serenata nostálgica (Parte 2)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 2)"
+      },
+      {
+        "ytId": "bOwXPA3QfE8",
+        "title": "¡Qué grande es el cine! — Serenata nostálgica (Parte 3)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 3)"
+      },
+      {
+        "ytId": "HDri_wFeI74",
+        "title": "¡Qué grande es el cine! — Serenata nostálgica (Parte 4)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 4)"
+      },
+      {
+        "ytId": "3BIsNjLeGa4",
+        "title": "¡Qué grande es el cine! — Serenata nostálgica (Parte 5)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 5)"
+      },
+      {
+        "ytId": "3fVb2i3fZ-4",
+        "title": "¡Qué grande es el cine! — Serenata nostálgica (Parte 6)",
+        "description": "Qué grande es el cine: Serenata nostálgica (parte 6)"
+      },
+      {
+        "ytId": "yvrFt_1bR6g",
+        "title": "Penny Serenade"
+      },
+      {
+        "ytId": "TvqZ6b93VJY",
+        "title": "Favorite Carry Grant scene 🙌 - Penny Serenade (1941)"
+      }
+    ]
+  }
+}

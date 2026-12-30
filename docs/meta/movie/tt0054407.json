@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0054407",
+    "type": "movie",
+    "name": "La evasión",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/Al1F9o6fDkOBRngeG2FTJ0f9xTv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f72GEQF2lKsdmEULSI9bWCbQylH.jpg",
+    "releaseInfo": "1960",
+    "description": "Francia, 1947. Gaspard Claude ha sido acusado del intento de asesinato de su mujer, pero es inocente. Una vez en la cárcel, comparte celda con cuatro duros criminales que han decidido escapar de la prisión construyendo un laborioso túnel. A duras penas, convencen al joven para que se una al plan de fuga y participe en la construcción del túnel.",
+    "genres": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0054407",
+    "trailers": [
+      {
+        "source": "EhWyXoyk66M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La evasión (Parte 1)",
+        "description": "Qué grande es el cine: La evasión (parte 1)"
+      },
+      {
+        "source": "84X01j1OA00",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La evasión (Parte 2)",
+        "description": "Qué grande es el cine: La evasión (parte 2)"
+      },
+      {
+        "source": "v3Caal6kVeY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La evasión (Parte 3)",
+        "description": "Qué grande es el cine: La evasión (parte 3)"
+      },
+      {
+        "source": "Iq_NiMfI0CM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La evasión (Parte 4)",
+        "description": "Qué grande es el cine: La evasión (parte 4)"
+      },
+      {
+        "source": "pEv5Bpwxh58",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La evasión (Parte 5)",
+        "description": "Qué grande es el cine: La evasión (parte 5)"
+      },
+      {
+        "source": "gGNAvFaGamw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La evasión (Parte 6)",
+        "description": "Qué grande es el cine: La evasión (parte 6)"
+      },
+      {
+        "source": "g2Sbo6JpDsY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "LE TROU - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EhWyXoyk66M",
+        "title": "¡Qué grande es el cine! — La evasión (Parte 1)",
+        "description": "Qué grande es el cine: La evasión (parte 1)"
+      },
+      {
+        "ytId": "84X01j1OA00",
+        "title": "¡Qué grande es el cine! — La evasión (Parte 2)",
+        "description": "Qué grande es el cine: La evasión (parte 2)"
+      },
+      {
+        "ytId": "v3Caal6kVeY",
+        "title": "¡Qué grande es el cine! — La evasión (Parte 3)",
+        "description": "Qué grande es el cine: La evasión (parte 3)"
+      },
+      {
+        "ytId": "Iq_NiMfI0CM",
+        "title": "¡Qué grande es el cine! — La evasión (Parte 4)",
+        "description": "Qué grande es el cine: La evasión (parte 4)"
+      },
+      {
+        "ytId": "pEv5Bpwxh58",
+        "title": "¡Qué grande es el cine! — La evasión (Parte 5)",
+        "description": "Qué grande es el cine: La evasión (parte 5)"
+      },
+      {
+        "ytId": "gGNAvFaGamw",
+        "title": "¡Qué grande es el cine! — La evasión (Parte 6)",
+        "description": "Qué grande es el cine: La evasión (parte 6)"
+      },
+      {
+        "ytId": "g2Sbo6JpDsY",
+        "title": "LE TROU - Trailer"
+      }
+    ]
+  }
+}

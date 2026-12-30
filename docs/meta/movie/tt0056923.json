@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt0056923",
+    "type": "movie",
+    "name": "Charada",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lttpLnsThCunHUHIl86FWBo5aNM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/1Q1yTxHjadsLMf7yy9xABUH6zaT.jpg",
+    "releaseInfo": "1963",
+    "description": "Charles Lampert, buscado por el gobierno de los Estados Unidos bajo la acusacion de haberse apoderado de un cuarto de millón de dólares en oro del fondo federal suma entregada a Charles y a cuatro compañeros de armas de éste, durante la guerra, para ayudar a la Resistencia francesa es asesinado cuando viajaba en tren en las proximidades de Burdeos. La esposa de Lampert -Regine- es sometida a vigilancia en Paris no solo por miembros de la embajada americana, sino por los individuos a los que Charles defraudó y que acusan a Regine de ocultar el dinero. Pero Regine es ajena, al parecer, a toda la maniobra montada por su difunto esposo.",
+    "genres": [
+      "Comedia",
+      "Misterio",
+      "Romance"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0056923",
+    "trailers": [
+      {
+        "source": "3vkwHlo3frE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Charada (Parte 1)",
+        "description": "Qué  grande es el cine: Charada (parte 1)"
+      },
+      {
+        "source": "UltzkRvUeas",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Charada (Parte 2)",
+        "description": "Qué grande es el cine: Charada (parte 2)"
+      },
+      {
+        "source": "5AIId8o-bDo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Charada (Parte 3)",
+        "description": "Qué grande es el cine: Charada (parte 3)"
+      },
+      {
+        "source": "0cttdMutk9I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Charada (Parte 4)",
+        "description": "Qué grande es el cine: Charada (parte 4)"
+      },
+      {
+        "source": "T4Tax1h6pGI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Charada (Parte 5)",
+        "description": "Qué grande es el cine: Charada (parte 5)"
+      },
+      {
+        "source": "b0U-AIwAehA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Charada (Parte 6)",
+        "description": "Qué grande es el cine: Charada (parte 6)"
+      },
+      {
+        "source": "OpuGXAlvDZs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "NOT AVAILABLE"
+      },
+      {
+        "source": "1IaUdCwtKzg",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Opening Scene"
+      },
+      {
+        "source": "L8dnaIRz0mE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "CHARADE - by Stanley Donen"
+      },
+      {
+        "source": "C6T2Q4XO7uA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Charade (1963) Official Trailer - Cary Grant, Audrey Hepburn Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3vkwHlo3frE",
+        "title": "¡Qué grande es el cine! — Charada (Parte 1)",
+        "description": "Qué  grande es el cine: Charada (parte 1)"
+      },
+      {
+        "ytId": "UltzkRvUeas",
+        "title": "¡Qué grande es el cine! — Charada (Parte 2)",
+        "description": "Qué grande es el cine: Charada (parte 2)"
+      },
+      {
+        "ytId": "5AIId8o-bDo",
+        "title": "¡Qué grande es el cine! — Charada (Parte 3)",
+        "description": "Qué grande es el cine: Charada (parte 3)"
+      },
+      {
+        "ytId": "0cttdMutk9I",
+        "title": "¡Qué grande es el cine! — Charada (Parte 4)",
+        "description": "Qué grande es el cine: Charada (parte 4)"
+      },
+      {
+        "ytId": "T4Tax1h6pGI",
+        "title": "¡Qué grande es el cine! — Charada (Parte 5)",
+        "description": "Qué grande es el cine: Charada (parte 5)"
+      },
+      {
+        "ytId": "b0U-AIwAehA",
+        "title": "¡Qué grande es el cine! — Charada (Parte 6)",
+        "description": "Qué grande es el cine: Charada (parte 6)"
+      },
+      {
+        "ytId": "OpuGXAlvDZs",
+        "title": "NOT AVAILABLE"
+      },
+      {
+        "ytId": "1IaUdCwtKzg",
+        "title": "The Opening Scene"
+      },
+      {
+        "ytId": "L8dnaIRz0mE",
+        "title": "CHARADE - by Stanley Donen"
+      },
+      {
+        "ytId": "C6T2Q4XO7uA",
+        "title": "Charade (1963) Official Trailer - Cary Grant, Audrey Hepburn Movie HD"
+      }
+    ]
+  }
+}

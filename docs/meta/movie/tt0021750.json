@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "id": "tt0021750",
+    "type": "movie",
+    "name": "Las calles de la ciudad",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cmYGwULEbVm5HZpjluKnd0asDFG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eB9u5szYI4XEQdGiqqhtdfvFGpV.jpg",
+    "releaseInfo": "1931",
+    "description": "Estados Unidos, Ley Seca (1920-1933). El padrastro de una bonita chica pertenece a una banda de traficantes de alcohol. Ella está enamorada de un atractivo joven que trabaja en una caseta de feria de tiro al blanco y desea casarse con él, pero como no tienen dinero, se le ocurre la idea de introducir a su novio en los negocios de su padrastro, sin saber que se trata de una banda criminal. A causa de una jugarreta de su padrastro, la chica acabará en la cárcel. Y, mientras, el novio ingresa en la banda.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0021750",
+    "trailers": [
+      {
+        "source": "UU9GejUqgHE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las calles de la ciudad (Parte 1)",
+        "description": "Qué grande es el cine: Las calles de la ciudad (parte 1)"
+      },
+      {
+        "source": "lgd-dWb4y-Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las calles de la ciudad (Parte 2)",
+        "description": "Qué grande es el cine: Las calles de la ciudad (parte 2)"
+      },
+      {
+        "source": "zbWxaYdn0iQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las calles de la ciudad (Parte 6)",
+        "description": "Qué grande es el cine: Las calles de la ciudad (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UU9GejUqgHE",
+        "title": "¡Qué grande es el cine! — Las calles de la ciudad (Parte 1)",
+        "description": "Qué grande es el cine: Las calles de la ciudad (parte 1)"
+      },
+      {
+        "ytId": "lgd-dWb4y-Q",
+        "title": "¡Qué grande es el cine! — Las calles de la ciudad (Parte 2)",
+        "description": "Qué grande es el cine: Las calles de la ciudad (parte 2)"
+      },
+      {
+        "ytId": "zbWxaYdn0iQ",
+        "title": "¡Qué grande es el cine! — Las calles de la ciudad (Parte 6)",
+        "description": "Qué grande es el cine: Las calles de la ciudad (parte 6)"
+      }
+    ]
+  }
+}

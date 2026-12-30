@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0144201",
+    "type": "movie",
+    "name": "La chica del puente",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3Dkxb9uPAHAg8SqwCPoM2U7M2Cu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jlxwZ7XHK17U4sZUxmDP8iHThC8.jpg",
+    "releaseInfo": "1999",
+    "description": "Gabor, un lanzador de cuchillos, le salva la vida a Adèle cuando estaba a punto de arrojarse desde uno de los puentes del Sena. Adèle siempre ha sido una mujer desdichada. Gabor es un poco mentiroso, pero en el fondo tiene buen corazón. Finalmente, los dos se van a vivir juntos, pero Adèle tiene un problema: es una persona mentalmente inestable que se cansa pronto de todo.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0144201",
+    "trailers": [
+      {
+        "source": "W7BIaRsO0oI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La chica del puente (Parte 1)",
+        "description": "Qué grande es el cine: La chica del puente (parte 1)"
+      },
+      {
+        "source": "2qSdXCARlhA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La chica del puente (Parte 2)",
+        "description": "Qué grande es el cine: La chica del puente (parte 2)"
+      },
+      {
+        "source": "u6miBXxi6PA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La chica del puente (Parte 3)",
+        "description": "Qué grande es el cine: La chica del puente (parte 3)"
+      },
+      {
+        "source": "oVsE7gdo2GE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La chica del puente (Parte 4)",
+        "description": "Qué grande es el cine: La chica del puente (parte 4)"
+      },
+      {
+        "source": "O6qi6V2y9t4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La chica del puente (Parte 5)",
+        "description": "Qué grande es el cine: La chica del puente (parte 5)"
+      },
+      {
+        "source": "RLcFUVYERd4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La chica del puente (Parte 6)",
+        "description": "Qué grande es el cine: La chica del puente (parte 6)"
+      },
+      {
+        "source": "1voyMYyTjhA",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "La chica del puente"
+      },
+      {
+        "source": "rEzbIeZRKMk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "'' the girl on the bridge '' - official trailer 1998."
+      },
+      {
+        "source": "5Tsg_dVhNi4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The girl on the bridge aka \"la fille sur le pont\" trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "W7BIaRsO0oI",
+        "title": "¡Qué grande es el cine! — La chica del puente (Parte 1)",
+        "description": "Qué grande es el cine: La chica del puente (parte 1)"
+      },
+      {
+        "ytId": "2qSdXCARlhA",
+        "title": "¡Qué grande es el cine! — La chica del puente (Parte 2)",
+        "description": "Qué grande es el cine: La chica del puente (parte 2)"
+      },
+      {
+        "ytId": "u6miBXxi6PA",
+        "title": "¡Qué grande es el cine! — La chica del puente (Parte 3)",
+        "description": "Qué grande es el cine: La chica del puente (parte 3)"
+      },
+      {
+        "ytId": "oVsE7gdo2GE",
+        "title": "¡Qué grande es el cine! — La chica del puente (Parte 4)",
+        "description": "Qué grande es el cine: La chica del puente (parte 4)"
+      },
+      {
+        "ytId": "O6qi6V2y9t4",
+        "title": "¡Qué grande es el cine! — La chica del puente (Parte 5)",
+        "description": "Qué grande es el cine: La chica del puente (parte 5)"
+      },
+      {
+        "ytId": "RLcFUVYERd4",
+        "title": "¡Qué grande es el cine! — La chica del puente (Parte 6)",
+        "description": "Qué grande es el cine: La chica del puente (parte 6)"
+      },
+      {
+        "ytId": "1voyMYyTjhA",
+        "title": "La chica del puente"
+      },
+      {
+        "ytId": "rEzbIeZRKMk",
+        "title": "'' the girl on the bridge '' - official trailer 1998."
+      },
+      {
+        "ytId": "5Tsg_dVhNi4",
+        "title": "The girl on the bridge aka \"la fille sur le pont\" trailer"
+      }
+    ]
+  }
+}

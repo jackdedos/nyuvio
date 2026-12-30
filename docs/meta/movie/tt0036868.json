@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0036868",
+    "type": "movie",
+    "name": "Los mejores años de nuestra vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/go8vB0DsCStVvr6vc1kv8LVmEep.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/n0og4mDtl08x9RLTWXt8zUKpqXQ.jpg",
+    "releaseInfo": "1946",
+    "description": "Tras la Segunda Guerra Mundial (1939-1945), los soldados supervivientes, algunos con taras físicas, regresan a los Estados Unidos. Aunque al principio se les trata como héroes, poco tiempo después comienzan a verse marginados.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Bélica"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0036868",
+    "trailers": [
+      {
+        "source": "Zy0eE-AKs1Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 1)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 1)"
+      },
+      {
+        "source": "s7ew3u0Uzko",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 2)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 2)"
+      },
+      {
+        "source": "wkM1ch5V2zE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 3)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 3)"
+      },
+      {
+        "source": "gEV4HjT2w0k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 4)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 4)"
+      },
+      {
+        "source": "upOw-hbYarE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 5)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 5)"
+      },
+      {
+        "source": "Fs9JIlz1xMk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 6)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 6)"
+      },
+      {
+        "source": "cLDBiSPKgKI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Homer's Homecoming"
+      },
+      {
+        "source": "X9lufYAOxes",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Warner Archive Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Zy0eE-AKs1Y",
+        "title": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 1)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 1)"
+      },
+      {
+        "ytId": "s7ew3u0Uzko",
+        "title": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 2)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 2)"
+      },
+      {
+        "ytId": "wkM1ch5V2zE",
+        "title": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 3)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 3)"
+      },
+      {
+        "ytId": "gEV4HjT2w0k",
+        "title": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 4)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 4)"
+      },
+      {
+        "ytId": "upOw-hbYarE",
+        "title": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 5)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 5)"
+      },
+      {
+        "ytId": "Fs9JIlz1xMk",
+        "title": "¡Qué grande es el cine! — Los mejores años de nuestra vida (Parte 6)",
+        "description": "Qué grande es el cine: Los mejores años de nuestra vida (parte 6)"
+      },
+      {
+        "ytId": "cLDBiSPKgKI",
+        "title": "Homer's Homecoming"
+      },
+      {
+        "ytId": "X9lufYAOxes",
+        "title": "Warner Archive Trailer"
+      }
+    ]
+  }
+}

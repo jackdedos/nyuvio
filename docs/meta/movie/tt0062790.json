@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0062790",
+    "type": "movie",
+    "name": "La última carga",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sc9RkbqFnBYVVQagPRwXUczeDc8.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mzCLXcA61mbmlKx6gBNeeOidLnn.jpg",
+    "releaseInfo": "1968",
+    "description": "El capitán Nolan, procedente de la India, se incorpora al regimiento de Lord Cardigan. Considerado un oficial de inferior categoría por sus compañeros, Nolan mantendrá continuos enfrentamientos con Lord Cardigan a causa de su despótica actitud. En la guerra de Crimea (1854-1856), en pleno asedio de Sebastopol, tendrá lugar una terrible batalla. (FILMAFFINITY)",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0062790",
+    "trailers": [
+      {
+        "source": "KZ39U0aq_Nk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última carga (Parte 1)",
+        "description": "Qué grande es el cine: La última carga (parte 1)"
+      },
+      {
+        "source": "hNLwzQzuGCc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última carga (Parte 2)",
+        "description": "Qué grande es el cine: La última carga (parte 2)"
+      },
+      {
+        "source": "024Vg5dtYTQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última carga (Parte 3)",
+        "description": "Qué grande es el cine: La última carga (parte 3)"
+      },
+      {
+        "source": "ngWVtJWsalw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última carga (Parte 4)",
+        "description": "Qué grande es el cine: La última carga (parte 4)"
+      },
+      {
+        "source": "j0M59oKN7qw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última carga (Parte 5)",
+        "description": "Qué grande es el cine: La última carga (parte 5)"
+      },
+      {
+        "source": "IRXjK_iwmIU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La última carga (Parte 6)",
+        "description": "Qué grande es el cine: La última carga (parte 6)"
+      },
+      {
+        "source": "ZFIkxAQCIM0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Charge Of The Light Brigade - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KZ39U0aq_Nk",
+        "title": "¡Qué grande es el cine! — La última carga (Parte 1)",
+        "description": "Qué grande es el cine: La última carga (parte 1)"
+      },
+      {
+        "ytId": "hNLwzQzuGCc",
+        "title": "¡Qué grande es el cine! — La última carga (Parte 2)",
+        "description": "Qué grande es el cine: La última carga (parte 2)"
+      },
+      {
+        "ytId": "024Vg5dtYTQ",
+        "title": "¡Qué grande es el cine! — La última carga (Parte 3)",
+        "description": "Qué grande es el cine: La última carga (parte 3)"
+      },
+      {
+        "ytId": "ngWVtJWsalw",
+        "title": "¡Qué grande es el cine! — La última carga (Parte 4)",
+        "description": "Qué grande es el cine: La última carga (parte 4)"
+      },
+      {
+        "ytId": "j0M59oKN7qw",
+        "title": "¡Qué grande es el cine! — La última carga (Parte 5)",
+        "description": "Qué grande es el cine: La última carga (parte 5)"
+      },
+      {
+        "ytId": "IRXjK_iwmIU",
+        "title": "¡Qué grande es el cine! — La última carga (Parte 6)",
+        "description": "Qué grande es el cine: La última carga (parte 6)"
+      },
+      {
+        "ytId": "ZFIkxAQCIM0",
+        "title": "The Charge Of The Light Brigade - Trailer"
+      }
+    ]
+  }
+}

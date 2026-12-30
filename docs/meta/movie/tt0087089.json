@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "id": "tt0087089",
+    "type": "movie",
+    "name": "Cotton Club",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jgCsLhIRLKlvUy1p1iImCi0nPnX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8vroa5RYUxD7Nv7vUGUoxZTyz7P.jpg",
+    "releaseInfo": "1984",
+    "description": "América, años veinte. El Cotton Club es el night club de jazz más famoso de Harlem (Nueva York). Su historia es la historia de la gente que frecuenta el local: Dixie Dwyer (Richard Gere), un atractivo trompetista que busca el éxito y cuya suerte cambia radicalmente cuando salva la vida del gángster Dutch Schultz; Sandman Williams (Gregory Hines), un brillante bailarín negro que sueña con convertirse en estrella, o Vera Cicero (Diane Lane), la novia de Dutch Schultz, una joven bella y ambiciosa cuya vida corre peligro debido a la pasión prohibida que siente por Dixie.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0087089",
+    "trailers": [
+      {
+        "source": "GtTMBv-03xs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cotton Club (Parte 1)",
+        "description": "Qué grande es el cine: Cotton Club (parte 1)"
+      },
+      {
+        "source": "wgRa4aZPeJg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cotton Club (Parte 2)",
+        "description": "Qué grande es el cine: Cotton Club (parte 2)"
+      },
+      {
+        "source": "fck7yQK7tRY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cotton Club (Parte 3)",
+        "description": "Qué grande es el cine: Cotton Club (parte 3)"
+      },
+      {
+        "source": "Kx_M3h8M128",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cotton Club (Parte 4)",
+        "description": "Qué grande es el cine: Cotton Club (parte 4)"
+      },
+      {
+        "source": "booN-c-Yj3Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cotton Club (Parte 5)",
+        "description": "Qué grande es el cine: Cotton Club (parte 5)"
+      },
+      {
+        "source": "CxL4YiwnsdQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cotton Club (Parte 6)",
+        "description": "Qué grande es el cine: Cotton Club (parte 6)"
+      },
+      {
+        "source": "UNI2e07-aD4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Cotton Club Encore (1984)"
+      },
+      {
+        "source": "7LXPGJnBK6Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Cotton Club Trailer"
+      },
+      {
+        "source": "nVg8BIw87Eo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Cotton Club 1984 TV trailer"
+      },
+      {
+        "source": "T7m4F5GlS5Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Cotton Club Official Trailer #1 - Nicolas Cage Movie (1984) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GtTMBv-03xs",
+        "title": "¡Qué grande es el cine! — Cotton Club (Parte 1)",
+        "description": "Qué grande es el cine: Cotton Club (parte 1)"
+      },
+      {
+        "ytId": "wgRa4aZPeJg",
+        "title": "¡Qué grande es el cine! — Cotton Club (Parte 2)",
+        "description": "Qué grande es el cine: Cotton Club (parte 2)"
+      },
+      {
+        "ytId": "fck7yQK7tRY",
+        "title": "¡Qué grande es el cine! — Cotton Club (Parte 3)",
+        "description": "Qué grande es el cine: Cotton Club (parte 3)"
+      },
+      {
+        "ytId": "Kx_M3h8M128",
+        "title": "¡Qué grande es el cine! — Cotton Club (Parte 4)",
+        "description": "Qué grande es el cine: Cotton Club (parte 4)"
+      },
+      {
+        "ytId": "booN-c-Yj3Q",
+        "title": "¡Qué grande es el cine! — Cotton Club (Parte 5)",
+        "description": "Qué grande es el cine: Cotton Club (parte 5)"
+      },
+      {
+        "ytId": "CxL4YiwnsdQ",
+        "title": "¡Qué grande es el cine! — Cotton Club (Parte 6)",
+        "description": "Qué grande es el cine: Cotton Club (parte 6)"
+      },
+      {
+        "ytId": "UNI2e07-aD4",
+        "title": "The Cotton Club Encore (1984)"
+      },
+      {
+        "ytId": "7LXPGJnBK6Y",
+        "title": "The Cotton Club Trailer"
+      },
+      {
+        "ytId": "nVg8BIw87Eo",
+        "title": "The Cotton Club 1984 TV trailer"
+      },
+      {
+        "ytId": "T7m4F5GlS5Q",
+        "title": "The Cotton Club Official Trailer #1 - Nicolas Cage Movie (1984) HD"
+      }
+    ]
+  }
+}

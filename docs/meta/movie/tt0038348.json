@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0038348",
+    "type": "movie",
+    "name": "La bella y la bestia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yKeUh1AV24vueIyL6xozgS8frmo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pKEc9XsnXxJdrjhIvhMtVUTdVBo.jpg",
+    "releaseInfo": "1946",
+    "description": "Érase una vez un mercader arruinado que vivía con su hijo Ludovic y sus tres hijas. Dos de ellas, Felicie y Adelaide, son seres egoístas que explotan a su hermana pequeña Bella. Un día, el padre se pierde en el bosque y llega hasta un castillo. Allí encuentra una preciosa rosa y decide cogerla para Bella, entonces aparece el señor del castillo que le impondrá un duro castigo por su osadía.",
+    "genres": [
+      "Drama",
+      "Fantasía",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0038348",
+    "trailers": [
+      {
+        "source": "wqsnxoto378",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La bella y la bestia (Parte 1)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 1)"
+      },
+      {
+        "source": "Y_7e8if-csg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La bella y la bestia (Parte 2)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 2)"
+      },
+      {
+        "source": "gVMS7SulwJY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La bella y la bestia (Parte 3)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 3)"
+      },
+      {
+        "source": "A0-1AmkiGzs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La bella y la bestia (Parte 4)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 4)"
+      },
+      {
+        "source": "3iNS_tNxUhw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La bella y la bestia (Parte 5)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 5)"
+      },
+      {
+        "source": "iKXZL7Y-ioQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La bella y la bestia (Parte 6)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 6)"
+      },
+      {
+        "source": "IsXkv1mpRUk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "La Belle et la bête (1946) - Trailer"
+      },
+      {
+        "source": "2N6Nmf-tVDo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Criterion Trailer 6: Beauty and the Beast"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wqsnxoto378",
+        "title": "¡Qué grande es el cine! — La bella y la bestia (Parte 1)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 1)"
+      },
+      {
+        "ytId": "Y_7e8if-csg",
+        "title": "¡Qué grande es el cine! — La bella y la bestia (Parte 2)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 2)"
+      },
+      {
+        "ytId": "gVMS7SulwJY",
+        "title": "¡Qué grande es el cine! — La bella y la bestia (Parte 3)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 3)"
+      },
+      {
+        "ytId": "A0-1AmkiGzs",
+        "title": "¡Qué grande es el cine! — La bella y la bestia (Parte 4)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 4)"
+      },
+      {
+        "ytId": "3iNS_tNxUhw",
+        "title": "¡Qué grande es el cine! — La bella y la bestia (Parte 5)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 5)"
+      },
+      {
+        "ytId": "iKXZL7Y-ioQ",
+        "title": "¡Qué grande es el cine! — La bella y la bestia (Parte 6)",
+        "description": "Qué grande es el cine: La bella y la bestia (parte 6)"
+      },
+      {
+        "ytId": "IsXkv1mpRUk",
+        "title": "La Belle et la bête (1946) - Trailer"
+      },
+      {
+        "ytId": "2N6Nmf-tVDo",
+        "title": "Criterion Trailer 6: Beauty and the Beast"
+      }
+    ]
+  }
+}

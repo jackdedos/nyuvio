@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt0038355",
+    "type": "movie",
+    "name": "El sueño eterno",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hkKuvY7u4cOFF3nfCSLewVKGRai.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/yxMgxS0NlmkG5RhatQE8MUjxT2C.jpg",
+    "releaseInfo": "1946",
+    "description": "El detective Philip Marlowe  investiga qué ha ocurrido con un cadáver que ha sido rescatado en el muelle Lido. La familia que le ha contratado para resolver el caso tiene una hija muy atractiva de la que Marlowe se enamora sin remisión.",
+    "genres": [
+      "Misterio",
+      "Crimen",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0038355",
+    "trailers": [
+      {
+        "source": "ecEThwzIqYU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El sueño eterno (Parte 1)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 1)"
+      },
+      {
+        "source": "fH3ySha48Ks",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El sueño eterno (Parte 2)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 2)"
+      },
+      {
+        "source": "I-EQ2ofxiRI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El sueño eterno (Parte 3)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 3)"
+      },
+      {
+        "source": "SwzDkuGBwQ4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El sueño eterno (Parte 4)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 4)"
+      },
+      {
+        "source": "B9HAjy6yhCs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El sueño eterno (Parte 5)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 5)"
+      },
+      {
+        "source": "r0e3wyCEwnM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El sueño eterno (Parte 6)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 6)"
+      },
+      {
+        "source": "GguGT6sY4oI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Marlowe Follows Geiger From Acme Books"
+      },
+      {
+        "source": "aIQaLs0KDhA",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Big Sleep, The"
+      },
+      {
+        "source": "n-K49CUaeto",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Big Sleep Official Trailer #1 - Humphrey Bogart, Lauren Bacall Movie (1946) HD"
+      },
+      {
+        "source": "Sqoxk3SrZRw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Very Small Favor - The Big Sleep (1946)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ecEThwzIqYU",
+        "title": "¡Qué grande es el cine! — El sueño eterno (Parte 1)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 1)"
+      },
+      {
+        "ytId": "fH3ySha48Ks",
+        "title": "¡Qué grande es el cine! — El sueño eterno (Parte 2)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 2)"
+      },
+      {
+        "ytId": "I-EQ2ofxiRI",
+        "title": "¡Qué grande es el cine! — El sueño eterno (Parte 3)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 3)"
+      },
+      {
+        "ytId": "SwzDkuGBwQ4",
+        "title": "¡Qué grande es el cine! — El sueño eterno (Parte 4)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 4)"
+      },
+      {
+        "ytId": "B9HAjy6yhCs",
+        "title": "¡Qué grande es el cine! — El sueño eterno (Parte 5)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 5)"
+      },
+      {
+        "ytId": "r0e3wyCEwnM",
+        "title": "¡Qué grande es el cine! — El sueño eterno (Parte 6)",
+        "description": "Qué grande es el cine: El sueño eterno (parte 6)"
+      },
+      {
+        "ytId": "GguGT6sY4oI",
+        "title": "Marlowe Follows Geiger From Acme Books"
+      },
+      {
+        "ytId": "aIQaLs0KDhA",
+        "title": "Big Sleep, The"
+      },
+      {
+        "ytId": "n-K49CUaeto",
+        "title": "The Big Sleep Official Trailer #1 - Humphrey Bogart, Lauren Bacall Movie (1946) HD"
+      },
+      {
+        "ytId": "Sqoxk3SrZRw",
+        "title": "Very Small Favor - The Big Sleep (1946)"
+      }
+    ]
+  }
+}

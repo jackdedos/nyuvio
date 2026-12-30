@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "id": "tt0052073",
+    "type": "movie",
+    "name": "El pisito",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dStiJbDzWC1Edkr5eYWmCq0ZONU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7O0RFvWkMnNfPf3AnoPlOHRSMo9.jpg",
+    "releaseInfo": "1959",
+    "description": "Rodolfo y Petrita llevan doce años de relaciones. Para casarse necesitan un piso y no hay forma de encontrarlo. Rodolfo vive realquilado en casa de doña Martina, una anciana que está a punto de morir, cosa que el casero está esperando para poder desalojar la vivienda y derribar el edificio. Algunos amigos aconsejan a Rodolfo una solución heroica: casarse con doña Martina y esperar lo poco que le queda de vida para heredar el alquiler. En principio, se resiste, pero cada vez con menos fuerza.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0052073",
+    "trailers": [
+      {
+        "source": "wdH178iYudY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El pisito (Parte 1)",
+        "description": "Qué grande es el cine: El pisito (parte 1)"
+      },
+      {
+        "source": "RnBUZQ7qJXA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El pisito (Parte 2)",
+        "description": "Qué grande es el cine: El pisito (parte 2)"
+      },
+      {
+        "source": "MgZHZBOWAc8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El pisito (Parte 3)",
+        "description": "Qué grande es el cine: El pisito (parte 3)"
+      },
+      {
+        "source": "ynu-1y1DCHs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El pisito (Parte 4)",
+        "description": "Qué grande es el cine: El pisito (parte 4)"
+      },
+      {
+        "source": "45n4odyV6zg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El pisito (Parte 5)",
+        "description": "Qué grande es el cine: El pisito (parte 5)"
+      },
+      {
+        "source": "uu07EhAZ3Rg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "El Pisito (1959) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wdH178iYudY",
+        "title": "¡Qué grande es el cine! — El pisito (Parte 1)",
+        "description": "Qué grande es el cine: El pisito (parte 1)"
+      },
+      {
+        "ytId": "RnBUZQ7qJXA",
+        "title": "¡Qué grande es el cine! — El pisito (Parte 2)",
+        "description": "Qué grande es el cine: El pisito (parte 2)"
+      },
+      {
+        "ytId": "MgZHZBOWAc8",
+        "title": "¡Qué grande es el cine! — El pisito (Parte 3)",
+        "description": "Qué grande es el cine: El pisito (parte 3)"
+      },
+      {
+        "ytId": "ynu-1y1DCHs",
+        "title": "¡Qué grande es el cine! — El pisito (Parte 4)",
+        "description": "Qué grande es el cine: El pisito (parte 4)"
+      },
+      {
+        "ytId": "45n4odyV6zg",
+        "title": "¡Qué grande es el cine! — El pisito (Parte 5)",
+        "description": "Qué grande es el cine: El pisito (parte 5)"
+      },
+      {
+        "ytId": "uu07EhAZ3Rg",
+        "title": "El Pisito (1959) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

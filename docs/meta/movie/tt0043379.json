@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0043379",
+    "type": "movie",
+    "name": "El hidalgo de los mares",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xAZVEgIX0yta1R9uJPah0ZyQA6C.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/vlUrvggcp0QFTGFLN4jAUEQlkku.jpg",
+    "releaseInfo": "1951",
+    "description": "En el siglo XIX, el capitán inglés Horatio Hornblower atraviesa el Atlántico con su barco para ayudar a un enloquecido dictador centroamericano.",
+    "genres": [
+      "Aventura",
+      "Bélica",
+      "Historia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0043379",
+    "trailers": [
+      {
+        "source": "JQzIxqs5tyg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 1)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 1)"
+      },
+      {
+        "source": "gbAS9hvxkdY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 2)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 2)"
+      },
+      {
+        "source": "pOW_RKdBBBM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 3)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 3)"
+      },
+      {
+        "source": "-_hSSe0C9qk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 4)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 4)"
+      },
+      {
+        "source": "queJJr8oqro",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 5)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 5)"
+      },
+      {
+        "source": "EZ1L_Vz8PdA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 6)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 6)"
+      },
+      {
+        "source": "s2l0p-fg4lU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "TwdpSJrPYsU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Dismantling the French Garrison"
+      },
+      {
+        "source": "e6FwCqlGgvs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "HMS Lydia Battles The Natividad"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JQzIxqs5tyg",
+        "title": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 1)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 1)"
+      },
+      {
+        "ytId": "gbAS9hvxkdY",
+        "title": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 2)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 2)"
+      },
+      {
+        "ytId": "pOW_RKdBBBM",
+        "title": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 3)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 3)"
+      },
+      {
+        "ytId": "-_hSSe0C9qk",
+        "title": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 4)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 4)"
+      },
+      {
+        "ytId": "queJJr8oqro",
+        "title": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 5)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 5)"
+      },
+      {
+        "ytId": "EZ1L_Vz8PdA",
+        "title": "¡Qué grande es el cine! — El hidalgo de los mares (Parte 6)",
+        "description": "Qué grande es el cine: El hidalgo de los mares (parte 6)"
+      },
+      {
+        "ytId": "s2l0p-fg4lU",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "TwdpSJrPYsU",
+        "title": "Dismantling the French Garrison"
+      },
+      {
+        "ytId": "e6FwCqlGgvs",
+        "title": "HMS Lydia Battles The Natividad"
+      }
+    ]
+  }
+}

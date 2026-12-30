@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0051198",
+    "type": "movie",
+    "name": "Escrito bajo el sol",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7NffQvwYbgdxVc2WX3cH9HT3Imw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wzGczI3dl9Zl9grMgUdLTaiHnm9.jpg",
+    "releaseInfo": "1957",
+    "description": "Un piloto americano, que vive completamente entregado a la vida militar, sufre un accidente doméstico y se rompe la columna vertebral. Paralizado en una silla de ruedas, comienza una nueva vida como escritor e incluso es contratado como guionista en Hollywood. Tras el bombardeo de Pearl Harbour por los japoneses, es enviado al Pacífico como supervisor de un nuevo y revolucionario prototipo de portaaviones. Su extraordinaria fuerza de voluntad hace que poco a poco se vaya recuperando de su lesión.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0051198",
+    "trailers": [
+      {
+        "source": "j47nL6ASFnk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 1)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 1)"
+      },
+      {
+        "source": "7JldXf4EtNk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 2)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 2)"
+      },
+      {
+        "source": "ucz6T2o_MyE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 3)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 3)"
+      },
+      {
+        "source": "pRYQbiaT6KI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 4)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 4)"
+      },
+      {
+        "source": "tZPObf3gLUg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 5)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 5)"
+      },
+      {
+        "source": "M9u6Q1K1fEM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 6)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 6)"
+      },
+      {
+        "source": "HERlFquZLXY",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "trailer escrito bajo es sol"
+      },
+      {
+        "source": "C7ed_cGw5-E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1951 - The Wings Of Eagles - L'Aigle Vole au Soleil"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "j47nL6ASFnk",
+        "title": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 1)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 1)"
+      },
+      {
+        "ytId": "7JldXf4EtNk",
+        "title": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 2)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 2)"
+      },
+      {
+        "ytId": "ucz6T2o_MyE",
+        "title": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 3)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 3)"
+      },
+      {
+        "ytId": "pRYQbiaT6KI",
+        "title": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 4)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 4)"
+      },
+      {
+        "ytId": "tZPObf3gLUg",
+        "title": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 5)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 5)"
+      },
+      {
+        "ytId": "M9u6Q1K1fEM",
+        "title": "¡Qué grande es el cine! — Escrito bajo el sol (Parte 6)",
+        "description": "Qué grande es el cine: Escrito bajo el sol (parte 6)"
+      },
+      {
+        "ytId": "HERlFquZLXY",
+        "title": "trailer escrito bajo es sol"
+      },
+      {
+        "ytId": "C7ed_cGw5-E",
+        "title": "1951 - The Wings Of Eagles - L'Aigle Vole au Soleil"
+      }
+    ]
+  }
+}

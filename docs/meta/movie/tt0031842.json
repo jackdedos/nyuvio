@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0031842",
+    "type": "movie",
+    "name": "La jungla en armas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1KoFgFzx6GMYKwcBNTWoiBsxkWM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6pv2fkaDLkEhpqSDYy1bJe0MZn7.jpg",
+    "releaseInfo": "1939",
+    "description": "Fuerte Mysang, sur de las islas Filipinas, bajo dominio estadounidense, 1906. Un pequeño grupo de oficiales del ejército y tropas nativas resisten los feroces y traicioneros ataques del despiadado Alisang y sus fanáticos seguidores.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0031842",
+    "trailers": [
+      {
+        "source": "0xapFanaBl0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla en armas (Parte 1)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 1)"
+      },
+      {
+        "source": "In8b9-EyFHg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla en armas (Parte 2)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 2)"
+      },
+      {
+        "source": "eh2Q-oxGecE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla en armas (Parte 3)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 3)"
+      },
+      {
+        "source": "PZ8LF4-TTlg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla en armas (Parte 4)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 4)"
+      },
+      {
+        "source": "zmLVYdY5Od8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla en armas (Parte 5)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 5)"
+      },
+      {
+        "source": "6GLzXerMrac",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla en armas (Parte 6)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 6)"
+      },
+      {
+        "source": "AgxO_4DLA4E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Real Glory - TNT - Film Promo - 1991"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0xapFanaBl0",
+        "title": "¡Qué grande es el cine! — La jungla en armas (Parte 1)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 1)"
+      },
+      {
+        "ytId": "In8b9-EyFHg",
+        "title": "¡Qué grande es el cine! — La jungla en armas (Parte 2)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 2)"
+      },
+      {
+        "ytId": "eh2Q-oxGecE",
+        "title": "¡Qué grande es el cine! — La jungla en armas (Parte 3)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 3)"
+      },
+      {
+        "ytId": "PZ8LF4-TTlg",
+        "title": "¡Qué grande es el cine! — La jungla en armas (Parte 4)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 4)"
+      },
+      {
+        "ytId": "zmLVYdY5Od8",
+        "title": "¡Qué grande es el cine! — La jungla en armas (Parte 5)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 5)"
+      },
+      {
+        "ytId": "6GLzXerMrac",
+        "title": "¡Qué grande es el cine! — La jungla en armas (Parte 6)",
+        "description": "Qué grande es el cine: La jungla en armas (parte 6)"
+      },
+      {
+        "ytId": "AgxO_4DLA4E",
+        "title": "The Real Glory - TNT - Film Promo - 1991"
+      }
+    ]
+  }
+}

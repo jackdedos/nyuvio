@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0053146",
+    "type": "movie",
+    "name": "Orfeo negro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bfC0jOEYRFED8yttS6PFKD4JUJB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mXHZJu6wmmNIhbidSMp24PQ3WNw.jpg",
+    "releaseInfo": "1959",
+    "description": "Ambientación del mito griego en el carnaval de Río de Janeiro. La bella Eurídice visita la ciudad brasileña en vísperas de su famoso carnaval, invitada por una prima que vive en los arrabales. Hasta allí llega en un tranvía cuyo conductor, un guitarrista llamado Orfeo, queda prendado de sus encantos. Sin embargo su relación se verá empañada por las sospechas de su celosa novia.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0053146",
+    "trailers": [
+      {
+        "source": "Z2bDTKjLHog",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orfeo negro (Parte 1)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 1)"
+      },
+      {
+        "source": "Y6LUjqmceXQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orfeo negro (Parte 2)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 2)"
+      },
+      {
+        "source": "ODdtWG0whwk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orfeo negro (Parte 3)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 3)"
+      },
+      {
+        "source": "2qNjRF3WldY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orfeo negro (Parte 4)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 4)"
+      },
+      {
+        "source": "Ymv1bSc7ECo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orfeo negro (Parte 5)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 5)"
+      },
+      {
+        "source": "VV_Oiac56Fk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Orfeo negro (Parte 6)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 6)"
+      },
+      {
+        "source": "kKtUEpopu6A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1959 Trailer"
+      },
+      {
+        "source": "FbcxQRuOa4o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Orfeu Negro (1959) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Z2bDTKjLHog",
+        "title": "¡Qué grande es el cine! — Orfeo negro (Parte 1)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 1)"
+      },
+      {
+        "ytId": "Y6LUjqmceXQ",
+        "title": "¡Qué grande es el cine! — Orfeo negro (Parte 2)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 2)"
+      },
+      {
+        "ytId": "ODdtWG0whwk",
+        "title": "¡Qué grande es el cine! — Orfeo negro (Parte 3)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 3)"
+      },
+      {
+        "ytId": "2qNjRF3WldY",
+        "title": "¡Qué grande es el cine! — Orfeo negro (Parte 4)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 4)"
+      },
+      {
+        "ytId": "Ymv1bSc7ECo",
+        "title": "¡Qué grande es el cine! — Orfeo negro (Parte 5)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 5)"
+      },
+      {
+        "ytId": "VV_Oiac56Fk",
+        "title": "¡Qué grande es el cine! — Orfeo negro (Parte 6)",
+        "description": "Qué grande es el cine: Orfeo negro (parte 6)"
+      },
+      {
+        "ytId": "kKtUEpopu6A",
+        "title": "1959 Trailer"
+      },
+      {
+        "ytId": "FbcxQRuOa4o",
+        "title": "Orfeu Negro (1959) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

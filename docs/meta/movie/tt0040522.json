@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "id": "tt0040522",
+    "type": "movie",
+    "name": "Ladrón de bicicletas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/hjo6BPzCuhUkpSzxElOQ68mydrx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kTUUiKGKrdRhJsCcYT3Ivtfuuzh.jpg",
+    "releaseInfo": "1948",
+    "description": "En la Roma de la posguerra, un obrero sin empleo consigue un sencillo trabajo pegando carteles a condición de que posea una bicicleta. Obra maestra del neorrealismo italiano que forma junto con \"Umberto D.\" y \"Miracolo a Milano\" la famosa trilogía de De Sica.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.2",
+    "imdb_id": "tt0040522",
+    "trailers": [
+      {
+        "source": "5vZEAsJuZIY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 1)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 1)"
+      },
+      {
+        "source": "QBzt51nTo9s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 2)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 2)"
+      },
+      {
+        "source": "akangzmmtKw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 3)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 3)"
+      },
+      {
+        "source": "E4_jOffl_SQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 5)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 5)"
+      },
+      {
+        "source": "_6Mnpg7_Hqs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 7)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 7)"
+      },
+      {
+        "source": "1gngh-jQRpU",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Ladrón de bicicletas (Vittorio de Sica, 1948)"
+      },
+      {
+        "source": "H2P4xo9kmPM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bicycle Thieves (1948) Trailer #1"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5vZEAsJuZIY",
+        "title": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 1)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 1)"
+      },
+      {
+        "ytId": "QBzt51nTo9s",
+        "title": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 2)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 2)"
+      },
+      {
+        "ytId": "akangzmmtKw",
+        "title": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 3)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 3)"
+      },
+      {
+        "ytId": "E4_jOffl_SQ",
+        "title": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 5)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 5)"
+      },
+      {
+        "ytId": "_6Mnpg7_Hqs",
+        "title": "¡Qué grande es el cine! — Ladrón de bicicletas (Parte 7)",
+        "description": "Qué grande es el cine: Ladrón de bicicletas (parte 7)"
+      },
+      {
+        "ytId": "1gngh-jQRpU",
+        "title": "Ladrón de bicicletas (Vittorio de Sica, 1948)"
+      },
+      {
+        "ytId": "H2P4xo9kmPM",
+        "title": "Bicycle Thieves (1948) Trailer #1"
+      }
+    ]
+  }
+}

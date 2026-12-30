@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0034881",
+    "type": "movie",
+    "name": "Me casé con una bruja",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6zniglfMMCCtdcHS6ytERT85Qlu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xrb2llOfcqX5dL5JLca4ZiTdwyu.jpg",
+    "releaseInfo": "1942",
+    "description": "Siglo XVII. Cuando Jennifer, acusada de brujería, está a punto de ser quemada en la hoguera, lanza una maldición sobre su acusador: todos sus descendientes serán infelices en sus matrimonios. En 1942, Wallace Wooley, al tiempo que se presenta como candidato a gobernador, está preparando su boda con la presumida de Estelle Masterson. Un rayo golpea el árbol junto al cual fue quemada la bruja y ésta cobra vida. Desde entonces, intentará arruinar la vida de Wallace.",
+    "genres": [
+      "Romance",
+      "Fantasía",
+      "Comedia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0034881",
+    "trailers": [
+      {
+        "source": "zKpcZOD3XkI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Me casé con una bruja (Parte 1)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 1)"
+      },
+      {
+        "source": "E3EiFl6bAnM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Me casé con una bruja (Parte 2)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 2)"
+      },
+      {
+        "source": "WUcqQzRym-I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Me casé con una bruja (Parte 3)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 3)"
+      },
+      {
+        "source": "6jdcKUKOD08",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Me casé con una bruja (Parte 4)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 4)"
+      },
+      {
+        "source": "SWc0OV2eSwk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Me casé con una bruja (Parte 5)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 5)"
+      },
+      {
+        "source": "eGccI3x8c0s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Me casé con una bruja (Parte 6)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 6)"
+      },
+      {
+        "source": "hxWFekcmzmk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "I Married a Witch - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zKpcZOD3XkI",
+        "title": "¡Qué grande es el cine! — Me casé con una bruja (Parte 1)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 1)"
+      },
+      {
+        "ytId": "E3EiFl6bAnM",
+        "title": "¡Qué grande es el cine! — Me casé con una bruja (Parte 2)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 2)"
+      },
+      {
+        "ytId": "WUcqQzRym-I",
+        "title": "¡Qué grande es el cine! — Me casé con una bruja (Parte 3)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 3)"
+      },
+      {
+        "ytId": "6jdcKUKOD08",
+        "title": "¡Qué grande es el cine! — Me casé con una bruja (Parte 4)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 4)"
+      },
+      {
+        "ytId": "SWc0OV2eSwk",
+        "title": "¡Qué grande es el cine! — Me casé con una bruja (Parte 5)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 5)"
+      },
+      {
+        "ytId": "eGccI3x8c0s",
+        "title": "¡Qué grande es el cine! — Me casé con una bruja (Parte 6)",
+        "description": "Qué grande es el cine: Me casé con una bruja (parte 6)"
+      },
+      {
+        "ytId": "hxWFekcmzmk",
+        "title": "I Married a Witch - Trailer"
+      }
+    ]
+  }
+}

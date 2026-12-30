@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "id": "tt0044413",
+    "type": "movie",
+    "name": "Horizontes lejanos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vOK85SOoxeOc3efQia3GDjZIggv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qiL8TkEUcKwZExd9UHO5rp3woYD.jpg",
+    "releaseInfo": "1952",
+    "description": "Dos hombres de turbio pasado, Glyn McLyntock y su amigo Cole, dirigen una caravana de colonos desde Missouri a Oregón. Cuando el invierno se acerca, deciden acampar en las afueras de Portland e intentan recuperar las provisiones que les han robado unos corruptos oficiales. En el viaje de vuelta, Cole organiza un motín para vender los suministros en un campamento de mineros y así obtener pingües beneficios.",
+    "genres": [
+      "Western",
+      "Aventura"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0044413",
+    "trailers": [
+      {
+        "source": "SxbaAUDe9TU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Horizontes lejanos (Parte 1)",
+        "description": "Qué grande es el cine: Horizontes lejanos (parte 1)"
+      },
+      {
+        "source": "TsKatPTa6cY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Horizontes lejanos (Parte 2)",
+        "description": "Qué grande es el cine: Horizontes lejanos (parte 2)"
+      },
+      {
+        "source": "gA39FUmUeJ4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Horizontes lejanos (Parte 3)",
+        "description": "Qué grande es el cine: Horizontes lejanos (parte 3)"
+      },
+      {
+        "source": "qebscDJCkPo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Horizontes lejanos (Parte 6)",
+        "description": "Qué grande es el cine: Horizontes lejanos (parte 6)"
+      },
+      {
+        "source": "cfa6dEYSVrU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Bend of the River (1952) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "SxbaAUDe9TU",
+        "title": "¡Qué grande es el cine! — Horizontes lejanos (Parte 1)",
+        "description": "Qué grande es el cine: Horizontes lejanos (parte 1)"
+      },
+      {
+        "ytId": "TsKatPTa6cY",
+        "title": "¡Qué grande es el cine! — Horizontes lejanos (Parte 2)",
+        "description": "Qué grande es el cine: Horizontes lejanos (parte 2)"
+      },
+      {
+        "ytId": "gA39FUmUeJ4",
+        "title": "¡Qué grande es el cine! — Horizontes lejanos (Parte 3)",
+        "description": "Qué grande es el cine: Horizontes lejanos (parte 3)"
+      },
+      {
+        "ytId": "qebscDJCkPo",
+        "title": "¡Qué grande es el cine! — Horizontes lejanos (Parte 6)",
+        "description": "Qué grande es el cine: Horizontes lejanos (parte 6)"
+      },
+      {
+        "ytId": "cfa6dEYSVrU",
+        "title": "Bend of the River (1952) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

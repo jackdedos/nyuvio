@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0047030",
+    "type": "movie",
+    "name": "Música y lágrimas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gZzUXYz77Ma4zB75gjjIofvhvr2.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/weRJkZn65fHWFVhF4BLadU2TXkB.jpg",
+    "releaseInfo": "1954",
+    "description": "Glenn Miller fue uno de los más famosos músicos de jazz de la \"era del swing\". En 1925 empezó a tocar el trombón en una pequeña banda de provincias y, después de una gira por pueblos y ciudades, se instaló en Nueva York. Hasta allí llegó su novia para casarse. La boda fue una histórica sesión musical dirigida por el gran Louis Armstrong. A partir de entonces la carrera de Glenn Miller estuvo llena de éxitos.",
+    "genres": [
+      "Drama",
+      "Música",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0047030",
+    "trailers": [
+      {
+        "source": "eWqqLPomqQA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Música y lágrimas (Parte 1)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 1)"
+      },
+      {
+        "source": "xdyYVBM7TDQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Música y lágrimas (Parte 2)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 2)"
+      },
+      {
+        "source": "JWXAmix5gPg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Música y lágrimas (Parte 3)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 3)"
+      },
+      {
+        "source": "rCwxHsTCiOw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Música y lágrimas (Parte 4)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 4)"
+      },
+      {
+        "source": "aUbCFzg9n8g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Música y lágrimas (Parte 5)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 5)"
+      },
+      {
+        "source": "80v-yVeLL-U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Música y lágrimas (Parte 6)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 6)"
+      },
+      {
+        "source": "Tn-WKsv_oDM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Glenn Miller Story"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "eWqqLPomqQA",
+        "title": "¡Qué grande es el cine! — Música y lágrimas (Parte 1)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 1)"
+      },
+      {
+        "ytId": "xdyYVBM7TDQ",
+        "title": "¡Qué grande es el cine! — Música y lágrimas (Parte 2)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 2)"
+      },
+      {
+        "ytId": "JWXAmix5gPg",
+        "title": "¡Qué grande es el cine! — Música y lágrimas (Parte 3)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 3)"
+      },
+      {
+        "ytId": "rCwxHsTCiOw",
+        "title": "¡Qué grande es el cine! — Música y lágrimas (Parte 4)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 4)"
+      },
+      {
+        "ytId": "aUbCFzg9n8g",
+        "title": "¡Qué grande es el cine! — Música y lágrimas (Parte 5)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 5)"
+      },
+      {
+        "ytId": "80v-yVeLL-U",
+        "title": "¡Qué grande es el cine! — Música y lágrimas (Parte 6)",
+        "description": "Qué grande es el cine: Música y lágrimas (parte 6)"
+      },
+      {
+        "ytId": "Tn-WKsv_oDM",
+        "title": "The Glenn Miller Story"
+      }
+    ]
+  }
+}

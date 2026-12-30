@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "id": "tt0031334",
+    "type": "movie",
+    "name": "Las cuatro plumas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1s6GFeXDL7OLgjIS7RHnB3h3BeA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3FXfrGh6gPU5gaaiz8h7zu53APE.jpg",
+    "releaseInfo": "1939",
+    "description": "Harry, un oficial británico, decide abandonar el ejército antes de que su regimiento se embarque con rumbo a Egipto para luchar contra los rebeldes. Su prometida y tres compañeros de armas le envían cuatro plumas blancas que simbolizan la cobardía. A partir de ese momento, Harry emprende peligrosas aventuras con el fin de poder devolver las plumas y recuperar el honor perdido.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Bélica",
+      "Historia"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0031334",
+    "trailers": [
+      {
+        "source": "zSLOIQmiJF0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las cuatro plumas (Parte 1)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 1)"
+      },
+      {
+        "source": "jzxw_BE2tMw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las cuatro plumas (Parte 2)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 2)"
+      },
+      {
+        "source": "y1NhfN1FFy8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las cuatro plumas (Parte 3)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 3)"
+      },
+      {
+        "source": "LpIAVnq2q6w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las cuatro plumas (Parte 4)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 4)"
+      },
+      {
+        "source": "pdXLS88uBNo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las cuatro plumas (Parte 5)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 5)"
+      },
+      {
+        "source": "jY7gR0wHpRY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Four Feathers (1939) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "zSLOIQmiJF0",
+        "title": "¡Qué grande es el cine! — Las cuatro plumas (Parte 1)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 1)"
+      },
+      {
+        "ytId": "jzxw_BE2tMw",
+        "title": "¡Qué grande es el cine! — Las cuatro plumas (Parte 2)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 2)"
+      },
+      {
+        "ytId": "y1NhfN1FFy8",
+        "title": "¡Qué grande es el cine! — Las cuatro plumas (Parte 3)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 3)"
+      },
+      {
+        "ytId": "LpIAVnq2q6w",
+        "title": "¡Qué grande es el cine! — Las cuatro plumas (Parte 4)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 4)"
+      },
+      {
+        "ytId": "pdXLS88uBNo",
+        "title": "¡Qué grande es el cine! — Las cuatro plumas (Parte 5)",
+        "description": "Qué grande es el cine: Las cuatro plumas (parte 5)"
+      },
+      {
+        "ytId": "jY7gR0wHpRY",
+        "title": "The Four Feathers (1939) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

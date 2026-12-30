@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "id": "tt0049366",
+    "type": "movie",
+    "name": "La invasión de los ladrones de cuerpos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zuQRECfEODUkXc7cD04BDI8HC7a.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qcLHMO01oECjbL8MUPRXsLOMFhx.jpg",
+    "releaseInfo": "1956",
+    "description": "En una pequeña ciudad de California empiezan a suceder cosas muy extrañas: el comportamiento de algunas personas cambia de tal manera que causa estupor e incluso miedo entre sus parientes y amigos.",
+    "genres": [
+      "Ciencia ficción",
+      "Terror",
+      "Suspense"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0049366",
+    "trailers": [
+      {
+        "source": "-MEuVIds_a8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 1)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 1)"
+      },
+      {
+        "source": "YzH8PdGGU90",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 2)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 2)"
+      },
+      {
+        "source": "87zDuZ_cD88",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 3)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 3)"
+      },
+      {
+        "source": "RRn9r4-WQMY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 4)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 4)"
+      },
+      {
+        "source": "FEiK585-0HM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 5)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 5)"
+      },
+      {
+        "source": "-4s0gntGkm4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 6)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 6)"
+      },
+      {
+        "source": "2UNCyJeE1cs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 7)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 7)"
+      },
+      {
+        "source": "bZDq6ZxGuYE",
+        "type": "Clip",
+        "lang": "en",
+        "name": "INVASION OF THE BODY SNATCHERS | \"Pods\" Clip | Paramount Movies"
+      },
+      {
+        "source": "9SqN8wHry2M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Invasion of the Body Snatchers 1956 Trailer | Kevin McCarthy"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-MEuVIds_a8",
+        "title": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 1)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 1)"
+      },
+      {
+        "ytId": "YzH8PdGGU90",
+        "title": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 2)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 2)"
+      },
+      {
+        "ytId": "87zDuZ_cD88",
+        "title": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 3)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 3)"
+      },
+      {
+        "ytId": "RRn9r4-WQMY",
+        "title": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 4)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 4)"
+      },
+      {
+        "ytId": "FEiK585-0HM",
+        "title": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 5)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 5)"
+      },
+      {
+        "ytId": "-4s0gntGkm4",
+        "title": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 6)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 6)"
+      },
+      {
+        "ytId": "2UNCyJeE1cs",
+        "title": "¡Qué grande es el cine! — La invasión de los ladrones de cuerpos (Parte 7)",
+        "description": "Qué grande es el cine: La invasión de los ladrones de cuerpos (parte 7)"
+      },
+      {
+        "ytId": "bZDq6ZxGuYE",
+        "title": "INVASION OF THE BODY SNATCHERS | \"Pods\" Clip | Paramount Movies"
+      },
+      {
+        "ytId": "9SqN8wHry2M",
+        "title": "Invasion of the Body Snatchers 1956 Trailer | Kevin McCarthy"
+      }
+    ]
+  }
+}

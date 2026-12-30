@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0022879",
+    "type": "movie",
+    "name": "Adiós a las armas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2EtoFW3bLq0ht3qdY9hIwRZqTat.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ek1883HwUWzFliDaE6FAmJ8XoXi.jpg",
+    "releaseInfo": "1932",
+    "description": "Antes de que los Estados Unidos entren en la guerra en 1917, Frederick, un periodista norteamericano, se alista como voluntario en el Cuerpo de Ambulancias italiano para poder seguir de cerca los acontecimientos. Tras recibir una herida, ingresa en un hospital y se enamora de Catherine, una enfermera británica.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Bélica"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0022879",
+    "trailers": [
+      {
+        "source": "WaGyXJ7Bwdg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Adiós a las armas (Parte 1)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 1)"
+      },
+      {
+        "source": "A-5ZISR2jms",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Adiós a las armas (Parte 2)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 2)"
+      },
+      {
+        "source": "a3-IQqd7FQo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Adiós a las armas (Parte 3)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 3)"
+      },
+      {
+        "source": "A9HCkNz8CaQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Adiós a las armas (Parte 4)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 4)"
+      },
+      {
+        "source": "aIicx1PYo9A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Adiós a las armas (Parte 5)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 5)"
+      },
+      {
+        "source": "ua_5-Wg1sGM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Adiós a las armas (Parte 6)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 6)"
+      },
+      {
+        "source": "KT1RIeg5WL0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Farewell to Arms (1932) - trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WaGyXJ7Bwdg",
+        "title": "¡Qué grande es el cine! — Adiós a las armas (Parte 1)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 1)"
+      },
+      {
+        "ytId": "A-5ZISR2jms",
+        "title": "¡Qué grande es el cine! — Adiós a las armas (Parte 2)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 2)"
+      },
+      {
+        "ytId": "a3-IQqd7FQo",
+        "title": "¡Qué grande es el cine! — Adiós a las armas (Parte 3)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 3)"
+      },
+      {
+        "ytId": "A9HCkNz8CaQ",
+        "title": "¡Qué grande es el cine! — Adiós a las armas (Parte 4)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 4)"
+      },
+      {
+        "ytId": "aIicx1PYo9A",
+        "title": "¡Qué grande es el cine! — Adiós a las armas (Parte 5)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 5)"
+      },
+      {
+        "ytId": "ua_5-Wg1sGM",
+        "title": "¡Qué grande es el cine! — Adiós a las armas (Parte 6)",
+        "description": "Qué grande es el cine: Adiós a las armas (parte 6)"
+      },
+      {
+        "ytId": "KT1RIeg5WL0",
+        "title": "A Farewell to Arms (1932) - trailer"
+      }
+    ]
+  }
+}

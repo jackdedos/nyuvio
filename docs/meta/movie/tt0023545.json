@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0023545",
+    "type": "movie",
+    "name": "La melodía de la vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aU9Fgwg7dIGFwt3IzAKebtQlVrF.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3DN7P3TQgIjdG6z8Pxx5x4cWt9P.jpg",
+    "releaseInfo": "1932",
+    "description": "El doctor Felix Klauber es un médico que se crió en el seno de una familia judía en uno de los barrios más marginales de Nueva York. Gracias a su duro trabajo se ha convertido en un rico doctor de Park Avenue. Un día le llaman para que opere a su padre, Meyer Klauber, de un pequeño tumor, pero un error fatal acaba con la vida de éste.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0023545",
+    "trailers": [
+      {
+        "source": "b-1NrFFonVs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La melodía de la vida (Parte 1)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 1)"
+      },
+      {
+        "source": "3qPhUFla3x0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La melodía de la vida (Parte 2)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 2)"
+      },
+      {
+        "source": "AWnc_dsRgmQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La melodía de la vida (Parte 3)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 3)"
+      },
+      {
+        "source": "mfa_yawPVZw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La melodía de la vida (Parte 4)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 4)"
+      },
+      {
+        "source": "VVZvLA9fCls",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La melodía de la vida (Parte 5)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 5)"
+      },
+      {
+        "source": "aiPD97UP010",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La melodía de la vida (Parte 6)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "b-1NrFFonVs",
+        "title": "¡Qué grande es el cine! — La melodía de la vida (Parte 1)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 1)"
+      },
+      {
+        "ytId": "3qPhUFla3x0",
+        "title": "¡Qué grande es el cine! — La melodía de la vida (Parte 2)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 2)"
+      },
+      {
+        "ytId": "AWnc_dsRgmQ",
+        "title": "¡Qué grande es el cine! — La melodía de la vida (Parte 3)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 3)"
+      },
+      {
+        "ytId": "mfa_yawPVZw",
+        "title": "¡Qué grande es el cine! — La melodía de la vida (Parte 4)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 4)"
+      },
+      {
+        "ytId": "VVZvLA9fCls",
+        "title": "¡Qué grande es el cine! — La melodía de la vida (Parte 5)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 5)"
+      },
+      {
+        "ytId": "aiPD97UP010",
+        "title": "¡Qué grande es el cine! — La melodía de la vida (Parte 6)",
+        "description": "Qué grande es el cine: La melodía de la vida (parte 6)"
+      }
+    ]
+  }
+}

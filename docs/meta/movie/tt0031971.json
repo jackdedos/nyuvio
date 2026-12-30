@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0031971",
+    "type": "movie",
+    "name": "La diligencia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wHXgVEfvkExGzm5qNFcYKTTSY0W.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7SYNEG50fKODsTP6h9phYM3BueV.jpg",
+    "releaseInfo": "1939",
+    "description": "Año 13\n\nPersonajes muy variopintos emprenden un largo, duro y peligroso viaje en diligencia. Entre ellos, un fuera de la ley en busca de venganza, una prostituta a la que han echado del pueblo, un jugador, un médico, la mujer embarazada de un militar y un sheriff. Las relaciones entre ellos serán difíciles y tensas. Además, durante el viaje, tendrán que afrontar el ataque de una partida de indios apaches.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0031971",
+    "trailers": [
+      {
+        "source": "kYsxIC6GBsM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La diligencia (Parte 1)",
+        "description": "Qué grande es el cine: La diligencia (parte 1)"
+      },
+      {
+        "source": "kPjETQ_uSfA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La diligencia (Parte 2)",
+        "description": "Qué grande es el cine: La diligencia (parte 2)"
+      },
+      {
+        "source": "YM_qRzCd2MY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La diligencia (Parte 3)",
+        "description": "Qué grande es el cine: La diligencia (parte 3)"
+      },
+      {
+        "source": "jcmXBhggcvs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La diligencia (Parte 4)",
+        "description": "Qué grande es el cine: La diligencia (parte 4)"
+      },
+      {
+        "source": "Fa7Cyjnm1mI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La diligencia (Parte 5)",
+        "description": "Qué grande es el cine: La diligencia (parte 5)"
+      },
+      {
+        "source": "3Id64vYS6As",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La diligencia (Parte 6)",
+        "description": "Qué grande es el cine: La diligencia (parte 6)"
+      },
+      {
+        "source": "yccvdXoHubI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "STAGECOACH Clip (1939) - The Criterion Collection"
+      },
+      {
+        "source": "OE-VWDsdkwM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Stagecoach (1939) Official Trailer - John Wayne, John Ford Western Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kYsxIC6GBsM",
+        "title": "¡Qué grande es el cine! — La diligencia (Parte 1)",
+        "description": "Qué grande es el cine: La diligencia (parte 1)"
+      },
+      {
+        "ytId": "kPjETQ_uSfA",
+        "title": "¡Qué grande es el cine! — La diligencia (Parte 2)",
+        "description": "Qué grande es el cine: La diligencia (parte 2)"
+      },
+      {
+        "ytId": "YM_qRzCd2MY",
+        "title": "¡Qué grande es el cine! — La diligencia (Parte 3)",
+        "description": "Qué grande es el cine: La diligencia (parte 3)"
+      },
+      {
+        "ytId": "jcmXBhggcvs",
+        "title": "¡Qué grande es el cine! — La diligencia (Parte 4)",
+        "description": "Qué grande es el cine: La diligencia (parte 4)"
+      },
+      {
+        "ytId": "Fa7Cyjnm1mI",
+        "title": "¡Qué grande es el cine! — La diligencia (Parte 5)",
+        "description": "Qué grande es el cine: La diligencia (parte 5)"
+      },
+      {
+        "ytId": "3Id64vYS6As",
+        "title": "¡Qué grande es el cine! — La diligencia (Parte 6)",
+        "description": "Qué grande es el cine: La diligencia (parte 6)"
+      },
+      {
+        "ytId": "yccvdXoHubI",
+        "title": "STAGECOACH Clip (1939) - The Criterion Collection"
+      },
+      {
+        "ytId": "OE-VWDsdkwM",
+        "title": "Stagecoach (1939) Official Trailer - John Wayne, John Ford Western Movie HD"
+      }
+    ]
+  }
+}

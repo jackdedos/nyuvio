@@ -16,6 +16,55 @@
     "imdb_id": "tt0107943",
     "trailers": [
       {
+        "source": "VVtdQqFdU8g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lo que queda del día (Parte 1)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 1)"
+      },
+      {
+        "source": "8qXFNVHudwM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lo que queda del día (Parte 2)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 2)"
+      },
+      {
+        "source": "zfMlQ1ynBxg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lo que queda del día (Parte 3)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 3)"
+      },
+      {
+        "source": "eybKQ5odA6s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lo que queda del día (Parte 4)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 4)"
+      },
+      {
+        "source": "4Xpg6P5ngfo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lo que queda del día (Parte 5)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 5)"
+      },
+      {
+        "source": "uPtFq9fnOJg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lo que queda del día (Parte 6)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 6)"
+      },
+      {
+        "source": "1ai_83tfDGc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lo que queda del día (Parte 7)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 7)"
+      },
+      {
         "source": "YHugPAfxoGY",
         "type": "Making Of",
         "lang": "en",
@@ -48,6 +97,41 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "VVtdQqFdU8g",
+        "title": "¡Qué grande es el cine! — Lo que queda del día (Parte 1)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 1)"
+      },
+      {
+        "ytId": "8qXFNVHudwM",
+        "title": "¡Qué grande es el cine! — Lo que queda del día (Parte 2)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 2)"
+      },
+      {
+        "ytId": "zfMlQ1ynBxg",
+        "title": "¡Qué grande es el cine! — Lo que queda del día (Parte 3)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 3)"
+      },
+      {
+        "ytId": "eybKQ5odA6s",
+        "title": "¡Qué grande es el cine! — Lo que queda del día (Parte 4)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 4)"
+      },
+      {
+        "ytId": "4Xpg6P5ngfo",
+        "title": "¡Qué grande es el cine! — Lo que queda del día (Parte 5)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 5)"
+      },
+      {
+        "ytId": "uPtFq9fnOJg",
+        "title": "¡Qué grande es el cine! — Lo que queda del día (Parte 6)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 6)"
+      },
+      {
+        "ytId": "1ai_83tfDGc",
+        "title": "¡Qué grande es el cine! — Lo que queda del día (Parte 7)",
+        "description": "Qué grande es el cine: Lo que queda del día (parte 7)"
+      },
       {
         "ytId": "YHugPAfxoGY",
         "title": "Making Of — Lo que queda del día (Serious Feather)",

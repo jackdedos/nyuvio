@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0043879",
+    "type": "movie",
+    "name": "La casa en la sombra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lEV7P91f5JPROcfNPKN1ETjmQcU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/euaUD5Cy5DnyEr5uvJHp4WGk0zj.jpg",
+    "releaseInfo": "1951",
+    "description": "Jim Wilson es un policía violento, amargado por la contemplación diaria del mundo del crimen. Su carácter hosco y sus métodos expeditivos para capturar sospechosos le crean constantes conflictos con colegas y superiores. Finalmente, para alejarlo de la ciudad durante un tiempo, le encomiendan un caso de asesinato en una lejana región montañosa. Una vez allí, su personalidad dará un giro imprevisto, debido, por una parte, a su relación con el padre de la víctima, un hombre sediento de venganza, y, por otra, con Mary Malden, la hermana del asesino, una joven sensible, capaz de comprender el temperamento y la soledad de Wilson.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0043879",
+    "trailers": [
+      {
+        "source": "ViuHXgnd7p4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa en la sombra (Parte 1)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 1)"
+      },
+      {
+        "source": "qBPKLY-w-Z4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa en la sombra (Parte 2)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 2)"
+      },
+      {
+        "source": "DAmz3BybIPo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa en la sombra (Parte 3)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 3)"
+      },
+      {
+        "source": "WzWk9XbgkQs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa en la sombra (Parte 4)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 4)"
+      },
+      {
+        "source": "cYyh-YkMGNc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa en la sombra (Parte 5)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 5)"
+      },
+      {
+        "source": "KbQttBbZrkA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa en la sombra (Parte 6)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 6)"
+      },
+      {
+        "source": "15HpU0-oOAk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa en la sombra (Parte 7)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 7)"
+      },
+      {
+        "source": "Ry04YYpQnJQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "On Dangerous Ground - Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ViuHXgnd7p4",
+        "title": "¡Qué grande es el cine! — La casa en la sombra (Parte 1)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 1)"
+      },
+      {
+        "ytId": "qBPKLY-w-Z4",
+        "title": "¡Qué grande es el cine! — La casa en la sombra (Parte 2)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 2)"
+      },
+      {
+        "ytId": "DAmz3BybIPo",
+        "title": "¡Qué grande es el cine! — La casa en la sombra (Parte 3)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 3)"
+      },
+      {
+        "ytId": "WzWk9XbgkQs",
+        "title": "¡Qué grande es el cine! — La casa en la sombra (Parte 4)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 4)"
+      },
+      {
+        "ytId": "cYyh-YkMGNc",
+        "title": "¡Qué grande es el cine! — La casa en la sombra (Parte 5)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 5)"
+      },
+      {
+        "ytId": "KbQttBbZrkA",
+        "title": "¡Qué grande es el cine! — La casa en la sombra (Parte 6)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 6)"
+      },
+      {
+        "ytId": "15HpU0-oOAk",
+        "title": "¡Qué grande es el cine! — La casa en la sombra (Parte 7)",
+        "description": "Qué grande es el cine: La casa en la sombra (parte 7)"
+      },
+      {
+        "ytId": "Ry04YYpQnJQ",
+        "title": "On Dangerous Ground - Original Theatrical Trailer"
+      }
+    ]
+  }
+}

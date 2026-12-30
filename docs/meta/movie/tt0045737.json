@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0045737",
+    "type": "movie",
+    "name": "Fort Bravo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5XHVAfJN00XV2CIRfMUsJj8z5WN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/m8crLdBzIGGnL6L0aPXj3IV4z5k.jpg",
+    "releaseInfo": "1953",
+    "description": "Guerra Civil (1861-1865). En 1863, Fort Bravo se ha convertido en un campo de prisioneros de guerra sudistas, situado en el desierto de Arizona, territorio poblado por los belicosos apaches mescaleros. Con la ayuda de una mujer (Parker), un pequeño grupo de reclusos logra huir, pero el severo Capitán Roper (Holden) sale en su busca.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0045737",
+    "trailers": [
+      {
+        "source": "v9iwlp0RpHI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Bravo (Parte 1)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 1)"
+      },
+      {
+        "source": "ZHoND9qCenw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Bravo (Parte 2)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 2)"
+      },
+      {
+        "source": "jRH21mBIqAM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Bravo (Parte 3)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 3)"
+      },
+      {
+        "source": "fdq8TQmYQLk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Bravo (Parte 4)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 4)"
+      },
+      {
+        "source": "3nzAQzjC-rM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Bravo (Parte 5)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 5)"
+      },
+      {
+        "source": "PmyRAPLgHwo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Bravo (Parte 6)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 6)"
+      },
+      {
+        "source": "fM6FYHobcYQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Escape From Fort Bravo - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "v9iwlp0RpHI",
+        "title": "¡Qué grande es el cine! — Fort Bravo (Parte 1)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 1)"
+      },
+      {
+        "ytId": "ZHoND9qCenw",
+        "title": "¡Qué grande es el cine! — Fort Bravo (Parte 2)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 2)"
+      },
+      {
+        "ytId": "jRH21mBIqAM",
+        "title": "¡Qué grande es el cine! — Fort Bravo (Parte 3)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 3)"
+      },
+      {
+        "ytId": "fdq8TQmYQLk",
+        "title": "¡Qué grande es el cine! — Fort Bravo (Parte 4)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 4)"
+      },
+      {
+        "ytId": "3nzAQzjC-rM",
+        "title": "¡Qué grande es el cine! — Fort Bravo (Parte 5)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 5)"
+      },
+      {
+        "ytId": "PmyRAPLgHwo",
+        "title": "¡Qué grande es el cine! — Fort Bravo (Parte 6)",
+        "description": "Qué grande es el cine: Fort Bravo (parte 6)"
+      },
+      {
+        "ytId": "fM6FYHobcYQ",
+        "title": "Escape From Fort Bravo - Trailer"
+      }
+    ]
+  }
+}

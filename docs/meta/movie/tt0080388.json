@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0080388",
+    "type": "movie",
+    "name": "Atlantic City",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/j9SSSI89ysSJ9JZ0iHIbLRzU2Ud.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2eSpS8rUzpzgHhlOR8mvX8lRUK1.jpg",
+    "releaseInfo": "1980",
+    "description": "A Lou Pascal, un viejo gángster que consigue algún dinero con las apuestas, lo mantiene en realidad la viuda de su ex jefe. En el mismo edificio que él vive Sally, una atractiva mujer cuyo cuerpo lo tiene obsesionado.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0080388",
+    "trailers": [
+      {
+        "source": "9qBL51NiHyQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atlantic City (Parte 1)",
+        "description": "Qué grande es el cine: Atlantic City (parte 1)"
+      },
+      {
+        "source": "FVsKG-h82Cs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atlantic City (Parte 2)",
+        "description": "Qué grande es el cine: Atlantic City (parte 2)"
+      },
+      {
+        "source": "eV-55G4oKbc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atlantic City (Parte 3)",
+        "description": "Qué grande es el cine: Atlantic City (parte 3)"
+      },
+      {
+        "source": "zPy5W3NX1TE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atlantic City (Parte 4)",
+        "description": "Qué grande es el cine: Atlantic City (parte 4)"
+      },
+      {
+        "source": "KyHlbq1-gtI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atlantic City (Parte 5)",
+        "description": "Qué grande es el cine: Atlantic City (parte 5)"
+      },
+      {
+        "source": "Zc99kFdhSv8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atlantic City (Parte 6)",
+        "description": "Qué grande es el cine: Atlantic City (parte 6)"
+      },
+      {
+        "source": "SW4uAOFKR3I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Atlantic City (Parte 7)",
+        "description": "Qué grande es el cine: Atlantic City (parte 7)"
+      },
+      {
+        "source": "fwDjsStvBbA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ATLANTIC CITY Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "9qBL51NiHyQ",
+        "title": "¡Qué grande es el cine! — Atlantic City (Parte 1)",
+        "description": "Qué grande es el cine: Atlantic City (parte 1)"
+      },
+      {
+        "ytId": "FVsKG-h82Cs",
+        "title": "¡Qué grande es el cine! — Atlantic City (Parte 2)",
+        "description": "Qué grande es el cine: Atlantic City (parte 2)"
+      },
+      {
+        "ytId": "eV-55G4oKbc",
+        "title": "¡Qué grande es el cine! — Atlantic City (Parte 3)",
+        "description": "Qué grande es el cine: Atlantic City (parte 3)"
+      },
+      {
+        "ytId": "zPy5W3NX1TE",
+        "title": "¡Qué grande es el cine! — Atlantic City (Parte 4)",
+        "description": "Qué grande es el cine: Atlantic City (parte 4)"
+      },
+      {
+        "ytId": "KyHlbq1-gtI",
+        "title": "¡Qué grande es el cine! — Atlantic City (Parte 5)",
+        "description": "Qué grande es el cine: Atlantic City (parte 5)"
+      },
+      {
+        "ytId": "Zc99kFdhSv8",
+        "title": "¡Qué grande es el cine! — Atlantic City (Parte 6)",
+        "description": "Qué grande es el cine: Atlantic City (parte 6)"
+      },
+      {
+        "ytId": "SW4uAOFKR3I",
+        "title": "¡Qué grande es el cine! — Atlantic City (Parte 7)",
+        "description": "Qué grande es el cine: Atlantic City (parte 7)"
+      },
+      {
+        "ytId": "fwDjsStvBbA",
+        "title": "ATLANTIC CITY Trailer"
+      }
+    ]
+  }
+}

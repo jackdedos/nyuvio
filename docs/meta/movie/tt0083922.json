@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0083922",
+    "type": "movie",
+    "name": "Fanny y Alexander",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/heSihYfiOqSNeWcuCRP2GoApZJO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
+    "releaseInfo": "1982",
+    "description": "Fanny y Alexander son dos hermanos que pertenecen a la pintoresca familia Ekdahl, a principios de siglo XX. Sus padres, Oscar y Emilie, son el director y la actriz principal de la compañía local de teatro, respectivamente. Tras la repentina muerte de Oscar, Emilie se vuelve a casar con un predicador autoritario que les obliga a mantener una vida ascética. \"Fanny y Alexander\" fue mimada por la crítica y consiguió cuatro Oscars en la edición de 1984: dirección artística, fotografía, vestuario y película de habla no inglesa.",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0083922",
+    "trailers": [
+      {
+        "source": "wK7JdS39-14",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fanny y Alexander (Parte 1)",
+        "description": "Qué grande es el cine: Fanny y Alexander (parte 1)"
+      },
+      {
+        "source": "rSvOAYWugog",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fanny y Alexander (Parte 2)",
+        "description": "Qué grande es el cine: Fanny y Alexander (parte 2)"
+      },
+      {
+        "source": "35-LZXtJKiM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fanny y Alexander (Parte 3)",
+        "description": "Qué grande es el cine: Fanny y Alexander (parte 3)"
+      },
+      {
+        "source": "TF5pkRSyamw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fanny y Alexander (Parte 4)",
+        "description": "Qué grande es el cine: Fanny Alexander (parte 4)"
+      },
+      {
+        "source": "1vS8cVZucuM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fanny y Alexander (Parte 5)",
+        "description": "Qué grande es el cine: Fanny Alexander (parte 5)"
+      },
+      {
+        "source": "dJt5te-TFbE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fanny y Alexander (Parte 6)",
+        "description": "Qué grande es el cine: Fanny Alexander (parte 6)"
+      },
+      {
+        "source": "UCXoXFdNa1o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BFI Re-Release Trailer"
+      },
+      {
+        "source": "MVHjqThO1ek",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Fanny and Alexander (1982) Clip - Back in cinemas for 40th anniversary screenings 2 Dec 2022 | BFI"
+      },
+      {
+        "source": "tDlA_QZmqkM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fanny and Alexander (1982) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wK7JdS39-14",
+        "title": "¡Qué grande es el cine! — Fanny y Alexander (Parte 1)",
+        "description": "Qué grande es el cine: Fanny y Alexander (parte 1)"
+      },
+      {
+        "ytId": "rSvOAYWugog",
+        "title": "¡Qué grande es el cine! — Fanny y Alexander (Parte 2)",
+        "description": "Qué grande es el cine: Fanny y Alexander (parte 2)"
+      },
+      {
+        "ytId": "35-LZXtJKiM",
+        "title": "¡Qué grande es el cine! — Fanny y Alexander (Parte 3)",
+        "description": "Qué grande es el cine: Fanny y Alexander (parte 3)"
+      },
+      {
+        "ytId": "TF5pkRSyamw",
+        "title": "¡Qué grande es el cine! — Fanny y Alexander (Parte 4)",
+        "description": "Qué grande es el cine: Fanny Alexander (parte 4)"
+      },
+      {
+        "ytId": "1vS8cVZucuM",
+        "title": "¡Qué grande es el cine! — Fanny y Alexander (Parte 5)",
+        "description": "Qué grande es el cine: Fanny Alexander (parte 5)"
+      },
+      {
+        "ytId": "dJt5te-TFbE",
+        "title": "¡Qué grande es el cine! — Fanny y Alexander (Parte 6)",
+        "description": "Qué grande es el cine: Fanny Alexander (parte 6)"
+      },
+      {
+        "ytId": "UCXoXFdNa1o",
+        "title": "BFI Re-Release Trailer"
+      },
+      {
+        "ytId": "MVHjqThO1ek",
+        "title": "Fanny and Alexander (1982) Clip - Back in cinemas for 40th anniversary screenings 2 Dec 2022 | BFI"
+      },
+      {
+        "ytId": "tDlA_QZmqkM",
+        "title": "Fanny and Alexander (1982) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

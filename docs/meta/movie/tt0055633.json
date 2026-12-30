@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0055633",
+    "type": "movie",
+    "name": "Los jóvenes salvajes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lx5nTpUHSQvuIa4DfwxAPSvFzfH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bm1KQsK3Ofu9ibTP87g4EaKj8zq.jpg",
+    "releaseInfo": "1961",
+    "description": "Cuando un joven ciego de origen puertorriqueño es acuchillado hasta la muerte en un barrio hispano, tres chicos de una banda italo-americana son acusados del crimen. Hank Bell, el ayudante del fiscal del distrito, un hombre con ambiciones políticas, los envía a prisión. Pero, conforme avanza la investigación del caso, se da cuenta de que la trama es mucho más compleja de lo que parece. Adaptación de la novela de Evan Hunter \"A Matter of Conviction\". (FILMAFFINITY)",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0055633",
+    "trailers": [
+      {
+        "source": "IDwhL6xc5pc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 1)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 1)"
+      },
+      {
+        "source": "WJYxmVo1DAc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 2)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 2)"
+      },
+      {
+        "source": "WYlFFxw-48w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 3)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 3)"
+      },
+      {
+        "source": "ra8TzV3Bn-A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 4)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 4)"
+      },
+      {
+        "source": "lRAqtsHRIww",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 5)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 5)"
+      },
+      {
+        "source": "zbfm9Dnebbk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 6)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 6)"
+      },
+      {
+        "source": "2x8q0EHcSW4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Young Savages - Available now"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IDwhL6xc5pc",
+        "title": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 1)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 1)"
+      },
+      {
+        "ytId": "WJYxmVo1DAc",
+        "title": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 2)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 2)"
+      },
+      {
+        "ytId": "WYlFFxw-48w",
+        "title": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 3)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 3)"
+      },
+      {
+        "ytId": "ra8TzV3Bn-A",
+        "title": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 4)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 4)"
+      },
+      {
+        "ytId": "lRAqtsHRIww",
+        "title": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 5)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 5)"
+      },
+      {
+        "ytId": "zbfm9Dnebbk",
+        "title": "¡Qué grande es el cine! — Los jóvenes salvajes (Parte 6)",
+        "description": "Qué grande es el cine: Los jóvenes salvajes (parte 6)"
+      },
+      {
+        "ytId": "2x8q0EHcSW4",
+        "title": "The Young Savages - Available now"
+      }
+    ]
+  }
+}

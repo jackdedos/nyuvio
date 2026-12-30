@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt0058695",
+    "type": "movie",
+    "name": "La tía Tula",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uQlNxfK4AEARqL62s5BwkrSfVmi.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cYb06CiNyYgglTVqP2RsMFxUu7z.jpg",
+    "releaseInfo": "1964",
+    "description": "A la muerte de su hermana Rosa, Tula se va a vivir a casa de su cuñado Ramiro para cuidarlo a él y a sus hijos. La convivencia entre Tula y su cuñado, al principio, no está exenta de roces y tensiones, sobre todo cuando Emilio, que desea casarse con Tula, pretende que Ramiro haga valer su influencia sobre ella para facilitarle sus planes de boda. Pero Ramiro se siente atraído por su cuñada, atracción que se ve favorecida por la vida en común.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0058695",
+    "trailers": [
+      {
+        "source": "UQdvnW-G1wo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La tía Tula",
+        "description": "Que grande es el cine - La tía Tula"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UQdvnW-G1wo",
+        "title": "¡Qué grande es el cine! — La tía Tula",
+        "description": "Que grande es el cine - La tía Tula"
+      }
+    ]
+  }
+}

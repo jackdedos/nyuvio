@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0036506",
+    "type": "movie",
+    "name": "Dies irae",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zwl3olA3dYeBzn7BvAJXfY9eu2Q.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8OYSiDLuSiNA8XcCC9F7MZ80lpw.jpg",
+    "releaseInfo": "1943",
+    "description": "Dinamarca, 1623. En plena caza de brujas, Absalom, un viejo sacerdote, promete a una mujer condenada a muerte que salvará a su hija Anne de la hoguera si la joven accede a casarse con él. Según la ley, las descendientes de las brujas también deben arder en una pira. Meret, la anciana madre de Absalom, desaprueba desde el principio el matrimonio. Cuando Martin, el hijo de Absalom, regresa a casa para conocer a su madrastra, se enamorará de ella y ambos compartirán una relación prohibida que tendrá inesperadas consecuencias.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0036506",
+    "trailers": [
+      {
+        "source": "KSgFX4xgAUo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dies irae (Parte 1)",
+        "description": "Qué grande es el cine: Dies irae (parte 1)"
+      },
+      {
+        "source": "K7b6wxkuZEw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dies irae (Parte 2)",
+        "description": "Qué grande es el cine: Dies irae (parte 2)"
+      },
+      {
+        "source": "ujbD7YRLaHA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dies irae (Parte 3)",
+        "description": "Qué grande es el cine: Dies irae (parte 3)"
+      },
+      {
+        "source": "DikF6M7qMWE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dies irae (Parte 4)",
+        "description": "Qué grande es el cine: Dies irae (parte 4)"
+      },
+      {
+        "source": "9aT6xZ9xMLo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dies irae (Parte 5)",
+        "description": "Qué grande es el cine: Dies irae (parte 5)"
+      },
+      {
+        "source": "lqhQMyQTy9M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dies irae (Parte 6)",
+        "description": "Qué grande es el cine: Dies irae (parte 6)"
+      },
+      {
+        "source": "6_SATxIRMts",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Day of Wrath/Vredens dag (1943) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KSgFX4xgAUo",
+        "title": "¡Qué grande es el cine! — Dies irae (Parte 1)",
+        "description": "Qué grande es el cine: Dies irae (parte 1)"
+      },
+      {
+        "ytId": "K7b6wxkuZEw",
+        "title": "¡Qué grande es el cine! — Dies irae (Parte 2)",
+        "description": "Qué grande es el cine: Dies irae (parte 2)"
+      },
+      {
+        "ytId": "ujbD7YRLaHA",
+        "title": "¡Qué grande es el cine! — Dies irae (Parte 3)",
+        "description": "Qué grande es el cine: Dies irae (parte 3)"
+      },
+      {
+        "ytId": "DikF6M7qMWE",
+        "title": "¡Qué grande es el cine! — Dies irae (Parte 4)",
+        "description": "Qué grande es el cine: Dies irae (parte 4)"
+      },
+      {
+        "ytId": "9aT6xZ9xMLo",
+        "title": "¡Qué grande es el cine! — Dies irae (Parte 5)",
+        "description": "Qué grande es el cine: Dies irae (parte 5)"
+      },
+      {
+        "ytId": "lqhQMyQTy9M",
+        "title": "¡Qué grande es el cine! — Dies irae (Parte 6)",
+        "description": "Qué grande es el cine: Dies irae (parte 6)"
+      },
+      {
+        "ytId": "6_SATxIRMts",
+        "title": "Day of Wrath/Vredens dag (1943) Trailer"
+      }
+    ]
+  }
+}

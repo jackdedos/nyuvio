@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0031302",
+    "type": "movie",
+    "name": "La muchacha de la Quinta Avenida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vFyafEiOWLjwpjilJa4vhKUjjFI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/nYFHIagD5WhlMMexkggU39JOpFh.jpg",
+    "releaseInfo": "1939",
+    "description": "Un hombre acaudalado contrata a una pobre chica para que se haga pasar por su amante, de cara a conseguir mayor atención por parte de su desapegada familia.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0031302",
+    "trailers": [
+      {
+        "source": "N0n3tBmUhiI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 1)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 1)"
+      },
+      {
+        "source": "u0VNYY42soQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 2)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 2)"
+      },
+      {
+        "source": "sWWJy2LVhe0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 3)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 3)"
+      },
+      {
+        "source": "Nwvu1ylTaEw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 4)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 4)"
+      },
+      {
+        "source": "B2ETIkjQHI0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 5)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 5)"
+      },
+      {
+        "source": "b_swZ41w5Qo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 6)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 6)"
+      },
+      {
+        "source": "xDPOQtk6GME",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 7)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 7)"
+      },
+      {
+        "source": "_mNdvRNNCYc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fifth Avenue Girl 1939 Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "N0n3tBmUhiI",
+        "title": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 1)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 1)"
+      },
+      {
+        "ytId": "u0VNYY42soQ",
+        "title": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 2)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 2)"
+      },
+      {
+        "ytId": "sWWJy2LVhe0",
+        "title": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 3)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 3)"
+      },
+      {
+        "ytId": "Nwvu1ylTaEw",
+        "title": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 4)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 4)"
+      },
+      {
+        "ytId": "B2ETIkjQHI0",
+        "title": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 5)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 5)"
+      },
+      {
+        "ytId": "b_swZ41w5Qo",
+        "title": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 6)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 6)"
+      },
+      {
+        "ytId": "xDPOQtk6GME",
+        "title": "¡Qué grande es el cine! — La muchacha de la Quinta Avenida (Parte 7)",
+        "description": "Qué grande es el cine: La muchacha de la Quinta Avenida (parte 7)"
+      },
+      {
+        "ytId": "_mNdvRNNCYc",
+        "title": "Fifth Avenue Girl 1939 Clip"
+      }
+    ]
+  }
+}

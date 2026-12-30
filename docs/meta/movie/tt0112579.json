@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "id": "tt0112579",
+    "type": "movie",
+    "name": "Los puentes de Madison",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xjGrjvD94HvANtEurCXDxGkc0Gj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/70N7NT8JPiOD2gr9BzRX8uXwcng.jpg",
+    "releaseInfo": "1995",
+    "description": "Año 59\n\nLa apacible pero anodina vida de Francesca Johnson, un ama de casa que vive en una granja con su familia, se ve alterada con la llegada de Robert Kincaid, un veterano fotógrafo de la revista National Geographic, que visita el condado de Madison para fotografiar sus viejos puentes. Cuando Francesca invita a Robert a cenar, un amor verdadero y una pasión desconocida nacerá entre ellos.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0112579",
+    "trailers": [
+      {
+        "source": "opukmF2vvCo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los puentes de Madison (Parte 1)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 1)"
+      },
+      {
+        "source": "Y2EP0qWufbI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los puentes de Madison (Parte 2)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 2)"
+      },
+      {
+        "source": "S8RIsvvz6vE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los puentes de Madison (Parte 3)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 3)"
+      },
+      {
+        "source": "Ux_tehtFil0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los puentes de Madison (Parte 4)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 4)"
+      },
+      {
+        "source": "3bg1gMzqVLQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los puentes de Madison (Parte 5)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 5)"
+      },
+      {
+        "source": "ZI6ZsaN5YMA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los puentes de Madison (Parte 6)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 6)"
+      },
+      {
+        "source": "ZoJJkAQV0Bg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "4MK2m3Kx_jI",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"Standing In The Rain\""
+      },
+      {
+        "source": "2n3vvaBphXs",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Flower Prank"
+      },
+      {
+        "source": "Fn1asWFcR6k",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Phone"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "opukmF2vvCo",
+        "title": "¡Qué grande es el cine! — Los puentes de Madison (Parte 1)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 1)"
+      },
+      {
+        "ytId": "Y2EP0qWufbI",
+        "title": "¡Qué grande es el cine! — Los puentes de Madison (Parte 2)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 2)"
+      },
+      {
+        "ytId": "S8RIsvvz6vE",
+        "title": "¡Qué grande es el cine! — Los puentes de Madison (Parte 3)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 3)"
+      },
+      {
+        "ytId": "Ux_tehtFil0",
+        "title": "¡Qué grande es el cine! — Los puentes de Madison (Parte 4)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 4)"
+      },
+      {
+        "ytId": "3bg1gMzqVLQ",
+        "title": "¡Qué grande es el cine! — Los puentes de Madison (Parte 5)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 5)"
+      },
+      {
+        "ytId": "ZI6ZsaN5YMA",
+        "title": "¡Qué grande es el cine! — Los puentes de Madison (Parte 6)",
+        "description": "Qué grande es el cine: Los puentes de Madison (parte 6)"
+      },
+      {
+        "ytId": "ZoJJkAQV0Bg",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "4MK2m3Kx_jI",
+        "title": "\"Standing In The Rain\""
+      },
+      {
+        "ytId": "2n3vvaBphXs",
+        "title": "Flower Prank"
+      },
+      {
+        "ytId": "Fn1asWFcR6k",
+        "title": "Phone"
+      }
+    ]
+  }
+}

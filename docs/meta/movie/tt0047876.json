@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "id": "tt0047876",
+    "type": "movie",
+    "name": "Almas sin conciencia",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aRlA9tE6ZhiFIKf9aAYOHZ7xanR.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tzb3epsqaSJMiBwKtK4GtW25ryq.jpg",
+    "releaseInfo": "1955",
+    "description": "Tres estafadores que operan en Roma, Augusto, Roberto y Picasso, preparan un golpe con la ayuda de otro timador, conocido con el sobrenombre de \"El Barón\". Éste les espera en una solitaria carretera para entregarles las instrucciones. El trío llega a una casa de campo donde, aprovechándose de la buena fe de unas pobres mujeres, les estafan cerca de medio millón de liras.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0047876",
+    "trailers": [
+      {
+        "source": "g7OVt9PAESY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Almas sin conciencia (Parte 1)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 1)"
+      },
+      {
+        "source": "oGONRkprR2k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Almas sin conciencia (Parte 2)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 2)"
+      },
+      {
+        "source": "U_dBe4IUKBA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Almas sin conciencia (Parte 3)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 3)"
+      },
+      {
+        "source": "MqgKoK6FF0g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Almas sin conciencia (Parte 4)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 4)"
+      },
+      {
+        "source": "KL5T_WTb1MU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Almas sin conciencia (Parte 5)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 5)"
+      },
+      {
+        "source": "ctmQQQhg1VQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Il Bidone (1955) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "g7OVt9PAESY",
+        "title": "¡Qué grande es el cine! — Almas sin conciencia (Parte 1)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 1)"
+      },
+      {
+        "ytId": "oGONRkprR2k",
+        "title": "¡Qué grande es el cine! — Almas sin conciencia (Parte 2)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 2)"
+      },
+      {
+        "ytId": "U_dBe4IUKBA",
+        "title": "¡Qué grande es el cine! — Almas sin conciencia (Parte 3)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 3)"
+      },
+      {
+        "ytId": "MqgKoK6FF0g",
+        "title": "¡Qué grande es el cine! — Almas sin conciencia (Parte 4)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 4)"
+      },
+      {
+        "ytId": "KL5T_WTb1MU",
+        "title": "¡Qué grande es el cine! — Almas sin conciencia (Parte 5)",
+        "description": "Qué grande es el cine: Almas sin conciencia (parte 5)"
+      },
+      {
+        "ytId": "ctmQQQhg1VQ",
+        "title": "Il Bidone (1955) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

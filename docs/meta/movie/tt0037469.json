@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0037469",
+    "type": "movie",
+    "name": "La mujer del cuadro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yVd8tHQFCQzu8gUyQdQVBpqtGSu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6vXnGv5ly9leE6QGBRCzrUuG2tG.jpg",
+    "releaseInfo": "1944",
+    "description": "El profesor Wanley y sus amigos comienzan a obsesionarse con el retrato de una bella muchacha, que está expuesto en el escaparate contiguo al club en que se reúnen. Wanley conoce por casualidad a la mujer del retrato y acepta ir a su apartamento. Pero allí ocurrirá algo inesperado.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0037469",
+    "trailers": [
+      {
+        "source": "MGA31XF8Uk8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del cuadro (Parte 1)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 1)"
+      },
+      {
+        "source": "_YeMJyXZo6Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del cuadro (Parte 2)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 2)"
+      },
+      {
+        "source": "6a1gBUzRoWI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del cuadro (Parte 3)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 3)"
+      },
+      {
+        "source": "cFu4LO8znyM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del cuadro (Parte 4)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 4)"
+      },
+      {
+        "source": "1FBf8-GkK34",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del cuadro (Parte 5)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 5)"
+      },
+      {
+        "source": "buX6iJQMmMo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del cuadro (Parte 6)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 6)"
+      },
+      {
+        "source": "foSdizpqU30",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del cuadro (Parte 7)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 7)"
+      },
+      {
+        "source": "QO_O8v5JEew",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Woman in the Window"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MGA31XF8Uk8",
+        "title": "¡Qué grande es el cine! — La mujer del cuadro (Parte 1)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 1)"
+      },
+      {
+        "ytId": "_YeMJyXZo6Q",
+        "title": "¡Qué grande es el cine! — La mujer del cuadro (Parte 2)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 2)"
+      },
+      {
+        "ytId": "6a1gBUzRoWI",
+        "title": "¡Qué grande es el cine! — La mujer del cuadro (Parte 3)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 3)"
+      },
+      {
+        "ytId": "cFu4LO8znyM",
+        "title": "¡Qué grande es el cine! — La mujer del cuadro (Parte 4)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 4)"
+      },
+      {
+        "ytId": "1FBf8-GkK34",
+        "title": "¡Qué grande es el cine! — La mujer del cuadro (Parte 5)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 5)"
+      },
+      {
+        "ytId": "buX6iJQMmMo",
+        "title": "¡Qué grande es el cine! — La mujer del cuadro (Parte 6)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 6)"
+      },
+      {
+        "ytId": "foSdizpqU30",
+        "title": "¡Qué grande es el cine! — La mujer del cuadro (Parte 7)",
+        "description": "Qué grande es el cine: La mujer del cuadro (parte 7)"
+      },
+      {
+        "ytId": "QO_O8v5JEew",
+        "title": "Woman in the Window"
+      }
+    ]
+  }
+}

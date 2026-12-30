@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0050123",
+    "type": "movie",
+    "name": "Los amantes de Montparnasse",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wI3OgCslk1MGvnGstiuUyl6VWgc.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eWjNy2XHIPGcaKmAsjiCt2zSbWD.jpg",
+    "releaseInfo": "1958",
+    "description": "Montparnasse, el barrio bohemio de París, está lleno de artistas que aspiran a triunfar, aunque muy pocos lo consiguen. En 1919 vivía allí el pintor italiano Modigliani, que arrastraba una miserable y tormentosa existencia, ya que su arte no era comprendido y su único consuelo era el alcohol y las mujeres. Siempre enfermo y borracho, su vida se dividía entre una tabernera y una rica inglesa que le proporcionaba opio y pagaba sus facturas. Una mañana en la academia de dibujo, conoció a Jeanne, una joven burguesa, de la que enamoró inmediatamente. Decidido a emprender una nueva vida, le propuso que se fuera a vivir con él.",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0050123",
+    "trailers": [
+      {
+        "source": "xBwf0ggevPA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 1)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 1)"
+      },
+      {
+        "source": "HObZD4AA_TY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 2)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 2)"
+      },
+      {
+        "source": "5KTm5WJn774",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 3)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 3)"
+      },
+      {
+        "source": "8tBjs1FTlsI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 4)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 4)"
+      },
+      {
+        "source": "LJbbpqm0hQw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 5)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 5)"
+      },
+      {
+        "source": "WeZMhv4cO18",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 6)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 6)"
+      },
+      {
+        "source": "sbqW0NwuGg4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 7)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 7)"
+      },
+      {
+        "source": "xf5nKwdq3pg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Montparnasse 19 (1958) DEUTSCH TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xBwf0ggevPA",
+        "title": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 1)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 1)"
+      },
+      {
+        "ytId": "HObZD4AA_TY",
+        "title": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 2)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 2)"
+      },
+      {
+        "ytId": "5KTm5WJn774",
+        "title": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 3)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 3)"
+      },
+      {
+        "ytId": "8tBjs1FTlsI",
+        "title": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 4)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 4)"
+      },
+      {
+        "ytId": "LJbbpqm0hQw",
+        "title": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 5)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 5)"
+      },
+      {
+        "ytId": "WeZMhv4cO18",
+        "title": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 6)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 6)"
+      },
+      {
+        "ytId": "sbqW0NwuGg4",
+        "title": "¡Qué grande es el cine! — Los amantes de Montparnasse (Parte 7)",
+        "description": "Qué grande es el cine: Los amantes de Montparnasse (parte 7)"
+      },
+      {
+        "ytId": "xf5nKwdq3pg",
+        "title": "Montparnasse 19 (1958) DEUTSCH TRAILER"
+      }
+    ]
+  }
+}

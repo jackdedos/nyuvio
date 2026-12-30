@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "id": "tt0034587",
+    "type": "movie",
+    "name": "La mujer pantera",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cTCZwzbLnrkap7uG3gsZmOc7mNl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dAE4x4BgauvsRkErmLg1L05LNAV.jpg",
+    "releaseInfo": "1942",
+    "description": "Oliver conoce a Irena durante una visita al zoo, se enamoran y acaban contrayendo matrimonio. Durante el convite, una misteriosa mujer aparece y afirma ser pariente de Irena. Ella comienza desde entonces a comportarse de manera extraña. Por ello, Oliver solicita la ayuda del doctor Judd, un psiquiatra, mientras confía sus temores a Alice, una amiga. Los celos de Irena complicarán aún más la situación, poniendo en peligro la vida de Alice.",
+    "genres": [
+      "Misterio",
+      "Terror",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0034587",
+    "trailers": [
+      {
+        "source": "hw6JcowqwB0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer pantera (Parte 1)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 1)"
+      },
+      {
+        "source": "DVSqqZ2hiKY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer pantera (Parte 2)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 2)"
+      },
+      {
+        "source": "KyOFhf3wY2U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer pantera (Parte 3)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 3)"
+      },
+      {
+        "source": "Onzw677xshE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer pantera (Parte 4)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 4)"
+      },
+      {
+        "source": "OSNrayJ8Qjw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer pantera (Parte 5)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 5)"
+      },
+      {
+        "source": "Y16914DJF8k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer pantera (Parte 6)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 6)"
+      },
+      {
+        "source": "aRF6gbsvFPk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer pantera (Parte 7)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 7)"
+      },
+      {
+        "source": "oKTivtGoF_Y",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Irena on the Prowl"
+      },
+      {
+        "source": "rPQlYApqv2w",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Animals Know If Someone's Off"
+      },
+      {
+        "source": "BMwi9xnAbBU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Stalked"
+      },
+      {
+        "source": "y2ZP3lJmPEQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Cats In The Pool?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hw6JcowqwB0",
+        "title": "¡Qué grande es el cine! — La mujer pantera (Parte 1)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 1)"
+      },
+      {
+        "ytId": "DVSqqZ2hiKY",
+        "title": "¡Qué grande es el cine! — La mujer pantera (Parte 2)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 2)"
+      },
+      {
+        "ytId": "KyOFhf3wY2U",
+        "title": "¡Qué grande es el cine! — La mujer pantera (Parte 3)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 3)"
+      },
+      {
+        "ytId": "Onzw677xshE",
+        "title": "¡Qué grande es el cine! — La mujer pantera (Parte 4)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 4)"
+      },
+      {
+        "ytId": "OSNrayJ8Qjw",
+        "title": "¡Qué grande es el cine! — La mujer pantera (Parte 5)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 5)"
+      },
+      {
+        "ytId": "Y16914DJF8k",
+        "title": "¡Qué grande es el cine! — La mujer pantera (Parte 6)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 6)"
+      },
+      {
+        "ytId": "aRF6gbsvFPk",
+        "title": "¡Qué grande es el cine! — La mujer pantera (Parte 7)",
+        "description": "Qué grande es el cine: La mujer pantera (parte 7)"
+      },
+      {
+        "ytId": "oKTivtGoF_Y",
+        "title": "Irena on the Prowl"
+      },
+      {
+        "ytId": "rPQlYApqv2w",
+        "title": "Animals Know If Someone's Off"
+      },
+      {
+        "ytId": "BMwi9xnAbBU",
+        "title": "Stalked"
+      },
+      {
+        "ytId": "y2ZP3lJmPEQ",
+        "title": "Cats In The Pool?"
+      }
+    ]
+  }
+}

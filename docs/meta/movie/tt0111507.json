@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0111507",
+    "type": "movie",
+    "name": "Tres colores: Blanco",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tzcgmLKtNKlPeIQ5jf8juHqqmab.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/b1CVjSYinzm6tx1TGA7c75W8X9k.jpg",
+    "releaseInfo": "1994",
+    "description": "Karol ama profundamente a Dominique, pero el problema de impotencia sexual que sufre provoca el divorcio. Una serie de penurias se sucederán en la vida de Karol, que se verá obligado a volver a su Polonia natal y a intentar ganarse la vida como pueda.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0111507",
+    "trailers": [
+      {
+        "source": "lAcP5cRRP-w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 1)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 1)"
+      },
+      {
+        "source": "AeOaT-BvPcQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 2)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 2)"
+      },
+      {
+        "source": "j1dwF1ZCppo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 3)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 3)"
+      },
+      {
+        "source": "hupb9cQpnz8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 4)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 4)"
+      },
+      {
+        "source": "mr29z5Rsvzs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 5)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 5)"
+      },
+      {
+        "source": "eIxzAmYrkhA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 6)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 6)"
+      },
+      {
+        "source": "b9thDfTNtZI",
+        "type": "Clip",
+        "lang": "es",
+        "name": "TRES COLORES: BLANCO de Krzysztof Kieślowski - fragmento"
+      },
+      {
+        "source": "mfw46ZiSScw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Three Colors: White (1994) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "lAcP5cRRP-w",
+        "title": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 1)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 1)"
+      },
+      {
+        "ytId": "AeOaT-BvPcQ",
+        "title": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 2)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 2)"
+      },
+      {
+        "ytId": "j1dwF1ZCppo",
+        "title": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 3)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 3)"
+      },
+      {
+        "ytId": "hupb9cQpnz8",
+        "title": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 4)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 4)"
+      },
+      {
+        "ytId": "mr29z5Rsvzs",
+        "title": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 5)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 5)"
+      },
+      {
+        "ytId": "eIxzAmYrkhA",
+        "title": "¡Qué grande es el cine! — Tres colores: Blanco (Parte 6)",
+        "description": "Qué grande es el cine: Tres colores: Blanco (parte 6)"
+      },
+      {
+        "ytId": "b9thDfTNtZI",
+        "title": "TRES COLORES: BLANCO de Krzysztof Kieślowski - fragmento"
+      },
+      {
+        "ytId": "mfw46ZiSScw",
+        "title": "Three Colors: White (1994) - Trailer"
+      }
+    ]
+  }
+}

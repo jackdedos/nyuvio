@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0055320",
+    "type": "movie",
+    "name": "El empleo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gK3FME6INHTtGjaPLD9Us4e6vQk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/suP5OvMzfzEt0MHD61T1x2rk6xf.jpg",
+    "releaseInfo": "1961",
+    "description": "Il posto (El empleo, 1961) es una película italiana dirigida por Ermanno Olmi.​ El filme, rodado en blanco y negro, se basa en la tradición del neorrealismo italiano y explora muchas de las prácticas deshumanizadoras de las empresas comerciales, desde el punto de vista de un joven italiano de la época. La película, rodada en Milán, es en parte una sátira sobre el llamado \"milagro económico italiano\"  Presentada en el Festival Internacional de Cine de Venecia, ganó el Premio de la Crítica, granjeando fama internacional a Olmi en su segunda película como director. En 2001, el Festival de Cine de Bellaria (hasta el momento llamado Anteprimaannozero) celebró los cuarenta años de su estreno. La película también fue seleccionada entre las \"100 películas italianas dignas de conservarse\" (I 100 film italiani da salvare)",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0055320",
+    "trailers": [
+      {
+        "source": "vb7_5M1FY7k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El empleo (Parte 1)",
+        "description": "Qué grande es el cine: El empleo (parte 1)"
+      },
+      {
+        "source": "9qWeLQxa40w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El empleo (Parte 2)",
+        "description": "Qué grande es el cine: El empleo (parte 2)"
+      },
+      {
+        "source": "uw91iYZcQnU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El empleo (Parte 3)",
+        "description": "Qué grande es el cine: El empleo (parte 3)"
+      },
+      {
+        "source": "WYO_8G8SrXM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El empleo (Parte 4)",
+        "description": "Qué grande es el cine: El empleo (parte 4)"
+      },
+      {
+        "source": "BaCl7o8ah5k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El empleo (Parte 5)",
+        "description": "Qué grande es el cine: El empleo (parte 5)"
+      },
+      {
+        "source": "Pka-aaf9bSc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El empleo (Parte 6)",
+        "description": "Qué grande es el cine: El empleo (parte 6)"
+      },
+      {
+        "source": "FmSUGxTBWVM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El empleo (Parte 7)",
+        "description": "Qué grande es el cine: El empleo (parte 7)"
+      },
+      {
+        "source": "iYJwm4DlKU0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "il posto trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vb7_5M1FY7k",
+        "title": "¡Qué grande es el cine! — El empleo (Parte 1)",
+        "description": "Qué grande es el cine: El empleo (parte 1)"
+      },
+      {
+        "ytId": "9qWeLQxa40w",
+        "title": "¡Qué grande es el cine! — El empleo (Parte 2)",
+        "description": "Qué grande es el cine: El empleo (parte 2)"
+      },
+      {
+        "ytId": "uw91iYZcQnU",
+        "title": "¡Qué grande es el cine! — El empleo (Parte 3)",
+        "description": "Qué grande es el cine: El empleo (parte 3)"
+      },
+      {
+        "ytId": "WYO_8G8SrXM",
+        "title": "¡Qué grande es el cine! — El empleo (Parte 4)",
+        "description": "Qué grande es el cine: El empleo (parte 4)"
+      },
+      {
+        "ytId": "BaCl7o8ah5k",
+        "title": "¡Qué grande es el cine! — El empleo (Parte 5)",
+        "description": "Qué grande es el cine: El empleo (parte 5)"
+      },
+      {
+        "ytId": "Pka-aaf9bSc",
+        "title": "¡Qué grande es el cine! — El empleo (Parte 6)",
+        "description": "Qué grande es el cine: El empleo (parte 6)"
+      },
+      {
+        "ytId": "FmSUGxTBWVM",
+        "title": "¡Qué grande es el cine! — El empleo (Parte 7)",
+        "description": "Qué grande es el cine: El empleo (parte 7)"
+      },
+      {
+        "ytId": "iYJwm4DlKU0",
+        "title": "il posto trailer"
+      }
+    ]
+  }
+}

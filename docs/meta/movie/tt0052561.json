@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0052561",
+    "type": "movie",
+    "name": "Anatomía de un asesinato",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/2lHWDt5kQcd4yZ5yBPUuiEFYEXD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/xfEU7DOlQPwz8Y0TBhKmpETuNIc.jpg",
+    "releaseInfo": "1959",
+    "description": "Frederick Manion, un teniente del ejército, asesina fríamente al presunto violador de su mujer Laura. Tras su detención, se celebra el juicio. Su mujer contrata como abogado defensor a Paul Biegler, un honrado hombre de leyes. Durante el juicio se reflejarán todo tipo de emociones y pasiones, desde los celos a la rabia.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0052561",
+    "trailers": [
+      {
+        "source": "JK9DPjVBV18",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 1)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 1)"
+      },
+      {
+        "source": "-0rKIP0bal4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 2)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 2)"
+      },
+      {
+        "source": "LetQD5VjbWg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 3)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 3)"
+      },
+      {
+        "source": "N-r7R54-H8Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 4)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 4)"
+      },
+      {
+        "source": "KQ0lyKI8hEk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 5)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 5)"
+      },
+      {
+        "source": "VXvJVm3JbWs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 6)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 6)"
+      },
+      {
+        "source": "LwX8NiXv9Hw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "ANATOMY OF A MURDER [1959] - Official Trailer (HD)"
+      },
+      {
+        "source": "meHflk7RYkk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Anatomy of a Murder (1959) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "JK9DPjVBV18",
+        "title": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 1)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 1)"
+      },
+      {
+        "ytId": "-0rKIP0bal4",
+        "title": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 2)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 2)"
+      },
+      {
+        "ytId": "LetQD5VjbWg",
+        "title": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 3)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 3)"
+      },
+      {
+        "ytId": "N-r7R54-H8Q",
+        "title": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 4)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 4)"
+      },
+      {
+        "ytId": "KQ0lyKI8hEk",
+        "title": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 5)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 5)"
+      },
+      {
+        "ytId": "VXvJVm3JbWs",
+        "title": "¡Qué grande es el cine! — Anatomía de un asesinato (Parte 6)",
+        "description": "Qué grande es el cine: Anatomía de un asesinato (parte 6)"
+      },
+      {
+        "ytId": "LwX8NiXv9Hw",
+        "title": "ANATOMY OF A MURDER [1959] - Official Trailer (HD)"
+      },
+      {
+        "ytId": "meHflk7RYkk",
+        "title": "Anatomy of a Murder (1959) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

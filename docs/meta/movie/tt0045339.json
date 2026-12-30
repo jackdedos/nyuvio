@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0045339",
+    "type": "movie",
+    "name": "El mundo en sus manos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jURjcgVZI6bZV4OpHVPkU56rnPI.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tQ8jUKO1MRajTXE8Cu6rW5pydeo.jpg",
+    "releaseInfo": "1952",
+    "description": "1850. Jonathan Clark, el capitán de la goleta La peregrina de Salem, se enamora en San Francisco de la condesa rusa Marina Selanova, mientras recoge un valioso cargamento de pieles. Sin embargo, ella ha llegado a la ciudad para contraer un matrimonio concertado con el pérfido príncipe Semyon.",
+    "genres": [
+      "Aventura",
+      "Romance"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0045339",
+    "trailers": [
+      {
+        "source": "YZUlxCBwWLc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo en sus manos (Parte 1)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 1)"
+      },
+      {
+        "source": "bcOuSGb9N_4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo en sus manos (Parte 2)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 2)"
+      },
+      {
+        "source": "8K2A7l3mHcA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo en sus manos (Parte 3)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 3)"
+      },
+      {
+        "source": "CC-w-HMjJ0c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo en sus manos (Parte 4)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 4)"
+      },
+      {
+        "source": "0Tq-_eXgcWc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo en sus manos (Parte 5)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 5)"
+      },
+      {
+        "source": "vDJ0Sw-_0Mo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El mundo en sus manos (Parte 6)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 6)"
+      },
+      {
+        "source": "CAjwcJGFxsg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The World In His Arms ≣ 1952 ≣ Trailer"
+      },
+      {
+        "source": "r46Gs2npSSM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"The World In His Arms\" (El mundo en sus manos) - 1952 Trailer VO"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YZUlxCBwWLc",
+        "title": "¡Qué grande es el cine! — El mundo en sus manos (Parte 1)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 1)"
+      },
+      {
+        "ytId": "bcOuSGb9N_4",
+        "title": "¡Qué grande es el cine! — El mundo en sus manos (Parte 2)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 2)"
+      },
+      {
+        "ytId": "8K2A7l3mHcA",
+        "title": "¡Qué grande es el cine! — El mundo en sus manos (Parte 3)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 3)"
+      },
+      {
+        "ytId": "CC-w-HMjJ0c",
+        "title": "¡Qué grande es el cine! — El mundo en sus manos (Parte 4)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 4)"
+      },
+      {
+        "ytId": "0Tq-_eXgcWc",
+        "title": "¡Qué grande es el cine! — El mundo en sus manos (Parte 5)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 5)"
+      },
+      {
+        "ytId": "vDJ0Sw-_0Mo",
+        "title": "¡Qué grande es el cine! — El mundo en sus manos (Parte 6)",
+        "description": "Qué grande es el cine: El mundo en sus manos (parte 6)"
+      },
+      {
+        "ytId": "CAjwcJGFxsg",
+        "title": "The World In His Arms ≣ 1952 ≣ Trailer"
+      },
+      {
+        "ytId": "r46Gs2npSSM",
+        "title": "\"The World In His Arms\" (El mundo en sus manos) - 1952 Trailer VO"
+      }
+    ]
+  }
+}

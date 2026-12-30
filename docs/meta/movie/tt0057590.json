@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0057590",
+    "type": "movie",
+    "name": "Tom Jones",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jKlKNxu79GnQKJuHEJUloyzU4GQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cbHhPCdSdoMpjaLazz7gDS2WYpz.jpg",
+    "releaseInfo": "1963",
+    "description": "Basada en la novela homónima del escritor inglés Henry Fielding. Hijo ilegítimo de una pobre mujer que se vio obligada a abandonarlo poco después de nacer, Tom Jones (Albert Finney) fue adoptado y educado por el bondadoso señor Allworthy, en cuya casa creció feliz y despreocupadamente junto a Blifil, el sobrino de su protector. Con el tiempo, ambos se enamoraron de su encantadora vecina Sophie Western (Susannah York). Dominado por los celos, Blifil, el único heredero de la hacienda familiar, decidió expulsar a Tom de la casa.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Historia"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0057590",
+    "trailers": [
+      {
+        "source": "3FZF-WVfuxY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tom Jones (Parte 1)",
+        "description": "Qué grande es el cine: Tom Jones (parte 1)"
+      },
+      {
+        "source": "e7486CAwscc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tom Jones (Parte 2)",
+        "description": "Qué grande es el cine: Tom Jones (parte 2)"
+      },
+      {
+        "source": "FeJlfHfg0O8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tom Jones (Parte 3)",
+        "description": "Qué grande es el cine: Tom Jones (parte 3)"
+      },
+      {
+        "source": "y2j0nU2OEmo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tom Jones (Parte 4)",
+        "description": "Qué grande es el cine: Tom Jones (parte 4)"
+      },
+      {
+        "source": "t7V9Ek2WxZo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tom Jones (Parte 5)",
+        "description": "Qué grande es el cine: Tom Jones (parte 5)"
+      },
+      {
+        "source": "nKVUZEEvADA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tom Jones (Parte 6)",
+        "description": "Qué grande es el cine: Tom Jones (parte 6)"
+      },
+      {
+        "source": "1I4DEJyBrWQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tom Jones (Parte 7)",
+        "description": "Qué grande es el cine: Tom Jones (parte 7)"
+      },
+      {
+        "source": "C0DDuzX2bjM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Tom Jones Official Trailer #1 - Albert Finney Movie (1963) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3FZF-WVfuxY",
+        "title": "¡Qué grande es el cine! — Tom Jones (Parte 1)",
+        "description": "Qué grande es el cine: Tom Jones (parte 1)"
+      },
+      {
+        "ytId": "e7486CAwscc",
+        "title": "¡Qué grande es el cine! — Tom Jones (Parte 2)",
+        "description": "Qué grande es el cine: Tom Jones (parte 2)"
+      },
+      {
+        "ytId": "FeJlfHfg0O8",
+        "title": "¡Qué grande es el cine! — Tom Jones (Parte 3)",
+        "description": "Qué grande es el cine: Tom Jones (parte 3)"
+      },
+      {
+        "ytId": "y2j0nU2OEmo",
+        "title": "¡Qué grande es el cine! — Tom Jones (Parte 4)",
+        "description": "Qué grande es el cine: Tom Jones (parte 4)"
+      },
+      {
+        "ytId": "t7V9Ek2WxZo",
+        "title": "¡Qué grande es el cine! — Tom Jones (Parte 5)",
+        "description": "Qué grande es el cine: Tom Jones (parte 5)"
+      },
+      {
+        "ytId": "nKVUZEEvADA",
+        "title": "¡Qué grande es el cine! — Tom Jones (Parte 6)",
+        "description": "Qué grande es el cine: Tom Jones (parte 6)"
+      },
+      {
+        "ytId": "1I4DEJyBrWQ",
+        "title": "¡Qué grande es el cine! — Tom Jones (Parte 7)",
+        "description": "Qué grande es el cine: Tom Jones (parte 7)"
+      },
+      {
+        "ytId": "C0DDuzX2bjM",
+        "title": "Tom Jones Official Trailer #1 - Albert Finney Movie (1963) HD"
+      }
+    ]
+  }
+}

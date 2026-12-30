@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0105017",
+    "type": "movie",
+    "name": "¡Qué ruina de función!",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ihytTYhtkKzMEXacuYCmdQMJNd9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3TgABPPQ6YYdUCvr6AZZunucrxX.jpg",
+    "releaseInfo": "1992",
+    "description": "Lloyd Fellow dirige a un grupo teatral se las ve y las desea para representar una función que está peligrando a causa de los conflictos personales surgidos entre sus heterogéneos y excéntricos actores y actrices.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0105017",
+    "trailers": [
+      {
+        "source": "3H7k0D9Ctqg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 1)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 1)"
+      },
+      {
+        "source": "7WS1P2yOm2g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 2)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 2)"
+      },
+      {
+        "source": "Ox6EcZlmngQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 3)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 3)"
+      },
+      {
+        "source": "ivpyCXQNvRc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 4)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 4)"
+      },
+      {
+        "source": "VpImLBe1Y5Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 5)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 5)"
+      },
+      {
+        "source": "ZQ4enBj--IY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 6)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 6)"
+      },
+      {
+        "source": "lTxWART5SNA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 7)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 7)"
+      },
+      {
+        "source": "lgeKkMTsdeg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Noises Off (1992) 35mm film trailer, flat hard matte, 3040x1888"
+      },
+      {
+        "source": "gHQZPtseP8E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1992 - TV Trailer for 'Noises Off' with Christopher Reeve"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3H7k0D9Ctqg",
+        "title": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 1)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 1)"
+      },
+      {
+        "ytId": "7WS1P2yOm2g",
+        "title": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 2)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 2)"
+      },
+      {
+        "ytId": "Ox6EcZlmngQ",
+        "title": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 3)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 3)"
+      },
+      {
+        "ytId": "ivpyCXQNvRc",
+        "title": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 4)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 4)"
+      },
+      {
+        "ytId": "VpImLBe1Y5Y",
+        "title": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 5)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 5)"
+      },
+      {
+        "ytId": "ZQ4enBj--IY",
+        "title": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 6)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 6)"
+      },
+      {
+        "ytId": "lTxWART5SNA",
+        "title": "¡Qué grande es el cine! — ¡Qué ruina de función! (Parte 7)",
+        "description": "Qué grande es el cine: Qué ruina de función (parte 7)"
+      },
+      {
+        "ytId": "lgeKkMTsdeg",
+        "title": "Noises Off (1992) 35mm film trailer, flat hard matte, 3040x1888"
+      },
+      {
+        "ytId": "gHQZPtseP8E",
+        "title": "1992 - TV Trailer for 'Noises Off' with Christopher Reeve"
+      }
+    ]
+  }
+}

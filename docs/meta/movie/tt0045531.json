@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "id": "tt0045531",
+    "type": "movie",
+    "name": "Vuelta a la vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5AR5DeoRIDduLOJBEfyQNhn7bM0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3MC9jXMUEPoGud02jSBpxN6z039.jpg",
+    "releaseInfo": "1953",
+    "description": "Frank y Paul, dos siniestros buscavidas, han asesinado un esquimal para robarle los planos de una mina de oro y de paso a su perro.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Western"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0045531",
+    "trailers": [
+      {
+        "source": "WKXrl6ugv-I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vuelta a la vida (Parte 1)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 1)"
+      },
+      {
+        "source": "A92Ew5Adr8I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vuelta a la vida (Parte 2)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 2)"
+      },
+      {
+        "source": "ZMTLRgkGPt4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vuelta a la vida (Parte 3)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 3)"
+      },
+      {
+        "source": "RZ0I4Fx2KpU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vuelta a la vida (Parte 4)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 4)"
+      },
+      {
+        "source": "qpqmezdZg1A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vuelta a la vida (Parte 5)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 5)"
+      },
+      {
+        "source": "m_iWuJ71opw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vuelta a la vida (Parte 6)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 6)"
+      },
+      {
+        "source": "DXzmd454hLg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vuelta a la vida (Parte 7)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 7)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WKXrl6ugv-I",
+        "title": "¡Qué grande es el cine! — Vuelta a la vida (Parte 1)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 1)"
+      },
+      {
+        "ytId": "A92Ew5Adr8I",
+        "title": "¡Qué grande es el cine! — Vuelta a la vida (Parte 2)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 2)"
+      },
+      {
+        "ytId": "ZMTLRgkGPt4",
+        "title": "¡Qué grande es el cine! — Vuelta a la vida (Parte 3)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 3)"
+      },
+      {
+        "ytId": "RZ0I4Fx2KpU",
+        "title": "¡Qué grande es el cine! — Vuelta a la vida (Parte 4)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 4)"
+      },
+      {
+        "ytId": "qpqmezdZg1A",
+        "title": "¡Qué grande es el cine! — Vuelta a la vida (Parte 5)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 5)"
+      },
+      {
+        "ytId": "m_iWuJ71opw",
+        "title": "¡Qué grande es el cine! — Vuelta a la vida (Parte 6)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 6)"
+      },
+      {
+        "ytId": "DXzmd454hLg",
+        "title": "¡Qué grande es el cine! — Vuelta a la vida (Parte 7)",
+        "description": "Qué grande es el cine: Vuelta a la vida (parte 7)"
+      }
+    ]
+  }
+}

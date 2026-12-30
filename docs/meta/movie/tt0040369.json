@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt0040369",
+    "type": "movie",
+    "name": "Fort Apache",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cYzS9G8zrrm5NjONCuuxbTzDYsk.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lJyDK0shCLOVa7OZQrcYkM9MKmq.jpg",
+    "releaseInfo": "1948",
+    "description": "Owen Thursday, general durante la Guerra civil (1861-1865) y recientemente degradado, llega a Fort Apache como teniente coronel acompañado de su bella hija Philadelphia para hacerse cargo del mando. Fort Apache, situado en medio del desierto, es un puesto militar fronterizo y sus soldados estan curtidos en las luchas contra los apaches mescaleros.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0040369",
+    "trailers": [
+      {
+        "source": "_wHvtvBqYHw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Apache (Parte 1)",
+        "description": "Qué grande es el cine: Fort Apache (parte 1)"
+      },
+      {
+        "source": "z0nLeHLcdeo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Apache (Parte 2)",
+        "description": "Qué grande es el cine: Fort Apache (parte 2)"
+      },
+      {
+        "source": "2nWDoeScoIc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Apache (Parte 3)",
+        "description": "Qué grande es el cine: Fort Apache (parte 3)"
+      },
+      {
+        "source": "qltSq6JdCuU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Apache (Parte 4)",
+        "description": "Qué grande es el cine: Fort Apache (parte 4)"
+      },
+      {
+        "source": "e_YyNFSjYNM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Apache (Parte 5)",
+        "description": "Qué grande es el cine: Fort Apache (parte 5)"
+      },
+      {
+        "source": "2swi208RJqc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Apache (Parte 6)",
+        "description": "Qué grande es el cine: Fort Apache (parte 6)"
+      },
+      {
+        "source": "04nqVz9qF-I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fort Apache (Parte 7)",
+        "description": "Qué grande es el cine: Fort Apache (parte 7)"
+      },
+      {
+        "source": "887kL8RpP-4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Fort Apache"
+      },
+      {
+        "source": "271vWDO2N_M",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Thursday's Charge Into an Apache Ambush"
+      },
+      {
+        "source": "wPKEHegz7h4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Escape from Diablo's Band"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_wHvtvBqYHw",
+        "title": "¡Qué grande es el cine! — Fort Apache (Parte 1)",
+        "description": "Qué grande es el cine: Fort Apache (parte 1)"
+      },
+      {
+        "ytId": "z0nLeHLcdeo",
+        "title": "¡Qué grande es el cine! — Fort Apache (Parte 2)",
+        "description": "Qué grande es el cine: Fort Apache (parte 2)"
+      },
+      {
+        "ytId": "2nWDoeScoIc",
+        "title": "¡Qué grande es el cine! — Fort Apache (Parte 3)",
+        "description": "Qué grande es el cine: Fort Apache (parte 3)"
+      },
+      {
+        "ytId": "qltSq6JdCuU",
+        "title": "¡Qué grande es el cine! — Fort Apache (Parte 4)",
+        "description": "Qué grande es el cine: Fort Apache (parte 4)"
+      },
+      {
+        "ytId": "e_YyNFSjYNM",
+        "title": "¡Qué grande es el cine! — Fort Apache (Parte 5)",
+        "description": "Qué grande es el cine: Fort Apache (parte 5)"
+      },
+      {
+        "ytId": "2swi208RJqc",
+        "title": "¡Qué grande es el cine! — Fort Apache (Parte 6)",
+        "description": "Qué grande es el cine: Fort Apache (parte 6)"
+      },
+      {
+        "ytId": "04nqVz9qF-I",
+        "title": "¡Qué grande es el cine! — Fort Apache (Parte 7)",
+        "description": "Qué grande es el cine: Fort Apache (parte 7)"
+      },
+      {
+        "ytId": "887kL8RpP-4",
+        "title": "Fort Apache"
+      },
+      {
+        "ytId": "271vWDO2N_M",
+        "title": "Thursday's Charge Into an Apache Ambush"
+      },
+      {
+        "ytId": "wPKEHegz7h4",
+        "title": "Escape from Diablo's Band"
+      }
+    ]
+  }
+}

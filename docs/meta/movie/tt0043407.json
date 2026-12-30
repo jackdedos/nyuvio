@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tt0043407",
+    "type": "movie",
+    "name": "Cielo negro",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8KTMFLIntrg23ltPhT2IxnssSqw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dTlc7FkqnbBEdC3diIWF0xBHfeJ.jpg",
+    "releaseInfo": "1951",
+    "description": "Emilia trabaja en una boutique de moda y cuando su novio le invita a la verbena, ella decide robar un vestido de la tienda para lucirlo en tal evento. Pero los dueños, al percatarse del hurto, la despiden.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0043407",
+    "trailers": [
+      {
+        "source": "vVxoRQKrjXI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cielo negro",
+        "description": "Que grande es el cine - Cielo negro (1951)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vVxoRQKrjXI",
+        "title": "¡Qué grande es el cine! — Cielo negro",
+        "description": "Que grande es el cine - Cielo negro (1951)"
+      }
+    ]
+  }
+}

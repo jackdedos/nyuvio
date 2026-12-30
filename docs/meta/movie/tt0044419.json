@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0044419",
+    "type": "movie",
+    "name": "Río de sangre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/fFNzPlSe4mIvnXaTEvNQwVzYv1j.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7mVxlq9ln4USELWdbmulSprVMAa.jpg",
+    "releaseInfo": "1952",
+    "description": "Jim y Boone son dos exploradores que participan en una expedición por el río Missouri cuyo fin es establecer un asentamiento en territorio indio. Les acompañan un comerciante de pieles, una guía india y un indio que ha renegado de su tribu. A los peligros de la expedición se sumará la tensión que se establece entre los hombres debido a la belleza de la mujer.",
+    "genres": [
+      "Aventura",
+      "Western",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0044419",
+    "trailers": [
+      {
+        "source": "bnQlp6carCI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río de sangre (Parte 1)",
+        "description": "Qué grande es el cine: Río de sangre (parte 1)"
+      },
+      {
+        "source": "P2JQHBYdEnk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río de sangre (Parte 2)",
+        "description": "Qué grande es el cine: Río de sangre (parte 2)"
+      },
+      {
+        "source": "lVHLcAxsLEg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río de sangre (Parte 3)",
+        "description": "Qué grande es el cine: Río de sangre (parte 3)"
+      },
+      {
+        "source": "oDsApg64I8Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río de sangre (Parte 4)",
+        "description": "Qué grande es el cine: Río de sangre (parte 4)"
+      },
+      {
+        "source": "xOTesxbJvMY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río de sangre (Parte 5)",
+        "description": "Qué grande es el cine: Río de sangre (parte 5)"
+      },
+      {
+        "source": "Z3JToCvelQQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Río de sangre (Parte 6)",
+        "description": "Qué grande es el cine: Río de sangre (parte 6)"
+      },
+      {
+        "source": "LepAacvaEO4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Big Sky 1952 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "bnQlp6carCI",
+        "title": "¡Qué grande es el cine! — Río de sangre (Parte 1)",
+        "description": "Qué grande es el cine: Río de sangre (parte 1)"
+      },
+      {
+        "ytId": "P2JQHBYdEnk",
+        "title": "¡Qué grande es el cine! — Río de sangre (Parte 2)",
+        "description": "Qué grande es el cine: Río de sangre (parte 2)"
+      },
+      {
+        "ytId": "lVHLcAxsLEg",
+        "title": "¡Qué grande es el cine! — Río de sangre (Parte 3)",
+        "description": "Qué grande es el cine: Río de sangre (parte 3)"
+      },
+      {
+        "ytId": "oDsApg64I8Y",
+        "title": "¡Qué grande es el cine! — Río de sangre (Parte 4)",
+        "description": "Qué grande es el cine: Río de sangre (parte 4)"
+      },
+      {
+        "ytId": "xOTesxbJvMY",
+        "title": "¡Qué grande es el cine! — Río de sangre (Parte 5)",
+        "description": "Qué grande es el cine: Río de sangre (parte 5)"
+      },
+      {
+        "ytId": "Z3JToCvelQQ",
+        "title": "¡Qué grande es el cine! — Río de sangre (Parte 6)",
+        "description": "Qué grande es el cine: Río de sangre (parte 6)"
+      },
+      {
+        "ytId": "LepAacvaEO4",
+        "title": "The Big Sky 1952 Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0033373",
+    "type": "movie",
+    "name": "Bola de fuego",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sZ342GhrdDejW5Ry1ixg480d1wO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eVzQFWYICGBql9cfss1WKn0CxZK.jpg",
+    "releaseInfo": "1941",
+    "description": "Gracias a la donación de un cuarto de millón de dólares, un grupo de profesores estrafalarios, todos solteros salvo uno que es viudo, trabajan en la elaboración de una enciclopedia del saber humano. Cuando el trabajo se encuentra ya en una fase bastante avanzada, la visita sorpresa de una bailarina de cabaret les hace replantearse su labor, pues caen en la cuenta de que viven de espaldas al mundo.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0033373",
+    "trailers": [
+      {
+        "source": "5_ZZyXpBSkQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bola de fuego (Parte 1)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 1)"
+      },
+      {
+        "source": "Cq9Luqy0oyA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bola de fuego (Parte 2)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 2)"
+      },
+      {
+        "source": "TTICC2-6Pvk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bola de fuego (Parte 3)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 3)"
+      },
+      {
+        "source": "NiWodcItKrE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bola de fuego (Parte 4)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 4)"
+      },
+      {
+        "source": "f8UP_IXcrr0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bola de fuego (Parte 5)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 5)"
+      },
+      {
+        "source": "wTR1niKRXI0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bola de fuego (Parte 6)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 6)"
+      },
+      {
+        "source": "74cN0TJdjPM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ball of Fire (1941) Official Trailer - Barbara Stanwyck Movie"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5_ZZyXpBSkQ",
+        "title": "¡Qué grande es el cine! — Bola de fuego (Parte 1)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 1)"
+      },
+      {
+        "ytId": "Cq9Luqy0oyA",
+        "title": "¡Qué grande es el cine! — Bola de fuego (Parte 2)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 2)"
+      },
+      {
+        "ytId": "TTICC2-6Pvk",
+        "title": "¡Qué grande es el cine! — Bola de fuego (Parte 3)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 3)"
+      },
+      {
+        "ytId": "NiWodcItKrE",
+        "title": "¡Qué grande es el cine! — Bola de fuego (Parte 4)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 4)"
+      },
+      {
+        "ytId": "f8UP_IXcrr0",
+        "title": "¡Qué grande es el cine! — Bola de fuego (Parte 5)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 5)"
+      },
+      {
+        "ytId": "wTR1niKRXI0",
+        "title": "¡Qué grande es el cine! — Bola de fuego (Parte 6)",
+        "description": "Qué grande es el cine: Bola de fuego (parte 6)"
+      },
+      {
+        "ytId": "74cN0TJdjPM",
+        "title": "Ball of Fire (1941) Official Trailer - Barbara Stanwyck Movie"
+      }
+    ]
+  }
+}

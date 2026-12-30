@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0077289",
+    "type": "movie",
+    "name": "California Suite",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xhQwZDVEAzmm1akd3oCbVos6vR4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/blEloSAWpCRamzP0ezJaeSYCc2m.jpg",
+    "releaseInfo": "1978",
+    "description": "Cinco parejas que han ido a Los Ángeles por diversos motivos se alojan en un famoso hotel, en el que vivirán curiosas experiencias.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0077289",
+    "trailers": [
+      {
+        "source": "gBcO3MGpggM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California Suite (Parte 1)",
+        "description": "Qué grande es el cine: California suite (parte 1)"
+      },
+      {
+        "source": "5517Od5RDbg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California Suite (Parte 2)",
+        "description": "Qué grande es el cine: California suite (parte 2)"
+      },
+      {
+        "source": "G3ftfdqB1a4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California Suite (Parte 3)",
+        "description": "Qué grande es el cine: California suite (parte 3)"
+      },
+      {
+        "source": "s959MUBKlvI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California Suite (Parte 4)",
+        "description": "Qué grande es el cine: California suite (parte 4)"
+      },
+      {
+        "source": "xNie-cdDW78",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California Suite (Parte 5)",
+        "description": "Qué grande es el cine: California suite (parte 5)"
+      },
+      {
+        "source": "UZ0TnYNFpok",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — California Suite (Parte 6)",
+        "description": "Qué grande es el cine: California suite (parte 6)"
+      },
+      {
+        "source": "-JB1S3hGhdM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "California Suite (1978) 35mm film trailer, flat open matte 4K"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gBcO3MGpggM",
+        "title": "¡Qué grande es el cine! — California Suite (Parte 1)",
+        "description": "Qué grande es el cine: California suite (parte 1)"
+      },
+      {
+        "ytId": "5517Od5RDbg",
+        "title": "¡Qué grande es el cine! — California Suite (Parte 2)",
+        "description": "Qué grande es el cine: California suite (parte 2)"
+      },
+      {
+        "ytId": "G3ftfdqB1a4",
+        "title": "¡Qué grande es el cine! — California Suite (Parte 3)",
+        "description": "Qué grande es el cine: California suite (parte 3)"
+      },
+      {
+        "ytId": "s959MUBKlvI",
+        "title": "¡Qué grande es el cine! — California Suite (Parte 4)",
+        "description": "Qué grande es el cine: California suite (parte 4)"
+      },
+      {
+        "ytId": "xNie-cdDW78",
+        "title": "¡Qué grande es el cine! — California Suite (Parte 5)",
+        "description": "Qué grande es el cine: California suite (parte 5)"
+      },
+      {
+        "ytId": "UZ0TnYNFpok",
+        "title": "¡Qué grande es el cine! — California Suite (Parte 6)",
+        "description": "Qué grande es el cine: California suite (parte 6)"
+      },
+      {
+        "ytId": "-JB1S3hGhdM",
+        "title": "California Suite (1978) 35mm film trailer, flat open matte 4K"
+      }
+    ]
+  }
+}

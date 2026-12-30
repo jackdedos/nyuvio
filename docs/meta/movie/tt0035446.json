@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0035446",
+    "type": "movie",
+    "name": "Ser o no ser",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/p0bk9raiEpR2Qm0nE9kk3F3YO7v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/28vvMlh490bxipmhkbYTQissiof.jpg",
+    "releaseInfo": "1942",
+    "description": "Las tropas de Hitler invaden Varsovia. En la ciudad, una compañía de teatro que iba a representar una obra, se ve obligada a sustituirla por Hamlet. Mientras, la esposa del actor principal empieza a flirtear con un apuesto oficial.",
+    "genres": [
+      "Comedia",
+      "Bélica",
+      "Romance"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0035446",
+    "trailers": [
+      {
+        "source": "Jb35bxUWl8Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ser o no ser (Parte 1)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 1)"
+      },
+      {
+        "source": "dkh3sUQVz7Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ser o no ser (Parte 2)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 2)"
+      },
+      {
+        "source": "3RPwVQjNlKg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ser o no ser (Parte 3)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 3)"
+      },
+      {
+        "source": "tVIRkuKOtyc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ser o no ser (Parte 4)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 4)"
+      },
+      {
+        "source": "ue5Y8E_mzaU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ser o no ser (Parte 5)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 5)"
+      },
+      {
+        "source": "QWkBhLCc0Iw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ser o no ser (Parte 6)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 6)"
+      },
+      {
+        "source": "Y2QwdLT03zI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New 4K Trailer"
+      },
+      {
+        "source": "DM4PxOf3OxY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "To Be or Not To Be (1942) «Tráiler Original» Ernst Lubitsch"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Jb35bxUWl8Q",
+        "title": "¡Qué grande es el cine! — Ser o no ser (Parte 1)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 1)"
+      },
+      {
+        "ytId": "dkh3sUQVz7Y",
+        "title": "¡Qué grande es el cine! — Ser o no ser (Parte 2)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 2)"
+      },
+      {
+        "ytId": "3RPwVQjNlKg",
+        "title": "¡Qué grande es el cine! — Ser o no ser (Parte 3)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 3)"
+      },
+      {
+        "ytId": "tVIRkuKOtyc",
+        "title": "¡Qué grande es el cine! — Ser o no ser (Parte 4)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 4)"
+      },
+      {
+        "ytId": "ue5Y8E_mzaU",
+        "title": "¡Qué grande es el cine! — Ser o no ser (Parte 5)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 5)"
+      },
+      {
+        "ytId": "QWkBhLCc0Iw",
+        "title": "¡Qué grande es el cine! — Ser o no ser (Parte 6)",
+        "description": "Qué grande es el cine: Ser o no ser (parte 6)"
+      },
+      {
+        "ytId": "Y2QwdLT03zI",
+        "title": "New 4K Trailer"
+      },
+      {
+        "ytId": "DM4PxOf3OxY",
+        "title": "To Be or Not To Be (1942) «Tráiler Original» Ernst Lubitsch"
+      }
+    ]
+  }
+}

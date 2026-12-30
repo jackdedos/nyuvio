@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "id": "tt0046911",
+    "type": "movie",
+    "name": "Las diabólicas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eX2SM3UECXJgrGknXHdYS2veReS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rcEUuRtr0dFL078bNeXL8pQqrMK.jpg",
+    "releaseInfo": "1955",
+    "description": "El director de un colegio, el señor Delasalle, convive con su esposa y su amante, la profesora Horner. Pero las dos mujeres, cansadas de sufrir la constante tiranía y malos tratos del hombre que comparten, deciden que esa situación no puede continuar.",
+    "genres": [
+      "Suspense",
+      "Misterio"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0046911",
+    "trailers": [
+      {
+        "source": "Vku3NfyyzQ4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las diabólicas (Parte 1)",
+        "description": "Qué grande es el cine: Las diábolicas (parte 1)"
+      },
+      {
+        "source": "0pmnaT5qK2g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las diabólicas (Parte 2)",
+        "description": "Qué grande es el cine: Las diábolicas (parte 2)"
+      },
+      {
+        "source": "xeA50r_wDvc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las diabólicas (Parte 3)",
+        "description": "Qué grande es el cine: Las diábolicas (parte 3)"
+      },
+      {
+        "source": "Nf355dVmDtY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las diabólicas (Parte 5)",
+        "description": "Qué grande es el cine: Las diabólicas (parte 5)"
+      },
+      {
+        "source": "ENxS0X2wii0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las diabólicas (Parte 6)",
+        "description": "Qué grande es el cine: Las diabólicas (parte 6)"
+      },
+      {
+        "source": "BzbGtjtfZwA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "DIABOLIQUE Trailer (1955) - The Criterion Collection"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Vku3NfyyzQ4",
+        "title": "¡Qué grande es el cine! — Las diabólicas (Parte 1)",
+        "description": "Qué grande es el cine: Las diábolicas (parte 1)"
+      },
+      {
+        "ytId": "0pmnaT5qK2g",
+        "title": "¡Qué grande es el cine! — Las diabólicas (Parte 2)",
+        "description": "Qué grande es el cine: Las diábolicas (parte 2)"
+      },
+      {
+        "ytId": "xeA50r_wDvc",
+        "title": "¡Qué grande es el cine! — Las diabólicas (Parte 3)",
+        "description": "Qué grande es el cine: Las diábolicas (parte 3)"
+      },
+      {
+        "ytId": "Nf355dVmDtY",
+        "title": "¡Qué grande es el cine! — Las diabólicas (Parte 5)",
+        "description": "Qué grande es el cine: Las diabólicas (parte 5)"
+      },
+      {
+        "ytId": "ENxS0X2wii0",
+        "title": "¡Qué grande es el cine! — Las diabólicas (Parte 6)",
+        "description": "Qué grande es el cine: Las diabólicas (parte 6)"
+      },
+      {
+        "ytId": "BzbGtjtfZwA",
+        "title": "DIABOLIQUE Trailer (1955) - The Criterion Collection"
+      }
+    ]
+  }
+}

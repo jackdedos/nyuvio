@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0035211",
+    "type": "movie",
+    "name": "El orgullo de los Yanquis",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qVpnzTYZg42LG5QuqNpRDi1Tl40.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bd57iZNhXjX4Olm22XqXHondbBL.jpg",
+    "releaseInfo": "1942",
+    "description": "Biopic de Lou Gehrig, un legendario jugador profesional de béisbol norteamericano, al que, después de jugar durante muchos años sin perderse ni un solo partido, le diagnosticaron de repente una misteriosa enfermedad",
+    "genres": [
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0035211",
+    "trailers": [
+      {
+        "source": "MNQziUzKmwA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 1)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 1)"
+      },
+      {
+        "source": "aOA00tTR-I8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 2)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 2)"
+      },
+      {
+        "source": "IqGys4aWmk0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 3)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 3)"
+      },
+      {
+        "source": "AUU2B3SOl9s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 4)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 4)"
+      },
+      {
+        "source": "hWBD-09lYCs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 5)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 5)"
+      },
+      {
+        "source": "B36LwaMzMfI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 6)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 6)"
+      },
+      {
+        "source": "_MTa5_ssev4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 7)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 7)"
+      },
+      {
+        "source": "oT2Gs2KbI_k",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pride of the Yankees (1942) Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MNQziUzKmwA",
+        "title": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 1)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 1)"
+      },
+      {
+        "ytId": "aOA00tTR-I8",
+        "title": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 2)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 2)"
+      },
+      {
+        "ytId": "IqGys4aWmk0",
+        "title": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 3)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 3)"
+      },
+      {
+        "ytId": "AUU2B3SOl9s",
+        "title": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 4)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 4)"
+      },
+      {
+        "ytId": "hWBD-09lYCs",
+        "title": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 5)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 5)"
+      },
+      {
+        "ytId": "B36LwaMzMfI",
+        "title": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 6)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 6)"
+      },
+      {
+        "ytId": "_MTa5_ssev4",
+        "title": "¡Qué grande es el cine! — El orgullo de los Yanquis (Parte 7)",
+        "description": "Qué grande es el cine: El orgullo de los Yanquis (parte 7)"
+      },
+      {
+        "ytId": "oT2Gs2KbI_k",
+        "title": "Pride of the Yankees (1942) Original Trailer"
+      }
+    ]
+  }
+}

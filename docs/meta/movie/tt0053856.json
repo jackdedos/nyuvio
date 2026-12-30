@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0053856",
+    "type": "movie",
+    "name": "El general de la Rovere",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/cQc1g3dKNH08mPQnKP564rk8vaG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uRMjUzSuVfbzuZkenEV9DkHxOR.jpg",
+    "releaseInfo": "1959",
+    "description": "En 1943, los aliados ya han desembarcado en el Sur de Italia, pero el Norte sigue bajo dominio fascista gracias a la ocupación alemana. En la Génova de 1943, Bertone, un estafador con grandes dotes teatrales, es arrestado por los nazis y obligado a hacerse pasar por un militar antifascista, el general della Rovere. Su misión será identificar a los jefes de la Resistencia, pero acaba tomándose su papel demasiado en serio.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0053856",
+    "trailers": [
+      {
+        "source": "a6yesIgCoSk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El general de la Rovere (Parte 1)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 1)"
+      },
+      {
+        "source": "d6DeHD7fjp4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El general de la Rovere (Parte 2)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 2)"
+      },
+      {
+        "source": "83VdCOGkv_8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El general de la Rovere (Parte 3)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 3)"
+      },
+      {
+        "source": "5GaLdVup8BA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El general de la Rovere (Parte 4)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 4)"
+      },
+      {
+        "source": "w8xzIAIb2LQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El general de la Rovere (Parte 5)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 5)"
+      },
+      {
+        "source": "z2ahKETcICQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El general de la Rovere (Parte 6)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 6)"
+      },
+      {
+        "source": "E6yrmhGGL5Y",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Il Generale Della Rovere (1959) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "a6yesIgCoSk",
+        "title": "¡Qué grande es el cine! — El general de la Rovere (Parte 1)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 1)"
+      },
+      {
+        "ytId": "d6DeHD7fjp4",
+        "title": "¡Qué grande es el cine! — El general de la Rovere (Parte 2)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 2)"
+      },
+      {
+        "ytId": "83VdCOGkv_8",
+        "title": "¡Qué grande es el cine! — El general de la Rovere (Parte 3)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 3)"
+      },
+      {
+        "ytId": "5GaLdVup8BA",
+        "title": "¡Qué grande es el cine! — El general de la Rovere (Parte 4)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 4)"
+      },
+      {
+        "ytId": "w8xzIAIb2LQ",
+        "title": "¡Qué grande es el cine! — El general de la Rovere (Parte 5)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 5)"
+      },
+      {
+        "ytId": "z2ahKETcICQ",
+        "title": "¡Qué grande es el cine! — El general de la Rovere (Parte 6)",
+        "description": "Qué grande es el cine: El general de la Rovere (parte 6)"
+      },
+      {
+        "ytId": "E6yrmhGGL5Y",
+        "title": "Il Generale Della Rovere (1959) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

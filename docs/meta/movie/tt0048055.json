@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0048055",
+    "type": "movie",
+    "name": "Tierras lejanas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vuxZV8yrnGpk8VYilI1KNXWp0vZ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h3DSOIqy1g5FTQ5InD7W2Y5fvBB.jpg",
+    "releaseInfo": "1954",
+    "description": "En 1896, Jeff, un solitario aventurero de oscuro pasado, se dedica al lucrativo negocio de surtir de carne de vacuno los asentamientos de buscadores de oro del Yukon, en Alaska.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0048055",
+    "trailers": [
+      {
+        "source": "GsuZy4ZEWEo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras lejanas (Parte 1)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 1)"
+      },
+      {
+        "source": "dXdqLyKu9s8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras lejanas (Parte 2)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 2)"
+      },
+      {
+        "source": "9RGYBYVnypo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras lejanas (Parte 3)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 3)"
+      },
+      {
+        "source": "lH7ZDnyCvJk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras lejanas (Parte 4)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 4)"
+      },
+      {
+        "source": "1gmiGR7pJlA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras lejanas (Parte 5)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 5)"
+      },
+      {
+        "source": "j2yxPM12MYU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras lejanas (Parte 6)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 6)"
+      },
+      {
+        "source": "6w6CMEdaHtc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Tierras lejanas (Parte 7)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 7)"
+      },
+      {
+        "source": "gHNo7dRDomw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Far Country (1954) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GsuZy4ZEWEo",
+        "title": "¡Qué grande es el cine! — Tierras lejanas (Parte 1)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 1)"
+      },
+      {
+        "ytId": "dXdqLyKu9s8",
+        "title": "¡Qué grande es el cine! — Tierras lejanas (Parte 2)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 2)"
+      },
+      {
+        "ytId": "9RGYBYVnypo",
+        "title": "¡Qué grande es el cine! — Tierras lejanas (Parte 3)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 3)"
+      },
+      {
+        "ytId": "lH7ZDnyCvJk",
+        "title": "¡Qué grande es el cine! — Tierras lejanas (Parte 4)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 4)"
+      },
+      {
+        "ytId": "1gmiGR7pJlA",
+        "title": "¡Qué grande es el cine! — Tierras lejanas (Parte 5)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 5)"
+      },
+      {
+        "ytId": "j2yxPM12MYU",
+        "title": "¡Qué grande es el cine! — Tierras lejanas (Parte 6)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 6)"
+      },
+      {
+        "ytId": "6w6CMEdaHtc",
+        "title": "¡Qué grande es el cine! — Tierras lejanas (Parte 7)",
+        "description": "Qué grande es el cine: Tierras lejanas (parte 7)"
+      },
+      {
+        "ytId": "gHNo7dRDomw",
+        "title": "The Far Country (1954) Trailer"
+      }
+    ]
+  }
+}

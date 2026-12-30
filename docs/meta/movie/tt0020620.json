@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0020620",
+    "type": "movie",
+    "name": "Abraham Lincoln",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4BOmqevJBC5gBfQNXpa2epf27yO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uhPHNGd4PHMoXnhda2s0zm2ddDy.jpg",
+    "releaseInfo": "1930",
+    "description": "La primera película hablada del maestro D.W. Griffith hace un repaso a la vida del famoso presidente norteamericano.",
+    "genres": [
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0020620",
+    "trailers": [
+      {
+        "source": "UFx9Cbfzx5U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Abraham Lincoln (Parte 1)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 1)"
+      },
+      {
+        "source": "T8ljSZWe8AI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Abraham Lincoln (Parte 2)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 2)"
+      },
+      {
+        "source": "RknWUegim3M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Abraham Lincoln (Parte 3)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 3)"
+      },
+      {
+        "source": "lh8uTGPgq-0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Abraham Lincoln (Parte 4)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 4)"
+      },
+      {
+        "source": "MCNlu6GD4FI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Abraham Lincoln (Parte 5)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 5)"
+      },
+      {
+        "source": "l_VHaw06psc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Abraham Lincoln (Parte 6)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 6)"
+      },
+      {
+        "source": "njS9WXzq0CY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Abraham Lincoln (Parte 7)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 7)"
+      },
+      {
+        "source": "11rSeJ19XuI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Abraham Lincoln - 1930 (trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "UFx9Cbfzx5U",
+        "title": "¡Qué grande es el cine! — Abraham Lincoln (Parte 1)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 1)"
+      },
+      {
+        "ytId": "T8ljSZWe8AI",
+        "title": "¡Qué grande es el cine! — Abraham Lincoln (Parte 2)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 2)"
+      },
+      {
+        "ytId": "RknWUegim3M",
+        "title": "¡Qué grande es el cine! — Abraham Lincoln (Parte 3)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 3)"
+      },
+      {
+        "ytId": "lh8uTGPgq-0",
+        "title": "¡Qué grande es el cine! — Abraham Lincoln (Parte 4)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 4)"
+      },
+      {
+        "ytId": "MCNlu6GD4FI",
+        "title": "¡Qué grande es el cine! — Abraham Lincoln (Parte 5)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 5)"
+      },
+      {
+        "ytId": "l_VHaw06psc",
+        "title": "¡Qué grande es el cine! — Abraham Lincoln (Parte 6)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 6)"
+      },
+      {
+        "ytId": "njS9WXzq0CY",
+        "title": "¡Qué grande es el cine! — Abraham Lincoln (Parte 7)",
+        "description": "Qué grande es el cine: Abraham Lincoln (parte 7)"
+      },
+      {
+        "ytId": "11rSeJ19XuI",
+        "title": "Abraham Lincoln - 1930 (trailer)"
+      }
+    ]
+  }
+}

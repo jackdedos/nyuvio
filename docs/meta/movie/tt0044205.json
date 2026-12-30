@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "id": "tt0044205",
+    "type": "movie",
+    "name": "Caravana de mujeres",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1HpY5ajJk5FEXnTgvT2FVfO49GD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9zVe7ugr3I7WFSSArV6xsQ42y9.jpg",
+    "releaseInfo": "1951",
+    "description": "A mediados del siglo XIX, un guía de caravanas (Robert Taylor) recibe el encargo de conducir a un grupo de mujeres desde Chicago a California. A partir de Independence (Missouri) tendrán que recorrer cinco mil kilómetros cruzando las montañas de Utah y el desierto californiano, en un viaje lleno de penalidades que constituye una auténtica odisea. El objetivo de la caravana es llegar a un valle habitado por un grupo de solteros solitarios que buscan esposa.",
+    "genres": [
+      "Western",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0044205",
+    "trailers": [
+      {
+        "source": "QOqCgNtWcZE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caravana de mujeres (Parte 1)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 1)"
+      },
+      {
+        "source": "gIlHJ0p2FKg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caravana de mujeres (Parte 2)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 2)"
+      },
+      {
+        "source": "2JxwQHIOUJY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caravana de mujeres (Parte 3)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 3)"
+      },
+      {
+        "source": "ktu01j4yZ78",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caravana de mujeres (Parte 4)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 4)"
+      },
+      {
+        "source": "LLphYvYH7uI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caravana de mujeres (Parte 5)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 5)"
+      },
+      {
+        "source": "MuNOZ0Jt7qk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caravana de mujeres (Parte 6)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 6)"
+      },
+      {
+        "source": "vjrSOPKLD3M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Caravana de mujeres (Parte 7)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 7)"
+      },
+      {
+        "source": "F4uey4-H6wU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "RBJBYZ2o-tk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Dangerous Mountain Crossing"
+      },
+      {
+        "source": "zP6bH2p-Ook",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Preview Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "QOqCgNtWcZE",
+        "title": "¡Qué grande es el cine! — Caravana de mujeres (Parte 1)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 1)"
+      },
+      {
+        "ytId": "gIlHJ0p2FKg",
+        "title": "¡Qué grande es el cine! — Caravana de mujeres (Parte 2)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 2)"
+      },
+      {
+        "ytId": "2JxwQHIOUJY",
+        "title": "¡Qué grande es el cine! — Caravana de mujeres (Parte 3)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 3)"
+      },
+      {
+        "ytId": "ktu01j4yZ78",
+        "title": "¡Qué grande es el cine! — Caravana de mujeres (Parte 4)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 4)"
+      },
+      {
+        "ytId": "LLphYvYH7uI",
+        "title": "¡Qué grande es el cine! — Caravana de mujeres (Parte 5)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 5)"
+      },
+      {
+        "ytId": "MuNOZ0Jt7qk",
+        "title": "¡Qué grande es el cine! — Caravana de mujeres (Parte 6)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 6)"
+      },
+      {
+        "ytId": "vjrSOPKLD3M",
+        "title": "¡Qué grande es el cine! — Caravana de mujeres (Parte 7)",
+        "description": "Qué grande es el cine: Caravana de mujeres (parte 7)"
+      },
+      {
+        "ytId": "F4uey4-H6wU",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "RBJBYZ2o-tk",
+        "title": "The Dangerous Mountain Crossing"
+      },
+      {
+        "ytId": "zP6bH2p-Ook",
+        "title": "Preview Clip"
+      }
+    ]
+  }
+}

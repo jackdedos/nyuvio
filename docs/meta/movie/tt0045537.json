@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "id": "tt0045537",
+    "type": "movie",
+    "name": "Melodías de Broadway 1955",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ffKBgB7RwmOl8v9G803CMeUDWhg.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bud4H3I6X9b9HIcilAb33k6mNES.jpg",
+    "releaseInfo": "1953",
+    "description": "Un cantante y bailarín de éxito, a pesar de que atraviesa una etapa muy crítica, está decidido a volver a Broadway, el escenario que le dio la gloria y la fama.",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Música"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0045537",
+    "trailers": [
+      {
+        "source": "tEqDQM2SRc0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 1)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 1)"
+      },
+      {
+        "source": "GoQQB9ZgBeE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 2)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 2)"
+      },
+      {
+        "source": "macQVCpiTtM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 3)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 3)"
+      },
+      {
+        "source": "5wWxd8H1hqs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 4)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 4)"
+      },
+      {
+        "source": "wt1iWJxcnwI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 5)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 5)"
+      },
+      {
+        "source": "CSV2sg68sVQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 6)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 6)"
+      },
+      {
+        "source": "kls0Au8sUEU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 7)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 7)"
+      },
+      {
+        "source": "rgvJPU8t6kE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Theatrical Trailer"
+      },
+      {
+        "source": "4KYmkt2fxPU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "That's Entertainment!"
+      },
+      {
+        "source": "T8QmkDzD8Sk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Girl Hunt Ballet"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tEqDQM2SRc0",
+        "title": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 1)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 1)"
+      },
+      {
+        "ytId": "GoQQB9ZgBeE",
+        "title": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 2)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 2)"
+      },
+      {
+        "ytId": "macQVCpiTtM",
+        "title": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 3)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 3)"
+      },
+      {
+        "ytId": "5wWxd8H1hqs",
+        "title": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 4)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 4)"
+      },
+      {
+        "ytId": "wt1iWJxcnwI",
+        "title": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 5)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 5)"
+      },
+      {
+        "ytId": "CSV2sg68sVQ",
+        "title": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 6)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 6)"
+      },
+      {
+        "ytId": "kls0Au8sUEU",
+        "title": "¡Qué grande es el cine! — Melodías de Broadway 1955 (Parte 7)",
+        "description": "Qué grande es el cine: Melodías de Broadway (parte 7)"
+      },
+      {
+        "ytId": "rgvJPU8t6kE",
+        "title": "Theatrical Trailer"
+      },
+      {
+        "ytId": "4KYmkt2fxPU",
+        "title": "That's Entertainment!"
+      },
+      {
+        "ytId": "T8QmkDzD8Sk",
+        "title": "The Girl Hunt Ballet"
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "id": "tt0159097",
+    "type": "movie",
+    "name": "Las vírgenes suicidas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bxxLf6waF2nKDQEoXuIhuGJTSP4.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/6b6UpsOXmjO8mJKYsGTG9HW49CN.jpg",
+    "releaseInfo": "2000",
+    "description": "A mediados de los 70, en un barrio residencial de una ciudad americana vive en perfecta armonía la familia Lisbon. Todos los chicos suspiran por las cinco hermosas hermanas Lisbon. Sin embargo, ese paraíso se desmorona cuando Cecilia, la menor, se suicida a los doce años. ¿Cómo puede convivir la belleza más pura con una macabra historia adolescente? Ésta es la pregunta que persigue a uno de aquellos adolescentes que, ya en su madurez, aún no ha podido olvidar los sucesos ocurridos veinte años antes.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0159097",
+    "trailers": [
+      {
+        "source": "TM39mSI1m_c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 1)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 1)"
+      },
+      {
+        "source": "LU-43cYJQAg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 2)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 2)"
+      },
+      {
+        "source": "cntnpVH4ZXU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 3)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 3)"
+      },
+      {
+        "source": "5MM57bnQk0Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 4)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 4)"
+      },
+      {
+        "source": "b02H6aG1vzo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 5)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 5)"
+      },
+      {
+        "source": "8kDcCGlaBwY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "2Xow8i4otaw",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Trip Asks Out Lux"
+      },
+      {
+        "source": "4HYq0X7wvxo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Kirsten Dunst Film Clip"
+      },
+      {
+        "source": "tbFlxHEY_iQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Prom Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TM39mSI1m_c",
+        "title": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 1)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 1)"
+      },
+      {
+        "ytId": "LU-43cYJQAg",
+        "title": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 2)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 2)"
+      },
+      {
+        "ytId": "cntnpVH4ZXU",
+        "title": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 3)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 3)"
+      },
+      {
+        "ytId": "5MM57bnQk0Y",
+        "title": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 4)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 4)"
+      },
+      {
+        "ytId": "b02H6aG1vzo",
+        "title": "¡Qué grande es el cine! — Las vírgenes suicidas (Parte 5)",
+        "description": "Qué grande es el cine: Las vírgenes suicidas (parte 5)"
+      },
+      {
+        "ytId": "8kDcCGlaBwY",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "2Xow8i4otaw",
+        "title": "Trip Asks Out Lux"
+      },
+      {
+        "ytId": "4HYq0X7wvxo",
+        "title": "Kirsten Dunst Film Clip"
+      },
+      {
+        "ytId": "tbFlxHEY_iQ",
+        "title": "Prom Clip"
+      }
+    ]
+  }
+}

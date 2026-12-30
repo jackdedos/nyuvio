@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0097965",
+    "type": "movie",
+    "name": "Historias de Nueva York",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vLRAuMlypy9QunldE5OKY3b7ary.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/41EKMZkoZY2GSGwGLVsZIRVFViM.jpg",
+    "releaseInfo": "1989",
+    "description": "Película que reúne tres historias independientes: \"Apuntes al natural\", de Scorsese; \"Vida sin Zoe\", de Coppola; \"Edipo reprimido\", de Woody Allen. Están dirigidas por tres maestros de nuestro tiempo y ambientadas en Nueva York: 1. Un pintor egoísta y genial mantiene una difícil relación con una aspirante a artista. 2. Una niña millonaria pretende conseguir que sus padres, siempre ausentes, se reconcilien. 3. Un mago hace desaparecer a la dominante madre de un abogado, pero la mujer reaparece en el cielo de Manhattan para seguir entrometiéndose públicamente en la vida de su hijo.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0097965",
+    "trailers": [
+      {
+        "source": "EO5UMFV8smU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historias de Nueva York (Parte 1)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 1)"
+      },
+      {
+        "source": "u_3q210jlyI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historias de Nueva York (Parte 2)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 2)"
+      },
+      {
+        "source": "-i4VH0lp8_k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historias de Nueva York (Parte 3)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 3)"
+      },
+      {
+        "source": "rzZ2y3l701w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historias de Nueva York (Parte 4)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 4)"
+      },
+      {
+        "source": "nsKSjpfYTYI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historias de Nueva York (Parte 5)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 5)"
+      },
+      {
+        "source": "QPJ7H1ShqqQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historias de Nueva York (Parte 6)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 6)"
+      },
+      {
+        "source": "mqNoTUstmDc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      },
+      {
+        "source": "r0MtQ1s_A_4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "New York Stories - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EO5UMFV8smU",
+        "title": "¡Qué grande es el cine! — Historias de Nueva York (Parte 1)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 1)"
+      },
+      {
+        "ytId": "u_3q210jlyI",
+        "title": "¡Qué grande es el cine! — Historias de Nueva York (Parte 2)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 2)"
+      },
+      {
+        "ytId": "-i4VH0lp8_k",
+        "title": "¡Qué grande es el cine! — Historias de Nueva York (Parte 3)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 3)"
+      },
+      {
+        "ytId": "rzZ2y3l701w",
+        "title": "¡Qué grande es el cine! — Historias de Nueva York (Parte 4)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 4)"
+      },
+      {
+        "ytId": "nsKSjpfYTYI",
+        "title": "¡Qué grande es el cine! — Historias de Nueva York (Parte 5)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 5)"
+      },
+      {
+        "ytId": "QPJ7H1ShqqQ",
+        "title": "¡Qué grande es el cine! — Historias de Nueva York (Parte 6)",
+        "description": "Qué grande es el cine: Historias de Nueva York (parte 6)"
+      },
+      {
+        "ytId": "mqNoTUstmDc",
+        "title": "Official Trailer"
+      },
+      {
+        "ytId": "r0MtQ1s_A_4",
+        "title": "New York Stories - Trailer"
+      }
+    ]
+  }
+}

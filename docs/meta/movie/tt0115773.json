@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "id": "tt0115773",
+    "type": "movie",
+    "name": "Buenos Aires Viceversa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8HICXpf8TLDQLH9ycQTaBsKVANz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dDxe8wXQCufyCLA6gv6feHDncDZ.jpg",
+    "releaseInfo": "1996",
+    "description": "Historias cruzadas en una Buenos Aires de fin de siglo XX, atravesada por filósofos de bar, pícaros de la calle, jóvenes confundidos y represores encubiertos. Jóvenes desorientados, dos de ellos son hijos de padres desaparecidos en la última dictadura, entrelazan sus vidas con adultos llevando la acción a un final tan dramático como simbólico del pasado reciente, cuyos efectos perduran en pensamientos y acciones de los protagonistas.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0115773",
+    "trailers": [
+      {
+        "source": "IUjWYeKiO9s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 1)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 1)"
+      },
+      {
+        "source": "UrGeZ_LCqRw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 2)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 2)"
+      },
+      {
+        "source": "ouqPqaIiPro",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 3)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 3)"
+      },
+      {
+        "source": "W4XOlUW5vVg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 4)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 4)"
+      },
+      {
+        "source": "TpBTjnBAwe8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 5)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 5)"
+      },
+      {
+        "source": "1w4Euj4JKSg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 6)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IUjWYeKiO9s",
+        "title": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 1)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 1)"
+      },
+      {
+        "ytId": "UrGeZ_LCqRw",
+        "title": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 2)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 2)"
+      },
+      {
+        "ytId": "ouqPqaIiPro",
+        "title": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 3)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 3)"
+      },
+      {
+        "ytId": "W4XOlUW5vVg",
+        "title": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 4)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 4)"
+      },
+      {
+        "ytId": "TpBTjnBAwe8",
+        "title": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 5)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 5)"
+      },
+      {
+        "ytId": "1w4Euj4JKSg",
+        "title": "¡Qué grande es el cine! — Buenos Aires Viceversa (Parte 6)",
+        "description": "Qué grande es el cine: Buenos Aires Viceversa (parte 6)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0031455",
+    "type": "movie",
+    "name": "Esmeralda la Zíngara",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xoJpPPaZ0CuGL45IoymWhtvVFlO.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mt1RJGw7LvAoIGflIqYG87u84Xq.jpg",
+    "releaseInfo": "1939",
+    "description": "París, Francia, 1482. El juez Frollo, al servicio del benévolo rey Luis XI, se enamora de Esmeralda, una joven gitana. El jorobado Quasimodo, protegido de Frollo y campanero de Notre Dame, vive en paz entre las campanas, en las alturas de la inmensa catedral, hasta que el retorcido magistrado lo involucra en sus maliciosos planes, desesperado por liberarse del supuesto hechizo de Esmeralda, que él cree que es obra del diablo.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Terror"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0031455",
+    "trailers": [
+      {
+        "source": "AvV394BXSxI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 1)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 1)"
+      },
+      {
+        "source": "rYexTxio3nQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 2)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 2)"
+      },
+      {
+        "source": "Bv1--wBg9Qg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 3)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 3)"
+      },
+      {
+        "source": "PChdjQj9xbc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 4)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 4)"
+      },
+      {
+        "source": "J91lxxReYZc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 5)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 5)"
+      },
+      {
+        "source": "dEp0kmQXhWk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 6)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 6)"
+      },
+      {
+        "source": "QoHbHMhRXJA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Hunchback Of Notre Dame 1939 Trailer"
+      },
+      {
+        "source": "jfqywxAano4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE HUNCHBACK OF NOTRE DAME (1939) trailer EnglSubt./S.T.Fr. (optional)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "AvV394BXSxI",
+        "title": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 1)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 1)"
+      },
+      {
+        "ytId": "rYexTxio3nQ",
+        "title": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 2)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 2)"
+      },
+      {
+        "ytId": "Bv1--wBg9Qg",
+        "title": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 3)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 3)"
+      },
+      {
+        "ytId": "PChdjQj9xbc",
+        "title": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 4)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 4)"
+      },
+      {
+        "ytId": "J91lxxReYZc",
+        "title": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 5)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 5)"
+      },
+      {
+        "ytId": "dEp0kmQXhWk",
+        "title": "¡Qué grande es el cine! — Esmeralda la Zíngara (Parte 6)",
+        "description": "Qué grande es el cine: Esmeralda, la zíngara (parte 6)"
+      },
+      {
+        "ytId": "QoHbHMhRXJA",
+        "title": "Hunchback Of Notre Dame 1939 Trailer"
+      },
+      {
+        "ytId": "jfqywxAano4",
+        "title": "THE HUNCHBACK OF NOTRE DAME (1939) trailer EnglSubt./S.T.Fr. (optional)"
+      }
+    ]
+  }
+}

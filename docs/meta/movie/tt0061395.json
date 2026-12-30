@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0061395",
+    "type": "movie",
+    "name": "Bella de día",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6LBPUWNYYtC4R4tTxLSsVG4qKPG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9fJPLvrUV32MzpfDwXk7cOnj8hM.jpg",
+    "releaseInfo": "1967",
+    "description": "Sévérine, una joven casada con un atractivo cirujano, descubre la existencia de la prostitución diurna. Impulsada por la curiosidad, ingresa en la casa de citas de Anaïs y termina acostumbrándose a llevar una doble vida. La aparición de Marcel, un delincuente que se enamora de ella, complicará la situación de la protagonista. En 2006 contó con una secuela, \"Belle Toujours\", dirigida por Manoel de Oliveira.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0061395",
+    "trailers": [
+      {
+        "source": "w6r1L2uiFfo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bella de día (Parte 1)",
+        "description": "Qué grande es el cine: Belle de jour (parte 1)"
+      },
+      {
+        "source": "bfMKGcFnrLM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bella de día (Parte 2)",
+        "description": "Qué grande es el cine: Belle de jour (parte 2)"
+      },
+      {
+        "source": "efhkUymvccM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bella de día (Parte 3)",
+        "description": "Qué grande es el cine: Belle de jour (parte 3)"
+      },
+      {
+        "source": "RucaNjZPoD8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bella de día (Parte 4)",
+        "description": "Qué grande es el cine: Belle de jour (parte 4)"
+      },
+      {
+        "source": "YnFzKD8bgNs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bella de día (Parte 5)",
+        "description": "Qué grande es el cine: Belle de jour (parte 5)"
+      },
+      {
+        "source": "GjBDzcAlU1Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bella de día (Parte 6)",
+        "description": "Qué grande es el cine: Belle de jour (parte 6)"
+      },
+      {
+        "source": "gC1lO7lqMuw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "BELLE DE JOUR -  Official Trailer - Directed by Luis Buñuel & newly restored"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "w6r1L2uiFfo",
+        "title": "¡Qué grande es el cine! — Bella de día (Parte 1)",
+        "description": "Qué grande es el cine: Belle de jour (parte 1)"
+      },
+      {
+        "ytId": "bfMKGcFnrLM",
+        "title": "¡Qué grande es el cine! — Bella de día (Parte 2)",
+        "description": "Qué grande es el cine: Belle de jour (parte 2)"
+      },
+      {
+        "ytId": "efhkUymvccM",
+        "title": "¡Qué grande es el cine! — Bella de día (Parte 3)",
+        "description": "Qué grande es el cine: Belle de jour (parte 3)"
+      },
+      {
+        "ytId": "RucaNjZPoD8",
+        "title": "¡Qué grande es el cine! — Bella de día (Parte 4)",
+        "description": "Qué grande es el cine: Belle de jour (parte 4)"
+      },
+      {
+        "ytId": "YnFzKD8bgNs",
+        "title": "¡Qué grande es el cine! — Bella de día (Parte 5)",
+        "description": "Qué grande es el cine: Belle de jour (parte 5)"
+      },
+      {
+        "ytId": "GjBDzcAlU1Y",
+        "title": "¡Qué grande es el cine! — Bella de día (Parte 6)",
+        "description": "Qué grande es el cine: Belle de jour (parte 6)"
+      },
+      {
+        "ytId": "gC1lO7lqMuw",
+        "title": "BELLE DE JOUR -  Official Trailer - Directed by Luis Buñuel & newly restored"
+      }
+    ]
+  }
+}

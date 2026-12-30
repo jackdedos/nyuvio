@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0046429",
+    "type": "movie",
+    "name": "Teresa Raquin",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/efJr4u8UwDefCqAj4rZrJRyvlIN.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4VVRAIKLDThpuNKooF1i4kABNKY.jpg",
+    "releaseInfo": "1953",
+    "description": "Adaptación de la novela homónima de Émile Zola. Thérèse lleva una vida gris y monótona. Está casada con su primo Camille, que es un hombre de temperamento brusco y dominante, todo lo contrario del hombre apasionado que ella necesita. Por eso, cuando llega el camionero Laurent, consigue seducirla.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0046429",
+    "trailers": [
+      {
+        "source": "fA5kj5NUF4A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Teresa Raquin (Parte 1)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 1)"
+      },
+      {
+        "source": "wCsx2sHKzCA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Teresa Raquin (Parte 2)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 2)"
+      },
+      {
+        "source": "oCgbJiNx7yE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Teresa Raquin (Parte 3)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 3)"
+      },
+      {
+        "source": "7yCKhgO-8fs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Teresa Raquin (Parte 4)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 4)"
+      },
+      {
+        "source": "9TiFNxBH6HY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Teresa Raquin (Parte 5)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 5)"
+      },
+      {
+        "source": "9nh0b7HYEnw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Teresa Raquin (Parte 6)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "fA5kj5NUF4A",
+        "title": "¡Qué grande es el cine! — Teresa Raquin (Parte 1)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 1)"
+      },
+      {
+        "ytId": "wCsx2sHKzCA",
+        "title": "¡Qué grande es el cine! — Teresa Raquin (Parte 2)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 2)"
+      },
+      {
+        "ytId": "oCgbJiNx7yE",
+        "title": "¡Qué grande es el cine! — Teresa Raquin (Parte 3)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 3)"
+      },
+      {
+        "ytId": "7yCKhgO-8fs",
+        "title": "¡Qué grande es el cine! — Teresa Raquin (Parte 4)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 4)"
+      },
+      {
+        "ytId": "9TiFNxBH6HY",
+        "title": "¡Qué grande es el cine! — Teresa Raquin (Parte 5)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 5)"
+      },
+      {
+        "ytId": "9nh0b7HYEnw",
+        "title": "¡Qué grande es el cine! — Teresa Raquin (Parte 6)",
+        "description": "Qué grande es el cine: Teresa Raquin (parte 6)"
+      }
+    ]
+  }
+}

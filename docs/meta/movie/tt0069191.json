@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0069191",
+    "type": "movie",
+    "name": "Roma",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vtlWdzyeV9oZp9ick82O2SX3o96.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/577MexfjVxgTakrbugG8QbfimUn.jpg",
+    "releaseInfo": "1972",
+    "description": "Durante la construcción del metro de Roma, las excavaciones dejan al descubierto una vieja casa llena de pinturas murales al fresco. Una de ellas representa a una vieja dama de la aristocracia romana, que organiza en su casa unos desfiles de moda muy originales. La película recorre las casas de tolerancia de la época y los espectáculos de la noche romana. Poco después, es Fellini quien recuerda sus años de escolar, entre latines que evocaban a Julio César y Nerón.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0069191",
+    "trailers": [
+      {
+        "source": "TiGUArKe120",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma (Parte 1)",
+        "description": "Qué grande es el cine: Roma (parte 1)"
+      },
+      {
+        "source": "0lK3hV7MzKg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma (Parte 2)",
+        "description": "Qué grande es el cine: Roma (parte 2)"
+      },
+      {
+        "source": "KJFaTQKqhtg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma (Parte 3)",
+        "description": "Qué grande es el cine: Roma (parte 3)"
+      },
+      {
+        "source": "srJQYvaLssU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma (Parte 4)",
+        "description": "Qué grande es el cine: Roma (parte 4)"
+      },
+      {
+        "source": "yQYWF8LCjv0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma (Parte 6)",
+        "description": "Qué grande es el cine: Roma (parte 6)"
+      },
+      {
+        "source": "FfQdo790iMQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma (Parte 7)",
+        "description": "Qué grande es el cine: Roma (parte 7)"
+      },
+      {
+        "source": "O_NAlPgwiSg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Roma (1972) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "TiGUArKe120",
+        "title": "¡Qué grande es el cine! — Roma (Parte 1)",
+        "description": "Qué grande es el cine: Roma (parte 1)"
+      },
+      {
+        "ytId": "0lK3hV7MzKg",
+        "title": "¡Qué grande es el cine! — Roma (Parte 2)",
+        "description": "Qué grande es el cine: Roma (parte 2)"
+      },
+      {
+        "ytId": "KJFaTQKqhtg",
+        "title": "¡Qué grande es el cine! — Roma (Parte 3)",
+        "description": "Qué grande es el cine: Roma (parte 3)"
+      },
+      {
+        "ytId": "srJQYvaLssU",
+        "title": "¡Qué grande es el cine! — Roma (Parte 4)",
+        "description": "Qué grande es el cine: Roma (parte 4)"
+      },
+      {
+        "ytId": "yQYWF8LCjv0",
+        "title": "¡Qué grande es el cine! — Roma (Parte 6)",
+        "description": "Qué grande es el cine: Roma (parte 6)"
+      },
+      {
+        "ytId": "FfQdo790iMQ",
+        "title": "¡Qué grande es el cine! — Roma (Parte 7)",
+        "description": "Qué grande es el cine: Roma (parte 7)"
+      },
+      {
+        "ytId": "O_NAlPgwiSg",
+        "title": "Roma (1972) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

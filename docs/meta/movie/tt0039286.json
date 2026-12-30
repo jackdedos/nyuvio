@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "id": "tt0039286",
+    "type": "movie",
+    "name": "Encrucijada de odios",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zo2SAX9LXc8yBk9UKX1UADZQC6s.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9QYqNGVKx0YabMExlwPXyUSuQFl.jpg",
+    "releaseInfo": "1947",
+    "description": "Un hombre aparece muerto en su apartamento, después de haber recibido una paliza mortal. Una amiga suya le confiesa al policía encargado del caso, que, poco antes de su muerte, había visto a la víctima en compañía de tres soldados, bebiendo en un bar. Precisamente la documentación de uno de ellos había aparecido junto al cadáver. El caso se presenta sumamente denso y turbio.",
+    "genres": [
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0039286",
+    "trailers": [
+      {
+        "source": "ZqAOU8X6Pko",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Encrucijada de odios (Parte 1)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 1)"
+      },
+      {
+        "source": "NbikWGBRWwA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Encrucijada de odios (Parte 2)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 2)"
+      },
+      {
+        "source": "EhB3ke41E8k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Encrucijada de odios (Parte 3)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 3)"
+      },
+      {
+        "source": "ss9x6uzpEss",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Encrucijada de odios (Parte 4)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 4)"
+      },
+      {
+        "source": "mn3vTgxo2_M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Encrucijada de odios (Parte 5)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 5)"
+      },
+      {
+        "source": "ozfIdcbSiZw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Encrucijada de odios (Parte 6)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 6)"
+      },
+      {
+        "source": "HAUlc7kG-_g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Encrucijada de odios (Parte 7)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 7)"
+      },
+      {
+        "source": "Qf_tJx9SwMk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Crossfire trailer"
+      },
+      {
+        "source": "y0E65ANqbO0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Crossfire - Trailer (1947)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZqAOU8X6Pko",
+        "title": "¡Qué grande es el cine! — Encrucijada de odios (Parte 1)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 1)"
+      },
+      {
+        "ytId": "NbikWGBRWwA",
+        "title": "¡Qué grande es el cine! — Encrucijada de odios (Parte 2)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 2)"
+      },
+      {
+        "ytId": "EhB3ke41E8k",
+        "title": "¡Qué grande es el cine! — Encrucijada de odios (Parte 3)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 3)"
+      },
+      {
+        "ytId": "ss9x6uzpEss",
+        "title": "¡Qué grande es el cine! — Encrucijada de odios (Parte 4)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 4)"
+      },
+      {
+        "ytId": "mn3vTgxo2_M",
+        "title": "¡Qué grande es el cine! — Encrucijada de odios (Parte 5)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 5)"
+      },
+      {
+        "ytId": "ozfIdcbSiZw",
+        "title": "¡Qué grande es el cine! — Encrucijada de odios (Parte 6)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 6)"
+      },
+      {
+        "ytId": "HAUlc7kG-_g",
+        "title": "¡Qué grande es el cine! — Encrucijada de odios (Parte 7)",
+        "description": "Qué grande es el cine: Encrucijada de odios (parte 7)"
+      },
+      {
+        "ytId": "Qf_tJx9SwMk",
+        "title": "Crossfire trailer"
+      },
+      {
+        "ytId": "y0E65ANqbO0",
+        "title": "Crossfire - Trailer (1947)"
+      }
+    ]
+  }
+}

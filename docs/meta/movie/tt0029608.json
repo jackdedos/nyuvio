@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0029608",
+    "type": "movie",
+    "name": "Stella Dallas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/spcGWnz05deoY7gAl0EvrBelzPa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qh5Yo1GdWp7maimAJwuBwQgf8Sb.jpg",
+    "releaseInfo": "1937",
+    "description": "Stella, una chica de familia humilde, se casa con el adinerado Steve. Al poco tiempo, tienen una hija y todo parece ir bien, pero las grandes diferencias de educación harán mella en su matrimonio y finalmente se separan. Pasados unos años, Stella renuncia a su hija en favor de Steve para que la niña se críe en un mejor ambiente.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0029608",
+    "trailers": [
+      {
+        "source": "pPr5TKU4JuI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Stella Dallas (Parte 1)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 1)"
+      },
+      {
+        "source": "OrmDHLOer5I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Stella Dallas (Parte 2)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 2)"
+      },
+      {
+        "source": "2DWRqS-AVrc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Stella Dallas (Parte 3)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 3)"
+      },
+      {
+        "source": "_eqIZA-pq5g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Stella Dallas (Parte 4)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 4)"
+      },
+      {
+        "source": "4VPns9s-8fg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Stella Dallas (Parte 5)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 5)"
+      },
+      {
+        "source": "PWxSH63aPeE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Stella Dallas (Parte 6)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 6)"
+      },
+      {
+        "source": "xZMf_kDxMKg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Open | Stella Dallas | Warner Archive"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pPr5TKU4JuI",
+        "title": "¡Qué grande es el cine! — Stella Dallas (Parte 1)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 1)"
+      },
+      {
+        "ytId": "OrmDHLOer5I",
+        "title": "¡Qué grande es el cine! — Stella Dallas (Parte 2)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 2)"
+      },
+      {
+        "ytId": "2DWRqS-AVrc",
+        "title": "¡Qué grande es el cine! — Stella Dallas (Parte 3)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 3)"
+      },
+      {
+        "ytId": "_eqIZA-pq5g",
+        "title": "¡Qué grande es el cine! — Stella Dallas (Parte 4)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 4)"
+      },
+      {
+        "ytId": "4VPns9s-8fg",
+        "title": "¡Qué grande es el cine! — Stella Dallas (Parte 5)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 5)"
+      },
+      {
+        "ytId": "PWxSH63aPeE",
+        "title": "¡Qué grande es el cine! — Stella Dallas (Parte 6)",
+        "description": "Qué grande es el cine: Stella Dallas (parte 6)"
+      },
+      {
+        "ytId": "xZMf_kDxMKg",
+        "title": "Open | Stella Dallas | Warner Archive"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0046345",
+    "type": "movie",
+    "name": "Un verano con Mónica",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8uTYxMcJTIv7sJCEyvPssoDcn9.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kF5UhtIbadVqR0sfhzBBmwq8ToG.jpg",
+    "releaseInfo": "1953",
+    "description": "Monika trabaja en un mercado de verduras. Harry, un joven de 19 años, vive al lado. Un día van al cine y pasan la noche juntos en la barca del padre de Harry. Al día siguiente Harry es despedido. Los dos deciden dejar Estocolmo. Al principio las cosas son idílicas: toman el sol desnudos, beben, van a bailar pero Monika se queda embarazada. Se quedan sin comida y empiezan a robar en cabañas cercanas. Monika es arrestada pero logra escapar. Y ambos deciden volver a la ciudad.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0046345",
+    "trailers": [
+      {
+        "source": "baFIX0aP6nY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un verano con Mónica (Parte 1)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 1)"
+      },
+      {
+        "source": "fXS1BQTu_vE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un verano con Mónica (Parte 2)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 2)"
+      },
+      {
+        "source": "v-Vb52Z4kkg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un verano con Mónica (Parte 3)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 3)"
+      },
+      {
+        "source": "XfwT3AKVVuY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un verano con Mónica (Parte 4)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 4)"
+      },
+      {
+        "source": "uCRK-adj03U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un verano con Mónica (Parte 5)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 5)"
+      },
+      {
+        "source": "OhY_F381u2w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un verano con Mónica (Parte 6)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 6)"
+      },
+      {
+        "source": "W_yx-_D7b-c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Summer with Monika (1953) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "baFIX0aP6nY",
+        "title": "¡Qué grande es el cine! — Un verano con Mónica (Parte 1)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 1)"
+      },
+      {
+        "ytId": "fXS1BQTu_vE",
+        "title": "¡Qué grande es el cine! — Un verano con Mónica (Parte 2)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 2)"
+      },
+      {
+        "ytId": "v-Vb52Z4kkg",
+        "title": "¡Qué grande es el cine! — Un verano con Mónica (Parte 3)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 3)"
+      },
+      {
+        "ytId": "XfwT3AKVVuY",
+        "title": "¡Qué grande es el cine! — Un verano con Mónica (Parte 4)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 4)"
+      },
+      {
+        "ytId": "uCRK-adj03U",
+        "title": "¡Qué grande es el cine! — Un verano con Mónica (Parte 5)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 5)"
+      },
+      {
+        "ytId": "OhY_F381u2w",
+        "title": "¡Qué grande es el cine! — Un verano con Mónica (Parte 6)",
+        "description": "Qué grande es el cine: Un verano con Mónica (parte 6)"
+      },
+      {
+        "ytId": "W_yx-_D7b-c",
+        "title": "Summer with Monika (1953) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

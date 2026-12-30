@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0037674",
+    "type": "movie",
+    "name": "Los niños del paraíso",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5JdJCE93pWWx34UtHg62fj2qJ9g.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ubERa5VEJlBRglxDSBSL0YBG7XB.jpg",
+    "releaseInfo": "1945",
+    "description": "París, 1820. Dos jóvenes artistas, Baptiste Debureau y Frédéric Lemâitre, debutan en el teatro de los Funámbulos y entablan amistad. Un día, Garance, una misteriosa y atractiva mujer, irrumpe en sus vidas. Mientras que el tímido Baptiste no se atreve a declararle su amor, Frédéric la convierte en su amante. Sin embargo, al estar implicada en una serie de crímenes, la mujer desaparece.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "8.1",
+    "imdb_id": "tt0037674",
+    "trailers": [
+      {
+        "source": "Qu_jR8qoGNQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los niños del paraíso (Parte 1)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 1)"
+      },
+      {
+        "source": "4EO5GNKEloY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los niños del paraíso (Parte 2)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 2)"
+      },
+      {
+        "source": "_onX-JKc9IM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los niños del paraíso (Parte 3)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 3)"
+      },
+      {
+        "source": "_LwL6hf17eM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los niños del paraíso (Parte 4)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 4)"
+      },
+      {
+        "source": "PY2dlbxrIRE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los niños del paraíso (Parte 5)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 5)"
+      },
+      {
+        "source": "FkLGTmrCSIs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los niños del paraíso (Parte 6)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 6)"
+      },
+      {
+        "source": "GfqRRYDLKS8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Children of Paradise - U.S. Re-Release Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Qu_jR8qoGNQ",
+        "title": "¡Qué grande es el cine! — Los niños del paraíso (Parte 1)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 1)"
+      },
+      {
+        "ytId": "4EO5GNKEloY",
+        "title": "¡Qué grande es el cine! — Los niños del paraíso (Parte 2)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 2)"
+      },
+      {
+        "ytId": "_onX-JKc9IM",
+        "title": "¡Qué grande es el cine! — Los niños del paraíso (Parte 3)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 3)"
+      },
+      {
+        "ytId": "_LwL6hf17eM",
+        "title": "¡Qué grande es el cine! — Los niños del paraíso (Parte 4)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 4)"
+      },
+      {
+        "ytId": "PY2dlbxrIRE",
+        "title": "¡Qué grande es el cine! — Los niños del paraíso (Parte 5)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 5)"
+      },
+      {
+        "ytId": "FkLGTmrCSIs",
+        "title": "¡Qué grande es el cine! — Los niños del paraíso (Parte 6)",
+        "description": "Qué grande es el cine: Los niños del paraíso (parte 6)"
+      },
+      {
+        "ytId": "GfqRRYDLKS8",
+        "title": "Children of Paradise - U.S. Re-Release Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "id": "tt0038890",
+    "type": "movie",
+    "name": "Roma. Ciudad abierta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mgBiTwHjd9ILQXUCSS4v3eAaCIu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tt1YwEB5UVDKxCYwZEtpNUaDJIi.jpg",
+    "releaseInfo": "1945",
+    "description": "Segunda Guerra Mundial (1939-1945). Estando Roma ocupada por los nazis, la temible Gestapo trata de arrestar a Manfredi, el líder del Comité Nacional de Liberación. Annie Marie ofrece refugio en su casa a Manfredi y a algunos de sus camaradas, pero los alemanes descubren su escondrijo y rodean la vivienda; algunos partisanos consiguen escapar por los tejados, pero Manfredi es apresado.",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0038890",
+    "trailers": [
+      {
+        "source": "hftber7xVOc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 1)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 1)"
+      },
+      {
+        "source": "txBUhqHOvAU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 2)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 2)"
+      },
+      {
+        "source": "Zu_NUtVZp1I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 3)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 3)"
+      },
+      {
+        "source": "-A_zT9ZXc8I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 4)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 4)"
+      },
+      {
+        "source": "sfy_rBn7Z6U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 5)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 5)"
+      },
+      {
+        "source": "uVM3HH9o5vE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 6)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 6)"
+      },
+      {
+        "source": "5uzXxXnGfVs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Rome, Open City (Roma Città Aperta) - back in cinemas 17 May 2024 | BFI"
+      },
+      {
+        "source": "JM_KpDmdF98",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Roberto Rossellini: The War Trilogy - trailer | BFI Blu-ray"
+      },
+      {
+        "source": "c1P1JRSJT6Q",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hftber7xVOc",
+        "title": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 1)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 1)"
+      },
+      {
+        "ytId": "txBUhqHOvAU",
+        "title": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 2)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 2)"
+      },
+      {
+        "ytId": "Zu_NUtVZp1I",
+        "title": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 3)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 3)"
+      },
+      {
+        "ytId": "-A_zT9ZXc8I",
+        "title": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 4)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 4)"
+      },
+      {
+        "ytId": "sfy_rBn7Z6U",
+        "title": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 5)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 5)"
+      },
+      {
+        "ytId": "uVM3HH9o5vE",
+        "title": "¡Qué grande es el cine! — Roma. Ciudad abierta (Parte 6)",
+        "description": "Qué grande es el cine: Roma, ciudad abierta (parte 6)"
+      },
+      {
+        "ytId": "5uzXxXnGfVs",
+        "title": "Rome, Open City (Roma Città Aperta) - back in cinemas 17 May 2024 | BFI"
+      },
+      {
+        "ytId": "JM_KpDmdF98",
+        "title": "Roberto Rossellini: The War Trilogy - trailer | BFI Blu-ray"
+      },
+      {
+        "ytId": "c1P1JRSJT6Q",
+        "title": "Trailer [Subtitled]"
+      }
+    ]
+  }
+}

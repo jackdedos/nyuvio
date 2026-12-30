@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0095675",
+    "type": "movie",
+    "name": "Mujeres al borde de un ataque de nervios",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mR96bAZpoyaez87HWGgZqH4A8VQ.jpg",
+    "releaseInfo": "1988",
+    "description": "Pepa e Iván son actores de doblaje. Él es un mujeriego empedernido y, después de una larga relación, rompe con Pepa: le deja un mensaje en el contestador pidiéndole que le prepare una maleta con sus cosas. Al quedarse sola, Pepa no soporta vivir en una casa llena de recuerdos y decide alquilarla. Mientras espera que Iván vaya a recoger la maleta, la casa se le va llenando de gente extravagante de la que aprenderá muchas cosas sobre la soledad y la locura.",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0095675",
+    "trailers": [
+      {
+        "source": "5snZukgNdv0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 1)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 1)"
+      },
+      {
+        "source": "oHFKbkOYAkc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 2)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 2)"
+      },
+      {
+        "source": "f16shKvKVcw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 3)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 3)"
+      },
+      {
+        "source": "j78cqVC9q2Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 4)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 4)"
+      },
+      {
+        "source": "d6gvaa-dm8g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 5)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 5)"
+      },
+      {
+        "source": "_ayFuc0fVzo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 6)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 6)"
+      },
+      {
+        "source": "phcJmTvhzus",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Mujeres al borde de un ataque de nervios - Tráiler"
+      },
+      {
+        "source": "1cVBr894wHs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "5snZukgNdv0",
+        "title": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 1)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 1)"
+      },
+      {
+        "ytId": "oHFKbkOYAkc",
+        "title": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 2)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 2)"
+      },
+      {
+        "ytId": "f16shKvKVcw",
+        "title": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 3)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 3)"
+      },
+      {
+        "ytId": "j78cqVC9q2Q",
+        "title": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 4)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 4)"
+      },
+      {
+        "ytId": "d6gvaa-dm8g",
+        "title": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 5)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 5)"
+      },
+      {
+        "ytId": "_ayFuc0fVzo",
+        "title": "¡Qué grande es el cine! — Mujeres al borde de un ataque de nervios (Parte 6)",
+        "description": "Qué grande es el cine: Mujeres al borde de un ataque de nervios (parte 6)"
+      },
+      {
+        "ytId": "phcJmTvhzus",
+        "title": "Mujeres al borde de un ataque de nervios - Tráiler"
+      },
+      {
+        "ytId": "1cVBr894wHs",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

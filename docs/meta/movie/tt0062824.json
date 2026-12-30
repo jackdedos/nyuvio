@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0062824",
+    "type": "movie",
+    "name": "La jungla humana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5q7m56lJVPPg4meimEYPTOhHIDd.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hMw0qFWdHEFMU4YY0OoLvF4gRVJ.jpg",
+    "releaseInfo": "1968",
+    "description": "Hasta Nueva York llega Walt Coogan (Clint Eastwood), un sheriff de Arizona que persigue a un peligroso asesino que ha escapado de su jurisdicción. Acostumbrado a utilizar métodos más propios de un vaquero que de un policía, choca con los sistemas que utilizan los agentes de la gran ciudad.",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0062824",
+    "trailers": [
+      {
+        "source": "HMmCWG-ZD2g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla humana (Parte 1)",
+        "description": "Qué grande es el cine: La jungla humana (parte 1)"
+      },
+      {
+        "source": "cbrS1ewJmzQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla humana (Parte 2)",
+        "description": "Qué grande es el cine: La jungla humana (parte 2)"
+      },
+      {
+        "source": "PqXR2VNJyZ0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla humana (Parte 3)",
+        "description": "Qué grande es el cine: La jungla humana (parte 3)"
+      },
+      {
+        "source": "bhE9WmoS7b4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla humana (Parte 4)",
+        "description": "Qué grande es el cine: La jungla humana (parte 4)"
+      },
+      {
+        "source": "nSc_W5tJqF4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla humana (Parte 5)",
+        "description": "Qué grande es el cine: La jungla humana (parte 5)"
+      },
+      {
+        "source": "MRRQ4h_tMI8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jungla humana (Parte 6)",
+        "description": "Qué grande es el cine: La jungla humana (parte 6)"
+      },
+      {
+        "source": "1wtGd0FnU1w",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Legendary Poolhall Fight"
+      },
+      {
+        "source": "Ems0vabZwGo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Coogan's Bluff (1968) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HMmCWG-ZD2g",
+        "title": "¡Qué grande es el cine! — La jungla humana (Parte 1)",
+        "description": "Qué grande es el cine: La jungla humana (parte 1)"
+      },
+      {
+        "ytId": "cbrS1ewJmzQ",
+        "title": "¡Qué grande es el cine! — La jungla humana (Parte 2)",
+        "description": "Qué grande es el cine: La jungla humana (parte 2)"
+      },
+      {
+        "ytId": "PqXR2VNJyZ0",
+        "title": "¡Qué grande es el cine! — La jungla humana (Parte 3)",
+        "description": "Qué grande es el cine: La jungla humana (parte 3)"
+      },
+      {
+        "ytId": "bhE9WmoS7b4",
+        "title": "¡Qué grande es el cine! — La jungla humana (Parte 4)",
+        "description": "Qué grande es el cine: La jungla humana (parte 4)"
+      },
+      {
+        "ytId": "nSc_W5tJqF4",
+        "title": "¡Qué grande es el cine! — La jungla humana (Parte 5)",
+        "description": "Qué grande es el cine: La jungla humana (parte 5)"
+      },
+      {
+        "ytId": "MRRQ4h_tMI8",
+        "title": "¡Qué grande es el cine! — La jungla humana (Parte 6)",
+        "description": "Qué grande es el cine: La jungla humana (parte 6)"
+      },
+      {
+        "ytId": "1wtGd0FnU1w",
+        "title": "The Legendary Poolhall Fight"
+      },
+      {
+        "ytId": "Ems0vabZwGo",
+        "title": "Coogan's Bluff (1968) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

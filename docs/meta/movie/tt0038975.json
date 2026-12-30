@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0038975",
+    "type": "movie",
+    "name": "La escalera de caracol",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4k0k9f59g901GWzw0gfFT7f5in.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/tbt3dq9AMrojwq5SGeAcL97buC8.jpg",
+    "releaseInfo": "1946",
+    "description": "Una joven muda trabaja en una gran mansión como criada de una anciana enferma. Cuando un asesino en serie empieza a aterrorizar al vecindario, la señora se preocupa por la seguridad de su bella sirvienta.",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0038975",
+    "trailers": [
+      {
+        "source": "MjbtU0rTZTs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La escalera de caracol (Parte 1)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 1)"
+      },
+      {
+        "source": "hJX5f8TcE4Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La escalera de caracol (Parte 2)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 2)"
+      },
+      {
+        "source": "lglBHsw_lHM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La escalera de caracol (Parte 3)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 3)"
+      },
+      {
+        "source": "I5aG-xgAYVQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La escalera de caracol (Parte 4)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 4)"
+      },
+      {
+        "source": "V-eNr8K-Bns",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La escalera de caracol (Parte 5)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 5)"
+      },
+      {
+        "source": "SeNcraEfr_k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La escalera de caracol (Parte 6)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 6)"
+      },
+      {
+        "source": "upVwFrpcHGo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Spiral Staircase ≣ 1946 ≣ Trailer"
+      },
+      {
+        "source": "Y-hIiCQT848",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Spiral Staircase (1945) trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MjbtU0rTZTs",
+        "title": "¡Qué grande es el cine! — La escalera de caracol (Parte 1)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 1)"
+      },
+      {
+        "ytId": "hJX5f8TcE4Y",
+        "title": "¡Qué grande es el cine! — La escalera de caracol (Parte 2)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 2)"
+      },
+      {
+        "ytId": "lglBHsw_lHM",
+        "title": "¡Qué grande es el cine! — La escalera de caracol (Parte 3)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 3)"
+      },
+      {
+        "ytId": "I5aG-xgAYVQ",
+        "title": "¡Qué grande es el cine! — La escalera de caracol (Parte 4)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 4)"
+      },
+      {
+        "ytId": "V-eNr8K-Bns",
+        "title": "¡Qué grande es el cine! — La escalera de caracol (Parte 5)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 5)"
+      },
+      {
+        "ytId": "SeNcraEfr_k",
+        "title": "¡Qué grande es el cine! — La escalera de caracol (Parte 6)",
+        "description": "Qué grande es el cine: La escalera de caracol (parte 6)"
+      },
+      {
+        "ytId": "upVwFrpcHGo",
+        "title": "The Spiral Staircase ≣ 1946 ≣ Trailer"
+      },
+      {
+        "ytId": "Y-hIiCQT848",
+        "title": "The Spiral Staircase (1945) trailer"
+      }
+    ]
+  }
+}

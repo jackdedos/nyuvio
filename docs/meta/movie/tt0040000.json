@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0040000",
+    "type": "movie",
+    "name": "Una mujer en la playa",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nbJvpogykHGwxJ0Wo6FRPw3mYeX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2sRTQTtY5lSRqG9njDoYTUWPVvv.jpg",
+    "releaseInfo": "1947",
+    "description": "El teniente Scott Burnett, del servicio de guardacostas, sufre todavía de pesadillas en su estado convaleciente, pero está decidido a casarse con su novia Eve y comenzar una nueva vida. Un día, paseando por la playa, se encuentra con una mujer, Peggy, casada con un famoso pintor, Tod Butler, que quedó ciego tras una acalorada discusión con su esposa. Scott y Peggy enseguida se enamoran, pero ella se siente culpable por lo que hizo y no quiere abandonar a su marido. Sin embargo, Scott cree que Tod finge su ceguera para mantener a su esposa a su lado.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0040000",
+    "trailers": [
+      {
+        "source": "Vz9d8Dc6JCE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una mujer en la playa (Parte 1)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 1)"
+      },
+      {
+        "source": "Gd8ktyWbHJA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una mujer en la playa (Parte 2)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 2)"
+      },
+      {
+        "source": "IVmq4FvLUwI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una mujer en la playa (Parte 3)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 3)"
+      },
+      {
+        "source": "BEitFLIZ3t8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una mujer en la playa (Parte 4)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 4)"
+      },
+      {
+        "source": "aY-rs14UdUg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una mujer en la playa (Parte 5)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 5)"
+      },
+      {
+        "source": "d9xzX5wn9qo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una mujer en la playa (Parte 6)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 6)"
+      },
+      {
+        "source": "AndwzptW1F4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Woman on the Beach (1947)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Vz9d8Dc6JCE",
+        "title": "¡Qué grande es el cine! — Una mujer en la playa (Parte 1)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 1)"
+      },
+      {
+        "ytId": "Gd8ktyWbHJA",
+        "title": "¡Qué grande es el cine! — Una mujer en la playa (Parte 2)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 2)"
+      },
+      {
+        "ytId": "IVmq4FvLUwI",
+        "title": "¡Qué grande es el cine! — Una mujer en la playa (Parte 3)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 3)"
+      },
+      {
+        "ytId": "BEitFLIZ3t8",
+        "title": "¡Qué grande es el cine! — Una mujer en la playa (Parte 4)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 4)"
+      },
+      {
+        "ytId": "aY-rs14UdUg",
+        "title": "¡Qué grande es el cine! — Una mujer en la playa (Parte 5)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 5)"
+      },
+      {
+        "ytId": "d9xzX5wn9qo",
+        "title": "¡Qué grande es el cine! — Una mujer en la playa (Parte 6)",
+        "description": "Qué grande es el cine: Una mujer en la playa (parte 6)"
+      },
+      {
+        "ytId": "AndwzptW1F4",
+        "title": "Woman on the Beach (1947)"
+      }
+    ]
+  }
+}

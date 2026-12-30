@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0059825",
+    "type": "movie",
+    "name": "El tren",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6NPcGg1AVec3o7d0zBbc7RTd2eC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/632joi1VVVAB19q5rX8H0F7bL45.jpg",
+    "releaseInfo": "1964",
+    "description": "El Coronel Franz Von Waldheim se encuentra destacado en París con una misión muy concreta: hacerse con las modernas pinturas francesas, las mismas calificadas de \"degeneradas\" por los nazis, y cargarlas en un tren con destino a Alemania para el Tercer Reich. Eso sí, ha de tener mucho cuidado de no dañar la carga y, además, tiene de tiempo límite lo que tarden los aliados en reconquistar la ciudad, es decir, poco margen, ya que cada vez están más cerca.",
+    "genres": [
+      "Bélica",
+      "Suspense"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0059825",
+    "trailers": [
+      {
+        "source": "wA75AixRhqw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El tren (Parte 1)",
+        "description": "Qué grande es el cine: El tren (parte 1)"
+      },
+      {
+        "source": "OwOXMgdqPbs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El tren (Parte 2)",
+        "description": "Qué grande es el cine: El tren (parte 2)"
+      },
+      {
+        "source": "zqKT41yL9l8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El tren (Parte 3)",
+        "description": "Qué grande es el cine: El tren (parte 3)"
+      },
+      {
+        "source": "YdpqH1wRIao",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El tren (Parte 4)",
+        "description": "Qué grande es el cine: El tren (parte 4)"
+      },
+      {
+        "source": "FjnM85yPhuI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El tren (Parte 5)",
+        "description": "Qué grande es el cine: El tren (parte 5)"
+      },
+      {
+        "source": "nF5ovwrkkP8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El tren (Parte 6)",
+        "description": "Qué grande es el cine: El tren (parte 6)"
+      },
+      {
+        "source": "oVlgBxvv6Sw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El tren (Parte 7)",
+        "description": "Qué grande es el cine: El tren (parte 7)"
+      },
+      {
+        "source": "KDpjtVI1z9g",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Train (1964) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wA75AixRhqw",
+        "title": "¡Qué grande es el cine! — El tren (Parte 1)",
+        "description": "Qué grande es el cine: El tren (parte 1)"
+      },
+      {
+        "ytId": "OwOXMgdqPbs",
+        "title": "¡Qué grande es el cine! — El tren (Parte 2)",
+        "description": "Qué grande es el cine: El tren (parte 2)"
+      },
+      {
+        "ytId": "zqKT41yL9l8",
+        "title": "¡Qué grande es el cine! — El tren (Parte 3)",
+        "description": "Qué grande es el cine: El tren (parte 3)"
+      },
+      {
+        "ytId": "YdpqH1wRIao",
+        "title": "¡Qué grande es el cine! — El tren (Parte 4)",
+        "description": "Qué grande es el cine: El tren (parte 4)"
+      },
+      {
+        "ytId": "FjnM85yPhuI",
+        "title": "¡Qué grande es el cine! — El tren (Parte 5)",
+        "description": "Qué grande es el cine: El tren (parte 5)"
+      },
+      {
+        "ytId": "nF5ovwrkkP8",
+        "title": "¡Qué grande es el cine! — El tren (Parte 6)",
+        "description": "Qué grande es el cine: El tren (parte 6)"
+      },
+      {
+        "ytId": "oVlgBxvv6Sw",
+        "title": "¡Qué grande es el cine! — El tren (Parte 7)",
+        "description": "Qué grande es el cine: El tren (parte 7)"
+      },
+      {
+        "ytId": "KDpjtVI1z9g",
+        "title": "The Train (1964) Original Trailer [HD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "id": "tt0024844",
+    "type": "movie",
+    "name": "L'Atalante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vpaY2ajGa7C7CC8gnsdZltJlVS.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/dFbCil5MUoRX2s4u2XcK7knJpT.jpg",
+    "releaseInfo": "1934",
+    "description": "La joven esposa de un viejo marinero está harta de su monótona vida en la barcaza “L'Atalante”. Después de dejarse llevar por la artificiosa vida de la ciudad, dejando a su marido sumido en la desesperación, regresa con él amargamente decepcionada.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0024844",
+    "trailers": [
+      {
+        "source": "LhFkBskR9SQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — L'Atalante (Parte 1)",
+        "description": "Qué grande es el cine: L'Atalante (parte 1)"
+      },
+      {
+        "source": "_i0_KbiAqXc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — L'Atalante (Parte 2)",
+        "description": "Qué grande es el cine: L'Atalante (parte 2)"
+      },
+      {
+        "source": "czuP9meUUAg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — L'Atalante (Parte 3)",
+        "description": "Qué grande es el cine: L'Atalante (parte 3)"
+      },
+      {
+        "source": "9fhrcQCkOpk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — L'Atalante (Parte 4)",
+        "description": "Qué grande es el cine: L'Atalante (parte 4)"
+      },
+      {
+        "source": "9cgDiNjZHUE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — L'Atalante (Parte 5)",
+        "description": "Qué grande es el cine: L'Atalante (parte 5)"
+      },
+      {
+        "source": "4FivBZm1UeM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — L'Atalante (Parte 6)",
+        "description": "Qué grande es el cine: L'Atalante (parte 6)"
+      },
+      {
+        "source": "hq024oIC25I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "4K Restoration [Subtitled]"
+      },
+      {
+        "source": "vzTN0YnKmOs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "kU0DwGEqfpU",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Underwater Dance"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LhFkBskR9SQ",
+        "title": "¡Qué grande es el cine! — L'Atalante (Parte 1)",
+        "description": "Qué grande es el cine: L'Atalante (parte 1)"
+      },
+      {
+        "ytId": "_i0_KbiAqXc",
+        "title": "¡Qué grande es el cine! — L'Atalante (Parte 2)",
+        "description": "Qué grande es el cine: L'Atalante (parte 2)"
+      },
+      {
+        "ytId": "czuP9meUUAg",
+        "title": "¡Qué grande es el cine! — L'Atalante (Parte 3)",
+        "description": "Qué grande es el cine: L'Atalante (parte 3)"
+      },
+      {
+        "ytId": "9fhrcQCkOpk",
+        "title": "¡Qué grande es el cine! — L'Atalante (Parte 4)",
+        "description": "Qué grande es el cine: L'Atalante (parte 4)"
+      },
+      {
+        "ytId": "9cgDiNjZHUE",
+        "title": "¡Qué grande es el cine! — L'Atalante (Parte 5)",
+        "description": "Qué grande es el cine: L'Atalante (parte 5)"
+      },
+      {
+        "ytId": "4FivBZm1UeM",
+        "title": "¡Qué grande es el cine! — L'Atalante (Parte 6)",
+        "description": "Qué grande es el cine: L'Atalante (parte 6)"
+      },
+      {
+        "ytId": "hq024oIC25I",
+        "title": "4K Restoration [Subtitled]"
+      },
+      {
+        "ytId": "vzTN0YnKmOs",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "kU0DwGEqfpU",
+        "title": "Underwater Dance"
+      }
+    ]
+  }
+}

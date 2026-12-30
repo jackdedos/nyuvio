@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0026071",
+    "type": "movie",
+    "name": "Ana Karenina",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nSqmxdIb8fOfZqM8MmBODkltxXb.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3T8piadXjpmUf37D3XtjmHzhpGq.jpg",
+    "releaseInfo": "1935",
+    "description": "El conde Vronsky, joven y apuesto oficial, se enamora perdidamente de Anna Karenina, esposa de un alto funcionario de San Petersburgo. Cuando se conocieron en una estación de tren, un guardavías murió arrollado por un tren, y Anna interpretó este hecho como un mal augurio. Como el marido de Anna se niega concederle el divorcio, deciden vivir juntos, pero, a partir de ese momento, se verán marginados por la sociedad a la que pertenecen.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0026071",
+    "trailers": [
+      {
+        "source": "n5cy3CuEtbA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ana Karenina (Parte 1)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 1)"
+      },
+      {
+        "source": "IPjkMcHFjDE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ana Karenina (Parte 2)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 2)"
+      },
+      {
+        "source": "z6fVeTG5MPM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ana Karenina (Parte 3)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 3)"
+      },
+      {
+        "source": "TuhISWa2GpM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ana Karenina (Parte 4)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 4)"
+      },
+      {
+        "source": "G4jnE6vaNFM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ana Karenina (Parte 5)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 5)"
+      },
+      {
+        "source": "WTdufCI7Ty0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ana Karenina (Parte 6)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 6)"
+      },
+      {
+        "source": "KwYS7BYIIag",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Anna Karenina,(1935) Trailer .mpg"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n5cy3CuEtbA",
+        "title": "¡Qué grande es el cine! — Ana Karenina (Parte 1)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 1)"
+      },
+      {
+        "ytId": "IPjkMcHFjDE",
+        "title": "¡Qué grande es el cine! — Ana Karenina (Parte 2)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 2)"
+      },
+      {
+        "ytId": "z6fVeTG5MPM",
+        "title": "¡Qué grande es el cine! — Ana Karenina (Parte 3)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 3)"
+      },
+      {
+        "ytId": "TuhISWa2GpM",
+        "title": "¡Qué grande es el cine! — Ana Karenina (Parte 4)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 4)"
+      },
+      {
+        "ytId": "G4jnE6vaNFM",
+        "title": "¡Qué grande es el cine! — Ana Karenina (Parte 5)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 5)"
+      },
+      {
+        "ytId": "WTdufCI7Ty0",
+        "title": "¡Qué grande es el cine! — Ana Karenina (Parte 6)",
+        "description": "Qué grande es el cine: Ana Karenina (parte 6)"
+      },
+      {
+        "ytId": "KwYS7BYIIag",
+        "title": "Anna Karenina,(1935) Trailer .mpg"
+      }
+    ]
+  }
+}

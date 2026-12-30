@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0039305",
+    "type": "movie",
+    "name": "Callejón sin salida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/r8a4eTT39kahoktxIr9w5GOqDzW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mmhv5VyBsPHBoBBcoHfdAKwPjSv.jpg",
+    "releaseInfo": "1946",
+    "description": "Rip Murdock (Bogart) es un ex-soldado que intenta averiguar quién ha tendido una trampa a su amigo Johnny, acusándolo de asesinato y matándolo después. Investigando el oscuro pasado de su compañero durante la guerra, llega hasta Coral Chandler, la antigua novia de Johnny; pero, cautivado por su belleza, se deja atrapar en una maraña de mentiras.",
+    "genres": [
+      "Crimen",
+      "Misterio"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0039305",
+    "trailers": [
+      {
+        "source": "z0tBUC-nN-s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Callejón sin salida (Parte 1)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 1)"
+      },
+      {
+        "source": "t5DCTeNBqXU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Callejón sin salida (Parte 2)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 2)"
+      },
+      {
+        "source": "cwL0_mx296w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Callejón sin salida (Parte 3)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 3)"
+      },
+      {
+        "source": "22NHtzADcVo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Callejón sin salida (Parte 4)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 4)"
+      },
+      {
+        "source": "tUP90dtn728",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Callejón sin salida (Parte 5)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 5)"
+      },
+      {
+        "source": "xK9wOWfR1nA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Callejón sin salida (Parte 6)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 6)"
+      },
+      {
+        "source": "QNEf1LgpIPE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Callejón sin salida (Parte 7)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 7)"
+      },
+      {
+        "source": "5HiuXaPLUpc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Dead Reckoning trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "z0tBUC-nN-s",
+        "title": "¡Qué grande es el cine! — Callejón sin salida (Parte 1)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 1)"
+      },
+      {
+        "ytId": "t5DCTeNBqXU",
+        "title": "¡Qué grande es el cine! — Callejón sin salida (Parte 2)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 2)"
+      },
+      {
+        "ytId": "cwL0_mx296w",
+        "title": "¡Qué grande es el cine! — Callejón sin salida (Parte 3)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 3)"
+      },
+      {
+        "ytId": "22NHtzADcVo",
+        "title": "¡Qué grande es el cine! — Callejón sin salida (Parte 4)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 4)"
+      },
+      {
+        "ytId": "tUP90dtn728",
+        "title": "¡Qué grande es el cine! — Callejón sin salida (Parte 5)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 5)"
+      },
+      {
+        "ytId": "xK9wOWfR1nA",
+        "title": "¡Qué grande es el cine! — Callejón sin salida (Parte 6)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 6)"
+      },
+      {
+        "ytId": "QNEf1LgpIPE",
+        "title": "¡Qué grande es el cine! — Callejón sin salida (Parte 7)",
+        "description": "Qué grande es el cine: Callejón sin salida (parte 7)"
+      },
+      {
+        "ytId": "5HiuXaPLUpc",
+        "title": "Dead Reckoning trailer"
+      }
+    ]
+  }
+}

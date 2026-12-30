@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0038455",
+    "type": "movie",
+    "name": "A través del espejo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/nM8KxQx7hHtQ33ePhdCw9QFMhTX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/n6HcY2ZV8WYXGPKOBKE9cwhXhgR.jpg",
+    "releaseInfo": "1946",
+    "description": "Un médico aparece asesinado. La principal sospechosa es una mujer que fue vista abandonando el escenario del crimen, pero cuando la policía empieza a investigar hará un sorprendente descubrimiento.",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Terror"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0038455",
+    "trailers": [
+      {
+        "source": "_RwItWR4K2U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A través del espejo (Parte 1)",
+        "description": "Qué grande es el cine: A través del espejo (parte 1)"
+      },
+      {
+        "source": "czC2_W6RJYQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A través del espejo (Parte 2)",
+        "description": "Qué grande es el cine: A través del espejo (parte 2)"
+      },
+      {
+        "source": "b5kjSWu5x3Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A través del espejo (Parte 3)",
+        "description": "Qué grande es el cine: A través del espejo (parte 3)"
+      },
+      {
+        "source": "VT2SxckrbYk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A través del espejo (Parte 4)",
+        "description": "Qué grande es el cine: A través del espejo (parte 4)"
+      },
+      {
+        "source": "-vvOGV66oAE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A través del espejo (Parte 5)",
+        "description": "Qué grande es el cine: A través del espejo (parte 5)"
+      },
+      {
+        "source": "z_CZw0qSf7g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — A través del espejo (Parte 6)",
+        "description": "Qué grande es el cine: A través del espejo (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_RwItWR4K2U",
+        "title": "¡Qué grande es el cine! — A través del espejo (Parte 1)",
+        "description": "Qué grande es el cine: A través del espejo (parte 1)"
+      },
+      {
+        "ytId": "czC2_W6RJYQ",
+        "title": "¡Qué grande es el cine! — A través del espejo (Parte 2)",
+        "description": "Qué grande es el cine: A través del espejo (parte 2)"
+      },
+      {
+        "ytId": "b5kjSWu5x3Q",
+        "title": "¡Qué grande es el cine! — A través del espejo (Parte 3)",
+        "description": "Qué grande es el cine: A través del espejo (parte 3)"
+      },
+      {
+        "ytId": "VT2SxckrbYk",
+        "title": "¡Qué grande es el cine! — A través del espejo (Parte 4)",
+        "description": "Qué grande es el cine: A través del espejo (parte 4)"
+      },
+      {
+        "ytId": "-vvOGV66oAE",
+        "title": "¡Qué grande es el cine! — A través del espejo (Parte 5)",
+        "description": "Qué grande es el cine: A través del espejo (parte 5)"
+      },
+      {
+        "ytId": "z_CZw0qSf7g",
+        "title": "¡Qué grande es el cine! — A través del espejo (Parte 6)",
+        "description": "Qué grande es el cine: A través del espejo (parte 6)"
+      }
+    ]
+  }
+}

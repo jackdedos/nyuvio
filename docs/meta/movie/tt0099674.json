@@ -17,6 +17,48 @@
     "imdb_id": "tt0099674",
     "trailers": [
       {
+        "source": "7YB41Y1h7B4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El padrino III (Parte 1)",
+        "description": "Qué grande es el cine: El padrino III (parte 1)"
+      },
+      {
+        "source": "RuDxIfuPhQY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El padrino III (Parte 2)",
+        "description": "Qué grande es el cine: El padrino III (parte 2)"
+      },
+      {
+        "source": "XMJH37STUms",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El padrino III (Parte 3)",
+        "description": "Qué grande es el cine: El padrino III (parte 3)"
+      },
+      {
+        "source": "eAmeuRmIa38",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El padrino III (Parte 4)",
+        "description": "Qué grande es el cine: El padrino III (parte 4)"
+      },
+      {
+        "source": "DF2aEChqRok",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El padrino III (Parte 5)",
+        "description": "Qué grande es el cine: El padrino III (parte 5)"
+      },
+      {
+        "source": "F9guUhiksAI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El padrino III (Parte 6)",
+        "description": "Qué grande es el cine: El padrino III (parte 6)"
+      },
+      {
         "source": "CrsZzZZEpqg",
         "type": "Making Of",
         "lang": "en",
@@ -43,6 +85,36 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "7YB41Y1h7B4",
+        "title": "¡Qué grande es el cine! — El padrino III (Parte 1)",
+        "description": "Qué grande es el cine: El padrino III (parte 1)"
+      },
+      {
+        "ytId": "RuDxIfuPhQY",
+        "title": "¡Qué grande es el cine! — El padrino III (Parte 2)",
+        "description": "Qué grande es el cine: El padrino III (parte 2)"
+      },
+      {
+        "ytId": "XMJH37STUms",
+        "title": "¡Qué grande es el cine! — El padrino III (Parte 3)",
+        "description": "Qué grande es el cine: El padrino III (parte 3)"
+      },
+      {
+        "ytId": "eAmeuRmIa38",
+        "title": "¡Qué grande es el cine! — El padrino III (Parte 4)",
+        "description": "Qué grande es el cine: El padrino III (parte 4)"
+      },
+      {
+        "ytId": "DF2aEChqRok",
+        "title": "¡Qué grande es el cine! — El padrino III (Parte 5)",
+        "description": "Qué grande es el cine: El padrino III (parte 5)"
+      },
+      {
+        "ytId": "F9guUhiksAI",
+        "title": "¡Qué grande es el cine! — El padrino III (Parte 6)",
+        "description": "Qué grande es el cine: El padrino III (parte 6)"
+      },
       {
         "ytId": "CrsZzZZEpqg",
         "title": "Making Of — El padrino III (Serious Feather)",

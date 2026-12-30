@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0035015",
+    "type": "movie",
+    "name": "El cuarto mandamiento",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/vTDBlSw5lPLJi6JI7JjARNmCnZ0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pkD7zVlHpBoORTtupteZxiOxaG4.jpg",
+    "releaseInfo": "1942",
+    "description": "A finales del siglo XIX, la mansión Amberson es la más fastuosa de Indianápolis. Cuando su dueña, la bellísima Isabel, es humillada públicamente, aunque de forma involuntaria por su pretendiente Eugene Morgan, lo abandona y se casa con el torpe Wilbur Minafer. Su único hijo, George, crecerá demasiado consentido y malcriado. Años más tarde, Eugene regresa a la ciudad con su hija Lucy, de quien se enamora el engreído George.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0035015",
+    "trailers": [
+      {
+        "source": "XZJ7DFefG2I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 1)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 1)"
+      },
+      {
+        "source": "22TngxB_Gdw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 2)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 2)"
+      },
+      {
+        "source": "Wh9XriAreYM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 3)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 3)"
+      },
+      {
+        "source": "Bsh67ivPkXg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 4)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 4)"
+      },
+      {
+        "source": "WA_1IZyHqCA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 5)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 5)"
+      },
+      {
+        "source": "g_zntp8HbLY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 6)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 6)"
+      },
+      {
+        "source": "dD4LjIjOPqs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 7)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 7)"
+      },
+      {
+        "source": "ylPT4SV8WDE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Magnificent Ambersons"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "XZJ7DFefG2I",
+        "title": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 1)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 1)"
+      },
+      {
+        "ytId": "22TngxB_Gdw",
+        "title": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 2)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 2)"
+      },
+      {
+        "ytId": "Wh9XriAreYM",
+        "title": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 3)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 3)"
+      },
+      {
+        "ytId": "Bsh67ivPkXg",
+        "title": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 4)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 4)"
+      },
+      {
+        "ytId": "WA_1IZyHqCA",
+        "title": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 5)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 5)"
+      },
+      {
+        "ytId": "g_zntp8HbLY",
+        "title": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 6)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 6)"
+      },
+      {
+        "ytId": "dD4LjIjOPqs",
+        "title": "¡Qué grande es el cine! — El cuarto mandamiento (Parte 7)",
+        "description": "Qué grande es el cine: El cuarto mandamiento (parte 7)"
+      },
+      {
+        "ytId": "ylPT4SV8WDE",
+        "title": "The Magnificent Ambersons"
+      }
+    ]
+  }
+}

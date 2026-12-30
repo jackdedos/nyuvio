@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "id": "tt0055184",
+    "type": "movie",
+    "name": "Vidas rebeldes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oktGlLCkFrYDrzrbSo7MxnF1zr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uCH6NY9qstOLbBTGv0rWxB1oJJH.jpg",
+    "releaseInfo": "1961",
+    "description": "Una joven, que llega a Reno (Nevada) para divorciarse, conoce a un viejo vaquero y decide quedarse unos días en su cabaña. Poco después él descubre en las montañas una manada de caballos salvajes. Con la colaboración de un vaquero especialista en rodeos, decide capturarlos para vender la carne.",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Western"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0055184",
+    "trailers": [
+      {
+        "source": "r2aWtVUdbNM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vidas rebeldes (Parte 1)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 1)"
+      },
+      {
+        "source": "nZdkWwOR9no",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vidas rebeldes (Parte 2)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 2)"
+      },
+      {
+        "source": "CaRoxYn1gY8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vidas rebeldes (Parte 3)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 3)"
+      },
+      {
+        "source": "BvQ17RaX4Ho",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vidas rebeldes (Parte 4)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 4)"
+      },
+      {
+        "source": "e-ruxcPhYZw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vidas rebeldes (Parte 5)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 5)"
+      },
+      {
+        "source": "5JKEvw4rx4I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vidas rebeldes (Parte 6)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 6)"
+      },
+      {
+        "source": "kVlGWtJnLNo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vidas rebeldes (Parte 7)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 7)"
+      },
+      {
+        "source": "m_nT4r4-vkQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer"
+      },
+      {
+        "source": "sswlbhQpk1A",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Re-release Trailer"
+      },
+      {
+        "source": "ZbHvL8L687g",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Official Clip"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "r2aWtVUdbNM",
+        "title": "¡Qué grande es el cine! — Vidas rebeldes (Parte 1)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 1)"
+      },
+      {
+        "ytId": "nZdkWwOR9no",
+        "title": "¡Qué grande es el cine! — Vidas rebeldes (Parte 2)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 2)"
+      },
+      {
+        "ytId": "CaRoxYn1gY8",
+        "title": "¡Qué grande es el cine! — Vidas rebeldes (Parte 3)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 3)"
+      },
+      {
+        "ytId": "BvQ17RaX4Ho",
+        "title": "¡Qué grande es el cine! — Vidas rebeldes (Parte 4)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 4)"
+      },
+      {
+        "ytId": "e-ruxcPhYZw",
+        "title": "¡Qué grande es el cine! — Vidas rebeldes (Parte 5)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 5)"
+      },
+      {
+        "ytId": "5JKEvw4rx4I",
+        "title": "¡Qué grande es el cine! — Vidas rebeldes (Parte 6)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 6)"
+      },
+      {
+        "ytId": "kVlGWtJnLNo",
+        "title": "¡Qué grande es el cine! — Vidas rebeldes (Parte 7)",
+        "description": "Qué grande es el cine: Vidas rebeldes (parte 7)"
+      },
+      {
+        "ytId": "m_nT4r4-vkQ",
+        "title": "Trailer"
+      },
+      {
+        "ytId": "sswlbhQpk1A",
+        "title": "Re-release Trailer"
+      },
+      {
+        "ytId": "ZbHvL8L687g",
+        "title": "Official Clip"
+      }
+    ]
+  }
+}

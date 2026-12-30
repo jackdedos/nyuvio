@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0036027",
+    "type": "movie",
+    "name": "Yo anduve con un zombie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jcM6n8tv8WHxxg32ZF4s0VvgCm7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/bCyK6eETwA6kzxLxDDuwJ3l7Wdw.jpg",
+    "releaseInfo": "1943",
+    "description": "Vudú, zombies y magia negra se combinan en una isla misteriosa en este clásico de terror de serie B dirigido por Jacques Tourneur (\"La mujer pantera\"). Una producción de Val Lewton para uno de los títulos míticos del género.",
+    "genres": [
+      "Misterio",
+      "Terror",
+      "Drama",
+      "Fantasía"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0036027",
+    "trailers": [
+      {
+        "source": "PLeRETltl84",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 1)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 1)"
+      },
+      {
+        "source": "xbf2ksnqjSA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 2)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 2)"
+      },
+      {
+        "source": "aWguWlnJ54Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 3)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 3)"
+      },
+      {
+        "source": "tf9xKu-basM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 4)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 4)"
+      },
+      {
+        "source": "yyi_4x82j5Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 5)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 5)"
+      },
+      {
+        "source": "_oj9JqgbzRg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 6)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 6)"
+      },
+      {
+        "source": "IciPOAIpYfc",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Escrache en \"Yo anduve con un zombie\""
+      },
+      {
+        "source": "R0NhhvTNND0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "I Walked Whith a Zombie - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PLeRETltl84",
+        "title": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 1)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 1)"
+      },
+      {
+        "ytId": "xbf2ksnqjSA",
+        "title": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 2)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 2)"
+      },
+      {
+        "ytId": "aWguWlnJ54Q",
+        "title": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 3)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 3)"
+      },
+      {
+        "ytId": "tf9xKu-basM",
+        "title": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 4)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 4)"
+      },
+      {
+        "ytId": "yyi_4x82j5Y",
+        "title": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 5)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 5)"
+      },
+      {
+        "ytId": "_oj9JqgbzRg",
+        "title": "¡Qué grande es el cine! — Yo anduve con un zombie (Parte 6)",
+        "description": "Qué grande es el cine: Yo anduve con un zombie (parte 6)"
+      },
+      {
+        "ytId": "IciPOAIpYfc",
+        "title": "Escrache en \"Yo anduve con un zombie\""
+      },
+      {
+        "ytId": "R0NhhvTNND0",
+        "title": "I Walked Whith a Zombie - Trailer"
+      }
+    ]
+  }
+}

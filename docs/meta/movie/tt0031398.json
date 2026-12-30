@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "id": "tt0031398",
+    "type": "movie",
+    "name": "Gunga Din",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8fLcAvzN6t4kkE5HPRqpe5HHRYE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/e2bbVKWvsci9ZvIA773EozFkEHd.jpg",
+    "releaseInfo": "1939",
+    "description": "Cutter, MacChesney y Ballantine, tres sargentos del ejército británico unidos por una estrecha amistad, son enviados a una zona montañosa de la India para averiguar las causas de la extraña interrupción de las comunicaciones telegráficas. Los tres vivirán, en compañía de Gunga Din, su porteador de agua, diversas aventuras que les enfrentarán a los temibles tags, una secta de adoradores de la diosa Kali. Descubrirán, además, un templo escondido, serán apresados y torturados y salvarán al ejército de caer en una trampa mortal.",
+    "genres": [
+      "Aventura",
+      "Bélica",
+      "Acción",
+      "Historia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0031398",
+    "trailers": [
+      {
+        "source": "6EDjog12gBw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Gunga Din (Parte 1)",
+        "description": "Qué grande es el cine: Gunga Din (parte 1)"
+      },
+      {
+        "source": "zcXTlTUAVAs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Gunga Din (Parte 2)",
+        "description": "Qué grande es el cine: Gunga Din (parte 2)"
+      },
+      {
+        "source": "dOiPi9IhE6A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Gunga Din (Parte 3)",
+        "description": "Qué grande es el cine: Gunga Din (parte 3)"
+      },
+      {
+        "source": "UNACjE-7Z-8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Gunga Din (Parte 4)",
+        "description": "Qué grande es el cine: Gunga Din (parte 4)"
+      },
+      {
+        "source": "mNXddGoc-50",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Gunga Din (Parte 5)",
+        "description": "Qué grande es el cine: Gunga Din (parte 5)"
+      },
+      {
+        "source": "E2KgbYc4Wso",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Gunga Din (Parte 6)",
+        "description": "Qué grande es el cine: Gunga Din (parte 6)"
+      },
+      {
+        "source": "1wIMA9FRFLU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Gunga Din (1939) Official Trailer - Cary Grant, Douglas Fairbanks Jr. Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "6EDjog12gBw",
+        "title": "¡Qué grande es el cine! — Gunga Din (Parte 1)",
+        "description": "Qué grande es el cine: Gunga Din (parte 1)"
+      },
+      {
+        "ytId": "zcXTlTUAVAs",
+        "title": "¡Qué grande es el cine! — Gunga Din (Parte 2)",
+        "description": "Qué grande es el cine: Gunga Din (parte 2)"
+      },
+      {
+        "ytId": "dOiPi9IhE6A",
+        "title": "¡Qué grande es el cine! — Gunga Din (Parte 3)",
+        "description": "Qué grande es el cine: Gunga Din (parte 3)"
+      },
+      {
+        "ytId": "UNACjE-7Z-8",
+        "title": "¡Qué grande es el cine! — Gunga Din (Parte 4)",
+        "description": "Qué grande es el cine: Gunga Din (parte 4)"
+      },
+      {
+        "ytId": "mNXddGoc-50",
+        "title": "¡Qué grande es el cine! — Gunga Din (Parte 5)",
+        "description": "Qué grande es el cine: Gunga Din (parte 5)"
+      },
+      {
+        "ytId": "E2KgbYc4Wso",
+        "title": "¡Qué grande es el cine! — Gunga Din (Parte 6)",
+        "description": "Qué grande es el cine: Gunga Din (parte 6)"
+      },
+      {
+        "ytId": "1wIMA9FRFLU",
+        "title": "Gunga Din (1939) Official Trailer - Cary Grant, Douglas Fairbanks Jr. Movie HD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "id": "tt0045966",
+    "type": "movie",
+    "name": "Los caballeros del rey Arturo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5cmvVAeW4EIRmzwKqPp7d6qJh5F.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/qzaE9gBDu4DTSrmPfmctMAjbfh1.jpg",
+    "releaseInfo": "1953",
+    "description": "Después de una dura guerra, el rey Arturo, con la ayuda de Lanzarote, su caballero más fiel, consigue unificar toda Inglaterra bajo su mando. Después de ser derrotado por Arturo, Sir Mordred descubre la relación entre Ginebra, la esposa del rey, y Lanzarote, y se servirá de este hecho para acabar con el reinado de Arturo.",
+    "genres": [
+      "Romance",
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Drama"
+    ],
+    "imdbRating": "6.0",
+    "imdb_id": "tt0045966",
+    "trailers": [
+      {
+        "source": "giW1c3BdBVs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 1)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 1)"
+      },
+      {
+        "source": "pTQaLzNBoAE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 2)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 2)"
+      },
+      {
+        "source": "RJoj93eCI-Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 3)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 3)"
+      },
+      {
+        "source": "xSaDgrKIZjE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 4)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 4)"
+      },
+      {
+        "source": "NnakM0QQiG8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 5)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 5)"
+      },
+      {
+        "source": "lKk4bfWmJWo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 6)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 6)"
+      },
+      {
+        "source": "kya9QyMYbdo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Knights of the Round Table"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "giW1c3BdBVs",
+        "title": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 1)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 1)"
+      },
+      {
+        "ytId": "pTQaLzNBoAE",
+        "title": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 2)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 2)"
+      },
+      {
+        "ytId": "RJoj93eCI-Q",
+        "title": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 3)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 3)"
+      },
+      {
+        "ytId": "xSaDgrKIZjE",
+        "title": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 4)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 4)"
+      },
+      {
+        "ytId": "NnakM0QQiG8",
+        "title": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 5)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 5)"
+      },
+      {
+        "ytId": "lKk4bfWmJWo",
+        "title": "¡Qué grande es el cine! — Los caballeros del rey Arturo (Parte 6)",
+        "description": "Qué grande es el cine: Los caballeros del rey Arturo (parte 6)"
+      },
+      {
+        "ytId": "kya9QyMYbdo",
+        "title": "Knights of the Round Table"
+      }
+    ]
+  }
+}

@@ -17,6 +17,55 @@
     "imdb_id": "tt0086879",
     "trailers": [
       {
+        "source": "0HCtsz1ixdE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amadeus (Parte 1)",
+        "description": "Qué grande es el cine: Amadeus (parte 1)"
+      },
+      {
+        "source": "NWYigQ4lWA4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amadeus (Parte 2)",
+        "description": "Qué grande es el cine: Amadeus (parte 2)"
+      },
+      {
+        "source": "wEnSc4zGA7c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amadeus (Parte 3)",
+        "description": "Qué grande es el cine: Amadeus (parte 3)"
+      },
+      {
+        "source": "Z0j-7OYCGxg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amadeus (Parte 4)",
+        "description": "Qué grande es el cine: Amadeus (parte 4)"
+      },
+      {
+        "source": "oRJyOo3DEdM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amadeus (Parte 5)",
+        "description": "Qué grande es el cine: Amadeus (parte 5)"
+      },
+      {
+        "source": "1QzFlxQfbYo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amadeus (Parte 6)",
+        "description": "Qué grande es el cine: Amadeus (parte 6)"
+      },
+      {
+        "source": "j9sQK_sLqmw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amadeus (Parte 7)",
+        "description": "Qué grande es el cine: Amadeus (parte 7)"
+      },
+      {
         "source": "KpqKGixntl4",
         "type": "Making Of",
         "lang": "en",
@@ -49,6 +98,41 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "0HCtsz1ixdE",
+        "title": "¡Qué grande es el cine! — Amadeus (Parte 1)",
+        "description": "Qué grande es el cine: Amadeus (parte 1)"
+      },
+      {
+        "ytId": "NWYigQ4lWA4",
+        "title": "¡Qué grande es el cine! — Amadeus (Parte 2)",
+        "description": "Qué grande es el cine: Amadeus (parte 2)"
+      },
+      {
+        "ytId": "wEnSc4zGA7c",
+        "title": "¡Qué grande es el cine! — Amadeus (Parte 3)",
+        "description": "Qué grande es el cine: Amadeus (parte 3)"
+      },
+      {
+        "ytId": "Z0j-7OYCGxg",
+        "title": "¡Qué grande es el cine! — Amadeus (Parte 4)",
+        "description": "Qué grande es el cine: Amadeus (parte 4)"
+      },
+      {
+        "ytId": "oRJyOo3DEdM",
+        "title": "¡Qué grande es el cine! — Amadeus (Parte 5)",
+        "description": "Qué grande es el cine: Amadeus (parte 5)"
+      },
+      {
+        "ytId": "1QzFlxQfbYo",
+        "title": "¡Qué grande es el cine! — Amadeus (Parte 6)",
+        "description": "Qué grande es el cine: Amadeus (parte 6)"
+      },
+      {
+        "ytId": "j9sQK_sLqmw",
+        "title": "¡Qué grande es el cine! — Amadeus (Parte 7)",
+        "description": "Qué grande es el cine: Amadeus (parte 7)"
+      },
       {
         "ytId": "KpqKGixntl4",
         "title": "Making Of — Amadeus (Serious Feather)",

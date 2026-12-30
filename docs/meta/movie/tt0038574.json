@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0038574",
+    "type": "movie",
+    "name": "Cadenas rotas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gUurlaJpyQLAgpkNTBKwJhNFWs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5SdVucbeGF5xAHT496uPRPZVJD6.jpg",
+    "releaseInfo": "1946",
+    "description": "Adaptación de la novela \"Grandes esperanzas\" de Charles Dickens. El hijo de un humilde herrero es enviado a educarse a Londres gracias al dinero de un benefactor cuya identidad desconoce.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0038574",
+    "trailers": [
+      {
+        "source": "KVFDfhHXRHI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cadenas rotas (Parte 1)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 1)"
+      },
+      {
+        "source": "uqP6Fqxtlpc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cadenas rotas (Parte 2)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 2)"
+      },
+      {
+        "source": "OyIMpV_9w0g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cadenas rotas (Parte 3)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 3)"
+      },
+      {
+        "source": "B7wkkizKKwo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cadenas rotas (Parte 4)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 4)"
+      },
+      {
+        "source": "2CdghL7-Y0w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cadenas rotas (Parte 5)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 5)"
+      },
+      {
+        "source": "c3rq93cuepk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cadenas rotas (Parte 6)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 6)"
+      },
+      {
+        "source": "ueGOsCoG5b8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Great Expectations ≣ 1946 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KVFDfhHXRHI",
+        "title": "¡Qué grande es el cine! — Cadenas rotas (Parte 1)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 1)"
+      },
+      {
+        "ytId": "uqP6Fqxtlpc",
+        "title": "¡Qué grande es el cine! — Cadenas rotas (Parte 2)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 2)"
+      },
+      {
+        "ytId": "OyIMpV_9w0g",
+        "title": "¡Qué grande es el cine! — Cadenas rotas (Parte 3)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 3)"
+      },
+      {
+        "ytId": "B7wkkizKKwo",
+        "title": "¡Qué grande es el cine! — Cadenas rotas (Parte 4)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 4)"
+      },
+      {
+        "ytId": "2CdghL7-Y0w",
+        "title": "¡Qué grande es el cine! — Cadenas rotas (Parte 5)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 5)"
+      },
+      {
+        "ytId": "c3rq93cuepk",
+        "title": "¡Qué grande es el cine! — Cadenas rotas (Parte 6)",
+        "description": "Qué grande es el cine: Cadenas rotas (parte 6)"
+      },
+      {
+        "ytId": "ueGOsCoG5b8",
+        "title": "Great Expectations ≣ 1946 ≣ Trailer"
+      }
+    ]
+  }
+}

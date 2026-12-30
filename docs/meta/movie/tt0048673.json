@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "id": "tt0048673",
+    "type": "movie",
+    "name": "Locuras de verano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/dLd2eSGUgUYOuFYab3dDQmDL00b.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/irw2E81Cbv2OFR4LNbmUMdLd3Ko.jpg",
+    "releaseInfo": "1955",
+    "description": "Jane Hudson, una solterona americana de 40 años, decide ir a pasar unas vacaciones a Venecia. Llega a la ciudad de los canales con la esperanza de encontrar el amor que tanto tiempo ha estado buscando. Impresionada por la belleza de la ciudad, paseando va a parar a la tienda de Renato, un encantador anticuario que transformará su solitaria estancia en una inolvidable experiencia.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0048673",
+    "trailers": [
+      {
+        "source": "-flT52TGIWI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Locuras de verano (Parte 1)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 1)"
+      },
+      {
+        "source": "s4hn6q1T-2A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Locuras de verano (Parte 2)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 2)"
+      },
+      {
+        "source": "o4Tz_SHyJmw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Locuras de verano (Parte 3)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 3)"
+      },
+      {
+        "source": "-LDlv-ch378",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Locuras de verano (Parte 4)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 4)"
+      },
+      {
+        "source": "syw37P_guLA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Locuras de verano (Parte 5)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 5)"
+      },
+      {
+        "source": "_TRHz0UGfTg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-flT52TGIWI",
+        "title": "¡Qué grande es el cine! — Locuras de verano (Parte 1)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 1)"
+      },
+      {
+        "ytId": "s4hn6q1T-2A",
+        "title": "¡Qué grande es el cine! — Locuras de verano (Parte 2)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 2)"
+      },
+      {
+        "ytId": "o4Tz_SHyJmw",
+        "title": "¡Qué grande es el cine! — Locuras de verano (Parte 3)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 3)"
+      },
+      {
+        "ytId": "-LDlv-ch378",
+        "title": "¡Qué grande es el cine! — Locuras de verano (Parte 4)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 4)"
+      },
+      {
+        "ytId": "syw37P_guLA",
+        "title": "¡Qué grande es el cine! — Locuras de verano (Parte 5)",
+        "description": "Qué grande es el cine: Locuras de verano (parte 5)"
+      },
+      {
+        "ytId": "_TRHz0UGfTg",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

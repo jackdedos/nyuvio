@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0075147",
+    "type": "movie",
+    "name": "Robin y Marian",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/eRaYiNt0piwfB1LdeUJnMnFcxXs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lw5HdgozS0j9rwqHWyDycgAa3GJ.jpg",
+    "releaseInfo": "1976",
+    "description": "Desilusionados por los años que perdieron luchando como cruzados en Tierra Santa, Robin Hood y su amigo Little John regresan a Inglaterra y se dan cuenta de que todo ha vuelto a ser como antes.",
+    "genres": [
+      "Aventura",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0075147",
+    "trailers": [
+      {
+        "source": "8N9O_e9U0vc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Robin y Marian (Parte 1)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 1)"
+      },
+      {
+        "source": "5Ikk3JbRVOA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Robin y Marian (Parte 2)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 2)"
+      },
+      {
+        "source": "gunTtqqqcKw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Robin y Marian (Parte 3)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 3)"
+      },
+      {
+        "source": "5lEAwE01qCc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Robin y Marian (Parte 4)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 4)"
+      },
+      {
+        "source": "AB0Gpd-_Vr8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Robin y Marian (Parte 5)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 5)"
+      },
+      {
+        "source": "4PuG3PIMvbs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Robin y Marian (Parte 6)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 6)"
+      },
+      {
+        "source": "wK6DuGgTM3o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Robin y Marian (Parte 7)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 7)"
+      },
+      {
+        "source": "-GTXXfZR8IE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Robin and Marian (1976) ORIGINAL TRAILER"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "8N9O_e9U0vc",
+        "title": "¡Qué grande es el cine! — Robin y Marian (Parte 1)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 1)"
+      },
+      {
+        "ytId": "5Ikk3JbRVOA",
+        "title": "¡Qué grande es el cine! — Robin y Marian (Parte 2)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 2)"
+      },
+      {
+        "ytId": "gunTtqqqcKw",
+        "title": "¡Qué grande es el cine! — Robin y Marian (Parte 3)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 3)"
+      },
+      {
+        "ytId": "5lEAwE01qCc",
+        "title": "¡Qué grande es el cine! — Robin y Marian (Parte 4)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 4)"
+      },
+      {
+        "ytId": "AB0Gpd-_Vr8",
+        "title": "¡Qué grande es el cine! — Robin y Marian (Parte 5)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 5)"
+      },
+      {
+        "ytId": "4PuG3PIMvbs",
+        "title": "¡Qué grande es el cine! — Robin y Marian (Parte 6)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 6)"
+      },
+      {
+        "ytId": "wK6DuGgTM3o",
+        "title": "¡Qué grande es el cine! — Robin y Marian (Parte 7)",
+        "description": "Qué grande es el cine: Robin y Marian (parte 7)"
+      },
+      {
+        "ytId": "-GTXXfZR8IE",
+        "title": "Robin and Marian (1976) ORIGINAL TRAILER"
+      }
+    ]
+  }
+}

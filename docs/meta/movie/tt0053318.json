@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0053318",
+    "type": "movie",
+    "name": "De repente, el último verano",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tFD6PQENC63tKrYb1Hb8QEn463Z.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pMIIOovLyyCr8W5JFOqsSO8gK1r.jpg",
+    "releaseInfo": "1959",
+    "description": "En la Nueva Orleans de 1937, una rica viuda, la señora Venable, ofrece al doctor Cukrowicz los fondos para crear un hospital a condición de que practique una lobotomía a su sobrina Catherine. La señora Venable se encuentra perturbada por la reciente muerte en Europa de su hijo Sebastian, con quien solía viajar todos los veranos, salvo el último, en el que Sebastian prefirió llevar como acompañante a su prima Catherine.",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0053318",
+    "trailers": [
+      {
+        "source": "-Ebt9k88lIE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — De repente, el último verano (Parte 1)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 1)"
+      },
+      {
+        "source": "ObsRP29h0-Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — De repente, el último verano (Parte 2)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 2)"
+      },
+      {
+        "source": "mP63baLZGMk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — De repente, el último verano (Parte 3)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 3)"
+      },
+      {
+        "source": "jDrDgFjnt7s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — De repente, el último verano (Parte 4)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 4)"
+      },
+      {
+        "source": "IjDTew4TZRA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — De repente, el último verano (Parte 5)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 5)"
+      },
+      {
+        "source": "sHAkalCkrLM",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Suddenly, Last Summer (1959) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "-Ebt9k88lIE",
+        "title": "¡Qué grande es el cine! — De repente, el último verano (Parte 1)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 1)"
+      },
+      {
+        "ytId": "ObsRP29h0-Y",
+        "title": "¡Qué grande es el cine! — De repente, el último verano (Parte 2)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 2)"
+      },
+      {
+        "ytId": "mP63baLZGMk",
+        "title": "¡Qué grande es el cine! — De repente, el último verano (Parte 3)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 3)"
+      },
+      {
+        "ytId": "jDrDgFjnt7s",
+        "title": "¡Qué grande es el cine! — De repente, el último verano (Parte 4)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 4)"
+      },
+      {
+        "ytId": "IjDTew4TZRA",
+        "title": "¡Qué grande es el cine! — De repente, el último verano (Parte 5)",
+        "description": "Qué grande es el cine: De repente, el último verano (parte 5)"
+      },
+      {
+        "ytId": "sHAkalCkrLM",
+        "title": "Suddenly, Last Summer (1959) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

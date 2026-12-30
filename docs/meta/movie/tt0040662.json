@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0040662",
+    "type": "movie",
+    "name": "Oliver Twist",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zEkA7FKK3nenSl8mxhvhqC2euar.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cySQNHMxuWvNiIp2hZPjTaJFLwa.jpg",
+    "releaseInfo": "1948",
+    "description": "Inglaterra, siglo XIX. Famosa adaptación de la novela homónima de Charles Dickens. Oliver es un niño huérfano al que su madre, una joven soltera, abandonó a las puertas de un orfanato. Para librarse de él, el malvado director de la institución, decide venderlo a un empresario como aprendiz de su taller. Cansado de los malos tratos que recibe, huye y acaba uniéndose a un grupo de pequeños rateros que viven bajo la férula de un viejo tiránico.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0040662",
+    "trailers": [
+      {
+        "source": "4QK50gbdswA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver Twist (Parte 1)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 1)"
+      },
+      {
+        "source": "ZLfHW9fMMcg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver Twist (Parte 2)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 2)"
+      },
+      {
+        "source": "E41v_JwZwbY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver Twist (Parte 3)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 3)"
+      },
+      {
+        "source": "qJMcD3wVw9A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver Twist (Parte 4)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 4)"
+      },
+      {
+        "source": "DRYtB0fB-gU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver Twist (Parte 5)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 5)"
+      },
+      {
+        "source": "L8hw7C9KPKw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver Twist (Parte 6)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 6)"
+      },
+      {
+        "source": "Z2Oc0wuRA-I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Oliver Twist ≣ 1948 ≣ Trailer"
+      },
+      {
+        "source": "ulKAAJWVFDc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Oliver Twist Film Trailer - 1948. (Starring John Howard Davis)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "4QK50gbdswA",
+        "title": "¡Qué grande es el cine! — Oliver Twist (Parte 1)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 1)"
+      },
+      {
+        "ytId": "ZLfHW9fMMcg",
+        "title": "¡Qué grande es el cine! — Oliver Twist (Parte 2)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 2)"
+      },
+      {
+        "ytId": "E41v_JwZwbY",
+        "title": "¡Qué grande es el cine! — Oliver Twist (Parte 3)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 3)"
+      },
+      {
+        "ytId": "qJMcD3wVw9A",
+        "title": "¡Qué grande es el cine! — Oliver Twist (Parte 4)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 4)"
+      },
+      {
+        "ytId": "DRYtB0fB-gU",
+        "title": "¡Qué grande es el cine! — Oliver Twist (Parte 5)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 5)"
+      },
+      {
+        "ytId": "L8hw7C9KPKw",
+        "title": "¡Qué grande es el cine! — Oliver Twist (Parte 6)",
+        "description": "Qué grande es el cine: Oliver Twist (parte 6)"
+      },
+      {
+        "ytId": "Z2Oc0wuRA-I",
+        "title": "Oliver Twist ≣ 1948 ≣ Trailer"
+      },
+      {
+        "ytId": "ulKAAJWVFDc",
+        "title": "Oliver Twist Film Trailer - 1948. (Starring John Howard Davis)"
+      }
+    ]
+  }
+}

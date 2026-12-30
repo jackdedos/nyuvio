@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0050613",
+    "type": "movie",
+    "name": "Trono de sangre",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4qggbvXbBZjvEALqEjyAQdaMTfM.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rohRr9XqTRF8YwLMGAnTprg3GnL.jpg",
+    "releaseInfo": "1957",
+    "description": "Japón feudal, siglo XVI. Adaptación del \"Macbeth\" de William Shakespeare. Cuando los generales Taketori Washizu y Yoshaki Miki regresan de una victoriosa batalla, se encuentran en el camino con una extraña anciana, que profetiza que Washizu llegará a ser el señor del Castillo del Norte. A partir de ese momento, su esposa lo instigará hasta convencerlo de que debe cumplir su destino.",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "7.9",
+    "imdb_id": "tt0050613",
+    "trailers": [
+      {
+        "source": "_09zqZy0Ly0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trono de sangre (Parte 1)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 1)"
+      },
+      {
+        "source": "6c2GeT1qiec",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trono de sangre (Parte 2)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 2)"
+      },
+      {
+        "source": "ffxzd2FEDso",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trono de sangre (Parte 3)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 3)"
+      },
+      {
+        "source": "rEsCKpkRIrk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trono de sangre (Parte 4)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 4)"
+      },
+      {
+        "source": "naknpvkKEng",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trono de sangre (Parte 5)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 5)"
+      },
+      {
+        "source": "lTsyk6GEjOc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trono de sangre (Parte 6)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 6)"
+      },
+      {
+        "source": "rt5765E91MU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trono de sangre (Parte 7)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 7)"
+      },
+      {
+        "source": "oa0CcrHB4rc",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Throne of Blood (1957) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "_09zqZy0Ly0",
+        "title": "¡Qué grande es el cine! — Trono de sangre (Parte 1)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 1)"
+      },
+      {
+        "ytId": "6c2GeT1qiec",
+        "title": "¡Qué grande es el cine! — Trono de sangre (Parte 2)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 2)"
+      },
+      {
+        "ytId": "ffxzd2FEDso",
+        "title": "¡Qué grande es el cine! — Trono de sangre (Parte 3)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 3)"
+      },
+      {
+        "ytId": "rEsCKpkRIrk",
+        "title": "¡Qué grande es el cine! — Trono de sangre (Parte 4)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 4)"
+      },
+      {
+        "ytId": "naknpvkKEng",
+        "title": "¡Qué grande es el cine! — Trono de sangre (Parte 5)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 5)"
+      },
+      {
+        "ytId": "lTsyk6GEjOc",
+        "title": "¡Qué grande es el cine! — Trono de sangre (Parte 6)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 6)"
+      },
+      {
+        "ytId": "rt5765E91MU",
+        "title": "¡Qué grande es el cine! — Trono de sangre (Parte 7)",
+        "description": "Qué grande es el cine: Trono de sangre (parte 7)"
+      },
+      {
+        "ytId": "oa0CcrHB4rc",
+        "title": "Throne of Blood (1957) Original Trailer [HD]"
+      }
+    ]
+  }
+}

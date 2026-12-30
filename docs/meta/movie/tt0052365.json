@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0052365",
+    "type": "movie",
+    "name": "Los Vikingos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/4xE1BX51KRKMBzO4BbiHfqxll4X.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uRi6TrBzjXG3IsPqnUP8cz61NRD.jpg",
+    "releaseInfo": "1958",
+    "description": "En la Alta Edad Media, los vikingos o normandos (hombres del Norte) adoraban a Odin, el dios pagano de la guerra, que los guiaba a través de los mares cada vez que emprendían sus habituales incursiones de saqueo. Einar y Eric, hijos ambos del rey vikingo Ragnar -aunque ignoraban su parentesco-, se odiaban profundamente, pero se vieron obligados a luchar juntos para rescatar a la princesa Morgana, de la que ambos estaban enamorados, de las garras del rey de Inglaterra.",
+    "genres": [
+      "Aventura",
+      "Historia",
+      "Acción"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0052365",
+    "trailers": [
+      {
+        "source": "jVwg8Vm-XME",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Vikingos (Parte 1)",
+        "description": "Qué grande es el cine: Los vikingos (parte 1)"
+      },
+      {
+        "source": "BmUWk-SsTZY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Vikingos (Parte 2)",
+        "description": "Qué grande es el cine: Los vikingos (parte 2)"
+      },
+      {
+        "source": "kzDbvZ5VNPo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Vikingos (Parte 3)",
+        "description": "Qué grande es el cine: Los vikingos (parte 3)"
+      },
+      {
+        "source": "KTbnSmugYVA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Vikingos (Parte 4)",
+        "description": "Qué grande es el cine: Los vikingos (parte 4)"
+      },
+      {
+        "source": "A_IDEyt4jUo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Vikingos (Parte 5)",
+        "description": "Qué grande es el cine: Los vikingos (parte 5)"
+      },
+      {
+        "source": "IvrJODAHKN4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los Vikingos (Parte 6)",
+        "description": "Qué grande es el cine: Los vikingos (parte 6)"
+      },
+      {
+        "source": "ERIs9RZmlJU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Vikings ≣ 1958 ≣ Trailer"
+      },
+      {
+        "source": "z0FF9JLIj1c",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Movie Trailer - The Vikings (1958)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "jVwg8Vm-XME",
+        "title": "¡Qué grande es el cine! — Los Vikingos (Parte 1)",
+        "description": "Qué grande es el cine: Los vikingos (parte 1)"
+      },
+      {
+        "ytId": "BmUWk-SsTZY",
+        "title": "¡Qué grande es el cine! — Los Vikingos (Parte 2)",
+        "description": "Qué grande es el cine: Los vikingos (parte 2)"
+      },
+      {
+        "ytId": "kzDbvZ5VNPo",
+        "title": "¡Qué grande es el cine! — Los Vikingos (Parte 3)",
+        "description": "Qué grande es el cine: Los vikingos (parte 3)"
+      },
+      {
+        "ytId": "KTbnSmugYVA",
+        "title": "¡Qué grande es el cine! — Los Vikingos (Parte 4)",
+        "description": "Qué grande es el cine: Los vikingos (parte 4)"
+      },
+      {
+        "ytId": "A_IDEyt4jUo",
+        "title": "¡Qué grande es el cine! — Los Vikingos (Parte 5)",
+        "description": "Qué grande es el cine: Los vikingos (parte 5)"
+      },
+      {
+        "ytId": "IvrJODAHKN4",
+        "title": "¡Qué grande es el cine! — Los Vikingos (Parte 6)",
+        "description": "Qué grande es el cine: Los vikingos (parte 6)"
+      },
+      {
+        "ytId": "ERIs9RZmlJU",
+        "title": "The Vikings ≣ 1958 ≣ Trailer"
+      },
+      {
+        "ytId": "z0FF9JLIj1c",
+        "title": "Movie Trailer - The Vikings (1958)"
+      }
+    ]
+  }
+}

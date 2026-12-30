@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0077138",
+    "type": "movie",
+    "name": "El árbol de los zuecos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/sRCw7InfepeXhEpWxENJlqd9gXY.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/viyEqVStJ9bjgyGh71TNMVqOZI.jpg",
+    "releaseInfo": "1978",
+    "description": "Relato en tono semidocumental sobre los campesinos bergamascos (Lombardía), que llevan una vida dura y sacrificada, pero llena de gran dignidad. La ambientación es solemne y serena como la música de Bach que le sirve de fondo. Obtuvo excelentes críticas.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.6",
+    "imdb_id": "tt0077138",
+    "trailers": [
+      {
+        "source": "Bo2q7YD5rp4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 1)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 1)"
+      },
+      {
+        "source": "wTXrBV5G6rw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 2)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 2)"
+      },
+      {
+        "source": "mCbR7ONOOtc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 3)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 3)"
+      },
+      {
+        "source": "dluz-DezDz0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 4)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 4)"
+      },
+      {
+        "source": "1-cB_T6dJ6k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 5)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 5)"
+      },
+      {
+        "source": "kFf65lqtUL0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 6)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 6)"
+      },
+      {
+        "source": "v6LAOc3M6b0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer [Subtitled]"
+      },
+      {
+        "source": "4oYqy0PnGXs",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Tree of Wooden Clogs (1978) Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Bo2q7YD5rp4",
+        "title": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 1)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 1)"
+      },
+      {
+        "ytId": "wTXrBV5G6rw",
+        "title": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 2)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 2)"
+      },
+      {
+        "ytId": "mCbR7ONOOtc",
+        "title": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 3)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 3)"
+      },
+      {
+        "ytId": "dluz-DezDz0",
+        "title": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 4)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 4)"
+      },
+      {
+        "ytId": "1-cB_T6dJ6k",
+        "title": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 5)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 5)"
+      },
+      {
+        "ytId": "kFf65lqtUL0",
+        "title": "¡Qué grande es el cine! — El árbol de los zuecos (Parte 6)",
+        "description": "Qué grande es el cine: El árbol de los zuecos (parte 6)"
+      },
+      {
+        "ytId": "v6LAOc3M6b0",
+        "title": "Trailer [Subtitled]"
+      },
+      {
+        "ytId": "4oYqy0PnGXs",
+        "title": "The Tree of Wooden Clogs (1978) Trailer"
+      }
+    ]
+  }
+}

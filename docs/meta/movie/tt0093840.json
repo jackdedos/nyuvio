@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tt0093840",
+    "type": "movie",
+    "name": "Remando al viento",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/xt6jXsCLlgQO88BYraK2NelCyAj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hEnwoGVYq6cdChZr93VH3hNXX8x.jpg",
+    "releaseInfo": "1988",
+    "description": "Dos poetas ingleses, Mary Shelley y Lord Byron, se ven obligados a huir de Inglaterra. Durante el viaje, Mary recuerda cómo conoció en casa de su padre adoptivo al joven y apasionado poeta Shelley, cómo lo amó y cómo se fugó con él. También evoca una cita con Byron en Suiza. Pero, sobre todo, rememora una noche de noviembre de 1816 durante la cual, mientras sus amigos contaban historias de terror, ella daba a luz al legendario monstruo de Frankenstein.",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Romance",
+      "Suspense"
+    ],
+    "imdbRating": "5.8",
+    "imdb_id": "tt0093840",
+    "trailers": [
+      {
+        "source": "phFnbQcnRCU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Remando al viento",
+        "description": "Que grande es el cine - Remando al viento"
+      },
+      {
+        "source": "92U3orszabY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Remando al viento (trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "phFnbQcnRCU",
+        "title": "¡Qué grande es el cine! — Remando al viento",
+        "description": "Que grande es el cine - Remando al viento"
+      },
+      {
+        "ytId": "92U3orszabY",
+        "title": "Remando al viento (trailer)"
+      }
+    ]
+  }
+}

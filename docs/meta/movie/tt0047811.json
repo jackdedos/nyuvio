@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0047811",
+    "type": "movie",
+    "name": "Sólo el cielo lo sabe",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5mycJKgG5fjkyYqtJXjkpnqZG2M.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iQQ4jjYV8fgdEHDgkgSrc4mWgUx.jpg",
+    "releaseInfo": "1955",
+    "description": "Una viuda de buena familia inicia un romance con su apuesto jardinero. A pesar de pertenecer a dos mundos completamente diferentes deciden casarse, pero su amor tropieza con el rechazo de los hijos de la mujer y de su círculo social.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0047811",
+    "trailers": [
+      {
+        "source": "BhR7PS8fEkE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 1)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 1)"
+      },
+      {
+        "source": "3d_ENK-3ecQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 2)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 2)"
+      },
+      {
+        "source": "D63kBCn68rA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 3)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 3)"
+      },
+      {
+        "source": "fC2uOfqolJY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 4)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 4)"
+      },
+      {
+        "source": "FTUOpL4GidA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 5)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 5)"
+      },
+      {
+        "source": "0HFQh02LH28",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 6)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 6)"
+      },
+      {
+        "source": "BmMSH4Xw8oM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Jane Wyman in All That Heaven Allows"
+      },
+      {
+        "source": "3H8yXanHW1I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "All That Heaven Allows (1955) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "BhR7PS8fEkE",
+        "title": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 1)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 1)"
+      },
+      {
+        "ytId": "3d_ENK-3ecQ",
+        "title": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 2)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 2)"
+      },
+      {
+        "ytId": "D63kBCn68rA",
+        "title": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 3)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 3)"
+      },
+      {
+        "ytId": "fC2uOfqolJY",
+        "title": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 4)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 4)"
+      },
+      {
+        "ytId": "FTUOpL4GidA",
+        "title": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 5)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 5)"
+      },
+      {
+        "ytId": "0HFQh02LH28",
+        "title": "¡Qué grande es el cine! — Sólo el cielo lo sabe (Parte 6)",
+        "description": "Qué grande es el cine: Sólo el cielo lo sabe (parte 6)"
+      },
+      {
+        "ytId": "BmMSH4Xw8oM",
+        "title": "Jane Wyman in All That Heaven Allows"
+      },
+      {
+        "ytId": "3H8yXanHW1I",
+        "title": "All That Heaven Allows (1955) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

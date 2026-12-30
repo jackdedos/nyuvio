@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0009968",
+    "type": "movie",
+    "name": "Lirios rotos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/njwFIUL76zaRmPemnrZVmmTSCjz.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3DW3xHM7FgdE8XzpODbEfvlR9qR.jpg",
+    "releaseInfo": "1919",
+    "description": "La obra maestra más trágica, poética y melodramática de Griffith Historia sobre una joven que vive en el barrio londinense de Limehouse, que se encuentra atrapada en un ambiente de violencia, en el que su padre, un rudo y malhumorado boxeador ,aficionado a la bebida, la maltrata sin cesar. Testigo de todo ello, es un joven y noble tendero inmigrante chino, que se enamorará de ella y tratará de ayudarla y darle cobijo.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0009968",
+    "trailers": [
+      {
+        "source": "q_bt6ee0vhQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Lirios rotos",
+        "description": "Qué grande es el cine: “La quimera del oro” + “Lirios rotos”"
+      },
+      {
+        "source": "kF6B9_Pwgpw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Broken Blossoms"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "q_bt6ee0vhQ",
+        "title": "¡Qué grande es el cine! — Lirios rotos",
+        "description": "Qué grande es el cine: “La quimera del oro” + “Lirios rotos”"
+      },
+      {
+        "ytId": "kF6B9_Pwgpw",
+        "title": "Broken Blossoms"
+      }
+    ]
+  }
+}

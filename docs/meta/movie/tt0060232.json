@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0060232",
+    "type": "movie",
+    "name": "La jauría humana",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/82HzUGTJPGjCFQ2r9CmBtvVVrS0.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/v1qEgoa9gqdomROteK8ceelJueJ.jpg",
+    "releaseInfo": "1966",
+    "description": "Casi todos los habitantes de una pequeña ciudad de Texas piensan que su comisario es una simple marioneta del todopoderoso petrolero Val Rogers. Pero todo cambia cuando el joven Bubber Reeves escapa de la prisión. Y es que mientras el agente quiere entregar vivo al fugitivo, Rogers desea que le mate, pues teme por la vida de su hijo, que ha tenido una aventura con la mujer del fugitivo.",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0060232",
+    "trailers": [
+      {
+        "source": "kzGJrlZz9Dw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jauría humana (Parte 1)",
+        "description": "Qué grande es el cine: La jauría humana (parte 1)"
+      },
+      {
+        "source": "aRVdAcaGstY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jauría humana (Parte 2)",
+        "description": "Qué grande es el cine: La jauría humana (parte 2)"
+      },
+      {
+        "source": "uUn54GW8qvw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jauría humana (Parte 3)",
+        "description": "Qué grande es el cine: La jauría humana (parte 3)"
+      },
+      {
+        "source": "c7io-YNid7c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jauría humana (Parte 4)",
+        "description": "Qué grande es el cine: La jauría humana (parte 4)"
+      },
+      {
+        "source": "c-2NeKSKECk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jauría humana (Parte 5)",
+        "description": "Qué grande es el cine: La jauría humana (parte 5)"
+      },
+      {
+        "source": "N5IKbc1PyzM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jauría humana (Parte 6)",
+        "description": "Qué grande es el cine: La jauría humana (parte 6)"
+      },
+      {
+        "source": "SNk_r-D027o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La jauría humana (Parte 7)",
+        "description": "Qué grande es el cine: La jauría humana (parte 7)"
+      },
+      {
+        "source": "plmBOSpRGiw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Chase (1966) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kzGJrlZz9Dw",
+        "title": "¡Qué grande es el cine! — La jauría humana (Parte 1)",
+        "description": "Qué grande es el cine: La jauría humana (parte 1)"
+      },
+      {
+        "ytId": "aRVdAcaGstY",
+        "title": "¡Qué grande es el cine! — La jauría humana (Parte 2)",
+        "description": "Qué grande es el cine: La jauría humana (parte 2)"
+      },
+      {
+        "ytId": "uUn54GW8qvw",
+        "title": "¡Qué grande es el cine! — La jauría humana (Parte 3)",
+        "description": "Qué grande es el cine: La jauría humana (parte 3)"
+      },
+      {
+        "ytId": "c7io-YNid7c",
+        "title": "¡Qué grande es el cine! — La jauría humana (Parte 4)",
+        "description": "Qué grande es el cine: La jauría humana (parte 4)"
+      },
+      {
+        "ytId": "c-2NeKSKECk",
+        "title": "¡Qué grande es el cine! — La jauría humana (Parte 5)",
+        "description": "Qué grande es el cine: La jauría humana (parte 5)"
+      },
+      {
+        "ytId": "N5IKbc1PyzM",
+        "title": "¡Qué grande es el cine! — La jauría humana (Parte 6)",
+        "description": "Qué grande es el cine: La jauría humana (parte 6)"
+      },
+      {
+        "ytId": "SNk_r-D027o",
+        "title": "¡Qué grande es el cine! — La jauría humana (Parte 7)",
+        "description": "Qué grande es el cine: La jauría humana (parte 7)"
+      },
+      {
+        "ytId": "plmBOSpRGiw",
+        "title": "The Chase (1966) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

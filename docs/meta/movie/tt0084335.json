@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0084335",
+    "type": "movie",
+    "name": "Desaparecido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mFKaW1c66gjGjuQ3vsBnJ1ooKQr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/49rQkLwYxUK7zQP69e87MspS4E2.jpg",
+    "releaseInfo": "1982",
+    "description": "Charles Horman (John Shea), un joven e idealista periodista norteamericano, desaparece de su domicilio en Santiago de Chile tras el golpe de Estado del general Augusto Pinochet (11-9-1973). Su mujer (Sissy Spacek) y su padre (Jack Lemmon), que se traslada allí desde los Estados Unidos, intentan averiguar su paradero y vivirán una auténtica odisea recorriendo las instituciones diplomáticas norteamericanas y tropezando con infinitas trabas burocráticas.",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0084335",
+    "trailers": [
+      {
+        "source": "3oj79iyWGDI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desaparecido (Parte 1)",
+        "description": "Qué grande es el cine: Desaparecido (parte 1)"
+      },
+      {
+        "source": "vTUUxFFar_A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desaparecido (Parte 2)",
+        "description": "Qué grande es el cine: Desaparecido (parte 2)"
+      },
+      {
+        "source": "jpbSMkMw5n0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desaparecido (Parte 3)",
+        "description": "Qué grande es el cine: Desaparecido (parte 3)"
+      },
+      {
+        "source": "BRyMbQRE2jg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desaparecido (Parte 4)",
+        "description": "Qué grande es el cine: Desaparecido (parte 4)"
+      },
+      {
+        "source": "DOzNuVmoO2Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desaparecido (Parte 5)",
+        "description": "Qué grande es el cine: Desaparecido (parte 5)"
+      },
+      {
+        "source": "WNip4jgiLr8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desaparecido (Parte 6)",
+        "description": "Qué grande es el cine: Desaparecido (parte 6)"
+      },
+      {
+        "source": "QN9WLG3T1YU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desaparecido (Parte 7)",
+        "description": "Qué grande es el cine: Desaparecido (parte 7)"
+      },
+      {
+        "source": "HILCFL3-2ys",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3oj79iyWGDI",
+        "title": "¡Qué grande es el cine! — Desaparecido (Parte 1)",
+        "description": "Qué grande es el cine: Desaparecido (parte 1)"
+      },
+      {
+        "ytId": "vTUUxFFar_A",
+        "title": "¡Qué grande es el cine! — Desaparecido (Parte 2)",
+        "description": "Qué grande es el cine: Desaparecido (parte 2)"
+      },
+      {
+        "ytId": "jpbSMkMw5n0",
+        "title": "¡Qué grande es el cine! — Desaparecido (Parte 3)",
+        "description": "Qué grande es el cine: Desaparecido (parte 3)"
+      },
+      {
+        "ytId": "BRyMbQRE2jg",
+        "title": "¡Qué grande es el cine! — Desaparecido (Parte 4)",
+        "description": "Qué grande es el cine: Desaparecido (parte 4)"
+      },
+      {
+        "ytId": "DOzNuVmoO2Y",
+        "title": "¡Qué grande es el cine! — Desaparecido (Parte 5)",
+        "description": "Qué grande es el cine: Desaparecido (parte 5)"
+      },
+      {
+        "ytId": "WNip4jgiLr8",
+        "title": "¡Qué grande es el cine! — Desaparecido (Parte 6)",
+        "description": "Qué grande es el cine: Desaparecido (parte 6)"
+      },
+      {
+        "ytId": "QN9WLG3T1YU",
+        "title": "¡Qué grande es el cine! — Desaparecido (Parte 7)",
+        "description": "Qué grande es el cine: Desaparecido (parte 7)"
+      },
+      {
+        "ytId": "HILCFL3-2ys",
+        "title": "Official Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0067989",
+    "type": "movie",
+    "name": "Dos hombres contra el oeste",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/65hlKPQXalUyc1fuMP9oDDZH3hl.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/85u80PRhSBg67iNKjM0Ggqm0CTA.jpg",
+    "releaseInfo": "1971",
+    "description": "Tras la muerte accidental y absurda de un compañero durante el trabajo, por el que cobran un sueldo miserable, dos excelentes vaqueros, uno joven y otro maduro, deciden atracar un banco. Huyendo de la justicia y perseguidos por una cuadrilla dirigida por el hijo mayor de su antiguo jefe, se darán cuenta de que han cometido un error.",
+    "genres": [
+      "Acción",
+      "Western"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0067989",
+    "trailers": [
+      {
+        "source": "tICvVSdKE1I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 1)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 1)"
+      },
+      {
+        "source": "zW1Yop65iI4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 2)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 2)"
+      },
+      {
+        "source": "U4Czdn-tUX8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 3)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 3)"
+      },
+      {
+        "source": "822CfQ3WacU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 4)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 4)"
+      },
+      {
+        "source": "oeTTU3lXr30",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 5)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 5)"
+      },
+      {
+        "source": "wXoMgK6Yh68",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 6)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 6)"
+      },
+      {
+        "source": "7rDHeSXZD4s",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Wild Rovers (1971) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "tICvVSdKE1I",
+        "title": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 1)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 1)"
+      },
+      {
+        "ytId": "zW1Yop65iI4",
+        "title": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 2)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 2)"
+      },
+      {
+        "ytId": "U4Czdn-tUX8",
+        "title": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 3)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 3)"
+      },
+      {
+        "ytId": "822CfQ3WacU",
+        "title": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 4)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 4)"
+      },
+      {
+        "ytId": "oeTTU3lXr30",
+        "title": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 5)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 5)"
+      },
+      {
+        "ytId": "wXoMgK6Yh68",
+        "title": "¡Qué grande es el cine! — Dos hombres contra el oeste (Parte 6)",
+        "description": "Qué grande es el cine: Dos hombres contra el oeste (parte 6)"
+      },
+      {
+        "ytId": "7rDHeSXZD4s",
+        "title": "Wild Rovers (1971) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

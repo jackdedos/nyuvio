@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0045034",
+    "type": "movie",
+    "name": "El placer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/15eBzcwGLypFqbacsaFeOAnEmuP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ceVcrZeak4gfbtGUnAUpWIzeiFR.jpg",
+    "releaseInfo": "1952",
+    "description": "Adaptación de tres cuentos del escritor francés Guy de Maupassant que versan sobre el placer:\r (1) Un hombre extraño, que asiste a un popular baile de máscaras en París, baila hasta caer extenuado. El médico que lo atiende descubre sorprendido que tras la máscara se oculta un anciano. Cuando lo acompaña a su casa, la esposa le cuenta al médico la triste historia del bailarín.  (2) A Madame Tellier, que regenta un prostíbulo, la invita su hermano Joseph a la primera comunión de su hija. La Madame cierra el negocio y se traslada con sus pupilas a la lejana granja de Joseph para asistir a la ceremonia. Terminada la fiesta, regresan al prostíbulo en medio del regocijo de los hombres, que ya las echaban de menos.  (3) Un famoso artista se enamora de su bella modelo Josephine. Sólo pinta retratos de ella y alcanza el éxito, pero su historia de amor tiene un final inesperado.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0045034",
+    "trailers": [
+      {
+        "source": "w_cCCwS3Cxw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El placer (Parte 1)",
+        "description": "Qué grande es el cine: El placer (parte 1)"
+      },
+      {
+        "source": "y063z3F-8UM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El placer (Parte 2)",
+        "description": "Qué grande es el cine: El placer (parte 2)"
+      },
+      {
+        "source": "wXQZcvTIcKM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El placer (Parte 3)",
+        "description": "Qué grande es el cine: El placer (parte 3)"
+      },
+      {
+        "source": "korPZ4--V0g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El placer (Parte 5)",
+        "description": "Qué grande es el cine: El placer (parte 5)"
+      },
+      {
+        "source": "wqGyGXB7SlY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El placer (Parte 6)",
+        "description": "Qué grande es el cine: El placer (parte 6)"
+      },
+      {
+        "source": "nUAq1tZhG0U",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Le Plaisir (1952) Max Ophüls (from part \"La Modèle\")"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "w_cCCwS3Cxw",
+        "title": "¡Qué grande es el cine! — El placer (Parte 1)",
+        "description": "Qué grande es el cine: El placer (parte 1)"
+      },
+      {
+        "ytId": "y063z3F-8UM",
+        "title": "¡Qué grande es el cine! — El placer (Parte 2)",
+        "description": "Qué grande es el cine: El placer (parte 2)"
+      },
+      {
+        "ytId": "wXQZcvTIcKM",
+        "title": "¡Qué grande es el cine! — El placer (Parte 3)",
+        "description": "Qué grande es el cine: El placer (parte 3)"
+      },
+      {
+        "ytId": "korPZ4--V0g",
+        "title": "¡Qué grande es el cine! — El placer (Parte 5)",
+        "description": "Qué grande es el cine: El placer (parte 5)"
+      },
+      {
+        "ytId": "wqGyGXB7SlY",
+        "title": "¡Qué grande es el cine! — El placer (Parte 6)",
+        "description": "Qué grande es el cine: El placer (parte 6)"
+      },
+      {
+        "ytId": "nUAq1tZhG0U",
+        "title": "Le Plaisir (1952) Max Ophüls (from part \"La Modèle\")"
+      }
+    ]
+  }
+}

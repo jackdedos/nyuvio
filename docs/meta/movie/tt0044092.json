@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0044092",
+    "type": "movie",
+    "name": "Surcos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/x5G5Oen4mik64ewaFu7Prnm0meW.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oRg2GM5QjypBcsirPJHvCzmgPRx.jpg",
+    "releaseInfo": "1951",
+    "description": "En los años 40, finalizado el conflicto de la Guerra Civil Española, una familia abandona el campo y emigra a Madrid con la esperanza de mejorar sus condiciones de vida. Sin embargo, la vida en la ciudad es cruel y está llena de desengaños y penalidades. Manuel, el padre, encuentra trabajo en una fundición, pero no puede soportar el ritmo de trabajo. Pepe, el hijo mayor, se dedica a turbios asuntos relacionados con el estraperlo. Manolo, el hijo menor, encuentra trabajo como chico de los recados, y Tonia, la hermana, empieza a trabajar como asistenta.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0044092",
+    "trailers": [
+      {
+        "source": "dLj-YlpB6ig",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Surcos (Parte 1)",
+        "description": "Qué grande es el cine: Surcos (parte 1)"
+      },
+      {
+        "source": "JPYHgkt4yfU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Surcos (Parte 2)",
+        "description": "Qué grande es el cine: Surcos (parte 2)"
+      },
+      {
+        "source": "o3JgXKPIUf4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Surcos (Parte 3)",
+        "description": "Qué grande es el cine: Surcos (parte 3)"
+      },
+      {
+        "source": "l_XUUHtEIlE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Surcos (Parte 4)",
+        "description": "Qué grande es el cine: Surcos (parte 4)"
+      },
+      {
+        "source": "abzQ8DgLSgI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Surcos (Parte 5)",
+        "description": "Qué grande es el cine: Surcos (parte 5)"
+      },
+      {
+        "source": "uE-jNmCP8e8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Surcos (Parte 6)",
+        "description": "Qué grande es el cine: Surcos (parte 6)"
+      },
+      {
+        "source": "8CGoCmyQYpU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "Classics — Surcos",
+        "description": "Classics: \"Surcos\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "dLj-YlpB6ig",
+        "title": "¡Qué grande es el cine! — Surcos (Parte 1)",
+        "description": "Qué grande es el cine: Surcos (parte 1)"
+      },
+      {
+        "ytId": "JPYHgkt4yfU",
+        "title": "¡Qué grande es el cine! — Surcos (Parte 2)",
+        "description": "Qué grande es el cine: Surcos (parte 2)"
+      },
+      {
+        "ytId": "o3JgXKPIUf4",
+        "title": "¡Qué grande es el cine! — Surcos (Parte 3)",
+        "description": "Qué grande es el cine: Surcos (parte 3)"
+      },
+      {
+        "ytId": "l_XUUHtEIlE",
+        "title": "¡Qué grande es el cine! — Surcos (Parte 4)",
+        "description": "Qué grande es el cine: Surcos (parte 4)"
+      },
+      {
+        "ytId": "abzQ8DgLSgI",
+        "title": "¡Qué grande es el cine! — Surcos (Parte 5)",
+        "description": "Qué grande es el cine: Surcos (parte 5)"
+      },
+      {
+        "ytId": "uE-jNmCP8e8",
+        "title": "¡Qué grande es el cine! — Surcos (Parte 6)",
+        "description": "Qué grande es el cine: Surcos (parte 6)"
+      },
+      {
+        "ytId": "8CGoCmyQYpU",
+        "title": "Classics — Surcos",
+        "description": "Classics: \"Surcos\""
+      }
+    ]
+  }
+}

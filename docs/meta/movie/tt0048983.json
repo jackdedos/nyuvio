@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "id": "tt0048983",
+    "type": "movie",
+    "name": "Bandido",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1uj6KhFxt6Wc89TXb8pxd2sWafh.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f2k2PdqXS8YlD9ZRTFIyeP2RtIy.jpg",
+    "releaseInfo": "1956",
+    "description": "El traficante de armas estadounidense Kennedy espera hacer su agosto con las ventas a los \"Regulares\" de la revolución mexicana de 1916. El mercenario estadounidense Wilson favorece a la facción rebelde, liderada por Escobar, y planea robar las armas de Kennedy; pero Wilson también tiene un ojo puesto en la esposa de Kennedy. Resultado: ataques, contra-ataques, y huidas en medio de verdaderas lluvias de balas.",
+    "genres": [
+      "Acción",
+      "Western"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0048983",
+    "trailers": [
+      {
+        "source": "LbY33CQL0Sw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bandido (Parte 1)",
+        "description": "Qué grande es el cine: Bandido (parte 1)"
+      },
+      {
+        "source": "VncQFZLi1PU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bandido (Parte 2)",
+        "description": "Qué grande es el cine: Bandido (parte 2)"
+      },
+      {
+        "source": "ecPFSYuxDaU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bandido (Parte 3)",
+        "description": "Qué grande es el cine: Bandido (parte 3)"
+      },
+      {
+        "source": "H-OwplGktsI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bandido (Parte 4)",
+        "description": "Qué grande es el cine: Bandido (parte 4)"
+      },
+      {
+        "source": "xOht3s9ZNE4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bandido (Parte 5)",
+        "description": "Qué grande es el cine: Bandido (parte 5)"
+      },
+      {
+        "source": "eXY982JQysY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Bandido (Parte 6)",
+        "description": "Qué grande es el cine: Bandido (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "LbY33CQL0Sw",
+        "title": "¡Qué grande es el cine! — Bandido (Parte 1)",
+        "description": "Qué grande es el cine: Bandido (parte 1)"
+      },
+      {
+        "ytId": "VncQFZLi1PU",
+        "title": "¡Qué grande es el cine! — Bandido (Parte 2)",
+        "description": "Qué grande es el cine: Bandido (parte 2)"
+      },
+      {
+        "ytId": "ecPFSYuxDaU",
+        "title": "¡Qué grande es el cine! — Bandido (Parte 3)",
+        "description": "Qué grande es el cine: Bandido (parte 3)"
+      },
+      {
+        "ytId": "H-OwplGktsI",
+        "title": "¡Qué grande es el cine! — Bandido (Parte 4)",
+        "description": "Qué grande es el cine: Bandido (parte 4)"
+      },
+      {
+        "ytId": "xOht3s9ZNE4",
+        "title": "¡Qué grande es el cine! — Bandido (Parte 5)",
+        "description": "Qué grande es el cine: Bandido (parte 5)"
+      },
+      {
+        "ytId": "eXY982JQysY",
+        "title": "¡Qué grande es el cine! — Bandido (Parte 6)",
+        "description": "Qué grande es el cine: Bandido (parte 6)"
+      }
+    ]
+  }
+}

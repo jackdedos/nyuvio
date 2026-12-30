@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "tt0029606",
+    "type": "movie",
+    "name": "Ha nacido una estrella",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/367NJxfnMmDbBvNreaidF2piOZX.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/mBgYaGRKpZq4EPLkgq66kKJvp0d.jpg",
+    "releaseInfo": "1937",
+    "description": "Esther Blodgett, una ambiciosa chica de pueblo con mucho talento, llega a Hollywood. En una fiesta en la que trabaja como camarera conoce a Norman Maine, un famoso actor en decadencia. Para sorpresa de Esther, Norman le ofrece un papel en una película y, tras realizar una prueba, el productor queda impresionado y decide convertirla en una estrella. Norman y Esther se casan, pero la felicidad se ve empañada por el declive de Norman y el rápido ascenso al estrellato de Esther.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0029606",
+    "trailers": [
+      {
+        "source": "Hnrj8QqrjwM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ha nacido una estrella",
+        "description": "Que grande es el cine - Ha nacido una estrella (William A. Wellman, 1937)"
+      },
+      {
+        "source": "Q-Sv83D9zeo",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Award Speech Goes South"
+      },
+      {
+        "source": "SDsV85-UqO4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "A Star Is Born (1937) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Hnrj8QqrjwM",
+        "title": "¡Qué grande es el cine! — Ha nacido una estrella",
+        "description": "Que grande es el cine - Ha nacido una estrella (William A. Wellman, 1937)"
+      },
+      {
+        "ytId": "Q-Sv83D9zeo",
+        "title": "The Award Speech Goes South"
+      },
+      {
+        "ytId": "SDsV85-UqO4",
+        "title": "A Star Is Born (1937) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0101317",
+    "type": "movie",
+    "name": "Amantes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/udBbB8KGAC661nTkjxqPx1MKNSH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/7U2BQKbJTr3XwdtNdjhZp6TFLlk.jpg",
+    "releaseInfo": "1991",
+    "description": "Navidades de 1953. Paco termina el servicio militar y antes de regresar a su pueblo decide quedarse en Madrid y reunir el dinero necesario para casarse con su novia Trini. Así, se aloja en casa de Luisa, una misteriosa viuda con la que pronto empieza una apasionada relación. Paco cada vez se siente más atrapado en las redes de Luisa, así que tendrá que buscar una solución, por muy trágica que sea.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0101317",
+    "trailers": [
+      {
+        "source": "hFJHEmiO5bE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amantes (Parte 1)",
+        "description": "Qué grande es el cine: Amantes (parte 1)"
+      },
+      {
+        "source": "EeyHNk15PjI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amantes (Parte 2)",
+        "description": "Qué grande es el cine: Amantes (parte 2)"
+      },
+      {
+        "source": "lfiIS6TG1kE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amantes (Parte 3)",
+        "description": "Qué grande es el cine: Amantes (parte 3)"
+      },
+      {
+        "source": "YBIMhz4p9sg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amantes (Parte 4)",
+        "description": "Qué grande es el cine: Amantes (parte 4)"
+      },
+      {
+        "source": "ZPWy230N4GY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amantes (Parte 5)",
+        "description": "Qué grande es el cine: Amantes (parte 5)"
+      },
+      {
+        "source": "2XQ6K9OKeBw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amantes (Parte 6)",
+        "description": "Qué grande es el cine: Amantes (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hFJHEmiO5bE",
+        "title": "¡Qué grande es el cine! — Amantes (Parte 1)",
+        "description": "Qué grande es el cine: Amantes (parte 1)"
+      },
+      {
+        "ytId": "EeyHNk15PjI",
+        "title": "¡Qué grande es el cine! — Amantes (Parte 2)",
+        "description": "Qué grande es el cine: Amantes (parte 2)"
+      },
+      {
+        "ytId": "lfiIS6TG1kE",
+        "title": "¡Qué grande es el cine! — Amantes (Parte 3)",
+        "description": "Qué grande es el cine: Amantes (parte 3)"
+      },
+      {
+        "ytId": "YBIMhz4p9sg",
+        "title": "¡Qué grande es el cine! — Amantes (Parte 4)",
+        "description": "Qué grande es el cine: Amantes (parte 4)"
+      },
+      {
+        "ytId": "ZPWy230N4GY",
+        "title": "¡Qué grande es el cine! — Amantes (Parte 5)",
+        "description": "Qué grande es el cine: Amantes (parte 5)"
+      },
+      {
+        "ytId": "2XQ6K9OKeBw",
+        "title": "¡Qué grande es el cine! — Amantes (Parte 6)",
+        "description": "Qué grande es el cine: Amantes (parte 6)"
+      }
+    ]
+  }
+}

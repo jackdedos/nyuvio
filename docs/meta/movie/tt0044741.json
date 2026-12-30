@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "id": "tt0044741",
+    "type": "movie",
+    "name": "Vivir",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/waVPzQxWkvhqOsTsFnWGJ9ymvBE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fS4xXq5lVwu1V95qB4murKZgPFo.jpg",
+    "releaseInfo": "1952",
+    "description": "Kanji Watanabe es un viejo funcionario público que arrastra una vida monótona y gris; sin embargo, no es consciente del vacío de su existencia hasta que le diagnostican un cáncer incurable. Con la certeza de que el fin de sus días se acerca, surge en él la necesidad de buscarle un sentido a la vida. Y cuando lo consigue se produce un cambio radical en su actitud respecto a los demás.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "8.3",
+    "imdb_id": "tt0044741",
+    "trailers": [
+      {
+        "source": "Ihx5tO_DPNA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir (Parte 3)",
+        "description": "Qué grande es el cine: Vivir (parte 3)"
+      },
+      {
+        "source": "j-HNs6ZcRsw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir (Parte 4)",
+        "description": "Qué grande es el cine: Vivir (parte 4)"
+      },
+      {
+        "source": "5gak0J_6fmc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir (Parte 5)",
+        "description": "Qué grande es el cine: Vivir (parte 5)"
+      },
+      {
+        "source": "XE1gijAUH1k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir (Parte 6)",
+        "description": "Qué grande es el cine: Vivir (parte 6)"
+      },
+      {
+        "source": "j7RN5IjcH6U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir (Parte 7)",
+        "description": "Qué grande es el cine: Vivir (parte 7)"
+      },
+      {
+        "source": "hrWp1VWNnU0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vivir",
+        "description": "Qué grande es el cine: Vivir (parte 1 y 2)"
+      },
+      {
+        "source": "qAPSdf8NmBQ",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Ikiru (1952) - La vida es corta"
+      },
+      {
+        "source": "nr2d6PsRpsc",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Ikiru - The Moment He Started Living"
+      },
+      {
+        "source": "geKhyNerWM8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ikiru (1952) Original Trailer [4K]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Ihx5tO_DPNA",
+        "title": "¡Qué grande es el cine! — Vivir (Parte 3)",
+        "description": "Qué grande es el cine: Vivir (parte 3)"
+      },
+      {
+        "ytId": "j-HNs6ZcRsw",
+        "title": "¡Qué grande es el cine! — Vivir (Parte 4)",
+        "description": "Qué grande es el cine: Vivir (parte 4)"
+      },
+      {
+        "ytId": "5gak0J_6fmc",
+        "title": "¡Qué grande es el cine! — Vivir (Parte 5)",
+        "description": "Qué grande es el cine: Vivir (parte 5)"
+      },
+      {
+        "ytId": "XE1gijAUH1k",
+        "title": "¡Qué grande es el cine! — Vivir (Parte 6)",
+        "description": "Qué grande es el cine: Vivir (parte 6)"
+      },
+      {
+        "ytId": "j7RN5IjcH6U",
+        "title": "¡Qué grande es el cine! — Vivir (Parte 7)",
+        "description": "Qué grande es el cine: Vivir (parte 7)"
+      },
+      {
+        "ytId": "hrWp1VWNnU0",
+        "title": "¡Qué grande es el cine! — Vivir",
+        "description": "Qué grande es el cine: Vivir (parte 1 y 2)"
+      },
+      {
+        "ytId": "qAPSdf8NmBQ",
+        "title": "Ikiru (1952) - La vida es corta"
+      },
+      {
+        "ytId": "nr2d6PsRpsc",
+        "title": "Ikiru - The Moment He Started Living"
+      },
+      {
+        "ytId": "geKhyNerWM8",
+        "title": "Ikiru (1952) Original Trailer [4K]"
+      }
+    ]
+  }
+}

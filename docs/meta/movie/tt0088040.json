@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0088040",
+    "type": "movie",
+    "name": "Los santos inocentes",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/qBMxs5nAf2MXH3GjH9hnpayWZ4M.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/deGrGTIKoFNRGhtxB5d8kDm7ZRu.jpg",
+    "releaseInfo": "1984",
+    "description": "España franquista. Durante la década de los sesenta, una familia de campesinos vive miserablemente en un cortijo extremeño bajo la férula del terrateniente. Su vida es renuncia, sacrificio y y obediencia. Su destino está marcado, a no ser que algún acontecimiento imprevisto les permita romper sus cadenas. Adaptación de la novela homónima de Miguel Delibes.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.8",
+    "imdb_id": "tt0088040",
+    "trailers": [
+      {
+        "source": "HCYP6pJiEyo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los santos inocentes",
+        "description": "Que grande es el cine - Los santos inocentes"
+      },
+      {
+        "source": "XE4VHLiFvTg",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "'Los Santos Inocentes'   de Mario Camus"
+      },
+      {
+        "source": "mJ8ilSMJQW0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Los santos inocentes (1984) Original Trailer [FHD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HCYP6pJiEyo",
+        "title": "¡Qué grande es el cine! — Los santos inocentes",
+        "description": "Que grande es el cine - Los santos inocentes"
+      },
+      {
+        "ytId": "XE4VHLiFvTg",
+        "title": "'Los Santos Inocentes'   de Mario Camus"
+      },
+      {
+        "ytId": "mJ8ilSMJQW0",
+        "title": "Los santos inocentes (1984) Original Trailer [FHD]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "id": "tt0075975",
+    "type": "movie",
+    "name": "Una vida de mujer",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/tczuW9R3uZc8JShyd3wRUSveUWu.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t4GM77B8FgfGXg5ZxbmhduSaQeX.jpg",
+    "releaseInfo": "1978",
+    "description": "Marie, una exitosa diseñadora, divorciada y madre de un adolescente, se encuentra en un momento crucial de su vida: tras romper con su amante y abortar el bebé que esperaba, decide volver con su ex marido, a pesar de que éste mantiene una relación con una mujer mucho más joven. Paralelamente su círculo de amistades también afronta sus propios problemas sentimentales que les conducen a inesperadas y dolorosas situaciones.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0075975",
+    "trailers": [
+      {
+        "source": "WCBgV8xfxT0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una vida de mujer (Parte 1)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 1)"
+      },
+      {
+        "source": "8tElXn7CVrw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una vida de mujer (Parte 2)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 2)"
+      },
+      {
+        "source": "AmxOUJcbyXE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una vida de mujer (Parte 3)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 3)"
+      },
+      {
+        "source": "PLktpekJ68Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una vida de mujer (Parte 4)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 4)"
+      },
+      {
+        "source": "53YAunYXDcI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Una vida de mujer (Parte 5)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 5)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WCBgV8xfxT0",
+        "title": "¡Qué grande es el cine! — Una vida de mujer (Parte 1)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 1)"
+      },
+      {
+        "ytId": "8tElXn7CVrw",
+        "title": "¡Qué grande es el cine! — Una vida de mujer (Parte 2)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 2)"
+      },
+      {
+        "ytId": "AmxOUJcbyXE",
+        "title": "¡Qué grande es el cine! — Una vida de mujer (Parte 3)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 3)"
+      },
+      {
+        "ytId": "PLktpekJ68Y",
+        "title": "¡Qué grande es el cine! — Una vida de mujer (Parte 4)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 4)"
+      },
+      {
+        "ytId": "53YAunYXDcI",
+        "title": "¡Qué grande es el cine! — Una vida de mujer (Parte 5)",
+        "description": "Qué grande es el cine: Una vida de mujer (parte 5)"
+      }
+    ]
+  }
+}

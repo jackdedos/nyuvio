@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0072962",
+    "type": "movie",
+    "name": "Fraude",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/wV3rt9eCJM2IEd9vjUWqS2BKHSm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kwwuAQpPvewf4voKVMN98KcXEPM.jpg",
+    "releaseInfo": "1973",
+    "description": "Documental sobre el fraude y las falsificaciones que se centra en la figura del falsificador Elmyr de Hory y su biógrafo, Clifford Irving, autor también escribió la fraudulenta biografía de Howard Hughes. Asimismo relata la reclusión de Hughes y la carrera de Welles, que comenzó con la emisión radiofónica de una falsa invasión marciana: \"The War of the Worlds\".",
+    "genres": [
+      "Documental"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0072962",
+    "trailers": [
+      {
+        "source": "CNlC80Pa6eA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fraude (Parte 1)",
+        "description": "Qué grande es el cine: Fraude (parte 1)"
+      },
+      {
+        "source": "3qMumtGDwbA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fraude (Parte 2)",
+        "description": "Qué grande es el cine: Fraude (parte 2)"
+      },
+      {
+        "source": "YhNzeA_Fvvc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fraude (Parte 3)",
+        "description": "Qué grande es el cine: Fraude (parte 3)"
+      },
+      {
+        "source": "g5-VkyZpiLk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fraude (Parte 4)",
+        "description": "Qué grande es el cine: Fraude (parte 4)"
+      },
+      {
+        "source": "am8vZhxHQgA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fraude (Parte 5)",
+        "description": "Qué grande es el cine: Fraude (parte 5)"
+      },
+      {
+        "source": "0L3aejlGN-s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Fraude (Parte 6)",
+        "description": "Qué grande es el cine: Fraude (parte 6)"
+      },
+      {
+        "source": "ic0BI8L-spQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "F For Fake ≣ 1973 ≣ Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "CNlC80Pa6eA",
+        "title": "¡Qué grande es el cine! — Fraude (Parte 1)",
+        "description": "Qué grande es el cine: Fraude (parte 1)"
+      },
+      {
+        "ytId": "3qMumtGDwbA",
+        "title": "¡Qué grande es el cine! — Fraude (Parte 2)",
+        "description": "Qué grande es el cine: Fraude (parte 2)"
+      },
+      {
+        "ytId": "YhNzeA_Fvvc",
+        "title": "¡Qué grande es el cine! — Fraude (Parte 3)",
+        "description": "Qué grande es el cine: Fraude (parte 3)"
+      },
+      {
+        "ytId": "g5-VkyZpiLk",
+        "title": "¡Qué grande es el cine! — Fraude (Parte 4)",
+        "description": "Qué grande es el cine: Fraude (parte 4)"
+      },
+      {
+        "ytId": "am8vZhxHQgA",
+        "title": "¡Qué grande es el cine! — Fraude (Parte 5)",
+        "description": "Qué grande es el cine: Fraude (parte 5)"
+      },
+      {
+        "ytId": "0L3aejlGN-s",
+        "title": "¡Qué grande es el cine! — Fraude (Parte 6)",
+        "description": "Qué grande es el cine: Fraude (parte 6)"
+      },
+      {
+        "ytId": "ic0BI8L-spQ",
+        "title": "F For Fake ≣ 1973 ≣ Trailer"
+      }
+    ]
+  }
+}

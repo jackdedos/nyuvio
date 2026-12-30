@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0063385",
+    "type": "movie",
+    "name": "Oliver",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1PdONz8NKpEVRJU9Lkcmg7F8aAQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/kd2zTW96fK5qNuZcwVUFeMIYxBa.jpg",
+    "releaseInfo": "1968",
+    "description": "En el siglo XIX, Oliver Twist (Mark Lester), un pobre niño inglés, escapa de un orfanato y llega a Londres en busca de fortuna. Allí es reclutado por un granuja llamado Fagin (Ron Moody), jefe de una banda de jóvenes ladronzuelos que roban a los transeúntes. Adaptación en formato musical de la famosa obra de Dickens.",
+    "genres": [
+      "Drama",
+      "Familia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0063385",
+    "trailers": [
+      {
+        "source": "3DogFj6MsjM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver (Parte 1)",
+        "description": "Qué grande es el cine: Oliver (parte 1)"
+      },
+      {
+        "source": "VwEzrGH-Nh8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver (Parte 2)",
+        "description": "Qué grande es el cine: Oliver (parte 2)"
+      },
+      {
+        "source": "Vs32jEVg-88",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver (Parte 3)",
+        "description": "Qué grande es el cine: Oliver (parte 3)"
+      },
+      {
+        "source": "jiUM5ExMdr0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver (Parte 4)",
+        "description": "Qué grande es el cine: Oliver (parte 4)"
+      },
+      {
+        "source": "HuXu4wY4hQU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver (Parte 5)",
+        "description": "Qué grande es el cine: Oliver (parte 5)"
+      },
+      {
+        "source": "g3gcearDwAE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver (Parte 6)",
+        "description": "Qué grande es el cine: Oliver (parte 6)"
+      },
+      {
+        "source": "N6oPRwbIZcY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Oliver (Parte 7)",
+        "description": "Qué grande es el cine: Oliver (parte 7)"
+      },
+      {
+        "source": "PKKLLm715iw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Oliver! (1968) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "3DogFj6MsjM",
+        "title": "¡Qué grande es el cine! — Oliver (Parte 1)",
+        "description": "Qué grande es el cine: Oliver (parte 1)"
+      },
+      {
+        "ytId": "VwEzrGH-Nh8",
+        "title": "¡Qué grande es el cine! — Oliver (Parte 2)",
+        "description": "Qué grande es el cine: Oliver (parte 2)"
+      },
+      {
+        "ytId": "Vs32jEVg-88",
+        "title": "¡Qué grande es el cine! — Oliver (Parte 3)",
+        "description": "Qué grande es el cine: Oliver (parte 3)"
+      },
+      {
+        "ytId": "jiUM5ExMdr0",
+        "title": "¡Qué grande es el cine! — Oliver (Parte 4)",
+        "description": "Qué grande es el cine: Oliver (parte 4)"
+      },
+      {
+        "ytId": "HuXu4wY4hQU",
+        "title": "¡Qué grande es el cine! — Oliver (Parte 5)",
+        "description": "Qué grande es el cine: Oliver (parte 5)"
+      },
+      {
+        "ytId": "g3gcearDwAE",
+        "title": "¡Qué grande es el cine! — Oliver (Parte 6)",
+        "description": "Qué grande es el cine: Oliver (parte 6)"
+      },
+      {
+        "ytId": "N6oPRwbIZcY",
+        "title": "¡Qué grande es el cine! — Oliver (Parte 7)",
+        "description": "Qué grande es el cine: Oliver (parte 7)"
+      },
+      {
+        "ytId": "PKKLLm715iw",
+        "title": "Oliver! (1968) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

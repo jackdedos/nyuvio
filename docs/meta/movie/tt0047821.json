@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "id": "tt0047821",
+    "type": "movie",
+    "name": "Las amigas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/z6UZUi8rEeHLxTktfjXsCVIijcp.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lczZgNXUqSm9SxPLgDAt6SSnSHn.jpg",
+    "releaseInfo": "1955",
+    "description": "Rosetta, una joven adinerada, después de intentar suicidarse en un hotel de Turín, conoce a Clelia, una vecina de habitación a la que confía todos sus problemas. Clelia es una joven de origen humilde que pretende abrir en la ciudad un negocio de moda.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0047821",
+    "trailers": [
+      {
+        "source": "Swo2moj1BlY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las amigas (Parte 1)",
+        "description": "Qué grande es el cine: Las amigas (parte 1)"
+      },
+      {
+        "source": "NfxcnQFLzts",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las amigas (Parte 2)",
+        "description": "Qué grande es el cine: Las amigas (parte 2)"
+      },
+      {
+        "source": "70eo-NqNZDg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Las amigas (Parte 6)",
+        "description": "Qué grande es el cine: Las amigas (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Swo2moj1BlY",
+        "title": "¡Qué grande es el cine! — Las amigas (Parte 1)",
+        "description": "Qué grande es el cine: Las amigas (parte 1)"
+      },
+      {
+        "ytId": "NfxcnQFLzts",
+        "title": "¡Qué grande es el cine! — Las amigas (Parte 2)",
+        "description": "Qué grande es el cine: Las amigas (parte 2)"
+      },
+      {
+        "ytId": "70eo-NqNZDg",
+        "title": "¡Qué grande es el cine! — Las amigas (Parte 6)",
+        "description": "Qué grande es el cine: Las amigas (parte 6)"
+      }
+    ]
+  }
+}

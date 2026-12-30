@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0067803",
+    "type": "movie",
+    "name": "Verano del 42",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/c6Sqrp5aGuX38nXGYeKkoDas1hv.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/t0IIuPfAGPnmTgtahEW1KdKNVWK.jpg",
+    "releaseInfo": "1971",
+    "description": "Han pasado muchos años desde que Hernie pasó sus vacaciones con sus amigos Oscy y Benji en una isla de Nueva Inglaterra. Todavía recuerda aquel verano, en plena Segunda Guerra Mundial (1939-1945), en el que se enamoró de una atractiva mujer mucho mayor que él.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.8",
+    "imdb_id": "tt0067803",
+    "trailers": [
+      {
+        "source": "PFdaFORz2t8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Verano del 42 (Parte 1)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 1)"
+      },
+      {
+        "source": "FA6--wB0KEY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Verano del 42 (Parte 2)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 2)"
+      },
+      {
+        "source": "QD8TD2BocGI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Verano del 42 (Parte 3)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 3)"
+      },
+      {
+        "source": "Tl7xeg9UoDE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Verano del 42 (Parte 4)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 4)"
+      },
+      {
+        "source": "3ZRJWcFuOKE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Verano del 42 (Parte 5)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 5)"
+      },
+      {
+        "source": "Kss5tjoe-z4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Verano del 42 (Parte 6)",
+        "description": "Qué grande es el cine: Verano del 42 (parte 6)"
+      },
+      {
+        "source": "nu5voW8tuaA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Verano del 42 (Parte 7)",
+        "description": "Qué grande es el cine: Verano del 42 (parte 7)"
+      },
+      {
+        "source": "5c119LHL-pY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Summer of '42 (1971) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "PFdaFORz2t8",
+        "title": "¡Qué grande es el cine! — Verano del 42 (Parte 1)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 1)"
+      },
+      {
+        "ytId": "FA6--wB0KEY",
+        "title": "¡Qué grande es el cine! — Verano del 42 (Parte 2)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 2)"
+      },
+      {
+        "ytId": "QD8TD2BocGI",
+        "title": "¡Qué grande es el cine! — Verano del 42 (Parte 3)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 3)"
+      },
+      {
+        "ytId": "Tl7xeg9UoDE",
+        "title": "¡Qué grande es el cine! — Verano del 42 (Parte 4)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 4)"
+      },
+      {
+        "ytId": "3ZRJWcFuOKE",
+        "title": "¡Qué grande es el cine! — Verano del 42 (Parte 5)",
+        "description": "Qué grande es el cine: Verano del 42 (Parte 5)"
+      },
+      {
+        "ytId": "Kss5tjoe-z4",
+        "title": "¡Qué grande es el cine! — Verano del 42 (Parte 6)",
+        "description": "Qué grande es el cine: Verano del 42 (parte 6)"
+      },
+      {
+        "ytId": "nu5voW8tuaA",
+        "title": "¡Qué grande es el cine! — Verano del 42 (Parte 7)",
+        "description": "Qué grande es el cine: Verano del 42 (parte 7)"
+      },
+      {
+        "ytId": "5c119LHL-pY",
+        "title": "Summer of '42 (1971) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "tt0054599",
+    "type": "movie",
+    "name": "Accattone, un muchacho de Roma",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/23jcq46uv1H7y2NnvzmljKZ2frH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rJSCS5EP9JGjNECa5hEB9Bsibjf.jpg",
+    "releaseInfo": "1961",
+    "description": "Mientras que Accattone se pasa el día metido en las tabernas, Maddalena, la mujer con la que vive, debe ejercer la prostitución para mantenerlo. Cuando Maddalena es detenida y encarcelada, Accatone, privado de su medio de subsistencia, se ve condenado a llevar una vida miserable. Incluso debe pedir ayuda a su esposa legítima, Ascenza, a la que hace años abandonó.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0054599",
+    "trailers": [
+      {
+        "source": "uJKd5LPXJvs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 1)",
+        "description": "Qué grande es el cine: Accattone (parte 1)"
+      },
+      {
+        "source": "3eEN9Jy9JWI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 2)",
+        "description": "Qué grande es el cine: Accattone (parte 2)"
+      },
+      {
+        "source": "Lkdvbe7TkDY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 3)",
+        "description": "Qué grande es el cine: Accattone (parte 3)"
+      },
+      {
+        "source": "TqcuNDD4a6c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 4)",
+        "description": "Qué grande es el cine: Accattone (parte 4)"
+      },
+      {
+        "source": "fd09dO2BMFI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 5)",
+        "description": "Qué grande es el cine: Accattone (parte 5)"
+      },
+      {
+        "source": "jfowD1XK10s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 6)",
+        "description": "Qué grande es el cine: Accattone (parte 6)"
+      },
+      {
+        "source": "M9fv1En4LUQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Pasolini's ACCATTONE (Masters of Cinema)"
+      },
+      {
+        "source": "L68BlzhkGvQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Accattone (1961) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uJKd5LPXJvs",
+        "title": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 1)",
+        "description": "Qué grande es el cine: Accattone (parte 1)"
+      },
+      {
+        "ytId": "3eEN9Jy9JWI",
+        "title": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 2)",
+        "description": "Qué grande es el cine: Accattone (parte 2)"
+      },
+      {
+        "ytId": "Lkdvbe7TkDY",
+        "title": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 3)",
+        "description": "Qué grande es el cine: Accattone (parte 3)"
+      },
+      {
+        "ytId": "TqcuNDD4a6c",
+        "title": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 4)",
+        "description": "Qué grande es el cine: Accattone (parte 4)"
+      },
+      {
+        "ytId": "fd09dO2BMFI",
+        "title": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 5)",
+        "description": "Qué grande es el cine: Accattone (parte 5)"
+      },
+      {
+        "ytId": "jfowD1XK10s",
+        "title": "¡Qué grande es el cine! — Accattone, un muchacho de Roma (Parte 6)",
+        "description": "Qué grande es el cine: Accattone (parte 6)"
+      },
+      {
+        "ytId": "M9fv1En4LUQ",
+        "title": "Pasolini's ACCATTONE (Masters of Cinema)"
+      },
+      {
+        "ytId": "L68BlzhkGvQ",
+        "title": "Accattone (1961) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

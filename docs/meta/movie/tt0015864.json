@@ -17,6 +17,13 @@
     "imdb_id": "tt0015864",
     "trailers": [
       {
+        "source": "q_bt6ee0vhQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La quimera del oro",
+        "description": "Qué grande es el cine: “La quimera del oro” + “Lirios rotos”"
+      },
+      {
         "source": "BxV31JcR_lw",
         "type": "Making Of",
         "lang": "es",
@@ -37,6 +44,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "q_bt6ee0vhQ",
+        "title": "¡Qué grande es el cine! — La quimera del oro",
+        "description": "Qué grande es el cine: “La quimera del oro” + “Lirios rotos”"
+      },
       {
         "ytId": "BxV31JcR_lw",
         "title": "Making Of — La quimera del oro",

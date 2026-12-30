@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0053039",
+    "type": "movie",
+    "name": "Un maldito embrollo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mgQYEOjBmhRtsp0drEIVDrvHjHx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/pVhuqgxoz02RmDUuMb1cEez0z8S.jpg",
+    "releaseInfo": "1959",
+    "description": "En dos pisos de un mismo edificio se producen un robo y un asesinato. El comisario Ingraballo se encarga del caso e irá desvelando las miserias de todos los que están en mayor o menor grado involucrados, entre ellos la bella Claudia Cardinale y su novio electricista. Basada en la novela \"Quel pasticciaccio brutto di via Merulana\", de Carlo Emilio Gadda.",
+    "genres": [
+      "Misterio",
+      "Crimen"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0053039",
+    "trailers": [
+      {
+        "source": "uH1WpWceKUk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un maldito embrollo (Parte 1)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 1)"
+      },
+      {
+        "source": "9RYGGGHd43w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un maldito embrollo (Parte 2)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 2)"
+      },
+      {
+        "source": "7VzkgT8IHAs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un maldito embrollo (Parte 3)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 3)"
+      },
+      {
+        "source": "TYTMxJo1JaI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un maldito embrollo (Parte 4)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 4)"
+      },
+      {
+        "source": "uIQZSXar3mQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un maldito embrollo (Parte 6)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 6)"
+      },
+      {
+        "source": "HX44eiH-kjY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un maldito embrollo (Parte 7)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 7)"
+      },
+      {
+        "source": "nsy1KL8dq2M",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Radiance Blu-ray Trailer [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "uH1WpWceKUk",
+        "title": "¡Qué grande es el cine! — Un maldito embrollo (Parte 1)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 1)"
+      },
+      {
+        "ytId": "9RYGGGHd43w",
+        "title": "¡Qué grande es el cine! — Un maldito embrollo (Parte 2)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 2)"
+      },
+      {
+        "ytId": "7VzkgT8IHAs",
+        "title": "¡Qué grande es el cine! — Un maldito embrollo (Parte 3)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 3)"
+      },
+      {
+        "ytId": "TYTMxJo1JaI",
+        "title": "¡Qué grande es el cine! — Un maldito embrollo (Parte 4)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 4)"
+      },
+      {
+        "ytId": "uIQZSXar3mQ",
+        "title": "¡Qué grande es el cine! — Un maldito embrollo (Parte 6)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 6)"
+      },
+      {
+        "ytId": "HX44eiH-kjY",
+        "title": "¡Qué grande es el cine! — Un maldito embrollo (Parte 7)",
+        "description": "Qué grande es el cine: Un maldito embrollo (parte 7)"
+      },
+      {
+        "ytId": "nsy1KL8dq2M",
+        "title": "Radiance Blu-ray Trailer [Subtitled]"
+      }
+    ]
+  }
+}

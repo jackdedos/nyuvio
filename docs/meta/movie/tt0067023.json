@@ -17,6 +17,13 @@
     "imdb_id": "tt0067023",
     "trailers": [
       {
+        "source": "5RyJpGV3ZpM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El diablo sobre ruedas",
+        "description": "Qué grande es el cine: \"El diablo sobre ruedas\""
+      },
+      {
         "source": "nexIiuMvY9c",
         "type": "Making Of",
         "lang": "es",
@@ -57,6 +64,11 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "5RyJpGV3ZpM",
+        "title": "¡Qué grande es el cine! — El diablo sobre ruedas",
+        "description": "Qué grande es el cine: \"El diablo sobre ruedas\""
+      },
       {
         "ytId": "nexIiuMvY9c",
         "title": "Making Of — El diablo sobre ruedas",

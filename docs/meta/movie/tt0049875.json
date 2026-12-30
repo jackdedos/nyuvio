@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0049875",
+    "type": "movie",
+    "name": "Trapecio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gCl4CEJFGHAxoL373JbAOhTXtqr.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lSFjxHcbFnZb9gh6VJvsZ9t4d70.jpg",
+    "releaseInfo": "1956",
+    "description": "Mike Ribble es uno de los pocos trapecistas que ha conseguido hacer el triple salto mortal. Sin embargo, tras sufrir un accidente con el trapecio, se vio obligado a trabajar como tramoyista en el circo. Tino, el hijo del gran trapecista Orsini, lo busca para que le enseñe a ejecutar el triple salto. Desgraciadamente, entre los dos se interpone Lola, cuyo único afán es triunfar en el circo sirviéndose de su belleza.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0049875",
+    "trailers": [
+      {
+        "source": "ZsEdJZhVNbE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trapecio (Parte 1)",
+        "description": "Qué grande es el cine: Trapecio (parte 1)"
+      },
+      {
+        "source": "QNm9jXRjhKg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trapecio (Parte 2)",
+        "description": "Qué grande es el cine: Trapecio (parte 2)"
+      },
+      {
+        "source": "BG6VyJwFrQg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trapecio (Parte 3)",
+        "description": "Qué grande es el cine: Trapecio (parte 3)"
+      },
+      {
+        "source": "jF26IUJdtL0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trapecio (Parte 4)",
+        "description": "Qué grande es el cine: Trapecio (parte 4)"
+      },
+      {
+        "source": "a9V5HO-hw5E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trapecio (Parte 5)",
+        "description": "Qué grande es el cine: Trapecio (parte 5)"
+      },
+      {
+        "source": "rOgXlLwfmgM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Trapecio (Parte 6)",
+        "description": "Qué grande es el cine: Trapecio (parte 6)"
+      },
+      {
+        "source": "03v7dPOfslQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trapeze (1956) trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "ZsEdJZhVNbE",
+        "title": "¡Qué grande es el cine! — Trapecio (Parte 1)",
+        "description": "Qué grande es el cine: Trapecio (parte 1)"
+      },
+      {
+        "ytId": "QNm9jXRjhKg",
+        "title": "¡Qué grande es el cine! — Trapecio (Parte 2)",
+        "description": "Qué grande es el cine: Trapecio (parte 2)"
+      },
+      {
+        "ytId": "BG6VyJwFrQg",
+        "title": "¡Qué grande es el cine! — Trapecio (Parte 3)",
+        "description": "Qué grande es el cine: Trapecio (parte 3)"
+      },
+      {
+        "ytId": "jF26IUJdtL0",
+        "title": "¡Qué grande es el cine! — Trapecio (Parte 4)",
+        "description": "Qué grande es el cine: Trapecio (parte 4)"
+      },
+      {
+        "ytId": "a9V5HO-hw5E",
+        "title": "¡Qué grande es el cine! — Trapecio (Parte 5)",
+        "description": "Qué grande es el cine: Trapecio (parte 5)"
+      },
+      {
+        "ytId": "rOgXlLwfmgM",
+        "title": "¡Qué grande es el cine! — Trapecio (Parte 6)",
+        "description": "Qué grande es el cine: Trapecio (parte 6)"
+      },
+      {
+        "ytId": "03v7dPOfslQ",
+        "title": "Trapeze (1956) trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0051087",
+    "type": "movie",
+    "name": "Cazador de forajidos",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/mh4leOTbLiwrmMdJVbg9k3Uewd6.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/8hWWrFxsGqCUNGuxYJjhnIQRAJg.jpg",
+    "releaseInfo": "1957",
+    "description": "Un antiguo sheriff (Henry Fonda), que se ha convertido en cazador de recompensas, llega a un conflictivo pueblo, donde no es bien recibido. Después de conocer al joven e indeciso sheriff (Anthony Perkins), intenta ayudarlo a resolver los problemas que tiene pendientes.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0051087",
+    "trailers": [
+      {
+        "source": "EFNDwov4Vcs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cazador de forajidos (Parte 1)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 1)"
+      },
+      {
+        "source": "CHKyPKayZFE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cazador de forajidos (Parte 2)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 2)"
+      },
+      {
+        "source": "rkcaPXeWr2w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cazador de forajidos (Parte 3)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 3)"
+      },
+      {
+        "source": "285Qq_3Vmcg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cazador de forajidos (Parte 4)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 4)"
+      },
+      {
+        "source": "BBCHR2SB-9E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cazador de forajidos (Parte 5)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 5)"
+      },
+      {
+        "source": "MIrx4XC_7OU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cazador de forajidos (Parte 6)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 6)"
+      },
+      {
+        "source": "YcudE8mUrAI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EFNDwov4Vcs",
+        "title": "¡Qué grande es el cine! — Cazador de forajidos (Parte 1)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 1)"
+      },
+      {
+        "ytId": "CHKyPKayZFE",
+        "title": "¡Qué grande es el cine! — Cazador de forajidos (Parte 2)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 2)"
+      },
+      {
+        "ytId": "rkcaPXeWr2w",
+        "title": "¡Qué grande es el cine! — Cazador de forajidos (Parte 3)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 3)"
+      },
+      {
+        "ytId": "285Qq_3Vmcg",
+        "title": "¡Qué grande es el cine! — Cazador de forajidos (Parte 4)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 4)"
+      },
+      {
+        "ytId": "BBCHR2SB-9E",
+        "title": "¡Qué grande es el cine! — Cazador de forajidos (Parte 5)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 5)"
+      },
+      {
+        "ytId": "MIrx4XC_7OU",
+        "title": "¡Qué grande es el cine! — Cazador de forajidos (Parte 6)",
+        "description": "Qué grande es el cine: Cazador de forajidos (parte 6)"
+      },
+      {
+        "ytId": "YcudE8mUrAI",
+        "title": "Original Trailer"
+      }
+    ]
+  }
+}

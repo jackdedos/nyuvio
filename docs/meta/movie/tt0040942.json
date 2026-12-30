@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0040942",
+    "type": "movie",
+    "name": "Vida en sombras",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ue8FxTswS3qDXjzXt1zDUuBxgFq.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/j3zQXZvHj8tdUTJ5rWDTZ1Vuc7a.jpg",
+    "releaseInfo": "1949",
+    "description": "El creativo y ambicioso Carlos, un joven español aficionado al cine, logra con el tiempo y mucho esfuerzo convertirse en un operador de cámara profesional, y es bendecido además con el amor de Ana, que tanto ha anhelado; pero el estallido de la Guerra Civil en 1936 lo cambia todo para ambos.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0040942",
+    "trailers": [
+      {
+        "source": "V8UTRLydwII",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vida en sombras (Parte 1)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 1)"
+      },
+      {
+        "source": "RYSWI_6NcmI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vida en sombras (Parte 2)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 2)"
+      },
+      {
+        "source": "BXq5WM4nrgs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vida en sombras (Parte 3)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 3)"
+      },
+      {
+        "source": "ToPDbFBuWZ4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vida en sombras (Parte 4)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 4)"
+      },
+      {
+        "source": "LdlQv3iCRYQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vida en sombras (Parte 5)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 5)"
+      },
+      {
+        "source": "GJmbmPTV1p8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vida en sombras (Parte 6)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "V8UTRLydwII",
+        "title": "¡Qué grande es el cine! — Vida en sombras (Parte 1)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 1)"
+      },
+      {
+        "ytId": "RYSWI_6NcmI",
+        "title": "¡Qué grande es el cine! — Vida en sombras (Parte 2)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 2)"
+      },
+      {
+        "ytId": "BXq5WM4nrgs",
+        "title": "¡Qué grande es el cine! — Vida en sombras (Parte 3)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 3)"
+      },
+      {
+        "ytId": "ToPDbFBuWZ4",
+        "title": "¡Qué grande es el cine! — Vida en sombras (Parte 4)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 4)"
+      },
+      {
+        "ytId": "LdlQv3iCRYQ",
+        "title": "¡Qué grande es el cine! — Vida en sombras (Parte 5)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 5)"
+      },
+      {
+        "ytId": "GJmbmPTV1p8",
+        "title": "¡Qué grande es el cine! — Vida en sombras (Parte 6)",
+        "description": "Qué grande es el cine: Vida en sombras (parte 6)"
+      }
+    ]
+  }
+}

@@ -17,6 +17,48 @@
     "imdb_id": "tt0052357",
     "trailers": [
       {
+        "source": "98APG8wTamg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vértigo (Parte 1)",
+        "description": "Qué grande es el cine: Vértigo (parte 1)"
+      },
+      {
+        "source": "i4aeG4nYf7o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vértigo (Parte 2)",
+        "description": "Qué grande es el cine: Vértigo (parte 2)"
+      },
+      {
+        "source": "DR9e9OeMqpQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vértigo (Parte 3)",
+        "description": "Qué grande es el cine: Vértigo (parte 3)"
+      },
+      {
+        "source": "uhoOIzpdLhA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vértigo (Parte 4)",
+        "description": "Qué grande es el cine: Vértigo (parte 4)"
+      },
+      {
+        "source": "t80LcHxDrNc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vértigo (Parte 5)",
+        "description": "Qué grande es el cine: Vértigo (parte 5)"
+      },
+      {
+        "source": "cB6EAK04eTM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Vértigo (Parte 6)",
+        "description": "Qué grande es el cine: Vértigo (parte 6)"
+      },
+      {
         "source": "uMGb-j4sWsM",
         "type": "Retrocrítica",
         "lang": "es",
@@ -70,6 +112,36 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "98APG8wTamg",
+        "title": "¡Qué grande es el cine! — Vértigo (Parte 1)",
+        "description": "Qué grande es el cine: Vértigo (parte 1)"
+      },
+      {
+        "ytId": "i4aeG4nYf7o",
+        "title": "¡Qué grande es el cine! — Vértigo (Parte 2)",
+        "description": "Qué grande es el cine: Vértigo (parte 2)"
+      },
+      {
+        "ytId": "DR9e9OeMqpQ",
+        "title": "¡Qué grande es el cine! — Vértigo (Parte 3)",
+        "description": "Qué grande es el cine: Vértigo (parte 3)"
+      },
+      {
+        "ytId": "uhoOIzpdLhA",
+        "title": "¡Qué grande es el cine! — Vértigo (Parte 4)",
+        "description": "Qué grande es el cine: Vértigo (parte 4)"
+      },
+      {
+        "ytId": "t80LcHxDrNc",
+        "title": "¡Qué grande es el cine! — Vértigo (Parte 5)",
+        "description": "Qué grande es el cine: Vértigo (parte 5)"
+      },
+      {
+        "ytId": "cB6EAK04eTM",
+        "title": "¡Qué grande es el cine! — Vértigo (Parte 6)",
+        "description": "Qué grande es el cine: Vértigo (parte 6)"
+      },
       {
         "ytId": "uMGb-j4sWsM",
         "title": "Retrocrítica — Vértigo",

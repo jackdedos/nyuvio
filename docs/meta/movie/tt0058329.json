@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "id": "tt0058329",
+    "type": "movie",
+    "name": "Marnie la ladrona",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zeT1khBPdXrLhBktqH4wfNzQsQs.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oim2SUGZfBim2GtPekS7Ii8vAdp.jpg",
+    "releaseInfo": "1964",
+    "description": "Marnie es una embustera y una ladrona compulsiva que se sirve de su trabajo como secretaria para robar. Cuando Mark Rutland la contrata, no sólo no abandona sus delictivos hábitos, sino que, además, se comporta de manera absolutamente desquiciada. A pesar de todo, Mark, cediendo a un impulso inexplicable, decide casarse con ella y averiguar las razones de su obsesivo comportamiento. Cuando un terrible accidente lleva a Marnie a una situación límite, Mark la obliga a enfrentarse a sus terrores cuyas raíces se hunden en el pasado.",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0058329",
+    "trailers": [
+      {
+        "source": "vaUSoO0rVZ8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marnie la ladrona (Parte 1)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 1)"
+      },
+      {
+        "source": "YMeeOWpZD3U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marnie la ladrona (Parte 2)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 2)"
+      },
+      {
+        "source": "pOcpJ3_yaTc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marnie la ladrona (Parte 3)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 3)"
+      },
+      {
+        "source": "RIptlfaI0So",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marnie la ladrona (Parte 4)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 4)"
+      },
+      {
+        "source": "g9NdaIXpbeA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marnie la ladrona (Parte 5)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 5)"
+      },
+      {
+        "source": "tkLqiS7u0n8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marnie la ladrona (Parte 6)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 6)"
+      },
+      {
+        "source": "mt9OAVtWLT4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marnie la ladrona (Parte 7)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 7)"
+      },
+      {
+        "source": "zdErt_teseo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Marnie 1964"
+      },
+      {
+        "source": "QV_2-v_dsAU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Marnie Official Trailer #1 - Sean Connery Movie (1964) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "vaUSoO0rVZ8",
+        "title": "¡Qué grande es el cine! — Marnie la ladrona (Parte 1)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 1)"
+      },
+      {
+        "ytId": "YMeeOWpZD3U",
+        "title": "¡Qué grande es el cine! — Marnie la ladrona (Parte 2)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 2)"
+      },
+      {
+        "ytId": "pOcpJ3_yaTc",
+        "title": "¡Qué grande es el cine! — Marnie la ladrona (Parte 3)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 3)"
+      },
+      {
+        "ytId": "RIptlfaI0So",
+        "title": "¡Qué grande es el cine! — Marnie la ladrona (Parte 4)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 4)"
+      },
+      {
+        "ytId": "g9NdaIXpbeA",
+        "title": "¡Qué grande es el cine! — Marnie la ladrona (Parte 5)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 5)"
+      },
+      {
+        "ytId": "tkLqiS7u0n8",
+        "title": "¡Qué grande es el cine! — Marnie la ladrona (Parte 6)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 6)"
+      },
+      {
+        "ytId": "mt9OAVtWLT4",
+        "title": "¡Qué grande es el cine! — Marnie la ladrona (Parte 7)",
+        "description": "Qué grande es el cine: Marnie, la ladrona (parte 7)"
+      },
+      {
+        "ytId": "zdErt_teseo",
+        "title": "Marnie 1964"
+      },
+      {
+        "ytId": "QV_2-v_dsAU",
+        "title": "Marnie Official Trailer #1 - Sean Connery Movie (1964) HD"
+      }
+    ]
+  }
+}

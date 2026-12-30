@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "id": "tt0089841",
+    "type": "movie",
+    "name": "El honor de los Prizzi",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5wDBauRrTqrRvwiODk6EYv11HEx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lW4nIRGJAglS6Pt7gTgRIrmSHA2.jpg",
+    "releaseInfo": "1985",
+    "description": "Charley Partanna es un asesino a sueldo al servicio de los Prizzi, una de las familias más poderosas de la mafia. La hija del Don está enamorada de él, aunque entre ellos va a interponerse una bella y enigmática rubia: Irene Walker.",
+    "genres": [
+      "Romance",
+      "Comedia",
+      "Crimen"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0089841",
+    "trailers": [
+      {
+        "source": "NyK9dCxXIqI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 1)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 1)"
+      },
+      {
+        "source": "klcsoUrh7cE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 2)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 2)"
+      },
+      {
+        "source": "vf_4waC3seA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 3)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 3)"
+      },
+      {
+        "source": "EoRT8CPqA08",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 4)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 4)"
+      },
+      {
+        "source": "m92AfN96CWM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 5)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 5)"
+      },
+      {
+        "source": "rynx098Fl_g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 6)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 6)"
+      },
+      {
+        "source": "dsg8qyVrhAc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 7)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 7)"
+      },
+      {
+        "source": "2PB8pTaUuC4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "John Huston Retrospective Trailer: \"Prizzi's Honor\""
+      },
+      {
+        "source": "VEz13l-ULX0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Prizzi's Honor Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NyK9dCxXIqI",
+        "title": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 1)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 1)"
+      },
+      {
+        "ytId": "klcsoUrh7cE",
+        "title": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 2)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 2)"
+      },
+      {
+        "ytId": "vf_4waC3seA",
+        "title": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 3)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 3)"
+      },
+      {
+        "ytId": "EoRT8CPqA08",
+        "title": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 4)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 4)"
+      },
+      {
+        "ytId": "m92AfN96CWM",
+        "title": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 5)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 5)"
+      },
+      {
+        "ytId": "rynx098Fl_g",
+        "title": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 6)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 6)"
+      },
+      {
+        "ytId": "dsg8qyVrhAc",
+        "title": "¡Qué grande es el cine! — El honor de los Prizzi (Parte 7)",
+        "description": "Qué grande es el cine: El honor de los Prizzi (parte 7)"
+      },
+      {
+        "ytId": "2PB8pTaUuC4",
+        "title": "John Huston Retrospective Trailer: \"Prizzi's Honor\""
+      },
+      {
+        "ytId": "VEz13l-ULX0",
+        "title": "Prizzi's Honor Trailer"
+      }
+    ]
+  }
+}

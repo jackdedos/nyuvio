@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0050933",
+    "type": "movie",
+    "name": "Sayonara",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/7gNCflWpzOzut8T58ClVB68PCjw.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/eYHkb8xNizPXXGXAFfg4Gvm974b.jpg",
+    "releaseInfo": "1957",
+    "description": "Guerra de Corea (1950-1953). Un militar norteamericano que mantiene una relación sentimental con una bailarina japonesa, intenta luchar contra los prejuicios raciales que lo dominan. El comandante Lloyd Gruver (Marlon Brando), as de la aviación americana, es enviado a Japón para disfrutar de un descanso.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0050933",
+    "trailers": [
+      {
+        "source": "IlywpYnOsTg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sayonara (Parte 1)",
+        "description": "Qué grande es el cine: Sayonara (parte 1)"
+      },
+      {
+        "source": "ZZMEZT9PmkU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sayonara (Parte 2)",
+        "description": "Qué grande es el cine: Sayonara (parte 2)"
+      },
+      {
+        "source": "pvwXSN23y6U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sayonara (Parte 3)",
+        "description": "Qué grande es el cine: Sayonara (parte 3)"
+      },
+      {
+        "source": "X-03WWQ_g2s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sayonara (Parte 4)",
+        "description": "Qué grande es el cine: Sayonara (parte 4)"
+      },
+      {
+        "source": "vyPFVROuk_0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sayonara (Parte 5)",
+        "description": "Qué grande es el cine: Sayonara (parte 5)"
+      },
+      {
+        "source": "G2f7eTR7rtg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sayonara (Parte 6)",
+        "description": "Qué grande es el cine: Sayonara (parte 6)"
+      },
+      {
+        "source": "koIRJwmbtyE",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Sayonara (1957) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "IlywpYnOsTg",
+        "title": "¡Qué grande es el cine! — Sayonara (Parte 1)",
+        "description": "Qué grande es el cine: Sayonara (parte 1)"
+      },
+      {
+        "ytId": "ZZMEZT9PmkU",
+        "title": "¡Qué grande es el cine! — Sayonara (Parte 2)",
+        "description": "Qué grande es el cine: Sayonara (parte 2)"
+      },
+      {
+        "ytId": "pvwXSN23y6U",
+        "title": "¡Qué grande es el cine! — Sayonara (Parte 3)",
+        "description": "Qué grande es el cine: Sayonara (parte 3)"
+      },
+      {
+        "ytId": "X-03WWQ_g2s",
+        "title": "¡Qué grande es el cine! — Sayonara (Parte 4)",
+        "description": "Qué grande es el cine: Sayonara (parte 4)"
+      },
+      {
+        "ytId": "vyPFVROuk_0",
+        "title": "¡Qué grande es el cine! — Sayonara (Parte 5)",
+        "description": "Qué grande es el cine: Sayonara (parte 5)"
+      },
+      {
+        "ytId": "G2f7eTR7rtg",
+        "title": "¡Qué grande es el cine! — Sayonara (Parte 6)",
+        "description": "Qué grande es el cine: Sayonara (parte 6)"
+      },
+      {
+        "ytId": "koIRJwmbtyE",
+        "title": "Sayonara (1957) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

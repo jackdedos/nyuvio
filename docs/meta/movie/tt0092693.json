@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "id": "tt0092693",
+    "type": "movie",
+    "name": "El bosque animado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/69kMw0m4DtFmj1z96ftkdzopzKC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/clqEWCcN75czQvFF4g7b4e252pd.jpg",
+    "releaseInfo": "1987",
+    "description": "En Galicia, en el norte de España, Malvís, un jornalero frustrado que, harto de su vida, se ha convertido en un torpe bandido, intenta hacerse un nombre asaltando a los viajeros que atraviesan un bosque habitado por pintorescos personajes.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0092693",
+    "trailers": [
+      {
+        "source": "wzGYEcwQvAg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El bosque animado",
+        "description": "Que grande es el cine - El bosque animado (José Luis Cuerda, 1987)"
+      },
+      {
+        "source": "Piu3tDDVH9o",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Tráiler"
+      },
+      {
+        "source": "wviAR_za1IA",
+        "type": "Clip",
+        "lang": "es",
+        "name": "Fragmento"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "wzGYEcwQvAg",
+        "title": "¡Qué grande es el cine! — El bosque animado",
+        "description": "Que grande es el cine - El bosque animado (José Luis Cuerda, 1987)"
+      },
+      {
+        "ytId": "Piu3tDDVH9o",
+        "title": "Tráiler"
+      },
+      {
+        "ytId": "wviAR_za1IA",
+        "title": "Fragmento"
+      }
+    ]
+  }
+}

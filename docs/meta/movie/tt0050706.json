@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0050706",
+    "type": "movie",
+    "name": "Mi tío",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jykJCrsJcv7G76o2Nd5L4kImv12.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/3yYNJeR6JynSE3Y1AfVIJQ6g3UX.jpg",
+    "releaseInfo": "1958",
+    "description": "Año 97\n\nEn un barrio moderno y anodino, donde todo está excesivamente organizado, viven monsieur Arpel, su esposa y su hijo Gérard, que se aburre soberanamente. La llegada de su tío, monsieur Hulot, un personaje soñador y lleno de fantasía, alterará ese mundo tan aséptico, sobre todo porque no tarda en convertirse en el mejor amigo de su sobrino.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0050706",
+    "trailers": [
+      {
+        "source": "n3jAZTY6wSg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mi tío (Parte 1)",
+        "description": "Qué grande es el cine: Mi tío (parte 1)"
+      },
+      {
+        "source": "a7qluNb1rpI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mi tío (Parte 2)",
+        "description": "Qué grande es el cine: Mi tío (parte 2)"
+      },
+      {
+        "source": "RJ_acm3dW_Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mi tío (Parte 3)",
+        "description": "Qué grande es el cine: Mi tío (parte 3)"
+      },
+      {
+        "source": "mSTeAzgbkFw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mi tío (Parte 4)",
+        "description": "Qué grande es el cine: Mi tío (parte 4)"
+      },
+      {
+        "source": "IIt1V1t3Jwc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mi tío (Parte 5)",
+        "description": "Qué grande es el cine: Mi tío (parte 5)"
+      },
+      {
+        "source": "OE6XISylWv8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mi tío (Parte 6)",
+        "description": "Qué grande es el cine: Mi tío (parte 6)"
+      },
+      {
+        "source": "vqVpQ6S0BDA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Jacques Tati Mon Oncle - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "n3jAZTY6wSg",
+        "title": "¡Qué grande es el cine! — Mi tío (Parte 1)",
+        "description": "Qué grande es el cine: Mi tío (parte 1)"
+      },
+      {
+        "ytId": "a7qluNb1rpI",
+        "title": "¡Qué grande es el cine! — Mi tío (Parte 2)",
+        "description": "Qué grande es el cine: Mi tío (parte 2)"
+      },
+      {
+        "ytId": "RJ_acm3dW_Q",
+        "title": "¡Qué grande es el cine! — Mi tío (Parte 3)",
+        "description": "Qué grande es el cine: Mi tío (parte 3)"
+      },
+      {
+        "ytId": "mSTeAzgbkFw",
+        "title": "¡Qué grande es el cine! — Mi tío (Parte 4)",
+        "description": "Qué grande es el cine: Mi tío (parte 4)"
+      },
+      {
+        "ytId": "IIt1V1t3Jwc",
+        "title": "¡Qué grande es el cine! — Mi tío (Parte 5)",
+        "description": "Qué grande es el cine: Mi tío (parte 5)"
+      },
+      {
+        "ytId": "OE6XISylWv8",
+        "title": "¡Qué grande es el cine! — Mi tío (Parte 6)",
+        "description": "Qué grande es el cine: Mi tío (parte 6)"
+      },
+      {
+        "ytId": "vqVpQ6S0BDA",
+        "title": "Jacques Tati Mon Oncle - Trailer"
+      }
+    ]
+  }
+}

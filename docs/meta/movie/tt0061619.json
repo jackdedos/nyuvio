@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "id": "tt0061619",
+    "type": "movie",
+    "name": "El Dorado",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gCA1Zb1Kw1Zo6wSodCIlZPVfwpo.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/ysMN7eVMqFIE3GXU5ctPdLTF7CN.jpg",
+    "releaseInfo": "1966",
+    "description": "Cole Thornton, un pistolero a sueldo, une fuerzas con un viejo amigo, el sheriff JP Hara. Junto con un viejo luchador indio y jugador, ayudan a un ranchero y su familia luchar contra un ranchero rival que está tratando de robar su agua.",
+    "genres": [
+      "Western",
+      "Drama"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0061619",
+    "trailers": [
+      {
+        "source": "10XsQX8jYl4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Dorado (Parte 1)",
+        "description": "Qué grande es el cine: El Dorado (parte 1)"
+      },
+      {
+        "source": "T6AFWoS7phQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Dorado (Parte 2)",
+        "description": "Qué grande es el cine: El Dorado (parte 2)"
+      },
+      {
+        "source": "hLLsVmA5VVA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Dorado (Parte 3)",
+        "description": "Qué grande es el cine: El Dorado (parte 3)"
+      },
+      {
+        "source": "u2d_Gp5vYgc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Dorado (Parte 4)",
+        "description": "Qué grande es el cine: El Dorado (parte 4)"
+      },
+      {
+        "source": "IZPVu8nK4MI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Dorado (Parte 5)",
+        "description": "Qué grande es el cine: El Dorado (parte 5)"
+      },
+      {
+        "source": "zlh3QCwxyB4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Dorado (Parte 6)",
+        "description": "Qué grande es el cine: El Dorado (parte 6)"
+      },
+      {
+        "source": "5e_Zg0EnFKw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El Dorado (Parte 7)",
+        "description": "Qué grande es el cine: El Dorado (parte 7)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "10XsQX8jYl4",
+        "title": "¡Qué grande es el cine! — El Dorado (Parte 1)",
+        "description": "Qué grande es el cine: El Dorado (parte 1)"
+      },
+      {
+        "ytId": "T6AFWoS7phQ",
+        "title": "¡Qué grande es el cine! — El Dorado (Parte 2)",
+        "description": "Qué grande es el cine: El Dorado (parte 2)"
+      },
+      {
+        "ytId": "hLLsVmA5VVA",
+        "title": "¡Qué grande es el cine! — El Dorado (Parte 3)",
+        "description": "Qué grande es el cine: El Dorado (parte 3)"
+      },
+      {
+        "ytId": "u2d_Gp5vYgc",
+        "title": "¡Qué grande es el cine! — El Dorado (Parte 4)",
+        "description": "Qué grande es el cine: El Dorado (parte 4)"
+      },
+      {
+        "ytId": "IZPVu8nK4MI",
+        "title": "¡Qué grande es el cine! — El Dorado (Parte 5)",
+        "description": "Qué grande es el cine: El Dorado (parte 5)"
+      },
+      {
+        "ytId": "zlh3QCwxyB4",
+        "title": "¡Qué grande es el cine! — El Dorado (Parte 6)",
+        "description": "Qué grande es el cine: El Dorado (parte 6)"
+      },
+      {
+        "ytId": "5e_Zg0EnFKw",
+        "title": "¡Qué grande es el cine! — El Dorado (Parte 7)",
+        "description": "Qué grande es el cine: El Dorado (parte 7)"
+      }
+    ]
+  }
+}

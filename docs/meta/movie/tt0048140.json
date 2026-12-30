@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0048140",
+    "type": "movie",
+    "name": "Ellos y ellas",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/x4V2efbQydkRBza926afNmCvDG5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wKCVht8Vivzub6i6blSK8SIuBvL.jpg",
+    "releaseInfo": "1955",
+    "description": "Adaptación de un musical de Broadway basado en un cuento de Damon Runyon, gran maestro de la literatura picaresca americana. Nathan Detroit (Frank Sinatra), organizador de las partidas más selectas de dados de Nueva York, apuesta mil dólares con uno de los jugadores (Marlon Brando) a que no es capaz de enamorar a una joven puritana que pertenece al Ejército de Salvación (Jean Simmons).",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Romance"
+    ],
+    "imdbRating": "6.6",
+    "imdb_id": "tt0048140",
+    "trailers": [
+      {
+        "source": "B4zfAvIuaUQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ellos y ellas (Parte 1)",
+        "description": "Que grande es el cine: Ellos y ellas (parte 1)"
+      },
+      {
+        "source": "dJYnylEUf3Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ellos y ellas (Parte 2)",
+        "description": "Que grande es el cine: Ellos y ellas (parte 2)"
+      },
+      {
+        "source": "kRsmAtAJ_tU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ellos y ellas (Parte 3)",
+        "description": "Que grande es el cine: Ellos y ellas (parte 3)"
+      },
+      {
+        "source": "1zx9_S985mQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ellos y ellas (Parte 4)",
+        "description": "Qué grande es el cine: Ellos y ellas (parte 4)"
+      },
+      {
+        "source": "aI7yjOXqfk8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ellos y ellas (Parte 5)",
+        "description": "Qué grande es el cine: Ellos y ellas (parte 5)"
+      },
+      {
+        "source": "H5nGVHs58T4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ellos y ellas (Parte 6)",
+        "description": "Qué grande es el cine: Ellos y ellas (parte 6)"
+      },
+      {
+        "source": "ykzP_64l-xk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Guys and Dolls Official Trailer #1 - Frank Sinatra Movie (1955) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "B4zfAvIuaUQ",
+        "title": "¡Qué grande es el cine! — Ellos y ellas (Parte 1)",
+        "description": "Que grande es el cine: Ellos y ellas (parte 1)"
+      },
+      {
+        "ytId": "dJYnylEUf3Q",
+        "title": "¡Qué grande es el cine! — Ellos y ellas (Parte 2)",
+        "description": "Que grande es el cine: Ellos y ellas (parte 2)"
+      },
+      {
+        "ytId": "kRsmAtAJ_tU",
+        "title": "¡Qué grande es el cine! — Ellos y ellas (Parte 3)",
+        "description": "Que grande es el cine: Ellos y ellas (parte 3)"
+      },
+      {
+        "ytId": "1zx9_S985mQ",
+        "title": "¡Qué grande es el cine! — Ellos y ellas (Parte 4)",
+        "description": "Qué grande es el cine: Ellos y ellas (parte 4)"
+      },
+      {
+        "ytId": "aI7yjOXqfk8",
+        "title": "¡Qué grande es el cine! — Ellos y ellas (Parte 5)",
+        "description": "Qué grande es el cine: Ellos y ellas (parte 5)"
+      },
+      {
+        "ytId": "H5nGVHs58T4",
+        "title": "¡Qué grande es el cine! — Ellos y ellas (Parte 6)",
+        "description": "Qué grande es el cine: Ellos y ellas (parte 6)"
+      },
+      {
+        "ytId": "ykzP_64l-xk",
+        "title": "Guys and Dolls Official Trailer #1 - Frank Sinatra Movie (1955) HD"
+      }
+    ]
+  }
+}

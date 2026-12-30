@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0078870",
+    "type": "movie",
+    "name": "Black Jack",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/bYXm5MiaWFMrFHOO7PXsVaf8nvj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/gEVHYCxjc9uFAl2f2xdQ3gO4ka.jpg",
+    "releaseInfo": "1979",
+    "description": "Hacia 1750, en Yorkshire, un chico debe hacerse cargo del cuerpo ahorcado de un vagabundo francés conocido como Jack Black, pero éste, aún con vida, lo secuestra. Así comienza un picaresco viaje de aprendizaje al que se sumará una niña huida del manicomio.",
+    "genres": [
+      "Aventura",
+      "Historia"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0078870",
+    "trailers": [
+      {
+        "source": "11EvlAbOSH8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Black Jack (Parte 1)",
+        "description": "Qué grande es el cine: Black Jack (parte 1)"
+      },
+      {
+        "source": "RtGfwoWg_xo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Black Jack (Parte 2)",
+        "description": "Qué grande es el cine: Black Jack (parte 2)"
+      },
+      {
+        "source": "6NQY-diiLTY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Black Jack (Parte 3)",
+        "description": "Qué grande es el cine: Black Jack (parte 3)"
+      },
+      {
+        "source": "m5A9A0xTrOU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Black Jack (Parte 4)",
+        "description": "Qué grande es el cine: Black Jack (parte 4)"
+      },
+      {
+        "source": "e7F6tHLB92E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Black Jack (Parte 5)",
+        "description": "Qué grande es el cine: Black Jack (parte 5)"
+      },
+      {
+        "source": "cODsGNbhJhM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Black Jack (Parte 6)",
+        "description": "Qué grande es el cine: Black Jack (parte 6)"
+      },
+      {
+        "source": "pHW33LjSerw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Black Jack (Trailer) - Out Now on BFI DVD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "11EvlAbOSH8",
+        "title": "¡Qué grande es el cine! — Black Jack (Parte 1)",
+        "description": "Qué grande es el cine: Black Jack (parte 1)"
+      },
+      {
+        "ytId": "RtGfwoWg_xo",
+        "title": "¡Qué grande es el cine! — Black Jack (Parte 2)",
+        "description": "Qué grande es el cine: Black Jack (parte 2)"
+      },
+      {
+        "ytId": "6NQY-diiLTY",
+        "title": "¡Qué grande es el cine! — Black Jack (Parte 3)",
+        "description": "Qué grande es el cine: Black Jack (parte 3)"
+      },
+      {
+        "ytId": "m5A9A0xTrOU",
+        "title": "¡Qué grande es el cine! — Black Jack (Parte 4)",
+        "description": "Qué grande es el cine: Black Jack (parte 4)"
+      },
+      {
+        "ytId": "e7F6tHLB92E",
+        "title": "¡Qué grande es el cine! — Black Jack (Parte 5)",
+        "description": "Qué grande es el cine: Black Jack (parte 5)"
+      },
+      {
+        "ytId": "cODsGNbhJhM",
+        "title": "¡Qué grande es el cine! — Black Jack (Parte 6)",
+        "description": "Qué grande es el cine: Black Jack (parte 6)"
+      },
+      {
+        "ytId": "pHW33LjSerw",
+        "title": "Black Jack (Trailer) - Out Now on BFI DVD"
+      }
+    ]
+  }
+}

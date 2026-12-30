@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "tt0050116",
+    "type": "movie",
+    "name": "Amanecer en Puerta Oscura",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/c8l7Ow7OpsXlKLaROixNW0gGLqC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/v6k1gZeQFwCOIGlPpi9KOkX1mh0.jpg",
+    "releaseInfo": "1957",
+    "description": "Andalucía, siglo XIX. La inquietud política y el malestar social condicionan la vida del país y alientan la lucha y la revuelta. Manchado por un delito de sangre, Juan Cuenca vive refugiado en los montes andaluces y es perseguido por la justicia. A él se unen un minero que ha dado muerte a su capataz y un ingeniero amigo que, por defenderlo, ha matado al jefe de la mina. Cercados por la Guardia Civil tratan de llegar al mar para embarcar clandestinamente hacia América...",
+    "genres": [
+      "Western",
+      "Historia",
+      "Drama"
+    ],
+    "imdbRating": "5.6",
+    "imdb_id": "tt0050116",
+    "trailers": [
+      {
+        "source": "X9xe8ARJLGA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 1)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 1)"
+      },
+      {
+        "source": "CgxxiYlnEoE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 2)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 2)"
+      },
+      {
+        "source": "fyrdytEId5k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 3)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 3)"
+      },
+      {
+        "source": "eO5VWOyx-Q0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 4)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 4)"
+      },
+      {
+        "source": "Y_zwVsoJmj4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 5)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 5)"
+      },
+      {
+        "source": "zftBqoLWp9Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 6)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "X9xe8ARJLGA",
+        "title": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 1)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 1)"
+      },
+      {
+        "ytId": "CgxxiYlnEoE",
+        "title": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 2)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 2)"
+      },
+      {
+        "ytId": "fyrdytEId5k",
+        "title": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 3)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 3)"
+      },
+      {
+        "ytId": "eO5VWOyx-Q0",
+        "title": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 4)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 4)"
+      },
+      {
+        "ytId": "Y_zwVsoJmj4",
+        "title": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 5)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 5)"
+      },
+      {
+        "ytId": "zftBqoLWp9Y",
+        "title": "¡Qué grande es el cine! — Amanecer en Puerta Oscura (Parte 6)",
+        "description": "Qué grande es el cine: Amanecer en puerta oscura (parte 6)"
+      }
+    ]
+  }
+}

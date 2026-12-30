@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0040109",
+    "type": "movie",
+    "name": "Arco de triunfo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/oAl7YakbK95ycYXqaooFI5yPgLG.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jy3MaXwlMMToHwYRsU2VE9VbkP9.jpg",
+    "releaseInfo": "1948",
+    "description": "París, 1938. El doctor Ravic (Charles Boyer) es un médico austriaco que, huyendo del nazismo, se ha refugiado en la capital francesa. Allí entabla amistad con Boris Morosov (Louis Calhern), que trabaja como portero de un local ruso. Una noche, Ravic tropieza en la calle con una mujer, Joan Madou (Ingrid Bergman), que está a punto de desvanecerse, la socorre y la lleva a su casa.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "5.9",
+    "imdb_id": "tt0040109",
+    "trailers": [
+      {
+        "source": "qmSlNJ1U0L4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Arco de triunfo (Parte 1)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 1)"
+      },
+      {
+        "source": "xaG2RiNEzJk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Arco de triunfo (Parte 2)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 2)"
+      },
+      {
+        "source": "zEe07PW_tu0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Arco de triunfo (Parte 3)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 3)"
+      },
+      {
+        "source": "oZJIVtlpLM4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Arco de triunfo (Parte 4)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 4)"
+      },
+      {
+        "source": "g97-5tKCEcM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Arco de triunfo (Parte 5)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 5)"
+      },
+      {
+        "source": "9XWvgk_BqeA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Arco de triunfo (Parte 6)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 6)"
+      },
+      {
+        "source": "Lftqjui2SxU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "1948 Arch of Triumph - Movie Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "qmSlNJ1U0L4",
+        "title": "¡Qué grande es el cine! — Arco de triunfo (Parte 1)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 1)"
+      },
+      {
+        "ytId": "xaG2RiNEzJk",
+        "title": "¡Qué grande es el cine! — Arco de triunfo (Parte 2)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 2)"
+      },
+      {
+        "ytId": "zEe07PW_tu0",
+        "title": "¡Qué grande es el cine! — Arco de triunfo (Parte 3)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 3)"
+      },
+      {
+        "ytId": "oZJIVtlpLM4",
+        "title": "¡Qué grande es el cine! — Arco de triunfo (Parte 4)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 4)"
+      },
+      {
+        "ytId": "g97-5tKCEcM",
+        "title": "¡Qué grande es el cine! — Arco de triunfo (Parte 5)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 5)"
+      },
+      {
+        "ytId": "9XWvgk_BqeA",
+        "title": "¡Qué grande es el cine! — Arco de triunfo (Parte 6)",
+        "description": "Qué grande es el cine: Arco de triunfo (parte 6)"
+      },
+      {
+        "ytId": "Lftqjui2SxU",
+        "title": "1948 Arch of Triumph - Movie Trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "id": "tt0045112",
+    "type": "movie",
+    "name": "La vida de Oharu, mujer galante",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/l64sOW9Ix64Y6YmCquFuzXPL3sH.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/2abzWmOGC1KNISvLlLZ6IIp1PoE.jpg",
+    "releaseInfo": "1952",
+    "description": "Narra la dura vida de Oharu, una mujer sometida a los convencionalismos de la sociedad feudal en el Japón del siglo XVII.",
+    "genres": [
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdb_id": "tt0045112",
+    "trailers": [
+      {
+        "source": "gVcfSYA-kps",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 1)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 1)"
+      },
+      {
+        "source": "bsLmEUUFdr0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 2)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 2)"
+      },
+      {
+        "source": "4toOUZe3heM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 4)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 4)"
+      },
+      {
+        "source": "sMHoQuV6WOU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 5)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 5)"
+      },
+      {
+        "source": "CDB9n4PSH7g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 6)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 6)"
+      },
+      {
+        "source": "dl3l36Zawck",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Essential Cinema Series: Three Japanese Masters"
+      },
+      {
+        "source": "2Qxy_dUiRpU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Saikaku ichidai onna (The Life of Oharu) 1952 Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gVcfSYA-kps",
+        "title": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 1)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 1)"
+      },
+      {
+        "ytId": "bsLmEUUFdr0",
+        "title": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 2)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 2)"
+      },
+      {
+        "ytId": "4toOUZe3heM",
+        "title": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 4)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 4)"
+      },
+      {
+        "ytId": "sMHoQuV6WOU",
+        "title": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 5)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 5)"
+      },
+      {
+        "ytId": "CDB9n4PSH7g",
+        "title": "¡Qué grande es el cine! — La vida de Oharu, mujer galante (Parte 6)",
+        "description": "Qué grande es el cine: Vida de Oharu (parte 6)"
+      },
+      {
+        "ytId": "dl3l36Zawck",
+        "title": "Essential Cinema Series: Three Japanese Masters"
+      },
+      {
+        "ytId": "2Qxy_dUiRpU",
+        "title": "Saikaku ichidai onna (The Life of Oharu) 1952 Trailer"
+      }
+    ]
+  }
+}

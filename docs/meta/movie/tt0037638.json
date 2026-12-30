@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "tt0037638",
+    "type": "movie",
+    "name": "Desvío",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gJb9HRAs1V4bA0VKsWpT6mhv2RT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uGOKN4VeCsf249zypWfaAzfTxAB.jpg",
+    "releaseInfo": "1945",
+    "description": "La vida de Al Roberts, pianista en un club nocturno de Nueva York, se convierte en una pesadilla cuando decide hacer autostop hasta Los Ángeles para visitar a su novia.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0037638",
+    "trailers": [
+      {
+        "source": "YlV1wE0-WYk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desvío (Parte 1)",
+        "description": "Qué grande es el cine: El desvío (parte 1)"
+      },
+      {
+        "source": "x_eqwOUA_Ks",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desvío (Parte 2)",
+        "description": "Qué grande es el cine: El desvío (parte 2)"
+      },
+      {
+        "source": "x6Tft9QcaP8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desvío (Parte 3)",
+        "description": "Qué grande es el cine: El desvío (parte 3)"
+      },
+      {
+        "source": "Ui6U297TRkQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desvío (Parte 4)",
+        "description": "Qué grande es el cine: El desvío (parte 4)"
+      },
+      {
+        "source": "lCavye-yyII",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desvío (Parte 5)",
+        "description": "Qué grande es el cine: El desvío (parte 5)"
+      },
+      {
+        "source": "XZiCblBQvqI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Desvío (Parte 6)",
+        "description": "Qué grande es el cine: El desvío (parte 6)"
+      },
+      {
+        "source": "iXnwMbC_bmQ",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "El desvío (1945), Trailer (activa los subtitulos en español)"
+      },
+      {
+        "source": "Ne8zro4clBQ",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "YlV1wE0-WYk",
+        "title": "¡Qué grande es el cine! — Desvío (Parte 1)",
+        "description": "Qué grande es el cine: El desvío (parte 1)"
+      },
+      {
+        "ytId": "x_eqwOUA_Ks",
+        "title": "¡Qué grande es el cine! — Desvío (Parte 2)",
+        "description": "Qué grande es el cine: El desvío (parte 2)"
+      },
+      {
+        "ytId": "x6Tft9QcaP8",
+        "title": "¡Qué grande es el cine! — Desvío (Parte 3)",
+        "description": "Qué grande es el cine: El desvío (parte 3)"
+      },
+      {
+        "ytId": "Ui6U297TRkQ",
+        "title": "¡Qué grande es el cine! — Desvío (Parte 4)",
+        "description": "Qué grande es el cine: El desvío (parte 4)"
+      },
+      {
+        "ytId": "lCavye-yyII",
+        "title": "¡Qué grande es el cine! — Desvío (Parte 5)",
+        "description": "Qué grande es el cine: El desvío (parte 5)"
+      },
+      {
+        "ytId": "XZiCblBQvqI",
+        "title": "¡Qué grande es el cine! — Desvío (Parte 6)",
+        "description": "Qué grande es el cine: El desvío (parte 6)"
+      },
+      {
+        "ytId": "iXnwMbC_bmQ",
+        "title": "El desvío (1945), Trailer (activa los subtitulos en español)"
+      },
+      {
+        "ytId": "Ne8zro4clBQ",
+        "title": "Trailer"
+      }
+    ]
+  }
+}

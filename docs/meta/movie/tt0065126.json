@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0065126",
+    "type": "movie",
+    "name": "Valor de ley",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jp5WDY8sQCVoKTOdowHpTupsKXD.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/i7n9u1SppzXcSO2EVgwEehzABzm.jpg",
+    "releaseInfo": "1969",
+    "description": "Un viejo agente del Gobierno, alcohólico y tuerto (John Wayne), es contratado por Mattie Ross (Kim Darby), una valerosa y obstinada joven, que se propone capturar al asesino de su padre. Contarán además con la colaboración de La Boeuf (Campbell), un ránger de Tejas.",
+    "genres": [
+      "Western",
+      "Drama",
+      "Aventura"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0065126",
+    "trailers": [
+      {
+        "source": "NjEKpyKvNnA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Valor de ley (Parte 1)",
+        "description": "Qué grande es el cine: Valor de ley (parte 1)"
+      },
+      {
+        "source": "ZSIGfD3yL_g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Valor de ley (Parte 2)",
+        "description": "Qué grande es el cine: Valor de ley (parte 2)"
+      },
+      {
+        "source": "d4heDFmirbc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Valor de ley (Parte 3)",
+        "description": "Qué grande es el cine: Valor de ley (parte 3)"
+      },
+      {
+        "source": "xm7LKkXkJL0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Valor de ley (Parte 4)",
+        "description": "Qué grande es el cine: Valor de ley (parte 4)"
+      },
+      {
+        "source": "gc__yy1xX6k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Valor de ley (Parte 5)",
+        "description": "Qué grande es el cine: Valor de ley (parte 5)"
+      },
+      {
+        "source": "UXRem7_fb-g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Valor de ley (Parte 6)",
+        "description": "Qué grande es el cine: Valor de ley (parte 6)"
+      },
+      {
+        "source": "ruTdCaAWTNA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "True Grit - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "NjEKpyKvNnA",
+        "title": "¡Qué grande es el cine! — Valor de ley (Parte 1)",
+        "description": "Qué grande es el cine: Valor de ley (parte 1)"
+      },
+      {
+        "ytId": "ZSIGfD3yL_g",
+        "title": "¡Qué grande es el cine! — Valor de ley (Parte 2)",
+        "description": "Qué grande es el cine: Valor de ley (parte 2)"
+      },
+      {
+        "ytId": "d4heDFmirbc",
+        "title": "¡Qué grande es el cine! — Valor de ley (Parte 3)",
+        "description": "Qué grande es el cine: Valor de ley (parte 3)"
+      },
+      {
+        "ytId": "xm7LKkXkJL0",
+        "title": "¡Qué grande es el cine! — Valor de ley (Parte 4)",
+        "description": "Qué grande es el cine: Valor de ley (parte 4)"
+      },
+      {
+        "ytId": "gc__yy1xX6k",
+        "title": "¡Qué grande es el cine! — Valor de ley (Parte 5)",
+        "description": "Qué grande es el cine: Valor de ley (parte 5)"
+      },
+      {
+        "ytId": "UXRem7_fb-g",
+        "title": "¡Qué grande es el cine! — Valor de ley (Parte 6)",
+        "description": "Qué grande es el cine: Valor de ley (parte 6)"
+      },
+      {
+        "ytId": "ruTdCaAWTNA",
+        "title": "True Grit - Trailer"
+      }
+    ]
+  }
+}

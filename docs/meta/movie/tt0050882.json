@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0050882",
+    "type": "movie",
+    "name": "El árbol de la vida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/30xN6MNRFQcWEHzX20UgYPSAq9v.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fN01xZGFvxdEMuCVLJXicmcdfA3.jpg",
+    "releaseInfo": "1957",
+    "description": "En vísperas de la guerra civil americana (1861-1865), el idealista profesor John Wickliff Shawnessy abandona a Nell Gaither, su amor de juventud, e inicia un apasionado romance con Susanna Drake, una rica y hermosa sureña de Nueva Orleáns, que acaba en boda. Una vez casados, John averigua que la madre de Susanna murió en un asilo para enfermos mentales y empieza a temer que se trate de una enfermedad hereditaria.",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Historia"
+    ],
+    "imdbRating": "6.5",
+    "imdb_id": "tt0050882",
+    "trailers": [
+      {
+        "source": "hyp_t7UicII",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de la vida (Parte 1)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 1)"
+      },
+      {
+        "source": "OOUnQCHpw4k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de la vida (Parte 2)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 2)"
+      },
+      {
+        "source": "v6Tj1FEQGVg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de la vida (Parte 3)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 3)"
+      },
+      {
+        "source": "o73mJjvdLVw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de la vida (Parte 4)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 4)"
+      },
+      {
+        "source": "MPkBS5bpU2s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de la vida (Parte 5)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 5)"
+      },
+      {
+        "source": "x83KIZTQl8c",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El árbol de la vida (Parte 6)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 6)"
+      },
+      {
+        "source": "3JzWQCUbYrU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Raintree County (1957) trailer Elizabeth Taylor"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "hyp_t7UicII",
+        "title": "¡Qué grande es el cine! — El árbol de la vida (Parte 1)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 1)"
+      },
+      {
+        "ytId": "OOUnQCHpw4k",
+        "title": "¡Qué grande es el cine! — El árbol de la vida (Parte 2)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 2)"
+      },
+      {
+        "ytId": "v6Tj1FEQGVg",
+        "title": "¡Qué grande es el cine! — El árbol de la vida (Parte 3)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 3)"
+      },
+      {
+        "ytId": "o73mJjvdLVw",
+        "title": "¡Qué grande es el cine! — El árbol de la vida (Parte 4)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 4)"
+      },
+      {
+        "ytId": "MPkBS5bpU2s",
+        "title": "¡Qué grande es el cine! — El árbol de la vida (Parte 5)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 5)"
+      },
+      {
+        "ytId": "x83KIZTQl8c",
+        "title": "¡Qué grande es el cine! — El árbol de la vida (Parte 6)",
+        "description": "Qué grande es el cine: El árbol de la vida (parte 6)"
+      },
+      {
+        "ytId": "3JzWQCUbYrU",
+        "title": "Raintree County (1957) trailer Elizabeth Taylor"
+      }
+    ]
+  }
+}

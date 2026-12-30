@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0058324",
+    "type": "movie",
+    "name": "Su juego favorito",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/8Ikqe4X9BVIFwkTwm1oI8wUV8yQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lhsP86Dup2Y7sjbmSdJi6gEksjv.jpg",
+    "releaseInfo": "1964",
+    "description": "Roger Willoughby, un famoso experto en pesca, acaba de escribir un libro que se ha convertido en un best seller. Sin embargo, Roger nunca ha pescado nada. Su jefe acepta la idea de Abigail, la directora publicitaria, de inscribirle en un concurso de pesca.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0058324",
+    "trailers": [
+      {
+        "source": "x40aQwdBdA8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Su juego favorito (Parte 1)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 1)"
+      },
+      {
+        "source": "u6Rkl-baGBY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Su juego favorito (Parte 2)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 2)"
+      },
+      {
+        "source": "BY99z9i3yjI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Su juego favorito (Parte 3)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 3)"
+      },
+      {
+        "source": "W85_46ErT54",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Su juego favorito (Parte 4)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 4)"
+      },
+      {
+        "source": "_m2AgBI9F0o",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Su juego favorito (Parte 5)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 5)"
+      },
+      {
+        "source": "bG7dDs0__vg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Su juego favorito (Parte 6)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 6)"
+      },
+      {
+        "source": "o2wBlR22LNs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Su juego favorito (Parte 7)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 7)"
+      },
+      {
+        "source": "EvehgKWOjaI",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Man's Favorite Sport? (1964) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "x40aQwdBdA8",
+        "title": "¡Qué grande es el cine! — Su juego favorito (Parte 1)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 1)"
+      },
+      {
+        "ytId": "u6Rkl-baGBY",
+        "title": "¡Qué grande es el cine! — Su juego favorito (Parte 2)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 2)"
+      },
+      {
+        "ytId": "BY99z9i3yjI",
+        "title": "¡Qué grande es el cine! — Su juego favorito (Parte 3)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 3)"
+      },
+      {
+        "ytId": "W85_46ErT54",
+        "title": "¡Qué grande es el cine! — Su juego favorito (Parte 4)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 4)"
+      },
+      {
+        "ytId": "_m2AgBI9F0o",
+        "title": "¡Qué grande es el cine! — Su juego favorito (Parte 5)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 5)"
+      },
+      {
+        "ytId": "bG7dDs0__vg",
+        "title": "¡Qué grande es el cine! — Su juego favorito (Parte 6)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 6)"
+      },
+      {
+        "ytId": "o2wBlR22LNs",
+        "title": "¡Qué grande es el cine! — Su juego favorito (Parte 7)",
+        "description": "Qué grande es el cine: Su juego favorito (parte 7)"
+      },
+      {
+        "ytId": "EvehgKWOjaI",
+        "title": "Man's Favorite Sport? (1964) Original Trailer [HD]"
+      }
+    ]
+  }
+}

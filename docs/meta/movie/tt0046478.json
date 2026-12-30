@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0046478",
+    "type": "movie",
+    "name": "Cuentos de la luna pálida",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/91moI7d2k2KSkixuecsfhf3gBh5.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/iB1tCWl4MKl6OO1kMBD5LxM5BmJ.jpg",
+    "releaseInfo": "1953",
+    "description": "Año 85\n\nEn el Japón del siglo XVI, los campesinos Genjuro y Tobei venden sus vasijas de barro a un grupo de soldados en un pueblo cercano, desafiando la advertencia de un sabio local contra la búsqueda de ganancias en la guerra. La búsqueda de riquezas de Genjuro y de la misteriosa Lady Wakasa, así como el deseo de Tobei de convertirse en samurái, corren el riesgo de destruirlos a ellos mismos y a sus esposas, Miyagi y Ohama.",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Misterio"
+    ],
+    "imdbRating": "8.0",
+    "imdb_id": "tt0046478",
+    "trailers": [
+      {
+        "source": "1lidDCZkGP8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 1)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 1)"
+      },
+      {
+        "source": "U5hnp0IGc70",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 2)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 2)"
+      },
+      {
+        "source": "LGXbG8phFmA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 3)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 3)"
+      },
+      {
+        "source": "48uxX17BVuI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 4)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 4)"
+      },
+      {
+        "source": "bAtB1IdhUHA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 5)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 5)"
+      },
+      {
+        "source": "rMOfeKjd7TA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 6)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 6)"
+      },
+      {
+        "source": "CLrlhu0XxdY",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "AFS PRESENTS: UGETSU"
+      },
+      {
+        "source": "C8Z3DYtUP0E",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ugetsu (1953) ORIGINAL TRAILER [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "1lidDCZkGP8",
+        "title": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 1)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 1)"
+      },
+      {
+        "ytId": "U5hnp0IGc70",
+        "title": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 2)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 2)"
+      },
+      {
+        "ytId": "LGXbG8phFmA",
+        "title": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 3)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 3)"
+      },
+      {
+        "ytId": "48uxX17BVuI",
+        "title": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 4)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 4)"
+      },
+      {
+        "ytId": "bAtB1IdhUHA",
+        "title": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 5)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 5)"
+      },
+      {
+        "ytId": "rMOfeKjd7TA",
+        "title": "¡Qué grande es el cine! — Cuentos de la luna pálida (Parte 6)",
+        "description": "Qué grande es el cine: Cuentos de la luna pálida (parte 6)"
+      },
+      {
+        "ytId": "CLrlhu0XxdY",
+        "title": "AFS PRESENTS: UGETSU"
+      },
+      {
+        "ytId": "C8Z3DYtUP0E",
+        "title": "Ugetsu (1953) ORIGINAL TRAILER [HD]"
+      }
+    ]
+  }
+}

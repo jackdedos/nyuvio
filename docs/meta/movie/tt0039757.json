@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0039757",
+    "type": "movie",
+    "name": "La casa roja",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/6aLLZqkP64TGX1o6wyK1WOnGOJx.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/wzBmxfGWQH5v6xhI6T8jgkDVGwc.jpg",
+    "releaseInfo": "1947",
+    "description": "Un granjero decide enfrentarse a los misterios que oculta un viejo caserón, donde suceden continuamente extraños fenómenos que asombran y aterrorizan a los habitantes del lugar.",
+    "genres": [
+      "Misterio",
+      "Suspense",
+      "Drama"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0039757",
+    "trailers": [
+      {
+        "source": "2Tag77HJivg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa roja (Parte 1)",
+        "description": "Qué grande es el cine: La casa roja (parte 1)"
+      },
+      {
+        "source": "eQ7Y0Xt0fFA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa roja (Parte 2)",
+        "description": "Qué grande es el cine: La casa roja (parte 2)"
+      },
+      {
+        "source": "YhW14haTLSY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa roja (Parte 3)",
+        "description": "Qué grande es el cine: La casa roja (parte 3)"
+      },
+      {
+        "source": "l_EFN8zNkok",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa roja (Parte 4)",
+        "description": "Qué grande es el cine: La casa roja (parte 4)"
+      },
+      {
+        "source": "w7uUFIJWle0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa roja (Parte 5)",
+        "description": "Qué grande es el cine: La casa roja (parte 5)"
+      },
+      {
+        "source": "bHCCXHDaB1E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa roja (Parte 6)",
+        "description": "Qué grande es el cine: La casa roja (parte 6)"
+      },
+      {
+        "source": "uOJj1lNk1SY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La casa roja (Parte 7)",
+        "description": "Qué grande es el cine: La casa roja (parte 7)"
+      },
+      {
+        "source": "btmvCfmQeSM",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "The Red House (1947) | Trailer | Edward G. Robinson | Lon McCallister | Judith Anderson"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "2Tag77HJivg",
+        "title": "¡Qué grande es el cine! — La casa roja (Parte 1)",
+        "description": "Qué grande es el cine: La casa roja (parte 1)"
+      },
+      {
+        "ytId": "eQ7Y0Xt0fFA",
+        "title": "¡Qué grande es el cine! — La casa roja (Parte 2)",
+        "description": "Qué grande es el cine: La casa roja (parte 2)"
+      },
+      {
+        "ytId": "YhW14haTLSY",
+        "title": "¡Qué grande es el cine! — La casa roja (Parte 3)",
+        "description": "Qué grande es el cine: La casa roja (parte 3)"
+      },
+      {
+        "ytId": "l_EFN8zNkok",
+        "title": "¡Qué grande es el cine! — La casa roja (Parte 4)",
+        "description": "Qué grande es el cine: La casa roja (parte 4)"
+      },
+      {
+        "ytId": "w7uUFIJWle0",
+        "title": "¡Qué grande es el cine! — La casa roja (Parte 5)",
+        "description": "Qué grande es el cine: La casa roja (parte 5)"
+      },
+      {
+        "ytId": "bHCCXHDaB1E",
+        "title": "¡Qué grande es el cine! — La casa roja (Parte 6)",
+        "description": "Qué grande es el cine: La casa roja (parte 6)"
+      },
+      {
+        "ytId": "uOJj1lNk1SY",
+        "title": "¡Qué grande es el cine! — La casa roja (Parte 7)",
+        "description": "Qué grande es el cine: La casa roja (parte 7)"
+      },
+      {
+        "ytId": "btmvCfmQeSM",
+        "title": "The Red House (1947) | Trailer | Edward G. Robinson | Lon McCallister | Judith Anderson"
+      }
+    ]
+  }
+}

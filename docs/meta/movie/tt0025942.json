@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "id": "tt0025942",
+    "type": "movie",
+    "name": "La verbena de la Paloma",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/SMeEQCLvyNaSQnX8xsJ49oMIQU.jpg",
+    "releaseInfo": "1935",
+    "description": "Dos hermanas modistillas, que viven en la pensión de la señora Rita, son pretendidas por el viejo boticario Don Hilarión. Cuando las dos deciden ir a la verbena de la Paloma con el farmacéutico, el novio de una de ellas tratará de impedirlo. Basada en la famosa zarzuela madrileña del mismo nombre.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "5.7",
+    "imdb_id": "tt0025942",
+    "trailers": [
+      {
+        "source": "kVMga5UabFw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 1)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 1)"
+      },
+      {
+        "source": "KyVTHp0mA1A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 2)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 2)"
+      },
+      {
+        "source": "8UGhSeo02cE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 3)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 3)"
+      },
+      {
+        "source": "d2ukj49x6tw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 4)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 4)"
+      },
+      {
+        "source": "dhon4CCfgeM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 5)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 5)"
+      },
+      {
+        "source": "SEVkmgPt9x4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 6)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "kVMga5UabFw",
+        "title": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 1)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 1)"
+      },
+      {
+        "ytId": "KyVTHp0mA1A",
+        "title": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 2)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 2)"
+      },
+      {
+        "ytId": "8UGhSeo02cE",
+        "title": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 3)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 3)"
+      },
+      {
+        "ytId": "d2ukj49x6tw",
+        "title": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 4)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 4)"
+      },
+      {
+        "ytId": "dhon4CCfgeM",
+        "title": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 5)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 5)"
+      },
+      {
+        "ytId": "SEVkmgPt9x4",
+        "title": "¡Qué grande es el cine! — La verbena de la Paloma (Parte 6)",
+        "description": "Qué grande es el cine: La verbena de la paloma (parte 6)"
+      }
+    ]
+  }
+}

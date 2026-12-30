@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0046085",
+    "type": "movie",
+    "name": "Mogambo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/uEXow23tv0hRQ1zCAQZHLuCqNmT.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/4B5y8UxovpOWwdF9xSXfxljjgxj.jpg",
+    "releaseInfo": "1953",
+    "description": "Durante un safari en África, un cazador profesional se encuentra dividido entre una recién casada, rubia y de apariencia gélida, y una volcánica morena de turbio pasado. Victor Marswell se dedica a la caza de animales salvajes para venderlos a los zoológicos de todo el mundo. Los Nordley, una pareja de recién casados, llegan al campamento buscando la ayuda de Marswell para filmar un documental sobre los gorilas.",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0046085",
+    "trailers": [
+      {
+        "source": "MJyvGmeSbbQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mogambo (Parte 1)",
+        "description": "Qué grande es el cine: Mogambo (parte 1)"
+      },
+      {
+        "source": "jwNUeHjSM3A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mogambo (Parte 2)",
+        "description": "Qué grande es el cine: Mogambo (parte 2)"
+      },
+      {
+        "source": "XaKV-IOzTS8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mogambo (Parte 3)",
+        "description": "Qué grande es el cine: Mogambo (parte 3)"
+      },
+      {
+        "source": "KaNTA1axu8w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mogambo (Parte 4)",
+        "description": "Qué grande es el cine: Mogambo (parte 4)"
+      },
+      {
+        "source": "IoLwfOlsw8A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mogambo (Parte 5)",
+        "description": "Qué grande es el cine: Mogambo (parte 5)"
+      },
+      {
+        "source": "HcyUhkWM4U8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Mogambo (Parte 6)",
+        "description": "Qué grande es el cine: Mogambo (parte 6)"
+      },
+      {
+        "source": "--GdJaV-kIo",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Mogambo - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "MJyvGmeSbbQ",
+        "title": "¡Qué grande es el cine! — Mogambo (Parte 1)",
+        "description": "Qué grande es el cine: Mogambo (parte 1)"
+      },
+      {
+        "ytId": "jwNUeHjSM3A",
+        "title": "¡Qué grande es el cine! — Mogambo (Parte 2)",
+        "description": "Qué grande es el cine: Mogambo (parte 2)"
+      },
+      {
+        "ytId": "XaKV-IOzTS8",
+        "title": "¡Qué grande es el cine! — Mogambo (Parte 3)",
+        "description": "Qué grande es el cine: Mogambo (parte 3)"
+      },
+      {
+        "ytId": "KaNTA1axu8w",
+        "title": "¡Qué grande es el cine! — Mogambo (Parte 4)",
+        "description": "Qué grande es el cine: Mogambo (parte 4)"
+      },
+      {
+        "ytId": "IoLwfOlsw8A",
+        "title": "¡Qué grande es el cine! — Mogambo (Parte 5)",
+        "description": "Qué grande es el cine: Mogambo (parte 5)"
+      },
+      {
+        "ytId": "HcyUhkWM4U8",
+        "title": "¡Qué grande es el cine! — Mogambo (Parte 6)",
+        "description": "Qué grande es el cine: Mogambo (parte 6)"
+      },
+      {
+        "ytId": "--GdJaV-kIo",
+        "title": "Mogambo - Trailer"
+      }
+    ]
+  }
+}

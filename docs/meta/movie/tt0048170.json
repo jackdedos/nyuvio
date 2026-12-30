@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "tt0048170",
+    "type": "movie",
+    "name": "Historias de la radio",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/5L1nx5tUPX8juo2soFL2xPvjjU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/9VNxUq5bTNGDwRpmQZyeU7pPJB7.jpg",
+    "releaseInfo": "1955",
+    "description": "Tres pequeñas historias basadas en concursos radiofónicos, todas ellas enlazadas a través del locutor Gabriel y su prometida. Dos inventores que quieren patentar un pistón y necesitan dinero, un ladrón que contesta a una llamada telefónica mientras está robando y un niño que necesita ir a Suecia para operarse son los protagonistas de estas historias en torno a la radio.",
+    "genres": [
+      "Comedia"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0048170",
+    "trailers": [
+      {
+        "source": "gURJqWWlIUU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Historias de la radio",
+        "description": "Programa \"Qué Grande es El Cine\" RTVE (Historias de la Radio)(11/03/1996)"
+      },
+      {
+        "source": "rxL3EJKhegg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Historias de la radio (1955) Original Trailer [HD]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "gURJqWWlIUU",
+        "title": "¡Qué grande es el cine! — Historias de la radio",
+        "description": "Programa \"Qué Grande es El Cine\" RTVE (Historias de la Radio)(11/03/1996)"
+      },
+      {
+        "ytId": "rxL3EJKhegg",
+        "title": "Historias de la radio (1955) Original Trailer [HD]"
+      }
+    ]
+  }
+}

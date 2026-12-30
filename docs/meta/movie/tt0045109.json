@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0045109",
+    "type": "movie",
+    "name": "Pasión bajo la niebla",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/s6RmeE6x6aKPDJRln7lLIbGvfyU.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/lfKudsl29KWBIbbArj2iAOuIlot.jpg",
+    "releaseInfo": "1952",
+    "description": "Estamos en Carolina del Norte. Ruby es una chica joven, guapa y pobre que está enamorada en secreto de Tackman, quien se va a casar con una rica heredera. Por despecho, se casa con Gentry, el hombre más rico del condado, lo cual no estará muy bien visto por la conservadora sociedad; además, cuando Gentry muera, Ruby será acusada de su muerte.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.4",
+    "imdb_id": "tt0045109",
+    "trailers": [
+      {
+        "source": "D0BB-PgrqMM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 1)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 1)"
+      },
+      {
+        "source": "Mwg8vTpGKVc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 2)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 2)"
+      },
+      {
+        "source": "3HysGntT9nM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 3)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 3)"
+      },
+      {
+        "source": "DblkapTG1Pc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 4)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 4)"
+      },
+      {
+        "source": "DixsQJZPviY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 5)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 5)"
+      },
+      {
+        "source": "Z5kOHMaNDT4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 6)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 6)"
+      },
+      {
+        "source": "UROc6tl9KXk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Ruby Gentry (1952) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "D0BB-PgrqMM",
+        "title": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 1)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 1)"
+      },
+      {
+        "ytId": "Mwg8vTpGKVc",
+        "title": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 2)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 2)"
+      },
+      {
+        "ytId": "3HysGntT9nM",
+        "title": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 3)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 3)"
+      },
+      {
+        "ytId": "DblkapTG1Pc",
+        "title": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 4)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 4)"
+      },
+      {
+        "ytId": "DixsQJZPviY",
+        "title": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 5)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 5)"
+      },
+      {
+        "ytId": "Z5kOHMaNDT4",
+        "title": "¡Qué grande es el cine! — Pasión bajo la niebla (Parte 6)",
+        "description": "Qué grande es el cine: Pasión bajo la niebla (parte 6)"
+      },
+      {
+        "ytId": "UROc6tl9KXk",
+        "title": "Ruby Gentry (1952) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

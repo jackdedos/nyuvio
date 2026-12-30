@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0029322",
+    "type": "movie",
+    "name": "La reina de Nueva York",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/gmOWPhsMyOiV9M0v7oZ45uIam3X.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5PoDnA7RdNxPM0R3uG3toML2QuE.jpg",
+    "releaseInfo": "1937",
+    "description": "El reportero Wallace Cook propone a su periódico publicar una serie de historias sobre Hazel Flagg, una chica que asegura estar mortalmente intoxicada por exposición al radio. Aunque la chica llega a descubrir que lo que ha dicho es falso, acepta viajar a Nueva York con Cook. La situación se complica cuando ambos se enamoran y, además, un especialista alemán descubre que ella finge su enfermedad.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0029322",
+    "trailers": [
+      {
+        "source": "Wq0VS7ep5SA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina de Nueva York (Parte 1)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 1)"
+      },
+      {
+        "source": "VZ9z-b6MuQk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina de Nueva York (Parte 2)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 2)"
+      },
+      {
+        "source": "-mIHxdbdK-A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina de Nueva York (Parte 3)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 3)"
+      },
+      {
+        "source": "rm_IZV_ER7U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina de Nueva York (Parte 4)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 4)"
+      },
+      {
+        "source": "-QQqF1RH47s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina de Nueva York (Parte 5)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 5)"
+      },
+      {
+        "source": "CvXBKmhima0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina de Nueva York (Parte 6)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 6)"
+      },
+      {
+        "source": "fl5ZK-UlqxA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Nothing Sacred (1937) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Wq0VS7ep5SA",
+        "title": "¡Qué grande es el cine! — La reina de Nueva York (Parte 1)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 1)"
+      },
+      {
+        "ytId": "VZ9z-b6MuQk",
+        "title": "¡Qué grande es el cine! — La reina de Nueva York (Parte 2)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 2)"
+      },
+      {
+        "ytId": "-mIHxdbdK-A",
+        "title": "¡Qué grande es el cine! — La reina de Nueva York (Parte 3)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 3)"
+      },
+      {
+        "ytId": "rm_IZV_ER7U",
+        "title": "¡Qué grande es el cine! — La reina de Nueva York (Parte 4)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 4)"
+      },
+      {
+        "ytId": "-QQqF1RH47s",
+        "title": "¡Qué grande es el cine! — La reina de Nueva York (Parte 5)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 5)"
+      },
+      {
+        "ytId": "CvXBKmhima0",
+        "title": "¡Qué grande es el cine! — La reina de Nueva York (Parte 6)",
+        "description": "Qué grande es el cine: La reina de Nueva York (parte 6)"
+      },
+      {
+        "ytId": "fl5ZK-UlqxA",
+        "title": "Nothing Sacred (1937) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

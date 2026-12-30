@@ -15,6 +15,41 @@
     "imdb_id": "tt0055601",
     "trailers": [
       {
+        "source": "-eQZiMAoJ8s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Viridiana (Parte 1)",
+        "description": "Qué grande es el cine: Viridiana (parte 1)"
+      },
+      {
+        "source": "TwQ-rmyak9I",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Viridiana (Parte 2)",
+        "description": "Qué grande es el cine: Viridiana (parte 2)"
+      },
+      {
+        "source": "waYX_yoBbr8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Viridiana (Parte 3)",
+        "description": "Qué grande es el cine: Viridiana (parte 3)"
+      },
+      {
+        "source": "5t2-xmXD86U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Viridiana (Parte 4)",
+        "description": "Qué grande es el cine: Viridiana (parte 4)"
+      },
+      {
+        "source": "baQEvqYYXWg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Viridiana (Parte 5)",
+        "description": "Qué grande es el cine: Viridiana (parte 5)"
+      },
+      {
         "source": "ZeaatFfLYmM",
         "type": "Análisis",
         "lang": "es",
@@ -41,6 +76,31 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "-eQZiMAoJ8s",
+        "title": "¡Qué grande es el cine! — Viridiana (Parte 1)",
+        "description": "Qué grande es el cine: Viridiana (parte 1)"
+      },
+      {
+        "ytId": "TwQ-rmyak9I",
+        "title": "¡Qué grande es el cine! — Viridiana (Parte 2)",
+        "description": "Qué grande es el cine: Viridiana (parte 2)"
+      },
+      {
+        "ytId": "waYX_yoBbr8",
+        "title": "¡Qué grande es el cine! — Viridiana (Parte 3)",
+        "description": "Qué grande es el cine: Viridiana (parte 3)"
+      },
+      {
+        "ytId": "5t2-xmXD86U",
+        "title": "¡Qué grande es el cine! — Viridiana (Parte 4)",
+        "description": "Qué grande es el cine: Viridiana (parte 4)"
+      },
+      {
+        "ytId": "baQEvqYYXWg",
+        "title": "¡Qué grande es el cine! — Viridiana (Parte 5)",
+        "description": "Qué grande es el cine: Viridiana (parte 5)"
+      },
       {
         "ytId": "ZeaatFfLYmM",
         "title": "Tarde de perros — Viridiana",

@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "id": "tt0048356",
+    "type": "movie",
+    "name": "Marty",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/79aC4arR3hA6jJw5uBtW5NByDO3.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/zhZtaNcjtc6VgV8SC4VlokiaeNt.jpg",
+    "releaseInfo": "1955",
+    "description": "Marty es un carnicero solterón que todavía vive con su madre. Suele salir con frecuencia con sus amigos por la noche, intentando encontrar a alguna chica con la que compartir su vida y hacer planes para el futuro.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.5",
+    "imdb_id": "tt0048356",
+    "trailers": [
+      {
+        "source": "utS7GHEDkp8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marty (Parte 1)",
+        "description": "Qué grande es el cine: Marty (parte 1)"
+      },
+      {
+        "source": "8g4T9L1e_8s",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marty (Parte 2)",
+        "description": "Qué grande es el cine: Marty (parte 2)"
+      },
+      {
+        "source": "y7iT09Yg_vQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marty (Parte 3)",
+        "description": "Qué grande es el cine: Marty (parte 3)"
+      },
+      {
+        "source": "3PB-tZoRy40",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marty (Parte 4)",
+        "description": "Qué grande es el cine: Marty (parte 4)"
+      },
+      {
+        "source": "lzsY6N1n68Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marty (Parte 5)",
+        "description": "Qué grande es el cine: Marty (parte 5)"
+      },
+      {
+        "source": "HYLN1RzdPio",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marty (Parte 6)",
+        "description": "Qué grande es el cine: Marty (parte 6)"
+      },
+      {
+        "source": "5TnOp8P4BDI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Marty (Parte 7)",
+        "description": "Qué grande es el cine: Marty (parte 7)"
+      },
+      {
+        "source": "nchN0nEsXnA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Eureka Classics Trailer"
+      },
+      {
+        "source": "SHWWuBGybJQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Marty (1955) Original Trailer [FHD]"
+      },
+      {
+        "source": "slEllF6zM4U",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Marty - a brief lesson in loneliness"
+      },
+      {
+        "source": "ns_HTpxc-g4",
+        "type": "Clip",
+        "lang": "en",
+        "name": "Marty (7/10) Movie CLIP - Money in the Bank (1955) HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "utS7GHEDkp8",
+        "title": "¡Qué grande es el cine! — Marty (Parte 1)",
+        "description": "Qué grande es el cine: Marty (parte 1)"
+      },
+      {
+        "ytId": "8g4T9L1e_8s",
+        "title": "¡Qué grande es el cine! — Marty (Parte 2)",
+        "description": "Qué grande es el cine: Marty (parte 2)"
+      },
+      {
+        "ytId": "y7iT09Yg_vQ",
+        "title": "¡Qué grande es el cine! — Marty (Parte 3)",
+        "description": "Qué grande es el cine: Marty (parte 3)"
+      },
+      {
+        "ytId": "3PB-tZoRy40",
+        "title": "¡Qué grande es el cine! — Marty (Parte 4)",
+        "description": "Qué grande es el cine: Marty (parte 4)"
+      },
+      {
+        "ytId": "lzsY6N1n68Y",
+        "title": "¡Qué grande es el cine! — Marty (Parte 5)",
+        "description": "Qué grande es el cine: Marty (parte 5)"
+      },
+      {
+        "ytId": "HYLN1RzdPio",
+        "title": "¡Qué grande es el cine! — Marty (Parte 6)",
+        "description": "Qué grande es el cine: Marty (parte 6)"
+      },
+      {
+        "ytId": "5TnOp8P4BDI",
+        "title": "¡Qué grande es el cine! — Marty (Parte 7)",
+        "description": "Qué grande es el cine: Marty (parte 7)"
+      },
+      {
+        "ytId": "nchN0nEsXnA",
+        "title": "Eureka Classics Trailer"
+      },
+      {
+        "ytId": "SHWWuBGybJQ",
+        "title": "Marty (1955) Original Trailer [FHD]"
+      },
+      {
+        "ytId": "slEllF6zM4U",
+        "title": "Marty - a brief lesson in loneliness"
+      },
+      {
+        "ytId": "ns_HTpxc-g4",
+        "title": "Marty (7/10) Movie CLIP - Money in the Bank (1955) HD"
+      }
+    ]
+  }
+}

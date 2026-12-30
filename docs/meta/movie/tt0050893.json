@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "id": "tt0050893",
+    "type": "movie",
+    "name": "Casta indomable",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zkno1G8er3yJj8U5PDbnSFWALZm.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/aZRMMVOUe8b0KGe8DqpXVyuhkL.jpg",
+    "releaseInfo": "1957",
+    "description": "En una ciudad fronteriza del Oeste americano, dominada por la banda de los Newton, un agente secreto del gobierno es asesinado. Su hijo, un joven educado pero impulsivo, se traslada hasta allí para buscar a los autores del crimen y vengar la muerte de su padre. Para ello contará con la ayuda de un predicador.",
+    "genres": [
+      "Western"
+    ],
+    "imdbRating": "5.5",
+    "imdb_id": "tt0050893",
+    "trailers": [
+      {
+        "source": "WZ9699Tzt1k",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Casta indomable (Parte 1)",
+        "description": "Qué grande es el cine: Casta indomable (parte 1)"
+      },
+      {
+        "source": "2S7DjfStfmQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Casta indomable (Parte 2)",
+        "description": "Qué grande es el cine: Casta indomable (parte 2)"
+      },
+      {
+        "source": "39V90bG2ggM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Casta indomable (Parte 3)",
+        "description": "Qué grande es el cine: Casta indomable (parte 3)"
+      },
+      {
+        "source": "3WUGOdk-tZw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Casta indomable (Parte 4)",
+        "description": "Qué grande es el cine: Casta indomable (parte 4)"
+      },
+      {
+        "source": "iCQHwOlOgQI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Casta indomable (Parte 5)",
+        "description": "Qué grande es el cine: Casta indomable (parte 5)"
+      },
+      {
+        "source": "oHwkiLPXV14",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Casta indomable (Parte 6)",
+        "description": "Qué grande es el cine: Casta indomable (parte 6)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "WZ9699Tzt1k",
+        "title": "¡Qué grande es el cine! — Casta indomable (Parte 1)",
+        "description": "Qué grande es el cine: Casta indomable (parte 1)"
+      },
+      {
+        "ytId": "2S7DjfStfmQ",
+        "title": "¡Qué grande es el cine! — Casta indomable (Parte 2)",
+        "description": "Qué grande es el cine: Casta indomable (parte 2)"
+      },
+      {
+        "ytId": "39V90bG2ggM",
+        "title": "¡Qué grande es el cine! — Casta indomable (Parte 3)",
+        "description": "Qué grande es el cine: Casta indomable (parte 3)"
+      },
+      {
+        "ytId": "3WUGOdk-tZw",
+        "title": "¡Qué grande es el cine! — Casta indomable (Parte 4)",
+        "description": "Qué grande es el cine: Casta indomable (parte 4)"
+      },
+      {
+        "ytId": "iCQHwOlOgQI",
+        "title": "¡Qué grande es el cine! — Casta indomable (Parte 5)",
+        "description": "Qué grande es el cine: Casta indomable (parte 5)"
+      },
+      {
+        "ytId": "oHwkiLPXV14",
+        "title": "¡Qué grande es el cine! — Casta indomable (Parte 6)",
+        "description": "Qué grande es el cine: Casta indomable (parte 6)"
+      }
+    ]
+  }
+}

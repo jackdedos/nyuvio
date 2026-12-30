@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0033891",
+    "type": "movie",
+    "name": "Juan Nadie",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/ovibqr2GH3zPKxGV06JpWSQvROE.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fy2hkQgAWj1st3FWBzqc27JlytC.jpg",
+    "releaseInfo": "1941",
+    "description": "Cuando un magnate compra un periódico y despide a casi todo el personal, una intrépida periodista decide publicar en su último artículo una falsa e incendiaria carta que lleva la firma de Juan Nadie. En ella se anuncia el suicidio de uno de los empleados despedidos. El éxito del artículo es tal que el periódico decide crear un Juan Nadie y, con este fin, contrata a un vagabundo que acaba convirtiéndose en un personaje extraordinariamente popular.",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Romance"
+    ],
+    "imdbRating": "7.3",
+    "imdb_id": "tt0033891",
+    "trailers": [
+      {
+        "source": "GGjBUKobbFE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Juan Nadie (Parte 1)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 1)"
+      },
+      {
+        "source": "Z-_55dRVqaI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Juan Nadie (Parte 2)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 2)"
+      },
+      {
+        "source": "JywYWS7m8js",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Juan Nadie (Parte 3)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 3)"
+      },
+      {
+        "source": "91LjrCRnE20",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Juan Nadie (Parte 4)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 4)"
+      },
+      {
+        "source": "ySiD0vwoNDY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Juan Nadie (Parte 5)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 5)"
+      },
+      {
+        "source": "cUkzyU12FqA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Juan Nadie (Parte 6)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 6)"
+      },
+      {
+        "source": "V6GSUjMnQko",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Juan Nadie (Parte 7)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 7)"
+      },
+      {
+        "source": "9j3gdbdnoEk",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Meet John Doe Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "GGjBUKobbFE",
+        "title": "¡Qué grande es el cine! — Juan Nadie (Parte 1)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 1)"
+      },
+      {
+        "ytId": "Z-_55dRVqaI",
+        "title": "¡Qué grande es el cine! — Juan Nadie (Parte 2)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 2)"
+      },
+      {
+        "ytId": "JywYWS7m8js",
+        "title": "¡Qué grande es el cine! — Juan Nadie (Parte 3)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 3)"
+      },
+      {
+        "ytId": "91LjrCRnE20",
+        "title": "¡Qué grande es el cine! — Juan Nadie (Parte 4)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 4)"
+      },
+      {
+        "ytId": "ySiD0vwoNDY",
+        "title": "¡Qué grande es el cine! — Juan Nadie (Parte 5)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 5)"
+      },
+      {
+        "ytId": "cUkzyU12FqA",
+        "title": "¡Qué grande es el cine! — Juan Nadie (Parte 6)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 6)"
+      },
+      {
+        "ytId": "V6GSUjMnQko",
+        "title": "¡Qué grande es el cine! — Juan Nadie (Parte 7)",
+        "description": "Qué grande es el cine: Juan Nadie (parte 7)"
+      },
+      {
+        "ytId": "9j3gdbdnoEk",
+        "title": "Meet John Doe Trailer"
+      }
+    ]
+  }
+}

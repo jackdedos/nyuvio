@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0038363",
+    "type": "movie",
+    "name": "Un espíritu burlón",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/plsqAZKwWXkZYIrtS8keQRhQBsA.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jAstdwNnDBtgM0DU0DmhAfNNvXo.jpg",
+    "releaseInfo": "1945",
+    "description": "Adaptación cinematográfica de una exitosa comedia teatral de Noël Coward. El fantasma de la mujer de un novelista se ha propuesto hacerle la vida imposible a su nueva esposa.",
+    "genres": [
+      "Comedia",
+      "Fantasía"
+    ],
+    "imdbRating": "6.9",
+    "imdb_id": "tt0038363",
+    "trailers": [
+      {
+        "source": "mXlEWKp8bnY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un espíritu burlón (Parte 1)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 1)"
+      },
+      {
+        "source": "i3aMYIxx1Yg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un espíritu burlón (Parte 2)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 2)"
+      },
+      {
+        "source": "g4mpT9kOEiA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un espíritu burlón (Parte 3)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 3)"
+      },
+      {
+        "source": "6bbdh_O2z7g",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un espíritu burlón (Parte 4)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 4)"
+      },
+      {
+        "source": "iLXYwWs4Bl0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un espíritu burlón (Parte 5)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 5)"
+      },
+      {
+        "source": "qqG-wc46KA4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Un espíritu burlón (Parte 6)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 6)"
+      },
+      {
+        "source": "wu-kkkiDnT0",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Blithe Spirit (1945) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "mXlEWKp8bnY",
+        "title": "¡Qué grande es el cine! — Un espíritu burlón (Parte 1)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 1)"
+      },
+      {
+        "ytId": "i3aMYIxx1Yg",
+        "title": "¡Qué grande es el cine! — Un espíritu burlón (Parte 2)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 2)"
+      },
+      {
+        "ytId": "g4mpT9kOEiA",
+        "title": "¡Qué grande es el cine! — Un espíritu burlón (Parte 3)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 3)"
+      },
+      {
+        "ytId": "6bbdh_O2z7g",
+        "title": "¡Qué grande es el cine! — Un espíritu burlón (Parte 4)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 4)"
+      },
+      {
+        "ytId": "iLXYwWs4Bl0",
+        "title": "¡Qué grande es el cine! — Un espíritu burlón (Parte 5)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 5)"
+      },
+      {
+        "ytId": "qqG-wc46KA4",
+        "title": "¡Qué grande es el cine! — Un espíritu burlón (Parte 6)",
+        "description": "Qué grande es el cine: Un espíritu burlón (parte 6)"
+      },
+      {
+        "ytId": "wu-kkkiDnT0",
+        "title": "Blithe Spirit (1945) ORIGINAL TRAILER [HD 1080p]"
+      }
+    ]
+  }
+}

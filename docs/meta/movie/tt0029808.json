@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "id": "tt0029808",
+    "type": "movie",
+    "name": "Sólo se vive una vez",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/loLscO0Cx96fua3B3yp8or0JWZa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uVEayQY6rL1EA0vOe5Gc7I39eHJ.jpg",
+    "releaseInfo": "1937",
+    "description": "Un delincuente de poca monta (Henry Fonda), condenado ya tres veces, es acusado de un asesinato que no ha cometido. Aunque consigue escapar de la cárcel, la fatalidad le impide seguir el camino recto, a pesar de contar con el apoyo de una mujer que le ama.",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0029808",
+    "trailers": [
+      {
+        "source": "f8AAl35EVyM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 1)",
+        "description": "Qué grande es el cine: Solo se vive una vez (parte 1)"
+      },
+      {
+        "source": "qkWL5cZVjNU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 2)",
+        "description": "Qué grande es el cine: Solo se vive una vez (parte 2)"
+      },
+      {
+        "source": "zDSonFiZ73Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 3)",
+        "description": "Qué grande es el cine: Sólo se vive una vez (parte 3)"
+      },
+      {
+        "source": "NRAvaVlfC48",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 4)",
+        "description": "Qué grande es el cine: Sólo se vive una vez (parte 4)"
+      },
+      {
+        "source": "6aAIaZI_eGY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 5)",
+        "description": "Qué grande es el cine: Sólo se vive una vez (parte 5)"
+      },
+      {
+        "source": "pnap9Z5BnbQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 6)",
+        "description": "Qué grande es el cine: Sólo se vive una vez (parte 6)"
+      },
+      {
+        "source": "5hqeqRTW9jg",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Imprint Blu-ray Trailer"
+      },
+      {
+        "source": "wGinFoLVB8I",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Original Theatrical Trailer"
+      },
+      {
+        "source": "HdZuKjolhlM",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"I Don't Care What You've Done\""
+      },
+      {
+        "source": "o-62ClduP9I",
+        "type": "Clip",
+        "lang": "en",
+        "name": "\"The Bottom's Dropped Out of Everything\""
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "f8AAl35EVyM",
+        "title": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 1)",
+        "description": "Qué grande es el cine: Solo se vive una vez (parte 1)"
+      },
+      {
+        "ytId": "qkWL5cZVjNU",
+        "title": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 2)",
+        "description": "Qué grande es el cine: Solo se vive una vez (parte 2)"
+      },
+      {
+        "ytId": "zDSonFiZ73Q",
+        "title": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 3)",
+        "description": "Qué grande es el cine: Sólo se vive una vez (parte 3)"
+      },
+      {
+        "ytId": "NRAvaVlfC48",
+        "title": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 4)",
+        "description": "Qué grande es el cine: Sólo se vive una vez (parte 4)"
+      },
+      {
+        "ytId": "6aAIaZI_eGY",
+        "title": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 5)",
+        "description": "Qué grande es el cine: Sólo se vive una vez (parte 5)"
+      },
+      {
+        "ytId": "pnap9Z5BnbQ",
+        "title": "¡Qué grande es el cine! — Sólo se vive una vez (Parte 6)",
+        "description": "Qué grande es el cine: Sólo se vive una vez (parte 6)"
+      },
+      {
+        "ytId": "5hqeqRTW9jg",
+        "title": "Imprint Blu-ray Trailer"
+      },
+      {
+        "ytId": "wGinFoLVB8I",
+        "title": "Original Theatrical Trailer"
+      },
+      {
+        "ytId": "HdZuKjolhlM",
+        "title": "\"I Don't Care What You've Done\""
+      },
+      {
+        "ytId": "o-62ClduP9I",
+        "title": "\"The Bottom's Dropped Out of Everything\""
+      }
+    ]
+  }
+}

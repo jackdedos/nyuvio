@@ -16,6 +16,48 @@
     "imdb_id": "tt0056869",
     "trailers": [
       {
+        "source": "TA3YJ6paJbk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los pájaros (Parte 1)",
+        "description": "Qué grande es el cine: Los pájaros (parte 1)"
+      },
+      {
+        "source": "1PBz9CHtzCY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los pájaros (Parte 2)",
+        "description": "Qué grande es el cine: Los pájaros (parte 2)"
+      },
+      {
+        "source": "tqp3-RUa52Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los pájaros (Parte 3)",
+        "description": "Qué grande es el cine: Los pájaros (parte 3)"
+      },
+      {
+        "source": "2chIST7NCm4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los pájaros (Parte 4)",
+        "description": "Qué grande es el cine: Los pájaros (parte 4)"
+      },
+      {
+        "source": "N96jZdCPV_Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los pájaros (Parte 5)",
+        "description": "Qué grande es el cine: Los pájaros (parte 5)"
+      },
+      {
+        "source": "sngQdgiq0Sg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Los pájaros (Parte 6)",
+        "description": "Qué grande es el cine: Los pájaros (parte 6)"
+      },
+      {
         "source": "7jILxjlSn7k",
         "type": "Making Of",
         "lang": "es",
@@ -62,6 +104,36 @@
       }
     ],
     "trailerStreams": [
+      {
+        "ytId": "TA3YJ6paJbk",
+        "title": "¡Qué grande es el cine! — Los pájaros (Parte 1)",
+        "description": "Qué grande es el cine: Los pájaros (parte 1)"
+      },
+      {
+        "ytId": "1PBz9CHtzCY",
+        "title": "¡Qué grande es el cine! — Los pájaros (Parte 2)",
+        "description": "Qué grande es el cine: Los pájaros (parte 2)"
+      },
+      {
+        "ytId": "tqp3-RUa52Q",
+        "title": "¡Qué grande es el cine! — Los pájaros (Parte 3)",
+        "description": "Qué grande es el cine: Los pájaros (parte 3)"
+      },
+      {
+        "ytId": "2chIST7NCm4",
+        "title": "¡Qué grande es el cine! — Los pájaros (Parte 4)",
+        "description": "Qué grande es el cine: Los pájaros (parte 4)"
+      },
+      {
+        "ytId": "N96jZdCPV_Y",
+        "title": "¡Qué grande es el cine! — Los pájaros (Parte 5)",
+        "description": "Qué grande es el cine: Los pájaros (parte 5)"
+      },
+      {
+        "ytId": "sngQdgiq0Sg",
+        "title": "¡Qué grande es el cine! — Los pájaros (Parte 6)",
+        "description": "Qué grande es el cine: Los pájaros (parte 6)"
+      },
       {
         "ytId": "7jILxjlSn7k",
         "title": "Making Of — Los pájaros (Parte 1/2)",

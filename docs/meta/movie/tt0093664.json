@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "tt0093664",
+    "type": "movie",
+    "name": "Ojos negros",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/yXKHbhngEjfyog5fN6r3TDxGfgQ.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/metcg6lwJqJMZeQx41ISgh62iVl.jpg",
+    "releaseInfo": "1987",
+    "description": "Romano Patroni es un hombre de origen humilde que consiguió terminar en la Universidad sus estudios de Arquitectura. Casado con una rica heredera, años después conoce en un balneario a una joven rusa, Ana. Creyéndola el amor de su vida, el desventurado Romano se dedicará a seguirla por toda Rusia... \"Ojos negros\", basada en relatos de Anton Chejov, es un nostálgico canto a la belleza de Rusia. La extraordinaria creación de Marcello Mastroianni le reportó numerosos galardones, entre ellos el Premio al Mejor Actor en Cannes y la nominación al Oscar.",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0093664",
+    "trailers": [
+      {
+        "source": "EpSbGHZYwjo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ojos negros (Parte 1)",
+        "description": "Qué grande es el cine: Ojos negros (parte 1)"
+      },
+      {
+        "source": "DoYqyEL5fwM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ojos negros (Parte 2)",
+        "description": "Qué grande es el cine: Ojos negros (parte 2)"
+      },
+      {
+        "source": "8-2kaUxjx9E",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ojos negros (Parte 3)",
+        "description": "Qué grande es el cine: Ojos negros (parte 3)"
+      },
+      {
+        "source": "dASoGk4O9L4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ojos negros (Parte 4)",
+        "description": "Qué grande es el cine: Ojos negros (parte 4)"
+      },
+      {
+        "source": "jSxBOTYjA1U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Ojos negros (Parte 5)",
+        "description": "Qué grande es el cine: Ojos negros (parte 5)"
+      },
+      {
+        "source": "lCtvD7wwL2c",
+        "type": "Trailer",
+        "lang": "es",
+        "name": "Ojos negros ( Nikita Mikhalkov ,1987 )"
+      },
+      {
+        "source": "1RGFdkYdal8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "\"Oci ciornie\"  #trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "EpSbGHZYwjo",
+        "title": "¡Qué grande es el cine! — Ojos negros (Parte 1)",
+        "description": "Qué grande es el cine: Ojos negros (parte 1)"
+      },
+      {
+        "ytId": "DoYqyEL5fwM",
+        "title": "¡Qué grande es el cine! — Ojos negros (Parte 2)",
+        "description": "Qué grande es el cine: Ojos negros (parte 2)"
+      },
+      {
+        "ytId": "8-2kaUxjx9E",
+        "title": "¡Qué grande es el cine! — Ojos negros (Parte 3)",
+        "description": "Qué grande es el cine: Ojos negros (parte 3)"
+      },
+      {
+        "ytId": "dASoGk4O9L4",
+        "title": "¡Qué grande es el cine! — Ojos negros (Parte 4)",
+        "description": "Qué grande es el cine: Ojos negros (parte 4)"
+      },
+      {
+        "ytId": "jSxBOTYjA1U",
+        "title": "¡Qué grande es el cine! — Ojos negros (Parte 5)",
+        "description": "Qué grande es el cine: Ojos negros (parte 5)"
+      },
+      {
+        "ytId": "lCtvD7wwL2c",
+        "title": "Ojos negros ( Nikita Mikhalkov ,1987 )"
+      },
+      {
+        "ytId": "1RGFdkYdal8",
+        "title": "\"Oci ciornie\"  #trailer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "tt0061439",
+    "type": "movie",
+    "name": "Camelot",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9lhIusDpvKgceUpFG507IJQlZ42.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/s1kHDtPr5pn11OqwTlTREAelSRl.jpg",
+    "releaseInfo": "1967",
+    "description": "Adaptación cinematográfica del musical homónimo, estrenado en Broadway en 1960, sobre la legendaria historia medieval del reino de Camelot. El caballero francés Lancelot du Lac o Lanzarote del Lago (Franco Nero) llega a la corte del rey Arturo (Richard Harris), en Camelot, para integrarse en la Orden de la Mesa redonda, recién creada por el soberano inglés. Lancelot se enamora de la reina Ginebra (Vanessa Redgrave) y su amor es correspondido. Cuando Arturo se entera, monta en cólera y destruye la famosa mesa.",
+    "genres": [
+      "Aventura",
+      "Música",
+      "Romance"
+    ],
+    "imdbRating": "6.3",
+    "imdb_id": "tt0061439",
+    "trailers": [
+      {
+        "source": "h-K-F9957Ac",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Camelot (Parte 1)",
+        "description": "Qué grande es el cine: Camelot (parte 1)"
+      },
+      {
+        "source": "8yyGMOZbKgc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Camelot (Parte 2)",
+        "description": "Qué grande es el cine: Camelot (parte 2)"
+      },
+      {
+        "source": "jr6qhfgCgu8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Camelot (Parte 3)",
+        "description": "Qué grande es el cine: Camelot (parte 3)"
+      },
+      {
+        "source": "TLXYOoQVxko",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Camelot (Parte 4)",
+        "description": "Qué grande es el cine: Camelot (parte 4)"
+      },
+      {
+        "source": "oMcMf-gL99M",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Camelot (Parte 5)",
+        "description": "Qué grande es el cine: Camelot (parte 5)"
+      },
+      {
+        "source": "8Pkq4oIGOeQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Camelot (Parte 6)",
+        "description": "Qué grande es el cine: Camelot (parte 6)"
+      },
+      {
+        "source": "hzaeisqxtvQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Camelot (1967) Official Trailer - Richard Harris, Vanessa Redgrave Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "h-K-F9957Ac",
+        "title": "¡Qué grande es el cine! — Camelot (Parte 1)",
+        "description": "Qué grande es el cine: Camelot (parte 1)"
+      },
+      {
+        "ytId": "8yyGMOZbKgc",
+        "title": "¡Qué grande es el cine! — Camelot (Parte 2)",
+        "description": "Qué grande es el cine: Camelot (parte 2)"
+      },
+      {
+        "ytId": "jr6qhfgCgu8",
+        "title": "¡Qué grande es el cine! — Camelot (Parte 3)",
+        "description": "Qué grande es el cine: Camelot (parte 3)"
+      },
+      {
+        "ytId": "TLXYOoQVxko",
+        "title": "¡Qué grande es el cine! — Camelot (Parte 4)",
+        "description": "Qué grande es el cine: Camelot (parte 4)"
+      },
+      {
+        "ytId": "oMcMf-gL99M",
+        "title": "¡Qué grande es el cine! — Camelot (Parte 5)",
+        "description": "Qué grande es el cine: Camelot (parte 5)"
+      },
+      {
+        "ytId": "8Pkq4oIGOeQ",
+        "title": "¡Qué grande es el cine! — Camelot (Parte 6)",
+        "description": "Qué grande es el cine: Camelot (parte 6)"
+      },
+      {
+        "ytId": "hzaeisqxtvQ",
+        "title": "Camelot (1967) Official Trailer - Richard Harris, Vanessa Redgrave Movie HD"
+      }
+    ]
+  }
+}

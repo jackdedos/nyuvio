@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "id": "tt0045125",
+    "type": "movie",
+    "name": "Scaramouche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/3BhhhzzUVQqkn53oqzTjLwCz1ji.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/cvvgW32yPZbVSsZmQgVxyULEpHe.jpg",
+    "releaseInfo": "1952",
+    "description": "Un culto y cínico aristócrata quiere vengar el asesinato de su hermano en la Francia del siglo XVIII. Para ello se disfraza de actor.",
+    "genres": [
+      "Aventura",
+      "Romance"
+    ],
+    "imdbRating": "7.0",
+    "imdb_id": "tt0045125",
+    "trailers": [
+      {
+        "source": "0wyzuigImQw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Scaramouche (Parte 1)",
+        "description": "Qué grande es el cine: Scaramouche (parte 1)"
+      },
+      {
+        "source": "Ob4ABkMnA-Y",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Scaramouche (Parte 2)",
+        "description": "Qué grande es el cine: Scaramouche (parte 2)"
+      },
+      {
+        "source": "FRIXQp6bQSU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Scaramouche (Parte 3)",
+        "description": "Qué grande es el cine: Scaramouche (parte 3)"
+      },
+      {
+        "source": "zCcLnfNpGMk",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Scaramouche (Parte 4)",
+        "description": "Qué grande es el cine: Scaramouche (parte 4)"
+      },
+      {
+        "source": "QjyCwgBnUoY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Scaramouche (Parte 5)",
+        "description": "Qué grande es el cine: Scaramouche (parte 5)"
+      },
+      {
+        "source": "C6me1GrDlaI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — Scaramouche (Parte 6)",
+        "description": "Qué grande es el cine: Scaramouche (parte 6)"
+      },
+      {
+        "source": "yzYEYyOsQtA",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Scaramouche (1952) Official Trailer - Stewart Granger, Janet Leigh Swashbuckler Movie HD"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "0wyzuigImQw",
+        "title": "¡Qué grande es el cine! — Scaramouche (Parte 1)",
+        "description": "Qué grande es el cine: Scaramouche (parte 1)"
+      },
+      {
+        "ytId": "Ob4ABkMnA-Y",
+        "title": "¡Qué grande es el cine! — Scaramouche (Parte 2)",
+        "description": "Qué grande es el cine: Scaramouche (parte 2)"
+      },
+      {
+        "ytId": "FRIXQp6bQSU",
+        "title": "¡Qué grande es el cine! — Scaramouche (Parte 3)",
+        "description": "Qué grande es el cine: Scaramouche (parte 3)"
+      },
+      {
+        "ytId": "zCcLnfNpGMk",
+        "title": "¡Qué grande es el cine! — Scaramouche (Parte 4)",
+        "description": "Qué grande es el cine: Scaramouche (parte 4)"
+      },
+      {
+        "ytId": "QjyCwgBnUoY",
+        "title": "¡Qué grande es el cine! — Scaramouche (Parte 5)",
+        "description": "Qué grande es el cine: Scaramouche (parte 5)"
+      },
+      {
+        "ytId": "C6me1GrDlaI",
+        "title": "¡Qué grande es el cine! — Scaramouche (Parte 6)",
+        "description": "Qué grande es el cine: Scaramouche (parte 6)"
+      },
+      {
+        "ytId": "yzYEYyOsQtA",
+        "title": "Scaramouche (1952) Official Trailer - Stewart Granger, Janet Leigh Swashbuckler Movie HD"
+      }
+    ]
+  }
+}

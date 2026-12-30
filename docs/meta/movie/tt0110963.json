@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tt0110963",
+    "type": "movie",
+    "name": "La reina Margot",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/9vhNfdJ8ZTjKBq3OCT8NMicgqU1.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/h0lGYUOxXKCM1W7cgvHN1UW1TC4.jpg",
+    "releaseInfo": "1994",
+    "description": "París, Reino de Francia, 18 de agosto de 1572. Con el propósito de evitar el estallido de una guerra religiosa, la princesa católica Margarita de Valois, hermana del débil rey Carlos IX, se casa con el rey hugonote Enrique III de Navarra.",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Romance"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0110963",
+    "trailers": [
+      {
+        "source": "H5LbVC5ggnE",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Margot (Parte 1)",
+        "description": "Qué grande es el cine: La reina Margot (parte 1)"
+      },
+      {
+        "source": "_dTeYFrKLhA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Margot (Parte 2)",
+        "description": "Qué grande es el cine: La reina Margot (parte 2)"
+      },
+      {
+        "source": "QIobZH5aJHo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Margot (Parte 3)",
+        "description": "Qué grande es el cine: La reina Margot (parte 3)"
+      },
+      {
+        "source": "HVUVJ9bHvKQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Margot (Parte 4)",
+        "description": "Qué grande es el cine: La reina Margot (parte 4)"
+      },
+      {
+        "source": "Vl-tno_zpLo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Margot (Parte 5)",
+        "description": "Qué grande es el cine: La reina Margot (parte 5)"
+      },
+      {
+        "source": "mBjZRwCn7X0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La reina Margot (Parte 6)",
+        "description": "Qué grande es el cine: La reina Margot (parte 6)"
+      },
+      {
+        "source": "HIBfX5D1Um4",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Official US Trailer"
+      },
+      {
+        "source": "Q-kBn2NTXII",
+        "type": "Teaser",
+        "lang": "en",
+        "name": "4K UHD + Blu-ray Limited Edition Hardbox Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "H5LbVC5ggnE",
+        "title": "¡Qué grande es el cine! — La reina Margot (Parte 1)",
+        "description": "Qué grande es el cine: La reina Margot (parte 1)"
+      },
+      {
+        "ytId": "_dTeYFrKLhA",
+        "title": "¡Qué grande es el cine! — La reina Margot (Parte 2)",
+        "description": "Qué grande es el cine: La reina Margot (parte 2)"
+      },
+      {
+        "ytId": "QIobZH5aJHo",
+        "title": "¡Qué grande es el cine! — La reina Margot (Parte 3)",
+        "description": "Qué grande es el cine: La reina Margot (parte 3)"
+      },
+      {
+        "ytId": "HVUVJ9bHvKQ",
+        "title": "¡Qué grande es el cine! — La reina Margot (Parte 4)",
+        "description": "Qué grande es el cine: La reina Margot (parte 4)"
+      },
+      {
+        "ytId": "Vl-tno_zpLo",
+        "title": "¡Qué grande es el cine! — La reina Margot (Parte 5)",
+        "description": "Qué grande es el cine: La reina Margot (parte 5)"
+      },
+      {
+        "ytId": "mBjZRwCn7X0",
+        "title": "¡Qué grande es el cine! — La reina Margot (Parte 6)",
+        "description": "Qué grande es el cine: La reina Margot (parte 6)"
+      },
+      {
+        "ytId": "HIBfX5D1Um4",
+        "title": "Official US Trailer"
+      },
+      {
+        "ytId": "Q-kBn2NTXII",
+        "title": "4K UHD + Blu-ray Limited Edition Hardbox Trailer"
+      }
+    ]
+  }
+}

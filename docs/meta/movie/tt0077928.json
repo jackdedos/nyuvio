@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tt0077928",
+    "type": "movie",
+    "name": "El expreso de medianoche",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jHHNr2ZSaXUdTbFvNPgNBJf4tUa.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/f4dcx5U9X3w27e8iithmsaohF5t.jpg",
+    "releaseInfo": "1978",
+    "description": "Billy Hayes, un joven estadounidense, es detenido en el aeropuerto de Estambul cuando se dispone a subir a un avión con varios paquetes de hachís. Acusado de uno de los delitos más graves en Turquía, Billy es condenado a cuatro años de cárcel, donde sufrirá terribles penalidades en un sistema penal brutal e inhumano.",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "imdbRating": "7.4",
+    "imdb_id": "tt0077928",
+    "trailers": [
+      {
+        "source": "HpSRgAmG4hg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El expreso de medianoche (Parte 1)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 1)"
+      },
+      {
+        "source": "yt597RHiDSw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El expreso de medianoche (Parte 2)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 2)"
+      },
+      {
+        "source": "AFEAUqwkWNs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El expreso de medianoche (Parte 3)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 3)"
+      },
+      {
+        "source": "Oka6G6nLrSU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El expreso de medianoche (Parte 4)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 4)"
+      },
+      {
+        "source": "8ILk-QU-cX4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El expreso de medianoche (Parte 5)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 5)"
+      },
+      {
+        "source": "_ji1-r1MTx0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El expreso de medianoche (Parte 6)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 6)"
+      },
+      {
+        "source": "FU6IW9F3kbc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El expreso de medianoche (Parte 7)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 7)"
+      },
+      {
+        "source": "lhuutAnXBzQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Midnight Express (1978) - Original Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "HpSRgAmG4hg",
+        "title": "¡Qué grande es el cine! — El expreso de medianoche (Parte 1)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 1)"
+      },
+      {
+        "ytId": "yt597RHiDSw",
+        "title": "¡Qué grande es el cine! — El expreso de medianoche (Parte 2)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 2)"
+      },
+      {
+        "ytId": "AFEAUqwkWNs",
+        "title": "¡Qué grande es el cine! — El expreso de medianoche (Parte 3)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 3)"
+      },
+      {
+        "ytId": "Oka6G6nLrSU",
+        "title": "¡Qué grande es el cine! — El expreso de medianoche (Parte 4)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 4)"
+      },
+      {
+        "ytId": "8ILk-QU-cX4",
+        "title": "¡Qué grande es el cine! — El expreso de medianoche (Parte 5)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 5)"
+      },
+      {
+        "ytId": "_ji1-r1MTx0",
+        "title": "¡Qué grande es el cine! — El expreso de medianoche (Parte 6)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 6)"
+      },
+      {
+        "ytId": "FU6IW9F3kbc",
+        "title": "¡Qué grande es el cine! — El expreso de medianoche (Parte 7)",
+        "description": "Qué grande es el cine: El expreso de medianoche (parte 7)"
+      },
+      {
+        "ytId": "lhuutAnXBzQ",
+        "title": "Midnight Express (1978) - Original Trailer"
+      }
+    ]
+  }
+}

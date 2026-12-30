@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tt0054225",
+    "type": "movie",
+    "name": "La chica con la maleta",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1zjQuUgWvEtsppdNzWhcGPvGYQj.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/jbAGj9IaX1UI6Iqsdk63T8p9sui.jpg",
+    "releaseInfo": "1961",
+    "description": "Aida es una pobre y bella muchacha, bailarina en los tugurios de Milán, que es seducida por un señorito de Parma. Pero la inocente joven es abandonada cuando da un paseo con él en su descapotable. Intentando localizarle, Aida pregunta por él en la mansion en que vive su familia. Ante el desconsuelo y desamparo de la chica, el hermano del seductor, un adolescente, se apiada de ella y le ofrece su ayuda. Inevitablemente se enamora de la hermosa mujer.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "7.2",
+    "imdb_id": "tt0054225",
+    "trailers": [
+      {
+        "source": "xSa2lvlikpg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La chica con la maleta",
+        "description": "Que grande es el cine - La chica con la maleta (Valerio Zurlini, 1961)"
+      },
+      {
+        "source": "JXdM-18fuuw",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Radiance Trailer [Subtitled]"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "xSa2lvlikpg",
+        "title": "¡Qué grande es el cine! — La chica con la maleta",
+        "description": "Que grande es el cine - La chica con la maleta (Valerio Zurlini, 1961)"
+      },
+      {
+        "ytId": "JXdM-18fuuw",
+        "title": "Radiance Trailer [Subtitled]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "id": "tt0059896",
+    "type": "movie",
+    "name": "El señor de la guerra",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/jxrlRJeDJitWBhjWwFtMXCe4eh7.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/A02jv1zko5VM8lUCEF4gdFOyDqH.jpg",
+    "releaseInfo": "1965",
+    "description": "Edad Media, Brabante, siglo XI. Un caballero normando (Heston) se convierte en señor feudal de unas tierras extrañas habitadas por hombres semisalvajes. Se enamora perdidamente de Bronwyn (Forsyth), una misteriosa doncella por la que acaba perdiendo el poder y el honor.",
+    "genres": [
+      "Historia",
+      "Drama",
+      "Bélica"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0059896",
+    "trailers": [
+      {
+        "source": "pgNSdeKU3vw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El señor de la guerra (Parte 1)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 1)"
+      },
+      {
+        "source": "zkwpoKXuxuw",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El señor de la guerra (Parte 2)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 2)"
+      },
+      {
+        "source": "o1djosaiffU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El señor de la guerra (Parte 3)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 3)"
+      },
+      {
+        "source": "LFBBgh1SBls",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El señor de la guerra (Parte 4)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 4)"
+      },
+      {
+        "source": "6wPLa1BB_D8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El señor de la guerra (Parte 5)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 5)"
+      },
+      {
+        "source": "Rg2AvhLoLj0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El señor de la guerra (Parte 6)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 6)"
+      },
+      {
+        "source": "qYrivmgHuuI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El señor de la guerra (Parte 7)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 7)"
+      },
+      {
+        "source": "K9jGTDFAneQ",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "THE WAR LORD Original Theatrical Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pgNSdeKU3vw",
+        "title": "¡Qué grande es el cine! — El señor de la guerra (Parte 1)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 1)"
+      },
+      {
+        "ytId": "zkwpoKXuxuw",
+        "title": "¡Qué grande es el cine! — El señor de la guerra (Parte 2)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 2)"
+      },
+      {
+        "ytId": "o1djosaiffU",
+        "title": "¡Qué grande es el cine! — El señor de la guerra (Parte 3)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 3)"
+      },
+      {
+        "ytId": "LFBBgh1SBls",
+        "title": "¡Qué grande es el cine! — El señor de la guerra (Parte 4)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 4)"
+      },
+      {
+        "ytId": "6wPLa1BB_D8",
+        "title": "¡Qué grande es el cine! — El señor de la guerra (Parte 5)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 5)"
+      },
+      {
+        "ytId": "Rg2AvhLoLj0",
+        "title": "¡Qué grande es el cine! — El señor de la guerra (Parte 6)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 6)"
+      },
+      {
+        "ytId": "qYrivmgHuuI",
+        "title": "¡Qué grande es el cine! — El señor de la guerra (Parte 7)",
+        "description": "Qué grande es el cine: El señor de la guerra (parte 7)"
+      },
+      {
+        "ytId": "K9jGTDFAneQ",
+        "title": "THE WAR LORD Original Theatrical Trailer"
+      }
+    ]
+  }
+}

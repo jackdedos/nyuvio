@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "id": "tt0084422",
+    "type": "movie",
+    "name": "La noche de San Lorenzo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/lLPEm7QTlM6jPXRmwRUIQVZMhce.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/oWtUJSIfN4umPrwiHwawhMuDZlL.jpg",
+    "releaseInfo": "1982",
+    "description": "Segunda Guerra Mundial (1939-1945). En la noche del 10 de agosto de 1944, día de San Lorenzo, los vecinos de un pueblo toscano huyeron a las montañas para evitar ser bombardeados por las tropas alemanas.",
+    "genres": [
+      "Bélica",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0084422",
+    "trailers": [
+      {
+        "source": "H3291hGb7jY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 1)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 1)"
+      },
+      {
+        "source": "hQgOaab-StM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 2)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 2)"
+      },
+      {
+        "source": "v2RdK95mIIU",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 3)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 3)"
+      },
+      {
+        "source": "yqlJbMrVEj4",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 5)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 5)"
+      },
+      {
+        "source": "ecBh8GSnocs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 6)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 6)"
+      },
+      {
+        "source": "ADIph1-og3o",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Night of the Shooting Stars (1982) - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "H3291hGb7jY",
+        "title": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 1)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 1)"
+      },
+      {
+        "ytId": "hQgOaab-StM",
+        "title": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 2)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 2)"
+      },
+      {
+        "ytId": "v2RdK95mIIU",
+        "title": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 3)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 3)"
+      },
+      {
+        "ytId": "yqlJbMrVEj4",
+        "title": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 5)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 5)"
+      },
+      {
+        "ytId": "ecBh8GSnocs",
+        "title": "¡Qué grande es el cine! — La noche de San Lorenzo (Parte 6)",
+        "description": "Qué grande es el cine: La noche de San Lorenzo (parte 6)"
+      },
+      {
+        "ytId": "ADIph1-og3o",
+        "title": "Night of the Shooting Stars (1982) - Trailer"
+      }
+    ]
+  }
+}

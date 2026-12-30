@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "id": "tt0034175",
+    "type": "movie",
+    "name": "El embrujo de Shanghai",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/aHDmFi7Q9M6mpMxRm7VpiXwmTYC.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/hYYXrII2LJvv40GlhSGVZiqXDjL.jpg",
+    "releaseInfo": "1941",
+    "description": "El gobernador de la decadente y cosmopolita Shanghai notifica a Madre Gin Sling, dueña de un famoso casino, que el local será derribado para remodelar el distrito. La dama averigua que detrás de ese movimiento especulativo está el acaudalado Sir Guy Charteris. Con motivo de la celebracion del Año Nuevo Chino Sir Guy y otros invitados se sientan a la mesa de Madre Gin Sling. Allí, el oscuro pasado del especulador se pondrá al descubierto.",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Misterio",
+      "Romance"
+    ],
+    "imdbRating": "6.2",
+    "imdb_id": "tt0034175",
+    "trailers": [
+      {
+        "source": "Q3fTwEUFRyA",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 1)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 1)"
+      },
+      {
+        "source": "C7Ra32iP8Qc",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 2)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 2)"
+      },
+      {
+        "source": "v7vbq0YtKf8",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 3)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 3)"
+      },
+      {
+        "source": "08DQIMcb-9w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 4)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 4)"
+      },
+      {
+        "source": "7dJlrRlK6_Q",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 5)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 5)"
+      },
+      {
+        "source": "V5EqiUOChhM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 6)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 6)"
+      },
+      {
+        "source": "aWEj5P7TwyM",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 7)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 7)"
+      },
+      {
+        "source": "KGFqIO6ivGk",
+        "type": "Clip",
+        "lang": "en",
+        "name": "The Shanghai Gesture (1941)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "Q3fTwEUFRyA",
+        "title": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 1)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 1)"
+      },
+      {
+        "ytId": "C7Ra32iP8Qc",
+        "title": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 2)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 2)"
+      },
+      {
+        "ytId": "v7vbq0YtKf8",
+        "title": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 3)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 3)"
+      },
+      {
+        "ytId": "08DQIMcb-9w",
+        "title": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 4)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 4)"
+      },
+      {
+        "ytId": "7dJlrRlK6_Q",
+        "title": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 5)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 5)"
+      },
+      {
+        "ytId": "V5EqiUOChhM",
+        "title": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 6)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 6)"
+      },
+      {
+        "ytId": "aWEj5P7TwyM",
+        "title": "¡Qué grande es el cine! — El embrujo de Shanghai (Parte 7)",
+        "description": "Qué grande es el cine: El embrujo de Shanghai (parte 7)"
+      },
+      {
+        "ytId": "KGFqIO6ivGk",
+        "title": "The Shanghai Gesture (1941)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "id": "tt0055257",
+    "type": "movie",
+    "name": "El rostro impenetrable",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/1NpeRKgoZ7MddmtUDua2Dgk9fSB.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/c34lzH24bX4SJJIZCRbIbYShM1K.jpg",
+    "releaseInfo": "1961",
+    "description": "Tras el atraco a un banco fronterizo, Johnny Río es traicionado por Dad, su mejor amigo y compañero de correrías. Apresado por la policía mexicana, pasa cinco amargos años en la prision de Sonora, durante los cuales, vive obsesionado con la idea de vengarse del traidor. Tras ser puesto en libertad, visita a Dad, quese ha convertido en un hombre respetable y es el sheriff de Monterrey. Cuando Dad le presenta a su hijastra Louisa, Jonnhy queda prendado de su belleza y la seduce.",
+    "genres": [
+      "Western",
+      "Drama"
+    ],
+    "imdbRating": "6.7",
+    "imdb_id": "tt0055257",
+    "trailers": [
+      {
+        "source": "KpmK7DLBU-A",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El rostro impenetrable (Parte 1)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 1)"
+      },
+      {
+        "source": "qiAg2N4zk4U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El rostro impenetrable (Parte 2)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 2)"
+      },
+      {
+        "source": "htQyAmeYnsg",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El rostro impenetrable (Parte 3)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 3)"
+      },
+      {
+        "source": "rSrMWWoH_Xs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El rostro impenetrable (Parte 4)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 4)"
+      },
+      {
+        "source": "vba_WN0kX58",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El rostro impenetrable (Parte 5)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 5)"
+      },
+      {
+        "source": "uuC-AQOS-B0",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El rostro impenetrable (Parte 6)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 6)"
+      },
+      {
+        "source": "Zlt4YHVy-uo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — El rostro impenetrable (Parte 7)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 7)"
+      },
+      {
+        "source": "R41AHe59UiU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "One-Eyed Jacks (1961) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "source": "wjNzFFSzr54",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "One-Eyed Jacks (Modern Trailer)"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "KpmK7DLBU-A",
+        "title": "¡Qué grande es el cine! — El rostro impenetrable (Parte 1)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 1)"
+      },
+      {
+        "ytId": "qiAg2N4zk4U",
+        "title": "¡Qué grande es el cine! — El rostro impenetrable (Parte 2)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 2)"
+      },
+      {
+        "ytId": "htQyAmeYnsg",
+        "title": "¡Qué grande es el cine! — El rostro impenetrable (Parte 3)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 3)"
+      },
+      {
+        "ytId": "rSrMWWoH_Xs",
+        "title": "¡Qué grande es el cine! — El rostro impenetrable (Parte 4)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 4)"
+      },
+      {
+        "ytId": "vba_WN0kX58",
+        "title": "¡Qué grande es el cine! — El rostro impenetrable (Parte 5)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 5)"
+      },
+      {
+        "ytId": "uuC-AQOS-B0",
+        "title": "¡Qué grande es el cine! — El rostro impenetrable (Parte 6)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 6)"
+      },
+      {
+        "ytId": "Zlt4YHVy-uo",
+        "title": "¡Qué grande es el cine! — El rostro impenetrable (Parte 7)",
+        "description": "Qué grande es el cine: El rostro impenetrable (parte 7)"
+      },
+      {
+        "ytId": "R41AHe59UiU",
+        "title": "One-Eyed Jacks (1961) ORIGINAL TRAILER [HD 1080p]"
+      },
+      {
+        "ytId": "wjNzFFSzr54",
+        "title": "One-Eyed Jacks (Modern Trailer)"
+      }
+    ]
+  }
+}

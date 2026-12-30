@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "id": "tt0039190",
+    "type": "movie",
+    "name": "La mujer del obispo",
+    "posterShape": "poster",
+    "poster": "https://image.tmdb.org/t/p/w500/zw8R1oXRzWIw702Fnzb0OGTqb4n.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/fVEynIdJC8gRpslMfGXyZXrz5ar.jpg",
+    "releaseInfo": "1947",
+    "description": "El espítiru navideño parece dominarlo todo, pero no tiene cabida en el hogar del obispo Henry Brougham. En su lucha por recaudar fondos para construir una nueva catedral, el joven clérigo ha desatendido de tal manera a su afectuosa esposa Julia, que ahora lo único que puede salvar su matrimonio es un milagro. Pero el poderoso ángel envíado desde el cielo no se conformará con darle a Henry una lección inmortal de romanticismo",
+    "genres": [
+      "Fantasía",
+      "Drama"
+    ],
+    "imdbRating": "7.1",
+    "imdb_id": "tt0039190",
+    "trailers": [
+      {
+        "source": "pXQBit7icdo",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del obispo (Parte 1)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 1)"
+      },
+      {
+        "source": "0gfmnWFaT4w",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del obispo (Parte 2)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 2)"
+      },
+      {
+        "source": "OO9koBTjAUI",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del obispo (Parte 3)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 3)"
+      },
+      {
+        "source": "ZAd1uuGQiCY",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del obispo (Parte 4)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 4)"
+      },
+      {
+        "source": "IPq4Ovw8_LQ",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del obispo (Parte 5)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 5)"
+      },
+      {
+        "source": "b8xsXh7VURs",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del obispo (Parte 6)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 6)"
+      },
+      {
+        "source": "pUt3MohqF4U",
+        "type": "Tertulia",
+        "lang": "es",
+        "name": "¡Qué grande es el cine! — La mujer del obispo (Parte 7)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 7)"
+      },
+      {
+        "source": "bgb6ZRNQTv8",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "75th Anniversary Official Trailer"
+      },
+      {
+        "source": "xoDmOXCHB2w",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "Trailer | The Bishop's Wife | Warner Archive"
+      },
+      {
+        "source": "gvCjrDf5YoU",
+        "type": "Trailer",
+        "lang": "en",
+        "name": "The Bishop's Wife - Trailer"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "ytId": "pXQBit7icdo",
+        "title": "¡Qué grande es el cine! — La mujer del obispo (Parte 1)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 1)"
+      },
+      {
+        "ytId": "0gfmnWFaT4w",
+        "title": "¡Qué grande es el cine! — La mujer del obispo (Parte 2)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 2)"
+      },
+      {
+        "ytId": "OO9koBTjAUI",
+        "title": "¡Qué grande es el cine! — La mujer del obispo (Parte 3)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 3)"
+      },
+      {
+        "ytId": "ZAd1uuGQiCY",
+        "title": "¡Qué grande es el cine! — La mujer del obispo (Parte 4)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 4)"
+      },
+      {
+        "ytId": "IPq4Ovw8_LQ",
+        "title": "¡Qué grande es el cine! — La mujer del obispo (Parte 5)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 5)"
+      },
+      {
+        "ytId": "b8xsXh7VURs",
+        "title": "¡Qué grande es el cine! — La mujer del obispo (Parte 6)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 6)"
+      },
+      {
+        "ytId": "pUt3MohqF4U",
+        "title": "¡Qué grande es el cine! — La mujer del obispo (Parte 7)",
+        "description": "Qué grande es el cine: La mujer del obispo (parte 7)"
+      },
+      {
+        "ytId": "bgb6ZRNQTv8",
+        "title": "75th Anniversary Official Trailer"
+      },
+      {
+        "ytId": "xoDmOXCHB2w",
+        "title": "Trailer | The Bishop's Wife | Warner Archive"
+      },
+      {
+        "ytId": "gvCjrDf5YoU",
+        "title": "The Bishop's Wife - Trailer"
+      }
+    ]
+  }
+}
